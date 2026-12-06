@@ -50,6 +50,7 @@ _Procedure reported by [t2074]._
 ## Specifications
 
 - **Hose diameter**: 5mm [t2074] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

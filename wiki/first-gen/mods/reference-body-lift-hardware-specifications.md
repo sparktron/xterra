@@ -50,9 +50,13 @@ verification:
 ## Specifications
 
 - **Metric bolt length for 2-inch lift (long)**: 160mm [t1483] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Metric bolt length for 2-inch lift (short)**: 80mm [t1483] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Metric bolt length for 2-inch lift (very long)**: 180mm [t1483] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **SAE bolt length**: 6 inches [t1483] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

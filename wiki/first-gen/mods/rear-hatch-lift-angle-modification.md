@@ -70,6 +70,7 @@ _Procedure reported by [t1691]. Photos of this job are in the source: <https://w
 ## Specifications
 
 - **Bracket bolt size**: 10mm [t1691] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -70,20 +70,35 @@ verification:
 ## Specifications
 
 - **Back Up Light Bulb Size**: 921 [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Dome Light Bulb Size**: DE3175 [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Fog/Driving Light Bulb Size**: H3-55W [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Side Marker Light Bulb Size**: 194 [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Turn Signal Light Bulb Size**: 1156A [t1153] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **High Beam Headlight Bulb Size**: 9004 [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **High Mount Stop Light Bulb Size**: 912 [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Instrument Cluster Light Bulb Size**: T5 [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **License Plate Light Bulb Size**: 168 [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Low Beam Headlamp Bulb Size**: 9004 [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Map Light Bulb Size**: 578 [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Parking Light Bulb Size**: 194 [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Turn Signal Light Bulb Size**: 3157NALL [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stop Light Bulb Size**: 3057LL [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tail Light Bulb Size**: 3057LL [t1153] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

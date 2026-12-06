@@ -47,7 +47,9 @@ verification:
 ## Specifications
 
 - **Beam pattern**: 160° MAX [t2218] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Diode count**: 3 diodes (one at end, two opposite on side) [t2218] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

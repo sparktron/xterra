@@ -114,6 +114,7 @@ _Procedure reported by [t1730]._
 ## Specifications
 
 - **Target weight gain**: ~500 lbs [t1730] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

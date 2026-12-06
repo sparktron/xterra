@@ -50,6 +50,7 @@ _Procedure reported by [t2035]._
 ## Specifications
 
 - **Stud removal socket type**: E10 external torx [t2035] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

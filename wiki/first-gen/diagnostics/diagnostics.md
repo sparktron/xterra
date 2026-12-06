@@ -152,6 +152,7 @@ _Procedure reported by [t2142]._
 ## Specifications
 
 - **Flasher part number**: EP34 [t2114] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

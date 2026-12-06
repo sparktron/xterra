@@ -94,11 +94,17 @@ _Procedure reported by [t1132]._
 ## Specifications
 
 - **Expanded inlet size**: 2" [t1917] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Max recommended single stream size**: 2.5" [t1917] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Muffler pipe diameter (50 Series)**: 2.25 inch [t1089] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Recommended upgrade diameter**: 2" [t1917] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock single pipe diameter (alternative)**: 2.25" [t1917] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock single stream diameter**: 1.75" [t1917] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

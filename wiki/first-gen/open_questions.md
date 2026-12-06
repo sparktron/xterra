@@ -11,7 +11,7 @@ _None._
 
 ## Disputed values
 
-- Lighting and auxiliary wiring: Antenna length
+_None._
 
 ## Safety-critical values published from one source (verify against the factory service manual)
 

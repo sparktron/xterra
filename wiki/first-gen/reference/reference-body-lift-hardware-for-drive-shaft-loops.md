@@ -55,6 +55,7 @@ _Procedure reported by [t1483]._
 ## Specifications
 
 - **Washer quantity needed (approximate)**: 4 [t1483] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -41,9 +41,13 @@ verification:
 ## Specifications
 
 - **Fuel tank manual capacity**: 19 gallons [t1320] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Gear ratio (stock)**: 4.9 [t1320] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Typical full-to-full fill-up volume**: 16.5 gallons [t1320] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Typical full-to-full fill-up volume (empty start)**: 17 gallons [t1320] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

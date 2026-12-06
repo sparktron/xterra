@@ -50,8 +50,11 @@ _Procedure reported by [t1986]._
 ## Specifications
 
 - **Rolling weight of alloy rim**: ~32 lbs [t1986] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rolling weight of steel rim**: ~26 lbs [t1986] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Torque loss from 29" to 33"**: 14% [t1986] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

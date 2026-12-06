@@ -43,6 +43,7 @@ verification:
 ## Specifications
 
 - **Transmission origin**: Z31 (early 90s 300ZX) [t1997] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

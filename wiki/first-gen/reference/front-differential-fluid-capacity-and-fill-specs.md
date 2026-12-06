@@ -50,7 +50,9 @@ _Procedure reported by [t2125]. Photos of this job are in the source: <https://w
 ## Specifications
 
 - **Differential Fluid Capacity (Imperial)**: 1.85 quarts [t2125] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Differential Fluid Capacity (Metric)**: 1.75 liters [t2125] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 
