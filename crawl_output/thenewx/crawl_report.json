@@ -1,0 +1,46 @@
+{
+  "title": "DOMinatrix Crawl Results - Xterra Wiki Forum Sources",
+  "generated_at": "2026-12-06T16:06:40.944066",
+  "sites_crawled": 1,
+  "site_results": [
+    {
+      "site_name": "The New X",
+      "source_id": "thenewx",
+      "base_url": "https://www.thenewx.org",
+      "adapter_type": "xenforo",
+      "seeds_processed": 3,
+      "total_pages": 0,
+      "errors_count": 3,
+      "results": [],
+      "sample_pages": [],
+      "errors_log": [
+        {
+          "seed": "https://www.thenewx.org/forums/electrical.12/",
+          "error": "Exception: Playwright rendering requires the optional 'playwright' package. Install it with 'python -m pip install playwright', then run 'python -m playwright in",
+          "type": "RendererUnavailableError"
+        },
+        {
+          "seed": "https://www.thenewx.org/forums/powertrain-driveline.11/",
+          "error": "Exception: Playwright rendering requires the optional 'playwright' package. Install it with 'python -m pip install playwright', then run 'python -m playwright in",
+          "type": "RendererUnavailableError"
+        },
+        {
+          "seed": "https://www.thenewx.org/forums/how-tos.15/",
+          "error": "Exception: Playwright rendering requires the optional 'playwright' package. Install it with 'python -m pip install playwright', then run 'python -m playwright in",
+          "type": "RendererUnavailableError"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "total_pages": 0,
+    "total_seeds": 3,
+    "total_errors": 3
+  },
+  "configuration": {
+    "render_mode": "fallback",
+    "max_depth": 3,
+    "max_pages_per_seed": 50,
+    "robots_policy": "fail-open"
+  }
+}
