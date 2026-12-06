@@ -9,4 +9,4 @@ Each section publishes only its own generation's facts. These state model years 
 
 ## Blocked sources (all generations)
 
-- **thenewx** (The New X): HTTP 409: site refuses automated access
+_None._
