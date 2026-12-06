@@ -3,7 +3,7 @@
 
 ## Blocked sources
 
-- **thenewx** (The New X): HTTP 409: site refuses automated access
+_None._
 
 ## Threads skipped or failed
 
@@ -11,17 +11,7 @@
 
 ## Disputed values
 
-- Automatic transmission fluid change: Tubing size
-- Engine noise diagnosis: Sea Foam distribution ratio
-- Lift kits and suspension lifts: Lift height
-- Lift kits and suspension lifts: Rear lift height
-- Lift kits and suspension lifts: Spacer height
-- Tires, wheels and fitment: Tire Size
-- Tires, wheels and fitment: Wheel Width (Custom)
-- Tires, wheels and fitment: Wheel Width (PRO-4X)
-- [mods] Tires, wheels and fitment: Metzker KM2 tire weight (x1)
-- Reference: Bulb type
-- Reference: Possible stock exhaust pipe outer diameter range
+_None._
 
 ## Safety-critical values published from one source (verify against the factory service manual)
 

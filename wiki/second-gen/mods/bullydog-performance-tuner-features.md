@@ -56,6 +56,7 @@ _Procedure reported by [t849]._
 ## Specifications
 
 - **Fuel economy gain (Economy mode)**: 1-2 mpg [t849] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

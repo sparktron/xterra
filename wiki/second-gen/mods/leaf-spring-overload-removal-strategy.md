@@ -50,7 +50,9 @@ _Procedure reported by [t140]._
 ## Specifications
 
 - **Full pack GVM**: 2760 lbs (approx) [t140] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock capacity**: 2100 lbs [t140] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

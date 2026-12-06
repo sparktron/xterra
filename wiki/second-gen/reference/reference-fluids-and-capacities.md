@@ -227,43 +227,81 @@ _Procedure reported by [t11]._
 ## Specifications
 
 - **(RC) Min @ 25 Amp (Group 24F)**: 120 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **(RC) Min @ 25 Amp (Group 35 AGM)**: 100 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Air density percentage at high altitude**: about 70% [t25] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Alternative Group Size**: 34R [t507] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Altitude for high ATF temp incidents**: over 12,000 feet [t25] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Ambient temperature range for specific data logs**: 50 - 60F [t25] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Amp Hours @ 10 Hr (Group 24F)**: 70 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Amp Hours @ 10 Hr (Group 35 AGM)**: 55 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **City MPG (Pro-4X)**: 15-16 mpg [t3218] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cold Cranking Amps (Duralast Platinum 24F)**: 710 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cold Cranking Amps (Group 24F)**: 710 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cold Cranking Amps (Group 35 AGM)**: 650 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cold Cranking Amps (X2 Power 24F)**: 840 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Coolant mixture ratio**: 50/50 [t788] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Cranking Amps (Duralast Platinum 24F)**: 885 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cranking Amps (Group 24F)**: 885 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cranking Amps (Group 35 AGM)**: 800 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Fuel light trigger (lead foot driver)**: 3-4 gallons [t3218] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Fuel light trigger (light footer)**: 2-3 gallons [t3218] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Height (Group 24F AGM)**: 9 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Height (Group 35 AGM)**: 8 7/8 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Length (Group 24F AGM)**: 10 15/16 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Length (Group 35 AGM)**: 9 1/16 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Light circuit gauge**: 8-gauge [t11] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Main power gauge**: 4-gauge [t11] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **OEM Recommended Size (2015 Xterra)**: 35 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Radiator part number for brass cooler alternative**: KOYO A2807 [t25] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **RPM threshold for torque converter slip heat generation**: about 2500 rpm [t25] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **RPM threshold to keep stock cooling adequate**: above 2200 [t25] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Speed limit for added fan effectiveness on OEM cooler**: 50 mph [t25] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Tank range (2WD high)**: 350-400 miles [t3218] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tank range (2WD stock)**: 300-400 miles [t3218] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tank range (Pro-4X)**: 255-270 miles [t3218] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Warranty Duration (X2 Power 24F)**: 5 year full replacement [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Weight (Group 24F AGM)**: 45.2 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Weight Increase (AGM vs OEM)**: ~2x [t507] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Width (Group 24F AGM)**: 6 3/4 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Width (Group 35 AGM)**: 6 15/16 [t507] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

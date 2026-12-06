@@ -64,6 +64,7 @@ _Procedure reported by [t669]._
 ## Specifications
 
 - **Era definition**: 2008+ [t669] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

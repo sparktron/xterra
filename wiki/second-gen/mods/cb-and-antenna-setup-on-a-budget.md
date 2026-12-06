@@ -43,6 +43,7 @@ verification:
 ## Specifications
 
 - **Coax cable length**: 18' [t158] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

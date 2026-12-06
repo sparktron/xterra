@@ -49,7 +49,9 @@ _Procedure reported by [t808]._
 ## Specifications
 
 - **Upgrade radiator type**: Koyo 2-row [t808] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Upgraded radiator part number**: A2807 [t808] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

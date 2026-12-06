@@ -51,6 +51,7 @@ _Procedure reported by [t347]._
 ## Specifications
 
 - **AutoZone discount**: $20 [t347] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

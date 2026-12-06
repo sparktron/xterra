@@ -41,6 +41,7 @@ verification:
 ## Specifications
 
 - **Radflo rebuild cost**: $350 [t891] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

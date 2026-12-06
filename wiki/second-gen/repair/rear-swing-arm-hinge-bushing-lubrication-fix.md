@@ -56,6 +56,7 @@ _Procedure reported by [t199]._
 ## Specifications
 
 - **Hinge bolt size**: 1 inch [t199] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

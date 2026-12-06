@@ -53,6 +53,7 @@ _Procedure reported by [t669]._
 ## Specifications
 
 - **Front axle part number**: R180 [t669] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -58,7 +58,9 @@ _Procedure reported by [t606]._
 ## Specifications
 
 - **Max tire circumference**: up to 33" [t606] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock tire width**: 265/74R16 [t606] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

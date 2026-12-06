@@ -51,7 +51,9 @@ _Procedure reported by [t411]._
 ## Specifications
 
 - **C200 bolt count**: 8 [t411] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **M226 bolt count**: 12 [t411] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

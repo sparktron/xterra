@@ -44,6 +44,7 @@ Nissan issues a Technical Service Bulletin to address the VIAS rattle. [t30]
 ## Specifications
 
 - **TSB Number**: NTB05-015b [t30] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

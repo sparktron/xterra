@@ -41,6 +41,7 @@ verification:
 ## Specifications
 
 - **Resulting load range (2 leaves)**: 0 to 440 lbs [t140] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

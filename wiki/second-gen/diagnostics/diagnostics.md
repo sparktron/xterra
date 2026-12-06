@@ -105,6 +105,7 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Code for bank 1**: P0420 [t492] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

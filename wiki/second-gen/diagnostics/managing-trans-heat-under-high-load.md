@@ -41,7 +41,9 @@ Shift into lower gear to keep RPM above 2500 and back off throttle when ATF temp
 ## Specifications
 
 - **Converter nominal stall speed**: ~2500 rpm [t25] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Optimal highway driving range**: 45-70 mph [t25] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

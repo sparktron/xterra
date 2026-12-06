@@ -49,6 +49,7 @@ _Procedure reported by [t544]._
 ## Specifications
 
 - **Total combined lift**: 2.5 inch [t544] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

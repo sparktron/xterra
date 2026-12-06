@@ -50,6 +50,7 @@ _Procedure reported by [t122]._
 ## Specifications
 
 - **Tube Lift Height**: 1/4" [t122] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

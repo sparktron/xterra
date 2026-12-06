@@ -234,11 +234,17 @@ _Procedure reported by [t179]._
 ## Specifications
 
 - **Antenna Height (Optimal)**: 4 feet [t964] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Antenna Size (Recommended)**: 2 to 4 feet [t964] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Coaxial Cable Length**: 18 feet [t964] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Ground Wire Length (Custom)**: 6 inches [t964] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Hose inner diameter for bleeding**: 5/16 [t788] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Radio Power Output (Standard)**: 4 watts [t964] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

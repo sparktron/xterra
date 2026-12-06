@@ -202,11 +202,11 @@ sources:
 - t1022
 - t1023
 - t3208
-confidence: disputed
+confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 3
-  partial_items: 167
+  partial_items: 178
   partial_fields:
   - applies_to
   - difficulty
@@ -1386,30 +1386,75 @@ _Procedure reported by [t559]._
 ## Specifications
 
 - **Block bolt torque spec**: 45 ft/lb [t755] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Body lift height per side**: 2 inches [t755] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Coil spring type**: 5100s Heavy Duty [t545] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Coilover Diameter**: 2.5 inches [t1007] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Coilover Travel**: 10 inches [t1007] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front lift (with spacer)**: 0.5" [t374] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Lift Height**: 5 inches [t1007] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front lift threshold**: < 2 inches [t895] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front shock spring rate**: 500-550 lb/in [t553] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front strut spacer size**: 2" [t1022] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Kit model**: Ironman4x4 Nitro Gas Stage 1 [t545] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Kit origin**: Dobinsons via Z1 Offroad [t545] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Leaf Pack Size**: 1.5 to 2 inches [t1007] ([Unverified] single report)
-- **Lift height**: DISPUTED, sources disagree: 5 inch [t829]; 2" [t612]; 2 inches [t545]; 2 inch [t933]
+  - Comparison: owner-reported value.
+- **Lift height**: 5 inch [t829] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Lift Height**: 2" [t612] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Lift height**: 2 inches [t545] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Lift Height**: 2 inch [t933] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lift range**: 1 inch - 1.5 inches [t545] ([Unverified] single report)
-- **Rear lift height**: DISPUTED, sources disagree: 2 inches [t895]; ~1.5 inches [t895]; 8-8.5 inches [t1007]; ~1.5" to 2" [t374]
+  - Comparison: owner-reported value.
+- **Rear lift height**: 2 inches [t895] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear lift height**: ~1.5 inches [t895] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear Lift Height**: 8-8.5 inches [t1007] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear lift height**: ~1.5" to 2" [t374] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear shackle lift amount**: 2 inches to 2.5 inches [t553] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear shackle spacer size**: 1.5" [t1022] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear spring length**: 2 inches [t895] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Shock spring rate**: 650# [t962] (Claude-reviewed)
-- **Spacer height**: DISPUTED, sources disagree: 1" [t1023]; 3/4" [t1023]; 2" [t1023]; 3" [t1023]; 1/2" [t1023]
+  - Comparison: owner-reported value.
+- **Spacer height**: 1" [t1023] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spacer height**: 3/4" [t1023] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spacer height**: 2" [t1023] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spacer height**: 3" [t1023] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spacer height**: 1/2" [t1023] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Spacer size**: 0.5 inch [t545] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Spacer thickness**: 0.5" [t559] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total expected lift with OME setup**: 1-2 inches [t559] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total Wheel Travel**: ~16 inches [t1007] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -49,7 +49,9 @@ _Procedure reported by [t808]._
 ## Specifications
 
 - **'Non-suspect' radiator part number**: 21410-ZL31A [t808] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **'Suspect' radiator part number**: 21410-EA205 [t808] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

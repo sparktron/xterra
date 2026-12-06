@@ -49,6 +49,7 @@ _Procedure reported by [t685]._
 ## Specifications
 
 - **Minimum Droop**: 2 - 2.5 inches [t685] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

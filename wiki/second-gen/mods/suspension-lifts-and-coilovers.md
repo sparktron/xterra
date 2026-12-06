@@ -49,6 +49,7 @@ _Procedure reported by [t891]._
 ## Specifications
 
 - **Stock shock arm hole size**: 14mm [t891] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

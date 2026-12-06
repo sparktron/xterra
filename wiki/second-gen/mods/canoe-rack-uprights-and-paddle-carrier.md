@@ -49,6 +49,7 @@ _Procedure reported by [t271]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Crossbar length for canoe**: 48" [t271] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

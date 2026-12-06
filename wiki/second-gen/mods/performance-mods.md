@@ -227,17 +227,29 @@ _Procedure reported by [t280]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Acetone amount**: 4 oz [t778] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cost of diagnostic software**: $500 [t26] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Dynomax Cat Back Part Number**: 19443 [t43] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Estimated total cost including labor**: $350 [t26] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Muffler inlet tube size**: 2.25" [t796] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Muffler outlet tube size**: 2.5" [t796] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Muffler part number**: 12580 [t796] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Peak horsepower gain at 5600rpm**: 8hp [t26] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Price range target**: $300 or below [t783] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Spacer thickness (initial)**: 3/8 inch [t26] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total project cost**: $130 [t796] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Walker Mega-Clamp Size**: 2-1/2" [t43] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

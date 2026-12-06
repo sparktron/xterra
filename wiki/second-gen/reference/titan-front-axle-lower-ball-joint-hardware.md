@@ -53,6 +53,7 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Ball Joint Bolt Part Number**: 40178-7S01A [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

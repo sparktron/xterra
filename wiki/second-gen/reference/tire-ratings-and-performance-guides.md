@@ -50,9 +50,13 @@ _Procedure reported by [t203]._
 ## Specifications
 
 - **Tire size format**: 265/75R16 or 33" 15R 12.50 [t203] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire size format (alternative)**: 33" 15R 12.50 [t203] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire size format (Load Range E)**: (32x12.50R16) Load Range E [t203] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire weight per unit**: 53lbs [t203] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

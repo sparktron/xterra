@@ -117,13 +117,21 @@ _Procedure reported by [t4]. Photos of this job are in the source: <https://www.
 ## Specifications
 
 - **Compression terminal size (for #10 bolt)**: #10 [t4] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Compression terminal size (for 1/4" bolt)**: 1/4" [t4] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Ground wire gauge for frame connection**: 4 AWG [t4] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Main supply cable gauge**: 4 AWG [t4] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Recommended minimum relay current for lamp loads**: 20A [t4] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Standard terminal connection for lamps**: #30 and #87 [t4] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wire for 55W light pair**: 12 AWG [t4] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wire gauge from fuse block to relay terminal #30**: 12 AWG [t4] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

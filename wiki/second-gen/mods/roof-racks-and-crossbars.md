@@ -67,8 +67,11 @@ _Procedure reported by [t40]._
 ## Specifications
 
 - **Spring nut size and thread**: 3/8" [t271] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Strut channel ID**: 2 3/8" [t271] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **U-Bolt part number**: 3176T36 [t271] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -53,6 +53,7 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Locker Type**: 4-Pin E-Locker (Carrier only) [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -49,6 +49,7 @@ _Procedure reported by [t276]._
 ## Specifications
 
 - **Spline Outer Diameter**: ~1.125" [t276] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

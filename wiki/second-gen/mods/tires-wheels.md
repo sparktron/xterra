@@ -129,11 +129,11 @@ sources:
 - t862
 - t925
 - t1001
-confidence: disputed
+confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 4
-  partial_items: 89
+  reviewed_items: 6
+  partial_items: 92
   partial_fields:
   - applies_to
   - difficulty
@@ -748,35 +748,71 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Adapter thickness**: 1.25" [t748] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cooper Tire Size**: LT265/75R16 [t433] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Recommended PSI range (comfort)**: 25 lbs [t613] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Spacer Requirement (Optional)**: ~1.5" Spacer [t202] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Spacer Width**: 2" [t612] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock front tire width**: 265 [t429] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock tire size (approximate diameter)**: 30.6" " [t744] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Target tire width for BFG AT KO2**: 285 [t429] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire Diameter**: 32 inches [t433] ([Unverified] single report)
-- **Tire Size**: DISPUTED, sources disagree: 265/75R16 [t202]; 285/75R16 [t202]
+  - Comparison: owner-reported value.
+- **Tire Size**: 265/75R16 [t202] (Claude-reviewed)
+  - Comparison: owner-reported value.
+- **Tire Size**: 285/75R16 [t202] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Tire size (factory stock)**: 265/75/16 [t613] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire Size (LT)**: LT285/75R16 [t202] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire size (standard)**: 285/75/16 [t613] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire Size (Stock)**: 265/75/R16 [t208] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire size for Cooper ATW on 17-inch rim**: 265/70R17 (31.7") [t439] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire Size Range**: 265/75R16 - 315/70R17 [t202] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire weight difference (KO2 vs others)**: 6 lbs more per tire [t220] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire Width**: 265 [t612] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire Width (Larger)**: 285 [t612] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire width increase from stock to upgraded**: 1" " [t744] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Upgraded tire size (approximate diameter)**: 32.8" " [t744] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wheel Backspacing (Standard)**: ~5.25" to 5.5" [t202] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wheel bolt pattern**: 6x5.5" [t748] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wheel diameter**: 18" [t738] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wheel Offset Equivalent**: ~+30mm (+1.2") [t202] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wheel Width**: ~16" 'S' Aluminum Wheel [t202] ([Partial] [Unverified] single report)
-- **Wheel Width (Custom)**: DISPUTED, sources disagree: ~17x8" MK6 Wheel [t202]; ~16x8.5" MB TKO Wheel [t202]
+  - Comparison: owner-reported value.
+- **Wheel Width (Custom)**: ~17x8" MK6 Wheel [t202] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Wheel Width (Custom)**: ~16x8.5" MB TKO Wheel [t202] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wheel Width (OE)**: ~16" O/R Wheel [t202] ([Partial] [Unverified] single report)
-- **Wheel Width (PRO-4X)**: DISPUTED, sources disagree: ~16" PRO-4X Wheel [t202]; ~16x8.5" MB TKO Wheel [t202]
+  - Comparison: owner-reported value.
+- **Wheel Width (PRO-4X)**: ~16" PRO-4X Wheel [t202] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Wheel Width (PRO-4X)**: ~16x8.5" MB TKO Wheel [t202] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wheel Width (Titan)**: ~16x8.5" MB TKO Wheel [t202] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

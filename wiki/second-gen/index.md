@@ -5,13 +5,24 @@ This section covers only the Second generation (N50), 2005-2015. The First gener
 
 Status: `not-started` means no verified source has contributed yet; `guide only` means the topic has a hand-written guide but no forum thread has contributed yet.
 
+## Known facts
+
+[Factory service manual tables](known-facts/index.md)
+
 Model years, trims, paint codes, dimensions, fluids and part numbers: [Xterra reference](vehicle/index.md) (hand-curated from Nissan, EPA and NHTSA sources; the topics below are built from forum threads).
+
+## Guides
 
 Step-by-step maintenance, repair and upgrade guides: [Guides](vehicle/guides/index.md) (hand-written from the factory service manual and forum write-ups; every step and number cites its source). The Guide column below links the guide for a topic; the topic page holds what the pipeline extracted from forum threads.
 
+## Field notes
+
+[Factory conflicts and source disputes](conflicts-and-disputes.md)
+[Pending safety values and factory evidence](manual-comparison.md)
+
 Also in this section: [pending verification](pending_verification.md) (safety values not yet confirmed), [open questions](open_questions.md) (gaps, disputes and withheld items), [interchange](interchange.md) (what is shared with the Frontier and Titan) and [parts diagrams](parts_diagrams.md) (links to diagrams and photos).
 
-## Diagnostics & Troubleshooting
+### Diagnostics & Troubleshooting
 
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
@@ -91,7 +102,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [VDC system behavior and warning lights](diagnostics/vdc-system-behavior-and-warning-lights.md) |  | [Unverified] | 1 |
 | [VVT and cam solenoid issues](diagnostics/vvt-cam-solenoid.md) | [Guide](vehicle/guides/vvt-cam-solenoid.md) | community-consensus | 2 |
 
-## Maintenance
+### Maintenance
 
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
@@ -101,13 +112,13 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [[reference] Brake bleeder wrench size and order](maintenance/reference-brake-bleeder-wrench-size-and-order.md) |  | [Unverified] | 1 |
 | [[reference] Fluids and capacities](maintenance/reference-fluids-and-capacities.md) |  | [Unverified] | 1 |
 | Air, cabin and fuel filters | [Guide](vehicle/guides/air-fuel-filters.md) | guide only | 0 |
-| [Automatic transmission fluid change](maintenance/atf-change.md) | [Guide](vehicle/guides/atf-change.md) | disputed | 7 |
+| [Automatic transmission fluid change](maintenance/atf-change.md) | [Guide](vehicle/guides/atf-change.md) | community-consensus | 7 |
 | [Brake caliper slide pin lubrication](maintenance/brake-caliper-slide-pin-lubrication.md) |  | [Unverified] | 1 |
 | [Brake fluid flush and bleeding](maintenance/brake-fluid-bleed.md) | [Guide](vehicle/guides/brake-fluid-bleed.md) | community-consensus | 3 |
 | [Brake pads and rotors](maintenance/brake-service.md) | [Guide](vehicle/guides/brake-service.md) | [Unverified] | 1 |
 | [Coolant drain and refill](maintenance/coolant-flush.md) | [Guide](vehicle/guides/coolant-flush.md) | community-consensus | 4 |
 | [Engine Coolant Level Inspection Procedure](maintenance/engine-coolant-level-inspection-procedure.md) |  | [Unverified] | 1 |
-| [Engine noise diagnosis](maintenance/engine-noise-diagnosis.md) |  | disputed | 1 |
+| [Engine noise diagnosis](maintenance/engine-noise-diagnosis.md) |  | [Unverified] | 1 |
 | [Engine oil and filter change](maintenance/engine-oil-change.md) | [Guide](vehicle/guides/engine-oil-change.md) | [Unverified] | 1 |
 | [Front and rear differential fluid change](maintenance/differential-fluid.md) | [Guide](vehicle/guides/differential-fluid.md) | community-consensus | 2 |
 | [Intake system cleaning for rough idle](maintenance/intake-system-cleaning-for-rough-idle.md) |  | [Unverified] | 1 |
@@ -129,7 +140,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Valve cover gasket replacement](maintenance/valve-cover-gasket-replacement.md) |  | [Unverified] | 1 |
 | Wheel bearing service | [Guide](vehicle/guides/wheel-bearing-service.md) | guide only | 0 |
 
-## Repair Procedures
+### Repair Procedures
 
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
@@ -259,7 +270,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | Water pump and thermostat | [Guide](vehicle/guides/water-pump-thermostat.md) | guide only | 0 |
 | [Wheel speed sensor replacement and soldering](repair/wheel-speed-sensor-replacement-and-soldering.md) |  | [Unverified] | 1 |
 
-## Modifications & Off-Road Builds
+### Modifications & Off-Road Builds
 
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
@@ -401,7 +412,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [LED bar mounting location options](mods/led-bar-mounting-location-options.md) |  | [Unverified] | 1 |
 | [LED Headlight Bulb Upgrades](mods/led-headlight-bulb-upgrades.md) |  | [Unverified] | 1 |
 | [License plate light housing replacement](mods/license-plate-light-housing-replacement.md) |  | [Unverified] | 1 |
-| [Lift kits and suspension lifts](mods/lift-kits.md) | [Guide](vehicle/guides/lift-kits.md) | disputed | 38 |
+| [Lift kits and suspension lifts](mods/lift-kits.md) | [Guide](vehicle/guides/lift-kits.md) | community-consensus | 38 |
 | [Lighting and accessory power distribution](mods/lighting-and-accessory-power-distribution.md) |  | [Unverified] | 1 |
 | [Lighting and accessory power upgrades](mods/lighting-and-accessory-power-upgrades.md) |  | [Unverified] | 1 |
 | [Lighting and Aux Fuse Blocks](mods/lighting-and-aux-fuse-blocks.md) |  | community-consensus | 2 |
@@ -520,7 +531,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Tire fitment and suspension geometry](mods/tire-fitment-and-suspension-geometry.md) |  | [Unverified] | 1 |
 | [Tire fitment for 35-inch all-terrains](mods/tire-fitment-for-35-inch-all-terrains.md) |  | [Unverified] | 1 |
 | [Tire size and load rating options](mods/tire-size-and-load-rating-options.md) |  | [Unverified] | 1 |
-| [Tires, wheels and fitment](mods/tires-wheels.md) | [Guide](vehicle/guides/tires-wheels.md) | disputed | 31 |
+| [Tires, wheels and fitment](mods/tires-wheels.md) | [Guide](vehicle/guides/tires-wheels.md) | community-consensus | 31 |
 | [Titan 17-inch aluminum wheels and spacers](mods/titan-17-inch-aluminum-wheels-and-spacers.md) |  | [Unverified] | 1 |
 | [Titan adjustable shackles and axle shims](mods/titan-adjustable-shackles-and-axle-shims.md) |  | [Unverified] | 1 |
 | [Titan axle and differential swaps - Suspension components](mods/titan-axle-and-differential-swaps-suspension-components.md) |  | [Unverified] | 1 |
@@ -580,7 +591,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Wiring harness installation via firewall grommet](mods/wiring-harness-installation-via-firewall-grommet.md) |  | [Unverified] | 1 |
 | [Wiring reverse-activated upper and lower cheek lights](mods/wiring-reverse-activated-upper-and-lower-cheek-lights.md) |  | [Unverified] | 1 |
 
-## Reference Data
+### Community specifications and fitment
 
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
@@ -596,7 +607,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [[mods] Gobi Ladder Side Selection Guide](reference/mods-gobi-ladder-side-selection-guide.md) |  | [Unverified] | 1 |
 | [[mods] Lighting, aux fuse blocks and dual batteries](reference/mods-lighting-aux-fuse-blocks-and-dual-batteries.md) |  | community-consensus | 8 |
 | [[mods] Rocky Road Outfitters shock skids for Xterra](reference/mods-rocky-road-outfitters-shock-skids-for-xterra.md) |  | [Unverified] | 1 |
-| [[mods] Tires, wheels and fitment](reference/mods-tires-wheels-and-fitment.md) |  | disputed | 8 |
+| [[mods] Tires, wheels and fitment](reference/mods-tires-wheels-and-fitment.md) |  | community-consensus | 8 |
 | [[mods] Toyota RF1A transfer case specs for swap](reference/mods-toyota-rf1a-transfer-case-specs-for-swap.md) |  | [Unverified] | 1 |
 | [[mods] Transfer case gear ratios for overlanding](reference/mods-transfer-case-gear-ratios-for-overlanding.md) |  | [Unverified] | 1 |
 | [[reference] 21460 series radiator part numbers and variants](reference/reference-21460-series-radiator-part-numbers-and-variants.md) |  | [Unverified] | 1 |
@@ -915,7 +926,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Recommended suspension and drivetrain spares for rear storage](reference/recommended-suspension-and-drivetrain-spares-for-rear-storag.md) |  | [Unverified] | 1 |
 | [Recommended synthetic grease types](reference/recommended-synthetic-grease-types.md) |  | [Unverified] | 1 |
 | [Recommended window and accessory storage for rear seats](reference/recommended-window-and-accessory-storage-for-rear-seats.md) |  | [Unverified] | 1 |
-| [Reference](reference/reference.md) |  | disputed | 7 |
+| [Reference](reference/reference.md) |  | community-consensus | 7 |
 | [Reference M205 differential rib designs and snap ring upgrades](reference/reference-m205-differential-rib-designs-and-snap-ring-upgrad.md) |  | [Unverified] | 1 |
 | [Reference M205 snap ring sizing and axle retention tips](reference/reference-m205-snap-ring-sizing-and-axle-retention-tips.md) |  | [Unverified] | 1 |
 | [Reference M205 transfer case hardware list for swap projects](reference/reference-m205-transfer-case-hardware-list-for-swap-projects.md) |  | [Unverified] | 1 |

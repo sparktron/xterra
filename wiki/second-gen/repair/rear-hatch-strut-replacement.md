@@ -78,7 +78,9 @@ _Procedure reported by [t9]; 2 steps reworded by a reviewer. Photos of this job 
 ## Specifications
 
 - **Strut Force (New Replacement)**: 175 lbs [t9] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Strut Force (OEM)**: 145 lbs [t9] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

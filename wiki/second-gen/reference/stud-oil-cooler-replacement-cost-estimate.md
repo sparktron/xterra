@@ -41,7 +41,9 @@ verification:
 ## Specifications
 
 - **Replacement cost (CAD)**: $74 [t91] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Replacement cost (USD)**: $55 [t91] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

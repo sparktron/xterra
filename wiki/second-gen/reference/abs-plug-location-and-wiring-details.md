@@ -39,6 +39,7 @@ Located at the back of the cabin, this four-wire brown ground plug sits near the
 ## Specifications
 
 - **ABS plug wire count**: 4 wires [t38] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

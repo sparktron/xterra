@@ -55,7 +55,9 @@ _Procedure reported by [t669]._
 ## Specifications
 
 - **Model year range for 2-spider e-locker**: 2005-2007 [t669] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Model year range for 4-spider gears**: 2008+ [t669] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

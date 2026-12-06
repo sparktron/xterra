@@ -51,6 +51,7 @@ _Procedure reported by [t140]._
 ## Specifications
 
 - **Overload leaf weight**: 23 lbs [t140] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

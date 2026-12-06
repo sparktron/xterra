@@ -50,7 +50,9 @@ _Procedure reported by [t685]._
 ## Specifications
 
 - **2.5" Spacer Thickness**: 2.5 inches [t685] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **5100 Spacer Length**: ~1/4" longer than OE [t685] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

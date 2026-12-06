@@ -49,6 +49,7 @@ _Procedure reported by [t544]._
 ## Specifications
 
 - **Wheel option A**: DX4 [t544] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

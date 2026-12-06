@@ -59,6 +59,7 @@ _Procedure reported by [t199]._
 ## Specifications
 
 - **Latch kit price**: $62 CAD [t199] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

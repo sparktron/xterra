@@ -51,6 +51,7 @@ _Procedure reported by [t140]._
 ## Specifications
 
 - **Full Kit Price (approximate)**: $975 [t140] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

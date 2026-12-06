@@ -140,26 +140,47 @@ _Procedure reported by [t553]._
 ## Specifications
 
 - **Antifreeze to water ratio**: 50/50 [t3098] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Automatic transmission capacity**: 10 7/8qt [t75] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Concentrated antifreeze option**: 70% antifreeze / 30% water [t3098] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cooling system capacity**: 10 3/4qt [t75] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Engine oil capacity with filter**: 5 3/8qt [t75] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Engine oil capacity without filter**: 5 1/8qt [t75] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Front differential capacity (Xterra R180)**: 1 3/4pt [t75] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Front differential type (Xterra R180) fluid spec**: API GL-5 SAE 80W-90 Gear Oil or Equivalent [t75] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Manual transmission capacity (2WD)**: 4 1/4 qt [t75] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Manual transmission capacity (4WD)**: 4 3/8qt [t75] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Manual transmission fluid type (2WD)**: Genuine Nissan Manual Transmission Fluid HQ Multi 75W-85 or API GL-4 [t75] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Manual transmission fluid type (4WD)**: Genuine Nissan Manual Transmission Fluid HQ Multi 75W-85 or API GL-4 [t75] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Power steering capacity**: 2 1/8pt [t75] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Rear differential C200 capacity**: 3 3/8pt [t75] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Rear differential C200 fluid spec**: API GL-5 Synthetic 75W-90 Gear Oil or Equivalent [t75] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear differential M226 capacity**: 4 1/4pt [t75] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Rear differential M226 fluid spec**: API GL-5 Synthetic 75W-140 Gear Oil or Equivalent [t75] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Shock Lift Range**: 0 to 1.5 inches [t959] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Shock Travel Range**: 2 to 2.5 inches [t959] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Transfer case capacity**: 2 1/8qt [t75] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Undiluted coolant option**: 100% pure antifreeze [t3098] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

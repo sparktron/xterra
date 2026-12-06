@@ -68,7 +68,9 @@ _Procedure reported by [t383]._
 ## Specifications
 
 - **Fuse block capacity**: 100A [t383] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Fuse Number**: 1-53+ [t17] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

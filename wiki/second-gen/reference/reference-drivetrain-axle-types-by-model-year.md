@@ -55,7 +55,9 @@ _Procedure reported by [t879]._
 ## Specifications
 
 - **Front axle housing type (Manual)**: R180 [t879] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear axle housing type (Manual)**: M226 [t879] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

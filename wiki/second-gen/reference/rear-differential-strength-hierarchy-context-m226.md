@@ -52,6 +52,7 @@ _Procedure reported by [t669]._
 ## Specifications
 
 - **Strength comparison**: Stronger than C200K [t669] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

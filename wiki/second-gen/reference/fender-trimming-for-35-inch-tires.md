@@ -49,6 +49,7 @@ _Procedure reported by [t217]._
 ## Specifications
 
 - **Fender Cut Depth**: ~2" [t217] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

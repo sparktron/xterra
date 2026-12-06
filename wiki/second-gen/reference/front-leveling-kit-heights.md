@@ -49,6 +49,7 @@ _Procedure reported by [t544]._
 ## Specifications
 
 - **Front leveling height**: 1.5 inch [t544] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

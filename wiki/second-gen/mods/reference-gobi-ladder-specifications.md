@@ -50,6 +50,7 @@ verification:
 ## Specifications
 
 - **Strut Rating**: 175# [t415] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

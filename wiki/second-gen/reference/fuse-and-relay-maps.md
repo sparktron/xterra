@@ -92,7 +92,9 @@ _Procedure reported by [t274]._
 ## Specifications
 
 - **Code Trigger Distance**: ~10 miles [t274] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **IPDM Fuse Number**: 20 [t274] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

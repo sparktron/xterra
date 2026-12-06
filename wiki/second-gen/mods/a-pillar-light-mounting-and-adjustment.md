@@ -59,7 +59,9 @@ _Procedure reported by [t1037]._
 ## Specifications
 
 - **Bottom mounting nut size**: 5/8" [t1037] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Light diameter (alternative option)**: 6" [t1037] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

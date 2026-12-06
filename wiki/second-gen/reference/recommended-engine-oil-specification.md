@@ -49,6 +49,7 @@ _Procedure reported by [t91]._
 ## Specifications
 
 - **Oil viscosity**: Pennzoil Ultra Platinum 5W30 [t91] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

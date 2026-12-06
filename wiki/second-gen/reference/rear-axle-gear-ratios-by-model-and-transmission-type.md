@@ -45,6 +45,7 @@ The manual transmission versions of the S and X models have a gearing setup that
 ## Specifications
 
 - **C200K gear ratio (Auto)**: 3:13 [t800] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

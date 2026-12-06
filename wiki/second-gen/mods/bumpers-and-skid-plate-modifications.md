@@ -84,9 +84,13 @@ _Procedure reported by [t473]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **#8 screw length**: 1/2" [t473] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Clip diameter**: 1/4" [t473] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Fender washer size**: 1/8" x 1" [t473] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Protector bolt size**: #10 [t473] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -73,6 +73,7 @@ _Procedure reported by [t265]._
 ## Specifications
 
 - **Spacer Size**: 2 inch [t265] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

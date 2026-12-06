@@ -123,6 +123,7 @@ _Procedure reported by [t457]._
 ## Specifications
 
 - **Tire size support limit**: 33 inches [t882] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

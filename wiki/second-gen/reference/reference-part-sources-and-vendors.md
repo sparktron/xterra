@@ -50,7 +50,9 @@ _Procedure reported by [t69]._
 ## Specifications
 
 - **Denso Part Number**: 234-9038 [t69] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rough Country Warranty duration**: 3 year [t923] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

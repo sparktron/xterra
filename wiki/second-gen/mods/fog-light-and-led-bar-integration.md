@@ -49,6 +49,7 @@ _Procedure reported by [t905]._
 ## Specifications
 
 - **LED Bar size**: 20 inches [t905] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

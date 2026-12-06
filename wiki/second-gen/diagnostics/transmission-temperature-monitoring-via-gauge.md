@@ -51,6 +51,7 @@ _Procedure reported by [t786]._
 ## Specifications
 
 - **Gauge sending unit size**: 5/16" T-fitting [t786] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

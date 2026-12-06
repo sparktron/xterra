@@ -49,6 +49,7 @@ _Procedure reported by [t685]._
 ## Specifications
 
 - **Spring Force per Inch**: 650 lbs [t685] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -189,61 +189,117 @@ _Procedure reported by [t461]._
 ## Specifications
 
 - **5 Speed Automatic Transmission Fluid Capacity**: ~10.9 Qt [t116] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **5 Speed Automatic Transmission Ratios (1st)**: 3.842 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **5 Speed Automatic Transmission Ratios (2nd)**: 2.353 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **5 Speed Automatic Transmission Ratios (3rd)**: 1.529 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **5 Speed Automatic Transmission Ratios (4th)**: 1.0 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **5 Speed Automatic Transmission Ratios (5th)**: 0.839 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **5 Speed Automatic Transmission Ratios (Reverse)**: 2.765 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **6 Speed Manual Transmission Fluid Capacity**: ~4.4QT [t116] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **6 Speed Manual Transmission Ratios (1st)**: 4.368 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **6 Speed Manual Transmission Ratios (2nd)**: 2.518 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **6 Speed Manual Transmission Ratios (3rd)**: 1.743 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **6 Speed Manual Transmission Ratios (4th)**: 1.283 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **6 Speed Manual Transmission Ratios (5th)**: 1.000 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **6 Speed Manual Transmission Ratios (6th)**: 0.769 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **6 Speed Manual Transmission Ratios (Reverse)**: 3.966 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Actual speed at 65 mph with larger tires**: ~70mph [t744] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Automatic transmission stock gear ratio**: 3.36 [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Current rear tire size (Factory S wheels)**: 265/75/R16 [t748] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Factory gear ratio for 3.13 setup**: 3.13 (ratio) [t222] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Factory gear ratio for standard Off-Road automatic**: 3.36 (ratio) [t222] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Differential R180A Axle Shaft Spline Count**: 27 [t116] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Front Differential R180A OE Ratio (05-15 Offroad/Pro4X Auto)**: 3.36 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Differential R180A OE Ratio (05-15 Offroad/Pro4X Manual)**: 3.69 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Differential R180A OE Ratio (05-15 X/S/SE Auto)**: 3.13 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Differential R180A OE Ratio (05-15 X/S/SE Manual)**: 3.54 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Differential R180A Ring Gear Diameter**: 7.08" [t116] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Front Gear Ratio**: 4:10 [t217] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front tire size (Current setup)**: 265/70/R18 [t748] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lift Height**: 1.5" [t932] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Manual transmission stock gear ratio**: 3.69 [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Mileage correction factor for 33-inch tires**: ~3.6% [t2941] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Axle M226 Axle Shaft Diameter**: 1.366" [t116] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Rear Axle M226 OE Ratio (05-15 Offroad/Pro4X Auto)**: 3.36 [t116] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Axle M226 OE Ratio (05-15 Offroad/Pro4X Manual)**: 3.69 [t116] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Axle M226 OE Ratio (05-15 X/S/SE Manual)**: 3.54 [t116] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Axle M226 Pinion Spline Count**: 24 [t116] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Rear Axle M226 Ring Gear Diameter**: 8.9" [t116] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Rear differential gear ratio**: 3.13 [t879] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Gear Ratio (Titan)**: 4:10 [t217] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear tire size (Titan wheels)**: 285/65/R18 [t748] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear tire size (Titan wheels, Lifted simulation)**: 285/65/R18 [t748] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear wheel width with current tires**: 36" [t748] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear wheel width with Titan tires (Lifted)**: 39" [t748] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear wheel width with Titan tires (Unlifted)**: 37" [t748] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Recommended Gear Ratio for Large Tires**: 4.56 [t247] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Speedo error at 60 mph with larger tires**: ~5mph slow [t744] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire Size**: 285 75 16 [t932] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire size: Alternative narrow option for same diameter**: 33" (diameter) [t222] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire size: Common current setup on S trim**: 265/75R16 [t222] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire size: Heavier Mudstar M/T alternative**: 285/65R16 [t222] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire size: Narrower alternative to 285**: 255/85r16 [t222] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire size: Previous Geolander setup**: 265/70r16 [t222] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire tread depth**: similar to KO2 [t220] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Transfercase TX15B High Range Ratio**: 1:1 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Transfercase TX15B Low Range Ratio**: 2.625:1 [t116] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Typical winter gas MPG drop**: 2-3 mpg [t2941] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
