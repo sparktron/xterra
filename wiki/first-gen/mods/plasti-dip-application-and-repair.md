@@ -15,30 +15,33 @@ est_time: null
 tools:
 - Spray cans
 - Bucket for hot water
+- Spray gun
+- Cans
 parts: []
 sources:
+- t1272
 - t1811
-confidence: '[Unverified]'
+confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 8
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
 
 # Plasti Dip application and repair
 
-> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
-
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
 [Partial] Apply Plasti Dip using spray cans at 70 degrees Fahrenheit with consistent distance. [t1811]
+
+Apply Plasti-Dip to exterior plastics for removable protection using multiple thick coats. [t1272]
 
 ## Procedure
 
@@ -51,21 +54,36 @@ verification:
 
 _Procedure reported by [t1811]._
 
+<details><summary>Alternate procedure [t1272] [Partial]</summary>
+
+1. [Partial] Tape off surrounding areas instead of removing trim pieces.
+2. [Partial] Spray multiple thick coats (3-5) using a spray gun or cans.
+
+</details>
+
 ## Tools
 
 - Spray cans [t1811]
 - [Partial] Bucket for hot water [t1811]
+- [Partial] Spray gun [t1272]
+- [Partial] Cans [t1272]
 
 ## Tips & gotchas
 
 - Clean the nozzle frequently during application. [t1811]
 - Maintain a consistent distance from the object being sprayed to control texture and gloss. [t1811]
+- Use goo-gone and a microfiber cloth to remove overspray. [t1272]
+- Let the coating cure for a couple of weeks before washing with high pressure. [t1272]
+- Apply heavy coats as this makes removal easier later. [t1272]
 
 ## Common mistakes
 
 - [Partial] Spraying too far away or reaching awkwardly, which causes uneven coverage on wide nozzles. [t1811]
+- [Partial] Using only one or two thin coats which may peel easily. [t1272]
+- [Partial] Applying in winter cold temperatures without testing first. [t1272]
 
 ## Source attributions
 
+- **t1272**: RCMIKE, "plasti dip, anyone use it", 2014-11-24. https://www.xterranation.org/index.php?threads/plasti-dip-anyone-use-it.6175/
 - **t1811**: xterror04, "Plasti Dip", 2012-06-26. https://www.xterranation.org/index.php?threads/plasti-dip.1866/
 
