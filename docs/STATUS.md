@@ -1,6 +1,6 @@
 # Project status
 
-**Updated:** 2026-11-12 · Rebuild step 2 complete
+**Updated:** 2026-12-06 · Extraction v2 pilot started
 
 ## Objective
 
@@ -10,11 +10,114 @@ Each generation will have separate **Known facts** (manual and other manufacture
 
 ## Current state
 
-The 2026-11-12 charter is a direction, not a claim that the rebuild is complete. The current exporter still withholds disputed safety values. Step 5 will publish all sourced versions marked `DISPUTED` and display manual conflicts beside the manual value. The manual store, comparison views, closed job list and search remain future work. See [ROADMAP.md](ROADMAP.md).
+The exporter generates [Known facts](../wiki/second-gen/known-facts/index.md) from the factory manual store and
+compares forum values against applicable [factory evidence](../wiki/second-gen/conflicts-and-disputes.md).
+The [pending safety queue](../wiki/second-gen/manual-comparison.md) still identifies claims needing review.
+The extraction pilot uses the current seed topics as a closed list. Job-list expansion and search remain future work. See [ROADMAP.md](ROADMAP.md).
 
-The pipeline currently exports separate generation sections. The last recorded export produced 1,539 pages and 1,965 withheld items; `xw qa` passed on 2026-11-05. There are 25 unconfirmed safety values awaiting review, and known source and verifier limitations remain in [the archived status](STATUS_ARCHIVE.md). **Update 2026-11-12:** The crawler now proceeds without robots.txt enforcement (following DOMinatrix tactics), and HTTP 409 is no longer treated as a block signal. The `thenewx` source and `clubfrontier` are re-enabled with this new approach.
+### Extraction v2 pilot · 2026-12-06
+
+- Backed up `data/xw.sqlite` to `data/xw-step6-s8wbs5iv/xw.sqlite`. SQLite integrity check passed with 2,580 chunks and 3,106 facts.
+- Extraction v2 records report type, applicable conditions, observed outcome and follow-up, and numbered forum posts. It checks engine and trouble-code evidence within the cited post bodies, drops blank list entries, and queues reports without a matching seed topic. The existing production extraction configuration stays on v1 during the pilot.
+- The 30-chunk sample uses 15 chunks per generation, with 10 previously extracted and five pending per generation across chunk lengths. The sample baseline has 83 existing facts, with zero entries for kind, conditions, outcome, post numbers, engines or DTCs.
+- Bionic is running on port 1235. The v2 doctor smoke check passed against `huihui-qwen3.5-9b-abliterated`. The pilot uses that model for extraction and verification, with a 2,048-token reply cap and 240-second timeout. See `data/xw-step6-s8wbs5iv/pilot.log` for timings, failures and decoy results as the run proceeds.
+- All 182 offline tests passed. The v2 regression test exercises extraction, closed-topic routing, publication of verified post numbers and outcomes, and QA rejection of a changed post number.
+- Pending: compare fill rates, inspect five extraction errors, tune the prompt, and measure how many human decisions and accepted corrections attach after full re-extraction. No crawl, production re-extraction, or production wiki export was run for this pilot.
+
+The latest export produced 1,539 topic pages with 1,965 withheld items. There are 25 unconfirmed safety values
+in the review queue. The New X and ClubFrontier are enabled and queued. DOMinatrix is used to crawl sites.
 
 ## Recent work
+
+### Canonical specifications and visible disputes (roadmap step 5)
+
+- Factory comparisons use the component, measure, variant and verified model years. Common aliases resolve
+  deterministically. For other labels, extraction can propose a factory key and the verifier checks the mapping
+  as its own claim. A proposal applies only to the matching factory vocabulary and grounded vehicle identifier.
+- The 2013 manual distinguishes R180A front capacity, C200 rear capacity and M226 rear capacity on printed page
+  MA-13. The store retains the manual's stated metric volumes. Conversions can establish a match within
+  rounding. The tests compare a front axle claim with its own factory value and keep the rear axle separate.
+- An applicable factory match can confirm a specification. Conflicts and same-application disputes publish
+  with warnings and their grounded source versions, including under the strict safety policy. Personal settings
+  and measurements do not generate factory disputes. QA rebuilds the comparisons and rejects modified warnings,
+  values, citations and report files.
+- Report counts measure published values and group disputed versions across topic pages within a generation.
+  A disputed value can also match or conflict with the factory manual. `not in manual` means the structured
+  store lacks applicable evidence. Existing facts only receive comparisons their recorded evidence supports.
+  Step 5 does not bulk re-extract them.
+- The current corpus has 217 unmapped published values in the first generation and 677 in the second generation.
+  The export found zero confirmed matches, factory conflicts, or same-application disputes. The previous export
+  counted 12 disagreements by label alone. The regression fixtures demonstrate a real comparison and dispute
+  with verified applicability. The three differential capacities and the printed US value for the front axle
+  bring the factory store to 18 records.
+- Local validation includes 181 offline tests, the factory store check, and a live `xw doctor --smoke`.
+  The longer CPU extraction timed out. A shorter excerpt from the same driveline thread completed live ingest,
+  extraction and verification in an isolated database. It yielded one fact with 3 supported and 3 partial claims
+  and accepted 0 of 2 decoys. The source gave no model year, so the fact remained unmapped. Both live attempts used
+  the configured 9B model on CPU after its initial GPU allocation failed. The 27B model already loaded on the
+  server was left in place.
+- The full export completed, and `xw qa` passed after regenerating the final topic and Known facts pages from
+  the export models and manual store. No bulk re-extraction or crawling ran.
+
+### Known facts and pending-value comparison
+
+- The generated Known facts pages include per-system tables, consolidated torque and fluid tables, and a trouble-code
+  table that remains empty until the store has factory code definitions. Each table has a JSON copy. Unit conversions
+  are labelled approximate. The first-generation Known facts hub reports that it has no structured factory facts yet.
+- The three EM-34 drawing values were checked against the page image and confirmed by the project owner. The store
+  now has 11 text-verified and 3 human-verified facts. The renderer identifies any future pending drawing by its
+  component and citation while withholding its proposed value in both Markdown and JSON.
+- The comparison found 0 confirmed matches, 0 confirmed manual conflicts, and 25 claims with insufficient evidence.
+  Both forum oil capacities numerically agree with the 2013 manual, but the source lacks an applicable model year and
+  engine. The source for the D60 axle identification later retracted that description. The report records that
+  retraction separately from a factory conflict.
+- The engine oil change guide links to Known facts for overlapping 2013 specifications. The forum category is titled
+  Community specifications and fitment and retains its existing URL paths. Bulk extraction remains for step 6.
+- Bionic serves the configured model on port 1235 using the CPU. The structured-output smoke test passed. The NVIDIA kernel
+  driver and user-space libraries report a version mismatch. `xw doctor` now reports that condition as a warning.
+- Live extraction passed on 2013 MA-13 with `xw manual extract 2013 MA --page 13 --measure capacity --limit 2`.
+  It returned two grounded candidates with zero rejected. The unrestricted CPU run timed out, and the first bounded
+  run mixed fluid descriptions into numerical records. The prompt now separates these fields and drops malformed
+  candidates individually. The smoke-test candidates were reviewed against the page and kept separate from the curated store.
+- Validation passed with 177 offline tests, the full and schema-only manual checks, and `xw export && xw qa` on the local database.
+
+### Manual facts store (roadmap step 3)
+
+The first 14 guide-derived second-generation facts cite exact printed pages from the 2013 Nissan Factory Service Manual.
+Of those, 11 passed the cited-page text check, 3 drawing values await human review, and 0 seed values failed the check.
+The seed covers engine oil and filter service, automatic transmission fluid, the TX15B transfer case, C200 and M226
+differential capacities, and brake and clutch fluid. Each fact applies to its cited manual year and recorded variant.
+Matching a value to page text alone does not establish which component or variant the value describes. Inspect the
+manual page for applicability before adding proposed facts to the store.
+
+- `xw manual check` checks citations and values against `data/fsm_text/YEAR_SECTION.txt` using printed page footers and form-feed boundaries. Local `xw qa` runs this check as well. CI runs `xw manual check --schema-only`.
+- `xw manual extract 2013 MA --page 13` proposes text-grounded YAML on stdout. Omit `--page` to walk the section. Inspect the proposed component, measurement and applicability before adding entries to the tracked YAML.
+- `xw manual review --list` lists drawing candidates with image paths under `data/fsm_img/`. `xw manual review` records a person's confirmation or removes a rejected candidate from the store.
+
+The local second-generation PDF inventory contains these section codes. Each year has incomplete coverage.
+
+| Manual year | Sections on disk |
+|---|---|
+| 2006 | EM, FFD, FSU, LU, MA, RFD, RSU, TF |
+| 2007 | BR, EC, PS |
+| 2008 | BR, TM |
+| 2009 | CHG, EXT, FL, GW, HA |
+| 2012 | DLN, EXL, FSU, RAX |
+| 2013 | BR, BRC, CL, CO, DLK, EM, EX, FAX, GI, HAC, LAN, LU, MA, PB, PG, RSU, STR, TM, WT |
+
+There are no local second-generation sections for 2005, 2010, 2011, 2014 or 2015. Sections outside the listed
+sets are also absent for their respective years. Some extracted pages lack an unambiguous Xterra footer,
+particularly in the 2006 RFD text. Extraction skips those pages until their printed citations can be recovered.
+No manuals were downloaded. The initial live extraction on 2013 MA-13
+failed because the local model server was offline. The offline test exercises the same
+extraction path with a fake model and a deliberately wrong value. All 174 offline tests passed, along with
+the full and schema-only `xw manual check`. A fresh `xw export` and `xw qa` passed on a copy of the local
+database. Only the two open-questions reports changed, removing the stale The New X block after the source
+reset. The regenerated reports and JSON models were copied back from the validated export.
+
+On 2026-12-05, `xw reset-source` returned The New X (`thenewx`) and ClubFrontier (`clubfrontier`) to `queued` in the local database, clearing their saved notes and fetch counters. DOMinatrix is used to crawl sites. The reset was verified with `xw status`. Live crawl access for both sites remains unverified.
+
+For the next milestone, start with the [25 flagged second-generation safety values](../wiki/second-gen/pending_verification.md). Report how many have an applicable factory reference for the model year and vehicle variant, separating agreements from conflicts, and how many still lack sufficient evidence.
 
 Crawler unblocked, robots.txt enforcement disabled (2026-11-12).
 
@@ -192,3 +295,8 @@ Interrupted run repaired (2026-11-04). Committed together with the 2026-10-27 re
 2026-11-12: documentation-only charter; `.venv/bin/pytest -q` passed. Export, QA, live model and crawling were not run because no code or wiki output changed.
 
 Earlier status, decisions, known problems and validation history are preserved in [STATUS_ARCHIVE.md](STATUS_ARCHIVE.md).
+
+### PR preparation · 2026-12-06
+
+- Offline pytest suite and schema-only manual check passed in this session (15 text-verified and 3 human-verified records). Full export/QA was started but has not yet been confirmed in this session. Live model ingest/verify was not rerun.
+- The untracked crawl outputs and draft crawl summaries were excluded from the PR: the crawl report records zero pages and renderer errors, while draft summaries describe a successful fresh crawl. Reconcile the evidence before publishing those reports.
