@@ -296,7 +296,8 @@ Interrupted run repaired (2026-11-04). Committed together with the 2026-10-27 re
 
 Earlier status, decisions, known problems and validation history are preserved in [STATUS_ARCHIVE.md](STATUS_ARCHIVE.md).
 
-### PR preparation · 2026-12-06
+### PR preparation and reconciliation · 2026-12-06
 
-- Offline pytest suite and schema-only manual check passed in this session (15 text-verified and 3 human-verified records). Full export/QA was started but has not yet been confirmed in this session. Live model ingest/verify was not rerun.
-- The untracked crawl outputs and draft crawl summaries were excluded from the PR: the crawl report records zero pages and renderer errors, while draft summaries describe a successful fresh crawl. Reconcile the evidence before publishing those reports.
+- The initial PR preparation passed all 182 offline tests and schema-only manual validation (15 text-verified and 3 human-verified records). Full export/QA was started but not confirmed; live model ingest/verify was not rerun.
+- Reconciliation preserves the newer generated Plasti Dip pages, source list, indexes and routing reports. The five draft reports now carry an explicit archival warning: the actual DOMinatrix logs record zero usable pages, not successful forum ingestion. Both crawl attempts are retained as evidence. Local database status shows 482 N50 and 1,034 WD22 XterraNation chunks pending; extraction is not complete. The counts in historical drafts must not be interpreted as fresh crawl results.
+- The full manual check passed again during reconciliation. All 182 offline tests passed again. QA was started but had not completed at the time of reconciliation; live model validation was not rerun.
