@@ -36,7 +36,7 @@ from .verify import DECOY_FAILED, claims_for_fact
 
 REVIEW_VERDICTS = ("approve", "reject", "needs_human")
 CLAIM_KEY = re.compile(r"^(summary|symptom:\d+|step:\d+|complete|tool:\d+|tip:\d+|mistake:\d+|spec:\d+|part:\d+|dtc:\d+"
-                       r"|applies|platform|difficulty|time)$")
+                       r"|spec-map:\d+|applies|platform|difficulty|time|kind|condition:\d+|outcome|posts)$")
 _PROSE = {"step": "steps", "tip": "tips", "mistake": "mistakes", "symptom": "symptoms", "tool": "tools"}
 
 INSTRUCTIONS = (
@@ -51,6 +51,8 @@ INSTRUCTIONS = (
     "needs_human and say what seems missing (the wiki then shows the steps marked Partial; reject would hide them). "
     "kind `applies`/`platform`: approve only if the excerpt says the repair or part applies to those years, trims or vehicles, "
     "not merely that they are mentioned. "
+    "For condition claims, check that the condition limits the advice. For kind and outcome, distinguish owner "
+    "experience, planned checks, and actual results; verify any stated follow-up. Judge posts using only the cited post bodies. "
     "correct = (kinds step, summary, tip, mistake, symptom only) the excerpt states the action or fact but the claim garbles "
     "it (wrong object, place, order word or detail): add \"corrected\": the excerpt's meaning as one sentence in your own "
     "words. Never add a number, part, tool or step the excerpt does not state, never copy 12 words of it in a row, and do "
@@ -107,7 +109,6 @@ def build_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, tr
     and each item carries its thread, a risk label and Claude's note."""
     policy = Policy.from_cfg(cfg)
     rows = load_rows(conn)
-    chunk_text = {r["id"]: r["text"] for r in conn.execute("SELECT f.id, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id")}
     pending = pending_spec_keys(rows, topics, policy, cfg)
     by_gen, _ = route_rows(cfg, rows)   # a fact that publishes in no generation's section is not worth reviewing
     gen_of = {r.id: gid for gid, rs in by_gen.items() for r in rs}
@@ -120,7 +121,7 @@ def build_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, tr
         if r.id not in gen_of:
             continue
         topic = topics.resolve(r.fact.topic, r.fact.category, gen_of[r.id])
-        text = chunk_text[r.id]
+        text = r.text
         evidence = {f"spec:{i}": s.evidence for i, s in enumerate(r.fact.specs)} | {f"part:{i}": p.evidence for i, p in enumerate(r.fact.parts)}
         for key, claim in claims_for_fact(r.fact):
             kind, _, idx = key.partition(":")
@@ -143,6 +144,10 @@ def build_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, tr
             if kind in _PROSE and not r.grounding["numbers"][_PROSE[kind]][int(idx)]:
                 continue
             if kind in _PROSE and kind != "tool" and r.grounding["copied"][_PROSE[kind]][int(idx)]:
+                continue
+            if kind == "condition" and not r.grounding["conditions"][int(idx)]:
+                continue
+            if kind == "outcome" and not r.grounding["outcome"]:
                 continue
             local = r.verdicts.get(key, {}).get("local")
             why, prio = "", None

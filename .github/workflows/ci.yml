@@ -97,6 +97,8 @@ jobs:
           cache-dependency-path: pyproject.toml
       - name: Install
         run: python -m pip install -e .
+      - name: Validate manual facts and citations
+        run: xw manual check --schema-only
       - name: Curated reference pages cite a source for every number (qa.check_curated)
         run: |
           python - <<'EOF'

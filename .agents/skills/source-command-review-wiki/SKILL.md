@@ -13,3 +13,5 @@ Use this skill when the user asks to run the migrated source command `review-wik
 2. For each, use the `wiki-reviewer` agent to write the verdicts file.
 3. Run `xw review-apply`, then `xw export` and `xw qa`.
 4. Report the verifier false-accept rate and how many claims were approved, rejected, corrected or sent to a human (and how many corrections wait for a person in `xw triage`).
+
+For extraction v2 claims, verify that a condition limits the advice and that a reported outcome actually occurred, including any follow-up duration. Distinguish an owner's past actions from instructions. Judge post attribution from the cited post bodies in the batch excerpt.

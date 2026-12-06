@@ -28,7 +28,7 @@ from pathlib import Path
 
 import json
 
-from . import generations
+from . import generations, known_facts
 from .config import DEFAULTS, Config
 from .generations import Generation, other_marker
 from .grounding import dtc_grounded, grounded_years, number_tokens, part_grounded, safety_values, spec_grounded, unit_grounded
@@ -36,7 +36,7 @@ from .export import COMMENT_END, CURATED_DIR, GENERATED, PARTIAL, SAFETY_NOTE, U
 
 SPEC_LINE = re.compile(r"^- \*\*(?P<item>.+?)\*\*: (?P<value>.+?) \[(?P<sids>t\d+(?:, t\d+)*)\] \((?P<tag>[^)]*)\)\s*$")
 PART_LINE = re.compile(r"^- (?P<name>.+?) \((?P<pn>[^)]+)\)(?::.*?)? \[(?P<sids>t\d+(?:, t\d+)*)\]\s*$")
-SAFE_TAGS = ("community-consensus", "manufacturer source", "Claude-reviewed", "Human-reviewed")
+SAFE_TAGS = ("community-consensus", "manufacturer source", "Claude-reviewed", "Human-reviewed", "factory manual match")
 _URL = re.compile(r"https?://\S+")
 SRC_KEY = re.compile(r"\[S(\d+)\]")
 SRC_DEF = re.compile(r"^- \[S(\d+)\] .*https?://\S+")
@@ -82,11 +82,23 @@ def check_wiki(cfg: Config, conn: sqlite3.Connection) -> list[str]:
     wiki = Path(cfg.wiki_dir)
     gl = generations.load(cfg)
     gen_ids = {g.id for g in gl}
+    manual_sections = {}
+    try:
+        manual_sections = known_facts.sections(cfg.root)
+        for gen in gl:
+            violations += known_facts.check_output(
+                wiki / gen.id / known_facts.DIRECTORY,
+                known_facts.render(manual_sections.get(gen.id, {}), GENERATED),
+            )
+    except (OSError, ValueError) as exc:
+        violations.append(f"manual store: {exc}")
     for stray in sorted(wiki.glob("*/*.md")):   # the single-section layout from before the generations were split
         if stray.parent.name not in gen_ids and stray.read_text(encoding="utf-8", errors="ignore").startswith(GENERATED):
             violations.append(f"{stray.relative_to(wiki)}: generated page outside a generation's section")
     thread_gens = _thread_generations(cfg, conn, gl)
     for page in sorted(p for g in gl for p in (wiki / g.id).glob("*/*.md")):
+        if page.parent.name == known_facts.DIRECTORY:
+            continue
         lines = page.read_text(encoding="utf-8").splitlines()
         if not lines or lines[0] != GENERATED:
             continue
@@ -125,8 +137,6 @@ def check_wiki(cfg: Config, conn: sqlite3.Connection) -> list[str]:
                     violations.append(f"{rel}: empty step or list item: {line!r}")
                 elif section == "Specifications" and line.startswith("- ") and "DISPUTED" not in line and not SPEC_LINE.match(line):
                     violations.append(f"{rel}: unparseable specification line: {line[:100]}")
-                elif section == "Specifications" and line.startswith("- ") and "DISPUTED" in line and is_safety(line, "", False):
-                    violations.append(f"{rel}: disputed torque-like value published: {line[:100]}")
                 elif section == "Specifications" and (spec_line := SPEC_LINE.match(line)):
                     tag = spec_line["tag"]
                     if is_safety(spec_line["value"], "", False, spec_line["item"]):
@@ -179,7 +189,7 @@ def check_wiki(cfg: Config, conn: sqlite3.Connection) -> list[str]:
                 continue
             if section == "Specifications":
                 m = SPEC_LINE.match(line)
-                if line.startswith("- ") and "DISPUTED" in line:
+                if not m and line.startswith("- ") and "DISPUTED" in line:
                     if is_safety(line, "", False):
                         violations.append(f"{rel}: disputed torque-like value published: {line[:100]}")
                     continue
@@ -227,19 +237,21 @@ def check_wiki(cfg: Config, conn: sqlite3.Connection) -> list[str]:
                     texts = [_thread_text(conn, s) or "" for s in m["sids"].split(", ")]
                     if not any(part_grounded(m["pn"], t) for t in texts):
                         violations.append(f"{rel}: part number not found in cited thread(s): {m['name']} ({m['pn']})")
-    return violations + check_page_models(cfg, conn) + check_index_links(wiki, gl) + check_curated(wiki, gl)
+    return violations + check_page_models(cfg, conn, manual_sections) + check_index_links(wiki, gl) + check_curated(wiki, gl)
 
 
-def check_page_models(cfg: Config, conn: sqlite3.Connection) -> list[str]:
+def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=None) -> list[str]:
     """Rebuild gated data against current source chunks, and compare model and rendered page."""
     from dataclasses import asdict
     from .export import (DiagramReportModel, DtcTableModel, IndexModel, InterchangeModel, PageModel, PendingModel, Policy, QuestionsModel, SourceReportModel, UnroutedModel, WikiIndexModel,
                          build_diagram_report, build_dtc_model, build_index_model, build_interchange_model,
                          build_page_model, build_pages, build_questions_model, build_source_report, build_unrouted_model, load_rows, render_diagram_report, render_dtc_model,
-                         render_index_model, render_interchange_model, render_model, render_pending_model, render_questions_model, render_source_report, render_unrouted_model, render_wiki_index, route_rows, GUIDES_DIR)
+                         comparison_entries, dispute_files, manual_comparison_files, render_index_model, render_interchange_model, render_model, render_pending_model, render_questions_model, render_source_report, render_unrouted_model, render_wiki_index, route_rows, specification_context, GUIDES_DIR)
     from .topics import TopicIndex
 
     violations: list[str] = []
+    if manual_sections is None:
+        manual_sections = known_facts.sections(cfg.root)
     models = cfg.data_dir / "model"
     gl = generations.load(cfg)
     routed, unrouted = route_rows(cfg, load_rows(conn))
@@ -247,13 +259,17 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection) -> list[str]:
     topics, policy = TopicIndex(cfg.topics), Policy.from_cfg(cfg)
     expected_paths = set()
     for gen in gl:
+        manual = tuple(f for group in manual_sections.get(gen.id, {}).values() for f in group)
+        context = specification_context(routed[gen.id], policy, manual, gen, gl)
         summary = {}
+        comparisons = []
         pending, unconfirmed, dropped, disputes, single = [], [], [], [], []
         for (category, slug), page in sorted(build_pages(routed[gen.id], topics, gen.id).items()):
             rel = Path(gen.id) / category / f"{slug}.json"
             expected_paths.add(rel)
             guide = f"../{GUIDES_DIR}/{slug}.md" if (cfg.wiki_dir / gen.id / GUIDES_DIR / f"{slug}.md").exists() else ""
-            expected = build_page_model(page, gen.years, policy, gl, guide)
+            expected = build_page_model(page, gen.years, policy, gl, guide, manual, context)
+            comparisons += comparison_entries(expected, f"{category}/{slug}.md")
             summary[f"{category}/{slug}"] = {"title": page.topic.title, **render_model(expected)[1]}
             pending += [{"topic": page.topic.title, **d} for d in expected.pending]
             unconfirmed += [{"topic": page.topic.title, **d} for d in expected.unconfirmed]
@@ -367,6 +383,14 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection) -> list[str]:
             target = cfg.wiki_dir / gen.id / "pending_verification.md"
             if not target.is_file() or target.read_text(encoding="utf-8") != render_pending_model(PendingModel(**saved)):
                 violations.append(f"{target.relative_to(cfg.wiki_dir)}: rendered report differs from pending model")
+            for name, body in manual_comparison_files(routed[gen.id], expected, manual_sections.get(gen.id, {}), policy, comparisons).items():
+                report = target.with_name(name)
+                if not report.is_file() or report.read_text(encoding="utf-8") != body:
+                    violations.append(f"{report.relative_to(cfg.wiki_dir)}: report differs from factory comparison")
+            for name, body in dispute_files(comparisons).items():
+                report = target.with_name(name)
+                if not report.is_file() or report.read_text(encoding="utf-8") != body:
+                    violations.append(f"{report.relative_to(cfg.wiki_dir)}: report differs from factory conflicts and source disputes")
         except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
             violations.append(f"{rel}: missing or invalid pending model: {exc}")
         rel = Path(gen.id) / "reports" / "sources.json"
@@ -521,6 +545,35 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
         return result
 
     for spec in model["specifications"]:
+        tag = spec.get("tag", "")
+        comparison = spec.get("comparison")
+        if comparison == "conflicts with manual" and ("CONFLICTS WITH MANUAL" not in tag or not spec.get("manual")):
+            violations.append(f"{rel}: manual conflict lacks its warning or factory citation")
+        if spec.get("disputed") and "DISPUTED: sources disagree" not in tag:
+            violations.append(f"{rel}: source dispute lacks its warning")
+        if tag.startswith("factory manual match") and (comparison != "matches manual" or not spec.get("manual")):
+            violations.append(f"{rel}: factory confirmation lacks its comparison or citation")
+        if comparison:
+            claimed_sources = set()
+            for fact_id, key in spec.get("claims", []):
+                match = re.fullmatch(r"spec:(\d+)", key)
+                row = conn.execute(
+                    "SELECT f.thread_id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id WHERE f.id=?",
+                    (fact_id,),
+                ).fetchone()
+                originals = json.loads(row["fact_json"]).get("specs", []) if row else []
+                if not match or not row or int(match[1]) >= len(originals):
+                    violations.append(f"{rel}: invalid specification provenance")
+                    continue
+                value = originals[int(match[1])]
+                display = f"{value['value']} {value.get('unit', '')}".strip()
+                if (not spec_grounded(display, "", row["text"]) or not unit_grounded(display, "", row["text"])
+                        or not spec_grounded(spec["display"], "", row["text"])
+                        or not unit_grounded(spec["display"], "", row["text"])):
+                    violations.append(f"{rel}: specification claim or display lacks chunk grounding: {display}")
+                claimed_sources.add(f"t{row['thread_id']}")
+            if claimed_sources != set(spec["sids"]):
+                violations.append(f"{rel}: specification provenance does not cover its cited threads")
         for value in spec.get("alternatives", [spec]):
             sources = texts(value["sids"])
             display = value["display"]

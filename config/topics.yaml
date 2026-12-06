@@ -71,7 +71,7 @@ generations:
           - {slug: performance-mods, title: "Intake, exhaust and tuning", aliases: ["cold air intake"]}
           - {slug: trim-guide, title: "Trim guide (XE, SE and S/C)", aliases: ["trim differences"]}
       reference:
-        title: Reference Data
+        title: Community specifications and fitment
         topics:
           - {slug: specs-by-year, title: "Specifications by model year", aliases: ["capacities", "bolt pattern", "dimensions"]}
           - {slug: torque-specs, title: "Torque specifications", aliases: ["torque values"]}
@@ -151,7 +151,7 @@ generations:
           - {slug: performance-mods, title: "Intake, exhaust, tune and forced induction", aliases: ["supercharger", "cold air intake"]}
           - {slug: trim-guide, title: "Trim guide (X, S, SE, Off-Road, PRO-4X)", aliases: ["trim differences"]}
       reference:
-        title: Reference Data
+        title: Community specifications and fitment
         topics:
           - {slug: specs-by-year, title: "Specifications by model year", aliases: ["capacities", "bolt pattern", "dimensions"]}
           - {slug: torque-specs, title: "Torque specifications", aliases: ["torque values"]}
