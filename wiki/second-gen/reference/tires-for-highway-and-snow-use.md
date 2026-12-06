@@ -41,7 +41,9 @@ verification:
 ## Specifications
 
 - **Stock tire size**: 265/65R17 [t620] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tread depth original (Falken)**: 17/32 inches [t620] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

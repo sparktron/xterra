@@ -51,6 +51,7 @@ _Procedure reported by [t347]._
 ## Specifications
 
 - **New boot/grease/clamp cost**: $50 [t347] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

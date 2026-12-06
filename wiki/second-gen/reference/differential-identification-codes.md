@@ -46,7 +46,9 @@ Locate the axle code stamped at the bottom of the door sticker and cross-referen
 ## Specifications
 
 - **3.13 geared C200K code**: CA31 [t353] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **C200K identification code**: CA29 [t353] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

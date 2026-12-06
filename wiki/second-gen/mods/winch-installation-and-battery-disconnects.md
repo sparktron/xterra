@@ -55,8 +55,11 @@ verification:
 ## Specifications
 
 - **Heavy duty switch depth**: 3-3/8" [t396] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Heavy duty switch diameter**: 5-1/4 square inches [t396] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Switch continuous amperage (single switch)**: 140a [t396] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

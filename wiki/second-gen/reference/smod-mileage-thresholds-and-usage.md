@@ -43,6 +43,7 @@ _No verified summary yet._
 ## Specifications
 
 - **Common high-mileage threshold**: 80 [t808] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

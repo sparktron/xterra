@@ -41,7 +41,9 @@ verification:
 ## Specifications
 
 - **M205 engine cost range**: $600 - $900 [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **M205 gears and install cost range**: $1000 - $1200 [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

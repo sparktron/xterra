@@ -96,7 +96,9 @@ _Procedure reported by [t99]._
 ## Specifications
 
 - **Antifreeze to water ratio**: 50/50 [t3098] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Concentrated antifreeze option**: 70% antifreeze / 30% water [t3098] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

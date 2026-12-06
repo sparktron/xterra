@@ -52,6 +52,7 @@ _Procedure reported by [t803]._
 ## Specifications
 
 - **C200K Gear Ratio**: 4.08 [t803] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -53,6 +53,7 @@ _Procedure reported by [t803]._
 ## Specifications
 
 - **Older Patrol Case Model**: TX-12 [t803] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

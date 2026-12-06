@@ -53,6 +53,7 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Spring Perch Style**: Ford 8.8 / Dana 60 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

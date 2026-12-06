@@ -56,6 +56,7 @@ _Procedure reported by [t165]._
 ## Specifications
 
 - **Base Width Difference**: ~1/4 wider at base [t165] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

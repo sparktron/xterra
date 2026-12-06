@@ -49,7 +49,9 @@ _Procedure reported by [t228]._
 ## Specifications
 
 - **Pad length**: 78" [t228] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Pad width**: 25" [t228] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

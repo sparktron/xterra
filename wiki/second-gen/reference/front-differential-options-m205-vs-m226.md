@@ -49,7 +49,9 @@ _Procedure reported by [t261]._
 ## Specifications
 
 - **M205 with 3.36 gears cost range**: $400 - $900 [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **M226 with 3.36 gears cost range**: $900+ [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

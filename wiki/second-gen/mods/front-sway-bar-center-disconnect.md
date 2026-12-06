@@ -78,8 +78,11 @@ _Procedure reported by [t276]._
 ## Specifications
 
 - **Axle Shaft Spline Count (GM)**: 26 splines [t276] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Axle Shaft Spline OD (GM)**: ~1.125" [t276] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Side Gear Spline Count (GM)**: 26 splines [t276] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

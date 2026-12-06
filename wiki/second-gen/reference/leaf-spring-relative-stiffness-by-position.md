@@ -39,6 +39,7 @@ verification:
 ## Specifications
 
 - **#7 stiffness relative to #3**: 4 times stiffer [t140] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

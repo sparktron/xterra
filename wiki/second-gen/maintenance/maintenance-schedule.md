@@ -41,8 +41,11 @@ _No verified summary yet._
 ## Specifications
 
 - **Front diff interval**: 30K [t3096] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear diff interval**: 30K [t3096] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Transfer case interval**: 40k [t3096] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

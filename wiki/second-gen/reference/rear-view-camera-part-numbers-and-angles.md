@@ -49,8 +49,11 @@ _Procedure reported by [t1024]._
 ## Specifications
 
 - **Forward Facing Camera Angle**: 40 degrees [t1024] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Axial Facing Camera Angle**: 120 degrees [t1024] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Facing Camera Angle**: 130 degrees [t1024] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

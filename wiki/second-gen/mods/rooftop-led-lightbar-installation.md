@@ -110,7 +110,9 @@ _Procedure reported by [t167]._
 ## Specifications
 
 - **Bolt length for high-mounted brackets**: 1x40 (M6 hex head) [t167] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lightbar size**: 40 inch Curved Double Row LED [t167] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -97,6 +97,7 @@ _Procedure reported by [t6]._
 ## Specifications
 
 - **Switch pin configuration**: 2, 3, 6, 7, 8 [t751] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

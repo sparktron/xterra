@@ -50,7 +50,9 @@ _Procedure reported by [t786]._
 ## Specifications
 
 - **Cooler connector type**: 1/2" NPT connectors [t786] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Transmission line adapter size**: 5/16" compression fitting on one end converting to 3/8" barb [t786] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

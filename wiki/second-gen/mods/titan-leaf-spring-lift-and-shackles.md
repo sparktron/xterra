@@ -52,6 +52,7 @@ _Procedure reported by [t249]._
 ## Specifications
 
 - **Lift height**: 2.0 in [t249] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -46,8 +46,11 @@ verification:
 ## Specifications
 
 - **Axle family classification**: D60 variant [t669] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Axle part number**: M226 [t669] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Axle variant strength comparison**: M226 (D44) [t669] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

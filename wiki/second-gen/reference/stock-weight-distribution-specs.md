@@ -50,8 +50,11 @@ _Procedure reported by [t544]._
 ## Specifications
 
 - **Gross vehicle weight rating**: 4460 [t544] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock drive axle weight**: 2120 [t544] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock steer axle weight**: 2340 [t544] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

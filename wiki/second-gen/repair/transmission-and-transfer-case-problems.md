@@ -71,10 +71,15 @@ _No verified summary yet._
 ## Specifications
 
 - **Lock nut for band servo anchor**: 34ft-lb [t35] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Oil pump bolt torque (with RTV)**: 35ft*lb [t35] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Original 2WD gear ratio**: 2.93 [t35] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear extension assembly bolt count**: 10 [t35] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Target 4WD gear ratio (Frontier source)**: 3.36 [t35] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

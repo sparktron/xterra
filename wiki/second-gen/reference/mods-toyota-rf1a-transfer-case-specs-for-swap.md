@@ -52,8 +52,11 @@ _Procedure reported by [t803]._
 ## Specifications
 
 - **Case Model**: RF1A [t803] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Gear Reduction**: 2.28 [t803] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Splines (Standard)**: 23 [t803] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

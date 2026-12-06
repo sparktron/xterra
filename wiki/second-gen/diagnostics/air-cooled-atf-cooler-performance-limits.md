@@ -50,7 +50,9 @@ _Procedure reported by [t25]._
 ## Specifications
 
 - **High speed fan benefit limit**: 50-60 mph [t25] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Low speed airflow threshold**: 20-25 mph [t25] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

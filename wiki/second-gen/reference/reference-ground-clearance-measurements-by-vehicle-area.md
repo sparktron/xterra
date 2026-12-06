@@ -43,10 +43,15 @@ Measurements assume tires of similar size to the stock 32s. [t829]
 ## Specifications
 
 - **Center-rear skidplate section (Frontier)**: 12 inch [t829] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Frame below doors (exposed, Xterra)**: 16 inch [t829] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Frame below doors with sliders (Frontier)**: 14.5 inch [t829] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Skidplate under factory crossmember (Frontier)**: 11 inch [t829] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Transfer case height (Xterra)**: 12 inch [t829] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

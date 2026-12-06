@@ -44,7 +44,9 @@ Understand linear springs compress at a constant rate and use 2.5-inch or remote
 ## Specifications
 
 - **Heavy load coil rate (OME)**: ~530 lb/in [t553] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock Bilstein spring rate**: ~600 lb/in [t553] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

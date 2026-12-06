@@ -43,7 +43,9 @@ The front bearing is a WBD 6303D and the rear is an NSK B10-50D. [t32]
 ## Specifications
 
 - **Front bearing part number (WBD)**: 6303D [t32] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear bearing part number (NSK)**: B10-50D [t32] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -67,6 +67,7 @@ _Procedure reported by [t345]._
 ## Specifications
 
 - **Front diff fill volume**: 1.6L [t345] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

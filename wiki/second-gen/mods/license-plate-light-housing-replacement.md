@@ -91,8 +91,11 @@ _Procedure reported by [t31]; 2 steps reworded by a reviewer. Photos of this job
 ## Specifications
 
 - **Base coat coats**: 2-3 coats [t31] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Clear coat coats**: Wet but not running, 2 total [t31] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Primer coats**: 2-3 good coats [t31] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

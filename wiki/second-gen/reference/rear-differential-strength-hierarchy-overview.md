@@ -69,8 +69,11 @@ _Procedure reported by [t669]._
 ## Specifications
 
 - **Strength comparison**: Stronger than C200K [t669] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Strongest link description**: M226 (Manual/Off-Road) [t669] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Weakest link description**: C200K (Auto) [t669] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

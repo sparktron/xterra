@@ -41,6 +41,7 @@ verification:
 ## Specifications
 
 - **Part Number**: 911403 [t998] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

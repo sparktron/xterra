@@ -41,7 +41,9 @@ verification:
 ## Specifications
 
 - **Engine max operating temp**: 205F [t25] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Thermostat opening range (min)**: 165F [t25] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

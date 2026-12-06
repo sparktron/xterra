@@ -59,7 +59,9 @@ _Procedure reported by [t870]._
 ## Specifications
 
 - **Tank capacity (Four door Tracker)**: 15 gal [t870] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Tank height (Two/Four door Tracker)**: 10" high [t870] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -51,7 +51,9 @@ _Procedure reported by [t32]._
 ## Specifications
 
 - **Front bearing size**: 17x47x14 [t32] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear bearing size**: 10x27x11 [t32] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

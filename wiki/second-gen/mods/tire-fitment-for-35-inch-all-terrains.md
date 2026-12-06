@@ -52,7 +52,9 @@ _Procedure reported by [t249]._
 ## Specifications
 
 - **Recommended tire size for 4.08 gears**: 35" [t249] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire width**: 35 in [t249] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

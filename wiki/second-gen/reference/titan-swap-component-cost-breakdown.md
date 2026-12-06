@@ -43,11 +43,17 @@ verification:
 ## Specifications
 
 - **Bump stops (stock Titan) cost**: $220 [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **CV axles cost range**: $200 - $500 [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front brake lines cost**: $100 [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lower Control Arm (LCA) cost range**: $400 - $1000 [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tie rods cost range**: $60 - $100 [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Titan swap shocks cost range**: $400 - $1500 [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

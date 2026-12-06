@@ -252,13 +252,21 @@ _Procedure reported by [t485]._
 ## Specifications
 
 - **BTF Fill Plug Size**: 14mm [t411] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Idle lower amount**: +50 rpm [t485] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Idle raise amount**: +75 rpm [t485] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Nissan OEM Cam Bolt Price (per unit)**: $5.19 [t642] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **OE Disk Eccentric Washer Price**: $3.59 [t642] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **OE Nut-Slock Price (per unit)**: $0.59 [t642] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Pin-transverse link (Camber bolt) Price at NissansPartsDeal.com**: $18.69 [t642] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Recommended relay rating**: 30-AMP [t11] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

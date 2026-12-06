@@ -187,8 +187,11 @@ _Procedure reported by [t631]._
 ## Specifications
 
 - **Labor and parts subtotal**: $372 [t154] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Shock type**: 2.5 inch [t154] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total cost (labor and parts)**: $490 [t154] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

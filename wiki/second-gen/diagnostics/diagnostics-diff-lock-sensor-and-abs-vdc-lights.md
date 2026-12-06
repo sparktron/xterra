@@ -61,7 +61,9 @@ _Procedure reported by [t294]._
 ## Specifications
 
 - **Position switch part number**: 38481-8S160 [t354] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Voltage at position sensor connector (approximate)**: 4 volts [t354] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

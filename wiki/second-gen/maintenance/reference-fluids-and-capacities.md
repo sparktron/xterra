@@ -43,7 +43,9 @@ verification:
 ## Specifications
 
 - **Oil capacity with filter**: 5 3/8 qt [t3095] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Oil capacity without filter**: 5 1/8 qt [t3095] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

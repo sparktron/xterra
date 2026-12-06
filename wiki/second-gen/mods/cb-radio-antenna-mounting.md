@@ -69,7 +69,9 @@ _Procedure reported by [t1028]._
 ## Specifications
 
 - **Antenna Length (Heavy Duty Spring)**: 4' [t1028] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Coax Cable Type**: Firestik MU-8R18 "2 Piece EZ Install" [t1028] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

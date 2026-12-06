@@ -51,6 +51,7 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Hub Bolt Pattern**: 3-bolt Triangular [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

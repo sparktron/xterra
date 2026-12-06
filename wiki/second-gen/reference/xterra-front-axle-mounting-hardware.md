@@ -51,7 +51,9 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Front Diff Nut Part Number**: 08918-6441A [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lower Control Arm Bolt Part Number**: 54580-7S000 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

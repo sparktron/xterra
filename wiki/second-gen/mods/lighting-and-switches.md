@@ -92,7 +92,9 @@ _Procedure reported by [t864]._
 ## Specifications
 
 - **Relay capacity (common)**: 20A [t975] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Switch rating**: 5A [t975] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
