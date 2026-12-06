@@ -288,7 +288,8 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [OBA (On Board Air) compressor wiring setup](mods/oba-on-board-air-compressor-wiring-setup.md) |  | [Unverified] | 1 |
 | [Overdrive button relocation](mods/overdrive-button-relocation.md) |  | [Unverified] | 1 |
 | [Overhead console swap and modification](mods/overhead-console-swap-and-modification.md) |  | [Unverified] | 1 |
-| [Plasti Dip application and repair](mods/plasti-dip-application-and-repair.md) |  | [Unverified] | 1 |
+| [Plasti Dip application and repair](mods/plasti-dip-application-and-repair.md) |  | community-consensus | 2 |
+| [Plasti-Dip vs Bedliner comparison](mods/plasti-dip-vs-bedliner-comparison.md) |  | [Unverified] | 1 |
 | [Power steering bypass and pump removal](mods/power-steering-bypass-and-pump-removal.md) |  | [Unverified] | 1 |
 | [R34 Nissan Skyline radiator swap](mods/r34-nissan-skyline-radiator-swap.md) |  | [Unverified] | 1 |
 | [R34 Radiator Cooling Performance](mods/r34-radiator-cooling-performance.md) |  | [Unverified] | 1 |
@@ -460,6 +461,8 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Parts diagrams](reference/parts-diagrams.md) |  | community-consensus | 3 |
 | [Parts diagrams (Engine Bay)](reference/parts-diagrams-engine-bay.md) |  | [Unverified] | 1 |
 | [Parts diagrams and locations](reference/parts-diagrams-and-locations.md) |  | [Unverified] | 1 |
+| [Plasti-Dip part sources and vendors](reference/plasti-dip-part-sources-and-vendors.md) |  | [Unverified] | 1 |
+| [Plasti-Dip target locations on Xterra](reference/plasti-dip-target-locations-on-xterra.md) |  | [Unverified] | 1 |
 | [Power steering fluid level and foam issues](reference/power-steering-fluid-level-and-foam-issues.md) |  | [Unverified] | 1 |
 | [Power steering hose pressure switch variations](reference/power-steering-hose-pressure-switch-variations.md) |  | [Unverified] | 1 |
 | [Power steering hose routing and types](reference/power-steering-hose-routing-and-types.md) |  | [Unverified] | 1 |
