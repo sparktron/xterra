@@ -77,7 +77,11 @@ class TopicIndex:
         return [t for t in self.topics if t.generation == generation]
 
     def titles_for_prompt(self, generation: str = DEFAULT_GENERATION) -> str:
-        return "\n".join(f"- [{t.category}] {t.title}" for t in self.topics_for(generation))
+        return "\n".join(f"- [{t.category}] {t.title}" for t in self.topics_for(generation) if t.seeded)
+
+    def seeded_topic(self, title: str, category: str, generation: str) -> Topic | None:
+        return next((t for t in self.topics_for(generation)
+                     if t.seeded and t.category == category and t.title == title.strip()), None)
 
     def resolve(self, suggested: str, category: str, generation: str = DEFAULT_GENERATION) -> Topic:
         """Return the best matching topic (same generation and category), or register and return a new one."""

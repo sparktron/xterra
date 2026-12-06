@@ -20,7 +20,7 @@ from typing import Any, Callable
 
 from .config import Config
 from .db import now
-from .grounding import spec_grounded
+from .grounding import post_bodies, spec_grounded
 from .llm import LLM, LLMError
 from .schemas import Fact
 
@@ -53,6 +53,15 @@ def claims_for_fact(fact: Fact) -> list[tuple[str, str]]:
     out: list[tuple[str, str]] = []
     if fact.summary:
         out.append(("summary", fact.summary))
+    if fact.kind:
+        out.append(("kind", f"The source presents this information as {fact.kind}: {fact.summary or fact.topic}"))
+    out += [(f"condition:{i}", f"This report applies under these conditions: {condition}")
+            for i, condition in enumerate(fact.conditions)]
+    if fact.outcome and fact.outcome.status != "unknown":
+        duration = f" (follow-up: {fact.outcome.duration})" if fact.outcome.duration else ""
+        out.append(("outcome", f"The source reports that this fix {fact.outcome.status}{duration}."))
+    if fact.posts:
+        out.append(("posts", "The supplied post bodies support this report: " + (fact.summary or fact.topic)))
     out += [(f"symptom:{i}", t) for i, t in enumerate(fact.symptoms)]
     out += [(f"step:{i}", t) for i, t in enumerate(fact.steps)]
     if fact.steps:
@@ -63,6 +72,9 @@ def claims_for_fact(fact: Fact) -> list[tuple[str, str]]:
     out += [(f"tip:{i}", t) for i, t in enumerate(fact.tips)]
     out += [(f"mistake:{i}", t) for i, t in enumerate(fact.mistakes)]
     out += [(f"spec:{i}", f"{s.item}: {s.value} {s.unit}".strip()) for i, s in enumerate(fact.specs)]
+    out += [(f"spec-map:{i}", f"The source states {s.item}: {s.value} {s.unit} as a specification for "
+             f"{s.mapping.component}, measurement {s.mapping.measure}, vehicle variant {s.mapping.variant}.")
+            for i, s in enumerate(fact.specs) if s.mapping]
     out += [(f"part:{i}", _part_claim(p)) for i, p in enumerate(fact.parts)]
     out += [(f"dtc:{i}", _dtc_claim(d)) for i, d in enumerate(fact.dtcs)]
     applies = _applies_claim(fact)
@@ -252,7 +264,12 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
             continue
         stats = _new_stats()
         try:
-            verdicts = verify_claims(llm, system, row["text"], claims, stats, runs=runs)
+            cited = post_bodies(row["text"], fact.posts)
+            if fact.posts and cited is None:
+                claims = [(key, claim) for key, claim in claims if key != "posts"]
+            verdicts = verify_claims(llm, system, cited or row["text"], claims, stats, runs=runs)
+            if cited is None and fact.posts and "posts" not in have[row["id"]]:
+                verdicts["posts"] = "unsupported"
         except LLMError as exc:
             failures += 1
             log(f"  fact {row['id']}: {exc}")

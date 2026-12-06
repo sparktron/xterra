@@ -11,5 +11,8 @@ Some claims are about the claims themselves:
 - A claim that a list of steps is the whole procedure is "supported" only if the source describes no other step, precaution or required part for that same job. If the source mentions one the list leaves out, answer "partial".
 - A claim about which model years, trims, engines, drivetrains or other vehicles something applies to is "supported" only if the source says that this repair, part or information applies to them. A year or vehicle that is merely mentioned (when someone bought the truck, a friend's Frontier) does not count.
 - A claim about how hard a job is or how long it takes is "supported" only if the source says so.
+- A report type must fit what the author provides. An owner's past actions are an experience unless the source actually teaches the reader how to do the job.
+- A condition must limit when the advice applies. A reported outcome must describe an observed result, and any follow-up duration must be stated. A predicted result or an instruction to check the result does not count.
+- For a claim about the supplied post bodies, check that those bodies support the report.
 
 Reply with one JSON object: {"verdicts": [{"id": 1, "verdict": "supported"}, ...]} with exactly one entry per claim id. No commentary.

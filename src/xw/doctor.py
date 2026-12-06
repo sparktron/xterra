@@ -26,7 +26,9 @@ def run(cfg: Config, *, smoke: bool = False, net: bool = False, out: Callable[[s
         out(f"[{level}] {msg}")
 
     line(OK if sys.version_info >= (3, 10) else FAIL, f"python {sys.version.split()[0]} (need >= 3.10)")
-    line(OK if (cfg.root / "prompts" / "extract.md").exists() else FAIL, "prompts/extract.md present")
+    version = cfg.extract.get("version", 1)
+    prompt = "extract_v2.md" if version == 2 else "extract.md"
+    line(OK if (cfg.root / "prompts" / prompt).exists() else FAIL, f"prompts/{prompt} present")
     line(OK if cfg.sources else FAIL, f"{len(cfg.sources)} sources configured, {sum(1 for s in cfg.sources if s.get('enabled', True))} enabled")
     topics = TopicIndex(cfg.topics)
     counts = {g: len(topics.topics_for(g)) for g in topics.generations}
@@ -41,7 +43,9 @@ def run(cfg: Config, *, smoke: bool = False, net: bool = False, out: Callable[[s
         try:
             res = subprocess.run(["nvidia-smi", "--query-gpu=name,memory.total,memory.used", "--format=csv,noheader"],
                                  capture_output=True, text=True, timeout=10)
-            line(OK, f"GPU: {res.stdout.strip().splitlines()[0]}" if res.stdout.strip() else "nvidia-smi returned nothing")
+            output = (res.stdout.strip() or res.stderr.strip()).splitlines()
+            detail = output[0] if output else "nvidia-smi returned nothing"
+            line(OK if res.returncode == 0 and res.stdout.strip() else WARN, f"GPU: {detail}")
         except (subprocess.SubprocessError, OSError) as exc:
             line(WARN, f"nvidia-smi failed: {exc}")
     else:
@@ -64,16 +68,19 @@ def run(cfg: Config, *, smoke: bool = False, net: bool = False, out: Callable[[s
         line(FAIL, f"cannot reach the LLM server at {llm.base}: {type(exc).__name__}: {exc}. Is the server running (LM Studio: Developer tab, start server) and is llm.endpoint right?")
         models = []
 
-    if smoke and models:
+    if smoke and cfg.llm.model in models:
         try:
             res = llm.chat_json(
-                "Reply with JSON only.",
-                'Return {"relevant": true, "facts": []}.',
-                {"type": "object", "properties": {"relevant": {"type": "boolean"}, "facts": {"type": "array", "items": {"type": "object"}}},
-                 "required": ["relevant", "facts"]},
+                "Repeat the user's JSON object exactly. Keep the facts array empty.",
+                '{"relevant": true, "facts": []}',
+                {"type": "object", "properties": {"relevant": {"type": "boolean"},
+                 "facts": {"type": "array", "items": {"type": "object"}, "maxItems": 0}},
+                 "required": ["relevant", "facts"], "additionalProperties": False},
             )
+            if res != {"relevant": True, "facts": []}:
+                raise LLMError("model did not return the expected JSON object")
             line(OK, f"structured-output smoke test passed: {res}")
-            extraction_schema()
+            extraction_schema(version)
             line(OK, "full extraction schema builds")
         except LLMError as exc:
             line(FAIL, f"smoke test failed: {exc}")
