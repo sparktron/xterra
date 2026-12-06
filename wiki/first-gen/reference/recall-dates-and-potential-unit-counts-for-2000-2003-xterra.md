@@ -46,7 +46,9 @@ verification:
 ## Specifications
 
 - **2000 Alloy Wheel Recall Units**: 31,700 [t1256] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **2000 Fuel Pump Recall Units**: 586,196 [t1256] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

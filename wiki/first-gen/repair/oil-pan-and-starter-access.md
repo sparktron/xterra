@@ -79,7 +79,9 @@ _Procedure reported by [t1065]. Photos of this job are in the source: <https://w
 ## Specifications
 
 - **Oil pan bolt size**: 10mm [t1065] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Propeller shaft nut heating time per side**: 15 to 20 seconds [t1065] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

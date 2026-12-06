@@ -53,6 +53,7 @@ _Procedure reported by [t1720]._
 ## Specifications
 
 - **Electric fan operation temp**: > 180° [t1720] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

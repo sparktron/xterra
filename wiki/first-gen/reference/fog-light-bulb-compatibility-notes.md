@@ -43,6 +43,7 @@ Note that some models had a switchover in bulb types, with 2003 being the primar
 ## Specifications
 
 - **Bulb type (Transition)**: H3 or 880/899 [t1859] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

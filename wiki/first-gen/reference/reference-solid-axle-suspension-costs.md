@@ -41,6 +41,7 @@ verification:
 ## Specifications
 
 - **Suspension Cost Range**: $100-$1500 [t1476] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

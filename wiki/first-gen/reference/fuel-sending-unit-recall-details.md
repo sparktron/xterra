@@ -53,6 +53,7 @@ _Procedure reported by [t1303]._
 ## Specifications
 
 - **NHTSA Campaign Number**: 04V230000 [t1303] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

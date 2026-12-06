@@ -54,8 +54,11 @@ _Procedure reported by [t2183]._
 ## Specifications
 
 - **Sticker code for 4.63 gears**: HG46 [t2183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Sticker code for 4.90 gears**: HG49 [t2183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock gear options for first-gen Xterra**: 4.30, 4.60, or 4.90 [t2183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

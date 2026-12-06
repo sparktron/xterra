@@ -99,9 +99,13 @@ _Procedure reported by [t1052]._
 ## Specifications
 
 - **Can size needed**: 2 x 12 oz [t1052] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Freon type**: R-134a [t1052] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Target cabin temperature**: 46.8 degrees F [t1052] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Vacuum holding time**: 29" of vacuum for 2 hours [t1052] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

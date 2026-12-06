@@ -228,8 +228,11 @@ _Procedure reported by [t2337]._
 ## Specifications
 
 - **Battery Weight (Bosch)**: ~35 lbs average, current Bosch is ~40 lbs [t1324] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bearing Inner Diameter**: 5/8" [t1934] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bearing Size Designation**: COM10 [t1934] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

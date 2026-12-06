@@ -102,7 +102,9 @@ _Procedure reported by [t1271]. Photos of this job are in the source: <https://w
 ## Specifications
 
 - **New flange hole diameter**: 3/8 inch [t1271] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock breather nipple thread pitch**: 1/8 NPT [t1271] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

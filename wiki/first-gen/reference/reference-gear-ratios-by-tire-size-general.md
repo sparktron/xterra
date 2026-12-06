@@ -63,8 +63,11 @@ _Procedure reported by [t2183]._
 ## Specifications
 
 - **Stock gear ratio for XE I4 engine**: 4.875 [t2183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock gear ratio for XE V6 with Limited Slip/Off-Road package**: 4.90 [t2183] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock gear ratio for XE V6 with standard setup**: 4.63 [t2183] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

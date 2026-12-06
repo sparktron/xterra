@@ -621,17 +621,29 @@ _Procedure reported by [t1474]._
 ## Specifications
 
 - **Axle Bearing Type**: D60 Kingpin outters [t1474] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Axle Width**: 65" [t1476] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Axle Model**: H233B Diamond [t1474] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front frame cut length**: 8" [t1472] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Suspension Type**: 3-Link [t1474] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Gear Ratio Option 1**: 5.57 [t1474] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Gear Ratio Option 2**: 5.85 [t1474] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Nitrous horsepower**: 75 hp [t1472] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Shock Travel**: 14 inches [t1474] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire Size**: 37 inches [t1474] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Top speed capability**: 50 mph [t1472] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total vehicle weight**: 3860 lbs [t1472] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

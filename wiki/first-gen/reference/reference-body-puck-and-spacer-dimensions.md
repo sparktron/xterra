@@ -55,8 +55,11 @@ _Procedure reported by [t1483]._
 ## Specifications
 
 - **Puck height (standard)**: 2 inches [t1483] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Puck thickness for 1-inch lift option**: 1.25 inches [t1483] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Puck width**: 2 inches [t1483] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

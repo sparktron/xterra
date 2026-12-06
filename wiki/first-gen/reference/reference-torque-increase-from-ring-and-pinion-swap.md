@@ -43,6 +43,7 @@ verification:
 ## Specifications
 
 - **Torque offset capability for running 33-inch tires**: 50-95% [t2183] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

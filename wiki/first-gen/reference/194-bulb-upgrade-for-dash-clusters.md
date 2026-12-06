@@ -47,6 +47,7 @@ verification:
 ## Specifications
 
 - **Beam pattern**: 360° [t2218] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -76,10 +76,15 @@ _Procedure reported by [t1492]._
 ## Specifications
 
 - **Plate Rear Width**: 26" [t1492] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Plate Sheet Size (Start)**: 28" x 6" [t1492] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Radiator Port Size**: 34mm [t1492] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rubber Washer Diameter**: 1.25" [t1492] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Upper Pin Thread Size**: 3/8" NF [t1492] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

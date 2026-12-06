@@ -347,11 +347,17 @@ _Procedure reported by [t1210]._
 ## Specifications
 
 - **Alternative tire aspect ratio**: 70 [t1641] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Pizza cutter tire aspect ratio**: 85 [t1641] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Pizza cutter tire width**: 255 mm [t1641] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock 265/75R16 diameter**: 32 inches [t1641] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire Width**: 265/75 r16 load E [t1194] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wheel Size**: Stock 16" aluminum [t1194] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

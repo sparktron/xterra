@@ -84,7 +84,9 @@ _Procedure reported by [t2163]._
 ## Specifications
 
 - **Alternator capacity (context)**: 165amp [t2163] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Isolator amp rating**: 200amp [t2163] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

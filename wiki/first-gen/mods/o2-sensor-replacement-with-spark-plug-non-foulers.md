@@ -50,7 +50,9 @@ _Procedure reported by [t2035]._
 ## Specifications
 
 - **Non-fouler drill size**: 1/2 inch [t2035] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **O2 eliminator angle**: 90 degrees [t2035] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
