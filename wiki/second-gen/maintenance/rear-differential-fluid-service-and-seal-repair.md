@@ -71,8 +71,11 @@ _Procedure reported by [t794]._
 ## Specifications
 
 - **Drain and refill torque**: 32 ft-lb [t95] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Fluid type**: 75W-140 gear oil/diff lube [t95] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Gear oil viscosity**: 75/90 [t794] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -55,6 +55,7 @@ _Procedure reported by [t1916]._
 ## Specifications
 
 - **Bulkhead fitting thread size**: 1/4 inch [t1916] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

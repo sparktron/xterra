@@ -43,6 +43,7 @@ verification:
 ## Specifications
 
 - **Rear axle for Pro-4X manual**: Dana 44 variant [t800] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

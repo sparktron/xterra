@@ -136,7 +136,9 @@ _Procedure reported by [t764]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **LED size**: 3mm [t764] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wait time after first cycle**: 5 Seconds [t764] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

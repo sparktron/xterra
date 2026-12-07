@@ -1,0 +1,62 @@
+[
+  {
+    "component": "Engine oil filter",
+    "variant": "VQ40DE",
+    "measure": "torque",
+    "value": "17.7",
+    "unit": "N·m",
+    "description": "",
+    "generation": "second-gen",
+    "year": 2013,
+    "section": "MA",
+    "page": 21,
+    "status": "text-verified",
+    "citation": "2013 FSM MA-21",
+    "conversion": "≈ 13.05 ft-lb"
+  },
+  {
+    "component": "Engine oil pan drain plug",
+    "variant": "VQ40DE",
+    "measure": "torque",
+    "value": "34.3",
+    "unit": "N·m",
+    "description": "",
+    "generation": "second-gen",
+    "year": 2013,
+    "section": "EM",
+    "page": 34,
+    "status": "human-verified",
+    "citation": "2013 FSM EM-34",
+    "conversion": "≈ 25.30 ft-lb"
+  },
+  {
+    "component": "Engine oil pressure switch",
+    "variant": "VQ40DE",
+    "measure": "torque",
+    "value": "14.7",
+    "unit": "N·m",
+    "description": "",
+    "generation": "second-gen",
+    "year": 2013,
+    "section": "EM",
+    "page": 34,
+    "status": "human-verified",
+    "citation": "2013 FSM EM-34",
+    "conversion": "≈ 10.84 ft-lb"
+  },
+  {
+    "component": "Lower oil pan bolts",
+    "variant": "VQ40DE",
+    "measure": "torque",
+    "value": "9.0",
+    "unit": "N·m",
+    "description": "",
+    "generation": "second-gen",
+    "year": 2013,
+    "section": "EM",
+    "page": 34,
+    "status": "human-verified",
+    "citation": "2013 FSM EM-34",
+    "conversion": "≈ 6.64 ft-lb"
+  }
+]

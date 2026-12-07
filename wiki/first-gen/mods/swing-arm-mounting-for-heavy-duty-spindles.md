@@ -50,6 +50,7 @@ _Procedure reported by [t1638]._
 ## Specifications
 
 - **Swing arm drill diameter**: 1.5" [t1638] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

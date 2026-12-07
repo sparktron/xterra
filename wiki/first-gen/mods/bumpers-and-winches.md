@@ -50,7 +50,9 @@ _Procedure reported by [t1183]._
 ## Specifications
 
 - **Frame cutback length**: 3 inches [t1183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Square tube size**: 2x2 [t1183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

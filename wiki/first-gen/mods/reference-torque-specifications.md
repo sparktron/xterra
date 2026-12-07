@@ -75,7 +75,9 @@ _Procedure reported by [t1916]._
 ## Specifications
 
 - **Bearing cost (rear)**: $20-$30 per piece [t1916] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total bearing/diff fluid estimate**: ~$70 worth total [t1916] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

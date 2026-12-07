@@ -1158,7 +1158,9 @@ _Procedure reported by [t612]._
 ## Specifications
 
 - **Bumper mounting bolt size**: M14x1.5 [t180] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Bumper Weight**: ~105 lbs [t185] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

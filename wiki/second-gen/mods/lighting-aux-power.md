@@ -739,17 +739,29 @@ _Procedure reported by [t174]._
 ## Specifications
 
 - **Blade connector gauge**: 14 gauge [t1039] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bolt size (terminal)**: 10mm x 1.5 [t707] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Head unit carrier screw count**: 4 [t282] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Headlight bake temperature**: 215 degrees F [t723] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Ingress protection rating**: IP67 [t923] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Inverter capacity**: 750 peak 1500 watt [t989] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **LED count per pod**: 6 [t923] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lumens output**: 1440 [t923] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Screw Size**: 1/4"-20 x 1" [t992] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Warranty cost**: $5.00 for two years free replacement [t989] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wattage per LED**: 3 watt [t923] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Well Nut Size**: 1/4"-20 x 3/4" [t992] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

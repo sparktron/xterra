@@ -145,6 +145,7 @@ _Procedure reported by [t31]._
 ## Specifications
 
 - **Standard screw part number (sourced locally)**: 01451-0018U [t229] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

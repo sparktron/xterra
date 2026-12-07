@@ -43,8 +43,11 @@ verification:
 ## Specifications
 
 - **Height reduction**: ~2" shorter [t1720] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Radiator core count**: 3 rows [t1720] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Width reduction**: ~1.5" narrower [t1720] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

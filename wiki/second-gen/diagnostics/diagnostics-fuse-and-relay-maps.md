@@ -41,7 +41,9 @@ verification:
 ## Specifications
 
 - **Downstream circuit protection**: 30-AMP to 40-AMP [t11] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Main battery fuse rating**: 60-AMPS [t11] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

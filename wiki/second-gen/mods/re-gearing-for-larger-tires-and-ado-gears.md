@@ -52,6 +52,7 @@ _Procedure reported by [t249]._
 ## Specifications
 
 - **Gear ratio**: 4.08 [t249] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

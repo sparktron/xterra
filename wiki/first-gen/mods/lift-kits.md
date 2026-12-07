@@ -468,13 +468,21 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 ## Specifications
 
 - **Adjustable shackle max height**: 2 1/8" [t1046] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bottom leaf thickness (overload)**: 1.5 inch [t1922] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bump stop gap target**: 0.5-0.75 inches [t1046] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front lift estimate**: ~1.5 inches [t1046] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear AAL Lift Height**: 2.5 inches [t1922] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear leaf spring lift (AAL)**: 2.5 inches [t1922] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear shackle length (typical)**: ~1.5 inches [t1046] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total rear lift potential (AAL + Shackle)**: 2.25 to 2.50 inches [t1922] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

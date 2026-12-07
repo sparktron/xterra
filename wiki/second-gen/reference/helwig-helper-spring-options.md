@@ -49,6 +49,7 @@ _Procedure reported by [t544]._
 ## Specifications
 
 - **Helper spring model**: Helwig 550 [t544] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -50,7 +50,9 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Nut Grade**: Grade 8 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tie Rod Nut Size**: M16 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

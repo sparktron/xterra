@@ -52,6 +52,7 @@ _Procedure reported by [t803]._
 ## Specifications
 
 - **External Case Type**: NP205 [t803] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

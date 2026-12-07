@@ -50,6 +50,7 @@ _Procedure reported by [t122]._
 ## Specifications
 
 - **Tubing Diameter**: 5mm [t122] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -15,6 +15,7 @@ CATEGORIES = ("diagnostics", "maintenance", "repair", "mods", "reference")
 # enforces the schema (LM Studio does) must close the list instead. The most real facts seen in one chunk was 27.
 MAX_FACTS = 30
 Category = Literal["diagnostics", "maintenance", "repair", "mods", "reference"]
+FactKind = Literal["procedure", "diagnosis", "spec", "experience", "opinion", ""]
 
 
 class _M(BaseModel):
@@ -28,12 +29,19 @@ class Part(_M):
     evidence: str = ""
 
 
+class SpecMapping(_M):
+    component: str
+    measure: str
+    variant: str
+
+
 class Spec(_M):
     item: str
     value: str
     unit: str = ""
     safety_critical: bool = False
     evidence: str = ""
+    mapping: SpecMapping | None = None
 
 
 class Dtc(_M):
@@ -42,6 +50,11 @@ class Dtc(_M):
     causes: list[str] = Field(default_factory=list)
     tests: list[str] = Field(default_factory=list)
     fix: str = ""
+
+
+class Outcome(_M):
+    status: Literal["worked", "failed", "unknown"]
+    duration: str = ""
 
 
 class Fact(_M):
@@ -65,6 +78,11 @@ class Fact(_M):
     mistakes: list[str] = Field(default_factory=list)
     dtcs: list[Dtc] = Field(default_factory=list)
     diagram_links: list[str] = Field(default_factory=list)
+    kind: FactKind = ""
+    conditions: list[str] = Field(default_factory=list)
+    outcome: Outcome | None = None
+    posts: list[int] = Field(default_factory=list)
+    extraction_version: int = 1
 
     @model_validator(mode="before")
     @classmethod
@@ -106,6 +124,15 @@ class Extraction(_M):
     facts: list[Fact] = Field(default_factory=list)
 
 
+def remove_blank_items(data: Any) -> Any:
+    """Clean model responses without shifting stored claim indices when old facts are loaded."""
+    if isinstance(data, dict):
+        return {key: remove_blank_items(value) for key, value in data.items()}
+    if isinstance(data, list):
+        return [remove_blank_items(value) for value in data if not isinstance(value, str) or value.strip()]
+    return data
+
+
 def inline_refs(schema: dict[str, Any]) -> dict[str, Any]:
     """Resolve $ref/$defs so grammar-based backends (llama.cpp, Ollama) get a flat schema."""
     defs = schema.get("$defs", {})
@@ -115,7 +142,8 @@ def inline_refs(schema: dict[str, Any]) -> dict[str, Any]:
             if "$ref" in node:
                 name = node["$ref"].rsplit("/", 1)[-1]
                 return walk(defs[name])
-            return {k: walk(v) for k, v in node.items() if k not in ("$defs", "title", "default")}
+            return {k: ({name: walk(prop) for name, prop in v.items()} if k == "properties" else walk(v))
+                    for k, v in node.items() if k not in ("$defs", "title", "default")}
         if isinstance(node, list):
             return [walk(v) for v in node]
         return node
@@ -123,7 +151,18 @@ def inline_refs(schema: dict[str, Any]) -> dict[str, Any]:
     return walk(schema)
 
 
-def extraction_schema() -> dict[str, Any]:
+def extraction_schema(version: int = 1) -> dict[str, Any]:
     schema = inline_refs(Extraction.model_json_schema())
-    schema["properties"]["facts"]["maxItems"] = MAX_FACTS
+    facts = schema["properties"]["facts"]
+    facts["maxItems"] = MAX_FACTS
+    item = facts["items"]
+    item["properties"].pop("extraction_version")
+    if version == 1:
+        for field in ("kind", "posts", "conditions", "outcome"):
+            item["properties"].pop(field)
+        return schema
+    item["properties"].pop("title")
+    item["required"].remove("title")
+    item["required"].extend(("kind", "posts"))
+    item["properties"]["kind"]["enum"].remove("")
     return schema

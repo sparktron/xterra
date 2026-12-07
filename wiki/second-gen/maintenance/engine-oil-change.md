@@ -96,6 +96,7 @@ _Procedure reported by [t60]. Photos of this job are in the source: <https://www
 ## Specifications
 
 - **Drain plug torque spec**: 22-29 ft-lbs [t60] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

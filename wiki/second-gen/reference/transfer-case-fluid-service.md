@@ -49,6 +49,7 @@ _Procedure reported by [t3206]._
 ## Specifications
 
 - **Fluid Type**: Mobil 1 Synthetic ATF [t3206] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -53,7 +53,9 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Inner Bellows Ring Size (Xterra)**: 61mm [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Titan Inner Bellows Ring Size**: 64mm [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

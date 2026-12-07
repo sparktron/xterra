@@ -13,9 +13,10 @@ from pydantic import ValidationError
 from .config import Config
 from .crawl import is_guide_chunk
 from .db import now
-from .grounding import grounded_terms, grounded_years, ground_fact, has_long_overlap, same_measures
+from .grounding import POST_HEADER, dtc_grounded, grounded_terms, grounded_years, ground_fact, has_long_overlap, post_bodies, same_measures
 from .llm import LLM, LLMError
-from .schemas import MAX_FACTS, Extraction, Fact, extraction_schema
+from .manual import load_store
+from .schemas import MAX_FACTS, Extraction, Fact, extraction_schema, remove_blank_items
 from .topics import DEFAULT_GENERATION, TopicIndex
 from . import generations
 
@@ -25,8 +26,15 @@ Log = Callable[[str], None]
 def build_system_prompt(cfg: Config, topics: TopicIndex, generation: str = DEFAULT_GENERATION) -> str:
     """The extraction prompt for one generation: its vehicle, the other generation as off-topic, and its own topics."""
     g = generations.by_id(cfg)[generation]
-    base = (cfg.root / "prompts" / "extract.md").read_text(encoding="utf-8")
+    prompt = "extract_v2.md" if cfg.extract.get("version", 1) == 2 else "extract.md"
+    base = (cfg.root / "prompts" / prompt).read_text(encoding="utf-8")
     base = base.replace("<<VEHICLE>>", g.prompt_vehicle).replace("<<OFFTOPIC>>", g.prompt_offtopic)
+    vocabulary = sorted({(fact.component, fact.measure, fact.variant)
+                         for group in load_store(cfg.root).values() for fact in group
+                         if fact.generation == generation and fact.status != "drawing"})
+    if vocabulary:
+        base += "\nFactory mapping vocabulary (component, measure, variant):\n" + "\n".join(
+            " | ".join(entry) for entry in vocabulary)
     return f"{base}\nKNOWN TOPICS (use the exact title when the content fits):\n{topics.titles_for_prompt(generation)}\n"
 
 
@@ -54,7 +62,7 @@ def _most_steps(result: Extraction) -> int:
 def _extract_once(llm: LLM, system: str, schema: dict, source_name: str, thread_title: str, text: str) -> Extraction:
     raw = llm.chat_json(system, _user_message(source_name, thread_title, text), schema)
     try:
-        result = Extraction.model_validate(raw)
+        result = Extraction.model_validate(remove_blank_items(raw))
     except ValidationError as exc:
         raise LLMError(f"schema validation failed: {exc.errors()[:2]}") from exc
     # A looping reply repeats whole facts; keep the first copy of each. Servers that ignore `maxItems` are cut here.
@@ -93,7 +101,7 @@ def _merge_retry(best: Extraction, again: Extraction) -> Extraction:
 
 def _carry_over(merged: Fact, old: Fact) -> None:
     """Add to `merged` whatever `old` carried that `merged` lacks, except steps and summary."""
-    for field in ("symptoms", "tools", "tips", "mistakes", "diagram_links"):
+    for field in ("symptoms", "tools", "tips", "mistakes", "diagram_links", "conditions"):
         have = {_norm_item(x) for x in getattr(merged, field)}
         getattr(merged, field).extend(x for x in getattr(old, field) if _norm_item(x) not in have)
     have_spec = {(_norm_item(sp.item), _norm_item(sp.value)) for sp in merged.specs}
@@ -106,6 +114,7 @@ def _carry_over(merged: Fact, old: Fact) -> None:
             setattr(merged, field, list(getattr(old, field)))
     merged.est_time = merged.est_time or old.est_time
     merged.difficulty = merged.difficulty or old.difficulty
+    merged.posts = sorted(set(merged.posts + old.posts)) if merged.posts and old.posts else []
 
 
 GUIDE_SYSTEM = (
@@ -240,7 +249,8 @@ def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: Top
                     limit: int | None = None, log: Log = print) -> int:
     """Process pending chunks (highest-priority threads first). Returns the number of chunks processed."""
     prompts: dict[str, str] = {}   # one per generation: a first-gen source's chunks get the first-gen prompt and topics
-    schema = extraction_schema()
+    version = cfg.extract.get("version", 1)
+    schema = extraction_schema(version)
     where, args = "c.status='pending'", []
     if source_id:
         where += " AND t.source_id=?"
@@ -280,20 +290,36 @@ def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: Top
         stored = 0
         if result.relevant:
             for fact in result.facts:
+                source = row["text"]
+                if version == 2:
+                    fact.extraction_version = 2
+                    fact.title = fact.topic
+                    fact.posts = sorted(set(fact.posts))
+                    cited = post_bodies(source, fact.posts)
+                    if cited is None:
+                        fact.posts = []
+                    source = cited if cited is not None else POST_HEADER.sub("", source)
                 # Applicability metadata is only kept when the source text itself mentions it.
                 lo, hi = cfg.scope.years
-                stated = grounded_years(fact.years, row["text"])
+                stated = grounded_years(fact.years, source)
                 if stated and not any(lo <= y <= hi for y in stated):
                     continue  # only model years no generation of the wiki covers
                 fact.years = [y for y in stated if lo <= y <= hi]
-                fact.trims = grounded_terms(fact.trims, row["text"])
-                fact.engines = grounded_terms(fact.engines, row["text"])
-                fact.drivetrain = grounded_terms(fact.drivetrain, row["text"])
-                fact.shared_platform = grounded_terms(fact.shared_platform, row["text"])  # type: ignore[assignment]
+                fact.trims = grounded_terms(fact.trims, source)
+                fact.engines = grounded_terms(fact.engines, source)
+                fact.drivetrain = grounded_terms(fact.drivetrain, source)
+                fact.shared_platform = grounded_terms(fact.shared_platform, source)  # type: ignore[assignment]
+                if version == 2:
+                    fact.conditions = grounded_terms(fact.conditions, source)
+                    fact.dtcs = [d for d in fact.dtcs if dtc_grounded(d.code, source)]
+                    if fact.outcome and not ground_fact(fact, source)["outcome"]:
+                        fact.outcome.duration = ""
+                    if fact.kind in ("experience", "opinion"):
+                        fact.steps = []
                 fill_summary(llm, fact)
                 conn.execute(
                     "INSERT INTO facts(thread_id, chunk_id, fact_json, grounding_json, created_at) VALUES(?,?,?,?,?)",
-                    (row["tid"], row["cid"], fact.model_dump_json(), json.dumps(ground_fact(fact, row["text"])), now()),
+                    (row["tid"], row["cid"], fact.model_dump_json(), json.dumps(ground_fact(fact, source)), now()),
                 )
                 stored += 1
         conn.execute("UPDATE chunks SET status=?, error='' WHERE id=?", ("done" if stored else "irrelevant", row["cid"]))

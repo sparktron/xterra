@@ -53,7 +53,9 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Rear Spring Lift**: +4 inches [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Spring Load Capacity**: +800 lbs [t247] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

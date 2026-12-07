@@ -49,6 +49,7 @@ _Procedure reported by [t786]._
 ## Specifications
 
 - **Estimated 3/8" hose length**: 6-10 feet [t786] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

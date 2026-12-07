@@ -94,7 +94,9 @@ _Procedure reported by [t267]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **LED Bulb Type**: T10 W5W 194 168 [t267] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **License Plate Kit Part Number**: 00007153 [t267] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

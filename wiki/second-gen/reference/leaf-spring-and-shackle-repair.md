@@ -59,6 +59,7 @@ _Procedure reported by [t693]._
 ## Specifications
 
 - **Thread exposure**: 1/8-1/4" " [t693] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

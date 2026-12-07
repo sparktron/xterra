@@ -42,6 +42,7 @@ verification:
 ## Specifications
 
 - **Radiator core count**: 2 cores [t1720] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

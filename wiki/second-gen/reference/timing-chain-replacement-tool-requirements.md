@@ -50,6 +50,7 @@ _Procedure reported by [t990]._
 ## Specifications
 
 - **Crank Pulley Wrench Length**: 2 foot long [t990] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

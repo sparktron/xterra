@@ -58,7 +58,9 @@ _Procedure reported by [t415]._
 ## Specifications
 
 - **Ball Socket Size**: 10mm [t415] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Strut Quantity**: 2 ea. [t415] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

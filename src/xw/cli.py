@@ -7,7 +7,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import db, doctor as doctor_mod
+from . import db, doctor as doctor_mod, manual
 from .config import Config
 from .crawl import discover, harvest
 from .export import export_all
@@ -172,6 +172,8 @@ def cmd_review_apply(args: argparse.Namespace) -> int:
 def cmd_qa(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
     bad = check_wiki(cfg, conn)
+    _, manual_errors = manual.check_store(cfg.root, cfg.data_dir)
+    bad.extend(manual_errors)
     for v in bad:
         print(f"VIOLATION: {v}")
     print(f"qa: {'FAILED, ' + str(len(bad)) + ' violation(s)' if bad else 'passed'}")
@@ -279,6 +281,7 @@ def build_parser() -> argparse.ArgumentParser:
     d.add_argument("--net", action="store_true", help="also probe each enabled source's home page")
     d.set_defaults(fn=cmd_doctor)
     sub.add_parser("status", help="per-source progress").set_defaults(fn=cmd_status)
+    manual.add_parser(sub)
 
     for name, fn, helptext in (("discover", cmd_discover, "queue threads from forum listings"),
                                ("harvest", cmd_harvest, "fetch queued threads and build text chunks")):

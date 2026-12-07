@@ -121,8 +121,11 @@ _Procedure reported by [t451]._
 ## Specifications
 
 - **Bar diameter (approximate)**: 1/4 inch [t451] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stainless steel bar length**: 40 inch [t451] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tip drill offset from end**: 1/2 inch [t451] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -41,7 +41,9 @@ verification:
 ## Specifications
 
 - **O-Ring Dash Size**: #104 [t122] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **O-Ring Size**: 1/8 3/32 5/16 Nitrile (Buna-n Durometer 70) [t122] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

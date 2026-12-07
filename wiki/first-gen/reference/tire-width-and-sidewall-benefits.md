@@ -41,7 +41,9 @@ verification:
 ## Specifications
 
 - **Larger 33" tire width example**: 12.50 inches [t1986] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock 32" tire width**: 11.50 inches [t1986] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -82,19 +82,22 @@ The local model is not trusted. Each item names the guarding test, or says none 
   Tests: `test_non_torque_safety_values_are_classified_deterministically`,
   `test_a_swap_engine_name_or_a_part_called_bar_is_not_a_safety_value`.
 - **An unconfirmed safety value publishes only marked, and keeps being re-checked.** Confirmed means
-  `verify.safety_min_threads` (2) threads with as many distinct authors, a manufacturer source, or a reviewer's approval.
+  `verify.safety_min_threads` (2) threads with as many distinct authors, a manufacturer source, a reviewer's approval,
+  or a match to an applicable factory specification.
   Decided 2026-10-16 (`verify.publish_unverified_safety`, default on): an unconfirmed torque/capacity/pressure value
   publishes with `[Unverified]` or `[Partial]` in its spec tag under `export.SAFETY_NOTE`, prose repeating it carries
   `[Unverified value]`, `pending_verification.md` lists it, and the review queue keeps it at priority 0. With the setting
-  off it is withheld. **Decision 2026-11-12:** disputed safety values must publish with every sourced version and a clear
-  `DISPUTED` mark; a conflict with the factory manual must be marked and shown beside the manual value. The current exporter
-  still withholds disputes until roadmap step 5 implements and tests this decision. `qa` refuses an unconfirmed safety spec without a mark
+  off it is withheld. **Decision 2026-11-12:** same-application disputes and factory conflicts publish even with that
+  setting off, once the underlying claims pass grounding and verification. The exporter shows every grounded version
+  with a `DISPUTED` warning and places the applicable factory citation and value beside each conflict. Model-proposed
+  mappings must pass their own verifier claim and use the factory vocabulary. `qa` refuses an unconfirmed safety spec without a mark
   and the banner, and an unconfirmed value repeated in prose without `[Unverified value]`.
   Tests: `test_an_unconfirmed_safety_value_publishes_marked_and_is_rechecked`,
   `test_a_partial_safety_value_publishes_marked_and_a_partial_never_beats_a_firmer_no`,
   `test_consensus_below_a_raised_safety_threshold_is_marked_unverified` (qa also refuses a `community-consensus` tag
   with fewer threads than `safety_min_threads`),
-  `test_single_source_safety_value_is_withheld_until_reviewed` (strict), `test_agreeing_threads_are_consensus_and_disputes_are_withheld` (current behavior; to change in step 5),
+  `test_single_source_safety_value_is_withheld_until_reviewed` (strict), `test_agreeing_threads_are_consensus_and_disputes_publish_marked`,
+  `test_factory_axle_conflict_disputes_and_qa_warning`,
   `test_same_author_in_two_threads_is_not_consensus`.
 - **A safety value in prose is backed by a spec or marked.** A torque, capacity or pressure value (`grounding.safety_values`)
   in a summary, step, tip, tool or part text publishes if the same number and unit published as a spec on that page (marked

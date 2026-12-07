@@ -68,9 +68,13 @@ _Procedure reported by [t2949]._
 ## Specifications
 
 - **3M Fuel System Tune-Up Kit part number**: 39089 [t2949] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **BG 2-part kit part number**: bg-k2902 [t2949] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **BG 3-part kit part number**: bg-k2901 [t2949] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Recommended service interval**: every 6 months [t2949] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

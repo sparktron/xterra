@@ -1,0 +1,10 @@
+- component: Brake and clutch hydraulic fluid
+  variant: Brake system and manual-transmission clutch hydraulics
+  measure: fluid-type
+  value: DOT 3
+  unit: ''
+  generation: second-gen
+  year: 2013
+  section: MA
+  page: 13
+  status: text-verified

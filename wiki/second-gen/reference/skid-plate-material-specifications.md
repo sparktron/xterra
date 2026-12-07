@@ -41,6 +41,7 @@ verification:
 ## Specifications
 
 - **Skid Plate Thickness**: 1/4" " [t183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -61,9 +61,13 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **CV Shaft Bolt Count**: 12 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Diff Bolt Count**: 3 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Outer Nut Part Number**: 40262-2Y000 [t247] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Upper Control Arm Bolts Count**: 4 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

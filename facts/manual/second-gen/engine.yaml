@@ -1,0 +1,70 @@
+- component: Engine oil
+  variant: VQ40DE, drain and refill with filter change
+  measure: capacity
+  value: 5-3/8
+  unit: US qt
+  generation: second-gen
+  year: 2013
+  section: MA
+  page: 13
+  status: text-verified
+- component: Engine oil
+  variant: VQ40DE, drain and refill without filter change
+  measure: capacity
+  value: 5-1/8
+  unit: US qt
+  generation: second-gen
+  year: 2013
+  section: MA
+  page: 13
+  status: text-verified
+- component: Engine oil
+  variant: VQ40DE
+  measure: fluid-type
+  value: SAE 5W-30
+  unit: ''
+  generation: second-gen
+  year: 2013
+  section: MA
+  page: 13
+  status: text-verified
+- component: Engine oil filter
+  variant: VQ40DE
+  measure: torque
+  value: '17.7'
+  unit: N·m
+  generation: second-gen
+  year: 2013
+  section: MA
+  page: 21
+  status: text-verified
+- component: Engine oil pan drain plug
+  variant: VQ40DE
+  measure: torque
+  value: '34.3'
+  unit: N·m
+  generation: second-gen
+  year: 2013
+  section: EM
+  page: 34
+  status: human-verified
+- component: Engine oil pressure switch
+  variant: VQ40DE
+  measure: torque
+  value: '14.7'
+  unit: N·m
+  generation: second-gen
+  year: 2013
+  section: EM
+  page: 34
+  status: human-verified
+- component: Lower oil pan bolts
+  variant: VQ40DE
+  measure: torque
+  value: '9.0'
+  unit: N·m
+  generation: second-gen
+  year: 2013
+  section: EM
+  page: 34
+  status: human-verified

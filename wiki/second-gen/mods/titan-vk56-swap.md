@@ -328,8 +328,11 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Serpentine belt ribs**: 3 rib [t249] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Shock spring rate**: 610 lbs [t146] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Sticker diameter size**: 3" " [t463] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -128,6 +128,7 @@ _Procedure reported by [t273]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Front wheel width (265/70/R18)**: ~39" [t748] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

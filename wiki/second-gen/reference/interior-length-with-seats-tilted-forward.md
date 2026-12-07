@@ -50,6 +50,7 @@ _Procedure reported by [t228]._
 ## Specifications
 
 - **Length (hatch to seat back)**: 80" [t228] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -49,6 +49,7 @@ _Procedure reported by [t808]._
 ## Specifications
 
 - **Fluid change year**: 2010 [t808] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

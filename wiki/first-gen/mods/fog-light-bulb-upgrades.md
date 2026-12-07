@@ -68,7 +68,9 @@ _Procedure reported by [t1859]. Photos of this job are in the source: <https://w
 ## Specifications
 
 - **Bolt size**: 10mm [t1859] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bulb type (Stock)**: H3 or 880/899 [t1859] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

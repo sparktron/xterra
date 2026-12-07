@@ -41,6 +41,7 @@ verification:
 ## Specifications
 
 - **Fuel density**: ~ 6 lb/gal [t870] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

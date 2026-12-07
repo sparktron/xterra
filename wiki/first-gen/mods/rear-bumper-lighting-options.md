@@ -43,6 +43,7 @@ Install LED backup lights flush into the bumper face. [t1638]
 ## Specifications
 
 - **Backup light size**: 2.5" [t1638] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

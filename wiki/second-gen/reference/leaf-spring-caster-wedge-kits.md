@@ -50,7 +50,9 @@ Install cast alloy caster wedge plates with a center bolt head extension kit fea
 ## Specifications
 
 - **Angle adjustment range**: 4 degree [t373] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wedge width**: 2.5" [t373] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

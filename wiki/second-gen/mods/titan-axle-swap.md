@@ -282,11 +282,17 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **ABS line extension length**: 12 inches [t462] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Bearing replacement cost (approx)**: $23 per side set [t462] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Differential Type**: M205 [t265] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Halfaxle/hub nut size**: 32mm [t462] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Recommended fluid viscosity**: 80W-90 or 75W-90 Synthetic [t462] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Spacer thickness**: 1 inch [t462] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

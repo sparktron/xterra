@@ -49,6 +49,7 @@ _Procedure reported by [t91]._
 ## Specifications
 
 - **Filter height**: 2/3 beyond contact [t91] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

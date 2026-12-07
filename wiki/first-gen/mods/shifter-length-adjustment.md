@@ -50,6 +50,7 @@ _Procedure reported by [t1997]._
 ## Specifications
 
 - **Body lift size**: 2 inches [t1997] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

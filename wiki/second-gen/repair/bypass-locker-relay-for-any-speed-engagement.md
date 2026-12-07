@@ -46,6 +46,7 @@ verification:
 ## Specifications
 
 - **Max pavement speed before bad things happen**: about 10mph [t70] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

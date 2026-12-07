@@ -41,8 +41,11 @@ verification:
 ## Specifications
 
 - **Rim diameter size**: 16 inch [t544] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock rear tire width**: 265 [t544] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire aspect ratio**: 75 [t544] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

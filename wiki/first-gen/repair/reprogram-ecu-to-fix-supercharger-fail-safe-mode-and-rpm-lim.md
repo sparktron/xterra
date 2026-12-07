@@ -44,6 +44,7 @@ Reprogram ECU to fix supercharger fail-safe mode and RPM limiter. [t1256]
 ## Specifications
 
 - **Max engine speed before fix**: 2400 RPM [t1256] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

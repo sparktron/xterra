@@ -52,6 +52,7 @@ _Procedure reported by [t1997]._
 ## Specifications
 
 - **Stock clutch life**: 70k miles [t1997] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -340,13 +340,21 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Bolt Head Style**: 1/3-shaved [t642] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bolt thread size (implied)**: 14mm [t1022] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Febest Bolt Part Number**: 0229-004 [t642] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Linkage Stud Thread Size**: 1/2"-20 RH Thrd Male Shank [t996] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Nissan Washer Part Number**: 545591Z600 [t642] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rod End Thread Size**: 1/2"-20 RH Thrd Female Shank [t996] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Set Total Cost**: $13.10 [t642] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total Cost per Bolt**: $6.95 [t642] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

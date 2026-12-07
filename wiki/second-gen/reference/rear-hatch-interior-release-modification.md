@@ -50,7 +50,9 @@ _Procedure reported by [t228]._
 ## Specifications
 
 - **Hole diameter**: ~1" [t228] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rubber insert size**: 8" right & 3" up [t228] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

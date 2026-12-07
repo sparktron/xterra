@@ -92,7 +92,9 @@ _Procedure reported by [t180]._
 ## Specifications
 
 - **C200k Bolt Count**: 8 bolts [t411] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **M226 Bolt Count**: 12 bolts [t411] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

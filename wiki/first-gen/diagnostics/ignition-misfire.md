@@ -100,7 +100,9 @@ _Procedure reported by [t2124]. Photos of this job are in the source: <https://w
 ## Specifications
 
 - **Mechanic labor cost estimate**: $300~ [t2124] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Re-manufactured distributor cost range**: $215-260 [t2124] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

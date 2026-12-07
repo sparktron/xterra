@@ -100,7 +100,9 @@ _Procedure reported by [t67]._
 ## Specifications
 
 - **Ignition coil bolt torque**: 4-5 ft-lb (62 in-lb) [t67] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Spark plug torque**: 18 ft-lb [t67] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

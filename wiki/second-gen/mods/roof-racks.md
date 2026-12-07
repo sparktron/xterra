@@ -280,9 +280,13 @@ _Procedure reported by [t635]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Board length**: 8 ft [t941] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bolt grade**: Grade 8 [t941] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Screw length**: 1/2 inch [t869] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Spring nut size**: 3/8 [t941] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

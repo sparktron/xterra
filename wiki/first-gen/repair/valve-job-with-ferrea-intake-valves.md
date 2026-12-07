@@ -52,6 +52,7 @@ _Procedure reported by [t1555]._
 ## Specifications
 
 - **+1mm valve size**: +1mm [t1555] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

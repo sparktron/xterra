@@ -66,7 +66,9 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Lower strut bolt size/type**: Metric flange bolt (likely M12) [t945] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Optimal Brake Year for 17" Wheels**: 2006 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

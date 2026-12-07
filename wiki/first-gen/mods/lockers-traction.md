@@ -114,8 +114,11 @@ _Procedure reported by [t1564]._
 ## Specifications
 
 - **Axle gear ratio**: 4.9 [t1564] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Locker spline count**: 33 [t1564] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Spline compatibility (Side gears)**: 31 or 33 [t1352] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

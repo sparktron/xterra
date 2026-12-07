@@ -43,6 +43,7 @@ verification:
 ## Specifications
 
 - **Cost per axle set from Nismo or RuggedRocks**: ~$500 [t2183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

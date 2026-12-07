@@ -49,6 +49,7 @@ _Procedure reported by [t36]._
 ## Specifications
 
 - **Labor Cost**: 60 [t36] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

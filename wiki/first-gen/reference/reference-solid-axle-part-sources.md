@@ -55,6 +55,7 @@ _Procedure reported by [t1476]._
 ## Specifications
 
 - **Bumpstop Price (Est)**: $40 [t1476] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

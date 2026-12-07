@@ -50,7 +50,9 @@ _Procedure reported by [t657]._
 ## Specifications
 
 - **Inlet configuration**: 2 inlets, 1 outlet [t657] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Magnaflow part number**: PN 12580 [t657] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

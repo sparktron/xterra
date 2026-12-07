@@ -53,6 +53,7 @@ _Procedure reported by [t669]._
 ## Specifications
 
 - **Alternative rear axle part number**: C200K [t669] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -933,6 +933,24 @@
     "status": "extracted"
   },
   {
+    "id": "t1272",
+    "source_id": "xterranation-gen1",
+    "url": "https://www.xterranation.org/index.php?threads/plasti-dip-anyone-use-it.6175/",
+    "thread_title": "plasti dip, anyone use it",
+    "author_handle": "RCMIKE",
+    "date_posted": "2014-11-24T18:43:07-0500",
+    "date_scraped": "2026-11-12T20:44:44Z",
+    "type": "discussion",
+    "trust_score": 3,
+    "topics": [
+      "Plasti Dip application and repair",
+      "Plasti-Dip part sources and vendors",
+      "Plasti-Dip target locations on Xterra",
+      "Plasti-Dip vs Bedliner comparison"
+    ],
+    "status": "extracted"
+  },
+  {
     "id": "t1277",
     "source_id": "xterranation-gen1",
     "url": "https://www.xterranation.org/index.php?threads/solid-axle-swap.10110/",

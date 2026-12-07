@@ -187,11 +187,17 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Donor Titan miles**: 112k [t286] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Exhaust inlet size**: 2-2.25" [t286] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Fan shroud part number (Upper)**: #21476-ZS20A [t286] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Muffler part number (Magnaflo)**: 12580 [t286] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rack cost estimate**: $280 [t286] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Thermostat temperature rating**: 170* [t286] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

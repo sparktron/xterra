@@ -50,6 +50,7 @@ _Procedure reported by [t463]._
 ## Specifications
 
 - **Sticker construction type**: Silk-screened 2 color [t463] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

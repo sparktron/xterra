@@ -61,6 +61,7 @@ _Procedure reported by [t874]._
 ## Specifications
 
 - **Recommended Interval**: ~30,000 miles [t3206] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

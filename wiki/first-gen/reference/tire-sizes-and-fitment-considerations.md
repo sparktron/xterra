@@ -50,7 +50,9 @@ _Procedure reported by [t1986]._
 ## Specifications
 
 - **Rim-to-ground distance increase (on 17" rims)**: 6.5 inches to 7 inches [t1986] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire diameter difference**: 1/2 inch [t1986] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

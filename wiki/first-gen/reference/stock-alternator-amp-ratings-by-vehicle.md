@@ -41,6 +41,7 @@ verification:
 ## Specifications
 
 - **Quest upgrade alternator capacity**: 125 Amps [t2096] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

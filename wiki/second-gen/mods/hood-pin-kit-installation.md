@@ -60,6 +60,7 @@ Drill holes, install pins and dimple spots, then create larger holes through the
 ## Specifications
 
 - **.5-inch drill bit**: .5" [t927] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

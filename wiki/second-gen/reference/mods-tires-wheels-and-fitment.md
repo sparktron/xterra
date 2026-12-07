@@ -33,11 +33,11 @@ sources:
 - t740
 - t744
 - t746
-confidence: disputed
+confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 33
+  partial_items: 35
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -218,33 +218,63 @@ _Procedure reported by [t428]._
 ## Specifications
 
 - **Aftermarket offset**: -10mm (or 0) [t428] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Aftermarket tire height**: ~32.6" [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Aftermarket wheel weight**: ~40-60lbs [t428] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **BFG KO D tire weight total (x4)**: 232.8 lbs [t740] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **BFG KO E tire weight total (x4)**: 222.8 lbs [t740] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bolt pattern (metric)**: 6x114.3 [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bolt pattern (SAE)**: 6x4.5 [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Fender stick-out (relative to stock)**: ~1.6" [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Fuel economy loss with upgraded tires**: 2-3 MPG [t744] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Goodyear Duratrack tire weight total (x4)**: 220 lbs [t740] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Inside edge depth (relative to stock)**: ~4mm [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lug nut/nut weight (total)**: ~240lbs [t428] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lug thread size**: 12mm x 1.25 [t428] ([Unverified] single report)
-- **Metzker KM2 tire weight (x1)**: DISPUTED, sources disagree: 60 lbs [t740]; 59 lbs [t740]
+  - Comparison: owner-reported value.
+- **Metzker KM2 tire weight (x1)**: 60 lbs [t740] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Metzker KM2 tire weight (x1)**: 59 lbs [t740] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Nissan S Alloy wheel weight per unit**: 27 lbs lbs [t740] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Outside edge extension (relative to stock)**: ~46mm [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Overall height increase**: ~32.6" [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock backspacing**: ~5.2" [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock offset**: ~30mm [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock steel rim weight per unit**: 38-40 lbs lbs [t740] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock steel tire weight total (x4)**: 152-160 lbs [t740] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock tire height**: ~30.6" [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock tire weight**: ~35lbs [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock wheel width**: 16x7 [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire size**: 285/65R18 [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire weight (Toyo)**: ~58lbs [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total aftermarket assembly weight**: ~392lbs [t428] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total stock assembly weight**: ~240lbs [t428] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -477,20 +477,35 @@ _Procedure reported by [t1063]._
 ## Specifications
 
 - **Angle Iron Size Options**: 3"x3" or 3.5"x3.5" [t1638] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Channel Steel Size**: C8x11.25 [t1638] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cut Angle**: 45* [t1638] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Engine/tranny skid price (Rocky Road)**: $356 [t1411] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front skid price (Rocky Road)**: $139 [t1411] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Material thickness**: 3/16" [t1488] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Plate material thickness**: 3/16" [t1411] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Primary bend angle**: 90° [t1487] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Secondary bend angle (suspected)**: 60° [t1487] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Sheet dimensions**: 4x8 [t1488] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Sheet metal thickness**: 3/16" [t1487] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Sheet metal weight per foot**: 11.5 lbs. [t1487] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Square Tubing Dimensions**: 2"x2" [t1638] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Stock mounting bolt count per side**: 3 bolts on each side and one up front on each side (total 8) [t1419] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Winch capacity fitment**: 8-10k pounds standard, up to 12k possible [t1419] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

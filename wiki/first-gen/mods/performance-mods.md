@@ -266,11 +266,17 @@ _Procedure reported by [t2035]._
 ## Specifications
 
 - **Catalytic converter cost**: $75 per unit [t1089] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Crossover pipe diameter**: 2" [t1917] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Header pipe diameter**: 2.5 inch [t1089] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Muffler size**: 2.25" inch [t1089] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Pipe diameter**: 2.25" inch (ID) [t1089] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Single outlet pipe diameter**: 2.5" [t1917] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

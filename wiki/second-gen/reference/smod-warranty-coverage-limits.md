@@ -41,6 +41,7 @@ verification:
 ## Specifications
 
 - **Time clause**: 8 years / 70,000 miles [t804] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

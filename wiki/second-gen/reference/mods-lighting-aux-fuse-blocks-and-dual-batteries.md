@@ -356,10 +356,15 @@ _Procedure reported by [t157]._
 ## Specifications
 
 - **Factory mic voltage requirement**: 5V [t282] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Main fuse rating for inverter protection**: 175A [t383] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Pin slot locations on harness**: 6, 15, and 16 [t282] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Steering control pins to extract**: 3 [t282] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Wire gauge for main run through firewall**: 4awg [t383] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

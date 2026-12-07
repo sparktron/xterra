@@ -70,13 +70,21 @@ _Procedure reported by [t353]._
 ## Specifications
 
 - **2WD C200K standard ratio**: 2.93 [t353] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **4WD M226 (Auto) ratio**: 3.13 [t353] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **C200K bolt count**: 8 [t353] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Gear ratio**: 3.69 [t669] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **M226 bolt count**: 12 [t353] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Manual X/S/SE M226 ratio**: 3.54 [t353] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Pro-4X Auto M226 ratio**: 3.36 [t353] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Pro-4X Manual M226 ratio**: 3.69 [t353] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

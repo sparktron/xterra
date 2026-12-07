@@ -37,11 +37,11 @@ sources:
 - t492
 - t615
 - t719
-confidence: disputed
+confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 36
+  partial_items: 39
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -337,20 +337,39 @@ _Procedure reported by [t478]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Attachment point**: 4 bolts on the leading edge that attach directly to the roof [t719] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bolt count**: 1 each on either side at the back part where it attaches to the roof rack [t719] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Brand Recommendation**: Odyssey 34R Performance or Extreme [t165] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Brightness**: 20,000LM [t719] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bulb brightness**: 20,000LM [t719] ([Unverified] single report)
-- **Bulb type**: DISPUTED, sources disagree: 9005 (HB3) [t719]; 9007 [t719]
+  - Comparison: owner-reported value.
+- **Bulb type**: 9005 (HB3) [t719] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Bulb type**: 9007 [t719] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cable gauge**: 2-gauge [t166] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Charging Current (Peak)**: ~14 A [t165] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cold Cranking Amps**: 850 CCA [t165] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Group Size**: 24F - 35 [t165] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **OEM Cable gauge equivalent**: 8-gauge [t166] ([Unverified] single report)
-- **Possible stock exhaust pipe outer diameter range**: DISPUTED, sources disagree: 2 1/4" " (inches) [t106]; 2 1/2" " (inches) [t106]
+  - Comparison: owner-reported value.
+- **Possible stock exhaust pipe outer diameter range**: 2 1/4" " (inches) [t106] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Possible stock exhaust pipe outer diameter range**: 2 1/2" " (inches) [t106] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Resting Voltage**: 12.8 V - 13.5 V [t165] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock exhaust pipe outer diameter**: 2" " (inches) [t106] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Terminal Configuration**: 4-Terminal / Top-Front Setup [t165] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

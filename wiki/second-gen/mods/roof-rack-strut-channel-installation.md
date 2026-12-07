@@ -70,6 +70,7 @@ _Procedure reported by [t271]._
 ## Specifications
 
 - **Webbing length per side**: 12 inches [t271] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

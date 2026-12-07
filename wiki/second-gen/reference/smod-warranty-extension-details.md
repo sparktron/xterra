@@ -43,6 +43,7 @@ verification:
 ## Specifications
 
 - **Warranty mileage limit**: 100,000 [t808] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

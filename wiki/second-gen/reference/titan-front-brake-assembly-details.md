@@ -47,6 +47,7 @@ verification:
 ## Specifications
 
 - **Pressure Sensor Count on M/C**: 2 (with one sensor from junk yard) [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

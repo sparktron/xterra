@@ -49,7 +49,9 @@ _Procedure reported by [t685]._
 ## Specifications
 
 - **0.5" Spacer Thickness**: 0.5 inches [t685] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total Lift Potential**: ~3 inches (with 2.5" preload) [t685] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

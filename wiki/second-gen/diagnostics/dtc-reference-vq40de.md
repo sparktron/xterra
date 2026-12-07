@@ -255,7 +255,9 @@ _Procedure reported by [t327]._
 ## Specifications
 
 - **Idle RPM range**: 600-800 rpm [t485] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Low idle threshold**: < 500 rpm [t485] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

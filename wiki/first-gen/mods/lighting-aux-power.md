@@ -131,11 +131,11 @@ sources:
 - t2327
 - t2332
 - t2333
-confidence: disputed
+confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 76
+  partial_items: 77
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -759,10 +759,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 ## Specifications
 
-- **Antenna length**: DISPUTED, sources disagree: 4' [t2332]; 3' [t2332]
+- **Antenna length**: 4' [t2332] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Antenna length**: 3' [t2332] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Pilot hole size**: 1/32"-1/16" [t2332] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Reflector hole size (target)**: 1.5 inches [t1851] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Screw size increase**: 1/32"-1/16" [t2332] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

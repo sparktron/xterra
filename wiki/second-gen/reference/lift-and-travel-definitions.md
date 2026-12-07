@@ -84,8 +84,11 @@ _Procedure reported by [t553]._
 ## Specifications
 
 - **Front suspension travel limit**: 9 inches [t553] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Minimum recommended droop**: 2 to 2.5 inches [t553] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Single wheel articulation lift**: 22 inches [t553] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
