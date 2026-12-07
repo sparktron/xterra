@@ -49,6 +49,7 @@ _Procedure reported by [t1419]._
 ## Specifications
 
 - **Front ride height loss**: 2" [t1419] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

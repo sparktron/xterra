@@ -49,7 +49,9 @@ _Procedure reported by [t140]._
 ## Specifications
 
 - **Part number**: #660 (or Niss047BXterra) [t140] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Price per pair**: $330 each set [t140] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

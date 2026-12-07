@@ -56,6 +56,7 @@ _Procedure reported by [t246]._
 ## Specifications
 
 - **Pathfinder CV axle part number**: NI-8354 [t261] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

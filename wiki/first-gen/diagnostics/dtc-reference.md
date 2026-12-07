@@ -204,7 +204,9 @@ _Procedure reported by [t1316]._
 ## Specifications
 
 - **Code for rough idle/stalling**: P1320 [t1303] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Injector price per unit**: $236 [t1316] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

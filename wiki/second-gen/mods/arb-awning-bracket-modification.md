@@ -49,7 +49,9 @@ _Procedure reported by [t271]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Distance above slots**: 7/8" [t271] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Hole diameter**: 1/4" [t271] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

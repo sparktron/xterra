@@ -55,7 +55,9 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Lower Arm Washer Part Number**: 54559-1Z600 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Upper Arm Nut Part Number**: 08918-6441A [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

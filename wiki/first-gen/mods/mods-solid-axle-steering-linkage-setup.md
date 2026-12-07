@@ -62,6 +62,7 @@ _Procedure reported by [t1476]._
 ## Specifications
 
 - **Joint Size**: 1/2 ton [t1476] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

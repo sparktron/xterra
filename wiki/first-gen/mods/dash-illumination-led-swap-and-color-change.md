@@ -71,7 +71,9 @@ _Procedure reported by [t2218]._
 ## Specifications
 
 - **Bulb base size (stock)**: #74 [t2218] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Sandpaper grit**: 220 [t2218] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

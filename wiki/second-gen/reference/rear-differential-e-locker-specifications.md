@@ -74,7 +74,9 @@ _Procedure reported by [t669]._
 ## Specifications
 
 - **Front Differential Viscosity**: 75W-90 or 80W-90 [t3206] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Differential (Earlier Pro-4X) Viscosity**: 75W-140 [t3206] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

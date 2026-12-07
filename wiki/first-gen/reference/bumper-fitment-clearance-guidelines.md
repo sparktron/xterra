@@ -49,7 +49,9 @@ _Procedure reported by [t1419]._
 ## Specifications
 
 - **Minimum clearance**: 1/2" [t1419] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Preferred clearance**: 3/4" [t1419] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

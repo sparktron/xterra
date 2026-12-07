@@ -65,6 +65,7 @@ _Procedure reported by [t2226]._
 ## Specifications
 
 - **Connector part number**: PL259-59-4 [t2226] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

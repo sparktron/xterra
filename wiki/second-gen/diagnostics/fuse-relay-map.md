@@ -54,6 +54,7 @@ _Procedure reported by [t580]._
 ## Specifications
 
 - **Trailer plug light fuse rating**: 10 amp [t580] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

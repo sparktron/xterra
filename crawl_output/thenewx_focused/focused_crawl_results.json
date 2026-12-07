@@ -1,0 +1,53 @@
+{
+  "pages": [],
+  "emails": [],
+  "phones": [],
+  "links": [],
+  "files": [],
+  "resources": [],
+  "downloads": [],
+  "errors": [
+    {
+      "url": "https://www.thenewx.org/forums/electrical.12/",
+      "error": "render_failed:Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.thenewx.org/forums/electrical.12/\", waiting until \"domcontentloaded\"\n"
+    }
+  ],
+  "assets": [],
+  "outcomes": [],
+  "summary": {
+    "fetched": 1,
+    "skipped_by_filter": 0,
+    "skipped_by_robots": 0,
+    "skipped_by_allowlist": 0,
+    "retries": 6,
+    "failed": 1,
+    "downloaded": 0,
+    "deduped": 0,
+    "rendered": 0,
+    "render_failed": 1,
+    "blocked_browser_requests": 1,
+    "pages": 0,
+    "links": 0,
+    "resources": 0,
+    "files": 0,
+    "downloads": 0,
+    "errors": 1
+  },
+  "budgets": {
+    "limits": {
+      "requests": 10000,
+      "frontier": 10000,
+      "assets": 10000,
+      "bytes": 1073741824,
+      "elapsed_s": 3600.0
+    },
+    "used": {
+      "requests": 13,
+      "frontier": 1,
+      "assets": 0,
+      "bytes": 16032,
+      "elapsed_s": 113.61996537000232
+    },
+    "outcome": null
+  }
+}

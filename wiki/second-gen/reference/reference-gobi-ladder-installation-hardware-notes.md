@@ -47,6 +47,7 @@ verification:
 ## Specifications
 
 - **Ball Socket Price (per unit)**: $1.48 [t415] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

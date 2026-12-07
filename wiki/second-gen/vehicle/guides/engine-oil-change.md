@@ -11,13 +11,13 @@
 
 ## Specifications
 
+See [2013 factory engine specifications](../../known-facts/engine.md) for oil capacities, viscosity and oil filter torque [S1]. For other model years, check the [oil change reference](../oil-change.md) and the manual for your vehicle.
+
 | Item | Value | Source |
 |---|---|---|
-| Capacity, drain and refill with filter | 5.1 L, 5-3/8 US qt | [S1][S3] |
-| Capacity without filter | 4.8 L, 5-1/8 US qt | [S1][S3] |
-| Oil | SAE 5W-30 with the API Certification Mark; the 2013 manual recommends Genuine Nissan Ester Oil | [S1] |
+| Oil | Use oil with the API Certification Mark. The 2013 manual recommends Genuine Nissan Ester Oil. | [S1] |
 | Drain plug | 34.3 N·m (25 ft-lb), new washer every time | [S2] |
-| Oil filter | Hand-tight until the gasket touches, then 2/3 turn more, or 17.7 N·m (13 ft-lb) | [S1] |
+| Oil filter | Hand-tight until the gasket touches, then 2/3 turn more, or use the factory torque listed above. | [S1] |
 | Oil pressure switch, if removed | 14.7 N·m (11 ft-lb) | [S2] |
 | Lower oil pan bolts, if removed | 9.0 N·m (80 in-lb) | [S2] |
 
@@ -41,7 +41,7 @@ Nissan's filter has a built-in pressure relief valve. Use a Genuine Nissan filte
 6. Loosen the filter with the filter wrench. One owner reaches it from the passenger side, lying with his right hip next to the right front tire [S4]. Keep oil off the drive belt and wipe up any that lands on the engine [S1].
    - **Tip:** once the filter is loose, slip a small kitchen trash bag over your hand and spin the filter off inside the bag. It catches almost all the mess [S4].
 7. Wipe the filter's mounting surface clean. Oil the new filter's seal and screw it on by hand until it touches, then turn it 2/3 turn more [S1].
-8. Refill with oil through the filler. The refill amount depends on oil temperature and how long it drained, so use 5-3/8 qt as a guide and finish with the dipstick [S1].
+8. Refill with oil through the filler. The refill amount depends on oil temperature and how long it drained. Start with the listed factory capacity for your filter condition and finish with the dipstick [S1].
 9. Start the engine, check that the oil pressure warning goes out, and check the plug and filter for leaks [S1][S4].
 10. Stop the engine, wait **more than 10 minutes**, and check the dipstick. The level must be between L and H. Do not overfill [S1].
 11. Refit the access door [S1].

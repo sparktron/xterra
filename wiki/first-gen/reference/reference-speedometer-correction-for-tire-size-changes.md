@@ -44,6 +44,7 @@ verification:
 ## Specifications
 
 - **Speedometer error correction for running 33-inch tires**: ~7-8 mph [t2183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

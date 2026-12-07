@@ -49,6 +49,7 @@ _Procedure reported by [t1483]._
 ## Specifications
 
 - **Metric bolt class (standard)**: 8.8 [t1483] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

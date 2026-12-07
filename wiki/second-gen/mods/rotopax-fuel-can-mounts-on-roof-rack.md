@@ -49,7 +49,9 @@ _Procedure reported by [t271]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **PVC pipe size**: 3/4" [t271] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rod diameter**: 3/8" [t271] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

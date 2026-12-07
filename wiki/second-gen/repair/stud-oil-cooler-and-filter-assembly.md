@@ -50,6 +50,7 @@ _Procedure reported by [t91]._
 ## Specifications
 
 - **Stud torque**: 35 ft. lb [t91] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

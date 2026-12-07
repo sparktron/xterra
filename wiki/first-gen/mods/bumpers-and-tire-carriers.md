@@ -117,13 +117,21 @@ _Procedure reported by [t1487]. Photos of this job are in the source: <https://w
 ## Specifications
 
 - **C-channel length**: 30" [t1487] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Circular plate thickness**: 3/8" [t1487] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Hinge mount thickness**: 2 3/8" [t1487] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Main frame bar length**: 42" [t1487] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Support bars size**: 16" [t1487] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Swing arm hoop height**: 18" [t1487] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Swing arm hoop width**: 1 3/4" [t1487] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire carrier tube size**: 3" x 5" [t1638] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

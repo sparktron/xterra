@@ -43,8 +43,11 @@ verification:
 ## Specifications
 
 - **Flywheel diameter**: Same as Z31 [t1997] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Input shaft compatibility**: Z31 spec [t1997] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Pilot bearing compatibility**: Z31 spec [t1997] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

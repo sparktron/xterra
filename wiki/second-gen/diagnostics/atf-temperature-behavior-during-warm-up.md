@@ -41,6 +41,7 @@ _No verified summary yet._
 ## Specifications
 
 - **Engine coolant thermostat open point**: 165F [t25] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

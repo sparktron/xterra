@@ -96,8 +96,11 @@ _Procedure reported by [t2125]. Photos of this job are in the source: <https://w
 ## Specifications
 
 - **Cross Shaft to Spacer Clearance**: 0.006-0.020 inches [t2125] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Inter-Cam Spacing Gap**: 0.145-0.165 inches [t2125] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Max Left/Right Difference**: 0.010 inch [t2125] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -43,7 +43,9 @@ verification:
 ## Specifications
 
 - **(9) optional M205 flange seals**: #38542N [t248] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Snap rings for axles (larger on 3-rib)**: $3-$5 each [t248] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

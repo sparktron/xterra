@@ -176,6 +176,24 @@ def spec_value_grounded(spec, text: str) -> bool:
 
 # The per-post header crawl.build_chunks writes: "### Post 24 by name (2013-11-23)", or "... (part)".
 POST_HEADER = re.compile(r"^### Post \d+\b.*$", re.M)
+_NUMBERED_POST = re.compile(r"^### Post (\d+) by [^\n]*$", re.M)
+
+
+def post_bodies(text: str, posts: list[int]) -> str | None:
+    """Select only the bodies of the claimed posts. Reject absent or ambiguous provenance."""
+    if not posts:
+        return None
+    headers = list(_NUMBERED_POST.finditer(text))
+    wanted = set(posts)
+    bodies: dict[int, list[str]] = {}
+    for i, header in enumerate(headers):
+        number = int(header[1])
+        end = headers[i + 1].start() if i + 1 < len(headers) else len(text)
+        if number in wanted and (body := text[header.end():end].strip()):
+            bodies.setdefault(number, []).append(body)
+    if set(bodies) != wanted:
+        return None
+    return "\n\n".join(body for parts in bodies.values() for body in parts)
 
 
 def grounded_years(years: list[int], text: str) -> list[int]:
@@ -217,6 +235,12 @@ def _flags(items: Iterable[str], source: str) -> list[bool]:
 def ground_fact(fact: Fact, text: str) -> dict:
     """Per-item grounding and copy flags, index-aligned with the lists inside `fact`."""
     return {
+        "conditions": [bool(grounded_terms([condition], POST_HEADER.sub("", text)))
+                       for condition in fact.conditions],
+        "outcome": fact.outcome is None or (
+            not fact.outcome.duration
+            or bool(grounded_terms([fact.outcome.duration], POST_HEADER.sub("", text)))
+        ),
         "specs": [spec_value_grounded(s, text) for s in fact.specs],
         "parts": [part_grounded(p.part_number, text) if p.part_number else True for p in fact.parts],
         "dtcs": [dtc_grounded(d.code, text) for d in fact.dtcs],

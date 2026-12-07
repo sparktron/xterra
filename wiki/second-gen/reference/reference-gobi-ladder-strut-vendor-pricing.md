@@ -39,7 +39,9 @@ _No verified summary yet._
 ## Specifications
 
 - **Industrial Vendor Price (per strut)**: $18 [t415] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Specialty Vendor Price**: $109.00 [t415] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

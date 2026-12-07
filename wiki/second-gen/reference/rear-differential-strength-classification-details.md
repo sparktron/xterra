@@ -55,7 +55,9 @@ _Procedure reported by [t669]._
 ## Specifications
 
 - **Axle family classification**: D44 variant [t669] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Family classification**: D44 variant [t669] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

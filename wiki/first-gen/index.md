@@ -5,13 +5,24 @@ This section covers only the First generation (WD22), 2000-2004. The Second gene
 
 Status: `not-started` means no verified source has contributed yet; `guide only` means the topic has a hand-written guide but no forum thread has contributed yet.
 
+## Known facts
+
+[Factory service manual tables](known-facts/index.md)
+
 Model years, trims, paint codes, dimensions, fluids and part numbers: [Xterra reference](vehicle/index.md) (hand-curated from Nissan, EPA and NHTSA sources; the topics below are built from forum threads).
+
+## Guides
 
 Step-by-step maintenance, repair and upgrade guides: [Guides](vehicle/guides/index.md) (hand-written from the factory service manual and forum write-ups; every step and number cites its source). The Guide column below links the guide for a topic; the topic page holds what the pipeline extracted from forum threads.
 
+## Field notes
+
+[Factory conflicts and source disputes](conflicts-and-disputes.md)
+[Pending safety values and factory evidence](manual-comparison.md)
+
 Also in this section: [pending verification](pending_verification.md) (safety values not yet confirmed), [open questions](open_questions.md) (gaps, disputes and withheld items), [interchange](interchange.md) (what is shared with the Frontier and Titan) and [parts diagrams](parts_diagrams.md) (links to diagrams and photos).
 
-## Diagnostics & Troubleshooting
+### Diagnostics & Troubleshooting
 
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
@@ -52,7 +63,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Transmission and transfer case problems](diagnostics/transmission-transfer-case-issues.md) | [Guide](vehicle/guides/transmission-transfer-case-issues.md) | community-consensus | 2 |
 | [Transmission pressure control solenoid codes](diagnostics/transmission-pressure-control-solenoid-codes.md) |  | [Unverified] | 1 |
 
-## Maintenance
+### Maintenance
 
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
@@ -86,7 +97,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Water pump and cam seal service during belt change](maintenance/water-pump-and-cam-seal-service-during-belt-change.md) |  | [Unverified] | 1 |
 | Wheel bearings and hubs | [Guide](vehicle/guides/wheel-bearing-service.md) | guide only | 0 |
 
-## Repair Procedures
+### Repair Procedures
 
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
@@ -192,7 +203,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Valve cover gasket replacement](repair/valve-cover-gasket-replacement.md) |  | community-consensus | 2 |
 | [Valve job with Ferrea intake valves](repair/valve-job-with-ferrea-intake-valves.md) |  | [Unverified] | 1 |
 
-## Modifications & Off-Road Builds
+### Modifications & Off-Road Builds
 
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
@@ -268,7 +279,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Leather treatment and repair options](mods/leather-treatment-and-repair-options.md) |  | [Unverified] | 1 |
 | [LED DRL Ring Headlights and Blinkers](mods/led-drl-ring-headlights-and-blinkers.md) |  | [Unverified] | 1 |
 | [Lift kits, torsion bar cranks and body lifts](mods/lift-kits.md) | [Guide](vehicle/guides/lift-kits.md) | community-consensus | 9 |
-| [Lighting and auxiliary wiring](mods/lighting-aux-power.md) |  | disputed | 14 |
+| [Lighting and auxiliary wiring](mods/lighting-aux-power.md) |  | community-consensus | 14 |
 | [Lockers and traction aids](mods/lockers-traction.md) |  | community-consensus | 5 |
 | [Lockers and traction aids (Independent Wiring)](mods/lockers-and-traction-aids-independent-wiring.md) |  | [Unverified] | 1 |
 | [LSD Super Pack Modification](mods/lsd-super-pack-modification.md) |  | [Unverified] | 1 |
@@ -277,7 +288,8 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [OBA (On Board Air) compressor wiring setup](mods/oba-on-board-air-compressor-wiring-setup.md) |  | [Unverified] | 1 |
 | [Overdrive button relocation](mods/overdrive-button-relocation.md) |  | [Unverified] | 1 |
 | [Overhead console swap and modification](mods/overhead-console-swap-and-modification.md) |  | [Unverified] | 1 |
-| [Plasti Dip application and repair](mods/plasti-dip-application-and-repair.md) |  | [Unverified] | 1 |
+| [Plasti Dip application and repair](mods/plasti-dip-application-and-repair.md) |  | community-consensus | 2 |
+| [Plasti-Dip vs Bedliner comparison](mods/plasti-dip-vs-bedliner-comparison.md) |  | [Unverified] | 1 |
 | [Power steering bypass and pump removal](mods/power-steering-bypass-and-pump-removal.md) |  | [Unverified] | 1 |
 | [R34 Nissan Skyline radiator swap](mods/r34-nissan-skyline-radiator-swap.md) |  | [Unverified] | 1 |
 | [R34 Radiator Cooling Performance](mods/r34-radiator-cooling-performance.md) |  | [Unverified] | 1 |
@@ -334,7 +346,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Wheel fitment and bolt pattern adaptation](mods/wheel-fitment-and-bolt-pattern-adaptation.md) |  | [Unverified] | 1 |
 | Winches and recovery gear |  | not-started | 0 |
 
-## Reference Data
+### Community specifications and fitment
 
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
@@ -449,6 +461,8 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Parts diagrams](reference/parts-diagrams.md) |  | community-consensus | 3 |
 | [Parts diagrams (Engine Bay)](reference/parts-diagrams-engine-bay.md) |  | [Unverified] | 1 |
 | [Parts diagrams and locations](reference/parts-diagrams-and-locations.md) |  | [Unverified] | 1 |
+| [Plasti-Dip part sources and vendors](reference/plasti-dip-part-sources-and-vendors.md) |  | [Unverified] | 1 |
+| [Plasti-Dip target locations on Xterra](reference/plasti-dip-target-locations-on-xterra.md) |  | [Unverified] | 1 |
 | [Power steering fluid level and foam issues](reference/power-steering-fluid-level-and-foam-issues.md) |  | [Unverified] | 1 |
 | [Power steering hose pressure switch variations](reference/power-steering-hose-pressure-switch-variations.md) |  | [Unverified] | 1 |
 | [Power steering hose routing and types](reference/power-steering-hose-routing-and-types.md) |  | [Unverified] | 1 |

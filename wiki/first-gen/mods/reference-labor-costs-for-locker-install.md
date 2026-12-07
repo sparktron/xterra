@@ -41,7 +41,9 @@ verification:
 ## Specifications
 
 - **Shop install cost (per axle)**: $450 [t1916] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Shop labor rate**: ~$75 per hour [t1916] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

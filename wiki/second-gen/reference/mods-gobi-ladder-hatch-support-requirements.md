@@ -49,6 +49,7 @@ _Procedure reported by [t415]._
 ## Specifications
 
 - **Stock Strut Capacity**: 145 lbs. [t415] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

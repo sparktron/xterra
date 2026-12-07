@@ -41,7 +41,9 @@ verification:
 ## Specifications
 
 - **Speed at which difference is noticeable**: 80mph [t606] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Typical error margin**: ~3% off [t606] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

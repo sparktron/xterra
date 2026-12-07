@@ -84,10 +84,15 @@ _Procedure reported by [t2183]._
 ## Specifications
 
 - **Calculated ratio for 33-inch tires (mathematical)**: 5.16 [t2183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock front tire diameter**: 29.6" [t2183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock rear differential ratio (V6)**: 4.63 [t2183] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Target gear for 33-inch tires to restore stock feel**: 5.142 [t2183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Target gear for 35-inch tires**: 5.47 [t2183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

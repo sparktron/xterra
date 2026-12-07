@@ -71,8 +71,11 @@ _Procedure reported by [t926]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Cobra Head ID**: 3" ID [t926] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Flexible Hose Length (approx)**: < 1 foot [t926] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Hoseclamps Quantity**: (4) [t926] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

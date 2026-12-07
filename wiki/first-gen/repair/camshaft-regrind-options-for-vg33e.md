@@ -51,7 +51,9 @@ _Procedure reported by [t1555]._
 ## Specifications
 
 - **Alternative Grind pattern**: 256H [t1555] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Grind pattern**: 131H [t1555] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

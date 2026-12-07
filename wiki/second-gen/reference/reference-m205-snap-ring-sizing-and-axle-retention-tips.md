@@ -51,6 +51,7 @@ _Procedure reported by [t248]._
 ## Specifications
 
 - **(2) Cotter Pins**: #40073-0L700 [t248] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

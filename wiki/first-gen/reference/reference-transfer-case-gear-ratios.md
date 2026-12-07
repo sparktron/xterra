@@ -61,6 +61,7 @@ _Procedure reported by [t2183]._
 ## Specifications
 
 - **Recommended gear for crawler setup in transfer case**: 5.13 [t2183] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

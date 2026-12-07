@@ -53,6 +53,7 @@ _Procedure reported by [t140]._
 ## Specifications
 
 - **Lift Height (approximate)**: 1.5 to 2 inches [t140] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

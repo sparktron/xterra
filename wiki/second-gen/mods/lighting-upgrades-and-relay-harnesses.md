@@ -58,15 +58,25 @@ _Procedure reported by [t760]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Bulb type**: 9007 [t760] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Factory High Beam amp load**: 7.08 amps [t760] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Factory Low Beam amp load**: 4.58 amps [t760] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Main power wire gauge**: 2-gauge [t760] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Relay amp rating**: 40 Amp [t760] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Relay quantity needed**: 2 [t760] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Splitter output wires**: 10-gauge [t760] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Upgraded High Beam amp load (Hella)**: 8.33 amps [t760] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Upgraded Low Beam amp load (Hella)**: 6.67 amps [t760] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Wire length per pack**: 15 feet [t760] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

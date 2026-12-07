@@ -74,6 +74,7 @@ _Procedure reported by [t1483]. Photos of this job are in the source: <https://w
 ## Specifications
 
 - **Bumper lift height**: 2 inches [t1483] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

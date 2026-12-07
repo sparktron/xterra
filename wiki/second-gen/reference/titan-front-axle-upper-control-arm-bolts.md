@@ -52,6 +52,7 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Upper Arm Bolt Part Number**: 40178-7S010 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

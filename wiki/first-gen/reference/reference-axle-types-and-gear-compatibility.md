@@ -63,7 +63,9 @@ _Procedure reported by [t2183]._
 ## Specifications
 
 - **Gear ratio for 37-inch tires on a solid axle swap (SAS)**: 5.13 [t2183] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lowest gear ratio fitting in stock front diffs**: 5.142 [t2183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -50,6 +50,7 @@ _Procedure reported by [t1691]. Photos of this job are in the source: <https://w
 ## Specifications
 
 - **Strut bolt size**: 13mm [t1691] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

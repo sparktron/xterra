@@ -95,9 +95,13 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Front Differential Type**: 3-Rib Titan M205 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Gear Ratio**: 4.56 [t247] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Axle Housing Code**: M226 [t247] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Gear Ratio**: 4.56 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -49,7 +49,9 @@ _Procedure reported by [t140]._
 ## Specifications
 
 - **Common shim angles used**: 2 to 4 degrees [t140] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Shim angle per inch of lift**: 1 degree [t140] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

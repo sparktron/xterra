@@ -49,8 +49,11 @@ _Procedure reported by [t183]._
 ## Specifications
 
 - **Slot Length**: ~4" " [t183] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Slot Width**: 1/4-3/8" " [t183] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stagger Interval**: 4" " [t183] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

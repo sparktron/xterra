@@ -51,6 +51,7 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Caliper Bracket Bolt Part Number**: 41014-7S010 [t247] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

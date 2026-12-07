@@ -47,6 +47,7 @@ Assess the likelihood of rear diff issues as a minority compared to those who bu
 ## Specifications
 
 - **Failure rate descriptor**: Much lower than R180 [t669] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

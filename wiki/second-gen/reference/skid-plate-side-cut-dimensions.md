@@ -49,6 +49,7 @@ _Procedure reported by [t183]._
 ## Specifications
 
 - **Side Cut Length**: 6-8" " [t183] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

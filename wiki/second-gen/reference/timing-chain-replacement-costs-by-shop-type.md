@@ -42,8 +42,11 @@ verification:
 ## Specifications
 
 - **Local Nissan Dealer**: $1400 (including parts) [t990] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Mobile Mechanic**: $712 (not including parts) [t990] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Smaller Local Shop**: $1200 (including parts) [t990] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

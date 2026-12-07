@@ -41,6 +41,7 @@ verification:
 ## Specifications
 
 - **Tire brand**: Ko2 [t544] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

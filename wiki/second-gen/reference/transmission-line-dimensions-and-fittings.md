@@ -49,6 +49,7 @@ _Procedure reported by [t786]._
 ## Specifications
 
 - **OEM hard line size**: 5/16" [t786] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

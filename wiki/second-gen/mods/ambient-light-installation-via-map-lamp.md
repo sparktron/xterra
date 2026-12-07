@@ -97,6 +97,7 @@ _Procedure reported by [t984]. Photos of this job are in the source: <https://ww
 ## Specifications
 
 - **Bic pen end piece cut length**: 1/16 inch [t984] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -249,19 +249,21 @@ def test_verifier_disagreement_withholds_claims_and_whole_procedures(cfg, conn, 
     assert "21mm socket" not in page and "number not found in source" in oq     # "21" is not in this source
 
 
-def test_agreeing_threads_are_consensus_and_disputes_are_withheld(cfg, conn, tmp_path):
+def test_agreeing_threads_are_consensus_and_disputes_publish_marked(cfg, conn, tmp_path):
     add_notes(cfg, conn, tmp_path, [
         ("a", "Write-up a on a 2008 lower arm: torque the inner pivot bolt to 83 ft-lb on the lower arm. " * 6, "alice"),
-        ("b", "Write-up b on a 2009 lower arm: torque the inner pivot bolt to 83 ft-lb on the lower arm. " * 6, "bob"),
-        ("c", "Write-up c on a 2010 lower arm: the inner pivot bolt torque I used was 90 ft-lb on the lower arm. " * 6, "carol"),
+        ("b", "Write-up b on a 2008 lower arm: torque the inner pivot bolt to 83 ft-lb on the lower arm. " * 6, "bob"),
+        ("c", "Write-up c on a 2008 lower arm: the factory inner pivot bolt torque is 90 ft-lb on the lower arm. " * 6, "carol"),
     ])
-    answers = [("Write-up a", {"relevant": True, "facts": [arm_fact(specs=[spec("83", "torque the inner pivot bolt to 83 ft-lb")], parts=[], diagram_links=[])]}),
-               ("Write-up b", {"relevant": True, "facts": [arm_fact(specs=[spec("83", "torque the inner pivot bolt to 83 ft-lb")], parts=[], diagram_links=[])]}),
-               ("Write-up c", {"relevant": True, "facts": [arm_fact(specs=[spec("90", "inner pivot bolt torque I used was 90 ft-lb")], parts=[], diagram_links=[])]})]
+    answers = [("Write-up a", {"relevant": True, "facts": [arm_fact(specs=[spec("83", "torque the inner pivot bolt to 83 ft-lb", item="Factory inner pivot bolt torque")], parts=[], diagram_links=[], years=[2008])]}),
+               ("Write-up b", {"relevant": True, "facts": [arm_fact(specs=[spec("83", "torque the inner pivot bolt to 83 ft-lb", item="Factory inner pivot bolt torque")], parts=[], diagram_links=[], years=[2008])]}),
+               ("Write-up c", {"relevant": True, "facts": [arm_fact(specs=[spec("90", "factory inner pivot bolt torque is 90 ft-lb", item="Factory inner pivot bolt torque")], parts=[], diagram_links=[], years=[2008])]})]
     extract_and_verify(cfg, conn, answers)
     export(cfg, conn)
     page = page_text(cfg)
-    assert "DISPUTED" not in page and "83 ft-lb" not in page and "90 ft-lb" not in page    # a dispute on a safety value is not published
+    assert "83 ft-lb [t1, t2] ([Unverified] · DISPUTED" in page
+    assert "90 ft-lb [t3] ([Unverified] · DISPUTED" in page
+    assert check_wiki(cfg, conn) == []
     assert "sources disagree" in (gen2(cfg) / "pending_verification.md").read_text()
     assert "disputed" in page
 
@@ -1982,3 +1984,108 @@ def test_qa_refuses_renderer_that_omits_safety_banner(cfg, conn, tmp_path, monke
     page = cfg.wiki_dir / "second-gen/repair/control-arms-bushings.md"
     page.write_text(broken(export_module.PageModel(**model))[0] + "\n")
     assert any("without warning banner" in v for v in check_wiki(cfg, conn))
+
+
+def test_factory_axle_conflict_disputes_and_qa_warning(cfg, conn, tmp_path):
+    from xw.manual import ManualFact, _dump
+
+    strict(cfg)
+    store = cfg.root / "facts/manual/second-gen/driveline.yaml"
+    store.parent.mkdir(parents=True)
+    store.write_text(_dump([
+        ManualFact(component=component, variant=f"{axle}, approximate capacity", measure="capacity",
+                   value=value, unit="L", generation="second-gen", year=2013, section="MA",
+                   page=13, status="text-verified")
+        for component, axle, value in (("Front differential", "R180A", "0.85"),
+                                      ("Rear differential", "C200", "1.6"))
+    ]), encoding="utf-8")
+    examples = [
+        ("a", "R180A front diff capacity", "1.6", "L"),
+        ("b", "front differential R180A capacity", "0.85", "L"),
+        ("c", "C200 rear differential capacity", "1.6", "L"),
+        ("d", "Lift height", "2", "in"),
+        ("e", "Lift height", "3", "in"),
+    ]
+    source_line = lambda label, value, unit: f"2013 Xterra {label} is {value} {unit}. "
+    add_notes(cfg, conn, tmp_path, [
+        (name, f"Report {name}: " + source_line(label, value, unit) * 6, name)
+        for name, label, value, unit in examples
+    ])
+    extract_and_verify(cfg, conn, [
+        (f"Report {name}", {"relevant": True, "facts": [arm_fact(
+            topic="Fluids and capacities" if name == "b" else "Control arms and bushings",
+            category="reference" if name == "b" else "repair",
+            specs=[dict(item=label, value=value, unit=unit, evidence=source_line(label, value, unit).strip())],
+            years=[2013], parts=[], steps=[], diagram_links=[])]})
+        for name, label, value, unit in examples
+    ])
+    export(cfg, conn)
+    page_path = gen2(cfg) / "repair" / "control-arms-bushings.md"
+    page = page_path.read_text()
+    report = json.loads((gen2(cfg) / "conflicts-and-disputes.json").read_text())
+    assert "1.6 L [t1] ([Unverified] · DISPUTED: sources disagree · CONFLICTS WITH MANUAL)" in page
+    alternate = gen2(cfg) / "reference" / "fluid-capacities.md"
+    assert "0.85 L [t2] ([Unverified] · DISPUTED: sources disagree)" in alternate.read_text()
+    assert "All sourced versions" in page and "All sourced versions" in alternate.read_text()
+    assert "1.6 L [t3] (factory manual match)" in page
+    assert "Factory reference: **0.85 L** · 2013 FSM MA-13" in page
+    assert report["counts"]["conflicts with manual"] == 1
+    assert report["counts"]["sources disagree"] == 2
+    assert "DISPUTED" not in "\n".join(line for line in page.splitlines() if "Lift height" in line)
+    assert check_wiki(cfg, conn) == []
+    page_path.write_text(page.replace(" · CONFLICTS WITH MANUAL", ""))
+    assert any("rendered page differs" in issue for issue in check_wiki(cfg, conn))
+
+
+def test_equivalent_units_and_unknown_context_keep_distinct_meanings():
+    from xw.spec_compare import equivalent, identify
+
+    assert equivalent(("49", "N·m"), ("36", "ft-lb"))
+    assert not equivalent(("49", "N·m"), ("36", "in-lb"))
+    assert not equivalent(("0.85", "L"), ("1", "liters"))
+    assert not equivalent(("1.6", "L"), ("0.85", "L"))
+    assert identify("front differential capacity", "", "front differential capacity is 1.6 L", (2013,), [], ()) is None
+    assert identify("C200 rear differential capacity", "", "C200 rear differential capacity is 1.6 L", (), [], ()) is None
+    switch = identify("Engine oil pressure switch torque", "", "VQ40DE engine oil pressure switch torque",
+                      (2013,), ["VQ40DE"], ())
+    assert switch.measure == "torque"
+
+
+def test_model_mapping_is_a_separate_verifier_claim():
+    from xw.schemas import Fact
+    from xw.verify import claims_for_fact
+
+    s = spec("83", "Apply 83 ft-lb to the oil filter", item="Filter tightening figure")
+    s["mapping"] = {"component": "Engine oil filter", "measure": "torque", "variant": "VQ40DE"}
+    claims = dict(claims_for_fact(Fact.model_validate(arm_fact(specs=[s]))))
+    assert "83 ft-lb" in claims["spec:0"]
+    assert "VQ40DE" in claims["spec-map:0"]
+
+
+def test_model_mapping_cannot_confirm_safety_without_its_own_verdict(cfg, conn, tmp_path):
+    from xw.manual import ManualFact, _dump
+
+    strict(cfg)
+    path = cfg.root / "facts/manual/second-gen/engine.yaml"
+    path.parent.mkdir(parents=True)
+    path.write_text(_dump([
+        ManualFact(component="Engine oil filter", variant="VQ40DE", measure="torque", value="17.7",
+                   unit="N·m", generation="second-gen", year=2013, section="MA", page=21,
+                   status="text-verified")
+    ]), encoding="utf-8")
+    evidence = "The 2013 VQ40DE oil filter torque is 17.7 N·m."
+    add_notes(cfg, conn, tmp_path, [("filter", (evidence + " ") * 7, "writer")])
+    proposal = {
+        "item": "Filter tightening figure", "value": "17.7", "unit": "N·m", "evidence": evidence,
+        "mapping": {"component": "Engine oil filter", "measure": "torque", "variant": "VQ40DE"},
+    }
+    extract_and_verify(cfg, conn, [("The 2013 VQ40DE", {"relevant": True, "facts": [
+        arm_fact(specs=[proposal], years=[2013], parts=[], steps=[], diagram_links=[])
+    ]})])
+    export(cfg, conn)
+    assert "17.7 N·m [t1] (factory manual match)" in page_text(cfg)
+    conn.execute("DELETE FROM verdicts WHERE claim_key='spec-map:0'")
+    conn.commit()
+    export(cfg, conn)
+    assert "17.7 N·m [t1]" not in page_text(cfg)
+    assert "17.7 N·m" in (gen2(cfg) / "pending_verification.md").read_text()

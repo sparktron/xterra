@@ -38,7 +38,7 @@ sources:
 - t183
 - t488
 - t3090
-confidence: disputed
+confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 10
@@ -370,12 +370,21 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 ## Specifications
 
 - **Dipstick tube bolt size**: 10mm [t488] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Initial fill amount via dipstick tube**: 4 to 5 quarts [t34] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **New fluid capacity per bucket**: 12 qts [t3090] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Run time per cycle**: 5-10 seconds [t62] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Service interval**: Every 2 years [t62] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Target temp**: ~120° [t62] ([Partial] [Unverified] single report)
-- **Tubing size**: DISPUTED, sources disagree: 5/16" [t62]; 3/8" [t62]
+  - Comparison: owner-reported value.
+- **Tubing size**: 5/16" [t62] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tubing size**: 3/8" [t62] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

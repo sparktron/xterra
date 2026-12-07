@@ -50,7 +50,9 @@ _Procedure reported by [t663]._
 ## Specifications
 
 - **Factory idle timing**: 15° before TDC [t663] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Typical advance setting**: 2 degrees [t663] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

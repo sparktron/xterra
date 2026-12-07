@@ -52,7 +52,9 @@ _Procedure reported by [t803]._
 ## Specifications
 
 - **Stock Gear Ratio**: 3.13 [t803] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Target Gear Ratio**: 4.10 [t803] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

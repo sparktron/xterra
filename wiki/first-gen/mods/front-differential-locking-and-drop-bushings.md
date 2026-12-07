@@ -130,14 +130,23 @@ _Procedure reported by [t2125]._
 ## Specifications
 
 - **All Bushings**: 50-64 foot pounds [t2125] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bearing Caps**: 65-72 foot pounds [t2125] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bracket to Frame**: 50-64 foot pounds [t2125] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Cross Member to Differential**: 50-64 foot pounds [t2125] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **CV Axles**: 33 foot pounds with thread lock [t2125] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Differential Cover Bolts**: 29-36 foot pounds [t2125] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Drive Shaft**: 64 foot pounds [t2125] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Long Axle Flange**: 23-31 foot pounds [t2125] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Short Axle Bolt**: 25-33 foot pounds [t2125] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

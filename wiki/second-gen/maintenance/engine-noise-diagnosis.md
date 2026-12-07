@@ -16,11 +16,11 @@ tools: []
 parts: []
 sources:
 - t659
-confidence: disputed
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 7
+  partial_items: 9
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -29,6 +29,8 @@ verification:
 -->
 
 # Engine noise diagnosis
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -73,7 +75,12 @@ _Procedure reported by [t659]._
 
 ## Specifications
 
-- **Sea Foam distribution ratio**: DISPUTED, sources disagree: 1/3 for gas, 1/3 for oil, 1/3 for vacuum line [t659]; 1/2 in crankcase, 1/2 in vacuum line [t659]; 1/2 in each of two tanks [t659]
+- **Sea Foam distribution ratio**: 1/3 for gas, 1/3 for oil, 1/3 for vacuum line [t659] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Sea Foam distribution ratio**: 1/2 in crankcase, 1/2 in vacuum line [t659] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Sea Foam distribution ratio**: 1/2 in each of two tanks [t659] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

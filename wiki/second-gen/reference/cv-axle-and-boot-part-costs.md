@@ -50,6 +50,7 @@ _Procedure reported by [t347]._
 ## Specifications
 
 - **New CV axle cost**: $100 [t347] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

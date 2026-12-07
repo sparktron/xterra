@@ -61,7 +61,9 @@ _Procedure reported by [t247]._
 ## Specifications
 
 - **Lower Shock Bolt Part Number**: 01125-0047U [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lower Shock Nut Part Number**: 08918-3441A [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

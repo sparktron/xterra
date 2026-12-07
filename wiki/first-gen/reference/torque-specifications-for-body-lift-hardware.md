@@ -50,7 +50,9 @@ _Procedure reported by [t1483]. Photos of this job are in the source: <https://w
 ## Specifications
 
 - **Lift block height**: 2 inches [t1483] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lift block width**: 3 inches [t1483] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

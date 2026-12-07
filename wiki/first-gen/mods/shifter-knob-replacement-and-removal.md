@@ -59,6 +59,7 @@ _Procedure reported by [t1442]._
 ## Specifications
 
 - **Knob thread size**: M10 x 1.25 [t1442] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -41,7 +41,9 @@ verification:
 ## Specifications
 
 - **Gravel rating scale (1-10)**: (1-10) [t1195] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Pavement rating scale (1-10)**: (1-10) [t1195] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 

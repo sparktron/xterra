@@ -41,6 +41,7 @@ verification:
 ## Specifications
 
 - **Shock model**: Bilstein 4600 [t544] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

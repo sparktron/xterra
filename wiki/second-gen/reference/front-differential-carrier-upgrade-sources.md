@@ -49,6 +49,7 @@ _Procedure reported by [t217]._
 ## Specifications
 
 - **Gear Ratio (Rugged Rocks)**: 4.56 [t217] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

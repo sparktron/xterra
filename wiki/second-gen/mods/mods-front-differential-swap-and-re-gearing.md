@@ -59,7 +59,9 @@ _Procedure reported by [t879]._
 ## Specifications
 
 - **Source vehicle axle type**: M205 (Titan/Armada) [t879] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Target front differential gear ratio**: 4.10 [t879] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

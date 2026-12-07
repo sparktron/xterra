@@ -43,6 +43,7 @@ _No verified summary yet._
 ## Specifications
 
 - **Original clutch mileage (BEEFY)**: 215,00 km [t1997] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -65,10 +65,15 @@ _Procedure reported by [t544]._
 ## Specifications
 
 - **Max rear tire width**: 285 [t544] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Max tire size (stock height to ~6" lift)**: 285/75 16" [t374] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Max tire size (with ~1" lift)**: ~30" [t374] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rim diameter size**: 16 inch [t544] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Tire aspect ratio**: 75 [t544] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

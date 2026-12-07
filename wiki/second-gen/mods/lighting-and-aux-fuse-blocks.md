@@ -73,7 +73,9 @@ _Procedure reported by [t1039]._
 ## Specifications
 
 - **Main Fuse Size**: 80A (approximate) [t977] (Claude-reviewed)
+  - Comparison: owner-reported value.
 - **Relay Size**: 2 x 30A relays [t977] (Claude-reviewed)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

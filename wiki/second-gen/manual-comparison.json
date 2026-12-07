@@ -1,0 +1,239 @@
+[
+  {
+    "topic": "Rear differential failure patterns",
+    "item": "Axle family classification",
+    "value": "D60 variant",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The same forum author later retracted the D60 identification. No factory classification is available in the store.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential failure patterns",
+    "item": "Axle part number",
+    "value": "M226",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential failure patterns",
+    "item": "Axle variant strength comparison",
+    "value": "M226 (D44)",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+    "manual": []
+  },
+  {
+    "topic": "Automatic transmission fluid change",
+    "item": "New fluid capacity per bucket",
+    "value": "12 qts",
+    "url": "https://www.xterranation.org/index.php?threads/automatic-transmision-service.5528/",
+    "status": "insufficient evidence",
+    "detail": "Fluid used in a service procedure; the manual table is total transmission capacity.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential fluid service and seal repair",
+    "item": "Drain and refill torque",
+    "value": "32 ft-lb",
+    "url": "https://www.xterranation.org/index.php?threads/rear-differential-plugs-and-rtv-gasket-maker.10963/",
+    "status": "insufficient evidence",
+    "detail": "The author describes a torque used with sealant. The applicable factory plug specification needs its own evidence.",
+    "manual": []
+  },
+  {
+    "topic": "[reference] Fluids and capacities",
+    "item": "Oil capacity with filter",
+    "value": "5 3/8 qt",
+    "url": "https://www.xterranation.org/index.php?threads/what-oil-do-you-use.3177/",
+    "status": "insufficient evidence",
+    "detail": "The number agrees with the listed manual value. The post does not establish the applicable model year and engine.",
+    "manual": [
+      {
+        "citation": "2013 FSM MA-13",
+        "variant": "VQ40DE, drain and refill with filter change",
+        "value": "5-3/8 US qt"
+      }
+    ]
+  },
+  {
+    "topic": "[reference] Fluids and capacities",
+    "item": "Oil capacity without filter",
+    "value": "5 1/8 qt",
+    "url": "https://www.xterranation.org/index.php?threads/what-oil-do-you-use.3177/",
+    "status": "insufficient evidence",
+    "detail": "The number agrees with the listed manual value. The post does not establish the applicable model year and engine.",
+    "manual": [
+      {
+        "citation": "2013 FSM MA-13",
+        "variant": "VQ40DE, drain and refill without filter change",
+        "value": "5-1/8 US qt"
+      }
+    ]
+  },
+  {
+    "topic": "Front vs Rear differential reliability comparison",
+    "item": "Front axle part number",
+    "value": "R180",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+    "manual": []
+  },
+  {
+    "topic": "Rear axle strength comparison with other models",
+    "item": "Alternative rear axle part number",
+    "value": "C200K",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential failure frequency context",
+    "item": "Failure rate descriptor",
+    "value": "Much lower than R180",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential model years and trims",
+    "item": "Model year range for 2-spider e-locker",
+    "value": "2005-2007",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential model years and trims",
+    "item": "Model year range for 4-spider gears",
+    "value": "2008+",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential spider gear count evolution",
+    "item": "Era definition",
+    "value": "2008+",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential strength classification details",
+    "item": "Axle family classification",
+    "value": "D44 variant",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential strength classification details",
+    "item": "Family classification",
+    "value": "D44 variant",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential strength hierarchy context (M226)",
+    "item": "Strength comparison",
+    "value": "Stronger than C200K",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential strength hierarchy overview",
+    "item": "Strength comparison",
+    "value": "Stronger than C200K",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential strength hierarchy overview",
+    "item": "Strongest link description",
+    "value": "M226 (Manual/Off-Road)",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
+    "manual": []
+  },
+  {
+    "topic": "Rear differential strength hierarchy overview",
+    "item": "Weakest link description",
+    "value": "C200K (Auto)",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
+    "manual": []
+  },
+  {
+    "topic": "Rear Differential Types and Gear Ratios",
+    "item": "Gear ratio",
+    "value": "3.69",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "status": "insufficient evidence",
+    "detail": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+    "manual": []
+  },
+  {
+    "topic": "[reference] Fluids and capacities",
+    "item": "Fuel light trigger (lead foot driver)",
+    "value": "3-4 gallons",
+    "url": "https://www.xterranation.org/index.php?threads/fuel-mielage-on-the-pro-4x-vs-2nd-gen-2wd.566/",
+    "status": "insufficient evidence",
+    "detail": "Forum estimates vary by driving conditions. The store has no factory low-fuel warning threshold.",
+    "manual": []
+  },
+  {
+    "topic": "[reference] Fluids and capacities",
+    "item": "Fuel light trigger (light footer)",
+    "value": "2-3 gallons",
+    "url": "https://www.xterranation.org/index.php?threads/fuel-mielage-on-the-pro-4x-vs-2nd-gen-2wd.566/",
+    "status": "insufficient evidence",
+    "detail": "Forum estimates vary by driving conditions. The store has no factory low-fuel warning threshold.",
+    "manual": []
+  },
+  {
+    "topic": "Titan Front Brake Assembly Details",
+    "item": "Pressure Sensor Count on M/C",
+    "value": "2 (with one sensor from junk yard)",
+    "url": "https://www.xterranation.org/index.php?threads/complete-front-rear-titan-swap.9928/",
+    "status": "insufficient evidence",
+    "detail": "Describes a Titan donor component or a modified build. A stock Xterra specification cannot confirm it.",
+    "manual": []
+  },
+  {
+    "topic": "Titan Rear Suspension Components",
+    "item": "Spring Load Capacity",
+    "value": "+800 lbs",
+    "url": "https://www.xterranation.org/index.php?threads/complete-front-rear-titan-swap.9928/",
+    "status": "insufficient evidence",
+    "detail": "Describes a Titan donor component or a modified build. A stock Xterra specification cannot confirm it.",
+    "manual": []
+  },
+  {
+    "topic": "Torque specifications",
+    "item": "BTF Fill Plug Size",
+    "value": "14mm",
+    "url": "https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/",
+    "status": "insufficient evidence",
+    "detail": "The source gives an uncertain socket size for an aftermarket cover. The stock manual does not establish its size.",
+    "manual": []
+  }
+]
