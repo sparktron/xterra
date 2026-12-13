@@ -2,6 +2,8 @@
 
 [Section index](../index.md)
 
+[Image recovery notes](image-recovery.md)
+
 Hand-curated reference for the 2000-2004 Nissan Xterra [S1][S2], written from Nissan's service manuals and NHTSA data. Every number cites a source listed at the bottom of its page. This section covers only the first-generation truck.
 
 ## Engines and model codes

@@ -2,6 +2,8 @@
 
 Hand-curated reference for the 2005-2015 Nissan Xterra [S1][S11][S20]: trims, colors and paint codes, dimensions, fluids, maintenance, part numbers and recalls, year by year. Every number cites a listed source; anything no source states is marked [Unverified]. This is the reference section of the Xterra wiki. Repair how-tos, diagnostics and community-sourced specs are in the rest of the [wiki](../index.md), built from forum threads under their own verification rules.
 
+[Image recovery notes](image-recovery.md)
+
 ## Model years
 
 | Year | Trims | Engine output | Headline | Source |
