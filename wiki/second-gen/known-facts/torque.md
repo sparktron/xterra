@@ -9,3 +9,4 @@
 | Engine oil pan drain plug | torque | 34.3 N·m | ≈ 25.30 ft-lb | 2013 | VQ40DE | 2013 FSM EM-34 |
 | Engine oil pressure switch | torque | 14.7 N·m | ≈ 10.84 ft-lb | 2013 | VQ40DE | 2013 FSM EM-34 |
 | Lower oil pan bolts | torque | 9.0 N·m | ≈ 6.64 ft-lb | 2013 | VQ40DE | 2013 FSM EM-34 |
+| Wheel lug nuts | torque | 133 N·m | ≈ 98.10 ft-lb | 2013 | Original equipment wheels | 2013 FSM MA-34 |

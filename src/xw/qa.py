@@ -21,6 +21,8 @@ Exit status 1 on any violation, so it can gate commits and CI.
 """
 from __future__ import annotations
 
+from . import torque_reference
+
 import re
 import sqlite3
 from difflib import SequenceMatcher
@@ -88,7 +90,8 @@ def check_wiki(cfg: Config, conn: sqlite3.Connection) -> list[str]:
         for gen in gl:
             violations += known_facts.check_output(
                 wiki / gen.id / known_facts.DIRECTORY,
-                known_facts.render(manual_sections.get(gen.id, {}), GENERATED),
+                torque_reference.add_report(cfg.root, gen.id, manual_sections.get(gen.id, {}), GENERATED,
+                                            known_facts.render(manual_sections.get(gen.id, {}), GENERATED)),
             )
     except (OSError, ValueError) as exc:
         violations.append(f"manual store: {exc}")

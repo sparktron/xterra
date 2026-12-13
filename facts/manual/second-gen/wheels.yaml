@@ -1,0 +1,10 @@
+- component: Wheel lug nuts
+  variant: Original equipment wheels
+  measure: torque
+  value: '133'
+  unit: N·m
+  generation: second-gen
+  year: 2013
+  section: MA
+  page: 34
+  status: text-verified

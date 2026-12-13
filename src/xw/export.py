@@ -24,6 +24,8 @@ Output is deterministic so git diffs stay small.
 """
 from __future__ import annotations
 
+from . import torque_reference
+
 import csv
 import io
 import json
@@ -1478,7 +1480,7 @@ def export_all(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex) -> dic
         for g in gl:
             systems = manual_sections.get(g.id, {})
             per_gen[g.id] = _export_generation(cfg, conn, topics, g, gl, by_gen[g.id], policy, staged, staged_models, systems)
-            for name, body in known_facts.render(systems, GENERATED).items():
+            for name, body in torque_reference.add_report(cfg.root, g.id, systems, GENERATED, known_facts.render(systems, GENERATED)).items():
                 _write(staged / g.id / known_facts.DIRECTORY / name, body)
             totals.update(per_gen[g.id])
 

@@ -1,0 +1,895 @@
+{
+  "A2": [
+    {
+      "value": "96",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FSU-5",
+      "variant": "Front suspension; cam bolt 135 N\u00b7m; observe replacement marks",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A3": [
+    {
+      "value": "62",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FSU-5",
+      "variant": "Front suspension; cam bolt 135 N\u00b7m; observe replacement marks",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A4": [
+    {
+      "value": "14",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FSU-5",
+      "variant": "Front suspension; cam bolt 135 N\u00b7m; observe replacement marks",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A5": [
+    {
+      "value": "99.6",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FSU-5",
+      "variant": "Front suspension; cam bolt 135 N\u00b7m; observe replacement marks",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A6": [
+    {
+      "value": "70",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FSU-5",
+      "variant": "Front suspension; cam bolt 135 N\u00b7m; observe replacement marks",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A7": [
+    {
+      "value": "94",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FSU-5",
+      "variant": "Front suspension; cam bolt 135 N\u00b7m; observe replacement marks",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A8": [
+    {
+      "value": "58",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FSU-5",
+      "variant": "Front suspension; cam bolt 135 N\u00b7m; observe replacement marks",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A9": [
+    {
+      "value": "155",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FSU-5",
+      "variant": "Front suspension; cam bolt 135 N\u00b7m; observe replacement marks",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A10": [
+    {
+      "value": "22",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FSU-5",
+      "variant": "Front suspension; cam bolt 135 N\u00b7m; observe replacement marks",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A11": [
+    {
+      "value": "30",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FSU-5",
+      "variant": "Front suspension; cam bolt 135 N\u00b7m; observe replacement marks",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A12": [
+    {
+      "value": "44",
+      "unit": "ft-lb",
+      "citation": "2013 FSM FAX-8",
+      "variant": "Front hub and 4WD drive shaft respectively",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A13": [
+    {
+      "value": "101",
+      "unit": "ft-lb",
+      "citation": "2013 FSM FAX-6",
+      "variant": "Front hub and 4WD drive shaft respectively",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A17": [
+    {
+      "value": "14",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RSU-5",
+      "variant": "Rear suspension",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "14",
+      "unit": "ft-lb",
+      "citation": "2013 FSM RSU-7",
+      "variant": "Rear suspension; year-dependent changes",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A18": [
+    {
+      "value": "36",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RSU-5",
+      "variant": "Rear suspension",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "36",
+      "unit": "ft-lb",
+      "citation": "2013 FSM RSU-7",
+      "variant": "Rear suspension; year-dependent changes",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A19": [
+    {
+      "value": "32",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RSU-5",
+      "variant": "Rear suspension",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "32",
+      "unit": "ft-lb",
+      "citation": "2013 FSM RSU-7",
+      "variant": "Rear suspension; year-dependent changes",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A20": [
+    {
+      "value": "33",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RSU-5",
+      "variant": "Rear suspension",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "33",
+      "unit": "ft-lb",
+      "citation": "2013 FSM RSU-7",
+      "variant": "Rear suspension; year-dependent changes",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A21": [
+    {
+      "value": "148",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RSU-5",
+      "variant": "Rear suspension",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "148",
+      "unit": "ft-lb",
+      "citation": "2013 FSM RSU-7",
+      "variant": "Rear suspension; year-dependent changes",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A22": [
+    {
+      "value": "77",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RSU-5",
+      "variant": "Rear suspension",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "78",
+      "unit": "ft-lb",
+      "citation": "2013 FSM RSU-7",
+      "variant": "Rear suspension; year-dependent changes",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A23": [
+    {
+      "value": "84",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RSU-5",
+      "variant": "Rear suspension",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "140",
+      "unit": "ft-lb",
+      "citation": "2013 FSM RSU-7",
+      "variant": "Rear suspension; year-dependent changes",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A24": [
+    {
+      "value": "53",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RSU-5",
+      "variant": "Rear suspension",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "54",
+      "unit": "ft-lb",
+      "citation": "2013 FSM RSU-7",
+      "variant": "Rear suspension; year-dependent changes",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A29": [
+    {
+      "value": "135",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FFD-14",
+      "variant": "Front final drive mounting and crossmember",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A30": [
+    {
+      "value": "96",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FFD-14",
+      "variant": "Front final drive mounting and crossmember",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A31": [
+    {
+      "value": "138-216",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FFD-16",
+      "variant": "R180A; ring gear initial torque PLUS 34\u201339\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "118-216",
+      "unit": "ft-lb",
+      "citation": "2012 FSM DLN-170",
+      "variant": "R180A; factory range differs by year",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A32": [
+    {
+      "value": "43",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FFD-16",
+      "variant": "R180A; ring gear initial torque PLUS 34\u201339\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A33": [
+    {
+      "value": "69",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FFD-16",
+      "variant": "R180A; ring gear initial torque PLUS 34\u201339\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A34": [
+    {
+      "value": "30",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FFD-16",
+      "variant": "R180A; ring gear initial torque PLUS 34\u201339\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A96": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FFD-16",
+      "variant": "R180A; ring gear initial torque PLUS 34\u201339\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A97": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FFD-16",
+      "variant": "R180A; ring gear initial torque PLUS 34\u201339\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A38": [
+    {
+      "value": "107-238",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-15",
+      "variant": "C200; ring gear initial torque PLUS 31\u201336\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A39": [
+    {
+      "value": "58",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-15",
+      "variant": "C200; ring gear initial torque PLUS 31\u201336\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A40": [
+    {
+      "value": "69",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-15",
+      "variant": "C200; ring gear initial torque PLUS 31\u201336\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A42": [
+    {
+      "value": "36",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-15",
+      "variant": "C200; ring gear initial torque PLUS 31\u201336\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A99": [
+    {
+      "value": "36",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-15",
+      "variant": "C200; ring gear initial torque PLUS 31\u201336\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A100": [
+    {
+      "value": "36",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-15",
+      "variant": "C200; ring gear initial torque PLUS 31\u201336\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A41": [
+    {
+      "value": "49",
+      "unit": "ft-lb",
+      "citation": "2012 FSM RAX-8",
+      "variant": "C200 axle bearing attachment",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A46": [
+    {
+      "value": "220-500",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-50",
+      "variant": "M226 without ELD; preload procedure required for pinion",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A47": [
+    {
+      "value": "133",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-50",
+      "variant": "M226 without ELD; preload procedure required for pinion",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A48": [
+    {
+      "value": "80",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-50",
+      "variant": "M226 without ELD; preload procedure required for pinion",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A51": [
+    {
+      "value": "31",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-50",
+      "variant": "M226 without ELD; preload procedure required for pinion",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "26",
+      "unit": "ft-lb",
+      "citation": "2012 FSM DLN-233 / DLN-295",
+      "variant": "M226 with and without ELD; cover bolts",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A102": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-50",
+      "variant": "M226 without ELD; preload procedure required for pinion",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "32",
+      "unit": "ft-lb",
+      "citation": "2012 FSM DLN-233 / DLN-295",
+      "variant": "M226 with and without ELD; compare service procedure before use",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A103": [
+    {
+      "value": "20",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-50",
+      "variant": "M226 without ELD; preload procedure required for pinion",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "32",
+      "unit": "ft-lb",
+      "citation": "2012 FSM DLN-233 / DLN-295",
+      "variant": "M226 with and without ELD; compare service procedure before use",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A50": [
+    {
+      "value": "31",
+      "unit": "in-lb",
+      "citation": "2012 FSM RAX-20",
+      "variant": "M226 breather",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A49": [
+    {
+      "value": "41",
+      "unit": "ft-lb",
+      "citation": "2012 FSM RAX-20",
+      "variant": "M226 axle bearing cage attachment; confirm fastener identity before treating as conflict",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A58": [
+    {
+      "value": "41",
+      "unit": "ft-lb",
+      "citation": "2012 FSM RAX-20",
+      "variant": "M226 axle bearing cage attachment; confirm fastener identity before treating as conflict",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A55": [
+    {
+      "value": "220-500",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-120",
+      "variant": "M226 with ELD; cover fasteners include other lock-plate/bracket torques; pinion preload procedure",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A57": [
+    {
+      "value": "80",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-120",
+      "variant": "M226 with ELD; cover fasteners include other lock-plate/bracket torques; pinion preload procedure",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A61": [
+    {
+      "value": "26",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-120",
+      "variant": "M226 with ELD; cover fasteners include other lock-plate/bracket torques; pinion preload procedure",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "26",
+      "unit": "ft-lb",
+      "citation": "2012 FSM DLN-233 / DLN-295",
+      "variant": "M226 with and without ELD; cover bolts",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A59": [
+    {
+      "value": "31",
+      "unit": "in-lb",
+      "citation": "2012 FSM RAX-20",
+      "variant": "M226 breather",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A60": [
+    {
+      "value": "89",
+      "unit": "in-lb",
+      "citation": "2006 FSM RFD-120",
+      "variant": "M226 ELD sensor connector screw candidate",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A65": [
+    {
+      "value": "44",
+      "unit": "ft-lb",
+      "citation": "2012 FSM DLN-134",
+      "variant": "2F1310 front propeller shaft",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A69": [
+    {
+      "value": "77",
+      "unit": "ft-lb",
+      "citation": "2012 FSM DLN-143",
+      "variant": "2S1330 rear propeller shaft",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A73": [
+    {
+      "value": "44",
+      "unit": "ft-lb",
+      "citation": "2012 FSM DLN-152",
+      "variant": "2S1330-BJ100 rear propeller shaft",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A77": [
+    {
+      "value": "32",
+      "unit": "ft-lb",
+      "citation": "2007 FSM BR-22",
+      "variant": "Front disc brake",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A78": [
+    {
+      "value": "136",
+      "unit": "ft-lb",
+      "citation": "2007 FSM BR-22",
+      "variant": "Front disc brake",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A79": [
+    {
+      "value": "24",
+      "unit": "ft-lb",
+      "citation": "2007 FSM BR-22",
+      "variant": "Front disc brake",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A84": [
+    {
+      "value": "19",
+      "unit": "ft-lb",
+      "citation": "2007 FSM BR-28",
+      "variant": "Rear disc brake",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A85": [
+    {
+      "value": "76",
+      "unit": "ft-lb",
+      "citation": "2007 FSM BR-28",
+      "variant": "Rear disc brake",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A86": [
+    {
+      "value": "19",
+      "unit": "ft-lb",
+      "citation": "2007 FSM BR-28",
+      "variant": "Rear disc brake",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A80": [
+    {
+      "value": "69",
+      "unit": "in-lb",
+      "citation": "2007 FSM BR-22",
+      "variant": "Front bleeder",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A87": [
+    {
+      "value": "69",
+      "unit": "in-lb",
+      "citation": "2007 FSM BR-28",
+      "variant": "Rear bleeder",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A93": [
+    {
+      "value": "26",
+      "unit": "ft-lb",
+      "citation": "2006 FSM TF-112",
+      "variant": "Transfer case",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A94": [
+    {
+      "value": "26",
+      "unit": "ft-lb",
+      "citation": "2006 FSM TF-112",
+      "variant": "Transfer case",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A105": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2013 FSM TM-24",
+      "variant": "FS6R31A manual transmission",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A106": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2013 FSM TM-24",
+      "variant": "FS6R31A manual transmission",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A108": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2013 FSM TM-232",
+      "variant": "RE5R05A automatic transmission",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A111:5": [
+    {
+      "value": "65",
+      "unit": "in-lb",
+      "citation": "2013 FSM EM-29",
+      "variant": "Intake manifold first pass; text states 7.4 N\u00b7m",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A111:21": [
+    {
+      "value": "21",
+      "unit": "ft-lb",
+      "citation": "2013 FSM EM-29",
+      "variant": "Intake manifold second pass and studs; text values",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A112": [
+    {
+      "value": "8",
+      "unit": "ft-lb",
+      "citation": "2013 FSM EM-29",
+      "variant": "Intake manifold second pass and studs; text values",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "C4": [
+    {
+      "value": "26",
+      "unit": "ft-lb",
+      "citation": "2006 FSM TF-112",
+      "variant": "Transfer case",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "C5": [
+    {
+      "value": "26",
+      "unit": "ft-lb",
+      "citation": "2006 FSM TF-112",
+      "variant": "Transfer case",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "C7": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2013 FSM TM-24",
+      "variant": "FS6R31A manual transmission",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "C8": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2013 FSM TM-24",
+      "variant": "FS6R31A manual transmission",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "G17": [
+    {
+      "value": "20",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-50",
+      "variant": "M226 without ELD; preload procedure required for pinion",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "32",
+      "unit": "ft-lb",
+      "citation": "2012 FSM DLN-233 / DLN-295",
+      "variant": "M226 with and without ELD; compare service procedure before use",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "G18": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RFD-50",
+      "variant": "M226 without ELD; preload procedure required for pinion",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "32",
+      "unit": "ft-lb",
+      "citation": "2012 FSM DLN-233 / DLN-295",
+      "variant": "M226 with and without ELD; compare service procedure before use",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "G19": [
+    {
+      "value": "26",
+      "unit": "ft-lb",
+      "citation": "2006 FSM TF-112",
+      "variant": "Transfer case",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "G20": [
+    {
+      "value": "26",
+      "unit": "ft-lb",
+      "citation": "2006 FSM TF-112",
+      "variant": "Transfer case",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "G21": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2013 FSM TM-24",
+      "variant": "FS6R31A manual transmission",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "G22": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2013 FSM TM-24",
+      "variant": "FS6R31A manual transmission",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "G23": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FFD-16",
+      "variant": "R180A; ring gear initial torque PLUS 34\u201339\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "G24": [
+    {
+      "value": "25",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FFD-16",
+      "variant": "R180A; ring gear initial torque PLUS 34\u201339\u00b0; pinion preload procedure required",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "G34": [
+    {
+      "value": "33",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RSU-5",
+      "variant": "Rear suspension",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "33",
+      "unit": "ft-lb",
+      "citation": "2013 FSM RSU-7",
+      "variant": "Rear suspension; year-dependent changes",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "G36": [
+    {
+      "value": "148",
+      "unit": "ft-lb",
+      "citation": "2006 FSM RSU-5",
+      "variant": "Rear suspension",
+      "status": "drawing \u2014 pending human review"
+    },
+    {
+      "value": "148",
+      "unit": "ft-lb",
+      "citation": "2013 FSM RSU-7",
+      "variant": "Rear suspension; year-dependent changes",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "G37": [
+    {
+      "value": "99.6",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FSU-5",
+      "variant": "Front suspension; cam bolt 135 N\u00b7m; observe replacement marks",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "G38": [
+    {
+      "value": "58",
+      "unit": "ft-lb",
+      "citation": "2006 FSM FSU-5",
+      "variant": "Front suspension; cam bolt 135 N\u00b7m; observe replacement marks",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A25": [
+    {
+      "value": "14",
+      "unit": "ft-lb",
+      "citation": "2013 FSM RSU-7",
+      "variant": "Dynamic damper item 17",
+      "status": "drawing \u2014 pending human review"
+    }
+  ],
+  "A56": [
+    {
+      "value": "Not specified",
+      "unit": "",
+      "citation": "2006 FSM RFD-120; 2012 FSM DLN-295",
+      "variant": "ELD differential case assembly listed as non-serviceable; no individual ring gear bolt callout",
+      "status": "no individual specification found"
+    }
+  ]
+}
