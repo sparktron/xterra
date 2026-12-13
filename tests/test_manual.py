@@ -161,3 +161,57 @@ def test_doctor_reports_gpu_failure_as_warning(cfg, monkeypatch):
     lines = []
     assert doctor.run(cfg, out=lines.append) == 0
     assert "[warn] GPU: Driver/library version mismatch" in lines
+
+
+def test_secondary_torque_reference_isolated_and_rechecked(cfg, conn):
+    import json
+    from xw.export import export_all
+    from xw.qa import check_wiki
+    from xw.topics import TopicIndex
+
+    store = cfg.root / "facts/manual/second-gen/engine.yaml"
+    store.parent.mkdir(parents=True)
+    fact = oil_filter().model_copy(update={"component": "Engine oil pan drain plug",
+                                          "value": "34.3"})
+    store.write_text(manual._dump([fact]), encoding="utf-8")
+    snapshot = cfg.root / "facts/references/xterra-torque-sheet.json"
+    snapshot.parent.mkdir(parents=True)
+    snapshot.write_text(json.dumps({
+        "url": "https://example.com/sheet", "modified_time": "2026-12-09",
+        "tabs": [{"title": "Torque Settings", "gid": 0,
+                  "rows": [["Maintenance:"], ["Engine Oil Drain Plug: 25 ft-lbs"],
+                           ["Engine Oil Drain Plug: 50 ft-lbs"],
+                           ["Other bolt: 31 in-lbs"]]}]
+    }))
+    export_all(cfg, conn, TopicIndex(cfg.topics))
+    directory = cfg.wiki_dir / "second-gen/known-facts"
+    rows = json.loads((directory / "torque-reference.json").read_text())
+    assert rows[0]["status"].startswith("Candidate numeric agreement")
+    assert rows[1]["status"].startswith("Potential discrepancy")
+    assert rows[2]["unit"] == "in-lb"
+    assert "50" not in (directory / "torque.md").read_text()
+    assert not (cfg.wiki_dir / "first-gen/known-facts/torque-reference.md").exists()
+    assert not check_wiki(cfg, conn)
+    (directory / "torque-reference.md").write_text("tampered")
+    assert check_wiki(cfg, conn)
+
+
+def test_diagram_candidate_stays_in_secondary_report(cfg):
+    import json
+    from xw.torque_reference import report
+    folder = cfg.root / "facts/references"
+    folder.mkdir(parents=True)
+    (folder / "xterra-torque-sheet.json").write_text(json.dumps({
+        "url": "https://example.com/sheet", "modified_time": "2026-12-09",
+        "tabs": [{"title": "Torque Settings", "gid": 1,
+                  "rows": [["Suspension:"], ["Bolt: 53 ft-lbs"]]}]
+    }))
+    (folder / "torque-diagram-review.json").write_text(json.dumps({
+        "A2": [{"value": "54", "unit": "ft-lb", "citation": "2013 FSM RSU-7",
+                "variant": "Rear suspension", "status": "drawing — pending human review"}]
+    }))
+    files = report(cfg.root, {}, "generated")
+    row = json.loads(files["torque-reference.json"])[0]
+    assert row["manual"] == []
+    assert row["diagram_candidates"][0]["comparison"] == "Potential discrepancy"
+    assert "[Unverified] 54 ft-lb" in files["torque-reference.md"]

@@ -1,0 +1,723 @@
+{
+  "title": "Copy of Xterra Specs and Torques",
+  "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit",
+  "modified_time": "2026-12-09T15:18:23.482Z",
+  "tabs": [
+    {
+      "title": "Torque Settings",
+      "gid": 445285377,
+      "rows": [
+        [
+          "Front Suspension:",
+          null,
+          "TORQUES"
+        ],
+        [
+          "Swaybar Mounting Brackets: 96 ft-lbs [FSU-5]",
+          null,
+          "Oil Drain Plug.....25 ft-lbs MC"
+        ],
+        [
+          "Swaybar Connecting Rod (Both Ends): 62 ft-lbs (Replace After Removal) [FSU-5]",
+          null,
+          "Transfer case"
+        ],
+        [
+          "LCA Bump Stop: 14 ft-lbs [FSU-5]",
+          null,
+          "Fill Plug.....26 ft-lbs"
+        ],
+        [
+          "LCA Cam Bolt: 100 ft-lbs [FSU-5]",
+          null,
+          "Drain Plug.....26 ft-lbs"
+        ],
+        [
+          "LCA Ball Joint Nut: 70 ft-lbs (Replace After Removal) [FSU-5]",
+          null,
+          "Manual Transmission"
+        ],
+        [
+          "UCA Mount Bolt: 94 ft-lbs [FSU-5]",
+          null,
+          "Fill Plug.....25 ft-lbs"
+        ],
+        [
+          "UCA Ball Joint Nut: 58 ft-lbs (Replace Cotter Pin After Removal) [FSU-5]",
+          null,
+          "Drain Plug.....25 ft-lbs"
+        ],
+        [
+          "Lower Shock Mount: 155 ft-lbs [FSU-5]"
+        ],
+        [
+          "Upper Shock Mount Nuts: 22 ft-lbs (there are 3 nuts) [FSU-5]"
+        ],
+        [
+          "Shock Upper Spring Seat Nut: 30 ft-lbs (Replace After Removal) [FSU-5]"
+        ],
+        [
+          "Wheel Hub Mounting Bolts: 44 ft-lbs (there are 4 bolts) (Replace After Removal) [FAX-5]"
+        ],
+        [
+          "Center Hub Nut: 101 ft-lbs (Replace Cotter Pin After Removal) [FSU-5]"
+        ],
+        [],
+        [],
+        [
+          "Rear Suspension:"
+        ],
+        [
+          "Bump Stop: 14 ft-lbs [RSU-5]"
+        ],
+        [
+          "Swaybar Mount: 36 ft-lbs [RSU-5]"
+        ],
+        [
+          "Swaybar Connecting Rod Nuts: 32 ft-lbs (Replace After Removal) [RSU-5]"
+        ],
+        [
+          "Upper Shock Mount Nut: 33 ft-lbs (Replace After Removal) [RSU-5]"
+        ],
+        [
+          "Lower Shock Mount: 148 ft-lbs [RSU-5]"
+        ],
+        [
+          "Spring Shackle: 77 ft-lbs (Both upper and lower) [RSU-5]"
+        ],
+        [
+          "Front Leaf Spring Mount Bolt: 84 ft-lbs (Replace After Removal) [RSU-5]"
+        ],
+        [
+          "Axle U-Bolt Nuts: 53 ft-lbs (Replace After Removal) [RSU-5]"
+        ],
+        [
+          "Dynamic Dampener (weight): 14 ft-lbs"
+        ],
+        [],
+        [],
+        [
+          "Front Diff (R180):"
+        ],
+        [
+          "Diff Mounting Bolts: 135 ft-lbs [FFD-14]"
+        ],
+        [
+          "Crossmember Bolts: 96 ft-lbs [FFD-14]"
+        ],
+        [
+          "Pinion Nut: 138-216 ft-lbs (Replace After Removal) [FFD-16]"
+        ],
+        [
+          "Ring Gear Bolts: 43 ft-lbs [FFD-16]"
+        ],
+        [
+          "Carrier Bearing Journal: 69 ft-lbs [FFD-16]"
+        ],
+        [
+          "Diff Cover Bolts: 30 ft-lbs [FFD-16]"
+        ],
+        [],
+        [],
+        [
+          "Rear Diff (C200):"
+        ],
+        [
+          "Pinion Nut: 107-238 ft-lbs (Replace After Removal) [RFD-15]"
+        ],
+        [
+          "Ring Gear Bolts: 58 ft-lbs [RFD-15]"
+        ],
+        [
+          "Carrier Bearing Journal: 69 ft-lbs [RFD-15]"
+        ],
+        [
+          "Axle Bearing/Hub Nuts: 49 ft-lbs (there are 4 nuts) [RAX-7]"
+        ],
+        [
+          "Diff Cover Bolts: 36 ft-lbs [RFD-15]"
+        ],
+        [],
+        [],
+        [
+          "Rear Diff (M225 w/o Locker):"
+        ],
+        [
+          "Pinion Nut: 220-500 ft-lbs (Replace After Removal) [RFD-50]"
+        ],
+        [
+          "Ring Gear Bolts: 133 ft-lbs (Replace After Removal) [RFD-50]"
+        ],
+        [
+          "Carrier Bearing Journal: 80 ft-lbs [RFD-50]"
+        ],
+        [
+          "Axle Bearing/Hub Nuts: 89 ft-lbs (there are 4 nuts) [RFD-50]"
+        ],
+        [
+          "Diff Breather: 31 in-lbs [RFD-50]"
+        ],
+        [
+          "Diff Cover Bolts: 31 ft-lbs"
+        ],
+        [],
+        [],
+        [
+          "Rear Diff (M225 w/ Locker):"
+        ],
+        [
+          "Pinion Nut: 220-500 ft-lbs (Replace After Removal) [RFD-123]"
+        ],
+        [
+          "Ring Gear Bolts: 135 ft-lbs (Replace After Removal) [RFD-123]"
+        ],
+        [
+          "Carrier Bearing Journal: 80 ft-lbs [RFD-123]"
+        ],
+        [
+          "Axle Bearing/Hub Nuts: 87 ft-lbs (there are 4 nuts) [RFD-123]"
+        ],
+        [
+          "Diff Breather: 31 in-lbs [RFD-123]"
+        ],
+        [
+          "Locker Wire Harness: 89 in-lbs [RFD-123]"
+        ],
+        [
+          "Diff Cover Bolts: 31 ft-lbs [RFD-123]"
+        ],
+        [],
+        [],
+        [
+          "Front Driveshaft:"
+        ],
+        [
+          "Flange Nut: 44 ft-lbs (Replace After Removal) [PR-5]"
+        ],
+        [],
+        [],
+        [
+          "Rear Driveshaft (Model 2S1330):"
+        ],
+        [
+          "Flange Nut: 71 ft-lbs (Replace After Removal) [PR-10]"
+        ],
+        [],
+        [],
+        [
+          "Rear Driveshaft (Model 2S1330-BJ100):"
+        ],
+        [
+          "Flange Nut: 41 ft-lbs (Replace After Removal) [PR-11]"
+        ],
+        [],
+        [],
+        [
+          "Front Brakes:"
+        ],
+        [
+          "Slide Pin Bolt: 32 ft-lbs [BR-22]"
+        ],
+        [
+          "Torque Member Bolt: 136 ft-lbs [BR-22]"
+        ],
+        [
+          "Union Bolt: 24 ft-lbs [BR-22]"
+        ],
+        [
+          "Bleed Valve: 69 in-lbs [BR-22]"
+        ],
+        [],
+        [],
+        [
+          "Rear Brakes:"
+        ],
+        [
+          "Slide Pin Bolt: 19 ft-lbs [BR-28]"
+        ],
+        [
+          "Torque Member Bolt: 76 ft-lbs [BR-28]"
+        ],
+        [
+          "Brake Line: 19 ft-lbs [BR-28]"
+        ],
+        [
+          "Bleed Valve: 69 in-lbs [BR-22]"
+        ],
+        [],
+        [],
+        [
+          "Maintenance:"
+        ],
+        [
+          "Engine Oil Drain Plug: 25 ft-lbs (Replace Crush Washer)"
+        ],
+        [],
+        [
+          "Transfer Case Fill Plug: 26 ft-lbs (Replace Gasket)"
+        ],
+        [
+          "Transfer Case Drain Plug: 26 ft-lbs (Replace Gasket)"
+        ],
+        [],
+        [
+          "Front Differential Fill Plug: 25 ft-lbs (Replace Gasket)"
+        ],
+        [
+          "Front Differential Drain Plug: 25 ft-lbs (Replace Gasket)"
+        ],
+        [],
+        [
+          "Rear Differential Fill Plug (C200): 36 ft-lbs (Apply Silicon RTV or Equal)"
+        ],
+        [
+          "Rear Differential Drain Plug (C200): 36 ft-lbs (Replace Gasket)"
+        ],
+        [],
+        [
+          "Rear Differential Fill Plug (M226) (with or without Locker): 25 ft-lbs (Apply Silicon RTV or Equal)"
+        ],
+        [
+          "Rear Differential Drain Plug (M226) (with or without Locker): 20 ft-lbs (Apply Silicon RTV or Equal)"
+        ],
+        [],
+        [
+          "Manual Transmission Fill Plug: 25 ft-lbs (Replace Gasket)"
+        ],
+        [
+          "Manual Transmission Drain Plug: 25 ft-lbs (Replace Gasket)"
+        ],
+        [],
+        [
+          "Automatic Transmission Drain Plug: 25 ft-lbs (Replace Gasket) (both 2wd and 4wd models)"
+        ],
+        [],
+        [
+          "Engine:"
+        ],
+        [
+          "Intake Manifold: Bolts: First Pass: 5 ft-lb Second Pass: 21 ft-lb"
+        ],
+        [
+          "Intake Manifold: Studs: 8 ft-lb (If removed from Engine Block)"
+        ],
+        [
+          "Intake Manifold: Bolt Pattern: Engine Front: 5, 3, 2, 7"
+        ],
+        [
+          "Intake Manifold: Bolt Pattern: Engine Front: 8, 1, 4, 6"
+        ],
+        [],
+        [
+          "Misc:"
+        ],
+        [
+          "Wheel Lug Nuts: 98 ft-lbs"
+        ]
+      ]
+    },
+    {
+      "title": "List of fasteners",
+      "gid": 0,
+      "rows": [
+        [
+          null,
+          "Category",
+          "Name",
+          "Head Size (mm)",
+          "Type",
+          "Thread",
+          "Torque spec (ft-lbs)",
+          "Torque reference",
+          "Nissan Part Number",
+          null,
+          "Notes)"
+        ],
+        [
+          "2010",
+          "Armor",
+          "OIl filter Cover Bolts/Rad Skid",
+          "10",
+          "6 Point Hex",
+          "M6-1.0 thread x20mm"
+        ],
+        [
+          null,
+          "Armor",
+          "Rad Skid Bolts",
+          "10",
+          "6 Point Hex",
+          "M6-1.0 thread x20mm",
+          null,
+          null,
+          null,
+          null,
+          " modifiers of this file take no responsibility for anything"
+        ],
+        [
+          null,
+          "Armor",
+          "Oil pan skid bolts",
+          "12",
+          "6 Point Hex",
+          "M8-1.25 x 25mm"
+        ],
+        [
+          null,
+          "Armor",
+          "Transfer case skid bolts",
+          "12",
+          "6 Point Hex",
+          "M8-1.25 x 25mm"
+        ],
+        [
+          null,
+          "Armor",
+          "Gas tank skid bolts",
+          "12",
+          "6 Point Hex",
+          "M8-1.25 x 25mm"
+        ],
+        [
+          "2005",
+          "Axle",
+          "Lug Nut",
+          "13/16\"",
+          "6 point Hex",
+          null,
+          "98"
+        ],
+        [
+          "2005",
+          "Body Bolts",
+          "Body mount bolts",
+          null,
+          "6 point hex",
+          "M12-1.25 x 125mm"
+        ],
+        [
+          "2005",
+          "Brakes",
+          "Brake bleeder valve",
+          "10",
+          "6 Point Hex flare"
+        ],
+        [
+          null,
+          "Drivetrain",
+          "R180 Diff cover",
+          "10",
+          "6 Point Hex"
+        ],
+        [
+          null,
+          "Drivetrain",
+          "C200 Diff cover",
+          "14",
+          "6 Point Hex"
+        ],
+        [
+          null,
+          "Drivetrain",
+          "Oil Drain Plug",
+          "16",
+          "6 Point Hex",
+          null,
+          "25"
+        ],
+        [
+          "2005",
+          "Drivetrain",
+          null,
+          "21"
+        ],
+        [
+          "2005",
+          "Drivetrain",
+          "``````````",
+          "32",
+          "6 point Hex"
+        ],
+        [
+          "2010",
+          "Drivetrain",
+          "AT dipstick hold down bolt",
+          "10mm",
+          "6 pt hex",
+          "M6-1.00x16mm",
+          null,
+          null,
+          null,
+          "14",
+          "replace cotter pin after installation"
+        ],
+        [
+          "2006",
+          "Drivetrain",
+          "C200 drain plug",
+          "10mm",
+          "Allen"
+        ],
+        [
+          "2005",
+          "Drivetrain",
+          "M226 drain plug",
+          "3/8 drive",
+          "breaker or ratchet",
+          null,
+          "20lb"
+        ],
+        [
+          "2005",
+          "Drivetrain",
+          "M226 fill plug",
+          "3/8 drive",
+          "breaker or ratchet",
+          null,
+          "25lb"
+        ],
+        [
+          "2005",
+          "Drivetrain",
+          "Transfer case drain plug",
+          "T 55",
+          "Torx (star bit)",
+          null,
+          "26 lb",
+          null,
+          null,
+          null,
+          "Service manual says to replace with new nut after removal"
+        ],
+        [
+          "2005",
+          "Drivetrain",
+          "Transfer case fill plug",
+          "T 55",
+          "Torx (star bit)",
+          null,
+          "26lb"
+        ],
+        [
+          "2005",
+          "Drivetrain",
+          "6spd drain plug",
+          "T 55",
+          "Torx (star bit)",
+          null,
+          "25lb"
+        ],
+        [
+          "2005",
+          "Drivetrain",
+          "6spd fill plug",
+          "T 55",
+          "Torx (star bit)",
+          null,
+          "25lb"
+        ],
+        [
+          "2005",
+          "Drivetrain",
+          "R 180 drain plug",
+          "T 55",
+          "Torx (star bit)",
+          null,
+          "25lb"
+        ],
+        [
+          "2005",
+          "Drivetrain",
+          "R 180 fill plug",
+          "T 55",
+          "Torx (star bit)",
+          null,
+          "25lb",
+          null,
+          null,
+          null,
+          "20 mm length"
+        ],
+        [
+          null,
+          "Drivetrain",
+          "M226 Diff cover",
+          null,
+          "6 Point Hex"
+        ],
+        [
+          null,
+          "Drivetrain",
+          "Rear Final Drive Flange",
+          "14",
+          "6 Point Hex",
+          "M10-1.25x30mm"
+        ],
+        [
+          null,
+          "Drivetrain",
+          "Front Final Drive Flange",
+          "14",
+          "6 Point Hex",
+          "M10-1.25x25mm",
+          null,
+          null,
+          "dc"
+        ],
+        [
+          null,
+          "Drivetrain",
+          "Front Diff mounts",
+          null,
+          "6 Point Hex"
+        ],
+        [
+          null,
+          "Electrical",
+          "Battery Terminal ",
+          "10",
+          "6 Point Hex"
+        ],
+        [
+          null,
+          "Electrical",
+          "Alternator mount",
+          null,
+          "6 Point Hex"
+        ],
+        [
+          "2006",
+          "Misc",
+          "Windshield wipers",
+          "14 mm",
+          "6 point hex"
+        ],
+        [
+          null,
+          "Rear Bumper",
+          "Bumper bolts for hitch",
+          null,
+          "6 point hex"
+        ],
+        [
+          null,
+          "Suspension",
+          "Upper coilover mount",
+          "14",
+          "6 Point Hex"
+        ],
+        [
+          null,
+          "Suspension",
+          "Rear upper shock mount nut",
+          "17",
+          "6 Point Hex",
+          "m12 1.25 threads",
+          "33",
+          null,
+          "08912-7421A"
+        ],
+        [
+          null,
+          "Suspension",
+          "Lower coilover mount",
+          "19",
+          "6 Point Hex",
+          "m14 1.5 threads",
+          null,
+          null,
+          "54040a"
+        ],
+        [
+          null,
+          "Suspension",
+          "Rear lower shock mount",
+          "19",
+          "6 Point Hex Flange",
+          "m14 1.5 threads",
+          "148",
+          null,
+          "08918-3441A ",
+          null,
+          "Replace with knurled head (socket cap bolt). M14  2.0x90mm at Ace Hardware and 2 washers for each bolt."
+        ],
+        [
+          "2007",
+          "Suspension",
+          "LCA bolts/camber bolts",
+          "22mm bolt/19mm nut",
+          "6 point hex",
+          null,
+          "100"
+        ],
+        [
+          null,
+          "Suspension",
+          "UCA ball joint",
+          null,
+          "6 Point Hex",
+          null,
+          "58"
+        ],
+        [
+          null,
+          "Suspension",
+          "Leaf mount",
+          null,
+          "6 Point Hex"
+        ],
+        [
+          null,
+          "Suspension",
+          "Front Shackle mount",
+          null,
+          "6 Point Hex",
+          null,
+          null,
+          null,
+          null,
+          null,
+          "for 2\" BL order M12-1.25x170mm"
+        ],
+        [
+          null,
+          "Suspension ",
+          "Rear Shackle mount",
+          "17",
+          "6 Point Hex"
+        ],
+        [
+          null,
+          "Suspension",
+          "Rear Bump Stop Bolts",
+          null,
+          "6 point hex",
+          "M10-1.25 X 30mm"
+        ],
+        [],
+        [
+          "2013",
+          "Suspension",
+          null,
+          "14mm",
+          "6 point hex",
+          "M8-1.25 X 30mm"
+        ],
+        [
+          "2006",
+          "Body",
+          "Roof rack bolts",
+          "T 30",
+          "Torx (star bit)",
+          "m6-1.00 x 25mm"
+        ],
+        [
+          "2007",
+          "Interior",
+          "Steering Wheel Nut",
+          "19mm"
+        ]
+      ]
+    }
+  ]
+}

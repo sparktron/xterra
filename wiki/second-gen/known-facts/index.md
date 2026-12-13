@@ -12,3 +12,8 @@ Converted values are approximate. Use the manual's stated value for service work
 - [Fluids and capacities](fluids.md) · [JSON](fluids.json)
 - [Torque specifications](torque.md) · [JSON](torque.json)
 - [Factory trouble codes](trouble-codes.md) · [JSON](trouble-codes.json)
+- [Wheels](wheels.md) · [JSON](wheels.json)
+
+## Secondary references
+
+- [Torque spreadsheet investigation queue](torque-reference.md) · [JSON](torque-reference.json)

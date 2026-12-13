@@ -1,0 +1,17 @@
+[
+  {
+    "component": "Wheel lug nuts",
+    "variant": "Original equipment wheels",
+    "measure": "torque",
+    "value": "133",
+    "unit": "N·m",
+    "description": "",
+    "generation": "second-gen",
+    "year": 2013,
+    "section": "MA",
+    "page": 34,
+    "status": "text-verified",
+    "citation": "2013 FSM MA-34",
+    "conversion": "≈ 98.10 ft-lb"
+  }
+]

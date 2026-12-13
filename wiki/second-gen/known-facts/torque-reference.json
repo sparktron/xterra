@@ -1,0 +1,2312 @@
+[
+  {
+    "section": "Front Suspension",
+    "item": "Swaybar Mounting Brackets",
+    "year": "",
+    "value": "96",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A2",
+    "gid": 445285377,
+    "context": "Swaybar Mounting Brackets: 96 ft-lbs [FSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "96",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FSU-5",
+        "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A2"
+  },
+  {
+    "section": "TORQUES",
+    "item": "Oil Drain Plug",
+    "year": "",
+    "value": "25",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "C2",
+    "gid": 445285377,
+    "context": "Oil Drain Plug.....25 ft-lbs MC",
+    "manual": [
+      {
+        "value": "34.3",
+        "unit": "N·m",
+        "citation": "2013 FSM EM-34",
+        "variant": "VQ40DE"
+      }
+    ],
+    "status": "Candidate numeric agreement — applicability unverified",
+    "diagram_candidates": [],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=C2"
+  },
+  {
+    "section": "Front Suspension",
+    "item": "Swaybar Connecting Rod (Both Ends)",
+    "year": "",
+    "value": "62",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A3",
+    "gid": 445285377,
+    "context": "Swaybar Connecting Rod (Both Ends): 62 ft-lbs (Replace After Removal) [FSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "62",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FSU-5",
+        "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A3"
+  },
+  {
+    "section": "Front Suspension",
+    "item": "LCA Bump Stop",
+    "year": "",
+    "value": "14",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A4",
+    "gid": 445285377,
+    "context": "LCA Bump Stop: 14 ft-lbs [FSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "14",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FSU-5",
+        "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A4"
+  },
+  {
+    "section": "Transfer case",
+    "item": "Fill Plug",
+    "year": "",
+    "value": "26",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "C4",
+    "gid": 445285377,
+    "context": "Fill Plug.....26 ft-lbs",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "26",
+        "unit": "ft-lb",
+        "citation": "2006 FSM TF-112",
+        "variant": "Transfer case",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=C4"
+  },
+  {
+    "section": "Front Suspension",
+    "item": "LCA Cam Bolt",
+    "year": "",
+    "value": "100",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A5",
+    "gid": 445285377,
+    "context": "LCA Cam Bolt: 100 ft-lbs [FSU-5]",
+    "manual": [],
+    "status": "Rounded match (135 N·m) — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "99.6",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FSU-5",
+        "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
+        "status": "drawing — pending human review",
+        "comparison": "Rounded match (135 N·m)"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A5"
+  },
+  {
+    "section": "Transfer case",
+    "item": "Drain Plug",
+    "year": "",
+    "value": "26",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "C5",
+    "gid": 445285377,
+    "context": "Drain Plug.....26 ft-lbs",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "26",
+        "unit": "ft-lb",
+        "citation": "2006 FSM TF-112",
+        "variant": "Transfer case",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=C5"
+  },
+  {
+    "section": "Front Suspension",
+    "item": "LCA Ball Joint Nut",
+    "year": "",
+    "value": "70",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A6",
+    "gid": 445285377,
+    "context": "LCA Ball Joint Nut: 70 ft-lbs (Replace After Removal) [FSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "70",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FSU-5",
+        "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A6"
+  },
+  {
+    "section": "Front Suspension",
+    "item": "UCA Mount Bolt",
+    "year": "",
+    "value": "94",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A7",
+    "gid": 445285377,
+    "context": "UCA Mount Bolt: 94 ft-lbs [FSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "94",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FSU-5",
+        "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A7"
+  },
+  {
+    "section": "Manual Transmission",
+    "item": "Fill Plug",
+    "year": "",
+    "value": "25",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "C7",
+    "gid": 445285377,
+    "context": "Fill Plug.....25 ft-lbs",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2013 FSM TM-24",
+        "variant": "FS6R31A manual transmission",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=C7"
+  },
+  {
+    "section": "Front Suspension",
+    "item": "UCA Ball Joint Nut",
+    "year": "",
+    "value": "58",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A8",
+    "gid": 445285377,
+    "context": "UCA Ball Joint Nut: 58 ft-lbs (Replace Cotter Pin After Removal) [FSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "58",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FSU-5",
+        "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A8"
+  },
+  {
+    "section": "Manual Transmission",
+    "item": "Drain Plug",
+    "year": "",
+    "value": "25",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "C8",
+    "gid": 445285377,
+    "context": "Drain Plug.....25 ft-lbs",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2013 FSM TM-24",
+        "variant": "FS6R31A manual transmission",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=C8"
+  },
+  {
+    "section": "Front Suspension",
+    "item": "Lower Shock Mount",
+    "year": "",
+    "value": "155",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A9",
+    "gid": 445285377,
+    "context": "Lower Shock Mount: 155 ft-lbs [FSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "155",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FSU-5",
+        "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A9"
+  },
+  {
+    "section": "Front Suspension",
+    "item": "Upper Shock Mount Nuts",
+    "year": "",
+    "value": "22",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A10",
+    "gid": 445285377,
+    "context": "Upper Shock Mount Nuts: 22 ft-lbs (there are 3 nuts) [FSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "22",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FSU-5",
+        "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A10"
+  },
+  {
+    "section": "Front Suspension",
+    "item": "Shock Upper Spring Seat Nut",
+    "year": "",
+    "value": "30",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A11",
+    "gid": 445285377,
+    "context": "Shock Upper Spring Seat Nut: 30 ft-lbs (Replace After Removal) [FSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "30",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FSU-5",
+        "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A11"
+  },
+  {
+    "section": "Front Suspension",
+    "item": "Wheel Hub Mounting Bolts",
+    "year": "",
+    "value": "44",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A12",
+    "gid": 445285377,
+    "context": "Wheel Hub Mounting Bolts: 44 ft-lbs (there are 4 bolts) (Replace After Removal) [FAX-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "44",
+        "unit": "ft-lb",
+        "citation": "2013 FSM FAX-8",
+        "variant": "Front hub and 4WD drive shaft respectively",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A12"
+  },
+  {
+    "section": "Front Suspension",
+    "item": "Center Hub Nut",
+    "year": "",
+    "value": "101",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A13",
+    "gid": 445285377,
+    "context": "Center Hub Nut: 101 ft-lbs (Replace Cotter Pin After Removal) [FSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "101",
+        "unit": "ft-lb",
+        "citation": "2013 FSM FAX-6",
+        "variant": "Front hub and 4WD drive shaft respectively",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A13"
+  },
+  {
+    "section": "Rear Suspension",
+    "item": "Bump Stop",
+    "year": "",
+    "value": "14",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A17",
+    "gid": 445285377,
+    "context": "Bump Stop: 14 ft-lbs [RSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "14",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RSU-5",
+        "variant": "Rear suspension",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "14",
+        "unit": "ft-lb",
+        "citation": "2013 FSM RSU-7",
+        "variant": "Rear suspension; year-dependent changes",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A17"
+  },
+  {
+    "section": "Rear Suspension",
+    "item": "Swaybar Mount",
+    "year": "",
+    "value": "36",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A18",
+    "gid": 445285377,
+    "context": "Swaybar Mount: 36 ft-lbs [RSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "36",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RSU-5",
+        "variant": "Rear suspension",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "36",
+        "unit": "ft-lb",
+        "citation": "2013 FSM RSU-7",
+        "variant": "Rear suspension; year-dependent changes",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A18"
+  },
+  {
+    "section": "Rear Suspension",
+    "item": "Swaybar Connecting Rod Nuts",
+    "year": "",
+    "value": "32",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A19",
+    "gid": 445285377,
+    "context": "Swaybar Connecting Rod Nuts: 32 ft-lbs (Replace After Removal) [RSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "32",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RSU-5",
+        "variant": "Rear suspension",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "32",
+        "unit": "ft-lb",
+        "citation": "2013 FSM RSU-7",
+        "variant": "Rear suspension; year-dependent changes",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A19"
+  },
+  {
+    "section": "Rear Suspension",
+    "item": "Upper Shock Mount Nut",
+    "year": "",
+    "value": "33",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A20",
+    "gid": 445285377,
+    "context": "Upper Shock Mount Nut: 33 ft-lbs (Replace After Removal) [RSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "33",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RSU-5",
+        "variant": "Rear suspension",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "33",
+        "unit": "ft-lb",
+        "citation": "2013 FSM RSU-7",
+        "variant": "Rear suspension; year-dependent changes",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A20"
+  },
+  {
+    "section": "Rear Suspension",
+    "item": "Lower Shock Mount",
+    "year": "",
+    "value": "148",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A21",
+    "gid": 445285377,
+    "context": "Lower Shock Mount: 148 ft-lbs [RSU-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "148",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RSU-5",
+        "variant": "Rear suspension",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "148",
+        "unit": "ft-lb",
+        "citation": "2013 FSM RSU-7",
+        "variant": "Rear suspension; year-dependent changes",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A21"
+  },
+  {
+    "section": "Rear Suspension",
+    "item": "Spring Shackle",
+    "year": "",
+    "value": "77",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A22",
+    "gid": 445285377,
+    "context": "Spring Shackle: 77 ft-lbs (Both upper and lower) [RSU-5]",
+    "manual": [],
+    "status": "Numeric match / Potential discrepancy — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "77",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RSU-5",
+        "variant": "Rear suspension",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "78",
+        "unit": "ft-lb",
+        "citation": "2013 FSM RSU-7",
+        "variant": "Rear suspension; year-dependent changes",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A22"
+  },
+  {
+    "section": "Rear Suspension",
+    "item": "Front Leaf Spring Mount Bolt",
+    "year": "",
+    "value": "84",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A23",
+    "gid": 445285377,
+    "context": "Front Leaf Spring Mount Bolt: 84 ft-lbs (Replace After Removal) [RSU-5]",
+    "manual": [],
+    "status": "Numeric match / Potential discrepancy — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "84",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RSU-5",
+        "variant": "Rear suspension",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "140",
+        "unit": "ft-lb",
+        "citation": "2013 FSM RSU-7",
+        "variant": "Rear suspension; year-dependent changes",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A23"
+  },
+  {
+    "section": "Rear Suspension",
+    "item": "Axle U-Bolt Nuts",
+    "year": "",
+    "value": "53",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A24",
+    "gid": 445285377,
+    "context": "Axle U-Bolt Nuts: 53 ft-lbs (Replace After Removal) [RSU-5]",
+    "manual": [],
+    "status": "Numeric match / Potential discrepancy — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "53",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RSU-5",
+        "variant": "Rear suspension",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "54",
+        "unit": "ft-lb",
+        "citation": "2013 FSM RSU-7",
+        "variant": "Rear suspension; year-dependent changes",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A24"
+  },
+  {
+    "section": "Rear Suspension",
+    "item": "Dynamic Dampener (weight)",
+    "year": "",
+    "value": "14",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A25",
+    "gid": 445285377,
+    "context": "Dynamic Dampener (weight): 14 ft-lbs",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "14",
+        "unit": "ft-lb",
+        "citation": "2013 FSM RSU-7",
+        "variant": "Dynamic damper item 17",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A25"
+  },
+  {
+    "section": "Front Diff (R180)",
+    "item": "Diff Mounting Bolts",
+    "year": "",
+    "value": "135",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A29",
+    "gid": 445285377,
+    "context": "Diff Mounting Bolts: 135 ft-lbs [FFD-14]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "135",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FFD-14",
+        "variant": "Front final drive mounting and crossmember",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A29"
+  },
+  {
+    "section": "Front Diff (R180)",
+    "item": "Crossmember Bolts",
+    "year": "",
+    "value": "96",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A30",
+    "gid": 445285377,
+    "context": "Crossmember Bolts: 96 ft-lbs [FFD-14]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "96",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FFD-14",
+        "variant": "Front final drive mounting and crossmember",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A30"
+  },
+  {
+    "section": "Front Diff (R180)",
+    "item": "Pinion Nut",
+    "year": "",
+    "value": "138-216",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A31",
+    "gid": 445285377,
+    "context": "Pinion Nut: 138-216 ft-lbs (Replace After Removal) [FFD-16]",
+    "manual": [],
+    "status": "Numeric match / Potential discrepancy — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "138-216",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FFD-16",
+        "variant": "R180A; ring gear initial torque PLUS 34–39°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "118-216",
+        "unit": "ft-lb",
+        "citation": "2012 FSM DLN-170",
+        "variant": "R180A; factory range differs by year",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A31"
+  },
+  {
+    "section": "Front Diff (R180)",
+    "item": "Ring Gear Bolts",
+    "year": "",
+    "value": "43",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A32",
+    "gid": 445285377,
+    "context": "Ring Gear Bolts: 43 ft-lbs [FFD-16]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "43",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FFD-16",
+        "variant": "R180A; ring gear initial torque PLUS 34–39°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A32"
+  },
+  {
+    "section": "Front Diff (R180)",
+    "item": "Carrier Bearing Journal",
+    "year": "",
+    "value": "69",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A33",
+    "gid": 445285377,
+    "context": "Carrier Bearing Journal: 69 ft-lbs [FFD-16]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "69",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FFD-16",
+        "variant": "R180A; ring gear initial torque PLUS 34–39°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A33"
+  },
+  {
+    "section": "Front Diff (R180)",
+    "item": "Diff Cover Bolts",
+    "year": "",
+    "value": "30",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A34",
+    "gid": 445285377,
+    "context": "Diff Cover Bolts: 30 ft-lbs [FFD-16]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "30",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FFD-16",
+        "variant": "R180A; ring gear initial torque PLUS 34–39°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A34"
+  },
+  {
+    "section": "Rear Diff (C200)",
+    "item": "Pinion Nut",
+    "year": "",
+    "value": "107-238",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A38",
+    "gid": 445285377,
+    "context": "Pinion Nut: 107-238 ft-lbs (Replace After Removal) [RFD-15]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "107-238",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-15",
+        "variant": "C200; ring gear initial torque PLUS 31–36°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A38"
+  },
+  {
+    "section": "Rear Diff (C200)",
+    "item": "Ring Gear Bolts",
+    "year": "",
+    "value": "58",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A39",
+    "gid": 445285377,
+    "context": "Ring Gear Bolts: 58 ft-lbs [RFD-15]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "58",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-15",
+        "variant": "C200; ring gear initial torque PLUS 31–36°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A39"
+  },
+  {
+    "section": "Rear Diff (C200)",
+    "item": "Carrier Bearing Journal",
+    "year": "",
+    "value": "69",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A40",
+    "gid": 445285377,
+    "context": "Carrier Bearing Journal: 69 ft-lbs [RFD-15]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "69",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-15",
+        "variant": "C200; ring gear initial torque PLUS 31–36°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A40"
+  },
+  {
+    "section": "Rear Diff (C200)",
+    "item": "Axle Bearing/Hub Nuts",
+    "year": "",
+    "value": "49",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A41",
+    "gid": 445285377,
+    "context": "Axle Bearing/Hub Nuts: 49 ft-lbs (there are 4 nuts) [RAX-7]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "49",
+        "unit": "ft-lb",
+        "citation": "2012 FSM RAX-8",
+        "variant": "C200 axle bearing attachment",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A41"
+  },
+  {
+    "section": "Rear Diff (C200)",
+    "item": "Diff Cover Bolts",
+    "year": "",
+    "value": "36",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A42",
+    "gid": 445285377,
+    "context": "Diff Cover Bolts: 36 ft-lbs [RFD-15]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "36",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-15",
+        "variant": "C200; ring gear initial torque PLUS 31–36°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A42"
+  },
+  {
+    "section": "Rear Diff (M225 w/o Locker)",
+    "item": "Pinion Nut",
+    "year": "",
+    "value": "220-500",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A46",
+    "gid": 445285377,
+    "context": "Pinion Nut: 220-500 ft-lbs (Replace After Removal) [RFD-50]",
+    "manual": [],
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "220-500",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-50",
+        "variant": "M226 without ELD; preload procedure required for pinion",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A46"
+  },
+  {
+    "section": "Rear Diff (M225 w/o Locker)",
+    "item": "Ring Gear Bolts",
+    "year": "",
+    "value": "133",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A47",
+    "gid": 445285377,
+    "context": "Ring Gear Bolts: 133 ft-lbs (Replace After Removal) [RFD-50]",
+    "manual": [],
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "133",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-50",
+        "variant": "M226 without ELD; preload procedure required for pinion",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A47"
+  },
+  {
+    "section": "Rear Diff (M225 w/o Locker)",
+    "item": "Carrier Bearing Journal",
+    "year": "",
+    "value": "80",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A48",
+    "gid": 445285377,
+    "context": "Carrier Bearing Journal: 80 ft-lbs [RFD-50]",
+    "manual": [],
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "80",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-50",
+        "variant": "M226 without ELD; preload procedure required for pinion",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A48"
+  },
+  {
+    "section": "Rear Diff (M225 w/o Locker)",
+    "item": "Axle Bearing/Hub Nuts",
+    "year": "",
+    "value": "89",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A49",
+    "gid": 445285377,
+    "context": "Axle Bearing/Hub Nuts: 89 ft-lbs (there are 4 nuts) [RFD-50]",
+    "manual": [],
+    "status": "Potential discrepancy — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "41",
+        "unit": "ft-lb",
+        "citation": "2012 FSM RAX-20",
+        "variant": "M226 axle bearing cage attachment; confirm fastener identity before treating as conflict",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A49"
+  },
+  {
+    "section": "Rear Diff (M225 w/o Locker)",
+    "item": "Diff Breather",
+    "year": "",
+    "value": "31",
+    "unit": "in-lb",
+    "reference": "",
+    "source": "A50",
+    "gid": 445285377,
+    "context": "Diff Breather: 31 in-lbs [RFD-50]",
+    "manual": [],
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "31",
+        "unit": "in-lb",
+        "citation": "2012 FSM RAX-20",
+        "variant": "M226 breather",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A50"
+  },
+  {
+    "section": "Rear Diff (M225 w/o Locker)",
+    "item": "Diff Cover Bolts",
+    "year": "",
+    "value": "31",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A51",
+    "gid": 445285377,
+    "context": "Diff Cover Bolts: 31 ft-lbs",
+    "manual": [],
+    "status": "Numeric match / Potential discrepancy — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "31",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-50",
+        "variant": "M226 without ELD; preload procedure required for pinion",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "26",
+        "unit": "ft-lb",
+        "citation": "2012 FSM DLN-233 / DLN-295",
+        "variant": "M226 with and without ELD; cover bolts",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A51"
+  },
+  {
+    "section": "Rear Diff (M225 w/ Locker)",
+    "item": "Pinion Nut",
+    "year": "",
+    "value": "220-500",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A55",
+    "gid": 445285377,
+    "context": "Pinion Nut: 220-500 ft-lbs (Replace After Removal) [RFD-123]",
+    "manual": [],
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "220-500",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-120",
+        "variant": "M226 with ELD; cover fasteners include other lock-plate/bracket torques; pinion preload procedure",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A55"
+  },
+  {
+    "section": "Rear Diff (M225 w/ Locker)",
+    "item": "Ring Gear Bolts",
+    "year": "",
+    "value": "135",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A56",
+    "gid": 445285377,
+    "context": "Ring Gear Bolts: 135 ft-lbs (Replace After Removal) [RFD-123]",
+    "manual": [],
+    "status": "Not specified — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "Not specified",
+        "unit": "",
+        "citation": "2006 FSM RFD-120; 2012 FSM DLN-295",
+        "variant": "ELD differential case assembly listed as non-serviceable; no individual ring gear bolt callout",
+        "status": "no individual specification found",
+        "comparison": "Not specified"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A56"
+  },
+  {
+    "section": "Rear Diff (M225 w/ Locker)",
+    "item": "Carrier Bearing Journal",
+    "year": "",
+    "value": "80",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A57",
+    "gid": 445285377,
+    "context": "Carrier Bearing Journal: 80 ft-lbs [RFD-123]",
+    "manual": [],
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "80",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-120",
+        "variant": "M226 with ELD; cover fasteners include other lock-plate/bracket torques; pinion preload procedure",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A57"
+  },
+  {
+    "section": "Rear Diff (M225 w/ Locker)",
+    "item": "Axle Bearing/Hub Nuts",
+    "year": "",
+    "value": "87",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A58",
+    "gid": 445285377,
+    "context": "Axle Bearing/Hub Nuts: 87 ft-lbs (there are 4 nuts) [RFD-123]",
+    "manual": [],
+    "status": "Potential discrepancy — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "41",
+        "unit": "ft-lb",
+        "citation": "2012 FSM RAX-20",
+        "variant": "M226 axle bearing cage attachment; confirm fastener identity before treating as conflict",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A58"
+  },
+  {
+    "section": "Rear Diff (M225 w/ Locker)",
+    "item": "Diff Breather",
+    "year": "",
+    "value": "31",
+    "unit": "in-lb",
+    "reference": "",
+    "source": "A59",
+    "gid": 445285377,
+    "context": "Diff Breather: 31 in-lbs [RFD-123]",
+    "manual": [],
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "31",
+        "unit": "in-lb",
+        "citation": "2012 FSM RAX-20",
+        "variant": "M226 breather",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A59"
+  },
+  {
+    "section": "Rear Diff (M225 w/ Locker)",
+    "item": "Locker Wire Harness",
+    "year": "",
+    "value": "89",
+    "unit": "in-lb",
+    "reference": "",
+    "source": "A60",
+    "gid": 445285377,
+    "context": "Locker Wire Harness: 89 in-lbs [RFD-123]",
+    "manual": [],
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "89",
+        "unit": "in-lb",
+        "citation": "2006 FSM RFD-120",
+        "variant": "M226 ELD sensor connector screw candidate",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A60"
+  },
+  {
+    "section": "Rear Diff (M225 w/ Locker)",
+    "item": "Diff Cover Bolts",
+    "year": "",
+    "value": "31",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A61",
+    "gid": 445285377,
+    "context": "Diff Cover Bolts: 31 ft-lbs [RFD-123]",
+    "manual": [],
+    "status": "Potential discrepancy — human review pending; M225 label conflicts with M226 manual",
+    "diagram_candidates": [
+      {
+        "value": "26",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-120",
+        "variant": "M226 with ELD; cover fasteners include other lock-plate/bracket torques; pinion preload procedure",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      },
+      {
+        "value": "26",
+        "unit": "ft-lb",
+        "citation": "2012 FSM DLN-233 / DLN-295",
+        "variant": "M226 with and without ELD; cover bolts",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A61"
+  },
+  {
+    "section": "Front Driveshaft",
+    "item": "Flange Nut",
+    "year": "",
+    "value": "44",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A65",
+    "gid": 445285377,
+    "context": "Flange Nut: 44 ft-lbs (Replace After Removal) [PR-5]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "44",
+        "unit": "ft-lb",
+        "citation": "2012 FSM DLN-134",
+        "variant": "2F1310 front propeller shaft",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A65"
+  },
+  {
+    "section": "Rear Driveshaft (Model 2S1330)",
+    "item": "Flange Nut",
+    "year": "",
+    "value": "71",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A69",
+    "gid": 445285377,
+    "context": "Flange Nut: 71 ft-lbs (Replace After Removal) [PR-10]",
+    "manual": [],
+    "status": "Potential discrepancy — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "77",
+        "unit": "ft-lb",
+        "citation": "2012 FSM DLN-143",
+        "variant": "2S1330 rear propeller shaft",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A69"
+  },
+  {
+    "section": "Rear Driveshaft (Model 2S1330-BJ100)",
+    "item": "Flange Nut",
+    "year": "",
+    "value": "41",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A73",
+    "gid": 445285377,
+    "context": "Flange Nut: 41 ft-lbs (Replace After Removal) [PR-11]",
+    "manual": [],
+    "status": "Potential discrepancy — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "44",
+        "unit": "ft-lb",
+        "citation": "2012 FSM DLN-152",
+        "variant": "2S1330-BJ100 rear propeller shaft",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A73"
+  },
+  {
+    "section": "Front Brakes",
+    "item": "Slide Pin Bolt",
+    "year": "",
+    "value": "32",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A77",
+    "gid": 445285377,
+    "context": "Slide Pin Bolt: 32 ft-lbs [BR-22]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "32",
+        "unit": "ft-lb",
+        "citation": "2007 FSM BR-22",
+        "variant": "Front disc brake",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A77"
+  },
+  {
+    "section": "Front Brakes",
+    "item": "Torque Member Bolt",
+    "year": "",
+    "value": "136",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A78",
+    "gid": 445285377,
+    "context": "Torque Member Bolt: 136 ft-lbs [BR-22]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "136",
+        "unit": "ft-lb",
+        "citation": "2007 FSM BR-22",
+        "variant": "Front disc brake",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A78"
+  },
+  {
+    "section": "Front Brakes",
+    "item": "Union Bolt",
+    "year": "",
+    "value": "24",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A79",
+    "gid": 445285377,
+    "context": "Union Bolt: 24 ft-lbs [BR-22]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "24",
+        "unit": "ft-lb",
+        "citation": "2007 FSM BR-22",
+        "variant": "Front disc brake",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A79"
+  },
+  {
+    "section": "Front Brakes",
+    "item": "Bleed Valve",
+    "year": "",
+    "value": "69",
+    "unit": "in-lb",
+    "reference": "",
+    "source": "A80",
+    "gid": 445285377,
+    "context": "Bleed Valve: 69 in-lbs [BR-22]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "69",
+        "unit": "in-lb",
+        "citation": "2007 FSM BR-22",
+        "variant": "Front bleeder",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A80"
+  },
+  {
+    "section": "Rear Brakes",
+    "item": "Slide Pin Bolt",
+    "year": "",
+    "value": "19",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A84",
+    "gid": 445285377,
+    "context": "Slide Pin Bolt: 19 ft-lbs [BR-28]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "19",
+        "unit": "ft-lb",
+        "citation": "2007 FSM BR-28",
+        "variant": "Rear disc brake",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A84"
+  },
+  {
+    "section": "Rear Brakes",
+    "item": "Torque Member Bolt",
+    "year": "",
+    "value": "76",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A85",
+    "gid": 445285377,
+    "context": "Torque Member Bolt: 76 ft-lbs [BR-28]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "76",
+        "unit": "ft-lb",
+        "citation": "2007 FSM BR-28",
+        "variant": "Rear disc brake",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A85"
+  },
+  {
+    "section": "Rear Brakes",
+    "item": "Brake Line",
+    "year": "",
+    "value": "19",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A86",
+    "gid": 445285377,
+    "context": "Brake Line: 19 ft-lbs [BR-28]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "19",
+        "unit": "ft-lb",
+        "citation": "2007 FSM BR-28",
+        "variant": "Rear disc brake",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A86"
+  },
+  {
+    "section": "Rear Brakes",
+    "item": "Bleed Valve",
+    "year": "",
+    "value": "69",
+    "unit": "in-lb",
+    "reference": "",
+    "source": "A87",
+    "gid": 445285377,
+    "context": "Bleed Valve: 69 in-lbs [BR-22]",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "69",
+        "unit": "in-lb",
+        "citation": "2007 FSM BR-28",
+        "variant": "Rear bleeder",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A87"
+  },
+  {
+    "section": "Maintenance",
+    "item": "Engine Oil Drain Plug",
+    "year": "",
+    "value": "25",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A91",
+    "gid": 445285377,
+    "context": "Engine Oil Drain Plug: 25 ft-lbs (Replace Crush Washer)",
+    "manual": [
+      {
+        "value": "34.3",
+        "unit": "N·m",
+        "citation": "2013 FSM EM-34",
+        "variant": "VQ40DE"
+      }
+    ],
+    "status": "Candidate numeric agreement — applicability unverified",
+    "diagram_candidates": [],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A91"
+  },
+  {
+    "section": "Maintenance",
+    "item": "Transfer Case Fill Plug",
+    "year": "",
+    "value": "26",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A93",
+    "gid": 445285377,
+    "context": "Transfer Case Fill Plug: 26 ft-lbs (Replace Gasket)",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "26",
+        "unit": "ft-lb",
+        "citation": "2006 FSM TF-112",
+        "variant": "Transfer case",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A93"
+  },
+  {
+    "section": "Maintenance",
+    "item": "Transfer Case Drain Plug",
+    "year": "",
+    "value": "26",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A94",
+    "gid": 445285377,
+    "context": "Transfer Case Drain Plug: 26 ft-lbs (Replace Gasket)",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "26",
+        "unit": "ft-lb",
+        "citation": "2006 FSM TF-112",
+        "variant": "Transfer case",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A94"
+  },
+  {
+    "section": "Maintenance",
+    "item": "Front Differential Fill Plug",
+    "year": "",
+    "value": "25",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A96",
+    "gid": 445285377,
+    "context": "Front Differential Fill Plug: 25 ft-lbs (Replace Gasket)",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FFD-16",
+        "variant": "R180A; ring gear initial torque PLUS 34–39°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A96"
+  },
+  {
+    "section": "Maintenance",
+    "item": "Front Differential Drain Plug",
+    "year": "",
+    "value": "25",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A97",
+    "gid": 445285377,
+    "context": "Front Differential Drain Plug: 25 ft-lbs (Replace Gasket)",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FFD-16",
+        "variant": "R180A; ring gear initial torque PLUS 34–39°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A97"
+  },
+  {
+    "section": "Maintenance",
+    "item": "Rear Differential Fill Plug (C200)",
+    "year": "",
+    "value": "36",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A99",
+    "gid": 445285377,
+    "context": "Rear Differential Fill Plug (C200): 36 ft-lbs (Apply Silicon RTV or Equal)",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "36",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-15",
+        "variant": "C200; ring gear initial torque PLUS 31–36°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A99"
+  },
+  {
+    "section": "Maintenance",
+    "item": "Rear Differential Drain Plug (C200)",
+    "year": "",
+    "value": "36",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A100",
+    "gid": 445285377,
+    "context": "Rear Differential Drain Plug (C200): 36 ft-lbs (Replace Gasket)",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "36",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-15",
+        "variant": "C200; ring gear initial torque PLUS 31–36°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A100"
+  },
+  {
+    "section": "Maintenance",
+    "item": "Rear Differential Fill Plug (M226) (with or without Locker)",
+    "year": "",
+    "value": "25",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A102",
+    "gid": 445285377,
+    "context": "Rear Differential Fill Plug (M226) (with or without Locker): 25 ft-lbs (Apply Silicon RTV or Equal)",
+    "manual": [],
+    "status": "Numeric match / Potential discrepancy — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-50",
+        "variant": "M226 without ELD; preload procedure required for pinion",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "32",
+        "unit": "ft-lb",
+        "citation": "2012 FSM DLN-233 / DLN-295",
+        "variant": "M226 with and without ELD; compare service procedure before use",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A102"
+  },
+  {
+    "section": "Maintenance",
+    "item": "Rear Differential Drain Plug (M226) (with or without Locker)",
+    "year": "",
+    "value": "20",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A103",
+    "gid": 445285377,
+    "context": "Rear Differential Drain Plug (M226) (with or without Locker): 20 ft-lbs (Apply Silicon RTV or Equal)",
+    "manual": [],
+    "status": "Numeric match / Potential discrepancy — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "20",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-50",
+        "variant": "M226 without ELD; preload procedure required for pinion",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "32",
+        "unit": "ft-lb",
+        "citation": "2012 FSM DLN-233 / DLN-295",
+        "variant": "M226 with and without ELD; compare service procedure before use",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A103"
+  },
+  {
+    "section": "Maintenance",
+    "item": "Manual Transmission Fill Plug",
+    "year": "",
+    "value": "25",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A105",
+    "gid": 445285377,
+    "context": "Manual Transmission Fill Plug: 25 ft-lbs (Replace Gasket)",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2013 FSM TM-24",
+        "variant": "FS6R31A manual transmission",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A105"
+  },
+  {
+    "section": "Maintenance",
+    "item": "Manual Transmission Drain Plug",
+    "year": "",
+    "value": "25",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A106",
+    "gid": 445285377,
+    "context": "Manual Transmission Drain Plug: 25 ft-lbs (Replace Gasket)",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2013 FSM TM-24",
+        "variant": "FS6R31A manual transmission",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A106"
+  },
+  {
+    "section": "Maintenance",
+    "item": "Automatic Transmission Drain Plug",
+    "year": "",
+    "value": "25",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A108",
+    "gid": 445285377,
+    "context": "Automatic Transmission Drain Plug: 25 ft-lbs (Replace Gasket) (both 2wd and 4wd models)",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2013 FSM TM-232",
+        "variant": "RE5R05A automatic transmission",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A108"
+  },
+  {
+    "section": "Engine",
+    "item": "Intake Manifold: Bolts: First Pass",
+    "year": "",
+    "value": "5",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A111",
+    "gid": 445285377,
+    "context": "Intake Manifold: Bolts: First Pass: 5 ft-lb Second Pass: 21 ft-lb",
+    "manual": [],
+    "status": "Potential discrepancy — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "65",
+        "unit": "in-lb",
+        "citation": "2013 FSM EM-29",
+        "variant": "Intake manifold first pass; text states 7.4 N·m",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A111"
+  },
+  {
+    "section": "Engine",
+    "item": "Intake Manifold: Bolts: First Pass — Second Pass",
+    "year": "",
+    "value": "21",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A111",
+    "gid": 445285377,
+    "context": "Intake Manifold: Bolts: First Pass: 5 ft-lb Second Pass: 21 ft-lb",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "21",
+        "unit": "ft-lb",
+        "citation": "2013 FSM EM-29",
+        "variant": "Intake manifold second pass and studs; text values",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A111"
+  },
+  {
+    "section": "Engine",
+    "item": "Intake Manifold: Studs",
+    "year": "",
+    "value": "8",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A112",
+    "gid": 445285377,
+    "context": "Intake Manifold: Studs: 8 ft-lb (If removed from Engine Block)",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "8",
+        "unit": "ft-lb",
+        "citation": "2013 FSM EM-29",
+        "variant": "Intake manifold second pass and studs; text values",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A112"
+  },
+  {
+    "section": "Misc",
+    "item": "Wheel Lug Nuts",
+    "year": "",
+    "value": "98",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "A117",
+    "gid": 445285377,
+    "context": "Wheel Lug Nuts: 98 ft-lbs",
+    "manual": [
+      {
+        "value": "133",
+        "unit": "N·m",
+        "citation": "2013 FSM MA-34",
+        "variant": "Original equipment wheels"
+      }
+    ],
+    "status": "Candidate numeric agreement — applicability unverified",
+    "diagram_candidates": [],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A117"
+  },
+  {
+    "section": "Axle",
+    "item": "Lug Nut",
+    "year": "2005",
+    "value": "98",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "G7",
+    "gid": 0,
+    "context": "",
+    "manual": [
+      {
+        "value": "133",
+        "unit": "N·m",
+        "citation": "2013 FSM MA-34",
+        "variant": "Original equipment wheels"
+      }
+    ],
+    "status": "Candidate numeric agreement — applicability unverified (different model year)",
+    "diagram_candidates": [],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G7"
+  },
+  {
+    "section": "Drivetrain",
+    "item": "Oil Drain Plug",
+    "year": "",
+    "value": "25",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "G12",
+    "gid": 0,
+    "context": "",
+    "manual": [
+      {
+        "value": "34.3",
+        "unit": "N·m",
+        "citation": "2013 FSM EM-34",
+        "variant": "VQ40DE"
+      }
+    ],
+    "status": "Candidate numeric agreement — applicability unverified",
+    "diagram_candidates": [],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G12"
+  },
+  {
+    "section": "Drivetrain",
+    "item": "M226 drain plug",
+    "year": "2005",
+    "value": "20lb",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "G17",
+    "gid": 0,
+    "context": "",
+    "manual": [],
+    "status": "Numeric match / Potential discrepancy — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "20",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-50",
+        "variant": "M226 without ELD; preload procedure required for pinion",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "32",
+        "unit": "ft-lb",
+        "citation": "2012 FSM DLN-233 / DLN-295",
+        "variant": "M226 with and without ELD; compare service procedure before use",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G17"
+  },
+  {
+    "section": "Drivetrain",
+    "item": "M226 fill plug",
+    "year": "2005",
+    "value": "25lb",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "G18",
+    "gid": 0,
+    "context": "",
+    "manual": [],
+    "status": "Numeric match / Potential discrepancy — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RFD-50",
+        "variant": "M226 without ELD; preload procedure required for pinion",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "32",
+        "unit": "ft-lb",
+        "citation": "2012 FSM DLN-233 / DLN-295",
+        "variant": "M226 with and without ELD; compare service procedure before use",
+        "status": "drawing — pending human review",
+        "comparison": "Potential discrepancy"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G18"
+  },
+  {
+    "section": "Drivetrain",
+    "item": "Transfer case drain plug",
+    "year": "2005",
+    "value": "26 lb",
+    "unit": "ft-lb",
+    "reference": null,
+    "source": "G19",
+    "gid": 0,
+    "context": "",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "26",
+        "unit": "ft-lb",
+        "citation": "2006 FSM TF-112",
+        "variant": "Transfer case",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G19"
+  },
+  {
+    "section": "Drivetrain",
+    "item": "Transfer case fill plug",
+    "year": "2005",
+    "value": "26lb",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "G20",
+    "gid": 0,
+    "context": "",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "26",
+        "unit": "ft-lb",
+        "citation": "2006 FSM TF-112",
+        "variant": "Transfer case",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G20"
+  },
+  {
+    "section": "Drivetrain",
+    "item": "6spd drain plug",
+    "year": "2005",
+    "value": "25lb",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "G21",
+    "gid": 0,
+    "context": "",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2013 FSM TM-24",
+        "variant": "FS6R31A manual transmission",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G21"
+  },
+  {
+    "section": "Drivetrain",
+    "item": "6spd fill plug",
+    "year": "2005",
+    "value": "25lb",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "G22",
+    "gid": 0,
+    "context": "",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2013 FSM TM-24",
+        "variant": "FS6R31A manual transmission",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G22"
+  },
+  {
+    "section": "Drivetrain",
+    "item": "R 180 drain plug",
+    "year": "2005",
+    "value": "25lb",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "G23",
+    "gid": 0,
+    "context": "",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FFD-16",
+        "variant": "R180A; ring gear initial torque PLUS 34–39°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G23"
+  },
+  {
+    "section": "Drivetrain",
+    "item": "R 180 fill plug",
+    "year": "2005",
+    "value": "25lb",
+    "unit": "ft-lb",
+    "reference": null,
+    "source": "G24",
+    "gid": 0,
+    "context": "",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "25",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FFD-16",
+        "variant": "R180A; ring gear initial torque PLUS 34–39°; pinion preload procedure required",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G24"
+  },
+  {
+    "section": "Suspension",
+    "item": "Rear upper shock mount nut",
+    "year": "",
+    "value": "33",
+    "unit": "ft-lb",
+    "reference": null,
+    "source": "G34",
+    "gid": 0,
+    "context": "",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "33",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RSU-5",
+        "variant": "Rear suspension",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "33",
+        "unit": "ft-lb",
+        "citation": "2013 FSM RSU-7",
+        "variant": "Rear suspension; year-dependent changes",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G34"
+  },
+  {
+    "section": "Suspension",
+    "item": "Rear lower shock mount",
+    "year": "",
+    "value": "148",
+    "unit": "ft-lb",
+    "reference": null,
+    "source": "G36",
+    "gid": 0,
+    "context": "",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "148",
+        "unit": "ft-lb",
+        "citation": "2006 FSM RSU-5",
+        "variant": "Rear suspension",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      },
+      {
+        "value": "148",
+        "unit": "ft-lb",
+        "citation": "2013 FSM RSU-7",
+        "variant": "Rear suspension; year-dependent changes",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G36"
+  },
+  {
+    "section": "Suspension",
+    "item": "LCA bolts/camber bolts",
+    "year": "2007",
+    "value": "100",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "G37",
+    "gid": 0,
+    "context": "",
+    "manual": [],
+    "status": "Rounded match (135 N·m) — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "99.6",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FSU-5",
+        "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
+        "status": "drawing — pending human review",
+        "comparison": "Rounded match (135 N·m)"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G37"
+  },
+  {
+    "section": "Suspension",
+    "item": "UCA ball joint",
+    "year": "",
+    "value": "58",
+    "unit": "ft-lb",
+    "reference": "",
+    "source": "G38",
+    "gid": 0,
+    "context": "",
+    "manual": [],
+    "status": "Numeric match — human review pending",
+    "diagram_candidates": [
+      {
+        "value": "58",
+        "unit": "ft-lb",
+        "citation": "2006 FSM FSU-5",
+        "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
+        "status": "drawing — pending human review",
+        "comparison": "Numeric match"
+      }
+    ],
+    "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G38"
+  }
+]
