@@ -108,6 +108,9 @@ def create_dominatrix_config(
         because forum sources return "JavaScript Required" messages in static mode,
         indicating dynamic content loading via browser-based rendering.
     """
+    # Allow time for supported pages to load on the experimental renderer.
+    render_timeout_ms = 60000 if render_mode != "off" else 20000
+    render_settle_ms = 5000 if render_mode != "off" else 500
     return CrawlConfig(
         start_url=seed_url,
         max_depth=3,
@@ -127,8 +130,8 @@ def create_dominatrix_config(
         
         # JavaScript rendering configuration - critical for forum sites
         render_mode=render_mode,
-        render_timeout_ms=30000 if render_mode != "off" else 20000,
-        render_settle_ms=3000 if render_mode != "off" else 500,
+        render_timeout_ms=render_timeout_ms,
+        render_settle_ms=render_settle_ms,
         render_scroll_steps=2 if render_mode != "off" else 0,
     )
 
@@ -146,7 +149,8 @@ def crawl_site(
         render_mode: JavaScript rendering mode
         
     Returns:
-        Dictionary containing crawl results and metrics
+        Dictionary containing crawl results and metrics, including verification
+        status for sources with browser challenges (e.g., thenewx.org)
     """
     print(f"\n{'='*70}")
     print(f"CRAWLING: {site.name}")
@@ -156,6 +160,11 @@ def crawl_site(
     print(f"Seed URLs: {len(site.seed_urls)}")
     print(f"Render Mode: {render_mode}")
     
+    # Source-specific notes
+    if site.xterra_source_id == "thenewx":
+        print("⚠ Note: The recorded trials on this source yielded zero usable pages.")
+        print("  See docs/investigations/DOMINATRIX-THE-NEW-X-INVESTIGATION.md")
+
     site_output = output_base / site.xterra_source_id
     site_output.mkdir(parents=True, exist_ok=True)
     
@@ -176,6 +185,23 @@ def crawl_site(
                 summary = results.get("summary", {})
                 pages = results.get("pages", [])
                 errors = results.get("errors", [])
+
+                stop_source = False
+                for err in errors:
+                    error_msg = err.get("error", "Unknown error")
+                    verification_detected = any(
+                        keyword in error_msg.lower()
+                        for keyword in ("verification", "captcha", "browser check", "http 202")
+                    )
+                    stop_source |= verification_detected or err.get("status") in {401, 402, 403}
+                    errors_log.append({
+                        "seed": seed_url,
+                        "error": error_msg,
+                        "verification_required": verification_detected,
+                    })
+                if stop_source:
+                    print("    Access check detected. Stopping automated collection for this source.")
+                    break
                 
                 pages_processed = summary.get("pages_processed", 0)
                 
@@ -189,6 +215,8 @@ def crawl_site(
                         char_count = len(first_page.get("text_excerpt", ""))
                         
                         print(f"    First page excerpt ({char_count} chars): {text_excerpt}...")
+                        if char_count <= 500:
+                            print("    ⚠ Short response. Check that it contains forum posts before importing.")
                     
                     all_results.append({
                         "seed_url": seed_url,
@@ -197,14 +225,9 @@ def crawl_site(
                     })
                     pages_by_seed.extend(pages)
                 else:
-                    print(f"    ⚠ No pages processed - site may require browser session")
-                    
-                    if errors:
-                        for err in errors[:3]:
-                            error_msg = err.get('error', 'Unknown error')
-                            error_url = err.get('url', 'N/A')[:60]
-                            print(f"      Error: {error_msg} at {error_url}")
-                            errors_log.append({"seed": seed_url, "error": error_msg})
+                    print("    ⚠ No pages processed")
+                    for err in errors[:3]:
+                        print(f"      Error: {err.get('error', 'Unknown error')} at {err.get('url', 'N/A')[:60]}")
             else:
                 print(f"    ⚠ Crawler returned no results")
                 
@@ -222,7 +245,7 @@ def crawl_site(
         "source_id": site.xterra_source_id,
         "base_url": site.base_url,
         "adapter_type": site.adapter_type,
-        "seeds_processed": len(site.seed_urls),
+        "seeds_processed": i if site.seed_urls else 0,
         "total_pages": sum(r.get("pages_processed", 0) for r in all_results),
         "errors_count": len(errors_log),
         "results": all_results,
@@ -357,12 +380,15 @@ def main():
         
     elif args.command == 'import':
         print(f"Import command: Processing HTML files from {args.dir}")
-        # Import logic would integrate with xw ingest here
-        print("Use 'xw ingest --source manual <html-file>' for each file")
+        print("For each saved forum thread, supply its original URL:")
+        print(f"  .venv/bin/xw ingest --source {args.source_id} --url 'ORIGINAL_URL' <html-file>")
+        print("Use manual for second-generation pages or manual-gen1 for first-generation pages.")
         
     elif args.command == 'status':
         print("Status command - showing current pipeline state")
         print("Run 'xw status' for detailed pipeline information")
+        print("\nTo check DOMinatrix crawl output:")
+        print("  python scripts/dominatrix/crawl_and_import.py report --input <crawl_report.json>")
         
     elif args.command == 'report':
         print(f"Report command: Generating report from {args.input}")

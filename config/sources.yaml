@@ -19,7 +19,7 @@ sources:
     name: The New X
     base_url: https://www.thenewx.org
     type: forum
-    adapter: xenforo      # [Unverified] forum software not confirmed
+    adapter: xenforo
     trust: 4
     primary: true
     enabled: true         # HTTP 409 no longer blocks; crawler proceeds with direct fetch
@@ -29,7 +29,7 @@ sources:
       - https://www.thenewx.org/forums/how-tos.15/
     howto_hints: ["how to", "how-to", "diy", "write-up", "writeup", "faq", "guide", "tutorial", "install", "swap", "replace", "fix", "sticky", "read first", "electrical", "powertrain"]
     skip_forums: ["for sale", "classified", "marketplace", "off topic", "off-topic", "introduc", "meet", "event", "vendor", "giveaway", "photos", "video"]
-    notes: Primary source.
+    notes: Primary source. Experimental browser collection yielded zero usable pages. See docs/investigations/DOMINATRIX-THE-NEW-X-INVESTIGATION.md.
 
   - id: nissan-frontier-forum
     rank: 2
