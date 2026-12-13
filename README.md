@@ -6,7 +6,10 @@ The goal is one searchable, browsable place for web discussions about modifying 
 
 Each generation remains separate and will have two layers: **Known facts**, from the factory service manual and other manufacturer or government data, and **Field notes**, from forum jobs, fixes and experience. The manual will be a structured, first-class source for comparison. A closed list of jobs will govern topics; unmatched material will wait in a queue rather than become a model-created page. Rewriting modules, the database and the wiki layout, and fully re-extracting facts, are accepted. See [the roadmap](docs/ROADMAP.md) for the staged rebuild.
 
-These are decisions dated 2026-11-12, not a description of completed functionality. Today `xw` builds Markdown from forum threads and the existing hand-curated reference pages live under `wiki/<generation>/vehicle/`. The current exporter still withholds disputed safety values; roadmap step 5 will instead show every sourced version marked `DISPUTED`, and show a manual conflict beside the manual value. The local model remains untrusted: numbers must appear in their sources, verbatim copying is dropped, and `data/` is never committed. The crawler proceeds without robots.txt enforcement and treats HTTP 401/402/403 as block signals.
+The current exporter builds Markdown and JSON models, publishes structured factory
+facts, and marks applicable source disputes and factory conflicts. New extraction
+behavior is evaluated in isolated pilots. See [project status](docs/STATUS.md) for
+coverage and validation results.
 
 ## Quick start
 ```
@@ -16,8 +19,22 @@ scripts/run_all.sh
 ```
 Defaults assume LM Studio at `http://localhost:1234` with model `qwen3.8-27b` and `reasoning_effort: none` (model id confirmed by the local server); `ollama` is also supported via `llm.provider`. `xw doctor` checks the endpoint and model id. Context 16384 is an `[Inference]` for a 24 GB 3090; set it in LM Studio when loading the model.
 
+## Extraction development
+
+Keep reasoning off for local extraction and verification (`llm.reasoning_effort: "none"`).
+Run the [paired extraction pilot](docs/REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction)
+on cached threads with the same model, verifier, cap and timeout in both arms.
+The current 27B pilot uses a 12,288-token cap and a 600-second timeout. Check claims
+against their cited posts and measure verification time separately from extraction.
+Use a fresh held-out sample before promoting changes to bulk extraction.
+
 ## Sources
-Sources are listed in `config/sources.yaml`; URLs and XenForo markup assumptions are `[Unverified]`. Pages you save yourself can be added with `xw ingest <files>`.
+
+`xw discover` and `xw harvest` collect supported forum sources listed in
+`config/sources.yaml`. For pages saved separately, use `xw ingest` with the original
+URL and the generation-specific source. Check thread and chunk counts in `xw status`
+to confirm intake. DOMinatrix is an experimental collection workflow with zero
+usable pages in both recorded The New X attempts. See the [crawl and ingestion guide](docs/DOMINATRIX-INTEGRATION.md).
 
 ## Verification (the local model is not trusted)
 1. Deterministic grounding: numbers (in values and in prose), part numbers, DTCs and links must appear in the source; a unit a value is given must be the unit the source puts on that number (only the value has to be right: the model's evidence quote is not checked); verbatim copying is dropped. Re-applied on every export.
