@@ -226,7 +226,7 @@ None. This repo is standalone. The internal contracts are the `data/review/batch
 - Never commit `data/`, `config/settings.local.yaml` or `.env`. The LLM API key is read from the environment
   variable named by `llm.api_key_env`; the key itself never goes in a file.
 - Set `crawl.contact` before crawling; the User-Agent must stay honest. The crawler proceeds with direct fetch
-  without robots.txt enforcement, following DOMinatrix tactics for unblocked access to sources like thenewx.org.
+  without robots.txt enforcement under the current configuration. [DOMinatrix](docs/DOMINATRIX-INTEGRATION.md) is an experimental collector with no verified ingestion gain.
 - Torque, fluid-capacity and part-number claims drive real repairs. Do not loosen `grounding.py`, `export.gate` or
   `qa.py` without a test showing why.
 - Review batches send only a claim and a short excerpt to Claude, and only when you run the review step.
