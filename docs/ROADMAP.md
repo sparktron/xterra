@@ -9,9 +9,9 @@ The ordered prompts and acceptance criteria are in [REBUILD_PROMPTS.md](REBUILD_
 | 3 | Manual facts store | Implemented locally |
 | 4 | Known-facts section | Implemented locally |
 | 5 | Canonical items, manual cross-check, visible disputes | Implemented and validated locally (2026-12-05) |
-| 6 | Extraction v2 and re-extraction | In progress · 30-chunk pilot started 2026-12-06 |
+| 6 | Extraction v2 and re-extraction | In progress · four-case matched pilot complete. Fresh-thread quality and throughput benchmark next |
 | 7 | Jobs and fix variants | Not started |
 | 8 | Trust calibration | Not started |
-| 9 | Site and search | Not started |
-| 10 | Sources and crawl | Not started |
+| 9 | Site and search | Private static preview with search. Production integration pending |
+| 10 | Sources and crawl | DOMinatrix trials yielded zero usable pages. Validate crawl-to-ingest before expansion |
 | 11 | Housekeeping | Not started |

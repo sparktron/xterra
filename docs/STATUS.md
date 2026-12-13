@@ -1,6 +1,6 @@
 # Project status
 
-**Updated:** 2026-12-06 · Extraction v2 pilot started
+**Updated:** 2026-12-13 · Extraction pilot, reference reports and image preservation
 
 ## Objective
 
@@ -15,6 +15,138 @@ compares forum values against applicable [factory evidence](../wiki/second-gen/c
 The [pending safety queue](../wiki/second-gen/manual-comparison.md) still identifies claims needing review.
 The extraction pilot uses the current seed topics as a closed list. Job-list expansion and search remain future work. See [ROADMAP.md](ROADMAP.md).
 
+### Pre-push validation · 2026-12-13
+
+- All 186 offline tests and curated-page QA passed. A mocked DOMinatrix response
+  confirmed the wrapper stops before trying another seed after an HTTP 403.
+  No live forum crawl ran.
+- `xw doctor` reached the configured local model. A cached roof-rack how-to was
+  ingested, extracted and verified in an isolated database. The verifier judged
+  all six records, stored 32 verdicts and accepted none of the 12 decoys. An
+  earlier smoke sample produced no records.
+- An isolated `xw export` regenerated 1,542 topic pages from 3,107 facts. All
+  seven committed Known Facts files matched the regenerated files byte for byte.
+- The factory manual check passed with 16 text-verified and three human-verified
+  values after the local evidence files were copied into the scratch workspace.
+  The full `xw qa` rerun passed against the isolated export.
+- The crawl investigation findings are in the collection guide and linked
+  report. Legacy browser-session drafts are retained in the gitignored local
+  archive. The wiki review reports are historical snapshots.
+
+### Next experiment
+
+Validate the attribution prompt on fresh threads and hand-score false consensus,
+unsupported outcomes, structured DTC capture and useful details retained.
+The four-case candidate spent 235.7 of 437.8 seconds in verification. Benchmark
+verification batching separately on fixed extracted facts with the existing
+consensus passes and decoys. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
+
+The recorded DOMinatrix trials yielded zero usable pages from The New X. The first
+trial lacked Playwright rendering. The focused trial logged a navigation timeout,
+and a later diagnostic reported an HTTP 202 browser verification response. Use
+`xw ingest` for pages saved separately. See the
+[investigation](investigations/DOMINATRIX-THE-NEW-X-INVESTIGATION.md) and
+[collection guide](DOMINATRIX-INTEGRATION.md).
+No live crawl, extraction, or export ran for this documentation update.
+
+### Source attribution pilot
+
+The extraction prompt now checks attribution, claimed repair outcomes and useful
+summaries. The README and rebuild plan document reasoning off for local runs.
+The paired pilot holds the model, verifier, cap and timeout constant and compares
+the existing prompt with the added instructions on the same four source chunks.
+The local database sample matches the prior run by chunk, thread and source text.
+The agent-side preflight could not reach localhost:1235. The host completed
+both arms with reasoning off. The control completed all four chunks with 25 records
+in 468.1 seconds. The candidate completed all four with 22 records in 437.8 seconds.
+Neither stored blank summaries. The control completed chunk 775 at the higher cap
+without the attribution instructions. The candidate improved the main hub summary
+verdict to supported, but completeness stayed partial. It omitted standalone notes
+on retaining-clip tools and an owner's fastener experience.
+
+The candidate preserved AAL and attributed the lift suggestion to the owner.
+It also preserved the proposed distributor rebuild as a plan in one supported
+summary. Neither arm stored a P0430 DTC entry. The candidate still assigned
+`worked` to the header-replacement anecdote, which the verifier rejected, and
+presented differing axle opinions as consensus in a summary the verifier supported.
+The new instructions helped the targeted attribution case. A broader quality gain
+is unverified. Test these failure modes on fresh threads before bulk re-extraction.
+
+### 27B reasoning comparison
+
+Prepared a fresh copy of the four regression chunks with a 12,288-token cap,
+low reasoning effort for extraction and verification, and a 600-second request
+timeout. Compared chunk IDs, thread IDs and source text against the previous run.
+A structured probe checks for evidence of reasoning before extraction. The run
+from this session stopped at preflight because localhost:1235 refused the connection.
+The host run completed all four chunks in 707 seconds of extraction and
+3,483 seconds including verification, excluding the smoke check. The
+4,096-token run without reasoning completed three in 235 and 382 seconds,
+respectively. The reasoning run stored 10 records versus 15 in the baseline.
+All 24 measured extraction and verification calls ended normally and reported
+reasoning. Those calls used 126,171 reasoning tokens out of 135,861 output tokens.
+
+Chunk 775 used 6,569 output tokens, including 5,191 reasoning tokens. Its main
+procedure received partial verdicts for summary and completeness. Chunk 974
+yielded three records versus nine. All four P0430 records and the one Timbren
+record had blank stored summaries. The unsupported AAL expansion and the
+overconfident lift prediction did not recur, but the run dropped the AAL
+report. One P0430 result still recorded a successful outcome with a partial
+verdict and unsupported post provenance. This comparison changed both output
+cap and reasoning effort. The source attribution pilot above subsequently ran with
+the same cap and timeout and reasoning off.
+
+### Extraction quality follow-up
+
+The pilot verifier marked the inferred AAL expansion in fact 3619's summary partial.
+It rejected the combined DTC claim in fact 3608 and marked fact 3609's summary partial.
+Partial summaries are eligible for marked publication. The v2 extraction prompt now
+requires literal abbreviations and preserves the distinction between proposed actions
+and observed repairs. The verifier prompt explicitly rejects claims that invent expansions
+or promote tentative plans to instructions. An isolated four-chunk regression run is
+prepared under `data/xw-step6-27b-regression/` for 1538 and 1878 (quality) and 775
+and 974 (truncation), using the 4,096-token pilot cap.
+
+The Dec 8 host run finished three of four chunks in 235 seconds of extraction and
+382 seconds overall. Chunk 974 returned nine records. Chunk 775 again returned
+truncated JSON at the output cap (4,096 tokens in 109.65 seconds). There were no
+request timeouts. The extraction produced 15 records from the three completed chunks.
+
+Chunk 1538 preserved AAL as written. The verifier rejected one overstated summary,
+but supported a tip predicting that a lift would remove high-speed impact.
+The source presents that prediction as another owner's suggestion. Chunk 1878
+recorded the suspected distributor issue as an opinion with unknown outcome and
+no DTC repair advice. The verifier rejected a separate claimed repair outcome,
+but marked a summary generalizing the result across repairs partial. The targeted
+changes improved both original cases. The run still shows loss of attribution
+and overgeneralization in claims eligible for publication.
+
+### 27B host pilot results
+
+The host run completed 23 productive chunks and five irrelevant chunks in 770 seconds.
+It produced 75 records, all with post numbers and report kind, 34 with reported outcomes,
+nine with conditions, one with engine and one with DTC. Both remaining chunks (775, 974)
+ended at exactly 2,048 output tokens with truncated JSON. No request timed out.
+Extraction averaged 36.6 completion tokens per request-second including prefill across 34 calls.
+Verification brought total runtime to 1,610 seconds. A pilot-only 4,096-token cap is prepared
+for the two pending chunks. Its effect and sustained GPU utilization remain unmeasured.
+Spot checks found an unsupported expansion of AAL and an owner's proposed distributor rebuild
+presented as repair advice. Review field accuracy before scaling.
+
+### GPU extraction diagnosis · 2026-12-08
+
+The Dec 6 Bionic server log ties the pilot calls to the 9B model. The successful chunk used
+11.66 s for prompt evaluation and 207.60 s to generate 514 tokens (2.47 tokens/s).
+Seven requests hit the 240 s client timeout. The log records cancellation and a concurrent
+model workload. The GPU layer count for the pilot is unverified.
+
+The local extraction and verification settings now select the installed
+`huihui-qwen3.5-27b-abliterated` Q4_K_S. An isolated pilot in `data/xw-step6-27b/`
+reproduced the original sample and baseline byte for byte. Its runner records model, token usage,
+finish reason and elapsed time per successful response. The smoke check stopped before inference
+because this session cannot connect to localhost:1235 or access the NVIDIA device.
+27B throughput, extraction quality and verification remain unmeasured. No production extraction or export ran.
+
 ### Extraction v2 pilot · 2026-12-06
 
 - Backed up `data/xw.sqlite` to `data/xw-step6-s8wbs5iv/xw.sqlite`. SQLite integrity check passed with 2,580 chunks and 3,106 facts.
@@ -25,7 +157,7 @@ The extraction pilot uses the current seed topics as a closed list. Job-list exp
 - Pending: compare fill rates, inspect five extraction errors, tune the prompt, and measure how many human decisions and accepted corrections attach after full re-extraction. No crawl, production re-extraction, or production wiki export was run for this pilot.
 
 The latest export produced 1,539 topic pages with 1,965 withheld items. There are 25 unconfirmed safety values
-in the review queue. The New X and ClubFrontier are enabled and queued. DOMinatrix is used to crawl sites.
+in the review queue. The New X and ClubFrontier are enabled. Their current zero-thread status is documented in the collection guide.
 
 ## Recent work
 
@@ -115,14 +247,14 @@ the full and schema-only `xw manual check`. A fresh `xw export` and `xw qa` pass
 database. Only the two open-questions reports changed, removing the stale The New X block after the source
 reset. The regenerated reports and JSON models were copied back from the validated export.
 
-On 2026-12-05, `xw reset-source` returned The New X (`thenewx`) and ClubFrontier (`clubfrontier`) to `queued` in the local database, clearing their saved notes and fetch counters. DOMinatrix is used to crawl sites. The reset was verified with `xw status`. Live crawl access for both sites remains unverified.
+On 2026-12-05, `xw reset-source` returned The New X (`thenewx`) and ClubFrontier (`clubfrontier`) to `queued` in the local database, clearing their saved notes and fetch counters. The reset was verified with `xw status`. No successful DOMinatrix intake is recorded for either site.
 
 For the next milestone, start with the [25 flagged second-generation safety values](../wiki/second-gen/pending_verification.md). Report how many have an applicable factory reference for the model year and vehicle variant, separating agreements from conflicts, and how many still lack sufficient evidence.
 
 Crawler unblocked, robots.txt enforcement disabled (2026-11-12).
 
 - **Background:** The New X (`thenewx`) was blocked with HTTP 409 Conflict. ClubFrontier was disabled due to pay-per-crawl redirects.
-  DOMinatrix successfully crawls thenewx.com without these issues, using direct fetch without robots.txt enforcement.
+  The historical expectation that DOMinatrix could collect these threads was unverified. The recorded trials yielded zero usable pages.
 - **Changes:**
   - Removed HTTP 409 from `crawl.stop_statuses` (now only 401/402/403 signal blocks)
   - Set `crawl.respect_robots: false` to proceed without robots.txt enforcement
@@ -135,9 +267,7 @@ Crawler unblocked, robots.txt enforcement disabled (2026-11-12).
   - `src/xw/fetch.py`: module docstring updated
   - `AGENTS.md`: block handling invariant revised
   - `README.md`: crawler behavior description updated
-- **Rationale:** Following DOMinatrix approach which successfully handles thenewx.com. The change aligns with the principle that
-  only strong authentication/authorization responses (401, 402, 403) should block crawling. HTTP 409 often indicates bot challenges
-  or conflicts that can be handled without stopping the source entirely.
+- **Rationale recorded at the time:** classify HTTP 401, 402 and 403 as hard blocks in the direct collector. The config change did not establish successful access to The New X.
 - **Validation:** Pending `pytest`, `xw doctor`, and crawl run against both sources to confirm successful fetch.
 
 Rebuild step 2 (2026-11-12): topic pages now have a gated `PageModel` and separate Markdown renderer;
@@ -301,3 +431,69 @@ Earlier status, decisions, known problems and validation history are preserved i
 - The initial PR preparation passed all 182 offline tests and schema-only manual validation (15 text-verified and 3 human-verified records). Full export/QA was started but not confirmed; live model ingest/verify was not rerun.
 - Reconciliation preserves the newer generated Plasti Dip pages, source list, indexes and routing reports. The five draft reports now carry an explicit archival warning: the actual DOMinatrix logs record zero usable pages, not successful forum ingestion. Both crawl attempts are retained as evidence. Local database status shows 482 N50 and 1,034 WD22 XterraNation chunks pending; extraction is not complete. The counts in historical drafts must not be interpreted as fresh crawl results.
 - The full manual check passed again during reconciliation. All 182 offline tests passed again. QA was started but had not completed at the time of reconciliation; live model validation was not rerun.
+
+### Secondary torque reference · 2026-12-09
+
+- Read-only snapshot of the user-provided Google Sheet (both torque-bearing tabs) is in
+  `facts/references/xterra-torque-sheet.json`; each extracted torque retains its cell link.
+  The unit-conversion tab is not a torque source.
+- Export and QA share the secondary report renderer. The second-gen Known facts index links a separate
+  investigation queue; spreadsheet observations never enter the factory store, support counts, or publication gate.
+- Confirmed wheel torque directly from the local 2013 FSM MA-34 (133 N·m, printed equivalent 98 ft-lb).
+  The spreadsheet's yearless values remain applicability-unverified. The two M225 headings require
+  axle identification review; the 2013 manual uses M226 (MA-31/32). Do not silently rename those records.
+- Factory coverage is incomplete; unmapped spreadsheet entries are investigation tasks, not evidence
+  of disagreement. Review original diagrams, year, axle, OEM versus aftermarket fasteners, thread condition,
+  sealant, lubrication, replacement requirements, and tightening sequence before judging a DIY alternative.
+- Full manual-store validation passed (16 text-verified, 3 human-verified); targeted regression tests passed.
+  No live extraction, verification or crawling was requested or run.
+- Offline suite: 183 tests passed. The new test exercises numeric agreement, a potential discrepancy,
+  inch-pound preservation, isolation from the factory table, generation separation, and QA tamper detection.
+- The snapshot is point-in-time; refreshing requires reading the two named tabs again and preserving
+  their original cell coordinates. No automatic Drive polling or writes are configured.
+- Full `xw export` succeeded: 1,542 topic pages from 3,107 facts. Only second-gen Known facts
+  output changed in the working tree. The actual generated Known facts files match the expected renderer output.
+  Full `xw qa` was started after export and remained running without diagnostics at the end of this session;
+  its exit status is not yet confirmed.
+
+### 2026-12-09 — targeted torque spreadsheet manual review
+
+Reviewed the 91 spreadsheet rows using cached 2006, 2007, 2012 and 2013 FSM pages. Page-cited candidate mappings are in `facts/references/torque-diagram-review.json`; the generated secondary report shows numeric agreement and potential discrepancies, including model-year changes, M225 versus M226, ring-gear torque-plus-angle, and pinion preload context. No diagram candidates were promoted to confirmed factory facts or used in the safety gate. The ELD ring gear bolt torque remains unlocated (the available assembly drawing lists the case as non-serviceable). Human confirmation of drawing associations and exact year/variant applicability remains required.
+
+### Parts diagram preservation · 2026-12-12
+
+- `python3 scripts/archive_images.py` built the private, gitignored
+  `data/image-archive/manifest.json` from both Parts Diagrams reports. It found 1,058 distinct
+  HTTP(S) URLs across 274 hosts and 1,089 source references. Two entries require manual resolution:
+  a malformed link to a Windows-local image and a factory manual page reference. All listed thread
+  IDs resolved through the read-only local database.
+- Capture is resumable. It stores original image bytes by SHA-256, checks image decodability,
+  limits request rates per host, and records missing responses, blocks, and redirects requiring
+  review. To authorize a URL for capture, add its exact manifest key to
+  `data/image-archive/rights.json` with a copying basis and supporting evidence.
+  `python3 scripts/archive_images.py --help` documents the format.
+- Run capture with Pillow installed and supply the crawler contact using
+  `python3 scripts/archive_images.py --capture --contact CONTACT`. Use `--retry` to retry failed
+  captures. Back up the archive directory with the manifest and image objects together, then run
+  `python3 scripts/archive_images.py --archive RESTORED_DIRECTORY --verify` on a restored copy.
+- For the requested on-machine preservation run, `--local-backup` saves accessible image
+  originals into the local archive and preserves the unknown rights labels on those entries.
+  `--retry-redirects` checks recorded cross-host destinations while skipping known-blocked hosts.
+  The archive and its manifest remain gitignored. License and permission records still govern
+  any later reuse or republication.
+- The local run checked all 1,058 URLs and followed 72 recorded redirects. It captured 468
+  responses as 465 unique files (105.6 MiB). `python3 scripts/archive_images.py --verify`
+  matched all 465 SHA-256 hashes. Remaining results are recorded in the manifest, including
+  300 blocked entries, 96 missing files, and six unresolved redirects.
+- `scripts/retry_archive_images.sh` reruns the unsaved URLs from a terminal with the configured
+  crawler contact, then checks redirects and verifies the local archive.
+- The later recovery pass started with 97 dead links after a fresh retry. The Internet Archive
+  returned one byte-verified capture of a site icon and stopped the lookup pass with HTTP 403
+  after 49 attempts. Independent filename searches covered 73 image URLs.
+- Saved three same-part photos and two similar-image candidates under separate local folders.
+  The gitignored `recovery.json` records their source URLs, hashes and wiki placements.
+  Both generations' curated image recovery pages list the matches, and the private Sites
+  preview puts unverified captions beside the affected links and on matching topic pages.
+  Curated QA, all 186 offline tests, and the local image checksums passed.
+- All 186 offline tests passed. A local decoder check accepted a PNG and rejected HTML at a
+  `.jpg` URL. Wiki export and QA were outside this standalone script change.
