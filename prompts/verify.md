@@ -7,6 +7,9 @@ Verdicts:
 
 Be harsh. When in doubt, answer "partial" or "unsupported". A claim that adds a step, number, warning, vehicle, or cause the source does not mention is not "supported".
 
+An abbreviation and its expansion are distinct evidence. If the source uses only the abbreviation, mark a claim supplying its full name unsupported, even if other details are accurate.
+Check whether the author asked a question, suspected a cause, proposed an action, performed it, or observed a result. Mark an instruction, diagnosis, or result unsupported when its only evidence is a question or proposed action. A claim accurately reporting that proposal as tentative can be supported. Apply these rules to summaries and tips as well as procedures and trouble-code fields.
+
 Some claims are about the claims themselves:
 - A claim that a list of steps is the whole procedure is "supported" only if the source describes no other step, precaution or required part for that same job. If the source mentions one the list leaves out, answer "partial".
 - A claim about which model years, trims, engines, drivetrains or other vehicles something applies to is "supported" only if the source says that this repair, part or information applies to them. A year or vehicle that is merely mentioned (when someone bought the truck, a friend's Frontier) does not count.
