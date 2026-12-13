@@ -220,6 +220,51 @@ comparison status.
 
 ## Prompt 6: Extraction v2 and re-extraction
 
+Keep reasoning off for both local extraction and verification. Evaluate the source
+attribution instructions with a paired run using the same model, verifier prompt,
+source chunks, 12,288-token output cap and 600-second timeout. Run the control and
+candidate on the Bionic host from the repository root:
+
+```bash
+set -o pipefail
+.venv/bin/python -u scripts/extraction_quality_pilot.py 2>&1 | tee data/extraction-quality-pilot.log
+```
+
+The runner uses chunks 775, 974, 1538 and 1878 from the local cache database and
+creates fresh pilot databases under data/. Review the stored summaries, outcomes,
+steps, tips, DTC entries and verifier judgments against the cited source posts.
+
+| Chunk | Check against the source |
+|---|---|
+| 775 | Complete JSON and a hub procedure whose steps stay in source order. |
+| 974 | Complete JSON. Preserve relevant axle and tire conditions and attribute owner-specific recommendations. |
+| 1538 | Retain the AAL owner's useful report with the abbreviation intact. Attribute the possible effect of lifting to that owner. |
+| 1878 | Keep the distributor rebuild tentative, preserve the literal P0430 when supported by the cited post, and require an observed result for a successful outcome. |
+
+The four cases are development examples. For the next experiment:
+
+1. Freeze a 30-chunk sample from fresh threads, stratified by generation and
+   chunk size. Include conflicting reports, explicit and ambiguous outcomes,
+   trouble codes and multi-step procedures. Before running either arm, mark
+   the useful source claims and their supporting posts. Include contradictory
+   posts that a proposed consensus would need to account for.
+2. Compare the previous and attribution prompts with reasoning off and the
+   same verification settings. Score source-supported claims retained, missing
+   details, failed chunks, and unsupported claims eligible for publication.
+   Check false consensus, outcome evidence, DTC capture and procedure completeness.
+   Record extraction and verification wall time, call counts, and tokens by stage
+   where the server reports them.
+3. Test efficiency in a separate matched run on the same extracted facts.
+   Try grouping short verification batches to reduce model round trips while
+   keeping each claim tied to its own cited posts, both consensus passes,
+   and decoys. Compare against the current batch layout. Require unchanged
+   or better source-reviewed publication precision and useful coverage alongside
+   lower end-to-end time before adopting it.
+
+The four-case candidate took 202.1 seconds to extract and another 235.7 seconds
+to verify. Verification is the first throughput target. Its verdicts still
+accepted a false consensus, so changes to verification need source-level scoring.
+
 ```text
 This repo extracts structured facts from forum thread chunks with a local LLM (prompts/extract.md,
 src/xw/schemas.py, src/xw/extract.py). The schema loses what makes forum knowledge valuable and leaves key
