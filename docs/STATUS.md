@@ -1,6 +1,6 @@
 # Project status
 
-**Updated:** 2026-12-13 · Extraction pilot, reference reports and image preservation
+**Updated:** 2026-12-14 · Fresh-thread extraction pilot and verification batching benchmark
 
 ## Objective
 
@@ -33,13 +33,61 @@ The extraction pilot uses the current seed topics as a closed list. Job-list exp
   report. Legacy browser-session drafts are retained in the gitignored local
   archive. The wiki review reports are historical snapshots.
 
+### Fresh-thread pilot and batching benchmark · 2026-12-14
+
+Thirty chunks from threads not used before (`scripts/extraction_fresh_pilot.py`, sample frozen in the
+gitignored `data/step6-fresh/sample.json`) were run through both prompts with reasoning off, two consensus
+passes and decoys. Reference annotations (`data/step6-fresh/gold.md`) were written while the run was in
+progress, without reading its output, rather than before it started. Scores are in `data/step6-fresh/score.md`.
+
+| Measure | Previous prompt | Attribution prompt |
+|---|---|---|
+| Chunks done / irrelevant / failed | 28 / 2 / 0 | 27 / 3 / 0 |
+| Records | 147 | 141 |
+| Extraction wall time, calls, tokens | 1527.0 s, 38, 158,403 | 1111.1 s, 40, 177,012 |
+| Verification wall time, calls, tokens | 1604.5 s, 294, 367,016 | 1165.3 s, 282, 348,433 |
+| Verdicts supported / partial / unsupported | 462 / 280 / 173 | 369 / 291 / 182 |
+| Decoys planted / accepted | 340 / 0 | 320 / 0 |
+| Expected trouble codes captured as code records (of 16) | 6 | 10 |
+| False "worked" outcome that would publish | 1 (radiator advice in a reply) | 0 |
+| False consensus that would publish | 0 | 0 |
+| Runaway chunks (24 or more near-duplicate records) | 2 | 1 |
+| `spec` records with no values | 28 of 30 | 41 of 42 |
+
+The attribution prompt is better on outcome evidence, trouble-code capture and duplication, equal on false
+consensus, and faster end to end. Neither arm published the third-party email address in the sample. Both
+lose some codes (P0420, P1148, P0430) to symptom text and both fail to list the steps of the one written
+upper-control-arm procedure. Both emit `spec` records that carry no values, only a summary such as "values
+measured during diagnosis"; one chunk produced 28 of them under the attribution prompt. Adopt the attribution
+prompt only with a deterministic guard that drops a `spec` record without values and caps near-duplicate
+records per chunk. The guard is not implemented.
+
+The batching benchmark (`scripts/verify_batching_benchmark.py`) re-verified the attribution arm's 842 claims
+twice: once in the current layout and once with short facts from one chunk packed into shared calls of up to
+30 claims, keeping each claim's post labels, both consensus passes and decoys.
+
+| Layout | Wall time | Calls | Tokens | Supported / partial / unsupported |
+|---|---|---|---|---|
+| Current | 1173.2 s | 282 | 348,630 | 370 / 294 / 178 |
+| Grouped (54 units, 26 grouped) | 962.1 s | 108 | 221,978 | 408 / 274 / 160 |
+
+Grouping saved 18% of verification time but changed 284 of 842 verdicts; the current layout re-run changed
+43 against the pilot's own verdicts, so most of the change is the layout, not noise. In a source-checked
+sample of ten claims that grouping raised from unsupported, four were correct and four were wrong
+(empty `spec` summaries and a camber outcome the post does not report). In eight claims it dropped to
+unsupported, four were wrong losses, mostly post-attribution claims judged against the union of a group's
+posts. Grouping is rejected: precision did not hold. Revisit after the empty-`spec` guard, since those records
+account for much of the disagreement.
+
+Not run: pytest (no `src/` change), `xw export`, `xw qa`. The REPORT totals of the first pilot run counted
+old verdict rows copied from the main database; `seed()` now clears them and the figures above are recomputed
+for the pilot's own records.
+
 ### Next experiment
 
-Validate the attribution prompt on fresh threads and hand-score false consensus,
-unsupported outcomes, structured DTC capture and useful details retained.
-The four-case candidate spent 235.7 of 437.8 seconds in verification. Benchmark
-verification batching separately on fixed extracted facts with the existing
-consensus passes and decoys. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
+Add the deterministic guard (drop `spec` records without values, cap near-duplicate records per chunk), rerun
+the 30-chunk attribution arm, and confirm the hollow records are gone without losing scored details. Then
+decide on full re-extraction. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
 
 The recorded DOMinatrix trials yielded zero usable pages from The New X. The first
 trial lacked Playwright rendering. The focused trial logged a navigation timeout,
