@@ -13,7 +13,7 @@ llm:
   #   model: "<model ID listed by that server>"
   model: "qwen3.8-27b"           # must match the id your server lists: curl <endpoint>/v1/models
   api_key_env: XW_LLM_API_KEY    # if the server needs a key: export XW_LLM_API_KEY=... in your shell (the key never goes in a file)
-  reasoning_effort: "none"       # none | low | medium | high | "" (sent as `reasoning_effort`; dropped automatically if the server rejects it)
+  reasoning_effort: "none"       # none | low | medium | high | "" (sent as `reasoning_effort`; none is preserved on fallback)
   num_ctx: 24576                 # ollama only. For LM Studio set the context length when loading the model (24k+: ~2k prompt + ~4k chunk + max_output_tokens; [Inference] fits 24 GB)
   temperature: 0.1
   timeout_s: 900

@@ -180,3 +180,131 @@ present in the stock sample and absent from the new wiki and models. Ten focused
 tests passed (189.07 s full) with only the package src on PYTHONPATH.
 
 Representative export/QA elapsed 1m13.191s/2m53.134s. Both passed. Wall times include concurrent tests and variable host load.
+
+07 = f12825b.
+
+## Follow-up validation
+
+Additional failure probes showed that standalone extraction could exit zero on outage, standalone
+collection could leak a fetch exception, and a schema fallback could silently omit reasoning_effort.
+cli.py now propagates standalone stage failures, measures discovery and harvest, omits an extra global
+readiness scan and refuses production publication with local verification disabled. llm.py keeps
+reasoning off through schema fallback. Unsupported servers fail closed. The only settings.yaml change
+is a comment. See tests/test_pipeline.py, test_llm_topics.py, test_resume.py and test_db_migrations.py
+for standalone failures, failed staged QA, configuration drift, incomplete extraction, fallback and
+version 1 decisions and corrections surviving migration and reopen. The production DB has zero durable
+human decisions, so this last case needs a synthetic fixture.
+
+The guarded copy exported in 6.25 s and passed QA in 9.29 s, identical to the previous preview.
+The host smoke script reached the preflight and stopped at localhost:1235 (EPERM). NVIDIA driver
+access was also unavailable. Independent fixture ingestion produced two chunks. No new inference,
+server-side timing comparisons or crawling. Ten focused tests passed in 13.83 s.
+Final suite passed 250 tests in 192.32 s on Python 3.10.12. The follow-up suite ran in a disposable
+checkout and its code, configuration, prompts, scripts and tests were compared with the branch.
+
+## Reproduce the checks
+
+Use this setup in Bash from the parent checkout with the local environment installed. After
+importing the branch into another worktree, point `impl` at that worktree. Use an idle database.
+Temporary folders contain private snapshots. Keep them outside the public tree.
+
+```bash
+set -eo pipefail
+cd /home/mythos/repos/xterra
+base=$PWD
+impl=$base/data/phase1-checkout
+export PATH="$base/.venv/bin:$PATH" PYTHONPATH="$impl/src"
+work=$(mktemp -d)
+echo "$work"
+(cd "$impl" && pytest)
+xw --root "$base" census > "$work/before.json"
+python -u "$impl/scripts/extraction_fresh_pilot.py" --resume-verify --check-only
+```
+
+The exact historical resume command now exits without inference. Use it only for this frozen arm.
+A new pilot must use a new directory. For a paired pilot pass its directory and specify
+`--arm control` or `--arm candidate` with `--resume-verify`.
+
+```bash
+cd /home/mythos/repos/xterra
+PYTHONPATH="$PWD/data/phase1-checkout/src" .venv/bin/python -u data/phase1-checkout/scripts/extraction_fresh_pilot.py --resume-verify
+```
+
+### Isolated representative replay
+
+This selection includes all 33 threads associated with the 40 historical overlaps. Keep the original
+saved rejection models for the exact string check. After regeneration those examples may no longer
+be present in the historical file locations. The verifier runs only on explicit request.
+
+```bash
+mkdir "$work/data"
+cp -R config prompts facts wiki "$work/"
+cp -R data/fsm_text data/fsm_img "$work/data/"
+python - "$work" <<'PY'
+from pathlib import Path
+import sqlite3, sys
+from xw.config import Config
+root = Path(sys.argv[1])
+cfg = Config.load(root)
+assert cfg.db_path.resolve() == root / "data/xw.sqlite"
+assert cfg.wiki_dir.resolve() == root / "wiki"
+threads = (22,25,52,83,167,179,200,236,373,501,535,559,588,626,746,755,762,852,856,
+           904,1089,1237,1278,1424,1476,1684,1686,1851,1890,1941,2070,2125,2218)
+with sqlite3.connect("file:data/xw.sqlite?mode=ro",uri=True) as src, sqlite3.connect(cfg.db_path) as dst:
+    src.backup(dst)
+    dst.execute(f"DELETE FROM facts WHERE thread_id NOT IN {threads} AND id%50!=0 AND id NOT IN (3548,1590)")
+    for table in ("verdicts","verdict_runs","decoy_checks"):
+        dst.execute(f"DELETE FROM {table} WHERE fact_id NOT IN (SELECT id FROM facts)")
+    assert dst.execute("SELECT count(*) FROM facts").fetchone()[0] == 310
+PY
+time xw --root "$work" export --preview "$work/view"
+time xw --root "$work" qa --preview "$work/view"
+for g in first-gen second-gen; do
+    diff -qr "wiki/$g/vehicle" "$work/view/wiki/$g/vehicle"
+done
+python - "$work/view" <<'PY'
+from pathlib import Path
+import json, sys
+xs = [i["text"] for p in Path("data/model").glob("*/reports/open_questions.json")
+      for i in json.loads(p.read_text())["withheld"] if i["why"].startswith("verbatim")]
+assert len(xs) == 40
+for path in Path(sys.argv[1]).rglob("*"):
+    if path.suffix in (".md", ".csv", ".json"):
+        text = path.read_text()
+        assert not any(x in text for x in xs), path
+PY
+```
+
+For the stock comparison use another fresh work directory, repeat the backup and selection, then
+use the fe0865e package on PYTHONPATH for `xw --root "$work" export` and `xw --root "$work" qa`.
+Compare wiki and data/model separately. The old export does not support --preview.
+For a full migration dry run omit the DELETE statements and sample assertion. Compare ordered rows
+of the six state tables listed in 05 before and after opening the copy with xw.db.connect.
+
+
+### Remaining host check [Unverified]
+
+The following script copies the configuration, prompts and factory inputs into a private temporary
+workspace, checks paths, reasoning and consensus, runs `xw doctor --smoke`, ingests a two-chunk
+fixture, runs extract and verify, checks for nonzero claims and decoys, then exports and checks a
+preview. It prints the working directory. No crawling is involved.
+
+```bash
+cd /home/mythos/repos/xterra
+bash data/phase1-checkout/scripts/phase1_smoke.sh "$PWD"
+```
+
+After importing into a separate checkout, run its scripts/phase1_smoke.sh with the original project
+directory as the first argument. The script uses that directory's venv, configuration and manual cache.
+If a server refuses the reasoning-off parameter, investigate the server configuration.
+
+### Outstanding and subsequent work [Inference]
+
+Begin Phase 2 offline work on job identity, evidence and traceability after branch review. Keep
+production publication, additional crawling and bulk extraction on hold. The saved reports still expose
+40 copies. No search index was present to rebuild. Future search inputs should come only from reviewed
+public models. Current checks do not establish historical correctness of legacy judgments, semantic
+equivalence of new candidates or measured GPU throughput. Review conservative exclusions, keep human
+corrections and check citations in their original contexts. Phase 2 should address post identity,
+orphan outcomes and valid application-specific comparisons. Deferred performance work includes
+eliminating repeated full coverage scans. Cross-directory crash-atomic release is still out of scope.

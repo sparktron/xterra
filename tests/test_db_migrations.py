@@ -39,3 +39,27 @@ def test_failed_migration_rolls_back_and_newer_schema_is_refused(tmp_path, monke
     conn.close()
     with pytest.raises(RuntimeError, match="unsupported database schema version"):
         db.connect(path)
+
+
+def test_adoption_preserves_decisions_and_corrections_and_binds_old_verdicts(tmp_path):
+    from xw.identity import invalid
+    path = tmp_path / "old.sqlite"
+    with sqlite3.connect(path) as old:
+        old.executescript(db.SCHEMA)
+        old.execute("CREATE TABLE schema_version(version integer)")
+        old.execute("INSERT INTO schema_version VALUES(1)")
+        old.execute("INSERT INTO chunks(thread_id,idx,text) VALUES(1,0,'inspect')")
+        old.execute("INSERT INTO facts(thread_id,chunk_id,fact_json,grounding_json) VALUES(1,1,?,'{}')",
+                    ('{"summary":"inspect","topic":"engine","category":"repair"}',))
+        old.execute("INSERT INTO verdicts(fact_id,claim_key,by,verdict) VALUES(1,'summary','local','supported')")
+        old.execute("INSERT INTO human_decisions VALUES(1,'tip','hash','check','reject','reviewed','date')")
+        old.execute("INSERT INTO corrections VALUES(1,'step','hash','look','inspect','human','accepted','','date')")
+        tables = ('human_decisions', 'corrections', 'verdicts')
+        before = [old.execute(f"SELECT * FROM {name}").fetchall() for name in tables]
+    old.close()
+    for _ in range(2):
+        new = db.connect(path)
+        assert before == [[tuple(r) for r in new.execute(f"SELECT * FROM {name}")] for name in tables]
+        assert not invalid(new, 1)
+        assert invalid(new, 2) == {(1, "summary", "local")}
+        new.close()

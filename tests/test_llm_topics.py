@@ -105,7 +105,7 @@ def test_topic_resolution(cfg):
     assert slugify("  Weird / Title!! ") == "weird-title"
 
 
-def test_lmstudio_endpoint_gets_v1_and_effort_is_sent_then_dropped_on_400(cfg):
+def test_lmstudio_endpoint_gets_v1_and_disabling_reasoning_is_required(cfg):
     from xw.llm import base_url
     assert base_url("lmstudio", "http://127.0.0.1:42117") == "http://127.0.0.1:42117/v1"
     assert base_url("lmstudio", "http://127.0.0.1:42117/v1/") == "http://127.0.0.1:42117/v1"
@@ -119,8 +119,9 @@ def test_lmstudio_endpoint_gets_v1_and_effort_is_sent_then_dropped_on_400(cfg):
             return httpx.Response(400, json={"error": "unknown field"})
         return httpx.Response(200, json={"model": cfg.llm.model, "choices": [{"finish_reason": "stop", "message": {"content": '{"ok": true}'}}]})
 
-    assert _llm(cfg, handler, provider=None).chat_json("s", "u", None) == {"ok": True}      # defaults: lmstudio, effort "none"
-    assert seen == [("/v1/chat/completions", "none"), ("/v1/chat/completions", None)]
+    with pytest.raises(LLMError):
+        _llm(cfg, handler, provider=None).chat_json("s", "u", None)
+    assert seen == [("/v1/chat/completions", "none")]
 
 
 def test_unknown_provider_is_rejected(cfg):
@@ -196,3 +197,15 @@ def test_a_looping_fact_list_is_capped_and_its_repeats_dropped(cfg):
     assert [f.title for f in got.facts] == ["Antenna 1", "Antenna 2", "Antenna 3"]
     many = [fact(i) for i in range(MAX_FACTS + 10)]                                # a server that ignores maxItems
     assert len(_extract_once(Canned(cfg, many), "sys", {}, "src", "CBs", "text").facts) == MAX_FACTS
+
+def test_schema_fallback_keeps_reasoning_disabled(cfg):
+    seen = []
+    def handler(req):
+        body = json.loads(req.content)
+        seen.append(body.get("reasoning_effort"))
+        if body["response_format"]["type"] == "json_schema":
+            return httpx.Response(400, json={"error": "unsupported schema"})
+        return httpx.Response(200, json={"model": cfg.llm.model, "choices": [
+            {"finish_reason": "stop", "message": {"content": '{"ok":true}'}}]})
+    assert _llm(cfg, handler, provider=None).chat_json("s", "u", {})["ok"]
+    assert seen == ["none", "none"]

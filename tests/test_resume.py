@@ -49,3 +49,25 @@ def test_resume_validates_before_writing_and_appends(cfg, tmp_path, monkeypatch)
     with pytest.raises(SystemExit):
         pilot.resume(cfg, work, print)
     assert len(list(work.glob("*.bak"))) == count
+
+
+def test_resume_rejects_drift_and_partial_extraction_before_backup(cfg, tmp_path, monkeypatch):
+    monkeypatch.setattr(pilot, "CHUNKS", (1,))
+    cfg = pilot.settings(cfg)
+    work = tmp_path / "frozen"
+    work.mkdir()
+    path = work / "guarded.sqlite"
+    with connect(path) as c:
+        c.execute("INSERT INTO chunks(thread_id,idx,text,status) VALUES(1,0,'input','pending')")
+        pilot.freeze(cfg, work, pilot.sample_digest(c), ["guarded"])
+        marker = [json.loads((work / "sample.json").read_text())["run_id"], pilot.fact_hash(c)]
+        path.with_suffix(".extracted.json").write_text(json.dumps(marker))
+        path.with_suffix(".calls.jsonl").write_text('{"stage":"extract"}\n')
+    with pytest.raises(SystemExit, match="incomplete sample"):
+        pilot.resume(cfg, work, print)
+    with connect(path) as c:
+        c.execute("UPDATE chunks SET status='irrelevant'")
+    cfg.raw["verify"]["consensus_runs"] += 1
+    with pytest.raises(SystemExit, match="configuration"):
+        pilot.resume(cfg, work, print)
+    assert not list(work.glob("*.bak"))

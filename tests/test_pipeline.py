@@ -2350,3 +2350,39 @@ def test_tool_unit_and_range_must_match_the_source():
     from xw.grounding import ground_fact
     fact = Fact(category="repair", topic="t", tools=["19 mm socket", "3-4 lb hammer"])
     assert ground_fact(fact, "19 cm extension, 3 lb hammer and 4 lb weights")["numbers"]["tools"] == [False, False]
+
+
+@pytest.mark.parametrize("stage", ["extract", "discover", "harvest"])
+def test_standalone_failure_cannot_report_success(cfg, conn, monkeypatch, stage):
+    from xw.fetch import FetchError
+    from xw.llm import LLMError
+
+    conn.execute("insert into threads(source_id,url,status) values('manual','test','fetched')")
+    conn.execute("insert into chunks(thread_id,idx,text,status) values(1,0,'source','pending')")
+    conn.commit()
+
+    def offline(*args, **kwargs):
+        if stage == "extract":
+            raise LLMError("offline")
+        raise FetchError("offline")
+
+    monkeypatch.setattr("xw.extract.extract_chunk" if stage == "extract" else "xw.cli." + stage, offline)
+    assert main(["--root", str(cfg.root), stage, "--source", "manual"]) == 1
+
+
+def test_failed_staged_qa_keeps_previous_release(cfg, conn, monkeypatch):
+    conn.execute("insert into threads(source_id,url,status) values('manual','test','extracted')")
+    conn.execute("insert into chunks(thread_id,idx,text,status) values(1,0,'source','irrelevant')")
+    conn.commit()
+    previous = cfg.wiki_dir / "index.md"
+    previous.write_text(export_module.GENERATED + "\nPrevious release")
+    monkeypatch.setattr("xw.cli.check_wiki", lambda *a: ["deliberate QA failure"])
+    assert main(["--root", str(cfg.root), "run", "--source", "manual"]) == 1
+    assert previous.read_text().endswith("Previous release")
+
+
+def test_production_export_refuses_disabled_local_verification(cfg, conn):
+    settings = cfg.root / "config/settings.local.yaml"
+    settings.write_text("verify:\n  require_local_pass: false\n")
+    assert main(["--root", str(cfg.root), "export"]) == 1
+    assert not (cfg.wiki_dir / "index.md").exists()
