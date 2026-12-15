@@ -1,6 +1,6 @@
 # Project status
 
-**Updated:** 2026-12-14 · Fresh-thread extraction pilot and verification batching benchmark
+**Updated:** 2026-12-15 · Extraction guard for empty and repeated records
 
 ## Objective
 
@@ -14,6 +14,24 @@ The exporter generates [Known facts](../wiki/second-gen/known-facts/index.md) fr
 compares forum values against applicable [factory evidence](../wiki/second-gen/conflicts-and-disputes.md).
 The [pending safety queue](../wiki/second-gen/manual-comparison.md) still identifies claims needing review.
 The extraction pilot uses the current seed topics as a closed list. Job-list expansion and search remain future work. See [ROADMAP.md](ROADMAP.md).
+
+### Crawl-to-wiki review · 2026-12-15
+
+The [pipeline review and 21-task implementation plan](PIPELINE-REVIEW-2026-12-15.md) covers collection,
+evidence, job selection, verification, publication and performance. [Inference] Hold expansion and the full
+v2 rebuild pending the publication and recovery checks. Preserve the interrupted guarded arm before another
+pilot run. The current launcher recreates its database, and 707 of 825 expected claims still lack verdicts.
+
+- The main snapshot contains 1,520 pending chunks and 3,110 v1 facts. Of 1,542 saved topic pages,
+  55 have no substantive content. Both generation reports together reproduce 40 rejected source overlaps.
+- On a copy of the completed attribution pilot, deriving category from a unique in-generation job title
+  routed 131 of 141 records instead of 119. A partial procedure appeared and the rejected list stayed out.
+- All 188 offline tests and the manual evidence check passed. Standard `xw qa` reported 272 violations
+  against the saved tree. An isolated replay with accelerated pair scoring found the same 272 before
+  regeneration and zero afterward. The rebuilt tree differed
+  in 271 wiki files. Caching final routing choices changed results and was rejected. See the review for
+  methods and scope. No live crawl, model inference, production export or publication ran for this review.
+  The review environment could not reach LM Studio or the GPU driver.
 
 ### Pre-push validation · 2026-12-13
 
@@ -60,7 +78,7 @@ lose some codes (P0420, P1148, P0430) to symptom text and both fail to list the 
 upper-control-arm procedure. Both emit `spec` records that carry no values, only a summary such as "values
 measured during diagnosis"; one chunk produced 28 of them under the attribution prompt. Adopt the attribution
 prompt only with a deterministic guard that drops a `spec` record without values and caps near-duplicate
-records per chunk. The guard is not implemented.
+records per chunk. The guard was added on 2026-12-15 (below).
 
 The batching benchmark (`scripts/verify_batching_benchmark.py`) re-verified the attribution arm's 842 claims
 twice: once in the current layout and once with short facts from one chunk packed into shared calls of up to
@@ -83,11 +101,45 @@ Not run: pytest (no `src/` change), `xw export`, `xw qa`. The REPORT totals of t
 old verdict rows copied from the main database; `seed()` now clears them and the figures above are recomputed
 for the pilot's own records.
 
+### Extraction guard · 2026-12-15
+
+`extract_pending` (v2) now drops, before storing, a `spec` record that carries no values and no steps, tips,
+mistakes, symptoms, tools, parts or codes (`extract.is_hollow_spec`), and a record that repeats an earlier one
+from the same chunk: same kind, posts, content and outcome, and a summary in near-identical words with the same
+numbers (`extract.is_repeat`). A `spec` record with no values but some other content is kept for the verifier to
+judge. The chunk log says how many were dropped. Tests:
+`test_v2_drops_spec_records_without_values_and_repeated_records`,
+`test_a_repeat_with_a_different_number_or_more_content_is_kept`; the full suite passed.
+
+The 30-chunk attribution arm was rerun with the guard (`scripts/extraction_fresh_pilot.py --guarded`, into the
+gitignored `data/step6-fresh/guarded.sqlite`):
+
+| Measure | Attribution prompt, 2026-12-14 | With guard, 2026-12-15 |
+|---|---|---|
+| Chunks done / irrelevant / failed | 27 / 3 / 0 | 28 / 2 / 0 |
+| Records stored (dropped by the guard) | 141 | 125 (9) |
+| `spec` records with no content at all | 34 | 0 |
+| `spec` records with no values | 41 of 42 | 3 of 4 |
+| Spec values | 6 | 3 |
+| Distinct trouble codes in code records | 7 | 4 |
+| Extraction wall time, calls, tokens | 1111.1 s, 40, 177,012 | 1530.7 s, 40, 181,013 |
+
+The guard removed every empty `spec` record. The model's output varied more between runs than the guard
+changed it: chunk 1371, which ran away to 30 records on 2026-12-14, produced 4 this time (1 dropped), while
+chunk 1696 split into 26 one-per-post records (4 dropped) and took 226 s. Those records cite different posts,
+so the guard keeps them; a per-chunk count cap would drop real per-post reports and was not added. The
+missing spec values and codes (P0134, P0328, P0452) are not guard drops (the guard never drops a record with a
+value or code); the model did not emit them on this run.
+
+Verification did not finish: the local LM Studio server disconnected after 29 verifier calls and refused
+connections, so only 118 verdicts (53 supported, 40 partial, 25 unsupported) and 34 decoys (none accepted)
+were recorded. Not run: guarded verification of the remaining facts, `xw export`, `xw qa`, scoring against
+`gold.md` beyond the counts above.
+
 ### Next experiment
 
-Add the deterministic guard (drop `spec` records without values, cap near-duplicate records per chunk), rerun
-the 30-chunk attribution arm, and confirm the hollow records are gone without losing scored details. Then
-decide on full re-extraction. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
+Restart the local model server and finish verification of `guarded.sqlite`. Because runs vary this much,
+run the guarded arm a second time before judging detail loss, then decide on full re-extraction. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
 
 The recorded DOMinatrix trials yielded zero usable pages from The New X. The first
 trial lacked Playwright rendering. The focused trial logged a navigation timeout,

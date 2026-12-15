@@ -6,6 +6,9 @@ call is logged with its stage, wall time, token usage and finish reason, and eac
 is kept so verification benchmarks can re-run on the same extracted facts.
 
     .venv/bin/python -u scripts/extraction_fresh_pilot.py [workdir] 2>&1 | tee data/step6-fresh.log
+
+With --guarded, only the attribution prompt runs, into guarded.sqlite, to measure the extract guard
+(empty spec records and repeated records dropped) against the frozen sample.
 """
 
 from collections import Counter
@@ -147,23 +150,29 @@ def main():
     prompt = (cfg.root / "prompts" / "extract_v2.md").read_text(encoding="utf-8")
     if prompt.count(ATTRIBUTION_START) != 1 or prompt.count(ATTRIBUTION_END) != 1:
         raise SystemExit("Expected one source attribution block in the extraction prompt")
-    work = Path(sys.argv[1]) if len(sys.argv) > 1 else cfg.data_dir / "step6-fresh"
+    args = [a for a in sys.argv[1:] if a != "--guarded"]
+    guarded = "--guarded" in sys.argv[1:]
+    work = Path(args[0]) if args else cfg.data_dir / "step6-fresh"
     work.mkdir(parents=True, exist_ok=True)
     if doctor(cfg, smoke=True, out=lambda m: print(m, flush=True)):
         raise SystemExit("Pilot stopped at smoke check")
     control, candidate = work / "control.sqlite", work / "candidate.sqlite"
-    for p in (control, candidate):
+    if guarded:
+        control, candidate = None, work / "guarded.sqlite"
+    for p in filter(None, (control, candidate)):
         p.unlink(missing_ok=True)
-    digest = seed(cfg.db_path, control)
+    digest = seed(cfg.db_path, control or candidate)
     frozen = work / "sample.json"
     if frozen.exists() and json.loads(frozen.read_text())["sha256"] != digest:
         raise SystemExit("Sample text differs from the frozen sample")
     frozen.write_text(json.dumps({"chunks": CHUNKS, "sha256": digest, "model": MODEL}, indent=1) + "\n")
-    with connect(control) as src, connect(candidate) as dst:
-        src.backup(dst)
+    if control:
+        with connect(control) as src, connect(candidate) as dst:
+            src.backup(dst)
     print(f"Pilot databases: {work} sample sha256 {digest}", flush=True)
     log = lambda m: print(m, flush=True)
-    passed = [run_arm(cfg, path, extractor, log) for path, extractor in ((control, ControlExtractor), (candidate, LLM))]
+    arms = ((control, ControlExtractor), (candidate, LLM)) if control else ((candidate, LLM),)
+    passed = [run_arm(cfg, path, extractor, log) for path, extractor in arms]
     return 0 if all(passed) else 1
 
 
