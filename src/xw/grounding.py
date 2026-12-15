@@ -143,16 +143,24 @@ def unit_grounded(value: str, unit: str, text: str) -> bool:
     # A range is one assertion. Two disconnected endpoints are insufficient.
     for span in _RANGE.finditer(requested):
         u = _unit_near(requested, span.start(2), span.end(2))
-        if u and not any(s.groups() == span.groups() and _unit_near(_flat(text), s.start(2), s.end(2)) == u
+        if not any(s.groups() == span.groups() and (not u or _unit_near(_flat(text), s.start(2), s.end(2)) == u)
                          for s in _RANGE.finditer(_flat(text))):
             return False
+    required = [(n, u) for n, u in numbers_with_units(f"{value} {unit}")
+                if u is not None or n.startswith(("-", "+"))]
+    if not required:
+        return True
     have: dict[str, set[str | None]] = {}
     for num, u in numbers_with_units(text):
         have.setdefault(num, set()).add(u)
-    return all(u in have.get(num, set()) for num, u in numbers_with_units(f"{value} {unit}") if u is not None or num.startswith(("-", "+")))
+    return all(u in have.get(num, set()) for num, u in required)
 
 
 def _engine_name(flat: str, start: int, end: int) -> bool:
+    # Explicit fluid wording takes priority over a nearby engine identifier.
+    if re.match(r"\s*(?:l|lit(?:er|re)s?|ltrs?)\b\s+(?:of\s+)?(?:engine\s+|motor\s+)?"
+                r"(?:oil|coolant|fluid|water|fuel|atf)\b", flat[end:]):
+        return False
     return bool(_ENGINE_BEFORE.search(flat[max(0, start - 20):start]) or _ENGINE_AFTER.match(flat, end))
 
 
@@ -179,7 +187,7 @@ def numbers_grounded(candidate: str, text: str) -> bool:
         signed = _signed(flat, m)
         if signed != tok and not any(_signed(hay, n) == signed for n in _NUM.finditer(hay)):
             return False
-        if _has_number(tok, hay):
+        if _has_number(tok, hay) and any(_signed(hay, n) == signed for n in _NUM.finditer(hay)):
             continue
         if tok.isdigit() and int(tok) < len(_SMALL) and re.search(rf"\b{_SMALL[int(tok)]}\b", hay):
             continue
@@ -206,7 +214,14 @@ def dtc_grounded(code: str, text: str) -> bool:
 
 
 def link_grounded(url: str, text: str) -> bool:
-    return bool(url) and url in text
+    from urllib.parse import urlsplit
+    try:
+        parsed = urlsplit(url)
+        if parsed.scheme not in ("http", "https") or not parsed.hostname or parsed.username is not None:
+            return False
+    except ValueError:
+        return False
+    return url in re.findall(r"""(?<![\w/])https?://[^\s<>"'\[\]()]+""", text)
 
 
 def spec_value_grounded(spec, text: str) -> bool:
@@ -278,28 +293,36 @@ def _flags(items: Iterable[str], source: str) -> list[bool]:
     return [has_long_overlap(i, source) for i in items]
 
 
+def clean_field(value, source):
+    return (numbers_grounded(value, source) and unit_grounded(value, "", source)
+            and not has_long_overlap(value, source))
+
+
 def ground_fact(fact: Fact, text: str) -> dict:
     """Per-item grounding and copy flags, index-aligned with the lists inside `fact`."""
     return {
-        "conditions": [bool(grounded_terms([condition], POST_HEADER.sub("", text)))
+        "conditions": [bool(grounded_terms([condition], POST_HEADER.sub("", text))) and clean_field(condition, text)
                        for condition in fact.conditions],
         "outcome": fact.outcome is None or (
             not fact.outcome.duration
-            or bool(grounded_terms([fact.outcome.duration], POST_HEADER.sub("", text)))
+            or (bool(grounded_terms([fact.outcome.duration], POST_HEADER.sub("", text))) and clean_field(fact.outcome.duration, text))
         ),
-        "specs": [spec_value_grounded(s, text) for s in fact.specs],
-        "parts": [part_grounded(p.part_number, text) if p.part_number else True for p in fact.parts],
-        "dtcs": [dtc_grounded(d.code, text) for d in fact.dtcs],
+        "specs": [spec_value_grounded(s, text) and clean_field(s.item, text) and not has_long_overlap(s.value, text) for s in fact.specs],
+        "parts": [(not p.part_number or part_grounded(p.part_number, text)) and clean_field(p.notes, text)
+                  and clean_field(p.name, text) for p in fact.parts],
+        "dtcs": [dtc_grounded(d.code, text) and all(clean_field(v, text)
+                 for v in [d.description, *d.causes, *d.tests, d.fix]) for d in fact.dtcs],
         "diagrams": [link_grounded(u, text) for u in fact.diagram_links],
         "numbers": {
             "summary": numbers_grounded(fact.summary, text),
             "symptoms": [numbers_grounded(i, text) for i in fact.symptoms],
             "steps": [numbers_grounded(i, text) for i in fact.steps],
-            "tools": [numbers_grounded(i, text) for i in fact.tools],
+            "tools": [numbers_grounded(i, text) and unit_grounded(i, "", text) for i in fact.tools],
             "tips": [numbers_grounded(i, text) for i in fact.tips],
             "mistakes": [numbers_grounded(i, text) for i in fact.mistakes],
         },
         "copied": {
+            "tools": _flags(fact.tools, text),
             "summary": has_long_overlap(fact.summary, text),
             "symptoms": _flags(fact.symptoms, text),
             "steps": _flags(fact.steps, text),

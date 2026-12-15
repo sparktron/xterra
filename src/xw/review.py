@@ -36,10 +36,11 @@ from .verify import DECOY_FAILED, claims_for_fact
 
 REVIEW_VERDICTS = ("approve", "reject", "needs_human")
 CLAIM_KEY = re.compile(r"^(summary|symptom:\d+|step:\d+|complete|tool:\d+|tip:\d+|mistake:\d+|spec:\d+|part:\d+|dtc:\d+"
-                       r"|spec-map:\d+|applies|platform|difficulty|time|kind|condition:\d+|outcome|posts)$")
+                       r"|diagram:\d+|spec-map:\d+|applies|platform|difficulty|time|kind|condition:\d+|outcome|posts)$")
 _PROSE = {"step": "steps", "tip": "tips", "mistake": "mistakes", "symptom": "symptoms", "tool": "tools"}
 
 INSTRUCTIONS = (
+    "Approve a diagram only when the cited post identifies that exact URL as a service or parts diagram. Check every DTC advice item, part note, tool and condition for copied wording, numerical support and uncertainty. "
     "Judge each item ONLY against its `excerpt`. Do not use outside knowledge to approve anything. "
     "approve = the excerpt clearly states the claim (numbers, units, part numbers and conditions all match). "
     "reject = the excerpt does not state it, states something different, or it applies to another vehicle/year. "
@@ -139,11 +140,11 @@ def build_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, tr
             decided = r.verdicts.get(key, {})
             if decided.get("human") or (decided.get("claude") and not (triage and decided["claude"] == "needs_human")):
                 continue  # already reviewed (in triage, Claude's own "unsure" is still open)
-            if kind in ("spec", "part", "dtc") and not r.grounding[kind + "s"][int(idx)]:
+            if kind in ("spec", "part", "dtc", "diagram") and not r.grounding[kind + "s"][int(idx)]:
                 continue  # fails the deterministic evidence checks: a reviewer cannot rescue it
             if kind in _PROSE and not r.grounding["numbers"][_PROSE[kind]][int(idx)]:
                 continue
-            if kind in _PROSE and kind != "tool" and r.grounding["copied"][_PROSE[kind]][int(idx)]:
+            if kind in _PROSE and r.grounding["copied"][_PROSE[kind]][int(idx)]:
                 continue
             if kind == "condition" and not r.grounding["conditions"][int(idx)]:
                 continue

@@ -2262,3 +2262,91 @@ def test_safety_prose_cannot_borrow_another_component(cfg, conn, tmp_path):
     claude_verdicts(cfg,conn,[{"id":f"f{fact_id(conn)}:spec:0","verdict":"approve"}])
     export(cfg,conn)
     assert "rear caliper" not in page_text(cfg)
+
+
+def test_diagram_requires_exact_url_classification_and_partial_mark(cfg, conn, tmp_path):
+    from xw.grounding import link_grounded
+    url = "https://example.invalid/diagram.png"
+    assert not link_grounded(url, url+"?not-the-same")
+    assert not link_grounded("javascript:bad", "javascript:bad")
+    add_notes(cfg,conn,tmp_path,[("a",NOTE_A+" See wiring diagram "+url,"alice")])
+    extract_and_verify(cfg,conn,[("83 ft-lb",{"facts":[arm_fact(diagram_links=[url]) ]})],
+                       verifier=FakeVerifier(cfg,partial=(url,)))
+    export(cfg,conn)
+    assert "[Partial] "+url in page_text(cfg)
+    assert "[Partial] "+url in (gen2(cfg)/"parts_diagrams.md").read_text()
+    assert not check_wiki(cfg,conn)
+    conn.execute("delete from verdicts where claim_key='diagram:0'")
+    export(cfg,conn)
+    assert url not in page_text(cfg) and url not in (gen2(cfg)/"parts_diagrams.md").read_text()
+
+
+def test_deterministic_checks_cover_ancillary_claims():
+    from xw.schemas import Fact
+    from xw.grounding import ground_fact
+    copied = "one garage shelf has a long line of old containers lined up along its edge"
+    f = Fact(category="repair",topic="t",tools=[copied],conditions=[copied],
+             parts=[{"name":"arm","notes":"use 321 bolts"},{"name":"nut","notes":copied}],
+             dtcs=[{"code":"P1234","tests":["use 928 volts"]},{"code":"P1234","fix":copied}])
+    g = ground_fact(f, copied+" P1234")
+    assert g["copied"]["tools"] == [True]
+    assert g["parts"] == [False,False] and g["dtcs"] == [False,False]
+    assert g["conditions"] == [False]
+
+
+def test_mixed_dtc_keeps_partial_advice_and_qa_checks_it(cfg,conn,tmp_path):
+    from xw.qa import check_dtc_provenance
+    add_notes(cfg,conn,tmp_path,[("a",NOTE_A+" P0340 inspect wiring","alice"),
+                                 ("b",NOTE_A+" P0340 replace relay","bob")])
+    extract_and_verify(cfg,conn,[(s,{"facts":[arm_fact(dtcs=[dict(code="P0340",tests=[s])])]})
+                                for s in ("inspect wiring","replace relay")],
+                       verifier=FakeVerifier(cfg,partial=("replace relay",)))
+    export(cfg,conn)
+    csv_text = (gen2(cfg)/"dtc_table.csv").read_text()
+    assert "[Partial] replace relay" in csv_text and "[Partial] inspect wiring" not in csv_text
+    report = json.loads((cfg.data_dir/"model/second-gen/reports/dtc_table.json").read_text())
+    assert not check_wiki(cfg,conn)
+    report["items"][0]["status"] = ""
+    assert check_dtc_provenance(report,conn,Path("dtc.json"))
+
+
+def test_partial_alternate_requires_banner_even_with_complete_primary(cfg,conn,tmp_path):
+    add_notes(cfg,conn,tmp_path,[("a",NOTE_A+" primary","alice"),("b",NOTE_A+" secondary","bob")])
+    extract_and_verify(cfg,conn,[(s,{"facts":[arm_fact(steps=[s],diagram_links=[],parts=[],specs=[])]})
+                                for s in ("primary","secondary")],
+                       verifier=FakeVerifier(cfg,partial=("secondary",)))
+    export(cfg,conn)
+    assert "Alternate procedure [t2] [Partial]" in page_text(cfg)
+    assert export_module.PARTIAL_NOTE in page_text(cfg)
+    assert "needs more work" in page_text(cfg).lower()
+
+
+def test_qa_checks_ancillary_values_independently(cfg, conn, tmp_path):
+    from xw.qa import check_model_values
+    copied = "one garage shelf has a long line of old containers lined up along its edge"
+    add_notes(cfg, conn, tmp_path, [("a", NOTE_A + copied, "alice")])
+    extract_and_verify(cfg, conn, [("83 ft-lb", {"facts": [arm_fact()]})])
+    model = dict(specifications=[], unconfirmed_values=[],
+                 diagrams=[("https://example.invalid/extra", "t1", False)],
+                 lists={"tool": [(copied, ["t1"], False)]},
+                 parts=[dict(name="nut", part_number="", notes=["use 934 bolts"], sids=["t1"])],
+                 field_notes=[dict(fact_id=1, sid="t1", key="condition:0", value="at 8732 rpm")],
+                 procedures=[dict(sid="t1", steps=["inspect"], step_partial=[True], partial=False)])
+    errors = check_model_values(model, conn, Path("test.json"))
+    for field in ("tool", "part", "diagram", "condition", "procedure"):
+        assert any(field in msg for msg in errors), errors
+
+
+def test_reviewer_copies_agree_on_diagram_classification():
+    from xw.review import INSTRUCTIONS
+    root = Path(__file__).resolve().parents[1]
+    for path in [".agents/skills/source-command-review-wiki/SKILL.md",
+                 ".claude/agents/wiki-reviewer.md", ".codex/agents/wiki-reviewer.toml"]:
+        assert INSTRUCTIONS.split(". ")[0] in (root / path).read_text()
+
+
+def test_tool_unit_and_range_must_match_the_source():
+    from xw.schemas import Fact
+    from xw.grounding import ground_fact
+    fact = Fact(category="repair", topic="t", tools=["19 mm socket", "3-4 lb hammer"])
+    assert ground_fact(fact, "19 cm extension, 3 lb hammer and 4 lb weights")["numbers"]["tools"] == [False, False]

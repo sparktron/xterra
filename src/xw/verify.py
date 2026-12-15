@@ -77,6 +77,8 @@ def claims_for_fact(fact: Fact) -> list[tuple[str, str]]:
             for i, s in enumerate(fact.specs) if s.mapping]
     out += [(f"part:{i}", _part_claim(p)) for i, p in enumerate(fact.parts)]
     out += [(f"dtc:{i}", _dtc_claim(d)) for i, d in enumerate(fact.dtcs)]
+    out += [(f"diagram:{i}", f"The source identifies this exact link as a parts or service diagram: {url}")
+            for i, url in enumerate(fact.diagram_links)]
     applies = _applies_claim(fact)
     if applies:
         out.append(("applies", applies))

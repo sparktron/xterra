@@ -1,6 +1,9 @@
 # Phase 1 engineering record · 2026-12-15
 
-Working base 5f74a78 plus ec99722, an isolated snapshot of the pre-existing guard, tests, pilot and review.
+Branch `phase-1-integrity` starts at fe0865e. The original worktree was on 5f74a78 with uncommitted
+guard changes when work began. Those changes were committed independently during implementation.
+After comparing the files, I rebased onto that commit. New host notes in STATUS and ROADMAP and the
+untracked pipeline review are outside this series.
 The original Git directory was mounted read-only. The implementation branch lives in data/phase1-checkout.
 No data or generated wiki changes are staged. Use the checkout's src on PYTHONPATH with the parent venv.
 
@@ -25,7 +28,7 @@ Doctor smoke failed on localhost:1235 and GPU driver access. No model calls, cra
 
 ## 02 · Public reports ✓
 
-Commit 6bfe5d4 completed 01. Independently located each of 15 + 25 saved overlaps in the corresponding
+Commit 828bcee completed 01. Independently located each of 15 + 25 saved overlaps in the corresponding
 thread and tracked report. export.py copied 160 characters and sometimes a value inside the reason.
 Report builders now expose local IDs and controlled reasons. Source errors, withheld metadata, URLs,
 DTC advice, part claims and strict safety values stay in SQLite. Join facts.chunk_id to chunks.id for evidence.
@@ -42,7 +45,7 @@ Focused 4 passed, full 190 passed (70.00 s).
 
 ## 03 · Resume ✓ offline
 
-02 = a2a442d. scripts/extraction_fresh_pilot.py formerly unlinked both the database and call log,
+02 = 8b29d8c. scripts/extraction_fresh_pilot.py formerly unlinked both the database and call log,
 and inferred success from extraction only. Fresh arms now reserve new directories. Verification resumes
 validate frozen input, settings, fact digest, arm and call history before smoke and SQLite backup.
 Use --resume-verify --arm candidate or control for paired arms. A stopped extraction is refused.
@@ -57,7 +60,7 @@ Focused 2 passed, full 191 passed (63.84 s).
 
 ## 04 · Orchestration ✓
 
-03 = f25276b. cli.py, stages.py, crawl.py, extract.py, verify.py, export.py and scripts/run_all.sh.
+03 = 9c1d748. cli.py, stages.py, crawl.py, extract.py, verify.py, export.py and scripts/run_all.sh.
 A later successful chunk ignored a failed sibling. Collection could save a truncated thread.
 Source completion ignored errors and expected keys. The runner now separates blocked, failed, retryable,
 incomplete, zero-yield and done, keeps local work after a block, verifies once (scoped when requested),
@@ -72,7 +75,7 @@ Full 199 passed (63.75 s). Fresh preview omits .gitkeep and four top-level histo
 
 ## 05 · Verification ✓ offline
 
-04 = 652a35a. Full stock baseline export finished in 685.88 s under concurrent load. Compared to saved:
+04 = 93bc0b8. Full stock baseline export finished in 685.88 s under concurrent load. Stock QA passed in 576.06 s. Compared to saved:
 271 wiki files changed, topics 1,542 unchanged, procedures 2,266 → 2,203, pages with procedures
 1,119 → 1,082, specs 894 → 876, parts 1,729 → 1,718, withheld 1,973 → 2,148. This precedes Phase 1
 behavior changes. Do not attribute those differences to the new gates.
@@ -94,7 +97,7 @@ Full 213 passed (33.86 s). Live server envelope compatibility remains untested.
 
 ## 06 · Measurements and merging ✓
 
-05 = 90a477e. Tests in test_measurements and test_pipeline reproduced unit, ordering, sign, polarity,
+05 = ae09d1c. Tests in test_measurements and test_pipeline reproduced unit, ordering, sign, polarity,
 context, retry, component and displacement errors before edits. extract.py compares full payloads,
 limits retry replacement to matching scope and prefix, keeps distinct procedures and unions exact
 parts, specs and DTC objects. export.py dedupes only punctuation/space equivalents with matching
@@ -110,3 +113,70 @@ ranges, light output, elevation, cost, component count, and inch dimensions. Hol
 for review. Eight foot-pound reports now carry the safety warning. List and procedure differences
 reflect component checks, marks and stricter deduplication. Pending and comparison reports follow
 these decisions. Curated trees identical, 0/40 strings. No performance inference from single runs.
+
+## 07 · Published fields ✓ offline
+
+06 = b83fe08. In verify.py and review.py, diagram:N asks about the URL and the classification.
+An exact HTTP(S) URL token must occur in evidence. export.py applies the same gate to the topic
+and report. A missing or rejected classification withholds the URL. A partial carries its own mark.
+The three reviewer copies (.claude, .codex, .agents) and batch instructions agree. The source URL,
+thread title, author and date are citation data. The model does not adjudicate those fields.
+Topic resolution and factory facts still come from the registry and existing manual comparison path.
+
+| Field | Evidence and uncertainty |
+|---|---|
+| Summary, symptom, tip, mistake, step | Existing claim, number and overlap checks, component check for safety values |
+| Step list | Completeness plus every step. Alternate lists now contribute to partial counts and show their own warning |
+| Part and tool | Part number plus name and notes, checks for copied text, numbers and units. Tool overlap now checked |
+| Specification | Item, value, unit and mapping claim. Safety confirmation, disagreements and manual precedence retained |
+| DTC | Existing compound claim includes advice. Each selected value inherits uncertainty from its contributing records. Mixed CSV rows and partial advice both marked |
+| Conditions and outcomes | Grounding includes copied text, numbers, units and duration. Existing kind and post claims retained |
+| Metadata | Applicability, platform, difficulty and time claims. Check free text, propagate partial applicability in interchange |
+| Diagnostics | Source references and controlled reasons. Local evidence remains in SQLite |
+
+QA rebuilds models and checks the rendered files. Independent checks also inspect cited evidence
+for notes, tools, DTC values, conditions and diagram URLs. Added adversarial tests to test_pipeline.py.
+pytest now includes the checkout root for script imports. The main database still has the same
+table hashes. The new contract expects 23,915 keys. 1,334 are missing (1,328 diagrams + six
+previous gaps), six decoy failures remain. Legacy signatures cannot establish historical freshness.
+No bulk verification was started.
+
+The separately completed guarded arm now has 825 two-pass verdicts (400 supported, 259 partial,
+166 unsupported), 286 decoys and zero accepted. Both preflight and normal resume returned zero with
+no work. A separate isolated export and QA passed, 105 routed facts out of 125, 30 topics, three DTC
+rows, 103 withheld and 199 partial items. These are historical host verdicts. They do not validate the
+new HTTP client. The guarded arm had no diagram claims.
+
+### Paired replay, identical 310-fact selection
+
+| Output | Stock | Phase 1 | Explanation |
+|---|---:|---:|---|
+| Topics / routed facts | 176 / 309 | 176 / 309 | No job or generation changes |
+| Procedure lists | 203 | 203 | Added alternate warnings, checked each step |
+| Summaries | 283 | 281 | Grounding lost three entries and closer matching separated one variant |
+| Tips / mistakes | 362 / 49 | 362 / 49 | Wording variants kept and safety marks reapplied |
+| Tools | 197 | 199 | Six variants separated and four entries withheld on measurement checks |
+| Parts | 231 | 229 | Three net new variants at 06, five withheld at 07 |
+| Specifications | 62 | 51 | Eleven unsupported or ambiguous measurements, detailed in 06 |
+| Diagrams | 77 | 0 | 86 candidates lack new classification or exact links, including prior duplicates or exclusions |
+| Items marked partial | 692 | 781 | Alternate procedures now included, with changes to parts and lists |
+| Withheld items | 255 | 368 | +86 diagram, +11 spec, +6 part, +4 tool, +3 step, +3 summary |
+| Historical overlap strings present | 40 | 0 | Local diagnostics separated from every output model and report |
+
+A QA-only tamper test initially accepted all five introduced errors. Adding independent checks also
+found two real tool records that passed the first exporter revision. One lacked a matching unit,
+the other a grounded range. Tightened the exporter, tested positive versus negative values in prose,
+unitless ranges and explicit engine oil quantities. These conservative checks can lose useful variants.
+The row counts describe inclusion, not the accuracy of advice. No DTC rows exist in the v1 sample.
+The guarded arm and the mixed-verdict fixture cover that path.
+
+The final comparison found 184 changed files, including 112 topic models and 52 topic pages.
+The remaining changes include questions (three Markdown and three JSON), diagrams (two of each), conflict
+reports (two of each), and the paired interchange, manual and pending
+reports. One time estimate lost its metadata provenance because the range lacked a match. New JSON
+shapes include a partial flag for diagram entries and partial_fields for DTC advice. Consumers must
+read the new shape. Both curated directories matched the original bytes. All 40 strings were
+present in the stock sample and absent from the new wiki and models. Ten focused and 242 offline
+tests passed (189.07 s full) with only the package src on PYTHONPATH.
+
+Representative export/QA elapsed 1m13.191s/2m53.134s. Both passed. Wall times include concurrent tests and variable host load.
