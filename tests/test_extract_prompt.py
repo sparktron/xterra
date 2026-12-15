@@ -92,7 +92,7 @@ def test_every_chat_request_caps_the_output_length(cfg):
 
     def handler(request):
         seen.append(__import__("json").loads(request.content))
-        return httpx.Response(200, json={"choices": [{"message": {"content": "{}"}}]})
+        return httpx.Response(200, json={"model": cfg.llm.model, "choices": [{"finish_reason": "stop", "message": {"content": "{}"}}]})
 
     llm = LLM(cfg, client=httpx.Client(transport=httpx.MockTransport(handler)))
     llm.chat_json("sys", "user", {"type": "object"})
@@ -130,7 +130,7 @@ def test_a_reply_from_a_different_model_than_requested_is_refused(cfg):
 
     def answer(model):
         def handler(request):
-            return httpx.Response(200, json={"model": model, "choices": [{"message": {"content": "{}"}}]})
+            return httpx.Response(200, json={"model": model, "choices": [{"finish_reason": "stop", "message": {"content": "{}"}}]})
         return httpx.Client(transport=httpx.MockTransport(handler))
 
     llm = LLM(cfg, model="big-model", client=answer("small-model"))

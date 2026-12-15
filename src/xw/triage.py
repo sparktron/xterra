@@ -89,10 +89,12 @@ def decide(conn: sqlite3.Connection, item: dict[str, Any], verdict: str, note: s
         corrections.decide_pending(conn, item["thread_id"], item["claim_kind"], item["claim_hash"], verdict == "approve", note)
         return
     fid, key = _split(item["id"])
+    from .identity import bind
     if key == "complete":   # remember the list judged: a later step correction voids this answer
         corrections.record_judged_list(conn, fid, "human", item["claim"])
     conn.execute("INSERT OR REPLACE INTO verdicts(fact_id, claim_key, by, verdict, note, created_at) VALUES(?,?,?,?,?,?)",
                  (fid, key, "human", verdict, note[:500], now()))
+    bind(conn, fid, "human", [key])
     conn.execute("INSERT OR REPLACE INTO human_decisions(thread_id, claim_kind, claim_hash, claim_text, verdict, note, created_at) "
                  "VALUES(?,?,?,?,?,?,?)", (item["thread_id"], _kind(key), claim_hash(item["claim"]), item["claim"][:2000], verdict,
                                            note[:500], now()))
@@ -125,6 +127,8 @@ def reapply_decisions(conn: sqlite3.Connection) -> int:
             if hit and (row["id"], key) not in have:
                 conn.execute("INSERT INTO verdicts(fact_id, claim_key, by, verdict, note, created_at) VALUES(?,?,?,?,?,?)",
                              (row["id"], key, "human", hit[0], (hit[1] or "carried over from an earlier decision")[:500], now()))
+                from .identity import bind
+                bind(conn, row["id"], "human", [key])
                 added += 1
     conn.commit()
     return added

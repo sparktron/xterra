@@ -69,3 +69,25 @@ Tests in test_pipeline cover mixed chunks, blocked, error, pending, missing, emp
 preview isolation and repeat run. Nine focused passed. Isolated export/QA passed in 21.27/25.73 s.
 Counts unchanged from 02, 0/40 copied strings, curated folders byte-identical.
 Full 199 passed (63.75 s). Fresh preview omits .gitkeep and four top-level historical review documents.
+
+## 05 · Verification ✓ offline
+
+04 = 652a35a. Full stock baseline export finished in 685.88 s under concurrent load. Compared to saved:
+271 wiki files changed, topics 1,542 unchanged, procedures 2,266 → 2,203, pages with procedures
+1,119 → 1,082, specs 894 → 876, parts 1,729 → 1,718, withheld 1,973 → 2,148. This precedes Phase 1
+behavior changes. Do not attribute those differences to the new gates.
+
+verify.py rejects malformed, omitted, duplicate and extra IDs, including decoys. After bounded retries
+no new approval is stored and log records failure. Redo invalidates the selected local signatures before
+the first call. llm.py validates envelopes and termination. LM Studio already rejected an explicit different
+model. Missing IDs, malformed successes, truncation and other providers were gaps. New HTTP fixtures
+carry explicit model and completion markers. Census, export, review and QA share validity checks.
+db.py migration 2 adds verdict_identity. identity.py fingerprints claim, applicability, post scope
+and chunk revision. Legacy trust starts at migration. Historical evidence cannot be reconstructed.
+On a full disposable SQLite backup all six compared tables (chunks, facts, verdicts, verdict_runs,
+corrections, human_decisions) matched row for row, 23,581 signatures, zero stale expected keys.
+review.py binds new batches to source revisions, skips missing batches, avoids filename gaps and sends
+human imports through triage. Old unsigned batches need fresh review. extract.py invalidates dependent
+summary claims. Regressions in test_pipeline, test_db_migrations, test_llm_topics, test_extract_prompt,
+test_extraction_v2. 19 focused passed. Representative export/QA 14.70/20.36 s, same as 04 in content.
+Full 213 passed (33.86 s). Live server envelope compatibility remains untested.

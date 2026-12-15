@@ -142,7 +142,17 @@ CREATE INDEX IF NOT EXISTS idx_chunks_status ON chunks(status, thread_id);
 
 # Each entry upgrades the preceding schema to the next version. Version 1 also
 # adopts existing pre-versioned databases through the idempotent CREATE statements.
-MIGRATIONS = (SCHEMA,)
+BINDINGS = """
+CREATE TABLE IF NOT EXISTS verdict_identity(
+  fact_id INTEGER NOT NULL, claim_key TEXT NOT NULL, by TEXT NOT NULL, signature TEXT NOT NULL,
+  PRIMARY KEY(fact_id,claim_key,by)
+);
+CREATE TRIGGER IF NOT EXISTS forget_signature AFTER DELETE ON verdicts
+BEGIN
+  DELETE FROM verdict_identity WHERE fact_id=OLD.fact_id AND claim_key=OLD.claim_key AND by=OLD.by;
+END;
+"""
+MIGRATIONS = (SCHEMA, BINDINGS)
 
 
 def now() -> str:
@@ -176,6 +186,9 @@ def connect(path: str | Path) -> sqlite3.Connection:
                     statement = ""
             if statement.strip():
                 raise RuntimeError(f"incomplete migration {next_version}")
+            if MIGRATIONS[next_version - 1] == BINDINGS:
+                from .identity import adopt
+                adopt(conn)
             conn.execute("DELETE FROM schema_version")
             conn.execute("INSERT INTO schema_version(version) VALUES(?)", (next_version,))
         conn.commit()

@@ -215,9 +215,13 @@ def is_safety(value: str, unit: str, flag: bool, item: str = "") -> bool:
     return flag or bool(_TORQUE.search(text) or _SAFETY_UNITS.search(text) or _SAFETY_ITEMS.search(item))
 
 
-def load_rows(conn: sqlite3.Connection) -> list[FactRow]:
+def load_rows(conn: sqlite3.Connection, runs: int = 1) -> list[FactRow]:
+    from .identity import invalid
+    expired = invalid(conn, runs)
     verdicts: dict[int, Verdicts] = defaultdict(lambda: defaultdict(dict))
     for v in conn.execute("SELECT fact_id, claim_key, by, verdict FROM verdicts"):
+        if (v["fact_id"], v["claim_key"], v["by"]) in expired:
+            continue
         verdicts[v["fact_id"]][v["claim_key"]][v["by"]] = v["verdict"]
     q = """SELECT f.id, f.thread_id, f.fact_json, c.text AS chunk_text, t.url, t.title, t.author, t.posted,
                   s.id AS sid, s.type AS stype, s.trust
@@ -1469,7 +1473,7 @@ def export_all(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, val
     reapply_decisions(conn)   # human decisions follow their claim across re-extractions
     wiki = cfg.wiki_dir
     policy = Policy.from_cfg(cfg)
-    rows = load_rows(conn)
+    rows = load_rows(conn, cfg.verify.consensus_runs)
     gl = generations.load(cfg)
     by_gen, unrouted = route_rows(cfg, rows)
     manual_sections = known_facts.sections(cfg.root)
