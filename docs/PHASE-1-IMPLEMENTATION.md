@@ -22,3 +22,20 @@ zero below two passes among expected rows present. 11,492 partial verdict rows, 
 1,092 diagram entries, 1,973 withheld, 40 verbatim. Claims scan 0.313 s (~72k keys/s), census 1.29 s.
 These are CPU audit times. tests/test_census.py passed, full suite 188 → 189 (25.53 s).
 Doctor smoke failed on localhost:1235 and GPU driver access. No model calls, crawling or live export.
+
+## 02 · Public reports ✓
+
+Commit 6bfe5d4 completed 01. Independently located each of 15 + 25 saved overlaps in the corresponding
+thread and tracked report. export.py copied 160 characters and sometimes a value inside the reason.
+Report builders now expose local IDs and controlled reasons. Source errors, withheld metadata, URLs,
+DTC advice, part claims and strict safety values stay in SQLite. Join facts.chunk_id to chunks.id for evidence.
+Manual comparisons consume published entries only. The rejection sentinel in tests/test_pipeline.py
+failed before the change. Older assertions requiring rejected content now require its absence.
+
+Representative DB = SQLite backup with all facts on those threads plus id % 50 = 0 and IDs 3548 and 1590.
+Removed verdict, run and decoy rows for other facts. 310 facts, 309 routed, 176 topics, 203 procedures,
+62 specs, 255 withheld. Export/QA 9.80/24.98 s before, 19.79/31.05 s after under concurrent load.
+All 40 strings absent across wiki and model. No changed curated pages. Only three question pages,
+their JSON, diagram/interchange diagnostics and 102 topic JSONs changed (withheld or metadata_withheld).
+No counts of published items changed. Existing tracked reports remain unsafe until reviewed regeneration.
+Focused 4 passed, full 190 passed (70.00 s).
