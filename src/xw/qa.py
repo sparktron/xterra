@@ -25,7 +25,6 @@ from . import torque_reference
 
 import re
 import sqlite3
-from difflib import SequenceMatcher
 from pathlib import Path
 
 import json
@@ -33,7 +32,7 @@ import json
 from . import generations, known_facts
 from .config import DEFAULTS, Config
 from .generations import Generation, other_marker
-from .grounding import dtc_grounded, grounded_years, number_tokens, part_grounded, safety_values, spec_grounded, unit_grounded
+from .grounding import clean_field, link_grounded, post_bodies, dtc_grounded, grounded_years, part_grounded, safety_values, spec_grounded, unit_grounded
 from .export import COMMENT_END, CURATED_DIR, GENERATED, PARTIAL, SAFETY_NOTE, UNVERIFIED_VALUE, is_safety
 
 SPEC_LINE = re.compile(r"^- \*\*(?P<item>.+?)\*\*: (?P<value>.+?) \[(?P<sids>t\d+(?:, t\d+)*)\] \((?P<tag>[^)]*)\)\s*$")
@@ -319,12 +318,12 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            if saved != asdict(build_diagram_report(routed[gen.id], topics, gen)):
+            if saved != asdict(build_diagram_report(routed[gen.id], topics, gen, policy)):
                 violations.append(f"{rel}: diagram model differs from source-grounded gate")
             for item in saved["items"]:
                 sid = item["source_id"]
                 source = _thread_text(conn, sid) if re.fullmatch(r"t\d+", sid) else None
-                if not source or item["url"] not in source:
+                if not source or not link_grounded(item["url"], source):
                     violations.append(f"{rel}: diagram link not found in cited thread: {item['url']}")
             target = cfg.wiki_dir / gen.id / "parts_diagrams.md"
             if not target.is_file() or target.read_text(encoding="utf-8") != render_diagram_report(DiagramReportModel(**saved)):
@@ -459,6 +458,7 @@ def check_model_generation(model: dict, gen: Generation, gl: list[Generation],
         violations.append(f"{rel}: model is in the wrong generation")
     # Source attribution titles and URLs are citations, not claims about the page's generation.
     claims = [model["title"], json.dumps(model["metadata"], ensure_ascii=False)]
+    claims += [n["value"] for n in model.get("field_notes", []) if isinstance(n["value"], str)]
     claims += [entry[0] for entries in model["lists"].values() for entry in entries]
     claims += [step for procedure in model["procedures"] for step in procedure["steps"]]
     claims += [" ".join([part["name"], part["part_number"], *part["notes"]]) for part in model["parts"]]
@@ -470,10 +470,11 @@ def check_model_generation(model: dict, gen: Generation, gl: list[Generation],
             violations.append(f"{rel}: model names the {other.title} on a {gen.title} page: {claim[:100]}")
     cited = {source["sid"] for source in model["sources"]}
     cited.update(sid for entries in model["lists"].values() for _, sids, _ in entries for sid in sids)
+    cited.update(n["sid"] for n in model.get("field_notes", []))
     cited.update(procedure["sid"] for procedure in model["procedures"])
     cited.update(sid for part in model["parts"] for sid in part["sids"])
     cited.update(sid for spec in model["specifications"] for value in spec.get("alternatives", [spec]) for sid in value["sids"])
-    cited.update(sid for _, sid in model["diagrams"])
+    cited.update(sid for _, sid, _ in model["diagrams"])
     for sid in sorted(cited):
         if not re.fullmatch(r"t\d+", sid) or gen.id not in thread_gens.get(int(sid[1:]), set()):
             violations.append(f"{rel}: model cites {sid}, which has no fact in the {gen.title}")
@@ -494,9 +495,14 @@ def check_dtc_provenance(model: dict, conn: sqlite3.Connection, rel: Path) -> li
         if not source or not match or claim["source_id"] != f"t{source['thread_id']}" or code not in items:
             violations.append(f"{rel}: invalid DTC source claim: {code}")
             continue
-        dtcs = json.loads(source["fact_json"]).get("dtcs", [])
+        fact = json.loads(source["fact_json"])
+        dtcs = fact.get("dtcs", [])
+        posts = fact.get("posts", [])
+        evidence = (post_bodies(source["text"], posts) or "") if posts else source["text"]
+        if claim.get("partial") and items[code].get("status") != "partial":
+            violations.append(f"{rel}: lost partial DTC warning: {code}")
         index = int(match[1])
-        if index >= len(dtcs) or dtcs[index].get("code", "").strip().upper() != code or not dtc_grounded(code, source["text"]):
+        if index >= len(dtcs) or dtcs[index].get("code", "").strip().upper() != code or not dtc_grounded(code, evidence):
             violations.append(f"{rel}: DTC source claim is not grounded: {code}")
             continue
         codes.add(code)
@@ -506,13 +512,10 @@ def check_dtc_provenance(model: dict, conn: sqlite3.Connection, rel: Path) -> li
                         "test_steps": dtc.get("tests", []), "fix": [dtc.get("fix", "")]}.get(field, [])
             published = [items[code][field]] if field == "description" else items[code].get(field, [])
             for value in values:
-                def corresponds(raw: str) -> bool:
-                    if raw == value or raw.strip() == value:
-                        return True
-                    normalize = lambda text: re.sub(r"\W+", " ", text.lower()).strip()
-                    return (field in ("test_steps", "fix") and sorted(number_tokens(raw)) == sorted(number_tokens(value))
-                            and SequenceMatcher(None, normalize(raw), normalize(value)).ratio() >= 0.88)
-                if value not in published or not any(corresponds(raw) for raw in original if raw):
+                if claim.get("partial") and value not in items[code].get("partial_fields", {}).get(field, []):
+                    violations.append(f"{rel}: lost partial DTC item warning: {code}")
+                if (value not in published or not clean_field(value, evidence)
+                        or not any(raw.strip().rstrip(".!") == value.strip().rstrip(".!") for raw in original if raw)):
                     violations.append(f"{rel}: DTC field lacks a matching source claim: {code}: {value}")
                 else:
                     covered.add((code, field, value))
@@ -598,7 +601,26 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
                     violations.append(f"{rel}: model safety value without confirmation or mark: {spec['item']}: {display}")
                 if not confirmed and marked and not (model.get("single_source_safety") or model.get("unconfirmed_values")):
                     violations.append(f"{rel}: model safety value has no warning banner: {spec['item']}: {display}")
+    for url, sid, _ in model.get("diagrams", []):
+        if not any(link_grounded(url, t) for t in texts([sid])):
+            violations.append(f"{rel}: diagram absent from cited thread")
+    for value, sids, _ in model["lists"].get("tool", []):
+        if not sids or not all(clean_field(value, t) for t in texts(sids)):
+            violations.append(f"{rel}: tool lacks numerical support or copies the source")
+    for note in model.get("field_notes", []):
+        if not (note["key"].startswith("condition:") or note["key"] == "outcome"):
+            continue
+        row = conn.execute("SELECT f.thread_id, f.fact_json, c.text FROM facts f JOIN chunks c "
+                           "ON c.id=f.chunk_id WHERE f.id=?", (note["fact_id"],)).fetchone()
+        raw = json.loads(row["fact_json"]) if row else {}
+        evidence = post_bodies(row["text"], raw["posts"]) if raw.get("posts") else (row["text"] if row else "")
+        if (not evidence or note["sid"] != f"t{row['thread_id']}" or not clean_field(note["value"], evidence)
+                or safety_values(note["value"])):
+            violations.append(f"{rel}: ungrounded condition or outcome")
     for part in model["parts"]:
+        if not part["sids"] or not all(clean_field(v, t) for t in texts(part["sids"])
+                                       for v in [part["name"], *part["notes"]]):
+            violations.append(f"{rel}: part text lacks numerical support or copies the source")
         if part["part_number"] and not any(part_grounded(part["part_number"], t) for t in texts(part["sids"])):
             violations.append(f"{rel}: model part number not found in cited thread(s): {part['name']} ({part['part_number']})")
     metadata_fields = {"years": ("years", "applies"), "trims": ("trims", "applies"),
@@ -661,6 +683,8 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
         for text, sids, _ in items:
             check_prose(text, sids)
     for procedure in model["procedures"]:
+        if any(procedure.get("step_partial", [])) and not procedure.get("partial"):
+            violations.append(f"{rel}: procedure lost partial warning")
         for step in procedure["steps"]:
             check_prose(step, [procedure["sid"]])
     from .export import _flat

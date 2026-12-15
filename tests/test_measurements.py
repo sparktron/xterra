@@ -56,3 +56,12 @@ def test_signed_unitless_and_inline_unknown_units():
 def test_known_nonrepair_units_require_the_same_source_unit(unit):
     assert unit_grounded("35", unit, "35 "+unit)
     assert not unit_grounded("35", unit, "35 psi")
+
+
+def test_explicit_fluid_despite_engine_name_and_sign_reversal():
+    from xw.grounding import numbers_grounded
+    assert safety_values("add 4.0 L engine oil") == {("4.0", "L")}
+    assert safety_values("VQ40DE 4.0 L of oil") == {("4.0", "L")}
+    assert not numbers_grounded("Set to 3", "Set to -3")
+    assert not unit_grounded("10–20", "psi", "10 psi front and 20 psi rear")
+    assert not unit_grounded("20-30", "", "20 front and 30 rear")

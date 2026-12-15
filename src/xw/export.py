@@ -43,7 +43,7 @@ import yaml
 from . import corrections
 from .config import Config
 from .crawl import is_guide_chunk
-from .grounding import component_evidence, component_match, ground_fact, grounded_terms, grounded_years, post_bodies, safety_values, unit_grounded
+from .grounding import clean_field, component_evidence, component_match, ground_fact, grounded_terms, grounded_years, post_bodies, safety_values, unit_grounded
 from .schemas import Fact
 from .topics import DEFAULT_GENERATION, Topic, TopicIndex
 from . import generations, known_facts, spec_compare
@@ -109,6 +109,11 @@ class FactRow:
 def gate(row: FactRow, key: str, policy: Policy) -> tuple[bool, str, str]:
     """(publishable, review_tag, why_withheld). A human verdict decides alone, then Claude's, then the local verifier.
     A corrected claim carries only its corrector's `corrected` mark: the other verdicts judged the old wording."""
+    if key in ("applies", "platform", "time"):
+        f = row.fact
+        fields = {"applies": f.trims + f.engines + f.drivetrain, "platform": f.shared_platform, "time": [f.est_time]}
+        if any(not clean_field(t, row.text) or safety_values(t) for t in fields[key]):
+            return False, "", "metadata evidence missing"
     v = row.verdicts.get(key, {})
     for by in ("human", "claude"):
         d = v.get(by)
@@ -326,7 +331,7 @@ class PageModel:
     procedures: list[dict[str, Any]]
     parts: list[dict[str, Any]]
     specifications: list[dict[str, Any]]
-    diagrams: list[tuple[str, str]]
+    diagrams: list[tuple[str, str, bool]]
     sources: list[dict[str, Any]]
     unconfirmed_values: list[tuple[str, str]]
     withheld: list[dict[str, str]]
@@ -403,7 +408,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
     tools: list[tuple[str, str, bool]] = []
     parts: dict[str, dict[str, Any]] = {}
     specs: dict[object, dict[str, Any]] = {}
-    diagrams: list[tuple[str, str]] = []
+    diagrams: list[tuple[str, str, bool]] = []
     contrib: set[int] = set()   # fact-row ids that contributed a published claim
 
     # pass 1: values (parts, specs, diagrams)
@@ -456,8 +461,13 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
             slot["safety"] = slot["safety"] or is_safety(s.value, s.unit, s.safety_critical, s.item)
 
         for i, u in enumerate(f.diagram_links):
-            if g["diagrams"][i]:
-                diagrams.append((u, sid))
+            ok, tag, why = gate(r, f"diagram:{i}", policy)
+            if g["diagrams"][i] and ok:
+                diagrams.append((u, sid, tag == PARTIAL))
+                page.partial_items += tag == PARTIAL
+                contrib.add(r.id)
+            else:
+                drop(r, "diagram", u, why if g["diagrams"][i] else "diagram URL not found in source")
 
     # specs: corroboration, disputes, and the safety-critical gate
     specifications: list[dict[str, Any]] = []
@@ -628,7 +638,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
             for i, text in enumerate(lst):
                 if not text.strip():
                     continue
-                ok, tag, why = prose(r, f"{key}:{i}", text, key != "tool" and copied[f"{key}s"][i], nums[f"{key}s"][i])
+                ok, tag, why = prose(r, f"{key}:{i}", text, copied[f"{key}s"][i], nums[f"{key}s"][i])
                 if ok:
                     page.reviewed_items += _reviewed(tag)
                     dest.append((text, sid, tag == PARTIAL, _scope(r)))
@@ -662,8 +672,8 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                                                                 ("mistake", mistakes), ("tool", tools))}
     page.partial_items += sum(part for items in lists.values() for _, _, part in items)
     page.partial_items += sum(1 for p in parts.values() if p["partial"])
-    if proc:
-        page.partial_items += sum(proc[0][2]) + (proc[0][0].id in partial_ids and not any(proc[0][2]))
+    for row, _, flags in proc:
+        page.partial_items += sum(flags) + (row.id in partial_ids and not any(flags))
     conf = confidence_for(page, [r for r in rows if r.id in contrib])
 
     def meta(src: list[FactRow], field: str) -> list[str]:
@@ -825,7 +835,10 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
         for r in proc[1:]:
             s, sp = r["steps"], r["step_partial"]
             alt = " [Partial]" if r["partial"] else ""
-            out += [f"<details><summary>Alternate procedure [{r['sid']}]{alt}</summary>", ""] + \
+            out += [f"<details><summary>Alternate procedure [{r['sid']}]{alt}</summary>", ""]
+            if r["partial"]:
+                out += [PARTIAL_NOTE, ""]
+            out += \
                 [f"{i}. {mark(x, pt)}" for i, (x, pt) in enumerate(zip(s, sp), 1)] + ["", "</details>", ""]
     if fm["tools"]:
         out += ["## Tools", ""] + [f"- {mark(t, part)}{_fmt_src(s)}" for t, s, part in lists["tool"]] + [""]
@@ -860,7 +873,7 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
     if lists["mistake"]:
         out += ["## Common mistakes", ""] + [f"- {mark(t, part)}{_fmt_src(s)}" for t, s, part in lists["mistake"]] + [""]
     if diagrams:
-        out += ["## Diagrams (links only)", ""] + [f"- {u} [{s}]" for u, s in sorted({tuple(d) for d in diagrams})] + [""]
+        out += ["## Diagrams (links only)", ""] + [f"- {'[Partial] ' if partial else ''}{u} [{s}]" for u, s, partial in sorted({tuple(d) for d in diagrams})] + [""]
     out += ["## Source attributions", ""]
     for source in model.sources:
         who = f"{source['author']}, " if source['author'] else ""
@@ -945,7 +958,7 @@ def _dtc_table(rows: list[FactRow], policy: Policy, keep: Any = None) -> list[di
                       "likely_causes_ranked": [c for c, _ in causes.most_common(8)],
                       "test_steps": tests[:6], "fix": fixes[:3],
                       "source_ids": sorted({r.sid for r, _ in items}, key=lambda s: int(s[1:])),
-                      "status": "partial" if all(partial[code]) else ""})
+                      "status": "partial" if any(partial[code]) else ""})
     return table
 
 
@@ -1008,7 +1021,14 @@ def build_dtc_model(rows: list[FactRow], policy: Policy, keep: Any = None) -> Dt
             if matches:
                 fields[kind] = matches
         provenance.append({"code": code, "fact_id": row.id, "claim_key": f"dtc:{i}", "source_id": row.sid,
-                           "fields": fields})
+                           "fields": fields, "partial": gate(row, f"dtc:{i}", policy)[1] == PARTIAL})
+    for item in items:
+        marks = defaultdict(set)
+        for record in provenance:
+            if record["code"] == item["code"] and record["partial"]:
+                for field, entries in record["fields"].items():
+                    marks[field].update(entries)
+        item["partial_fields"] = {k: sorted(v) for k, v in marks.items()}
     return DtcTableModel(items, withheld, provenance)
 
 
@@ -1017,8 +1037,12 @@ def render_dtc_model(model: DtcTableModel) -> str:
     writer = csv.writer(output)
     writer.writerow(DTC_COLUMNS)
     for item in model.items:
-        writer.writerow([item["code"], item["description"], " | ".join(item["likely_causes_ranked"]),
-                         " | ".join(item["test_steps"]), " | ".join(item["fix"]),
+        def cell(key):
+            values = [item[key]] if key == "description" else item[key]
+            partial = item["partial_fields"].get(key, [])
+            return " | ".join((PARTIAL + " " if value in partial else "") + value for value in values)
+        writer.writerow([item["code"], cell("description"), cell("likely_causes_ranked"),
+                         cell("test_steps"), cell("fix"),
                          ",".join(item["source_ids"]), item["status"]])
     return output.getvalue()
 
@@ -1030,17 +1054,18 @@ class DiagramReportModel:
     withheld: list[dict[str, str]]
 
 
-def build_diagram_report(rows: list[FactRow], topics: TopicIndex, g: Generation) -> DiagramReportModel:
-    items: set[tuple[str, str, str]] = set()
+def build_diagram_report(rows: list[FactRow], topics: TopicIndex, g: Generation, policy: Policy) -> DiagramReportModel:
+    items: set[tuple[str, str, str, bool]] = set()
     withheld = []
     for row in rows:
         title = topics.resolve(row.fact.topic, row.fact.category, g.id).title
-        for url, grounded in zip(row.fact.diagram_links, row.grounding["diagrams"]):
-            if grounded:
-                items.add((title, url, row.sid))
+        for i, url in enumerate(row.fact.diagram_links):
+            ok, tag, why = gate(row, f"diagram:{i}", policy)
+            if row.grounding["diagrams"][i] and ok:
+                items.add((title, url, row.sid, tag == PARTIAL))
             else:
-                withheld.append({"fact_id": row.id, "source_id": row.sid, "why": "link not found in source"})
-    return DiagramReportModel(g.title, [{"topic": t, "url": u, "source_id": s} for t, u, s in sorted(items)], withheld)
+                withheld.append({"fact_id": row.id, "source_id": row.sid, "claim_key": f"diagram:{i}", "why": why or "link not found in source"})
+    return DiagramReportModel(g.title, [{"topic": t, "url": u, "source_id": s, "partial": mark} for t, u, s, mark in sorted(items)], withheld)
 
 
 def render_diagram_report(model: DiagramReportModel) -> str:
@@ -1050,7 +1075,7 @@ def render_diagram_report(model: DiagramReportModel) -> str:
     for item in model.items:
         grouped[item["topic"]].append(item)
     for title in sorted(grouped):
-        lines += [f"## {title}", ""] + [f"- {item['url']} [{item['source_id']}]" for item in grouped[title]] + [""]
+        lines += [f"## {title}", ""] + [f"- {'[Partial] ' if item['partial'] else ''}{item['url']} [{item['source_id']}]" for item in grouped[title]] + [""]
     if not grouped:
         lines.append("_None found yet._")
     return "\n".join(lines) + "\n"
@@ -1086,7 +1111,7 @@ def build_interchange_model(rows: list[FactRow], topics: TopicIndex, g: Generati
         independent = min(n, len({r.author.strip().lower() for r in rs if r.author.strip()}))
         status = "confirmed" if any(r.source_type == "manufacturer" for r in rs) else ("community-consensus" if independent >= 2 else "unconfirmed")
         years = sorted({y for r in rs if gate(r, "applies", policy)[0] for y in r.fact.years if g.covers(y)})
-        if all(gate(r, "platform", policy)[1] == PARTIAL for r in rs):
+        if any(gate(r, "platform", policy)[1] == PARTIAL or gate(r, "applies", policy)[1] == PARTIAL for r in rs):
             status += " [Partial]"
         items.append({"topic": title, "platforms": sorted({s for r in rs for s in r.fact.shared_platform}),
                       "years": years, "threads": n, "status": status,
@@ -1440,7 +1465,7 @@ def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex
     _write(staged_models / g.id / "reports" / "dtc_table.json",
            json.dumps(asdict(dtc_model), ensure_ascii=False, indent=2) + "\n")
 
-    diagram_model = build_diagram_report(rows, topics, g)
+    diagram_model = build_diagram_report(rows, topics, g, policy)
     _write(staged_models / g.id / "reports" / "parts_diagrams.json",
            json.dumps(asdict(diagram_model), ensure_ascii=False, indent=2) + "\n")
     _write(out_dir / "parts_diagrams.md", render_diagram_report(diagram_model))

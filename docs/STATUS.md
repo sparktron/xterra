@@ -1,6 +1,14 @@
 # Project status
 
-**Updated:** 2026-12-15 · Extraction guard for empty and repeated records
+**Updated** 2026-12-15 · Phase 1 on the separate implementation branch
+
+See the [Phase 1 engineering record](PHASE-1-IMPLEMENTATION.md) for measurements, per-task tests,
+migration and host commands. Keep production on v1. The checked-in reports still contain rejected
+excerpts. Do not publish or index those files. Use a new isolated preview for inspection.
+The main DB requires 1,328 new diagram classifications, six missing judgments and six decoy retries.
+The 1,520 pending chunks and 46 thread errors also remain. No working wiki pages were regenerated.
+The host finished the guarded arm independently. Resume returned complete for all 825 expected claims.
+The new LM Studio response checks still require a host smoke test and two-chunk sample.
 
 ## Objective
 
@@ -15,12 +23,11 @@ compares forum values against applicable [factory evidence](../wiki/second-gen/c
 The [pending safety queue](../wiki/second-gen/manual-comparison.md) still identifies claims needing review.
 The extraction pilot uses the current seed topics as a closed list. Job-list expansion and search remain future work. See [ROADMAP.md](ROADMAP.md).
 
-### Crawl-to-wiki review · 2026-12-15
+### Crawl-to-wiki review · original snapshot on 2026-12-15
 
 The [pipeline review and 21-task implementation plan](PIPELINE-REVIEW-2026-12-15.md) covers collection,
 evidence, job selection, verification, publication and performance. [Inference] Hold expansion and the full
-v2 rebuild pending the publication and recovery checks. Preserve the interrupted guarded arm before another
-pilot run. The current launcher recreates its database, and 707 of 825 expected claims still lack verdicts.
+v2 rebuild pending the publication and recovery checks. The interrupted arm had 707 missing verdicts at review time. The Phase 1 launcher now resumes existing arms.
 
 - The main snapshot contains 1,520 pending chunks and 3,110 v1 facts. Of 1,542 saved topic pages,
   55 have no substantive content. Both generation reports together reproduce 40 rejected source overlaps.
@@ -131,15 +138,15 @@ so the guard keeps them; a per-chunk count cap would drop real per-post reports 
 missing spec values and codes (P0134, P0328, P0452) are not guard drops (the guard never drops a record with a
 value or code); the model did not emit them on this run.
 
-Verification did not finish: the local LM Studio server disconnected after 29 verifier calls and refused
+During the first sitting the local LM Studio server disconnected after 29 verifier calls and refused
 connections, so only 118 verdicts (53 supported, 40 partial, 25 unsupported) and 34 decoys (none accepted)
-were recorded. Not run: guarded verification of the remaining facts, `xw export`, `xw qa`, scoring against
-`gold.md` beyond the counts above.
+were recorded. The later host run finished verification. The final totals were 400 supported, 259
+partial and 166 unsupported with zero of 286 decoys accepted. A separate isolated export and QA passed.
+The gold set has not been rescored.
 
 ### Next experiment
 
-Restart the local model server and finish verification of `guarded.sqlite`. Because runs vary this much,
-run the guarded arm a second time before judging detail loss, then decide on full re-extraction. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
+Validate the new model client on a small fixture. Keep full re-extraction on hold. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
 
 The recorded DOMinatrix trials yielded zero usable pages from The New X. The first
 trial lacked Playwright rendering. The focused trial logged a navigation timeout,
@@ -609,3 +616,5 @@ Reviewed the 91 spreadsheet rows using cached 2006, 2007, 2012 and 2013 FSM page
 - Phase 1 05 · Require complete verifier batches and bind verdicts to claim and evidence revisions. See [engineering record](PHASE-1-IMPLEMENTATION.md).
 
 - Phase 1 06 · Keep measurement, component, context and procedure variants distinct. See [engineering record](PHASE-1-IMPLEMENTATION.md).
+
+- Phase 1 07 · Verify diagram classifications and ancillary text, preserve per-item uncertainty. See [engineering record](PHASE-1-IMPLEMENTATION.md).
