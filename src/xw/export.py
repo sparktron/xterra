@@ -35,7 +35,6 @@ import sqlite3
 import tempfile
 from collections import Counter, defaultdict
 from dataclasses import asdict, dataclass, field
-from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any
 
@@ -44,7 +43,7 @@ import yaml
 from . import corrections
 from .config import Config
 from .crawl import is_guide_chunk
-from .grounding import ground_fact, grounded_terms, grounded_years, number_tokens, post_bodies, safety_values, unit_grounded
+from .grounding import component_evidence, component_match, ground_fact, grounded_terms, grounded_years, post_bodies, safety_values, unit_grounded
 from .schemas import Fact
 from .topics import DEFAULT_GENERATION, Topic, TopicIndex
 from . import generations, known_facts, spec_compare
@@ -162,22 +161,25 @@ def _norm_value(value: str, unit: str) -> str:
 def _similar(a: str, b: str, threshold: float) -> bool:
     """Near-identical wording AND the same numbers. "Torque to 150 ft-lb" and "Torque to 180 ft-lb" are a
     disagreement, not a duplicate; merging them would cite the dissenting thread as support."""
-    return sorted(number_tokens(a)) == sorted(number_tokens(b)) and SequenceMatcher(None, _norm(a), _norm(b)).ratio() >= threshold
+    # A high edit ratio says nothing about a changed action, qualifier or polarity.
+    return " ".join(a.split()).rstrip(".!") == " ".join(b.split()).rstrip(".!")
 
 
-def _dedupe_marked(items: list[tuple[str, str, bool]]) -> list[tuple[str, list[str], bool]]:
-    """items: (text, sid, partial). Like `_dedupe`; a merged item is partial only if every report of it was."""
-    kept: list[tuple[str, list[str], list[bool]]] = []
-    for text, sid, part in items:
-        for k, sids, parts in kept:
-            if _similar(text, k, 0.88):
-                if sid not in sids:
-                    sids.append(sid)
-                parts.append(part)
-                break
-        else:
-            kept.append((text.strip(), [sid], [part]))
-    return [(t, sids, all(parts)) for t, sids, parts in kept]
+def _dedupe_marked(items):
+    kept = {}
+    for text, sid, partial, *scope in items:
+        key = (" ".join(text.split()).rstrip(".!"), partial, *scope)
+        _, sids, _ = kept.setdefault(key, (text.strip(), [], partial))
+        if sid not in sids:
+            sids.append(sid)
+    return list(kept.values())
+
+
+def _scope(row):
+    f = row.fact
+    return (f.category, f.topic, f.title, tuple(f.years), tuple(f.trims), tuple(f.engines),
+            tuple(f.drivetrain), tuple(f.conditions), f.kind, f.est_time, tuple(f.shared_platform),
+            f.outcome.model_dump_json() if f.outcome else "", tuple(f.posts))
 
 
 def _dedupe(items: list[tuple[str, str]]) -> list[tuple[str, list[str]]]:
@@ -212,7 +214,7 @@ def is_safety(value: str, unit: str, flag: bool, item: str = "") -> bool:
     """Safety-critical = the extractor said so OR (deterministically) torque, fluid capacity, pressure or
     preload-style values. Do not rely on the model's boolean alone: it defaults to false."""
     text = f"{value} {unit}"
-    return flag or bool(_TORQUE.search(text) or _SAFETY_UNITS.search(text) or _SAFETY_ITEMS.search(item))
+    return flag or bool(safety_values(text)) or bool(_TORQUE.search(text) or _SAFETY_UNITS.search(text) or _SAFETY_ITEMS.search(item))
 
 
 def load_rows(conn: sqlite3.Connection, runs: int = 1) -> list[FactRow]:
@@ -519,11 +521,23 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                                    "canonical": canonical, "comparison": v["comparison"], "manual": v["manual"],
                                    "disputed": disputed, "claims": v["keys"]})
 
-    def loose(text: str, source: str) -> str:
+    def loose(text: str, row: FactRow) -> str:
         """Why `text` may not publish: it states a torque/capacity/pressure value that is not a published spec here.
         With publish_unverified_safety such a value may still publish if the source puts that unit on that number: it
         is then an unconfirmed value (marked [Unverified value] by `mark`, re-checked by the review queue)."""
-        extra = safety_values(text) - published
+        source = row.text
+        values = safety_values(text)
+        if not values:
+            return ""
+        if not unit_grounded(text, "", source):
+            return "safety-critical value the source does not state with that unit"
+        if not component_evidence(text, source):
+            return "safety-critical component not grounded"
+        backed = set()
+        for spec in specifications:
+            if any(fid == row.id for fid, _ in spec["claims"]) and component_match(text, spec["item"]):
+                backed.update(safety_values(spec["display"]))
+        extra = values - backed
         if not extra:
             return ""
         if policy.publish_unverified_safety:
@@ -536,17 +550,17 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
     for r, i, tag in part_rows:
         p = r.fact.parts[i]
         # judge the name and note as rendered: "(3) Quarts Gear Oil" prints as "3 Quarts Gear Oil", which states 3 qt
-        why = loose(_flat(p.name), r.text)
+        why = loose(_flat(p.name), r)
         if why:
             drop(r, "part", f"{p.name} {p.part_number}", why)
             continue
         page.reviewed_items += _reviewed(tag)
         contrib.add(r.id)
-        key = _norm(p.part_number) or _norm(p.name)
+        key = (p.name, p.part_number, p.notes, tag == PARTIAL, _scope(r))
         slot = parts.setdefault(key, {"name": p.name, "part_number": p.part_number, "notes": [], "sids": [], "partial": True})
         slot["partial"] = slot["partial"] and tag == PARTIAL
-        if p.notes and loose(_flat(p.notes), r.text):
-            drop(r, "part note", p.notes, loose(_flat(p.notes), r.text))
+        if p.notes and loose(_flat(p.notes), r):
+            drop(r, "part note", p.notes, loose(_flat(p.notes), r))
         elif p.notes and p.notes not in slot["notes"]:
             slot["notes"].append(p.notes)
         if r.sid not in slot["sids"]:
@@ -563,7 +577,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
         ok, tag, why = gate(r, key, policy)
         if not ok:
             return False, "", why
-        why = loose(text, r.text)
+        why = loose(text, r)
         return (False, "", why) if why else (True, tag, "")
 
     for r in rows:
@@ -574,7 +588,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
             ok, tag, why = prose(r, "summary", f.summary, copied["summary"], nums["summary"])
             if ok:
                 page.reviewed_items += _reviewed(tag)
-                summaries.append((f.summary, sid, tag == PARTIAL))
+                summaries.append((f.summary, sid, tag == PARTIAL, _scope(r)))
                 contrib.add(r.id)
             else:
                 drop(r, "summary", f.summary, why)
@@ -617,7 +631,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                 ok, tag, why = prose(r, f"{key}:{i}", text, key != "tool" and copied[f"{key}s"][i], nums[f"{key}s"][i])
                 if ok:
                     page.reviewed_items += _reviewed(tag)
-                    dest.append((text, sid, tag == PARTIAL))
+                    dest.append((text, sid, tag == PARTIAL, _scope(r)))
                     contrib.add(r.id)
                 else:
                     drop(r, key, text, why)
@@ -727,10 +741,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                    "corrected_steps": sum(k.startswith("step:") for k in r.corrected),
                    "partial": r.id in partial_ids, "steps": steps, "step_partial": step_partial}
                   for r, steps, step_partial in proc]
-    # Skip near-duplicate alternates at the gate so the model contains only published procedures.
-    if procedures:
-        procedures = [procedures[0]] + [p for p in procedures[1:]
-                     if not _similar(" ".join(p["steps"]), " ".join(procedures[0]["steps"]), 0.85)]
+    # Preserve procedure boundaries, attribution and applicability, including identical wording.
     field_notes = []
     for r in rows:
         f = r.fact

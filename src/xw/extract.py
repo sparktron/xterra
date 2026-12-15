@@ -6,7 +6,6 @@ import re
 import sqlite3
 import time
 from collections import Counter
-from difflib import SequenceMatcher
 from typing import Callable
 
 from pydantic import ValidationError
@@ -14,7 +13,7 @@ from pydantic import ValidationError
 from .config import Config
 from .crawl import is_guide_chunk
 from .db import now
-from .grounding import POST_HEADER, dtc_grounded, number_tokens, grounded_terms, grounded_years, ground_fact, has_long_overlap, post_bodies, same_measures
+from .grounding import POST_HEADER, dtc_grounded, grounded_terms, grounded_years, ground_fact, has_long_overlap, post_bodies, same_measures
 from .llm import LLM, LLMError
 from .manual import load_store
 from .schemas import MAX_FACTS, Extraction, Fact, extraction_schema, remove_blank_items
@@ -82,10 +81,6 @@ def _longest(result: Extraction) -> Fact | None:
     return max(result.facts, key=lambda f: len(f.steps), default=None)
 
 
-def _norm_item(x: object) -> str:
-    return re.sub(r"\W+", " ", str(x).lower()).strip()
-
-
 CONTENT_FIELDS = ("steps", "specs", "tips", "mistakes", "symptoms", "tools", "parts", "dtcs")
 
 
@@ -96,21 +91,19 @@ def is_hollow_spec(fact: Fact) -> bool:
     return fact.kind == "spec" and not any(getattr(fact, f) for f in CONTENT_FIELDS)
 
 
-def _payload(fact: Fact) -> str:
-    return json.dumps([fact.kind, sorted(fact.posts), [_norm_item(getattr(fact, f)) for f in CONTENT_FIELDS],
-                       fact.outcome.status if fact.outcome else ""])
+def _scope(fact):
+    return fact.model_dump(include={"category", "topic", "title", "kind", "posts", "years", "trims", "engines",
+                                    "drivetrain", "shared_platform", "conditions", "outcome", "est_time", "difficulty"})
 
 
 def is_repeat(fact: Fact, kept: list[Fact]) -> bool:
-    """The same record emitted again in one chunk: same kind, posts and content, and a summary in near-identical
-    words with the same numbers. A record that adds anything, or says a different number, is kept."""
-    a = _norm_item(fact.summary)
-    for other in kept:
-        b = _norm_item(other.summary)
-        if (_payload(fact) == _payload(other) and sorted(number_tokens(fact.summary)) == sorted(number_tokens(other.summary))
-                and SequenceMatcher(None, a, b).ratio() >= 0.88):
-            return True
-    return False
+    """Only punctuation-level summary edits may collapse otherwise identical payloads."""
+    def payload(f):
+        return f.model_dump(exclude={"summary"})
+    def sentence(f):
+        return re.sub(r",(?=\s)", "", f.summary.strip().rstrip(".!"))
+    return any(payload(fact) == payload(other) and sentence(fact) == sentence(other)
+               and same_measures(fact.summary, other.summary) for other in kept)
 
 
 def _merge_retry(best: Extraction, again: Extraction) -> Extraction:
@@ -119,6 +112,8 @@ def _merge_retry(best: Extraction, again: Extraction) -> Extraction:
     old, new = _longest(best), _longest(again)
     if new is None or len(new.steps) <= (len(old.steps) if old else 0):
         return best
+    if old and (_scope(old) != _scope(new) or new.steps[:len(old.steps)] != old.steps):
+        return Extraction(relevant=True, facts=[*best.facts, new])
     merged = new.model_copy(deep=True)
     if old is not None:
         _carry_over(merged, old)
@@ -129,20 +124,11 @@ def _merge_retry(best: Extraction, again: Extraction) -> Extraction:
 
 def _carry_over(merged: Fact, old: Fact) -> None:
     """Add to `merged` whatever `old` carried that `merged` lacks, except steps and summary."""
-    for field in ("symptoms", "tools", "tips", "mistakes", "diagram_links", "conditions"):
-        have = {_norm_item(x) for x in getattr(merged, field)}
-        getattr(merged, field).extend(x for x in getattr(old, field) if _norm_item(x) not in have)
-    have_spec = {(_norm_item(sp.item), _norm_item(sp.value)) for sp in merged.specs}
-    merged.specs.extend(sp for sp in old.specs if (_norm_item(sp.item), _norm_item(sp.value)) not in have_spec)
-    have_part = {_norm_item(pt.name) for pt in merged.parts}
-    merged.parts.extend(pt for pt in old.parts if _norm_item(pt.name) not in have_part)
-    merged.dtcs.extend(d for d in old.dtcs if _norm_item(d.code) not in {_norm_item(x.code) for x in merged.dtcs})
-    for field in ("years", "trims", "engines", "drivetrain", "shared_platform"):
-        if not getattr(merged, field):
-            setattr(merged, field, list(getattr(old, field)))
-    merged.est_time = merged.est_time or old.est_time
-    merged.difficulty = merged.difficulty or old.difficulty
-    merged.posts = sorted(set(merged.posts + old.posts)) if merged.posts and old.posts else []
+    for field in ("symptoms", "tools", "tips", "mistakes", "diagram_links", "conditions", "specs", "parts", "dtcs"):
+        values = getattr(merged, field)
+        for item in getattr(old, field):
+            if item not in values:
+                values.append(item)
 
 
 GUIDE_SYSTEM = (
@@ -208,6 +194,8 @@ def apply_guide_steps(result: Extraction, steps: list[str]) -> Extraction:
     procs = [f for f in result.facts if f.steps]
     longest, together = max((len(f.steps) for f in procs), default=0), sum(len(f.steps) for f in procs)
     if not result.relevant or not steps or len(steps) <= longest or len(steps) < together:
+        return result
+    if (not procs and len(result.facts) != 1) or any(_scope(f) != _scope(procs[0]) for f in procs):
         return result
     if not procs:
         procs = result.facts[:1]   # the guide's own fact, which the extractor gave no steps

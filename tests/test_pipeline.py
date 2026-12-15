@@ -1954,7 +1954,10 @@ def test_model_safety_mark_check_uses_exporter_classification(monkeypatch):
     model = {"specifications": [{"item": "front differential", "display": "50-64 foot pounds",
                                   "sids": ["t1"], "tag": "[Unverified] single report"}],
              "parts": [], "lists": {}, "procedures": [], "unconfirmed_values": []}
-    assert qa.check_model_values(model, None, Path("test.json")) == []
+    assert any("warning banner" in v for v in qa.check_model_values(model, None, Path("test.json")))
+    model["unconfirmed_values"] = [["50","ft-lb"],["64","ft-lb"]]
+    assert not qa.check_model_values(model, None, Path("test.json"))
+    model["unconfirmed_values"] = []
     model["lists"] = {"tip": [["Use 50-64 foot pounds", ["t1"], False]]}
     assert any("repeated without a mark" in v for v in qa.check_model_values(model, None, Path("test.json")))
 
@@ -2250,3 +2253,12 @@ def test_missing_review_batch_or_changed_evidence_has_no_authority(cfg, conn, tm
     path.write_text(json.dumps({"verdicts":[{"id":item["id"],"verdict":"approve"}]}))
     conn.execute("update chunks set text='new evidence'")
     assert apply_reviews(cfg,conn,[path])["applied"] == 0
+
+
+def test_safety_prose_cannot_borrow_another_component(cfg, conn, tmp_path):
+    add_notes(cfg,conn,tmp_path,[("a", NOTE_A, "alice")])
+    fact=arm_fact(tips=["Torque the rear caliper to 83 ft-lb"],steps=[],parts=[],diagram_links=[])
+    extract_and_verify(cfg,conn,[("83 ft-lb",{"facts":[fact]})])
+    claude_verdicts(cfg,conn,[{"id":f"f{fact_id(conn)}:spec:0","verdict":"approve"}])
+    export(cfg,conn)
+    assert "rear caliper" not in page_text(cfg)

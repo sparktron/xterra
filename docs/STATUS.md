@@ -607,3 +607,5 @@ Reviewed the 91 spreadsheet rows using cached 2006, 2007, 2012 and 2013 FSM page
 - Phase 1 04 · Gate unattended publication on complete stages and staged QA. See [engineering record](PHASE-1-IMPLEMENTATION.md).
 
 - Phase 1 05 · Require complete verifier batches and bind verdicts to claim and evidence revisions. See [engineering record](PHASE-1-IMPLEMENTATION.md).
+
+- Phase 1 06 · Keep measurement, component, context and procedure variants distinct. See [engineering record](PHASE-1-IMPLEMENTATION.md).

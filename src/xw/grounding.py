@@ -64,19 +64,29 @@ _UNIT_PATTERNS = (
     ("kPa", r"kpa\b"),
     ("bar", r"bar\b"),
     ("mm", r"mm\b"),
+    ("mph", r"mph\b"),
+    ("rpm", r"rpm\b"),
+    ("F", r"°?f\b|fahrenheit\b"),
+    ("lb", r"lbs?\b|pounds?\b"),
+    ("mi", r"miles?\b|mi\b"),
+    ("deg", r"degrees?\b|deg\b"),
+    ("cm", r"cm\b"),
+    ("MPa", r"mpa\b"),
+    ("V", r"volts?\b|v\b"),
+    ("A", r"amps?\b"),
+    ("in", r'inches\b|inch\b|"'),
+    ("s", r"sec(?:ond)?s?\b|s\b"),
 )
 _U = "(?<![a-z])(?:" + "|".join(f"(?P<u{i}>{p})" for i, (_, p) in enumerate(_UNIT_PATTERNS)) + ")"
 # A unit belongs to a number only when it sits right next to it: "83 ft-lb", "83ft-lbs", "80-90 ft lbs",
 # "80 to 90 N·m", or before it as "ft-lbs: 80". "2 sway bar bolts" gives 2 no unit.
 _UNIT_AFTER = re.compile(r"\s*(?:(?:-|–|to|or|/|~)\s*\d+(?:\.\d+)?\s*)?" + _U)
 _UNIT_BEFORE = re.compile(_U + r"\.?\s*[:=]?\s*$")
-SAFETY_UNITS = frozenset({"ft-lb", "in-lb", "N·m", "kgf·m", "qt", "gal", "pt", "fl oz", "ml", "L", "psi", "kPa", "bar"})
-# Engine displacements on this platform (QR25DE 2.5L, VQ40DE 4.0L, VK56DE 5.6L) are engine names, not fluid volumes.
-_DISPLACEMENTS = frozenset({"2.5", "4.0", "5.6"})
+SAFETY_UNITS = frozenset({"ft-lb", "in-lb", "N·m", "kgf·m", "qt", "gal", "pt", "fl oz", "ml", "L", "psi", "kPa", "MPa", "bar"})
 # So is a litre figure that names a swap engine by its make or layout: "Ford 4.6L", "5.3L V8", "6.0L LS", "3.3L SOHC".
 # "4.6L of oil" or "engine oil 4.6 L" stays a fluid volume.
-_ENGINE_BEFORE = re.compile(r"(?<![a-z])(?:ford|chevy|chevrolet|gm|dodge|jeep|toyota|cummins|hemi|displacement)\W{0,3}$")
-_ENGINE_AFTER = re.compile(r"\s*(?:l|lit(?:er|re)s?)\b\W{0,3}(?:v-?\d{1,2}|i-?[46]|inline|sohc|dohc|hemi|ls\d?|coyote|vortec|triton|cummins)\b")
+_ENGINE_BEFORE = re.compile(r"(?<![a-z])(?:vq40de|qr25de|vk56de|ford|chevy|chevrolet|gm|dodge|jeep|toyota|cummins|hemi|displacement)\W{0,3}$")
+_ENGINE_AFTER = re.compile(r"\s*(?:l|lit(?:er|re)s?)\b\W{0,3}(?:engine|motor|v-?\d{1,2}|i-?[46]|inline|sohc|dohc|hemi|ls\d?|coyote|vortec|triton|cummins)\b")
 
 
 def _canon(m: re.Match) -> str:
@@ -93,25 +103,53 @@ def _unit_near(flat: str, start: int, end: int) -> str | None:
     return None if unit == "bar" else unit
 
 
+def _signed(flat, match):
+    before = flat[:match.start()]
+    sign = re.search(r"([+−-])\s*$", before)
+    if sign and not re.search(r"(?:\d\s*|[a-z])$", before[:sign.start()]):
+        return sign[1].replace("−", "-") + match.group()
+    return match.group()
+
+
+_RANGE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:-|–|\bto\b)\s*(\d+(?:\.\d+)?)")
+
+
 def numbers_with_units(text: str) -> list[tuple[str, str | None]]:
     """(number, canonical unit or None) for every number in `text`."""
     flat = _flat(text)
-    return [(m.group(), _unit_near(flat, m.start(), m.end())) for m in _NUM.finditer(flat)]
+    return [(_signed(flat, m), _unit_near(flat, m.start(), m.end())) for m in _NUM.finditer(flat)]
 
 
 def same_measures(a: str, b: str) -> bool:
     """`a` and `b` state the same numbers with the same units. A rewording that keeps "10" but turns "10mm" into
     "10 cm" or "10" changes the measurement (`number_tokens` alone sees no difference)."""
-    return sorted(numbers_with_units(a), key=str) == sorted(numbers_with_units(b), key=str)
+    def measures(s):
+        flat = _flat(s)
+        values = []
+        for m in _NUM.finditer(flat):
+            unit = _unit_near(flat, m.start(), m.end())
+            unknown = re.match(r"\s*([a-z]{1,5})\b", flat[m.end():])
+            values.append((_signed(flat, m), unit or (unknown[1] if unknown else None)))
+        return values, _RANGE.findall(flat)
+    return measures(a) == measures(b)
 
 
 def unit_grounded(value: str, unit: str, text: str) -> bool:
     """Every number the claim gives a unit to must carry that same unit somewhere in `text`.
     Catches "80 ft-lb" claimed from a source that says "80 in-lb" or "80 Nm" (spec_grounded only sees "80")."""
+    if unit.strip() and not re.fullmatch(_U, _flat(unit.strip())):
+        return False
+    requested = _flat(f"{value} {unit}")
+    # A range is one assertion. Two disconnected endpoints are insufficient.
+    for span in _RANGE.finditer(requested):
+        u = _unit_near(requested, span.start(2), span.end(2))
+        if u and not any(s.groups() == span.groups() and _unit_near(_flat(text), s.start(2), s.end(2)) == u
+                         for s in _RANGE.finditer(_flat(text))):
+            return False
     have: dict[str, set[str | None]] = {}
     for num, u in numbers_with_units(text):
         have.setdefault(num, set()).add(u)
-    return all(u in have.get(num, set()) for num, u in numbers_with_units(f"{value} {unit}") if u is not None)
+    return all(u in have.get(num, set()) for num, u in numbers_with_units(f"{value} {unit}") if u is not None or num.startswith(("-", "+")))
 
 
 def _engine_name(flat: str, start: int, end: int) -> bool:
@@ -123,8 +161,8 @@ def safety_values(text: str) -> set[tuple[str, str]]:
     flat = _flat(text)
     out = set()
     for m in _NUM.finditer(flat):
-        n, u = m.group(), _unit_near(flat, m.start(), m.end())
-        if u in SAFETY_UNITS and not (u == "L" and (n in _DISPLACEMENTS or _engine_name(flat, m.start(), m.end()))):
+        n, u = _signed(flat, m), _unit_near(flat, m.start(), m.end())
+        if u in SAFETY_UNITS and not (u == "L" and (_engine_name(flat, m.start(), m.end()))):
             out.add((n, u))
     return out
 
@@ -135,7 +173,12 @@ _SMALL = ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight"
 def numbers_grounded(candidate: str, text: str) -> bool:
     """Every number in reworded prose must appear in the source (a small count may appear spelled out)."""
     hay = _flat(text)
-    for tok in number_tokens(candidate):
+    flat = _flat(candidate)
+    for m in _NUM.finditer(flat):
+        tok = m.group()
+        signed = _signed(flat, m)
+        if signed != tok and not any(_signed(hay, n) == signed for n in _NUM.finditer(hay)):
+            return False
         if _has_number(tok, hay):
             continue
         if tok.isdigit() and int(tok) < len(_SMALL) and re.search(rf"\b{_SMALL[int(tok)]}\b", hay):
@@ -171,6 +214,9 @@ def spec_value_grounded(spec, text: str) -> bool:
     the unit `text` puts on that number. The model's `evidence` quote is not checked: decided 2026-10-16, only the
     value needs to be correct (a missing or paraphrased quote dropped 39 specs whose values were right). Whether the
     value belongs to that item is the verifier's and the reviewer's call; `evidence` only helps them find it."""
+    if not spec.unit.strip() and re.search(r"\d\s*[a-zA-Z]", spec.value):
+        if any(u is None for _, u in numbers_with_units(spec.value)):
+            return False
     return spec_grounded(spec.value, spec.unit, text) and unit_grounded(spec.value, spec.unit, text)
 
 
@@ -261,3 +307,33 @@ def ground_fact(fact: Fact, text: str) -> dict:
             "mistakes": _flags(fact.mistakes, text),
         },
     }
+
+
+# Distinguish position and component when checking a repeated safety measurement.
+_COMPONENT = re.compile(r"\b(front|rear|left|right|upper|lower|inner|outer|pivot|caliper|wheel|lug|axle|hub|"
+                        r"transmission|transfer|engine|oil|fluid|coolant|pinion|filter|diff(?:erential)?|brake|"
+                        r"steering|control arm|tie rod|shock|strut|mount|drain|fill|plug|pan|rotor|bearing|"
+                        r"bushing|spring|knuckle|spindle|manifold|spark|head|cover|clutch|flywheel|belt|pulley|"
+                        r"shaft|sway|bracket|bolt|nut|tire|pump|radiator|hose|tank|battery)s?\b", re.I)
+
+
+def components(text):
+    return {name.lower().replace("differential", "diff") for name in _COMPONENT.findall(text)}
+
+
+def component_match(prose, item):
+    stated = components(prose)
+    target = components(item)
+    positions = {"front","rear","left","right","upper","lower","inner","outer"}
+    specific = stated - positions - {"bolt", "nut", "plug", "fluid"}
+    return bool(specific & target) and (stated & positions) <= target
+
+
+def component_evidence(prose, source):
+    """Look for the component in the clause actually stating the measurement."""
+    clauses = re.split(r"(?<!\d)[.!?;\n]|[.!?;\n](?!\d)", source)
+    for value in safety_values(prose):
+        if not any(value in safety_values(section) and components(prose) <= components(section)
+                   for section in clauses):
+            return False
+    return True
