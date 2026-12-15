@@ -6,6 +6,7 @@ import re
 import sqlite3
 import time
 from collections import Counter
+from difflib import SequenceMatcher
 from typing import Callable
 
 from pydantic import ValidationError
@@ -13,7 +14,7 @@ from pydantic import ValidationError
 from .config import Config
 from .crawl import is_guide_chunk
 from .db import now
-from .grounding import POST_HEADER, dtc_grounded, grounded_terms, grounded_years, ground_fact, has_long_overlap, post_bodies, same_measures
+from .grounding import POST_HEADER, dtc_grounded, number_tokens, grounded_terms, grounded_years, ground_fact, has_long_overlap, post_bodies, same_measures
 from .llm import LLM, LLMError
 from .manual import load_store
 from .schemas import MAX_FACTS, Extraction, Fact, extraction_schema, remove_blank_items
@@ -83,6 +84,33 @@ def _longest(result: Extraction) -> Fact | None:
 
 def _norm_item(x: object) -> str:
     return re.sub(r"\W+", " ", str(x).lower()).strip()
+
+
+CONTENT_FIELDS = ("steps", "specs", "tips", "mistakes", "symptoms", "tools", "parts", "dtcs")
+
+
+def is_hollow_spec(fact: Fact) -> bool:
+    """The v2 model files "values measured during diagnosis" as a `spec` record with no values and nothing else, one
+    per thing it meant to list (28 such records from one chunk in the 2026-12-14 pilot). Nothing in it can be
+    grounded or published as a value, so it is not stored."""
+    return fact.kind == "spec" and not any(getattr(fact, f) for f in CONTENT_FIELDS)
+
+
+def _payload(fact: Fact) -> str:
+    return json.dumps([fact.kind, sorted(fact.posts), [_norm_item(getattr(fact, f)) for f in CONTENT_FIELDS],
+                       fact.outcome.status if fact.outcome else ""])
+
+
+def is_repeat(fact: Fact, kept: list[Fact]) -> bool:
+    """The same record emitted again in one chunk: same kind, posts and content, and a summary in near-identical
+    words with the same numbers. A record that adds anything, or says a different number, is kept."""
+    a = _norm_item(fact.summary)
+    for other in kept:
+        b = _norm_item(other.summary)
+        if (_payload(fact) == _payload(other) and sorted(number_tokens(fact.summary)) == sorted(number_tokens(other.summary))
+                and SequenceMatcher(None, a, b).ratio() >= 0.88):
+            return True
+    return False
 
 
 def _merge_retry(best: Extraction, again: Extraction) -> Extraction:
@@ -288,7 +316,9 @@ def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: Top
             continue
         failures = 0
         stored = 0
+        dropped = 0
         if result.relevant:
+            kept: list[Fact] = []
             for fact in result.facts:
                 source = row["text"]
                 if version == 2:
@@ -316,6 +346,10 @@ def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: Top
                         fact.outcome.duration = ""
                     if fact.kind in ("experience", "opinion"):
                         fact.steps = []
+                    if is_hollow_spec(fact) or is_repeat(fact, kept):
+                        dropped += 1
+                        continue
+                    kept.append(fact)
                 fill_summary(llm, fact)
                 conn.execute(
                     "INSERT INTO facts(thread_id, chunk_id, fact_json, grounding_json, created_at) VALUES(?,?,?,?,?)",
@@ -330,7 +364,8 @@ def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: Top
             (row["tid"], row["tid"]),
         )
         conn.commit()
-        log(f"  chunk {row['cid']}: {stored} fact(s) in {time.monotonic() - started:.0f}s  [{row['title'][:50]}]")
+        note = f", {dropped} empty or repeated record(s) dropped" if dropped else ""
+        log(f"  chunk {row['cid']}: {stored} fact(s){note} in {time.monotonic() - started:.0f}s  [{row['title'][:50]}]")
     return processed
 
 
