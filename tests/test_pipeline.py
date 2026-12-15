@@ -2107,3 +2107,55 @@ def test_rejections_stay_private_across_all_outputs(cfg, conn, tmp_path):
                 assert copied not in p.read_text() and "ZPRIVATE" not in p.read_text(), p
     assert copied in conn.execute("select fact_json from facts").fetchone()[0]
     assert not check_wiki(cfg, conn)
+
+
+@pytest.mark.parametrize("state,expected", [("empty","zero-yield"), ("error","failed"), ("pending","retryable"),
+                                             ("missing","incomplete"), ("blocked","blocked")])
+def test_incomplete_runs_cannot_publish(cfg, conn, monkeypatch, state, expected):
+    if state != "empty":
+        conn.execute("insert into threads(source_id,url,status) values('manual','a',?)",
+                     ("error" if state == "error" else "fetched",))
+        conn.execute("insert into chunks(thread_id,idx,text,status,attempts) values(1,0,'source',?,1)",
+                     ("pending" if state=="pending" else "done",))
+    if state == "blocked":
+        db.set_source_status(conn, "manual", "blocked")
+    if state == "missing":
+        conn.execute("insert into facts(thread_id,chunk_id,fact_json,grounding_json) values(1,1,?,'{}')",
+                     (json.dumps(arm_fact()),))
+    conn.commit()
+    monkeypatch.setattr("xw.cli._extract",lambda *a, **kw: 0)
+    monkeypatch.setattr("xw.cli._verify",lambda *a, **kw: 0)
+    monkeypatch.setattr("xw.cli.export_all",lambda *a: pytest.fail("exported"))
+    assert main(["--root",str(cfg.root),"run","--source","manual"]) == 1
+    assert conn.execute("select status from sources where id='manual'").fetchone()[0] == expected
+
+
+def test_successful_sibling_does_not_hide_error(cfg, conn):
+    conn.execute("insert into threads(source_id,url,status) values('manual','u','error')")
+    conn.executemany("insert into chunks(thread_id,idx,text,status) values(1,?,'abc',?)", [(0,'error'),(1,'pending')])
+    conn.commit()
+    extract_pending(cfg,conn,FakeLLM(cfg,[]),TopicIndex(cfg.topics))
+    assert conn.execute("select status from threads").fetchone()[0] == "error"
+
+
+def test_preview_is_isolated_and_incomplete_export_is_refused(cfg, conn):
+    conn.execute("insert into threads(source_id,url,status) values('manual','test','error')")
+    conn.commit()
+    args = ["--root",str(cfg.root)]
+    assert main(args+["export"]) == 1
+    preview = cfg.root / "draft"
+    assert main(args+["export","--preview",str(preview)]) == 0
+    assert not (cfg.wiki_dir / "index.md").exists()
+    assert main(args+["qa","--preview",str(preview)]) == 0
+
+
+def test_completed_run_owns_one_export_and_qa(cfg, conn, monkeypatch):
+    conn.execute("insert into threads(source_id,url,status) values('manual','test','extracted')")
+    conn.execute("insert into chunks(thread_id,idx,text,status) values(1,0,'source','irrelevant')")
+    conn.commit()
+    counts = []
+    monkeypatch.setattr("xw.cli._verify",lambda *a, **kw: counts.append("verify") or 0)
+    monkeypatch.setattr("xw.cli.check_wiki", lambda *a: counts.append("qa") or [])
+    for _ in range(2):
+        assert main(["--root",str(cfg.root),"run","--source","manual"]) == 0
+    assert counts == ["verify", "qa"] * 2

@@ -1461,7 +1461,7 @@ def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex
             "unconfirmed": len(unconfirmed), "partial": partial_items, "disputes": len(disputes), "missing_topics": len(missing)}
 
 
-def export_all(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex) -> dict[str, Any]:
+def export_all(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, validate=None) -> dict[str, Any] | None:
     """One completely separate section per generation (wiki/<generation>/), plus a top-level index that only points
     at them and the list of facts that belong to no single generation."""
     from .triage import reapply_decisions  # lazy: triage imports review, which imports this module
@@ -1478,7 +1478,7 @@ def export_all(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex) -> dic
     with tempfile.TemporaryDirectory(prefix=".wiki-export-", dir=wiki.parent) as tmp, \
             tempfile.TemporaryDirectory(prefix=".model-export-", dir=cfg.data_dir) as model_tmp:
         staged = Path(tmp)
-        staged_models = Path(model_tmp)
+        staged_models = Path(model_tmp) / "model"
         totals: Counter[str] = Counter()
         per_gen: dict[str, dict[str, Any]] = {}
         for g in gl:
@@ -1498,6 +1498,8 @@ def export_all(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex) -> dic
         _write(staged_models / "reports" / "open_questions.json",
                json.dumps(asdict(unrouted_model), ensure_ascii=False, indent=2) + "\n")
         _write(staged / "open_questions.md", render_unrouted_model(unrouted_model))
+        if validate and not validate(staged, staged_models):
+            return None
         _publish(staged, wiki, gl, topics)
         model_dir = cfg.data_dir / "model"
         new_models = set()

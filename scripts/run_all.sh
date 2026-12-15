@@ -5,6 +5,4 @@ cd "$(dirname "$0")/.."
 [ -f .venv/bin/activate ] && . .venv/bin/activate
 xw doctor
 xw run
-xw export
-xw qa
 echo "Done. Optional: run /review-wiki in Claude Code, then xw export && xw qa."

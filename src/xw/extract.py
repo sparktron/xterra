@@ -359,8 +359,8 @@ def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: Top
         conn.execute("UPDATE chunks SET status=?, error='' WHERE id=?", ("done" if stored else "irrelevant", row["cid"]))
         processed += 1
         conn.execute(
-            """UPDATE threads SET status='extracted'
-               WHERE id=? AND NOT EXISTS (SELECT 1 FROM chunks WHERE thread_id=? AND status='pending')""",
+            """UPDATE threads SET status='extracted', error=''
+               WHERE id=? AND NOT EXISTS (SELECT 1 FROM chunks WHERE thread_id=? AND status IN ('pending','error'))""",
             (row["tid"], row["tid"]),
         )
         conn.commit()
