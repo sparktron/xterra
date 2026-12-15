@@ -91,3 +91,22 @@ human imports through triage. Old unsigned batches need fresh review. extract.py
 summary claims. Regressions in test_pipeline, test_db_migrations, test_llm_topics, test_extract_prompt,
 test_extraction_v2. 19 focused passed. Representative export/QA 14.70/20.36 s, same as 04 in content.
 Full 213 passed (33.86 s). Live server envelope compatibility remains untested.
+
+## 06 · Measurements and merging ✓
+
+05 = 90a477e. Tests in test_measurements and test_pipeline reproduced unit, ordering, sign, polarity,
+context, retry, component and displacement errors before edits. extract.py compares full payloads,
+limits retry replacement to matching scope and prefix, keeps distinct procedures and unions exact
+parts, specs and DTC objects. export.py dedupes only punctuation/space equivalents with matching
+context and uncertainty. Alternatives keep their full provenance. grounding.py checks ordered signed
+measurements, ranges and explicit units. Safety prose needs evidence in a component-bearing clause.
+Only a matching same-fact spec can remove the prose warning. Component recognition is a finite
+vocabulary, not general language understanding.
+
+58 focused, 234 total passed in 30.38 s. Isolated export/QA 9.42/21.62 s. Same 176 topics, 203
+procedures, 77 diagrams. 231 → 234 parts after separating variants. Withheld 255 → 272. Eleven of
+62 specification rows no longer pass. They include compound tire and bolt sizes, load and speed
+ranges, light output, elevation, cost, component count, and inch dimensions. Hold ambiguous forms
+for review. Eight foot-pound reports now carry the safety warning. List and procedure differences
+reflect component checks, marks and stricter deduplication. Pending and comparison reports follow
+these decisions. Curated trees identical, 0/40 strings. No performance inference from single runs.
