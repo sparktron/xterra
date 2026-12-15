@@ -597,3 +597,5 @@ Reviewed the 91 spreadsheet rows using cached 2006, 2007, 2012 and 2013 FSM page
   Curated QA, all 186 offline tests, and the local image checksums passed.
 - All 186 offline tests passed. A local decoder check accepted a PNG and rejected HTML at a
   `.jpg` URL. Wiki export and QA were outside this standalone script change.
+
+- Phase 1 01 · Record read-only pipeline manifests and claim coverage. See [engineering record](PHASE-1-IMPLEMENTATION.md).

@@ -1,0 +1,24 @@
+# Phase 1 engineering record · 2026-12-15
+
+Working base 5f74a78 plus ec99722, an isolated snapshot of the pre-existing guard, tests, pilot and review.
+The original Git directory was mounted read-only. The implementation branch lives in data/phase1-checkout.
+No data or generated wiki changes are staged. Use the checkout's src on PYTHONPATH with the parent venv.
+
+## 01 · Census ✓
+
+The old status command seeds sources and counts rows. cli.py now dispatches census.py without opening
+the write path. Run `xw census > /tmp/before.json` and repeat to another file. Compare inputs, verification
+keys, counts and outputs separately from timestamp and timings. Table hashes cover ordered rows including
+chunks, source identity and review state. Code hashes include uncommitted Python changes. The configuration
+digest excludes environment credentials by construction. Saved wiki and JSON hashes describe existing files,
+not a replay. Use --calls with a matching pilot JSONL to measure request time and observed model IDs.
+Main historical inference time and actual served IDs are unknown. Snapshot the database and files while idle.
+
+Original local DB v1 had 2,560 fetches, 2,397 threads (46 errors), 2,584 chunks (998 done, 66 irrelevant,
+1,520 pending), 3,110 facts and 22,587 expected claims. Six missing on 3548, six decoy failures on 1590,
+zero below two passes among expected rows present. 11,492 partial verdict rows, 1,000 Claude reviews,
+119 accepted and 27 pending corrections, zero durable human answers. Guarded arm had 125 facts,
+118/825 verdicts. Saved models had 1,542 topics, 1,119 with procedures, 2,266 procedures, 894 specifications,
+1,092 diagram entries, 1,973 withheld, 40 verbatim. Claims scan 0.313 s (~72k keys/s), census 1.29 s.
+These are CPU audit times. tests/test_census.py passed, full suite 188 → 189 (25.53 s).
+Doctor smoke failed on localhost:1235 and GPU driver access. No model calls, crawling or live export.
