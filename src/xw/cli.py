@@ -274,6 +274,10 @@ def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="xw", description="Xterra wiki research pipeline (local LLM)")
     p.add_argument("--root", help="repo root (default: current directory, or $XW_ROOT)")
     sub = p.add_subparsers(dest="cmd", required=True)
+    from .census import command
+    census = sub.add_parser("census", help="read-only JSON manifest of database and saved artifacts")
+    census.add_argument("--calls", help="optional matching pilot call log")
+    census.set_defaults(fn=command)
 
     sub.add_parser("init", help="create data dir + database and load sources").set_defaults(fn=cmd_init)
     d = sub.add_parser("doctor", help="check Python, config, GPU and the LLM server")
