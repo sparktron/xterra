@@ -11,6 +11,10 @@ With --guarded, only the attribution prompt runs, into guarded.sqlite, to measur
 (empty spec records and repeated records dropped) against the frozen sample.
 """
 
+import argparse
+from contextlib import closing
+from uuid import uuid4
+from xw.census import digest, tree, verification
 from collections import Counter
 from pathlib import Path
 import hashlib
@@ -122,58 +126,148 @@ def fill_rates(conn):
 def run_arm(cfg, path, extractor, log):
     print(f"\n== {path.stem}", flush=True)
     calls = path.with_suffix(".calls.jsonl")
-    calls.unlink(missing_ok=True)
+    if extractor:
+        calls.touch(exist_ok=False)
     rec = CallLog(calls)
     with connect(path) as conn:
-        rec.stage = "extract"
-        started = monotonic()
-        extract_pending(cfg, conn, extractor(cfg, client=rec.client(cfg.llm.timeout_s)), TopicIndex(cfg.topics), log=log)
-        extract_s = monotonic() - started
+        extract_s = 0
+        if extractor:
+            rec.stage = "extract"
+            started = monotonic()
+            with rec.client(cfg.llm.timeout_s) as client:
+                extract_pending(cfg, conn, extractor(cfg, client=client), TopicIndex(cfg.topics), log=log)
+            extract_s = monotonic() - started
+            manifest = json.loads((path.parent / "sample.json").read_text())
+            with path.with_suffix(".extracted.json").open("x") as marker:
+                json.dump([manifest["run_id"], fact_hash(conn)], marker)
         statuses = dict(Counter(r[0] for r in conn.execute("SELECT status FROM chunks")))
         rec.stage = "verify"
         started = monotonic()
-        verify_pending(cfg, conn, LLM(cfg, client=rec.client(cfg.llm.timeout_s)), log=log)
+        with rec.client(cfg.llm.timeout_s) as client:
+            verify_pending(cfg, conn, LLM(cfg, client=client), log=log)
+        progress = verification(conn, cfg.verify.consensus_runs)
         verify_s = monotonic() - started
-        report = {"arm": path.stem, "extract_seconds": round(extract_s, 1), "verify_seconds": round(verify_s, 1),
+        report = {"expected": progress["expected"], "missing": len(progress["missing"]), "arm": path.stem, "extract_seconds": round(extract_s, 1), "verify_seconds": round(verify_s, 1),
                   "chunk_status": statuses, "fill": fill_rates(conn), "decoys": decoy_stats(conn),
                   "verdicts": dict(conn.execute("SELECT verdict, count(*) FROM verdicts WHERE by='local' GROUP BY 1")),
                   "extract_calls": summarize(calls, "extract"), "verify_calls": summarize(calls, "verify")}
     print("REPORT " + json.dumps(report), flush=True)
-    return statuses.get("done", 0) + statuses.get("irrelevant", 0) == len(CHUNKS)
+    return progress["complete"] and statuses.get("done", 0) + statuses.get("irrelevant", 0) == len(CHUNKS)
 
 
-def main():
-    cfg = Config.load()
+def settings(cfg):
     cfg.raw["extract"]["version"] = 2
     cfg.raw["llm"].update(model=MODEL, reasoning_effort="none", max_output_tokens=12288, timeout_s=600, max_retries=0)
     cfg.raw["verify"]["verify_model"] = MODEL
-    prompt = (cfg.root / "prompts" / "extract_v2.md").read_text(encoding="utf-8")
-    if prompt.count(ATTRIBUTION_START) != 1 or prompt.count(ATTRIBUTION_END) != 1:
-        raise SystemExit("Expected one source attribution block in the extraction prompt")
-    args = [a for a in sys.argv[1:] if a != "--guarded"]
-    guarded = "--guarded" in sys.argv[1:]
-    work = Path(args[0]) if args else cfg.data_dir / "step6-fresh"
-    work.mkdir(parents=True, exist_ok=True)
-    if doctor(cfg, smoke=True, out=lambda m: print(m, flush=True)):
-        raise SystemExit("Pilot stopped at smoke check")
-    control, candidate = work / "control.sqlite", work / "candidate.sqlite"
-    if guarded:
-        control, candidate = None, work / "guarded.sqlite"
-    for p in filter(None, (control, candidate)):
-        p.unlink(missing_ok=True)
-    digest = seed(cfg.db_path, control or candidate)
-    frozen = work / "sample.json"
-    if frozen.exists() and json.loads(frozen.read_text())["sha256"] != digest:
-        raise SystemExit("Sample text differs from the frozen sample")
-    frozen.write_text(json.dumps({"chunks": CHUNKS, "sha256": digest, "model": MODEL}, indent=1) + "\n")
-    if control:
-        with connect(control) as src, connect(candidate) as dst:
+    return cfg
+
+
+def fingerprint(cfg):
+    return digest([cfg.verify.as_dict(), cfg.llm.as_dict(), cfg.extract.as_dict(), cfg.topics,
+                   tree(cfg.root / "prompts"), tree(Path(__file__).resolve().parents[1] / "src/xw", "*.py")])
+
+
+def freeze(cfg, work, signature, arms):
+    with (work / "sample.json").open("x") as f:
+        json.dump(dict(chunks=CHUNKS, sha256=signature, model=MODEL, run_id=uuid4().hex,
+                       config=fingerprint(cfg), arms=arms), f)
+
+
+def fact_hash(c):
+    return digest([tuple(r) for r in c.execute("SELECT id,thread_id,chunk_id,fact_json FROM facts ORDER BY id")])
+
+
+def validate(cfg, work, path, conn):
+    frozen = json.loads((work / "sample.json").read_text())
+    signature = sample_digest(conn)
+    if (frozen.get("chunks") != list(CHUNKS) or frozen.get("sha256") != signature
+            or frozen.get("model") != MODEL or conn.execute("SELECT count(*) FROM chunks").fetchone()[0] != len(CHUNKS)
+            or conn.execute("SELECT 1 FROM chunks WHERE status NOT IN ('done','irrelevant')").fetchone()
+            or conn.execute("SELECT 1 FROM facts f LEFT JOIN chunks c ON c.id=f.chunk_id "
+                            "WHERE c.id IS NULL OR f.thread_id!=c.thread_id").fetchone()):
+        raise SystemExit("Incompatible or incomplete sample")
+    calls = path.with_suffix(".calls.jsonl")
+    if not calls.is_file():
+        raise SystemExit("Missing call history")
+    if any(json.loads(line).get("model", MODEL) != MODEL for line in calls.read_text().splitlines()):
+        raise SystemExit("Served model changed")
+    if "run_id" in frozen:
+        marker = path.with_suffix(".extracted.json")
+        if (frozen.get("config") != fingerprint(cfg) or path.stem not in frozen["arms"]
+                or json.loads(marker.read_text()) != [frozen["run_id"], fact_hash(conn)]):
+            raise SystemExit("Run, configuration or extraction mismatch")
+        return
+    # Only the recorded December 15 arm predates per-run manifests. No general
+    # adoption of legacy databases. Pin the input and historical log prefix.
+    if (path.stem != "guarded" or signature != "df34342d91ea58559a0d712176b5fa1f0167d64b47652fecd8f742661030808d"
+            or fact_hash(conn) != "75a33b31428451f287ed1839cb2e71d3d4093194106cda62c1fb5e5843930f02"
+            or hashlib.sha256(b"".join(calls.read_bytes().splitlines(True)[:70])).hexdigest()
+            != "d3ab36be787807acf2e903ce007d9547cfc9cee926f694b3b59ed41342825a35"
+            or digest([tuple(r) for r in conn.execute("SELECT * FROM verdicts ORDER BY fact_id,claim_key,by LIMIT 118")])
+            != "0f94f79c4fd8e84b6abb5ef078a911ebffbfb8101de33946415b16333494233f"
+            or legacy_settings(cfg) != LEGACY):
+        raise SystemExit("Unknown historical arm or incompatible settings")
+
+
+def legacy_settings(cfg):
+    return digest([cfg.llm.as_dict(), cfg.verify.as_dict(), cfg.extract.as_dict(), cfg.topics,
+                   tree(cfg.root / "prompts")])
+
+
+LEGACY = "706837423d381c59b9c81702ee377c3d74a62e945d94b1cfa092ce291129f1c8"
+
+
+def resume(cfg, work, log, check_only=False, arm="guarded"):
+    path = work / (arm + ".sqlite")
+    with closing(sqlite3.connect(path.resolve().as_uri()+"?mode=ro", uri=True)) as src:
+        src.row_factory = sqlite3.Row
+        src.execute("BEGIN")
+        validate(cfg, work, path, src)
+        progress = verification(src, cfg.verify.consensus_runs)
+        log(f"{progress['expected']} expected, {len(progress['missing'])} missing")
+        if check_only or progress["complete"]:
+            return True
+        if doctor(cfg, smoke=True, out=log):
+            return False
+        with closing(sqlite3.connect(work / f"{arm}-{uuid4().hex}.bak")) as dst:
             src.backup(dst)
-    print(f"Pilot databases: {work} sample sha256 {digest}", flush=True)
+    return run_arm(cfg, path, None, log)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("work", nargs="?", type=Path)
+    parser.add_argument("--guarded", action="store_true")
+    parser.add_argument("--resume-verify", action="store_true")
+    parser.add_argument("--arm", choices=("guarded", "control", "candidate"), default="guarded")
+    parser.add_argument("--check-only", action="store_true")
+    args = parser.parse_args()
+    cfg = settings(Config.load())
     log = lambda m: print(m, flush=True)
-    arms = ((control, ControlExtractor), (candidate, LLM)) if control else ((candidate, LLM),)
-    passed = [run_arm(cfg, path, extractor, log) for path, extractor in arms]
-    return 0 if all(passed) else 1
+    if args.resume_verify:
+        return int(not resume(cfg, args.work or cfg.data_dir / "step6-fresh", log, args.check_only, args.arm))
+    if args.check_only:
+        parser.error("--check-only requires --resume-verify")
+    work = args.work or cfg.data_dir / ("pilot-" + uuid4().hex)
+    if work.exists():
+        raise SystemExit("Choose a new directory or use --resume-verify")
+    prompt = (cfg.root / "prompts/extract_v2.md").read_text()
+    if prompt.count(ATTRIBUTION_START) != 1 or prompt.count(ATTRIBUTION_END) != 1:
+        raise SystemExit("Invalid attribution prompt")
+    if doctor(cfg, smoke=True, out=log):
+        return 1
+    work.mkdir(parents=True)
+    arms = {"guarded": LLM} if args.guarded else {"control": ControlExtractor, "candidate": LLM}
+    first = work / (next(iter(arms)) + ".sqlite")
+    signature = seed(cfg.db_path, first)
+    if signature != "df34342d91ea58559a0d712176b5fa1f0167d64b47652fecd8f742661030808d":
+        raise SystemExit("Sample changed")
+    freeze(cfg, work, signature, list(arms))
+    if not args.guarded:
+        with connect(first) as src, connect(work / "candidate.sqlite") as dst:
+            src.backup(dst)
+    log(f"Pilot databases: {work}")
+    return int(not all(run_arm(cfg, work / (name + ".sqlite"), model, log) for name, model in arms.items()))
 
 
 if __name__ == "__main__":

@@ -601,3 +601,5 @@ Reviewed the 91 spreadsheet rows using cached 2006, 2007, 2012 and 2013 FSM page
 - Phase 1 01 · Record read-only pipeline manifests and claim coverage. See [engineering record](PHASE-1-IMPLEMENTATION.md).
 
 - Phase 1 02 · Separate rejected claims and private diagnostics from public models and reports. See [engineering record](PHASE-1-IMPLEMENTATION.md).
+
+- Phase 1 03 · Resume frozen pilot verification without recreating arms or clearing logs. See [engineering record](PHASE-1-IMPLEMENTATION.md).
