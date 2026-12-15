@@ -374,10 +374,15 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
     one generation's facts never publish in the other's section (qa re-checks this). `guide`: the page-relative link to
     the curated guide for this topic, if one exists; it is linked above the summary."""
     rows = sorted(page.rows, key=lambda r: (-r.trust, r.id))
-    drop = lambda r, kind, text, why: page.dropped.append({"kind": kind, "text": text[:160], "url": r.url, "why": why})  # noqa: E731
     gen = next((g for g in gens or [] if g.id == page.topic.generation), None)
     if context is None:
         context = specification_context(rows, policy, manual, gen, gens or [])
+
+    def drop(r, kind, text, why):
+        # SQLite retains the complete fact and its evidence. Only emit a locator.
+        if why.startswith("safety-critical"):
+            why = why.partition(":")[0]
+        page.dropped.append({"kind": kind, "fact_id": r.id, "source_id": r.sid, "why": why})
 
     def other_gen(text: str) -> str:
         o = other_marker(text, gen, gens or []) if gen else None
@@ -485,7 +490,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                 need = policy.safety_min_threads
                 why = (f"only {n} thread(s); needs {need} or a review" if n < need else
                        f"{n} threads but {len(authors)} distinct known author(s); needs {need} independent reports or a review")
-                page.pending.append({"item": slot["item"], "value": v["display"], "why": why, "url": v["url"], "keys": v["keys"]})
+                page.pending.append({"why": why, "keys": v["keys"], "source_id": v["sids"][0]})
                 continue
             else:
                 tag = "[Unverified] single report" if n == 1 else "[Unverified] not independently corroborated"
@@ -712,7 +717,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                 elif ok and field in ("difficulty", "est_time") and value != fm[field]:
                     why = "another value was selected for the page"
                 if why:
-                    metadata_withheld.append({"field": field, "value": value, "fact_id": row.id,
+                    metadata_withheld.append({"field": field, "fact_id": row.id,
                                               "claim_key": claim, "source_id": row.sid, "why": why})
     procedures = [{"sid": r.sid, "url": r.url, "photos": r.photos,
                    "corrected_steps": sum(k.startswith("step:") for k in r.corrected),
@@ -947,7 +952,7 @@ def build_dtc_model(rows: list[FactRow], policy: Policy, keep: Any = None) -> Dt
         for i, dtc in enumerate(row.fact.dtcs):
             ok, _, why = gate(row, f"dtc:{i}", policy)
             if not row.grounding["dtcs"][i] or not ok:
-                withheld.append({"code": dtc.code, "source_id": row.sid, "fact_id": row.id, "claim_key": f"dtc:{i}",
+                withheld.append({"source_id": row.sid, "fact_id": row.id, "claim_key": f"dtc:{i}",
                                  "why": "code not found in source" if not row.grounding["dtcs"][i] else why})
                 continue
             eligible.append((row, i, dtc))
@@ -955,8 +960,8 @@ def build_dtc_model(rows: list[FactRow], policy: Policy, keep: Any = None) -> Dt
                                  ("test", dtc.tests), ("fix", [dtc.fix])):
                 for value in values:
                     if value and (safety_values(value) or (keep is not None and not keep(value))):
-                        withheld.append({"code": dtc.code, "source_id": row.sid, "fact_id": row.id,
-                                         "claim_key": f"dtc:{i}", "kind": kind, "text": value,
+                        withheld.append({"source_id": row.sid, "fact_id": row.id,
+                                         "claim_key": f"dtc:{i}", "kind": kind,
                                          "why": "safety value without a specification" if safety_values(value)
                                          else "names another generation"})
     items = _dtc_table(rows, policy, keep)
@@ -982,8 +987,8 @@ def build_dtc_model(rows: list[FactRow], policy: Policy, keep: Any = None) -> Dt
                     if match not in matches:
                         matches.append(match)
                 else:
-                    withheld.append({"code": code, "source_id": row.sid, "fact_id": row.id,
-                                     "claim_key": f"dtc:{i}", "kind": kind, "text": value,
+                    withheld.append({"source_id": row.sid, "fact_id": row.id,
+                                     "claim_key": f"dtc:{i}", "kind": kind,
                                      "why": "not selected for the table"})
             if matches:
                 fields[kind] = matches
@@ -1019,7 +1024,7 @@ def build_diagram_report(rows: list[FactRow], topics: TopicIndex, g: Generation)
             if grounded:
                 items.add((title, url, row.sid))
             else:
-                withheld.append({"topic": title, "url": url, "source_id": row.sid, "why": "link not found in source"})
+                withheld.append({"fact_id": row.id, "source_id": row.sid, "why": "link not found in source"})
     return DiagramReportModel(g.title, [{"topic": t, "url": u, "source_id": s} for t, u, s in sorted(items)], withheld)
 
 
@@ -1055,7 +1060,7 @@ def build_interchange_model(rows: list[FactRow], topics: TopicIndex, g: Generati
             why = "names another generation"
         if why or not ok:
             withheld.append({"topic": topics.resolve(row.fact.topic, row.fact.category, g.id).title,
-                             "platforms": list(row.fact.shared_platform), "source_id": row.sid,
+                             "source_id": row.sid,
                              "fact_id": row.id, "claim_key": "platform", "why": why})
         else:
             grouped[topics.resolve(row.fact.topic, row.fact.category, g.id).title].append(row)
@@ -1154,7 +1159,7 @@ class PendingModel:
 
 
 def manual_comparison_files(rows, pending_model, systems, policy, entries):
-    items = pending_model.withheld + pending_model.published
+    items = pending_model.published
     ids = {fid for item in items for fid, _ in item.get("keys", [])}
     scope = {}
     for row in rows:
@@ -1226,7 +1231,7 @@ def render_pending_model(model: PendingModel) -> str:
           "(`xw review-export`, then the `wiki-reviewer` agent in Claude Code, then `xw review-apply`). Every value below stays "
           "in the review queue and is re-checked on each run.", "",
           "## Withheld (NOT published)", "", "| Topic | Item | Value | Why pending | Source |", "|---|---|---|---|---|"]
-    pv += [f"| {d['topic']} | {d['item']} | {d['value']} | {d['why']} | {d['url']} |" for d in model.withheld] or ["| _none_ | | | | |"]
+    pv += [f"| {d['topic']} | — | — | {d['why']} | {d['source_id']} |" for d in model.withheld] or ["| _none_ | | | | |"]
     pv += ["", "## Published marked [Unverified] or [Partial] (possibly wrong; check the source before use)", "",
            "| Topic | Item | Value | Status | Source |", "|---|---|---|---|---|"]
     pv += [f"| {d['topic']} | {d['item']} | {d['value']} | {d['why']} | {d['url']} |" for d in model.published] or ["| _none_ | | | | |"]
@@ -1289,8 +1294,8 @@ def build_questions_model(cfg: Config, conn: sqlite3.Connection, g: Generation,
                           disputes: list, single: list, dropped: list, missing: list) -> QuestionsModel:
     ids = [s["id"] for s in cfg.sources if s.get("generation") == g.id]
     marks = ",".join("?" * len(ids)) or "''"
-    blocked = [dict(r) for r in conn.execute(f"SELECT id, name, reason FROM sources WHERE status='blocked' AND id IN ({marks})", ids)]
-    failed = [dict(r) for r in conn.execute(f"SELECT source_id, status, error, COUNT(*) AS n FROM threads WHERE status IN ('skipped','error') "
+    blocked = [dict(r) for r in conn.execute(f"SELECT id, name, 'blocked' AS reason FROM sources WHERE status='blocked' AND id IN ({marks})", ids)]
+    failed = [dict(r) for r in conn.execute(f"SELECT source_id, status, CASE WHEN error LIKE 'extraction failed%' THEN 'extraction failed' ELSE 'see local log' END AS error, COUNT(*) AS n FROM threads WHERE status IN ('skipped','error') "
                                             f"AND source_id IN ({marks}) GROUP BY 1,2,3", ids)]
     return QuestionsModel(g.title, blocked, failed, [{"topic": t, "text": d} for t, d in disputes],
                           [{"topic": t, "text": d} for t, d in single],
@@ -1307,7 +1312,7 @@ def render_questions_model(model: QuestionsModel) -> str:
     oq += ["## Items withheld from publication", "",
            "Claims the pipeline refused to publish, with the reason (evidence missing, verifier disagreed, reviewer rejected, copied text, "
            "names the other generation).", ""]
-    oq += [f"- {d['topic']}: {d['kind']}: `{d['text']}`. Reason: {d['why']}. ({d['url']})" for d in model.withheld] or ["_None._"]
+    oq += [f"- {d['topic']}: {d['kind']}: {d['why']} ({d['source_id']}, f{d['fact_id']})" for d in model.withheld] or ["_None._"]
     oq += ["", "## Topics with no coverage yet", ""]
     oq += [f"- [{d['category']}] {d['title']}" for d in model.missing] or ["_None._"]
     return "\n".join(oq) + "\n"
@@ -1320,16 +1325,15 @@ class UnroutedModel:
 
 
 def build_unrouted_model(conn: sqlite3.Connection, unrouted: list[tuple[FactRow, str]]) -> UnroutedModel:
-    return UnroutedModel([{"thread_id": r.thread_id, "thread_title": r.thread_title,
-                           "title": r.fact.title or r.fact.topic, "why": why, "url": r.url}
+    return UnroutedModel([{"thread_id": r.thread_id, "fact_id": r.id, "why": why}
                           for r, why in unrouted],
-                         [dict(r) for r in conn.execute("SELECT id, name, reason FROM sources WHERE status='blocked'")])
+                         [dict(r) for r in conn.execute("SELECT id, name, 'blocked' AS reason FROM sources WHERE status='blocked'")])
 
 
 def render_unrouted_model(model: UnroutedModel) -> str:
     oq = [GENERATED, "# Open questions: facts in no generation's section", "",
           "These facts need a confirmed generation or a matching job from the closed topic list.", ""]
-    oq += [f"- t{r['thread_id']} \"{r['thread_title']}\": {r['title']}. Reason: {r['why']}. ({r['url']})" for r in model.withheld] or ["_None._"]
+    oq += [f"- t{r['thread_id']} f{r['fact_id']}. Reason: {r['why']}." for r in model.withheld] or ["_None._"]
     oq += ["", "## Blocked sources (all generations)", ""] + ([f"- **{b['id']}** ({b['name']}): {b['reason']}" for b in model.blocked] or ["_None._"])
     return "\n".join(oq) + "\n"
 

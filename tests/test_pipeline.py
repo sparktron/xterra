@@ -201,9 +201,9 @@ def test_single_source_safety_value_is_withheld_until_reviewed(cfg, conn):
     assert "https://example.invalid/diagrams/front-susp.png" in page
     assert "withheld until verified" in page
     pv = (gen2(cfg) / "pending_verification.md").read_text()
-    assert "Inner pivot bolt torque" in pv and "83 ft-lb" in pv and "only 1 thread" in pv
+    assert "Inner pivot bolt torque" not in pv and "83 ft-lb" not in pv and "only 1 thread" in pv
     oq = (gen2(cfg) / "open_questions.md").read_text()
-    assert "11111-ZZ999" in oq and "120 ft-lb" in oq and "not found in source" in oq
+    assert "11111-ZZ999" not in oq and "120 ft-lb" not in oq and "not found in source" in oq
     assert check_wiki(cfg, conn) == []
 
     # Claude approves the value against the excerpt -> it is published, and tagged as reviewed
@@ -399,7 +399,7 @@ def test_dtc_table_and_interchange(cfg, conn, tmp_path):
     model_path = cfg.data_dir / "model/second-gen/reports/dtc_table.json"
     model = json.loads(model_path.read_text())
     assert [item["code"] for item in model["items"]] == ["P0340"]
-    assert any(item["code"] == "P0999" and item["why"] for item in model["withheld"])
+    assert any("code" not in item and item["claim_key"].startswith("dtc:") and item["why"] for item in model["withheld"])
     assert any(item["code"] == "P0340" and item["claim_key"] == "dtc:0" and item["source_id"] == "t1"
                for item in model["provenance"])
     interchange = json.loads((cfg.data_dir / "model/second-gen/reports/interchange.json").read_text())
@@ -902,7 +902,7 @@ def test_safety_values_in_prose_need_a_published_spec(cfg, conn, tmp_path):
     export(cfg, conn)
     page, oq = page_text(cfg), (gen2(cfg) / "open_questions.md").read_text()
     assert "## Procedure" not in page and "2.75" not in page and "83 ft-lb" not in page   # spec is single-source -> pending
-    assert "not published as a corroborated spec: 83 ft-lb" in oq and "2.75 qt" in oq
+    assert "not published as a corroborated spec" in oq and "2.75 qt" not in oq and "83 ft-lb" not in oq
     assert check_wiki(cfg, conn) == []
 
     fid = fact_id(conn)
@@ -1027,11 +1027,11 @@ def test_applicability_and_interchange_need_their_own_verdict(cfg, conn, tmp_pat
     oq = (gen2(cfg) / "open_questions.md").read_text()
     assert "applicability" in oq and "shared platform" in oq
     report = json.loads((cfg.data_dir / "model/second-gen/reports/interchange.json").read_text())
-    assert any(item["platforms"] == ["Frontier"] and item["claim_key"] == "platform" and item["why"]
+    assert any("platforms" not in item and item["claim_key"] == "platform" and item["why"]
                for item in report["withheld"])
     topic = TopicIndex(cfg.topics).resolve("Engine trouble codes (VQ40DE)", "diagnostics")
     model = json.loads((cfg.data_dir / "model/second-gen" / topic.category / f"{topic.slug}.json").read_text())
-    assert any(item["field"] == "years" and item["value"] == 2008 and item["why"]
+    assert any(item["field"] == "years" and "value" not in item and item["why"]
                for item in model["metadata_withheld"])
 
 
@@ -1697,7 +1697,7 @@ def test_a_safety_value_in_prose_without_a_spec_needs_its_unit_in_the_source_and
     page = page_text(cfg)
     assert "- [Unverified value] Top off the diff with 2.75 qt afterwards [t1]" in page
     assert "2.75 L" not in page                                        # the source never says litres
-    assert "does not state with that unit: 2.75 L" in (gen2(cfg) / "open_questions.md").read_text()
+    assert "does not state with that unit" in (gen2(cfg) / "open_questions.md").read_text()
     assert check_wiki(cfg, conn) == []
     fid = fact_id(conn)
     queued = {i["id"]: i for p in export_review(cfg, conn, TopicIndex(cfg.topics)) for i in json.loads(p.read_text())["items"]}
@@ -2088,4 +2088,22 @@ def test_model_mapping_cannot_confirm_safety_without_its_own_verdict(cfg, conn, 
     conn.commit()
     export(cfg, conn)
     assert "17.7 N·m [t1]" not in page_text(cfg)
-    assert "17.7 N·m" in (gen2(cfg) / "pending_verification.md").read_text()
+    assert "17.7 N·m" not in (gen2(cfg) / "pending_verification.md").read_text()
+
+
+def test_rejections_stay_private_across_all_outputs(cfg, conn, tmp_path):
+    copied = "winter ice covers the entire garage floor behind the bench beside our shop"
+    add_notes(cfg, conn, tmp_path, [("a", (copied+" 2008 ")*6, "alice")])
+    fact = arm_fact(summary=copied, tips=["ZPRIVATE rejected tip"], parts=[], specs=[],
+                    diagram_links=["https://example.invalid/ZPRIVATE"], trims=["ZPRIVATE"])
+    extract_and_verify(cfg, conn, [("winter", {"facts":[fact]})], verifier=FakeVerifier(cfg, bad=("ZPRIVATE",)))
+    conn.execute("update sources set status='blocked',reason='ZPRIVATE@example.invalid'")
+    conn.execute("update threads set status='error',error='ZPRIVATE traceback'")
+    conn.commit()
+    export(cfg, conn)
+    for root in (cfg.wiki_dir, cfg.data_dir / "model"):
+        for p in root.rglob("*"):
+            if p.is_file():
+                assert copied not in p.read_text() and "ZPRIVATE" not in p.read_text(), p
+    assert copied in conn.execute("select fact_json from facts").fetchone()[0]
+    assert not check_wiki(cfg, conn)
