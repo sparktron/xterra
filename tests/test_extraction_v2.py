@@ -61,6 +61,8 @@ def test_v2_uses_cited_post_body_and_queues_unknown_topic(cfg, conn):
         "INSERT INTO verdicts(fact_id, claim_key, by, verdict, created_at) VALUES(?, ?, 'local', 'supported', ?)",
         [(fact_id, key, now()) for key in ("summary", "kind", "posts", "condition:0", "outcome")],
     )
+    from xw.identity import bind
+    bind(conn, fact_id, "local", ("summary", "kind", "posts", "condition:0", "outcome"))
     conn.commit()
     export_all(cfg, conn, topics)
     page = cfg.wiki_dir / "second-gen" / topic.category / f"{topic.slug}.md"

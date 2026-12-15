@@ -383,7 +383,7 @@ def resummarize(conn: sqlite3.Connection, llm: LLM, *, redo: bool = False, log: 
             fact.summary = old
             continue
         conn.execute("UPDATE facts SET fact_json=? WHERE id=?", (fact.model_dump_json(), row["id"]))
-        conn.execute("DELETE FROM verdicts WHERE fact_id=? AND claim_key='summary'", (row["id"],))
+        conn.execute("DELETE FROM verdicts WHERE fact_id=? AND claim_key IN ('summary','kind','posts','outcome')", (row["id"],))
         conn.commit()
         changed += 1
         log(f"  fact {row['id']}: {fact.summary[:100]}")

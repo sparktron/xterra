@@ -108,7 +108,7 @@ def build_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, tr
     (`needs_human`) come first, Claude's confident approvals and rejections stay decided, nothing is sampled for audit,
     and each item carries its thread, a risk label and Claude's note."""
     policy = Policy.from_cfg(cfg)
-    rows = load_rows(conn)
+    rows = load_rows(conn, cfg.verify.consensus_runs)
     pending = pending_spec_keys(rows, topics, policy, cfg)
     by_gen, _ = route_rows(cfg, rows)   # a fact that publishes in no generation's section is not worth reviewing
     gen_of = {r.id: gid for gid, rs in by_gen.items() for r in rs}
@@ -182,23 +182,38 @@ def build_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, tr
     return queue
 
 
+def revision(conn, item_id):
+    hit = re.fullmatch(r"f(\d+):(.+)", item_id)
+    ctx = corrections.fact_context(conn, int(hit[1])) if hit else None
+    if ctx is None:
+        return None
+    return hashlib.sha256(json.dumps([ctx[0].model_dump(), ctx[1], ctx[2]], sort_keys=True).encode()).hexdigest()
+
+
 def export_review(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex) -> list[Path]:
     review_dir = cfg.data_dir / "review"
     review_dir.mkdir(parents=True, exist_ok=True)
-    already: dict[str, set[str]] = {}
+    already: dict[str, set[tuple]] = {}
     for f in review_dir.glob("batch-*.json"):
         if f.name.endswith(".verdicts.json"):
             continue
         for i in json.loads(f.read_text(encoding="utf-8")).get("items", []):
-            already.setdefault(i["id"], set()).add(i["claim"])
+            already.setdefault(i["id"], set()).add((i["claim"], i.get("revision")))
     # an id counts as already queued only for the same claim text: a rewritten summary is a new claim to review
-    items = [q for q in build_queue(cfg, conn, topics) if q["claim"] not in already.get(q["id"], set())]
+    items = []
+    for q in build_queue(cfg, conn, topics):
+        q["revision"] = revision(conn, q["id"])
+        if (q["claim"], q["revision"]) not in already.get(q["id"], set()):
+            items.append(q)
     n = len([f for f in review_dir.glob("batch-*.json") if not f.name.endswith(".verdicts.json")])
     size = int(cfg.review.batch_size)
     written: list[Path] = []
     for start in range(0, len(items), size):
         n += 1
         path = review_dir / f"batch-{n:03d}.json"
+        while path.exists() or path.with_suffix(".verdicts.json").exists():
+            n += 1
+            path = review_dir / f"batch-{n:03d}.json"
         path.write_text(json.dumps({
             "instructions": INSTRUCTIONS, "verdict_file": f"{path.stem}.verdicts.json", "items": items[start : start + size],
         }, indent=2) + "\n", encoding="utf-8")
@@ -214,8 +229,18 @@ def apply_reviews(cfg: Config, conn: sqlite3.Connection, paths: list[Path] | Non
     for f in files:
         data = json.loads(Path(f).read_text(encoding="utf-8"))
         batch = Path(f).with_name(Path(f).name.replace(".verdicts.json", ".json"))   # the batch these verdicts answer
-        judged = {i["id"]: i["claim"] for i in json.loads(batch.read_text(encoding="utf-8")).get("items", [])} if batch.exists() else {}
-        entries = [(str(v.get("id", "")), str(v.get("verdict", "")).lower(), v) for v in data.get("verdicts", [])]
+        items = json.loads(batch.read_text(encoding="utf-8")).get("items", []) if batch.exists() else []
+        judged = {i["id"]: i["claim"] for i in items}
+        revisions = {i["id"]: i.get("revision") for i in items}
+        entries = []
+        for v in data.get("verdicts", []):
+            ident = str(v.get("id", ""))
+            if not revisions.get(ident):
+                rejected_input += 1
+            elif revisions[ident] != revision(conn, ident):
+                stale += 1
+            else:
+                entries.append((ident, str(v.get("verdict", "")).lower(), v))
 
         # corrections first, so that a `complete` verdict in the same file counts for the corrected list
         table = corrections.load_accepted(conn)
@@ -260,6 +285,9 @@ def apply_reviews(cfg: Config, conn: sqlite3.Connection, paths: list[Path] | Non
                 continue
             fid, key = int(m.group(1)), m.group(2)
             shown = corrections.displayed_claims(conn, fid, table)
+            if key not in shown:
+                rejected_input += 1
+                continue
             if item_id in judged:   # a verdict judged THAT text; if the claim has changed since, it says nothing about the new one
                 same_file = key == "complete" and fid in touched and judged[item_id] == before[fid].get(key)
                 if shown.get(key) != judged[item_id] and not same_file:
@@ -267,6 +295,12 @@ def apply_reviews(cfg: Config, conn: sqlite3.Connection, paths: list[Path] | Non
                     continue
             conn.execute("INSERT OR REPLACE INTO verdicts(fact_id, claim_key, by, verdict, note, created_at) VALUES(?,?,?,?,?,?)",
                          (fid, key, by, verdict, str(v.get("note", ""))[:500], now()))
+            from .identity import bind
+            bind(conn, fid, by, [key])
+            if by == "human":
+                from .triage import decide
+                decide(conn, {"kind": key.split(":")[0], "id": item_id, "claim": shown[key],
+                              "thread_id": corrections.fact_context(conn, fid)[1]}, verdict, str(v.get("note", "")))
             if key == "complete" and key in shown:
                 corrections.record_judged_list(conn, fid, by, shown[key])
             applied += 1

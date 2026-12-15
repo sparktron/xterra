@@ -23,6 +23,8 @@ def tree(root, pattern="*"):
 
 
 def verification(conn, runs, source=None):
+    from .identity import invalid
+    expired = invalid(conn, runs)
     existing = {(i, key): (n, v) for i, key, n, v in conn.execute(
         "SELECT v.fact_id,v.claim_key,coalesce(r.runs,1),v.verdict FROM verdicts v "
         "LEFT JOIN verdict_runs r USING(fact_id,claim_key) WHERE v.by='local'")}
@@ -39,7 +41,7 @@ def verification(conn, runs, source=None):
                 missing.append(name)
                 continue
             n, result = existing[i, key]
-            if n < runs or text is None:
+            if n < runs or text is None or (i, key, "local") in expired:
                 stale.append(name)
             elif result not in ("supported", "partial", "unsupported"):
                 failed.append(name)

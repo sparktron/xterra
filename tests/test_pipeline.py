@@ -160,6 +160,15 @@ def strict(cfg):
 def claude_verdicts(cfg, conn, verdicts, by="claude"):
     path = cfg.data_dir / "review" / "manual.verdicts.json"
     path.parent.mkdir(parents=True, exist_ok=True)
+    from xw.review import revision
+    from xw.corrections import displayed_claims
+    items = []
+    for entry in verdicts:
+        ident = entry["id"]
+        if revision(conn, ident):
+            fid, key = ident[1:].split(":", 1)
+            items.append(dict(id=ident, claim=displayed_claims(conn, int(fid)).get(key), revision=revision(conn, ident)))
+    (path.parent / "manual.json").write_text(json.dumps({"items":items}))
     path.write_text(json.dumps({"verdicts": verdicts}))
     return apply_reviews(cfg, conn, [path], by=by)
 
@@ -1422,6 +1431,8 @@ def test_a_review_verdict_for_a_claim_that_was_rewritten_is_not_applied(cfg, con
 
     conn.execute("INSERT INTO verdicts(fact_id, claim_key, by, verdict, created_at) VALUES(?,?,?,?,?)", (fid, "summary", "local", "partial", ""))
     conn.commit()
+    from xw.identity import bind
+    bind(conn, fid, "local", ["summary"])
     again = export_review(cfg, conn, TopicIndex(cfg.topics))                          # the rewritten claim is queued again
     assert again and any(i["id"] == f"f{fid}:summary" for p in again for i in _json.loads(p.read_text())["items"])
 
@@ -1437,9 +1448,19 @@ def correction_round(cfg, conn, name, verdicts, by="claude"):
     items = []
     for v in verdicts:
         fid, key = v["id"][1:].split(":", 1)
-        items.append({"id": v["id"], "claim": displayed_claims(conn, int(fid)).get(key, "")})
+        from xw.review import revision
+        items.append({"id": v["id"], "revision":revision(conn,v["id"]), "claim": displayed_claims(conn, int(fid)).get(key, "")})
     (review_dir / f"{name}.json").write_text(json.dumps({"items": items}))
     path = review_dir / f"{name}.verdicts.json"
+    from xw.review import revision
+    from xw.corrections import displayed_claims
+    items = []
+    for entry in verdicts:
+        ident = entry["id"]
+        if revision(conn, ident):
+            fid, key = ident[1:].split(":", 1)
+            items.append(dict(id=ident, claim=displayed_claims(conn, int(fid)).get(key), revision=revision(conn, ident)))
+    (path.parent / "manual.json").write_text(json.dumps({"items":items}))
     path.write_text(json.dumps({"verdicts": verdicts}))
     return apply_reviews(cfg, conn, [path], by=by)
 
@@ -2159,3 +2180,73 @@ def test_completed_run_owns_one_export_and_qa(cfg, conn, monkeypatch):
     for _ in range(2):
         assert main(["--root",str(cfg.root),"run","--source","manual"]) == 0
     assert counts == ["verify", "qa"] * 2
+
+
+@pytest.mark.parametrize("bad", [[], None, [{"id":True,"verdict":"supported"}], "omit", "duplicate", "contradict", "extra"])
+def test_verifier_rejects_malformed_batches(cfg, bad):
+    from xw.verify import verify_claims
+    from xw.llm import LLMError
+    class Broken(FakeVerifier):
+        def chat_json(self, *a):
+            valid = super().chat_json(*a)["verdicts"]
+            if bad == "omit":
+                return {"verdicts":[v for v in valid if v["verdict"]=="supported"]}
+            if bad in ("duplicate","contradict","extra"):
+                valid.append(dict(valid[0]) if bad=="duplicate" else
+                             {"id":1 if bad=="contradict" else 42,"verdict":"partial"})
+                return {"verdicts":valid}
+            return {"verdicts":bad}
+    fake = Broken(cfg)
+    with pytest.raises(LLMError):
+        verify_claims(fake, "system", "Check the wiring.", [("summary","Check wiring")])
+    assert fake.calls == 2
+
+
+def test_revision_pass_count_and_failed_redo_withhold_old_approval(cfg, conn, tmp_path):
+    from xw.llm import LLMError
+    from xw.census import verification
+    add_notes(cfg,conn,tmp_path,[("a",NOTE_A,"alice")])
+    extract_and_verify(cfg,conn,[("83 ft-lb",{"facts":[arm_fact()]})])
+    cfg.raw["verify"]["consensus_runs"]=2
+    def visible():
+        return export_module.load_rows(conn,2)[0].verdicts.get("summary",{}).get("local")
+    assert not visible()
+    verify_pending(cfg,conn,FakeVerifier(cfg))
+    assert visible()=="supported"
+    conn.execute("update chunks set text=text||' changed'")
+    assert not visible()
+    assert verification(conn,2)["stale"]
+    verify_pending(cfg,conn,FakeVerifier(cfg))
+    assert visible()=="supported"
+    class Offline:
+        def chat_json(self,*a):
+            raise LLMError("unavailable")
+    verify_pending(cfg,conn,Offline(),redo=True)
+    assert not visible() and not verification(conn,2)["complete"]
+    verify_pending(cfg,conn,FakeVerifier(cfg))
+    conn.execute("update facts set fact_json=json_set(fact_json,'$.summary','Different claim')")
+    assert not visible()
+
+
+@pytest.mark.parametrize("envelope",[{},[],{"choices":[]},{"choices":[{"message":{"content":"{}"},"finish_reason":"length"}]},
+                                      {"model":"wrong","choices":[{"message":{"content":"{}"}}]}])
+def test_bad_success_envelope_is_a_model_failure(cfg, envelope):
+    from xw.llm import LLMError
+    cfg.raw["llm"].update(provider="lmstudio",max_retries=0)
+    llm = LLM(cfg, client=httpx.Client(transport=httpx.MockTransport(lambda req:httpx.Response(200,json=envelope))))
+    with pytest.raises(LLMError):
+        llm.chat_json("system","test")
+
+
+def test_missing_review_batch_or_changed_evidence_has_no_authority(cfg, conn, tmp_path):
+    add_notes(cfg,conn,tmp_path,[("a",NOTE_A,"alice")])
+    extract_and_verify(cfg,conn,[("83 ft-lb",{"facts":[arm_fact()]})])
+    path = tmp_path / "batch-001.verdicts.json"
+    path.write_text(json.dumps({"verdicts":[{"id":"f1:summary","verdict":"approve"}]}))
+    assert apply_reviews(cfg,conn,[path])["applied"] == 0
+    batches = export_review(cfg,conn,TopicIndex(cfg.topics))
+    item = json.loads(batches[0].read_text())["items"][0]
+    path = batches[0].with_suffix(".verdicts.json")
+    path.write_text(json.dumps({"verdicts":[{"id":item["id"],"verdict":"approve"}]}))
+    conn.execute("update chunks set text='new evidence'")
+    assert apply_reviews(cfg,conn,[path])["applied"] == 0

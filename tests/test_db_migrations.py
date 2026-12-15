@@ -14,7 +14,7 @@ def test_new_and_unversioned_databases_are_adopted_without_data_loss(tmp_path):
     conn.close()
 
     conn = db.connect(path)
-    assert conn.execute("SELECT version FROM schema_version").fetchone()[0] == 1
+    assert conn.execute("SELECT version FROM schema_version").fetchone()[0] == len(db.MIGRATIONS)
     assert conn.execute("SELECT name FROM sources WHERE id='test'").fetchone()[0] == 'preserved'
     conn.close()
     conn = db.connect(path)
@@ -25,6 +25,8 @@ def test_new_and_unversioned_databases_are_adopted_without_data_loss(tmp_path):
 def test_failed_migration_rolls_back_and_newer_schema_is_refused(tmp_path, monkeypatch):
     path = tmp_path / "db.sqlite"
     conn = db.connect(path)
+    conn.execute("UPDATE schema_version SET version=1")
+    conn.commit()
     conn.close()
     monkeypatch.setattr(db, "MIGRATIONS", (db.SCHEMA, "CREATE TABLE transient(id); invalid SQL;"))
     with pytest.raises(sqlite3.OperationalError):
