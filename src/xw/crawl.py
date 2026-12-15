@@ -62,13 +62,13 @@ def discover(cfg: Config, conn: sqlite3.Connection, fetcher: Fetcher, source: sq
             log(f"  skip (robots): {url}")
             continue
         except BudgetExceeded:
-            log("  fetch budget reached during discovery")
-            break
+            conn.commit()
+            raise
         except FetchError as exc:
-            log(f"  fetch error: {exc}")
-            continue
+            conn.commit()
+            raise
         if res.status != 200:
-            continue
+            raise FetchError(f"listing HTTP {res.status}")
         page = adapter.parse_forum(res.text, url)
         for t in page.threads:
             if JUNK_TITLE.search(t.title):
@@ -220,6 +220,11 @@ def harvest(cfg: Config, conn: sqlite3.Connection, fetcher: Fetcher, source: sql
         except BudgetExceeded:
             log("  fetch budget reached; remaining threads stay queued")
             break
+        if url and posts:
+            conn.execute("UPDATE threads SET status='error',error=? WHERE id=?",
+                         ("partial fetch: " + (status_note or "page limit"), t["id"]))
+            conn.commit()
+            continue
         if not posts:
             conn.execute("UPDATE threads SET status='skipped', error=? WHERE id=?", (status_note or "no posts parsed", t["id"]))
             conn.commit()

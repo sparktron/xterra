@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import shutil
 import sqlite3
 import sys
 import time
@@ -12,7 +13,9 @@ from .config import Config
 from .crawl import discover, harvest
 from .export import export_all
 from .extract import extract_pending, resummarize
-from .fetch import Blocked, Fetcher
+from .fetch import Blocked, Fetcher, FetchError, BudgetExceeded
+from .stages import StageResult, State, inspect_source
+from .census import verification
 from .ingest import MANUAL_SOURCE, ingest_file
 from .llm import LLM
 from .qa import check_wiki
@@ -97,9 +100,9 @@ def _extract(cfg: Config, conn: sqlite3.Connection, source: str | None, limit: i
     return extract_pending(cfg, conn, LLM(cfg), topics, source_id=source, limit=limit)
 
 
-def _verify(cfg: Config, conn: sqlite3.Connection, limit: int | None = None, redo: bool = False) -> int:
+def _verify(cfg: Config, conn: sqlite3.Connection, limit: int | None = None, redo: bool = False, source=None) -> int:
     model = cfg.verify.get("verify_model") or None
-    return verify_pending(cfg, conn, LLM(cfg, model=model), limit=limit, redo=redo)
+    return verify_pending(cfg, conn, LLM(cfg, model=model), limit=limit, redo=redo, source=source)
 
 
 def _print_decoys(conn: sqlite3.Connection) -> None:
@@ -135,7 +138,7 @@ def cmd_verify(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
     print(f"verified {_verify(cfg, conn, args.limit, args.redo)} fact(s)")
     _print_decoys(conn)
-    return 0
+    return int(not verification(conn, cfg.verify.consensus_runs)["complete"])
 
 
 def cmd_review_export(args: argparse.Namespace) -> int:
@@ -169,9 +172,21 @@ def cmd_review_apply(args: argparse.Namespace) -> int:
     return 0
 
 
+def projection(cfg, directory, create=False):
+    root = Path(directory).resolve()
+    if create:
+        root.mkdir(parents=True, exist_ok=False)
+        for gen in cfg.generations:
+            curated = cfg.wiki_dir / gen / "vehicle"
+            if curated.is_dir():
+                shutil.copytree(curated, root / "wiki" / gen / "vehicle")
+    return Config(cfg.root, {**cfg.raw, "paths": {"wiki_dir": str(root/"wiki"), "data_dir": str(root/"data")}},
+                  cfg.sources, cfg.topics)
+
+
 def cmd_qa(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
-    bad = check_wiki(cfg, conn)
+    bad = check_wiki(projection(cfg, args.preview) if args.preview else cfg, conn)
     _, manual_errors = manual.check_store(cfg.root, cfg.data_dir)
     bad.extend(manual_errors)
     for v in bad:
@@ -212,7 +227,35 @@ def cmd_ingest(args: argparse.Namespace) -> int:
 
 def cmd_export(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
-    result = export_all(cfg, conn, TopicIndex(cfg.topics))
+    if getattr(args, "preview", None):
+        cfg = projection(cfg, args.preview, create=True)
+    elif (not verification(conn, cfg.verify.consensus_runs)["complete"]
+          or conn.execute("SELECT 1 FROM threads WHERE status IN ('queued','error','skipped')").fetchone()
+          or conn.execute("SELECT 1 FROM chunks WHERE status NOT IN ('done','irrelevant')").fetchone()
+          or conn.execute("SELECT 1 FROM sources WHERE enabled AND status IN "
+                          "('failed','blocked','zero-yield','incomplete','retryable','in-progress')").fetchone()):
+        print("Incomplete work. Use export --preview NEW_DIRECTORY for an isolated inspection.")
+        return 1
+
+    def validate(staged, models):
+        view = Config(cfg.root, {**cfg.raw, "paths": {"wiki_dir": str(staged), "data_dir": str(models.parent)}},
+                      cfg.sources, cfg.topics)
+        for gen in cfg.generations:
+            curated = cfg.wiki_dir / gen / "vehicle"
+            if curated.is_dir():
+                shutil.copytree(curated, staged / gen / "vehicle")
+        bad = check_wiki(view, conn) + manual.check_store(cfg.root, cfg.data_dir)[1]
+        for gen in cfg.generations:
+            curated = staged / gen / "vehicle"
+            if curated.is_dir():
+                shutil.rmtree(curated)
+        for issue in bad:
+            print(f"VIOLATION: {issue}")
+        return not bad
+
+    result = export_all(cfg, conn, TopicIndex(cfg.topics), validate=validate if args.cmd == "run" else None)
+    if result is None:
+        return 1
     print(f"exported {result['pages']} page(s) from {result['facts']} fact(s); {result['dtc_codes']} DTC row(s); "
           f"{result['dropped']} item(s) withheld; {result['partial']} item(s) published marked [Partial]; "
           f"{result['unconfirmed']} safety value(s) published unconfirmed (marked); {result['pending']} safety value(s) withheld; "
@@ -226,39 +269,57 @@ def cmd_export(args: argparse.Namespace) -> int:
 def cmd_run(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
     fetcher = Fetcher(cfg, conn)
+    sources = _sources(conn, args.source, include_blocked=True)
+    if not sources:
+        print("No enabled source selected")
+        return 1
+    errors = {}
     try:
-        for s in _sources(conn, args.source):
+        for s in sources:
             sid = s["id"]
-            db.set_source_status(conn, sid, "in-progress")
-            print(f"== {sid} ({s['name']})")
-            try:
-                if s["type"] != "manual":
-                    discover(cfg, conn, fetcher, s)
-                    harvest(cfg, conn, fetcher, s)
-                if not args.crawl_only:
-                    _extract(cfg, conn, sid, None)
-                    _verify(cfg, conn)
-            except Blocked as exc:
-                db.set_source_status(conn, sid, "blocked", exc.reason)
-                print(f"  BLOCKED: {exc.reason}. Moving on; use `xw ingest` for pages you saved yourself.")
-                continue
-            left = conn.execute("SELECT COUNT(*) FROM threads WHERE source_id=? AND status='queued'", (sid,)).fetchone()[0]
-            pending = conn.execute(
-                "SELECT COUNT(*) FROM chunks c JOIN threads t ON t.id=c.thread_id WHERE t.source_id=? AND c.status='pending'", (sid,)
-            ).fetchone()[0]
-            failed = conn.execute(
-                "SELECT COUNT(*) FROM chunks c JOIN threads t ON t.id=c.thread_id WHERE t.source_id=? AND c.status='error'", (sid,)
-            ).fetchone()[0]
-            finished = left == 0 and (pending == 0 or args.crawl_only) and (failed == 0 or args.crawl_only)
-            db.set_source_status(conn, sid, "done" if finished else "queued",
-                                 f"{failed} chunk(s) failed extraction; see wiki/open_questions.md" if failed and not args.crawl_only else "")
+            if s["status"] == "blocked":
+                errors[sid] = StageResult(sid, State.BLOCKED, s["reason"])
+            else:
+                db.set_source_status(conn, sid, "in-progress")
+                try:
+                    if s["type"] != "manual":
+                        discover(cfg, conn, fetcher, s)
+                        harvest(cfg, conn, fetcher, s)
+                except Blocked as exc:
+                    errors[sid] = StageResult(sid, State.BLOCKED, exc.reason)
+                    db.set_source_status(conn, sid, "blocked", exc.reason)
+                except (FetchError, BudgetExceeded) as exc:
+                    errors[sid] = StageResult(sid, State.RETRY, str(exc))
+            if not args.crawl_only:
+                timed_stage("extract", sid, _extract, cfg, conn, sid, None)
+        if not args.crawl_only:
+            timed_stage("verify", args.source or "all", _verify, cfg, conn, source=args.source)
+        results = []
+        for s in sources:
+            sid = s["id"]
+            result = errors.get(sid) or inspect_source(cfg, conn, sid, args.crawl_only)
+            db.set_source_status(conn, sid, result.state.value, result.reason)
+            results.append(result)
+            print(sid, result.state.value, result.reason)
+        if any(r.state != State.COMPLETE for r in results):
+            return 1
+        if not args.crawl_only:
+            # Export is global. A scoped run may finish local work while other
+            # inputs would still replace the release with incomplete output.
+            if not verification(conn, cfg.verify.consensus_runs)["complete"]:
+                return 1
+            return cmd_export(args)
+        return 0
     except KeyboardInterrupt:
-        # stop now: an export takes minutes, and the exit code must not read as a finished run
-        print("\ninterrupted; state is saved, nothing exported. Rerun `xw run` to resume, or `xw export && xw qa` to publish what is verified so far")
+        print("interrupted; state saved, nothing exported during processing")
         return 130
-    if not args.crawl_only:
-        cmd_export(args)
-    return 0
+
+
+def timed_stage(stage, sid, fn, *args, **kwargs):
+    start = time.monotonic()
+    n = fn(*args, **kwargs)
+    elapsed = time.monotonic() - start
+    print(f"{stage} {sid}: {n} in {elapsed:.3f}s ({n/max(elapsed,1e-9):.2f}/s)")
 
 
 def cmd_reset_source(args: argparse.Namespace) -> int:
@@ -328,14 +389,18 @@ def build_parser() -> argparse.ArgumentParser:
     tr.add_argument("--page", help="only pages whose title contains this text")
     tr.set_defaults(fn=cmd_triage)
 
-    sub.add_parser("export", help="build wiki/ from verified facts").set_defaults(fn=cmd_export)
+    export = sub.add_parser("export", help="build wiki/ from verified facts")
+    export.add_argument("--preview", help="write a partial preview into a new directory")
+    export.set_defaults(fn=cmd_export)
 
     sub.add_parser("review-export", help="write claim+excerpt batches for Claude review (data/review/)").set_defaults(fn=cmd_review_export)
     ra = sub.add_parser("review-apply", help="load reviewer verdict files (*.verdicts.json)")
     ra.add_argument("paths", nargs="*")
     ra.add_argument("--by", choices=["claude", "human"], default="claude")
     ra.set_defaults(fn=cmd_review_apply)
-    sub.add_parser("qa", help="independent gate: re-check the published wiki against raw source text (exit 1 on violations)").set_defaults(fn=cmd_qa)
+    qa = sub.add_parser("qa", help="check the published wiki against raw source text")
+    qa.add_argument("--preview", help="inspect an isolated preview")
+    qa.set_defaults(fn=cmd_qa)
 
     r = sub.add_parser("run", help="discover -> harvest -> extract per source in rank order, then export (resumable)")
     r.add_argument("--source")

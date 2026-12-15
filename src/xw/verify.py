@@ -229,7 +229,7 @@ def decoy_stats(conn: sqlite3.Connection) -> dict[str, Any]:
 
 
 def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: int | None = None, redo: bool = False,
-                   log: Log = print) -> int:
+                   log: Log = print, source=None) -> int:
     """Verify every claim that has no local verdict yet (so claims added to `claims_for_fact` later get checked on
     existing facts). `redo` re-verifies everything. Returns the number of facts verified."""
     system = (cfg.root / "prompts" / "verify.md").read_text(encoding="utf-8")
@@ -245,7 +245,8 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
                 stale += 1   # judged by fewer passes than verify.consensus_runs now demands
         if stale:
             log(f"  re-judging {stale} claim(s) that were verified with fewer than {runs} pass(es)")
-    rows = conn.execute("SELECT f.id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id ORDER BY f.id").fetchall()
+    rows = conn.execute("SELECT f.id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id "
+                        "JOIN threads t ON t.id=f.thread_id WHERE (? IS NULL OR t.source_id=?) ORDER BY f.id", (source, source)).fetchall()
     done = failures = 0
     for row in rows:
         if limit and done >= limit:

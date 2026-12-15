@@ -54,3 +54,18 @@ Historical call log shows 40 extraction requests (1,528.6 s) and 29 successful v
 (249 s) plus one HTTP 400. No live resume attempted. Original launcher settings were reconstructed
 from code and the frozen log, not a historical full configuration manifest.
 Focused 2 passed, full 191 passed (63.84 s).
+
+## 04 · Orchestration ✓
+
+03 = f25276b. cli.py, stages.py, crawl.py, extract.py, verify.py, export.py and scripts/run_all.sh.
+A later successful chunk ignored a failed sibling. Collection could save a truncated thread.
+Source completion ignored errors and expected keys. The runner now separates blocked, failed, retryable,
+incomplete, zero-yield and done, keeps local work after a block, verifies once (scoped when requested),
+and checks global release readiness. xw run owns one export and checks the staged wiki and manual before
+publication. Direct export refuses incomplete work. Use export --preview NEW_PATH followed by qa --preview
+SAME_PATH to inspect incomplete evidence. Generated output stays isolated. Failed harvest rows require
+investigation before requeue. Collection refresh and new source adapters are deferred.
+Tests in test_pipeline cover mixed chunks, blocked, error, pending, missing, empty, interrupt, retry,
+preview isolation and repeat run. Nine focused passed. Isolated export/QA passed in 21.27/25.73 s.
+Counts unchanged from 02, 0/40 copied strings, curated folders byte-identical.
+Full 199 passed (63.75 s). Fresh preview omits .gitkeep and four top-level historical review documents.
