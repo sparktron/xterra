@@ -618,3 +618,5 @@ Reviewed the 91 spreadsheet rows using cached 2006, 2007, 2012 and 2013 FSM page
 - Phase 1 06 · Keep measurement, component, context and procedure variants distinct. See [engineering record](PHASE-1-IMPLEMENTATION.md).
 
 - Phase 1 07 · Verify diagram classifications and ancillary text, preserve per-item uncertainty. See [engineering record](PHASE-1-IMPLEMENTATION.md).
+
+- Phase 1 Validation · Propagate standalone failures and preserve disabled reasoning across retries. See [engineering record](PHASE-1-IMPLEMENTATION.md).

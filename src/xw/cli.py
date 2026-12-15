@@ -69,30 +69,31 @@ def cmd_status(args: argparse.Namespace) -> int:
     return 0
 
 
-def cmd_discover(args: argparse.Namespace) -> int:
+def cmd_collect(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
     fetcher = Fetcher(cfg, conn)
-    for s in _sources(conn, args.source):
-        print(f"discover {s['id']}")
+    sources = _sources(conn, args.source, include_blocked=True)
+    failed = not sources
+    for source in sources:
+        sid = source["id"]
+        if source["status"] == "blocked":
+            failed = True
+            continue
         try:
-            discover(cfg, conn, fetcher, s)
-        except Blocked as exc:
-            db.set_source_status(conn, s["id"], "blocked", exc.reason)
-            print(f"  BLOCKED: {exc.reason}")
-    return 0
-
-
-def cmd_harvest(args: argparse.Namespace) -> int:
-    cfg, conn = _open(args)
-    fetcher = Fetcher(cfg, conn)
-    for s in _sources(conn, args.source):
-        print(f"harvest {s['id']}")
-        try:
-            harvest(cfg, conn, fetcher, s, limit=args.limit)
-        except Blocked as exc:
-            db.set_source_status(conn, s["id"], "blocked", exc.reason)
-            print(f"  BLOCKED: {exc.reason}")
-    return 0
+            if args.cmd == "discover":
+                timed_stage("discover", sid, discover, cfg, conn, fetcher, source)
+            else:
+                timed_stage("harvest", sid, harvest, cfg, conn, fetcher, source, limit=args.limit)
+                result = inspect_source(cfg, conn, sid, crawl_only=True)
+                if result.state != State.COMPLETE:
+                    db.set_source_status(conn, sid, result.state.value, result.reason)
+                    failed = True
+        except (Blocked, FetchError, BudgetExceeded) as exc:
+            state = State.BLOCKED if isinstance(exc, Blocked) else State.RETRY
+            db.set_source_status(conn, sid, state.value, str(exc))
+            print(sid, state.value, exc)
+            failed = True
+    return int(failed)
 
 
 def _extract(cfg: Config, conn: sqlite3.Connection, source: str | None, limit: int | None) -> int:
@@ -197,17 +198,24 @@ def cmd_qa(args: argparse.Namespace) -> int:
 
 def cmd_extract(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
+    def failed():
+        # An explicit limit may leave untouched chunks. A failed attempt is different.
+        return int(conn.execute(
+            "SELECT 1 FROM chunks c JOIN threads t ON c.thread_id=t.id "
+            "WHERE (? IS NULL OR t.source_id=?) AND (c.status='error' OR "
+            "(c.status='pending' AND (c.attempts>0 OR ? IS NULL))) LIMIT 1",
+            (args.source, args.source, args.limit)).fetchone() is not None)
+
     if not args.watch:
-        n = _extract(cfg, conn, args.source, args.limit)
-        print(f"processed {n} chunk(s)")
-        return 0
+        timed_stage("extract", args.source or "all", _extract, cfg, conn, args.source, args.limit)
+        return failed()
     idle = 0
     while idle < args.idle_polls:  # run alongside `xw run --crawl-only` to keep the GPU busy
         n = _extract(cfg, conn, args.source, args.limit)
         idle = idle + 1 if n == 0 else 0
         if n == 0:
             time.sleep(args.poll_s)
-    return 0
+    return failed()
 
 
 def cmd_ingest(args: argparse.Namespace) -> int:
@@ -229,7 +237,7 @@ def cmd_export(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
     if getattr(args, "preview", None):
         cfg = projection(cfg, args.preview, create=True)
-    elif (not verification(conn, cfg.verify.consensus_runs)["complete"]
+    elif (not cfg.verify.require_local_pass or not verification(conn, cfg.verify.consensus_runs)["complete"]
           or conn.execute("SELECT 1 FROM threads WHERE status IN ('queued','error','skipped')").fetchone()
           or conn.execute("SELECT 1 FROM chunks WHERE status NOT IN ('done','irrelevant')").fetchone()
           or conn.execute("SELECT 1 FROM sources WHERE enabled AND status IN "
@@ -283,8 +291,8 @@ def cmd_run(args: argparse.Namespace) -> int:
                 db.set_source_status(conn, sid, "in-progress")
                 try:
                     if s["type"] != "manual":
-                        discover(cfg, conn, fetcher, s)
-                        harvest(cfg, conn, fetcher, s)
+                        timed_stage("discover", sid, discover, cfg, conn, fetcher, s)
+                        timed_stage("harvest", sid, harvest, cfg, conn, fetcher, s)
                 except Blocked as exc:
                     errors[sid] = StageResult(sid, State.BLOCKED, exc.reason)
                     db.set_source_status(conn, sid, "blocked", exc.reason)
@@ -306,8 +314,6 @@ def cmd_run(args: argparse.Namespace) -> int:
         if not args.crawl_only:
             # Export is global. A scoped run may finish local work while other
             # inputs would still replace the release with incomplete output.
-            if not verification(conn, cfg.verify.consensus_runs)["complete"]:
-                return 1
             return cmd_export(args)
         return 0
     except KeyboardInterrupt:
@@ -348,8 +354,8 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("status", help="per-source progress").set_defaults(fn=cmd_status)
     manual.add_parser(sub)
 
-    for name, fn, helptext in (("discover", cmd_discover, "queue threads from forum listings"),
-                               ("harvest", cmd_harvest, "fetch queued threads and build text chunks")):
+    for name, fn, helptext in (("discover", cmd_collect, "queue threads from forum listings"),
+                               ("harvest", cmd_collect, "fetch queued threads and build text chunks")):
         sp = sub.add_parser(name, help=helptext)
         sp.add_argument("--source")
         if name == "harvest":

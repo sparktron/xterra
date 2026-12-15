@@ -116,7 +116,7 @@ class LLM:
         url = f"{self.base}/chat/completions"
         r = self.client.post(url, json=body, headers=self.headers)
         # Degrade step by step when a server rejects an optional field (HTTP 400).
-        if r.status_code == 400 and "reasoning_effort" in body:
+        if r.status_code == 400 and "reasoning_effort" in body and self.effort != "none":
             del body["reasoning_effort"]
             r = self.client.post(url, json=body, headers=self.headers)
         if r.status_code == 400 and schema is not None:  # server without json_schema support
