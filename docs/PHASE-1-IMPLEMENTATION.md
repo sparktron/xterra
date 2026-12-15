@@ -39,3 +39,18 @@ All 40 strings absent across wiki and model. No changed curated pages. Only thre
 their JSON, diagram/interchange diagnostics and 102 topic JSONs changed (withheld or metadata_withheld).
 No counts of published items changed. Existing tracked reports remain unsafe until reviewed regeneration.
 Focused 4 passed, full 190 passed (70.00 s).
+
+## 03 · Resume ✓ offline
+
+02 = a2a442d. scripts/extraction_fresh_pilot.py formerly unlinked both the database and call log,
+and inferred success from extraction only. Fresh arms now reserve new directories. Verification resumes
+validate frozen input, settings, fact digest, arm and call history before smoke and SQLite backup.
+Use --resume-verify --arm candidate or control for paired arms. A stopped extraction is refused.
+tests/test_resume.py covers interruption, outage, replay, drift and preservation. Read-only preflight
+against the actual guarded arm confirmed 707 missing. On a disposable backup a synthetic verifier
+answered unsupported for every missing item. All 825 keys were present, the original 118 rows were
+byte-for-byte equivalent, and the second resume did no work. This measures recovery only.
+Historical call log shows 40 extraction requests (1,528.6 s) and 29 successful verification responses
+(249 s) plus one HTTP 400. No live resume attempted. Original launcher settings were reconstructed
+from code and the frozen log, not a historical full configuration manifest.
+Focused 2 passed, full 191 passed (63.84 s).
