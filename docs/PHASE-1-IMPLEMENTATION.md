@@ -308,3 +308,26 @@ equivalence of new candidates or measured GPU throughput. Review conservative ex
 corrections and check citations in their original contexts. Phase 2 should address post identity,
 orphan outcomes and valid application-specific comparisons. Deferred performance work includes
 eliminating repeated full coverage scans. Cross-directory crash-atomic release is still out of scope.
+
+## Commit index
+
+| Task | Commit | Offline suite |
+|---|---|---:|
+| 01 Census | 828bcee | 189 |
+| 02 Public output | 8b29d8c | 190 |
+| 03 Resume | 9c1d748 | 191 |
+| 04 Stage completion | 93bc0b8 | 199 |
+| 05 Verdict validity | ae09d1c | 213 |
+| 06 Measurement and variants | b83fe08 | 234 |
+| 07 Published fields | f12825b | 242 |
+| Follow-up | 6814e1e | 250 |
+
+The transport bundle includes the implementation series and this record. After review, use Git
+from a writable host to import the branch without switching the active checkout or changing master.
+
+```bash
+cd /home/mythos/repos/xterra
+git bundle verify ./xterra-phase-1.bundle
+git fetch ./xterra-phase-1.bundle refs/heads/phase-1-integrity:refs/heads/phase-1-integrity
+git log --oneline fe0865e..phase-1-integrity
+```

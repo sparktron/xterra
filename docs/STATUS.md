@@ -9,6 +9,7 @@ The main DB requires 1,328 new diagram classifications, six missing judgments an
 The 1,520 pending chunks and 46 thread errors also remain. No working wiki pages were regenerated.
 The host finished the guarded arm independently. Resume returned complete for all 825 expected claims.
 The new LM Studio response checks still require a host smoke test and two-chunk sample.
+The final offline suite passed 250 tests. Both isolated previews passed QA. The 310-fact replay retained 176 topics and 203 procedures with zero of the 40 known excerpts.
 
 ## Objective
 
