@@ -17,7 +17,9 @@ from .fetch import Blocked, Fetcher, FetchError, BudgetExceeded
 from .stages import StageResult, State, inspect_source
 from .census import verification
 from .ingest import MANUAL_SOURCE, ingest_file
+from .lease import LeaseHeld, hold
 from .llm import LLM
+from .profile import Profile
 from .qa import check_wiki
 from .review import apply_reviews, export_review
 from .topics import TopicIndex
@@ -117,7 +119,9 @@ def _print_decoys(conn: sqlite3.Connection) -> None:
 
 def cmd_summarize(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
-    print(f"summarized {resummarize(conn, LLM(cfg), redo=args.redo)} fact(s); run `xw verify` to check the new summaries")
+    with hold(conn, "summarize"):
+        n = resummarize(conn, LLM(cfg), redo=args.redo)
+    print(f"summarized {n} fact(s); run `xw verify` to check the new summaries")
     return 0
 
 
@@ -137,9 +141,11 @@ def cmd_triage(args: argparse.Namespace) -> int:
 
 def cmd_verify(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
-    print(f"verified {_verify(cfg, conn, args.limit, args.redo)} fact(s)")
+    with hold(conn, "verify"):
+        n = _verify(cfg, conn, args.limit, args.redo)
+    print(f"verified {n} fact(s)")
     _print_decoys(conn)
-    return int(not verification(conn, cfg.verify.consensus_runs)["complete"])
+    return int(not verification(conn, cfg.verify.consensus_runs, cfg=cfg)["complete"])
 
 
 def cmd_review_export(args: argparse.Namespace) -> int:
@@ -185,11 +191,19 @@ def projection(cfg, directory, create=False):
                   cfg.sources, cfg.topics)
 
 
+def _report(profile: Profile | None, stage: str) -> None:
+    if profile is not None:
+        import json
+        print(json.dumps({"stage": stage, **profile.report()}), file=sys.stderr)
+
+
 def cmd_qa(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
-    bad = check_wiki(projection(cfg, args.preview) if args.preview else cfg, conn)
-    _, manual_errors = manual.check_store(cfg.root, cfg.data_dir)
-    bad.extend(manual_errors)
+    with Profile(conn) if getattr(args, "profile", False) else _nothing() as prof:
+        bad = check_wiki(projection(cfg, args.preview) if args.preview else cfg, conn)
+        _, manual_errors = manual.check_store(cfg.root, cfg.data_dir)
+        bad.extend(manual_errors)
+    _report(prof, "qa")
     for v in bad:
         print(f"VIOLATION: {v}")
     print(f"qa: {'FAILED, ' + str(len(bad)) + ' violation(s)' if bad else 'passed'}")
@@ -206,16 +220,17 @@ def cmd_extract(args: argparse.Namespace) -> int:
             "(c.status='pending' AND (c.attempts>0 OR ? IS NULL))) LIMIT 1",
             (args.source, args.source, args.limit)).fetchone() is not None)
 
-    if not args.watch:
-        timed_stage("extract", args.source or "all", _extract, cfg, conn, args.source, args.limit)
+    with hold(conn, "extract"):
+        if not args.watch:
+            timed_stage("extract", args.source or "all", _extract, cfg, conn, args.source, args.limit)
+            return failed()
+        idle = 0
+        while idle < args.idle_polls:  # run alongside `xw run --crawl-only` to keep the GPU busy
+            n = _extract(cfg, conn, args.source, args.limit)
+            idle = idle + 1 if n == 0 else 0
+            if n == 0:
+                time.sleep(args.poll_s)
         return failed()
-    idle = 0
-    while idle < args.idle_polls:  # run alongside `xw run --crawl-only` to keep the GPU busy
-        n = _extract(cfg, conn, args.source, args.limit)
-        idle = idle + 1 if n == 0 else 0
-        if n == 0:
-            time.sleep(args.poll_s)
-    return failed()
 
 
 def cmd_ingest(args: argparse.Namespace) -> int:
@@ -237,7 +252,7 @@ def cmd_export(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
     if getattr(args, "preview", None):
         cfg = projection(cfg, args.preview, create=True)
-    elif (not cfg.verify.require_local_pass or not verification(conn, cfg.verify.consensus_runs)["complete"]
+    elif (not cfg.verify.require_local_pass or not verification(conn, cfg.verify.consensus_runs, cfg=cfg)["complete"]
           or conn.execute("SELECT 1 FROM threads WHERE status IN ('queued','error','skipped')").fetchone()
           or conn.execute("SELECT 1 FROM chunks WHERE status NOT IN ('done','irrelevant')").fetchone()
           or conn.execute("SELECT 1 FROM sources WHERE enabled AND status IN "
@@ -261,7 +276,10 @@ def cmd_export(args: argparse.Namespace) -> int:
             print(f"VIOLATION: {issue}")
         return not bad
 
-    result = export_all(cfg, conn, TopicIndex(cfg.topics), validate=validate if args.cmd == "run" else None)
+    with (_nothing() if getattr(args, "preview", None) else hold(conn, "export")), \
+            (Profile(conn) if getattr(args, "profile", False) else _nothing()) as prof:
+        result = export_all(cfg, conn, TopicIndex(cfg.topics), validate=validate if args.cmd == "run" else None)
+    _report(prof, "export")
     if result is None:
         return 1
     print(f"exported {result['pages']} page(s) from {result['facts']} fact(s); {result['dtc_codes']} DTC row(s); "
@@ -299,9 +317,11 @@ def cmd_run(args: argparse.Namespace) -> int:
                 except (FetchError, BudgetExceeded) as exc:
                     errors[sid] = StageResult(sid, State.RETRY, str(exc))
             if not args.crawl_only:
-                timed_stage("extract", sid, _extract, cfg, conn, sid, None)
+                with hold(conn, "extract"):
+                    timed_stage("extract", sid, _extract, cfg, conn, sid, None)
         if not args.crawl_only:
-            timed_stage("verify", args.source or "all", _verify, cfg, conn, source=args.source)
+            with hold(conn, "verify"):
+                timed_stage("verify", args.source or "all", _verify, cfg, conn, source=args.source)
         results = []
         for s in sources:
             sid = s["id"]
@@ -319,6 +339,11 @@ def cmd_run(args: argparse.Namespace) -> int:
     except KeyboardInterrupt:
         print("interrupted; state saved, nothing exported during processing")
         return 130
+
+
+def _nothing():
+    from contextlib import nullcontext
+    return nullcontext()
 
 
 def timed_stage(stage, sid, fn, *args, **kwargs):
@@ -414,6 +439,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     export = sub.add_parser("export", help="build wiki/ from verified facts")
     export.add_argument("--preview", help="write a partial preview into a new directory")
+    export.add_argument("--profile", action="store_true", help="print wall/CPU time, peak memory and SQL statements as JSON on stderr")
     export.set_defaults(fn=cmd_export)
 
     sub.add_parser("review-export", help="write claim+excerpt batches for Claude review (data/review/)").set_defaults(fn=cmd_review_export)
@@ -423,6 +449,7 @@ def build_parser() -> argparse.ArgumentParser:
     ra.set_defaults(fn=cmd_review_apply)
     qa = sub.add_parser("qa", help="check the published wiki against raw source text")
     qa.add_argument("--preview", help="inspect an isolated preview")
+    qa.add_argument("--profile", action="store_true", help="print wall/CPU time, peak memory and SQL statements as JSON on stderr")
     qa.set_defaults(fn=cmd_qa)
 
     r = sub.add_parser("run", help="discover -> harvest -> extract per source in rank order, then export (resumable)")
@@ -440,6 +467,9 @@ def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     try:
         return int(args.fn(args) or 0)
+    except LeaseHeld as exc:
+        print(f"{exc}; not started (exit 75). Wait for it, or if that process is gone the next start takes over.")
+        return 75
     except KeyboardInterrupt:
         return 130
 

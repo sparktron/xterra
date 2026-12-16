@@ -70,6 +70,7 @@ DEFAULTS: dict[str, Any] = {
         "publish_unverified_safety": True,   # an unconfirmed torque/capacity/pressure value publishes marked; still queued
         "verify_model": "",                # optional second model for the verifier pass (a different model catches different mistakes)
         "consensus_runs": 2,               # run the verifier this many times; a claim is "supported" only if every run said so
+        "defer_unmatched": True,           # Task 15: a v2 fact with no job in its generation is not verified until its job exists
     },
     "review": {"audit_rate": 0.1, "batch_size": 25, "excerpt_chars": 900},
 }

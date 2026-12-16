@@ -132,6 +132,18 @@ The local model is not trusted. Each item names the guarding test, or says none 
   every generation has rendered, and deletes stale pages last, so a stop leaves the old wiki or, during the moves, a mix the next export
   settles. An interrupted `xw run` exports nothing and exits 130. Tests: `test_an_export_stopped_in_the_second_generation_leaves_every_published_page_as_it_was`,
   `test_an_export_stopped_while_moving_pages_into_place_deletes_nothing`, `test_an_interrupted_run_exports_nothing_and_does_not_report_success`.
+- **One writer per stage.** `extract` (including `--watch`), `verify`, `summarize`, a non-preview `export` and the matching
+  stages of `xw run` each hold a named lease (`xw.lease`, table `leases`, migration 4); a second process gets exit 75. A lease
+  whose pid is gone on this host, or whose heartbeat is over six hours old, is taken over. Tests:
+  `test_a_second_writer_is_refused_while_the_first_holds_the_stage`, `test_a_lease_left_by_a_dead_process_is_taken_over`,
+  `test_the_cli_refuses_a_concurrent_verify`.
+- **A v2 fact with no job is deferred, not verified** (`jobs.deferred`, `verify.defer_unmatched`, default on). It publishes
+  nowhere, so `verify` spends no calls on it and `census.verification(cfg=...)` does not expect it; nothing is stored, so
+  adding its job to `topics.yaml` requeues it. It uses export's year grounding and routing; v1 facts are never deferred.
+  Test: `test_verify_defers_v2_facts_with_no_job_and_requeues_them_when_the_job_appears`.
+- **Speed-ups must give identical answers.** The resolver bound (`topics._reaches`) and the windowed sign check
+  (`grounding._signed`) are checked against the original code by `tests/test_profile_queues.py`; the 2026-12-16 previews of
+  the production and three pilot snapshots were byte-identical before and after.
 - **Blocks are signaled by authentication/authorization responses.** HTTP 401, 402, or 403 mark a source blocked.
   The crawler proceeds directly without robots.txt enforcement and does not attempt workarounds like header spoofing,
   proxies, mirrors, or cache fallbacks when a site refuses automated access. Tests: `tests/test_fetch.py`.

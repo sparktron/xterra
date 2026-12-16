@@ -271,14 +271,21 @@ def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: Top
     if source_id:
         where += " AND t.source_id=?"
         args.append(source_id)
-    rows = conn.execute(
-        f"""SELECT c.id AS cid, c.text, c.attempts, t.id AS tid, t.title, s.name AS sname, s.id AS sid
-            FROM chunks c JOIN threads t ON t.id=c.thread_id JOIN sources s ON s.id=t.source_id
-            WHERE {where} ORDER BY t.priority, t.views DESC, t.id, c.idx""",
-        args,
-    ).fetchall()
+    # The queue holds ids only and stops at the limit in SQL; each chunk's text is read when it is processed, and a
+    # chunk another consumer finished in the meantime is skipped (the status is re-checked).
+    queue = [r[0] for r in conn.execute(
+        f"""SELECT c.id FROM chunks c JOIN threads t ON t.id=c.thread_id
+            WHERE {where} ORDER BY t.priority, t.views DESC, t.id, c.idx LIMIT ?""",
+        (*args, limit if limit else -1),
+    )]
     processed = failures = 0
-    for row in rows[: limit or None]:
+    for cid in queue:
+        row = conn.execute(
+            """SELECT c.id AS cid, c.text, c.attempts, t.id AS tid, t.title, s.name AS sname, s.id AS sid
+               FROM chunks c JOIN threads t ON t.id=c.thread_id JOIN sources s ON s.id=t.source_id
+               WHERE c.id=? AND c.status='pending'""", (cid,)).fetchone()
+        if row is None:
+            continue
         started = time.monotonic()
         gen = generations.source_generation(cfg, row["sid"]) or DEFAULT_GENERATION
         if gen not in prompts:

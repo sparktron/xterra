@@ -42,6 +42,6 @@ def inspect_source(cfg, conn, sid, crawl_only=False):
             retry = conn.execute("SELECT 1 FROM chunks c JOIN threads t ON c.thread_id=t.id "
                                  "WHERE t.source_id=? AND c.status='pending' AND c.attempts>0", (sid,)).fetchone()
             return StageResult(sid, State.RETRY if retry else State.INCOMPLETE, "pending extraction")
-        if not verification(conn, cfg.verify.consensus_runs, sid)["complete"]:
+        if not verification(conn, cfg.verify.consensus_runs, sid, cfg=cfg)["complete"]:
             return StageResult(sid, State.INCOMPLETE, "verification incomplete")
     return StageResult(sid, State.COMPLETE)

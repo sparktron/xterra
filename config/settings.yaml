@@ -62,6 +62,8 @@ verify:
                                     # under a warning banner and stays queued for corroboration. false = withhold it (pending_verification.md)
   verify_model: ""              # optional second local model for the verifier pass; empty = same model
   consensus_runs: 2             # verifier passes per claim (each shuffles the claims and plants its own decoys); "supported" needs every pass to agree. 1 = single pass
+  defer_unmatched: true         # Task 15: a v2 fact with no job in its generation (unknown, ambiguous, cross-generation) publishes nowhere, so
+                                # verify skips it and export does not wait for it; adding its job to topics.yaml requeues it. v1 facts are unaffected
 
 review:                         # optional Claude review (opt-in; you run it, nothing is sent automatically)
   audit_rate: 0.1               # share of locally-"supported" claims sampled to measure the verifier's false-accept rate
