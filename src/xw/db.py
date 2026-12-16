@@ -171,7 +171,19 @@ CREATE TABLE IF NOT EXISTS job_assignments(
 );
 CREATE UNIQUE INDEX IF NOT EXISTS job_assignment_current ON job_assignments(fact_id) WHERE superseded_at IS NULL;
 """
-MIGRATIONS = (SCHEMA, BINDINGS, JOBS)
+# Task 15: one writer per stage (`xw.lease`).
+LEASES = """
+CREATE TABLE IF NOT EXISTS leases (
+    name        TEXT PRIMARY KEY,
+    owner       TEXT NOT NULL,
+    pid         INTEGER NOT NULL,
+    host        TEXT NOT NULL,
+    acquired_at TEXT NOT NULL,
+    heartbeat   REAL NOT NULL
+);
+"""
+
+MIGRATIONS = (SCHEMA, BINDINGS, JOBS, LEASES)
 
 
 def now() -> str:

@@ -22,9 +22,15 @@ def tree(root, pattern="*"):
             for p in sorted(root.rglob(pattern)) if p.is_file()}
 
 
-def verification(conn, runs, source=None):
+def verification(conn, runs, source=None, cfg=None):
+    """Expected local claim keys and what is missing, stale or failed. With `cfg`, v2 facts that have no job
+    (`jobs.deferred`) are not expected: they publish nowhere and `verify` skips them until their job exists."""
     from .identity import invalid
     expired = invalid(conn, runs)
+    skip = {}
+    if cfg is not None:
+        from .jobs import deferred
+        skip = deferred(cfg, conn, source)
     existing = {(i, key): (n, v) for i, key, n, v in conn.execute(
         "SELECT v.fact_id,v.claim_key,coalesce(r.runs,1),v.verdict FROM verdicts v "
         "LEFT JOIN verdict_runs r USING(fact_id,claim_key) WHERE v.by='local'")}
@@ -33,6 +39,8 @@ def verification(conn, runs, source=None):
             "SELECT f.id,f.fact_json,c.text FROM facts f LEFT JOIN chunks c ON c.id=f.chunk_id "
             "LEFT JOIN threads t ON t.id=f.thread_id WHERE (? IS NULL OR t.source_id=?) ORDER BY f.id",
             (source, source)):
+        if i in skip:
+            continue
         fact = Fact.model_validate_json(raw)
         for key, claim in claims_for_fact(fact):
             name = f"{i}:{key}"
@@ -46,7 +54,7 @@ def verification(conn, runs, source=None):
             elif result not in ("supported", "partial", "unsupported"):
                 failed.append(name)
     return dict(expected=len(expected), keys=expected, missing=missing, stale=stale, failed=failed,
-                complete=not (missing or stale or failed))
+                deferred=len(skip), complete=not (missing or stale or failed))
 
 
 def census(cfg, calls=None):
@@ -99,7 +107,7 @@ def census(cfg, calls=None):
         counts["verdicts_by_role"] = dict(conn.execute(
             "SELECT by||':'||verdict,count(*) FROM verdicts GROUP BY by,verdict"))
         counts["decoys"] = decoy_stats(conn)
-        work = verification(conn, cfg.verify.consensus_runs)
+        work = verification(conn, cfg.verify.consensus_runs, cfg=cfg)
         mark("claims", work["expected"])
     models = cfg.data_dir / "model"
     published = Counter()

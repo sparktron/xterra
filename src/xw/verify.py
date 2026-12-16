@@ -266,15 +266,29 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
                 stale += 1   # judged by fewer passes than verify.consensus_runs now demands
         if stale:
             log(f"  re-judging {stale} claim(s) that were verified with fewer than {runs} pass(es)")
-    rows = conn.execute("SELECT f.id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id "
-                        "JOIN threads t ON t.id=f.thread_id WHERE (? IS NULL OR t.source_id=?) ORDER BY f.id", (source, source)).fetchall()
+    from .jobs import deferred
+    skip = deferred(cfg, conn, source)   # v2 facts with no job: no verifier calls until their job exists
+    if skip:
+        log(f"  deferring {len(skip)} fact(s) with no job in their generation; they are verified once topics.yaml has their job")
+    # Queue: ids and fact JSON only; a fact's chunk text is read when that fact is verified, so a limit or an early
+    # stop never loads every chunk.
+    queue = conn.execute("SELECT f.id, f.fact_json FROM facts f JOIN threads t ON t.id=f.thread_id "
+                         "WHERE (? IS NULL OR t.source_id=?) ORDER BY f.id", (source, source)).fetchall()
     done = failures = 0
-    for row in rows:
+    for head in queue:
         if limit and done >= limit:
             break
-        fact = Fact.model_validate_json(row["fact_json"])
+        if head["id"] in skip:
+            continue
+        fact = Fact.model_validate_json(head["fact_json"])
         all_claims = claims_for_fact(fact)
-        claims = [c for c in all_claims if c[0] not in have[row["id"]]]
+        claims = [c for c in all_claims if c[0] not in have[head["id"]]]
+        if not claims and (all_claims or "_none" in have[head["id"]]):
+            continue
+        row = conn.execute("SELECT f.id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id WHERE f.id=?",
+                           (head["id"],)).fetchone()
+        if row is None or row["fact_json"] != head["fact_json"]:
+            continue   # deleted or rewritten since the queue was read; the next run sees the current version
         if not all_claims and "_none" not in have[row["id"]]:
             conn.execute("INSERT OR REPLACE INTO verdicts(fact_id, claim_key, by, verdict, created_at) VALUES(?,?,?,?,?)",
                          (row["id"], "_none", "local", "supported", now()))

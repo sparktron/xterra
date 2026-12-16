@@ -193,3 +193,35 @@ def routing_report(cfg: Any, conn: sqlite3.Connection) -> dict[str, Any]:
               for r, a in pairs if a.status not in ("exact", "legacy")]
     return {"registry": JobRegistry(cfg.topics).fingerprint, "facts": len(pairs),
             "publishable": sum(a.publishable for _, a in pairs), "by_status": dict(sorted(counts.items())), "detail": detail}
+
+
+DEFERRED = ("ambiguous", "cross_generation", "unknown", "no_generation")
+
+
+def deferred(cfg: Any, conn: sqlite3.Connection, source: str | None = None) -> dict[int, str]:
+    """{fact id: reason} for v2 facts with no job in their generation (Task 15). Verifying them costs model calls for
+    claims that cannot publish anywhere, so `verify` skips them and the completeness census does not expect them.
+    Nothing is stored: the decision is re-derived on every call, so adding the job to topics.yaml (or a changed
+    routing rule) requeues the fact for verification. Uses the same year grounding and routing as `export.load_rows`
+    and `assign_rows`; `verify.defer_unmatched: false` turns it off. Legacy (v1) facts are never deferred."""
+    from . import generations
+    from .grounding import grounded_years, post_bodies
+    from .schemas import Fact
+    if not cfg.verify.get("defer_unmatched", True):
+        return {}
+    registry, gl = JobRegistry(cfg.topics), generations.load(cfg)
+    out: dict[int, str] = {}
+    for fid, raw, text, sid in conn.execute(
+            "SELECT f.id, f.fact_json, c.text, t.source_id FROM facts f JOIN chunks c ON c.id=f.chunk_id "
+            "JOIN threads t ON t.id=f.thread_id WHERE coalesce(json_extract(f.fact_json, '$.extraction_version'), 1) >= 2 "
+            "AND (? IS NULL OR t.source_id=?) ORDER BY f.id", (source, source)):
+        fact = Fact.model_validate_json(raw)
+        years = grounded_years(fact.years, post_bodies(text, fact.posts) or text)
+        gid, why = generations.route(years, generations.source_generation(cfg, sid), gl, f"{fact.title} {fact.topic}")
+        if gid is None:
+            out[fid] = f"no_generation: {why}"
+            continue
+        a = registry.assign(fact.topic, fact.category, gid)
+        if a.status in DEFERRED:
+            out[fid] = f"{a.status}: {a.reason}"
+    return out

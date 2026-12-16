@@ -1,6 +1,13 @@
 # Project status
 
-**Updated** 2026-12-15 · Phase 1 on the separate implementation branch
+**Updated** 2026-12-16 · Phase 2 Task 08 and Phase 3 Task 15 on branch `phase-2-provenance` (not merged)
+
+Task 08 (closed-list job identity, `xw jobs`) and Task 15 (profiling, deferral of v2 facts with no job, SQL-limited
+queues, stage leases, schema 4) are recorded in [PHASE-2-IMPLEMENTATION.md](PHASE-2-IMPLEMENTATION.md) and
+[PHASE-3-IMPLEMENTATION.md](PHASE-3-IMPLEMENTATION.md). On the frozen production snapshot, export went from 513 s to
+42 s of CPU and QA from 478 s to 58 s, with byte-identical previews. The suite passed 277 tests. No production database
+was written, nothing was published, and no live LLM run was done. Phase 2 Tasks 09–14 and Phase 3 Tasks 16–21 remain.
+
 
 See the [Phase 1 engineering record](PHASE-1-IMPLEMENTATION.md) for measurements, per-task tests,
 migration and host commands. Keep production on v1. The checked-in reports still contain rejected

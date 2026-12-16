@@ -14,6 +14,7 @@ procedure". Single-source safety-critical values stay labelled [Unverified] in t
 """
 from __future__ import annotations
 
+import functools
 import re
 from typing import Iterable
 
@@ -103,11 +104,28 @@ def _unit_near(flat: str, start: int, end: int) -> str | None:
     return None if unit == "bar" else unit
 
 
+_SIGN_END = re.compile(r"([+−-])\s*$")
+_NOT_A_SIGN_AFTER = re.compile(r"(?:\d\s*|[a-z])$")
+
+
+def _last_text(flat: str, end: int) -> int:
+    """Start of the window `flat[i:end]` holding the trailing whitespace before `end` and one character before it:
+    a pattern anchored at the end (`...\\s*$`) can only match inside it."""
+    i = end
+    while i > 0 and flat[i - 1].isspace():
+        i -= 1
+    return max(0, i - 1)
+
+
 def _signed(flat, match):
-    before = flat[:match.start()]
-    sign = re.search(r"([+−-])\s*$", before)
-    if sign and not re.search(r"(?:\d\s*|[a-z])$", before[:sign.start()]):
-        return sign[1].replace("−", "-") + match.group()
+    # Same patterns as searching all of `flat[:match.start()]`, applied only to the end window that can match
+    # (Task 15: the full-prefix search made every chunk quadratic in its numbers). test_profile_queues checks parity.
+    w = _last_text(flat, match.start())
+    sign = _SIGN_END.search(flat, w, match.start())
+    if sign:
+        at = sign.start()
+        if not _NOT_A_SIGN_AFTER.search(flat, _last_text(flat, at), at):
+            return sign[1].replace("−", "-") + match.group()
     return match.group()
 
 
@@ -116,8 +134,14 @@ _RANGE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:-|–|\bto\b)\s*(\d+(?:\.\d+)?)")
 
 def numbers_with_units(text: str) -> list[tuple[str, str | None]]:
     """(number, canonical unit or None) for every number in `text`."""
+    return list(_numbers_with_units(text))
+
+
+@functools.lru_cache(maxsize=2048)
+def _numbers_with_units(text: str) -> tuple[tuple[str, str | None], ...]:
+    # Pure in `text`; cached because every claim of a fact re-reads the same chunk (Task 15).
     flat = _flat(text)
-    return [(_signed(flat, m), _unit_near(flat, m.start(), m.end())) for m in _NUM.finditer(flat)]
+    return tuple((_signed(flat, m), _unit_near(flat, m.start(), m.end())) for m in _NUM.finditer(flat))
 
 
 def same_measures(a: str, b: str) -> bool:
