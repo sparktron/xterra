@@ -152,7 +152,26 @@ BEGIN
   DELETE FROM verdict_identity WHERE fact_id=OLD.fact_id AND claim_key=OLD.claim_key AND by=OLD.by;
 END;
 """
-MIGRATIONS = (SCHEMA, BINDINGS)
+# Version 3 (Task 08): each fact's job assignment, recorded beside the untouched fact by `xw jobs --record`.
+# Rows are history: a changed assignment supersedes the old row instead of overwriting it.
+JOBS = """
+CREATE TABLE IF NOT EXISTS job_assignments(
+  id INTEGER PRIMARY KEY,
+  fact_id INTEGER NOT NULL,
+  fact_hash TEXT NOT NULL,
+  generation TEXT,
+  job_id TEXT,
+  status TEXT NOT NULL,
+  proposed_category TEXT NOT NULL DEFAULT '',
+  proposed_title TEXT NOT NULL DEFAULT '',
+  reason TEXT NOT NULL DEFAULT '',
+  registry TEXT NOT NULL,
+  assigned_at TEXT NOT NULL,
+  superseded_at TEXT
+);
+CREATE UNIQUE INDEX IF NOT EXISTS job_assignment_current ON job_assignments(fact_id) WHERE superseded_at IS NULL;
+"""
+MIGRATIONS = (SCHEMA, BINDINGS, JOBS)
 
 
 def now() -> str:

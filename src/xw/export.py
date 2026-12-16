@@ -100,6 +100,7 @@ class FactRow:
     photos: int = 0   # `[image: ...]` markers in the fact's chunk when it is the author's guide (at most 10 per post kept)
     corrected: dict[str, str] = field(default_factory=dict)   # claim_key -> who reworded it (corrections.py)
     text: str = ""   # the chunk the fact came from
+    job: Any = None   # jobs.Assignment, set by `route_rows`
 
     @property
     def sid(self) -> str:
@@ -272,16 +273,26 @@ class Page:
     partial_items: int = 0
 
 
+def page_topic(row: FactRow, topics: TopicIndex, generation: str) -> Topic | None:
+    """The page a routed fact belongs on: its registry job (v2, see `jobs`), or the legacy fuzzy match (v1).
+    None for a v2 fact without a publishable job."""
+    if row.fact.extraction_version < 2:
+        return topics.resolve(row.fact.topic, row.fact.category, generation)
+    if row.job is None:   # not routed through `route_rows`: only an exact title and category match
+        return topics.seeded_topic(row.fact.topic, row.fact.category, generation)
+    job = row.job.job if row.job.publishable else None
+    if job is None or job.generation != generation:
+        return None
+    return next((t for t in topics.topics_for(generation) if t.seeded and t.category == job.category and t.slug == job.slug), None)
+
+
 def build_pages(rows: list[FactRow], topics: TopicIndex, generation: str = DEFAULT_GENERATION) -> dict[tuple[str, str], Page]:
     """Pages of one generation's section; `rows` must already be that generation's (see `route_rows`)."""
     pages: dict[tuple[str, str], Page] = {}
     for row in rows:
-        if row.fact.extraction_version >= 2:
-            topic = topics.seeded_topic(row.fact.topic, row.fact.category, generation)
-            if topic is None:
-                continue
-        else:
-            topic = topics.resolve(row.fact.topic, row.fact.category, generation)
+        topic = page_topic(row, topics, generation)
+        if topic is None:
+            continue
         pages.setdefault((topic.category, topic.slug), Page(topic)).rows.append(row)
     return pages
 
@@ -898,20 +909,17 @@ def _write(path: Path, text: str) -> None:
 
 
 def route_rows(cfg: Config, rows: list[FactRow]) -> tuple[dict[str, list[FactRow]], list[tuple[FactRow, str]]]:
-    """Split facts by generation (see `generations.route`): ({generation: rows}, [(row, why it publishes nowhere)])."""
-    gl = generations.load(cfg)
-    topics = TopicIndex(cfg.topics)
-    out: dict[str, list[FactRow]] = {g.id: [] for g in gl}
+    """Split facts by generation (see `generations.route`) and job (see `jobs`):
+    ({generation: rows}, [(row, why it publishes nowhere)]). Sets each row's `job`."""
+    from .jobs import assign_rows
+    out: dict[str, list[FactRow]] = {g.id: [] for g in generations.load(cfg)}
     unrouted: list[tuple[FactRow, str]] = []
-    for r in rows:
-        gid, why = generations.route(r.fact.years, generations.source_generation(cfg, r.source_id), gl,
-                                     f"{r.fact.title} {r.fact.topic}")
-        if gid and r.fact.extraction_version >= 2 and topics.seeded_topic(r.fact.topic, r.fact.category, gid) is None:
-            unrouted.append((r, "no matching topic in the closed job list"))
-        elif gid:
-            out[gid].append(r)
+    for r, a in assign_rows(cfg, rows):
+        r.job = a
+        if a.publishable:
+            out[a.generation].append(r)
         else:
-            unrouted.append((r, why))
+            unrouted.append((r, a.reason))
     return out, unrouted
 
 
@@ -1058,7 +1066,7 @@ def build_diagram_report(rows: list[FactRow], topics: TopicIndex, g: Generation,
     items: set[tuple[str, str, str, bool]] = set()
     withheld = []
     for row in rows:
-        title = topics.resolve(row.fact.topic, row.fact.category, g.id).title
+        title = page_topic(row, topics, g.id).title
         for i, url in enumerate(row.fact.diagram_links):
             ok, tag, why = gate(row, f"diagram:{i}", policy)
             if row.grounding["diagrams"][i] and ok:
@@ -1099,11 +1107,11 @@ def build_interchange_model(rows: list[FactRow], topics: TopicIndex, g: Generati
         if other_marker(" ".join(row.fact.shared_platform), g, gl):
             why = "names another generation"
         if why or not ok:
-            withheld.append({"topic": topics.resolve(row.fact.topic, row.fact.category, g.id).title,
+            withheld.append({"topic": page_topic(row, topics, g.id).title,
                              "source_id": row.sid,
                              "fact_id": row.id, "claim_key": "platform", "why": why})
         else:
-            grouped[topics.resolve(row.fact.topic, row.fact.category, g.id).title].append(row)
+            grouped[page_topic(row, topics, g.id).title].append(row)
     items = []
     for title in sorted(grouped):
         rs = grouped[title]
@@ -1307,7 +1315,7 @@ def build_source_report(conn: sqlite3.Connection, rows: list[FactRow], topics: T
            WHERE t.id IN ({','.join('?' * len(tids))}) ORDER BY t.id""", tids).fetchall() if tids else []
     topics_by_thread: dict[int, set[str]] = defaultdict(set)
     for row in rows:
-        topics_by_thread[row.thread_id].add(topics.resolve(row.fact.topic, row.fact.category, g.id).title)
+        topics_by_thread[row.thread_id].add(page_topic(row, topics, g.id).title)
     return SourceReportModel([
         {"id": f"t{r['id']}", "source_id": r["source_id"], "url": r["url"], "thread_title": r["title"],
          "author_handle": r["author"], "date_posted": r["posted"], "date_scraped": r["scraped"], "type": r["kind"],

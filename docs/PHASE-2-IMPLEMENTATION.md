@@ -1,0 +1,66 @@
+# Phase 2 implementation record (provenance)
+
+Branch `phase-2-provenance`, worktree `/home/mythos/repos/xterra-phase2`, started from `phase-1-integrity` 4a4d490.
+Living record; facts below are verified unless marked inference or untested.
+
+## Baseline (verified 2026-12-15)
+
+- `pytest`: 250 passed, 30.0 s wall. `scripts/phase1_smoke.sh` against the local LM Studio server: exit 0, qa passed.
+- `xw census` on production (read-only): every Phase 1 handoff number matched (2,397 threads; 2,584 chunks; 1,520 pending;
+  3,110 v1 facts; 23,915 expected claims; 1,334 missing incl. 1,328 diagram; 6 failed; 119 accepted / 27 pending
+  corrections; 46 thread errors; overlap 40). Schema version 1 on production and all three pilot databases.
+- Work runs on sqlite-backup snapshots of production and the attribution (`candidate`), `control` and `guarded` pilots in
+  the session scratchpad; no production file was written.
+
+## Checklist
+
+| Task | State |
+|---|---|
+| 08 Deterministic job identity and routing | done (this commit) |
+| 09 Source collection and refresh | not started |
+| 10 Source revisions and normalized posts | not started |
+| 11 Evidence-preserving chunks | not started |
+| 12 Unified evidence selection and attribution | not started |
+| 13 Review identity and human decisions | not started |
+| 14 Factory spec applicability | not started |
+
+## Task 08
+
+**Implemented.** `src/xw/jobs.py`: `JobRegistry` built from `topics.yaml`; job id `<generation>/<id or slug>` (an explicit
+`id:` survives a slug rename; duplicate ids refused); registry fingerprint. A v2 fact is assigned only by a unique exact
+normalized title (NFKC, casefold, whitespace, trailing punctuation) within its own generation: `exact`,
+`title_recovered` (category from the registry, the model's category kept), `ambiguous`, `cross_generation`, `unknown`;
+plus `no_generation`, `rejected` and `legacy` (v1 keeps fuzzy `TopicIndex.resolve`, so v1 output does not move). No fuzzy
+matching decides v2 publication. `export.route_rows` assigns once per row (`FactRow.job`); `page_topic` replaces the
+scattered `topics.resolve` calls in the page builder, diagram, interchange and source reports and the review queue, so
+every consumer places a fact on the same page. New v2 claim `job` (in `review.CLAIM_KEY`): a reviewer reject or local
+`unsupported`/`decoy_failed` quarantines the fact; a missing verdict rejects nothing (placement was never a claim before).
+Migration 3 adds `job_assignments` (history rows, current row unique per fact, bound to a hash of `fact_json`);
+`xw jobs [--record] [--detail]` reports and records without touching facts.
+
+**Replay (verified, isolated copies, Phase 1 code vs this branch):**
+
+| Pilot | Phase 1 routed | Task 08 routed | Recovered | Unknown |
+|---|---|---|---|---|
+| attribution (candidate) | 119 / 141 | 131 / 141 | 12 | 10 ("none of these") |
+| guarded | 105 / 125 | 114 / 125 | 9 | 11 |
+| control | 132 / 147 | 143 / 147 | 11 | 4 |
+
+Both previews pass `qa --preview`; curated `vehicle/` pages unchanged. Fact 3564 is withheld (its `complete` and summary
+claims are `unsupported`), fact 3565 publishes marked `[Partial]` on `first-gen/bumpers-armor`, as the review predicted.
+
+**Semantic audit of the 12 recovered attribution facts (manual reading of summaries; judgement, not a test):** 9 belong
+(tire-size facts 3560/3566-3568, 3616 steering linkage, 3624 fuse maps, 3675 fuel pump, 3685 shackles, 3564 gap guards
+near the bumper). 3565 (heat-shield rattle damped with fuel line) does **not** belong on bumpers; 3591 (power steering
+pump reseal) and 3597 (wheel squeal cured by tire pressure) are marginal. Title recovery cannot detect this: the model
+picked the title itself. The `job` claim is the mechanism to catch it once verified or reviewed; it has not been run on
+the pilots (no model work done for Task 08).
+
+**Tests:** `tests/test_jobs.py` (17 cases) written first (failed on import), now pass; full suite 267 passed.
+
+## Reproduction
+
+```bash
+PYTHONPATH=src .venv/bin/python -m xw.cli --root <copy> jobs --detail
+PYTHONPATH=src .venv/bin/python -m xw.cli --root <copy> export --preview <new dir> && ... qa --preview <same dir>
+```

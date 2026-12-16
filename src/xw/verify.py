@@ -60,6 +60,9 @@ def claims_for_fact(fact: Fact) -> list[tuple[str, str]]:
     if fact.outcome and fact.outcome.status != "unknown":
         duration = f" (follow-up: {fact.outcome.duration})" if fact.outcome.duration else ""
         out.append(("outcome", f"The source reports that this fix {fact.outcome.status}{duration}."))
+    if fact.extraction_version >= 2 and fact.topic.strip():
+        # the page a v2 fact lands on (Task 08); a rejected `job` claim sends the fact to the unrouted queue
+        out.append(("job", f"This report is about the job \"{fact.topic.strip()}\": " + (fact.summary or "")))
     if fact.posts:
         out.append(("posts", "The supplied post bodies support this report: " + (fact.summary or fact.topic)))
     out += [(f"symptom:{i}", t) for i, t in enumerate(fact.symptoms)]
