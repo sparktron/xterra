@@ -337,6 +337,19 @@ def cmd_reset_source(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_jobs(args: argparse.Namespace) -> int:
+    import json as _json
+    from .jobs import record_assignments, routing_report
+    cfg, conn = _open(args)
+    report = routing_report(cfg, conn)
+    if args.record:
+        report["recorded"] = record_assignments(cfg, conn)
+    if not args.detail:
+        report.pop("detail")
+    print(_json.dumps(report, indent=2, ensure_ascii=False))
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="xw", description="Xterra wiki research pipeline (local LLM)")
     p.add_argument("--root", help="repo root (default: current directory, or $XW_ROOT)")
@@ -345,6 +358,10 @@ def build_parser() -> argparse.ArgumentParser:
     census = sub.add_parser("census", help="read-only JSON manifest of database and saved artifacts")
     census.add_argument("--calls", help="optional matching pilot call log")
     census.set_defaults(fn=command)
+    jb = sub.add_parser("jobs", help="job routing report: each fact's closed-list assignment (Task 08)")
+    jb.add_argument("--record", action="store_true", help="store current assignments in job_assignments (history kept)")
+    jb.add_argument("--detail", action="store_true", help="list every non-exact assignment")
+    jb.set_defaults(fn=cmd_jobs)
 
     sub.add_parser("init", help="create data dir + database and load sources").set_defaults(fn=cmd_init)
     d = sub.add_parser("doctor", help="check Python, config, GPU and the LLM server")

@@ -29,14 +29,14 @@ from typing import Any
 from . import corrections
 from .config import Config
 from .db import now
-from .export import Policy, is_safety, load_rows, pending_spec_keys, route_rows
+from .export import Policy, is_safety, load_rows, page_topic, pending_spec_keys, route_rows
 from .grounding import safety_values
 from .topics import TopicIndex
 from .verify import DECOY_FAILED, claims_for_fact
 
 REVIEW_VERDICTS = ("approve", "reject", "needs_human")
 CLAIM_KEY = re.compile(r"^(summary|symptom:\d+|step:\d+|complete|tool:\d+|tip:\d+|mistake:\d+|spec:\d+|part:\d+|dtc:\d+"
-                       r"|diagram:\d+|spec-map:\d+|applies|platform|difficulty|time|kind|condition:\d+|outcome|posts)$")
+                       r"|diagram:\d+|spec-map:\d+|applies|platform|difficulty|time|kind|condition:\d+|outcome|posts|job)$")
 _PROSE = {"step": "steps", "tip": "tips", "mistake": "mistakes", "symptom": "symptoms", "tool": "tools"}
 
 INSTRUCTIONS = (
@@ -121,7 +121,7 @@ def build_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, tr
     for r in rows:
         if r.id not in gen_of:
             continue
-        topic = topics.resolve(r.fact.topic, r.fact.category, gen_of[r.id])
+        topic = page_topic(r, topics, gen_of[r.id])
         text = r.text
         evidence = {f"spec:{i}": s.evidence for i, s in enumerate(r.fact.specs)} | {f"part:{i}": p.evidence for i, p in enumerate(r.fact.parts)}
         for key, claim in claims_for_fact(r.fact):
