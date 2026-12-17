@@ -172,6 +172,15 @@ The local model is not trusted. Each item names the guarding test, or says none 
   changed claim or evidence as stale. `review-apply --by human` goes only through `triage.decide`; decisions follow the
   shown (corrected) text across re-extraction; `summarize --redo` drops every verdict whose claim text changed.
   Tests: `tests/test_review_identity.py`.
+- **One factory comparison, keyed on application and stated years** (Task 14). Pages, the pending-safety comparison
+  and disputes all use `spec_compare.identify`/`compare` (component, measure, variant, the claim's stated years).
+  A comparison needs the store to cover every stated year; overlap never extends coverage. Two keys of one application
+  dispute when their year sets share a year (`spec_compare.disputed`), not only when the tuples are equal. A store
+  value whose variant names a designation the page prints (C200, M226, R180A, TX15B) must sit on that designation's
+  line (`manual._row_bound`), so a neighbouring table cell does not verify it. Case-specific notes live in
+  `facts/references/comparison-notes.json`, each with a `basis` and the `input_sha256` of what it judged; a changed
+  item, sheet cell or drawing candidate drops the note. The torque sheet's store and drawing comparisons are separate
+  fields and columns. Tests: `tests/test_factory_applicability.py`.
 - **Wiki scope years (`scope.years: [2000, 2016]`) are `[Unverified]`.** Facts stating only years outside it are dropped
   (`test_out_of_scope_years_are_dropped`); do not tighten the range without a source.
 - **Each generation is a completely separate section** (decided 2026-10-20: the first-gen WD22 and second-gen N50 "are

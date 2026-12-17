@@ -6,8 +6,16 @@ from dataclasses import dataclass
 from decimal import Decimal
 from typing import Iterable
 
-from .known_facts import numeric
 from .manual import ManualFact
+
+
+def numeric(value: str) -> Decimal | None:
+    if re.fullmatch(r"\d+(?:\.\d+)?", value):
+        return Decimal(value)
+    mixed = re.fullmatch(r"(\d+)[ -](\d+)/(\d+)", value)
+    if mixed and int(mixed[3]):
+        return Decimal(mixed[1]) + Decimal(mixed[2]) / Decimal(mixed[3])
+    return None
 
 
 @dataclass(frozen=True)
@@ -66,6 +74,14 @@ def identify(item: str, evidence: str, source: str, years: tuple[int, ...],
             if identifier and f" {identifier} " in context and f" {identifier} " in f" {words(source)} ":
                 return SpecKey(component, metric, variant, years)
     return None
+
+
+def application(item: str, evidence: str, source: str, engines: list[str], manual: Iterable[ManualFact],
+                proposed: tuple[str, str, str] | None = None) -> tuple[str, str, str] | None:
+    """The (component, measure, variant) an item names, ignoring model years. Used only to show which factory
+    rows exist; a comparison still needs `identify` with the claim's own stated years."""
+    key = identify(item, evidence, source, (0,), engines, manual, proposed)
+    return (key.component, key.measure, key.variant) if key else None
 
 
 def _identify_label(label: str, evidence: str, source: str, years: tuple[int, ...],
@@ -170,3 +186,21 @@ def compare(key: SpecKey | None, value: str, unit: str, manual: Iterable[ManualF
     citations = [{"value": f.value, "unit": f.unit, "citation": f.citation,
                   "year": f.year, "variant": f.variant} for f in relevant]
     return result, citations
+
+
+def disputed(values: dict[SpecKey, set[tuple[str, str]]]) -> set[SpecKey]:
+    """Keys whose application (component, measure, variant) has disagreeing values in a shared model year.
+    Year sets need only overlap: a 2013 report and a 2012-2013 report of one application are compared.
+    Overlap never widens what either key covers, and keys with no year in common never dispute."""
+    groups: dict[tuple[str, str, str], list[SpecKey]] = {}
+    for key in values:
+        groups.setdefault((key.component, key.measure, key.variant), []).append(key)
+    result = set()
+    for keys in groups.values():
+        for a in keys:
+            for b in keys:
+                if a != b and not set(a.years) & set(b.years):
+                    continue
+                if any(not equivalent(x, y) for x in values[a] for y in values[b] if x != y):
+                    result.update({a, b})
+    return result

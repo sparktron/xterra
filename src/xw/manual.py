@@ -110,7 +110,23 @@ def _contains(value: str, page: str) -> bool:
     return bool(re.search(pattern, page.casefold()))
 
 
+_DESIGNATION = re.compile(r"\b[A-Z]{1,3}\d{2,3}[A-Z]{0,2}\b")
+
+
+def _row_bound(fact: Measurement, page: str) -> bool:
+    """A table value belongs to its own row. When the variant names a designation the page prints (C200,
+    M226, R180A, TX15B), the value must sit on a line carrying that designation, not in a neighbouring row."""
+    codes = _DESIGNATION.findall(fact.variant.split(",", 1)[0])
+    code = codes[0] if len(codes) == 1 else ""
+    if not code or not re.search(rf"\b{code}\b", page):
+        return True
+    value = rf"(?<![\d./-]){re.escape(fact.value)}(?![\d/])"
+    return any(re.search(rf"\b{code}\b", line) and re.search(value, line) for line in page.splitlines())
+
+
 def text_grounded(fact: Measurement, page: str) -> bool:
+    if fact.measure not in {"part-number", "dtc", "fluid-type"} and not _row_bound(fact, page):
+        return False
     if fact.measure == "part-number":
         return part_grounded(fact.value, page)
     if fact.measure == "dtc":

@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 import re
 
-from .known_facts import cell
+from .known_facts import cell, load_notes, note_hash
 from .spec_compare import equivalent
 
 _FILE = "facts/references/xterra-torque-sheet.json"
@@ -46,6 +46,13 @@ def records(snapshot):
                                    source=f"{chr(65+col)}{n}", gid=tab["gid"], context=raw)
 
 
+def cell_input(row: dict, candidate: dict) -> dict:
+    """What a reviewed note about one spreadsheet cell and one drawing candidate judged."""
+    return {"source": row["source"], "section": row["section"], "item": row["item"], "value": row["value"],
+            "unit": row["unit"], "context": row["context"],
+            "candidate": {name: candidate.get(name) for name in ("value", "unit", "citation")}}
+
+
 def report(root: Path, systems, generated):
     path = root / _FILE
     if not path.is_file():
@@ -55,6 +62,7 @@ def report(root: Path, systems, generated):
               if f.measure == "torque" and f.status != "drawing"]
     diagram_path = root / "facts/references/torque-diagram-review.json"
     diagrams = json.loads(diagram_path.read_text()) if diagram_path.is_file() else {}
+    notes = load_notes(root)
     rows = []
     for row in records(snapshot):
         name = row["item"].strip().lower()
@@ -63,32 +71,36 @@ def report(root: Path, systems, generated):
         value = re.fullmatch(r"(\d+(?:\.\d+)?)\s*(?:lb)?", row["value"])
         row["manual"] = [dict(value=f.value, unit=f.unit, citation=f.citation, variant=f.variant)
                          for f in candidates]
-        row["status"] = "Investigate — no mapped factory record"
+        # The factory store and the drawing candidates are compared separately and never overwrite each other.
+        factory = "Investigate — no mapped factory record"
         if candidates and value:
             agrees = all(equivalent((value[1], row["unit"]), (f.value, f.unit)) for f in candidates)
-            row["status"] = ("Candidate numeric agreement" if agrees else "Potential discrepancy")
-            row["status"] += " — applicability unverified"
+            factory = ("Candidate numeric agreement" if agrees else "Potential discrepancy")
+            factory += " — applicability unverified"
             if row["year"] and not any(str(f.year) == str(row["year"]) for f in candidates):
-                row["status"] += " (different model year)"
-        if "M225" in row["section"]:
-            row["status"] = "Investigate — axle designation M225 needs confirmation"
+                factory += " (different model year)"
+        row["factory_comparison"] = factory
         key = row["source"] + (":" + row["value"] if row["source"] == "A111" else "")
-        row["diagram_candidates"] = diagrams.get(key, [])
-        if row["diagram_candidates"]:
-            comparisons = []
-            for candidate in row["diagram_candidates"]:
-                if candidate["value"] == "Not specified":
-                    result = "Not specified"
-                else:
-                    sheet_value = re.sub(r"\s*lb$", "", row["value"]).strip()
-                    result = ("Numeric match" if equivalent((sheet_value, row["unit"]), (candidate["value"], candidate["unit"])) else "Potential discrepancy")
-                    if key in {"A5", "G37"}:
-                        result = "Rounded match (135 N·m)"
-                candidate["comparison"] = result
-                comparisons.append(result)
-            row["status"] = " / ".join(dict.fromkeys(comparisons)) + " — human review pending"
-            if "M225" in row["section"]:
-                row["status"] += "; M225 label conflicts with M226 manual"
+        row["diagram_candidates"] = [dict(c) for c in diagrams.get(key, [])]
+        comparisons = []
+        for candidate in row["diagram_candidates"]:
+            note = notes.get(note_hash("torque-cell", cell_input(row, candidate)))
+            if note:
+                result = note["comparison"]
+                candidate["basis"] = note["basis"]
+            elif candidate["value"] == "Not specified":
+                result = "Not specified"
+            else:
+                sheet_value = re.sub(r"\s*lb$", "", row["value"]).strip()
+                result = ("Numeric match" if equivalent((sheet_value, row["unit"]), (candidate["value"], candidate["unit"]))
+                          else "Potential discrepancy")
+            candidate["comparison"] = result
+            comparisons.append(result)
+        row["drawing_comparison"] = (" / ".join(dict.fromkeys(comparisons)) + " — human review pending"
+                                     if comparisons else "")
+        label = notes.get(note_hash("torque-section", row))
+        row["label_note"] = label["note"] if label else ""
+        row["status"] = "; ".join(filter(None, [row["drawing_comparison"] or factory, row["label_note"]]))
         row["url"] = f'{snapshot["url"]}#gid={row["gid"]}&range={row["source"]}'
         rows.append(row)
     lines = [generated, "# Secondary torque reference — investigation queue", "",
@@ -97,13 +109,19 @@ def report(root: Path, systems, generated):
              "The factory manual takes precedence. Numeric agreement alone does not establish model-year, variant or fastener applicability.",
              "Investigate discrepancies against the original manual page, thread condition, lubrication, replacement requirements and tightening sequence. Do not substitute a DIY torque on this evidence alone.",
              "", f'Snapshot modified: {snapshot["modified_time"]}.', "",
-             "| Section | Fastener | Sheet value | Stated year | Source | Factory candidate | Review status |",
-             "|---|---|---|---|---|---|---|"]
+             "Store comparisons use the page-cited factory store. Drawing candidates are unconfirmed readings of "
+             "manual drawings, compared separately and pending human review.", "",
+             "| Section | Fastener | Sheet value | Stated year | Source | Factory store | Store comparison "
+             "| Drawing candidate | Drawing comparison |",
+             "|---|---|---|---|---|---|---|---|---|"]
     for row in rows:
         factory = "; ".join(f'{f["value"]} {f["unit"]} ({f["citation"]}; {f["variant"]})' for f in row["manual"])
-        factory += ("; " if factory and row["diagram_candidates"] else "") + "; ".join(f' [Unverified] {f["value"]} {f["unit"]} ({f["citation"]}; {f["variant"]}; {f["comparison"]})' for f in row["diagram_candidates"])
+        drawings = "; ".join(f'[Unverified] {f["value"]} {f["unit"]} ({f["citation"]}; {f["variant"]}; {f["comparison"]})'
+                             for f in row["diagram_candidates"])
+        drawing = "; ".join(filter(None, [row["drawing_comparison"], row["label_note"]]))
         vals = [row["section"], row["item"], f'{row["value"]} (column unit: {row["unit"]})', row["year"] or "Not stated",
-                f'[{row["source"]}]({row["url"]})', factory or "Not mapped", row["status"]]
+                f'[{row["source"]}]({row["url"]})', factory or "Not mapped", row["factory_comparison"],
+                drawings or "None", drawing or "None"]
         lines.append("| " + " | ".join(cell(str(v)) for v in vals) + " |")
     return {"torque-reference.md": "\n".join(lines)+"\n",
             "torque-reference.json": json.dumps(rows, ensure_ascii=False, indent=2)+"\n"}
