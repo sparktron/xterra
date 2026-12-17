@@ -650,7 +650,7 @@ def test_llm_failure_stops_cleanly_and_chunks_stay_pending(cfg, conn, tmp_path):
 
 
 def test_blocked_source_does_not_stop_the_run(cfg, conn):
-    conn.execute("UPDATE sources SET config_json=? WHERE id='thenewx'", (json.dumps({"seeds": ["https://wall.invalid/forums/"]}),))
+    conn.execute("UPDATE sources SET config_json=? WHERE id='thenewx'", (json.dumps({"seeds": ["https://www.thenewx.org/forums/wall.1/"]}),))
     conn.commit()
 
     def handler(req):

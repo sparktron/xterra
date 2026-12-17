@@ -147,6 +147,10 @@ The local model is not trusted. Each item names the guarding test, or says none 
 - **Blocks are signaled by authentication/authorization responses.** HTTP 401, 402, or 403 mark a source blocked.
   The crawler proceeds directly without robots.txt enforcement and does not attempt workarounds like header spoofing,
   proxies, mirrors, or cache fallbacks when a site refuses automated access. Tests: `tests/test_fetch.py`.
+- **One collection policy** (Task 09). No request without `crawl.contact` (`fetch.PolicyError`); a source's seeds and
+  thread URLs must be http(s) on its own site (`crawl.validate_source`) and discovery never leaves that site; every
+  physical request (redirect hops, 429/503 retries) is throttled and counted for its own host, and backoff is per host.
+  Tests: `tests/test_collection.py`.
 - **Wiki scope years (`scope.years: [2000, 2016]`) are `[Unverified]`.** Facts stating only years outside it are dropped
   (`test_out_of_scope_years_are_dropped`); do not tighten the range without a source.
 - **Each generation is a completely separate section** (decided 2026-10-20: the first-gen WD22 and second-gen N50 "are

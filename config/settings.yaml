@@ -32,6 +32,9 @@ crawl:
   max_forum_depth: 3      # subforum depth from the seeds
   max_fetches_per_source: 150
   max_fetches_primary: 400
+  max_listing_fetches: 60     # listing pages per source per run; budgets count every request and reset each run
+  listing_ttl_h: 24           # a cached forum listing expires after this long and is re-requested conditionally
+  negative_ttl_h: 168         # a cached 404/410 expires after this long
   respect_robots: false   # crawler does not enforce robots.txt; sites are crawled directly
   # A site answering these status codes means "no automated access". The source is marked blocked.
   # Only use the strongest authentication/authorization responses (401, 402, 403) as stop signals.

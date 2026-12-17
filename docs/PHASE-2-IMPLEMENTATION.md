@@ -16,8 +16,8 @@ Living record; facts below are verified unless marked inference or untested.
 
 | Task | State |
 |---|---|
-| 08 Deterministic job identity and routing | done (this commit) |
-| 09 Source collection and refresh | not started |
+| 08 Deterministic job identity and routing | done (fc2f40c) |
+| 09 Source collection and refresh | done |
 | 10 Source revisions and normalized posts | not started |
 | 11 Evidence-preserving chunks | not started |
 | 12 Unified evidence selection and attribution | not started |
@@ -57,6 +57,44 @@ picked the title itself. The `job` claim is the mechanism to catch it once verif
 the pilots (no model work done for Task 08).
 
 **Tests:** `tests/test_jobs.py` (17 cases) written first (failed on import), now pass; full suite 267 passed.
+
+## Task 09
+
+**Implemented.** One collection policy in `fetch.Fetcher` and `crawl.discover`:
+- No network request without `crawl.contact`: `fetch.PolicyError` is raised before anything is sent (a cached page needs
+  no contact). `xw collect`/`xw run` stop with exit 2 and leave the source `queued`.
+- `crawl.validate_source`: known adapter, http(s) base URL, every seed and thread URL http(s) and on the source's site.
+  A violation raises `SourceInvalid` before any request and the source is marked `failed`. A source with no inputs
+  is valid and `inspect_source` reports "no seeds or thread_urls configured" (zero-yield), separate from
+  "no threads discovered".
+- Throttle, backoff and counts per host and per physical request: each redirect hop and each 429/503 retry waits for its
+  own host's delay, increments `Fetcher.requests[host]` and the source's counter. The 429/503 run is counted per host,
+  so three on one host block that host only. An injectable `clock` makes this testable.
+- Budgets are per run and per kind: `crawl.max_listing_fetches` (60) for listings, `max_fetches_*` for thread pages.
+  `sources.fetch_count`/`listing_count` keep lifetime physical-request totals; `reset-source` clears both.
+- Expiring caches: listings re-requested after `crawl.listing_ttl_h` (24), 404/410 after `crawl.negative_ttl_h` (168);
+  thread pages are kept until an explicit refresh. A re-request sends `If-None-Match`/`If-Modified-Since` when the
+  stored response had an ETag/Last-Modified; a 304 reuses the cached copy. A missing cache file is a cache miss.
+- Discovery stays on the source's site (thread stubs, subforums and next pages) and keeps its frontier in the new
+  `frontier` table: a run stopped by its budget resumes where it stopped; a revisited page ends that forum's walk with a
+  log line ("pagination returns to a walked page"); a finished pass starts again from the seeds.
+- Migration 5 `COLLECTION`: `fetches.kind/etag/last_modified`, `sources.listing_count`, `frontier`. `db.connect` skips
+  an `ADD COLUMN` whose column exists, so adopting an unversioned database (which replays every migration) still works.
+- Unchanged: 401/402/403 stop after one request (now also asserted in `test_collection.py`), the challenge check, no
+  robots enforcement by default, no retry through another collector.
+
+**Validation (verified):** migration 5 on a copy of the production snapshot: 1.1 s, version 5, 2,560 fetch rows kept
+(all `kind='thread'` because the old rows don't record kind; listing expiry depends on `max_age`, not the column).
+`validate_source` passes for all 7 configured sources. No live request was made.
+
+**Tests:** `tests/test_collection.py` (14 cases: contact, cache without contact, two hosts, redirect-hop throttling,
+401/402/403, stale listing with 304, negative expiry, missing cache file, separate per-run budgets, off-site stubs and
+pagination, frontier resume and cycle, validation, no-inputs zero-yield) written first and failing on import; now pass.
+`test_blocked_source_does_not_stop_the_run` moved its seed onto the source's site (an off-site seed is now refused before
+the 402 could be seen). Full suite 292 passed.
+
+**Not run:** any live crawl; conditional refresh against a real forum (whether the forums send ETag/Last-Modified is
+unknown).
 
 ## Reproduction
 

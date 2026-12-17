@@ -1,4 +1,5 @@
 """Completion is a property of the remaining work, independent of call counts."""
+import json
 from dataclasses import dataclass
 from enum import Enum
 
@@ -36,6 +37,12 @@ def inspect_source(cfg, conn, sid, crawl_only=False):
     if "queued" in threads or "skipped" in threads:
         return StageResult(sid, State.INCOMPLETE, "unread threads")
     if not chunks:
+        if not threads:
+            row = conn.execute("SELECT type, config_json FROM sources WHERE id=?", (sid,)).fetchone()
+            cfgj = json.loads(row["config_json"] or "{}") if row else {}
+            if row and row["type"] != "manual" and not cfgj.get("seeds") and not cfgj.get("thread_urls"):
+                return StageResult(sid, State.EMPTY, "no seeds or thread_urls configured")
+            return StageResult(sid, State.EMPTY, "no threads discovered")
         return StageResult(sid, State.EMPTY, "no usable chunks")
     if not crawl_only:
         if "pending" in chunks:
