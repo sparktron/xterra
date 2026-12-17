@@ -13,7 +13,8 @@ from pydantic import ValidationError
 from .config import Config
 from .crawl import is_guide_chunk
 from .db import now
-from .grounding import POST_HEADER, dtc_grounded, grounded_terms, grounded_years, ground_fact, has_long_overlap, post_bodies, same_measures
+from .evidence import select
+from .grounding import POST_HEADER, dtc_grounded, grounded_terms, grounded_years, ground_fact, has_long_overlap, same_measures
 from .llm import LLM, LLMError
 from .manual import load_store
 from .schemas import MAX_FACTS, Extraction, Fact, extraction_schema, remove_blank_items
@@ -320,10 +321,10 @@ def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: Top
                     fact.extraction_version = 2
                     fact.title = fact.topic
                     fact.posts = sorted(set(fact.posts))
-                    cited = post_bodies(source, fact.posts)
-                    if cited is None:
-                        fact.posts = []
-                    source = cited if cited is not None else POST_HEADER.sub("", source)
+                    # an invalid or ambiguous citation is kept as given: every later stage sees it as such
+                    # (no attribution, posts claim unsupported) instead of mistaking it for "no citation"
+                    ev = select(source, fact.posts)
+                    source = ev.source if ev.attributed else POST_HEADER.sub("", source)
                 # Applicability metadata is only kept when the source text itself mentions it.
                 lo, hi = cfg.scope.years
                 stated = grounded_years(fact.years, source)

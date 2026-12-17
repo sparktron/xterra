@@ -20,7 +20,8 @@ from typing import Any, Callable
 
 from .config import Config
 from .db import now
-from .grounding import post_bodies, spec_grounded
+from .evidence import select
+from .grounding import spec_grounded
 from .llm import LLM, LLMError
 from .schemas import Fact
 
@@ -300,11 +301,14 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
             continue
         stats = _new_stats()
         try:
-            cited = post_bodies(row["text"], fact.posts)
-            if fact.posts and cited is None:
+            # the cited posts with their headers, so the verifier sees who said what; an invalid or ambiguous
+            # citation is judged against the whole chunk and its posts claim is unsupported without a model call
+            ev = select(row["text"], fact.posts)
+            unattributed = bool(fact.posts) and not ev.attributed
+            if unattributed:
                 claims = [(key, claim) for key, claim in claims if key != "posts"]
-            verdicts = verify_claims(llm, system, cited or row["text"], claims, stats, runs=runs)
-            if cited is None and fact.posts and "posts" not in have[row["id"]]:
+            verdicts = verify_claims(llm, system, ev.labelled, claims, stats, runs=runs) if claims else {}
+            if unattributed and "posts" not in have[row["id"]]:
                 verdicts["posts"] = "unsupported"
         except LLMError as exc:
             failures += 1

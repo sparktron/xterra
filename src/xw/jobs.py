@@ -205,7 +205,8 @@ def deferred(cfg: Any, conn: sqlite3.Connection, source: str | None = None) -> d
     routing rule) requeues the fact for verification. Uses the same year grounding and routing as `export.load_rows`
     and `assign_rows`; `verify.defer_unmatched: false` turns it off. Legacy (v1) facts are never deferred."""
     from . import generations
-    from .grounding import grounded_years, post_bodies
+    from .evidence import select
+    from .grounding import grounded_years
     from .schemas import Fact
     if not cfg.verify.get("defer_unmatched", True):
         return {}
@@ -216,7 +217,7 @@ def deferred(cfg: Any, conn: sqlite3.Connection, source: str | None = None) -> d
             "JOIN threads t ON t.id=f.thread_id WHERE coalesce(json_extract(f.fact_json, '$.extraction_version'), 1) >= 2 "
             "AND (? IS NULL OR t.source_id=?) ORDER BY f.id", (source, source)):
         fact = Fact.model_validate_json(raw)
-        years = grounded_years(fact.years, post_bodies(text, fact.posts) or text)
+        years = grounded_years(fact.years, select(text, fact.posts).source)
         gid, why = generations.route(years, generations.source_generation(cfg, sid), gl, f"{fact.title} {fact.topic}")
         if gid is None:
             out[fid] = f"no_generation: {why}"

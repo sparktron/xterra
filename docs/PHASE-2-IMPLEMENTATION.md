@@ -19,8 +19,8 @@ Living record; facts below are verified unless marked inference or untested.
 | 08 Deterministic job identity and routing | done (fc2f40c) |
 | 09 Source collection and refresh | done (27de21d) |
 | 10 Source revisions and normalized posts | done (b026f87) |
-| 11 Evidence-preserving chunks | done |
-| 12 Unified evidence selection and attribution | not started |
+| 11 Evidence-preserving chunks | done (8091a66) |
+| 12 Unified evidence selection and attribution | done |
 | 13 Review identity and human decisions | not started |
 | 14 Factory spec applicability | not started |
 
@@ -146,7 +146,7 @@ post it holds; `build_chunks` returns the texts. Migration 7 `SPANS` adds `chunk
 - Packing runs from the first post, so posts added later move no earlier chunk (tested).
 - A post split into parts is headed `(part k of n)`, in order. A later post by the opening author is headed
   `(thread author)`, so the discussion chunk tells the author's answers from other replies. The headers still match
-  `grounding.post_bodies` and `POST_HEADER`.
+  `grounding.post_bodies` (replaced in Task 12 by `evidence.HEADER`) and `POST_HEADER`.
 - A pre-revision thread whose stored chunks quote exactly the posts of the new reading is adopted, chunks kept,
   even when today's chunker would cut it differently (`crawl._same_posts`). Re-chunking extracted threads is a
   re-extraction decision (Task 18), not a side effect of re-reading. A post whose words changed is still `revised`.
@@ -176,6 +176,53 @@ post it holds; `build_chunks` returns the texts. Migration 7 `SPANS` adds `chunk
 **Tests:** `tests/test_chunks.py` (8 cases) written first (failed at import), now pass. Full suite 312 passed.
 
 **Not run:** recall on unseen threads; token cost on multi-page threads; extraction of the newly kept posts (no GPU).
+
+## Task 12
+
+**Implemented.** `src/xw/evidence.py` is the one evidence selector. `select(chunk, posts, thread_author)` returns the
+citation status, the evidence text with and without post headers, the posts used and their authors. `grounding.post_bodies`
+and its private header regex are gone; a test fails if any stage selects evidence on its own.
+- **Four citation states.** Absent (no posts cited): the whole chunk, as before. Cited: the bodies of the cited posts
+  (all parts of a split post). Invalid: a cited post is missing or empty. Ambiguous: a post number appears twice with
+  different headers. The old code could not tell the last two from absent: extraction silently cleared an invalid
+  citation and every later stage read the whole chunk, so a fact could be judged and published on another speaker's
+  words. Now an invalid or ambiguous citation is kept as extracted, the verifier records `posts` as unsupported without
+  asking the model, and `export.gate` withholds every claim of that fact, even one a human approved. The review queue
+  skips it (nobody can say which posts back it).
+- **Speaker boundaries.** Any `### Post N ...` line is a boundary, anonymous headers included. The verifier and the
+  reviewer excerpt get the selected posts with their headers, so they see who said what; grounding gets the bodies.
+  Corrections (`corrections.apply`, `review.apply_reviews`) are checked against the cited posts only.
+- **Attribution.** `FactRow.author` is the writer of the cited posts when they share one known writer; for an absent
+  citation it is the one writer of the chunk, or the thread author when the chunk has no post headers (manual and
+  single-page sources). Otherwise it is "" and the fact counts as no one's independent report. Before, every fact took
+  the thread's opener, so one respondent replying in two threads counted as two independent openers.
+- **Outcomes are bound.** A condition or outcome note needs a valid citation, its `posts` verdict, and the fact's
+  summary published on the page (grounded, no copy, no safety value); it renders as
+  `Reported outcome: Worked, for: <summary> (post #3)` and is [Partial] if the action or citation is. `qa` re-selects
+  the evidence and refuses a note without an action, with posts that differ from the fact's, or whose action is not
+  grounded in the cited posts. Repeating the summary is verbose; a later layout can nest notes under their summary.
+
+**Validation (verified, preview export + qa on snapshot copies, Task 11 code vs Task 12 code):**
+- Production snapshot (v1 facts, no citations): 1,056 pages from 2,117 facts, 2,708 withheld, before and after; `qa`
+  passed both. No claim was added or withheld. The change is attribution: 1,766 source rows lose an author they never
+  had (multi-author chunks), 96 pages drop from `community-consensus` to `[Unverified]` with the single-report banner
+  (1,424 → 1,520 banners), 7 safety specs move from community-consensus to unconfirmed (still published, marked;
+  1,035 spec rows before and after), and `community-consensus` mentions fall 490 → 92. This is the predicted, fail-safe
+  cost of not crediting a reply to the thread's opener; measured authors per v1 fact: 2,655 from multi-author chunks,
+  55 single non-opener, 400 single opener.
+- Candidate snapshot (v2 facts with citations): 18 pages, 74 facts, 66 withheld, before and after; `qa` passed both.
+  Outcome notes 25 → 18: the three orphan outcomes the review named (facts 3576, 3619, 3660) and a fourth (3564), each
+  with an unsupported summary and posts, are gone; three more lost their action (one summary states a safety value,
+  two summaries carry an ungrounded number). Conditions stay 12, now each with its action. Two replies are now credited
+  to their writer instead of the opener (t2079).
+- Time: export 42.5 → 43.4 s, qa 59.5 → 59.8 s on the production copy (one run each; within noise).
+
+**Tests:** `tests/test_evidence.py` (10 cases) written first; 6 failed before integration, all pass. Updated
+`test_v2_uses_cited_post_body_and_queues_unknown_topic` (an invalid citation is now kept, `[99]`). Full suite 322 passed.
+
+**Not run:** the verifier on real data with the new labelled evidence (needs the GPU; the prompt is unchanged and only
+the text it is given now carries post headers); a measure of how many v1 facts would regain an author once re-extracted
+with citations (Task 18).
 
 ## Reproduction
 

@@ -43,7 +43,8 @@ import yaml
 from . import corrections
 from .config import Config
 from .crawl import is_guide_chunk
-from .grounding import clean_field, component_evidence, component_match, ground_fact, grounded_terms, grounded_years, post_bodies, safety_values, unit_grounded
+from .evidence import CITED, select
+from .grounding import clean_field, component_evidence, component_match, ground_fact, grounded_terms, grounded_years, safety_values, unit_grounded
 from .schemas import Fact
 from .topics import DEFAULT_GENERATION, Topic, TopicIndex
 from . import generations, known_facts, spec_compare
@@ -99,8 +100,10 @@ class FactRow:
     verdicts: Verdicts = field(default_factory=dict)
     photos: int = 0   # `[image: ...]` markers in the fact's chunk when it is the author's guide (at most 10 per post kept)
     corrected: dict[str, str] = field(default_factory=dict)   # claim_key -> who reworded it (corrections.py)
-    text: str = ""   # the chunk the fact came from
+    text: str = ""   # the fact's evidence (`evidence.select`): its cited posts, or the whole chunk
     job: Any = None   # jobs.Assignment, set by `route_rows`
+    citation: str = "absent"   # evidence.ABSENT | CITED | INVALID | AMBIGUOUS
+    labelled: str = ""   # the same evidence with its post headers, for a reviewer
 
     @property
     def sid(self) -> str:
@@ -109,7 +112,11 @@ class FactRow:
 
 def gate(row: FactRow, key: str, policy: Policy) -> tuple[bool, str, str]:
     """(publishable, review_tag, why_withheld). A human verdict decides alone, then Claude's, then the local verifier.
-    A corrected claim carries only its corrector's `corrected` mark: the other verdicts judged the old wording."""
+    A corrected claim carries only its corrector's `corrected` mark: the other verdicts judged the old wording.
+    A fact whose citation names a post the chunk lacks, or a number two posts share, has no known evidence: nothing
+    from it publishes, whoever approved it (a deterministic refusal, like an ungrounded value)."""
+    if row.fact.posts and row.citation != CITED:
+        return False, "", f"citation {row.citation}"
     if key in ("applies", "platform", "time"):
         f = row.fact
         fields = {"applies": f.trims + f.engines + f.drivetrain, "platform": f.shared_platform, "time": [f.est_time]}
@@ -240,13 +247,13 @@ def load_rows(conn: sqlite3.Connection, runs: int = 1) -> list[FactRow]:
     rows = []
     for r in conn.execute(q):
         fact, done = corrections.apply(Fact.model_validate_json(r["fact_json"]), r["thread_id"], r["chunk_text"], fixes)
-        cited = post_bodies(r["chunk_text"], fact.posts)
-        source = cited or r["chunk_text"]
+        ev = select(r["chunk_text"], fact.posts, r["author"] or "")
+        source = ev.source
         fact.years = grounded_years(fact.years, source)
         if fact.extraction_version >= 2:
             fact.engines = grounded_terms(fact.engines, source)
         v = {k: dict(x) for k, x in verdicts.get(r["id"], {}).items()}
-        if cited is None:
+        if not ev.attributed:
             v.pop("posts", None)
         for key, by in done.items():
             v[key] = {by: "corrected"}
@@ -254,9 +261,12 @@ def load_rows(conn: sqlite3.Connection, runs: int = 1) -> list[FactRow]:
             want = corrections.claim_hash(dict(claims_for_fact(fact))["complete"])
             v["complete"] = {by: d for by, d in v.get("complete", {}).items() if by != "local" and judged.get((r["id"], by)) == want}
         # grounding is recomputed (not read from facts.grounding_json) so tightened rules reach older facts, and corrections
-        rows.append(FactRow(r["id"], r["thread_id"], r["sid"], r["stype"], r["trust"], r["url"], r["title"], r["author"],
+        # the author is whoever wrote the evidence (a reply's writer, not the thread's opener); "" when unknown,
+        # and an unknown author never counts as an independent report
+        rows.append(FactRow(r["id"], r["thread_id"], r["sid"], r["stype"], r["trust"], r["url"], r["title"], ev.author,
                             r["posted"], fact, ground_fact(fact, source), v,
-                            source.count("[image:") if is_guide_chunk(r["chunk_text"]) else 0, done, source))
+                            source.count("[image:") if is_guide_chunk(r["chunk_text"]) else 0, done, source,
+                            citation=ev.status, labelled=ev.labelled))
     return rows
 
 
@@ -601,6 +611,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
         why = loose(text, r)
         return (False, "", why) if why else (True, tag, "")
 
+    actions: dict[int, tuple[str, bool]] = {}   # fact id -> its published summary: the action a report is about
     for r in rows:
         f, g, sid = r.fact, r.grounding, r.sid
         copied, nums = g["copied"], g["numbers"]
@@ -611,6 +622,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                 page.reviewed_items += _reviewed(tag)
                 summaries.append((f.summary, sid, tag == PARTIAL, _scope(r)))
                 contrib.add(r.id)
+                actions[r.id] = (f.summary, tag == PARTIAL)
             else:
                 drop(r, "summary", f.summary, why)
 
@@ -764,23 +776,33 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                   for r, steps, step_partial in proc]
     # Preserve procedure boundaries, attribution and applicability, including identical wording.
     field_notes = []
+    # Who reported it and in which posts is known only from a valid citation (`evidence.CITED`), and a condition or
+    # outcome publishes only beside the action it belongs to (the fact's published summary) and the posts it rests
+    # on: an outcome with neither told readers that something "worked" without saying what (Task 12).
     for r in rows:
         f = r.fact
-        if r.id not in contrib or f.extraction_version < 2:
+        if r.id not in contrib or f.extraction_version < 2 or r.citation != CITED:
             continue
+        posts_ok, posts_tag, _ = gate(r, "posts", policy)
+        action, action_partial = actions.get(r.id, ("", False))
+        bound = posts_ok and action and not safety_values(action)
         candidates = [("kind", f.kind, True), ("posts", f.posts, True)]
-        candidates += [(f"condition:{i}", value, r.grounding["conditions"][i])
+        candidates += [(f"condition:{i}", value, r.grounding["conditions"][i] and bound)
                        for i, value in enumerate(f.conditions)]
         if f.outcome and f.outcome.status != "unknown":
             outcome = f"{f.outcome.status.capitalize()} ({f.outcome.duration})" if f.outcome.duration else f.outcome.status.capitalize()
-            candidates.append(("outcome", outcome, r.grounding["outcome"]))
+            candidates.append(("outcome", outcome, r.grounding["outcome"] and bound))
         for key, value, grounded in candidates:
             if not value or not grounded or (isinstance(value, str) and (other_gen(value) or safety_values(value))):
                 continue
             ok, tag, _ = gate(r, key, policy)
             if ok:
-                field_notes.append({"fact_id": r.id, "sid": r.sid, "key": key, "value": value, "partial": tag == PARTIAL})
-                page.partial_items += tag == PARTIAL
+                note = {"fact_id": r.id, "sid": r.sid, "key": key, "value": value, "partial": tag == PARTIAL}
+                if key == "outcome" or key.startswith("condition:"):
+                    note["partial"] = tag == PARTIAL or posts_tag == PARTIAL or action_partial
+                    note |= {"action": action, "posts": list(f.posts)}
+                field_notes.append(note)
+                page.partial_items += note["partial"]
     fm["verification"]["partial_items"] = page.partial_items
     return PageModel(page.topic.title, guide, fm, lists, procedures, list(parts.values()), specifications,
                      sorted(set(diagrams)), sources, sorted(unconfirmed_values), list(page.dropped),
@@ -829,6 +851,9 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
             else:
                 label = {"kind": "Report type", "condition": "Applies when", "outcome": "Reported outcome"}[key.split(":")[0]]
                 text = f"{label}: {value}"
+                if note.get("action"):
+                    posts = note["posts"]
+                    text += f", for: {note['action']} (post{'s' if len(posts) > 1 else ''} " + ", ".join(f"#{n}" for n in posts) + ")"
             out.append(f"- {mark(text, note['partial'])}{_fmt_src([note['sid']])}")
         out.append("")
     if proc:
