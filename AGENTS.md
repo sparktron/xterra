@@ -166,6 +166,12 @@ The local model is not trusted. Each item names the guarding test, or says none 
   its cited posts, or the one writer of its chunk; otherwise it is unknown ("") and never counts as an independent
   report. A condition or outcome publishes only with a valid citation, beside its published action (the summary) and
   its post numbers; `qa` refuses one that is not. Tests: `tests/test_evidence.py`.
+- **A review answer is bound to its batch, claim and evidence** (Task 13). `review.write_batch` gives each batch a
+  never-reused `batch_id` (its file name) and each item `claim_sha256` and `revision`; `apply_reviews` ignores a verdict
+  file whose batch is missing, renamed or edited, refuses ids not in the batch and ids answered twice, and counts a
+  changed claim or evidence as stale. `review-apply --by human` goes only through `triage.decide`; decisions follow the
+  shown (corrected) text across re-extraction; `summarize --redo` drops every verdict whose claim text changed.
+  Tests: `tests/test_review_identity.py`.
 - **Wiki scope years (`scope.years: [2000, 2016]`) are `[Unverified]`.** Facts stating only years outside it are dropped
   (`test_out_of_scope_years_are_dropped`); do not tighten the range without a source.
 - **Each generation is a completely separate section** (decided 2026-10-20: the first-gen WD22 and second-gen N50 "are
@@ -249,7 +255,8 @@ suite at exactly those floors on every change (it passed locally at the floors o
 
 ## Cross-repository contracts
 
-None. This repo is standalone. The internal contracts are the `data/review/batch-*.json` format written by
+None. This repo is standalone. The internal contracts are the `data/review/batch-<batch_id>.json` format (with `batch_id`, `verdict_file` and per-item
+`claim_sha256` and `revision`) written by
 `review.py` and read by the reviewer agents, and the `{"verdicts": [...]}` file they write back.
 
 ## Security / safety constraints
