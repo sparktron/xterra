@@ -22,7 +22,7 @@ Living record; facts below are verified unless marked inference or untested.
 | 11 Evidence-preserving chunks | done (8091a66) |
 | 12 Unified evidence selection and attribution | done (f7606de) |
 | 13 Review identity and human decisions | done (09a0e49) |
-| 14 Factory spec applicability | done |
+| 14 Factory spec applicability | done (4f8bfee) |
 
 ## Task 08
 
