@@ -167,63 +167,123 @@ def is_guide_chunk(text: str) -> bool:
     return len(lines) > 1 and lines[1] == GUIDE_MARK
 
 
-def build_chunks(title: str, posts: list[Post], max_chars: int, min_chars: int, min_post_chars: int,
-                 guide_first: bool = False) -> list[str]:
-    """Group posts into LLM-sized chunks at post boundaries; split oversized posts at paragraphs. With `guide_first`,
-    the opening run of posts by the thread's author is chunked on its own when it holds at least `min_chars`."""
+# A short reply is kept when it can carry evidence: a number or code, a negation, an outcome or correction, or advice
+# that names a check, an action or a part. Labelled on the 200-thread replay (docs/PHASE-2-IMPLEMENTATION.md, Task 11).
+_SHORT_EVIDENCE = re.compile(
+    r"\d|n't\b|\b(?:"
+    r"no|not|never|nope|none|nothing|without|wrong|actually|instead|correction|"                      # negation
+    r"fix\w*|work(?:s|ed|ing)?|solved|resolved|cured|gone|still|again|fail\w*|broke\w*|leak\w*|update\w*|"
+    r"turned out|good now|complete|did the trick|helped|"                                              # outcome
+    r"check\w*|replace\w*|adjust\w*|torque\w*|align\w*|bleed\w*|burp\w*|relearn|reset|swap\w*|install\w*|"
+    r"clean\w*|tight\w*|loosen\w*|connect\w*|lift\w*|wore|wear\w*|noise|noisy|loud\w*|bend\w*|fit\w*|remove\w*|pull\w*|test\w*|measure\w*|sounds like|likely|probably|"  # advice
+    r"fuse\w*|fusable|fusible|link\w*|relay\w*|sensor\w*|connector\w*|ground\w*|wir\w*|harness|switch\w*|"
+    r"bearing\w*|joint\w*|rod\w*|rack\w*|axle\w*|pinion|diff\w*|locker|coil\w*|spring\w*|shock\w*|strut\w*|"
+    r"spacer\w*|bushing\w*|bolt\w*|nut\w*|hose\w*|bulb\w*|resistor|throttle|cat|exhaust|manual|fsm|"
+    r"continuity|volt\w*|ohm\w*|code\w*|cel|abs|vdc|oem"                                            # parts
+    r")\b",
+    re.I)
+
+
+def short_post_exclusion(text: str) -> str:
+    """Why a short post is left out of the chunks, or "" when it may carry evidence and is kept."""
+    if not text.strip():
+        return "empty post"
+    if re.fullmatch(r"\W*\+\s*1\W*", text):
+        return "short post without a number, code, negation or outcome"   # "+1" is agreement, not a value
+    if _SHORT_EVIDENCE.search(text):
+        return ""
+    return "short post without a number, code, negation or outcome"
+
+
+@dataclass(frozen=True)
+class Span:
+    """One chunk and the posts it holds (1-based ordinals, as in the "### Post N" headers)."""
+    text: str
+    first: int
+    last: int
+
+
+def build_spans(title: str, posts: list[Post], max_chars: int, min_chars: int, min_post_chars: int,
+                guide_first: bool = False, excluded: list[tuple[int, str]] | None = None) -> list[Span]:
+    """Group posts into LLM-sized chunks at post boundaries; split oversized posts at paragraphs into numbered parts.
+    A short post is left out only when it cannot carry evidence (`short_post_exclusion`), and each one left out is
+    appended to `excluded` with its reason. No chunk is dropped: a short last group joins the chunk before it when it
+    fits, or stays a chunk of its own. Packing runs from the first post, so posts added later move no earlier chunk.
+    With `guide_first`, the opening run of posts by the thread's author is chunked on its own when it holds at least
+    `min_chars`; a later post by that author is headed "(thread author)"."""
     lead = 0
-    if guide_first and posts and posts[0].author:
-        while lead < len(posts) and posts[lead].author == posts[0].author:
+    opener = posts[0].author if posts else ""
+    if guide_first and opener:
+        while lead < len(posts) and posts[lead].author == opener:
             lead += 1
-    blocks: list[str] = []
+    blocks: list[tuple[int, str]] = []
     n_guide = 0   # blocks that come from the author's opening posts
     for i, p in enumerate(posts):
-        if i > 0 and len(p.text) < min_post_chars:
-            continue  # "bump", "thanks", "subscribed"
-        header = f"### Post {i + 1}" + (f" by {p.author}" if p.author else "") + (f" ({p.posted[:10]})" if p.posted else "")
+        n = i + 1
+        if i > 0 and len(p.text) < min_post_chars and (why := short_post_exclusion(p.text)):
+            if excluded is not None:
+                excluded.append((n, why))
+            continue
+        header = f"### Post {n}" + (f" by {p.author}" if p.author else "") + (f" ({p.posted[:10]})" if p.posted else "")
+        if i > 0 and opener and p.author == opener and i >= lead:
+            header += " (thread author)"
         body = p.text
         before = len(blocks)
         if len(body) + len(header) > max_chars:
-            room = max(200, max_chars - len(header) - 12)
-            paras, cur = body.split("\n\n"), ""
-            for para in paras:
+            room = max(200, max_chars - len(header) - 20)
+            parts: list[str] = []
+            cur = ""
+            for para in body.split("\n\n"):
                 while len(para) > room:  # a single oversized paragraph is split, never truncated
                     if cur:
-                        blocks.append(f"{header} (part)\n{cur}")
+                        parts.append(cur)
                         cur = ""
-                    blocks.append(f"{header} (part)\n{para[:room]}")
+                    parts.append(para[:room])
                     para = para[room:]
                 if len(cur) + len(para) + 2 > room and cur:
-                    blocks.append(f"{header} (part)\n{cur}")
+                    parts.append(cur)
                     cur = ""
                 cur += ("\n\n" if cur and para else "") + para
             if cur:
-                blocks.append(f"{header} (part)\n{cur}")
+                parts.append(cur)
+            blocks += [(n, f"{header} (part {k} of {len(parts)})\n{part}") for k, part in enumerate(parts, 1)]
         else:
-            blocks.append(f"{header}\n{body}")
+            blocks.append((n, f"{header}\n{body}"))
         if i < lead:
             n_guide += len(blocks) - before
 
-    def pack(bs: list[str]) -> list[str]:
-        chunks: list[str] = []
-        cur = ""
-        for b in bs:
+    def pack(bs: list[tuple[int, str]]) -> list[tuple[str, int, int]]:
+        out: list[tuple[str, int, int]] = []
+        cur, first, last = "", 0, 0
+        for n, b in bs:
             if cur and len(cur) + len(b) + 2 > max_chars:
-                chunks.append(cur)
+                out.append((cur, first, last))
                 cur = ""
+            if not cur:
+                first = n
             cur += ("\n\n" if cur else "") + b
+            last = n
         if cur:
-            chunks.append(cur)
-        return chunks
+            out.append((cur, first, last))
+        # a short last group may hold the answer: join it to the chunk before when it fits, never drop it
+        if len(out) > 1 and len(out[-1][0]) < min_chars and len(out[-2][0]) + len(out[-1][0]) + 2 <= max_chars:
+            (a, f, _), (b, _, l) = out[-2], out[-1]
+            out[-2:] = [(a + "\n\n" + b, f, l)]
+        return out
 
     guide = pack(blocks[:n_guide])
-    if sum(map(len, guide)) < min_chars:   # no real write-up up front (a one-line opener): chunk as a discussion
+    if sum(len(c) for c, _, _ in guide) < min_chars:   # no real write-up up front (a one-line opener): a discussion
         guide, n_guide = [], 0
     rest = pack(blocks[n_guide:])
-    rest = [c for c in rest if len(c) >= min_chars] or rest[:1]   # keep short replies: one may correct a step
     heads = [GUIDE_MARK] * len(guide) + [""] * len(rest)
-    return [f"THREAD: {title}" + ("" if i == 0 else " (continued)") + (f"\n{h}" if h else "") + "\n\n" + c
-            for i, (c, h) in enumerate(zip(guide + rest, heads))]
+    return [Span(f"THREAD: {title}" + ("" if i == 0 else " (continued)") + (f"\n{h}" if h else "") + "\n\n" + c, f, l)
+            for i, ((c, f, l), h) in enumerate(zip(guide + rest, heads))]
+
+
+def build_chunks(title: str, posts: list[Post], max_chars: int, min_chars: int, min_post_chars: int,
+                 guide_first: bool = False, excluded: list[tuple[int, str]] | None = None) -> list[str]:
+    """The chunk texts of `build_spans`."""
+    return [s.text for s in build_spans(title, posts, max_chars, min_chars, min_post_chars, guide_first, excluded)]
 
 
 @dataclass
@@ -261,6 +321,23 @@ def _settle(conn: sqlite3.Connection, thread_id: int) -> None:
     conn.commit()
 
 
+_HEADER_NO = re.compile(r"^### Post (\d+)\b[^\n]*$", re.M)
+
+
+def _same_posts(chunks: list[str], posts: list[Post]) -> bool:
+    """Whether every post the stored chunks quote is, word for word, the same post in this reading (whitespace and
+    how a long post was cut into parts aside). Chunks made by an older chunker that left some posts out still match."""
+    seen: dict[int, list[str]] = {}
+    for text in chunks:
+        heads = list(_HEADER_NO.finditer(text))
+        for i, h in enumerate(heads):
+            end = heads[i + 1].start() if i + 1 < len(heads) else len(text)
+            seen.setdefault(int(h[1]), []).append(text[h.end():end])
+    squash = lambda x: re.sub(r"\s+", "", x)
+    return bool(seen) and all(0 < n <= len(posts) and squash("".join(parts)) == squash(posts[n - 1].text)
+                              for n, parts in seen.items())
+
+
 def store_thread(cfg: Config, conn: sqlite3.Connection, thread_id: int, title: str, posts: list[Post], pages: int, *,
                  snapshots: list[Snapshot] | None = None, complete: bool = True, reason: str = "",
                  origin: str = "fetch") -> int:
@@ -285,23 +362,33 @@ def store_thread(cfg: Config, conn: sqlite3.Connection, thread_id: int, title: s
         for s_ in snapshots or []:
             conn.execute("INSERT OR REPLACE INTO page_snapshots(revision_id, page_no, url, body_hash, path) VALUES(?,?,?,?,?)",
                          (rid, s_.page_no, s_.url, s_.body_hash, s_.path))
-        for i, p in enumerate(posts, 1):
-            conn.execute("INSERT INTO posts(revision_id, ordinal, original_id, author, permalink, posted, body_hash, text) "
-                         "VALUES(?,?,?,?,?,?,?,?)", (rid, i, p.post_id, p.author, p.permalink, p.posted, _sha(p.text), p.text))
-    chunks = build_chunks(
+    excluded: list[tuple[int, str]] = []
+    spans = build_spans(
         title, posts, cfg.extract.max_chunk_chars, cfg.extract.min_chunk_chars, cfg.crawl.min_post_chars,
-        guide_first=is_guide_title(t["title"] or title),
+        guide_first=is_guide_title(t["title"] or title), excluded=excluded,
     )
+    chunks = [s_.text for s_ in spans]
+    if not row:
+        why = dict(excluded)
+        for i, p in enumerate(posts, 1):
+            conn.execute("INSERT INTO posts(revision_id, ordinal, original_id, author, permalink, posted, body_hash, text, "
+                         "excluded) VALUES(?,?,?,?,?,?,?,?,?)",
+                         (rid, i, p.post_id, p.author, p.permalink, p.posted, _sha(p.text), p.text, why.get(i, "")))
     used = conn.execute("SELECT idx, text FROM chunks WHERE thread_id=? AND status != 'pending' ORDER BY idx",
                         (thread_id,)).fetchall()
     if used:
         current = [r["text"] for r in conn.execute("SELECT text FROM chunks WHERE thread_id=? ORDER BY idx", (thread_id,))]
-        if t["revision_id"] is None and current == chunks:
-            # a thread read before revisions existed, read again unchanged: adopt the reading, change nothing else
+        if t["revision_id"] is None and (current == chunks or _same_posts(current, posts)):
+            # a thread read before revisions existed, read again unchanged: adopt the reading and keep its chunks,
+            # even when today's chunker would cut them differently (re-chunking is a re-extraction decision)
             conn.execute("UPDATE threads SET revision_id=? WHERE id=?", (rid, thread_id))
             conn.execute("UPDATE chunks SET revision_id=? WHERE thread_id=?", (rid, thread_id))
+            for r_ in conn.execute("SELECT id, text FROM chunks WHERE thread_id=?", (thread_id,)).fetchall():
+                ns = [int(n) for n in _HEADER_NO.findall(r_["text"])]
+                if ns:
+                    conn.execute("UPDATE chunks SET first_post=?, last_post=? WHERE id=?", (min(ns), max(ns), r_["id"]))
             _settle(conn, thread_id)
-            return len(chunks)
+            return len(current)
         conn.execute("UPDATE threads SET status='revised', error=? WHERE id=?",
                      (f"revision r{rid} differs from the extracted reading"
                       f"{' r' + str(t['revision_id']) if t['revision_id'] else ''}; its facts are kept until it is "
@@ -315,12 +402,15 @@ def store_thread(cfg: Config, conn: sqlite3.Connection, thread_id: int, title: s
         (title, first.author if first else "", first.posted if first else "", pages, rid, thread_id),
     )
     pending = [r[0] for r in conn.execute("SELECT text FROM chunks WHERE thread_id=? ORDER BY idx", (thread_id,))]
-    if pending == chunks:     # the same chunks again: keep their rows (and ids), only name the revision
-        conn.execute("UPDATE chunks SET revision_id=? WHERE thread_id=?", (rid, thread_id))
+    if pending == chunks:     # the same chunks again: keep their rows (and ids), only name the revision and spans
+        for idx, s_ in enumerate(spans):
+            conn.execute("UPDATE chunks SET revision_id=?, first_post=?, last_post=? WHERE thread_id=? AND idx=?",
+                         (rid, s_.first, s_.last, thread_id, idx))
     else:
         conn.execute("DELETE FROM chunks WHERE thread_id=? AND status='pending'", (thread_id,))
-        for idx, text in enumerate(chunks):
-            conn.execute("INSERT INTO chunks(thread_id, idx, text, revision_id) VALUES(?,?,?,?)", (thread_id, idx, text, rid))
+        for idx, s_ in enumerate(spans):
+            conn.execute("INSERT INTO chunks(thread_id, idx, text, revision_id, first_post, last_post) VALUES(?,?,?,?,?,?)",
+                         (thread_id, idx, s_.text, rid, s_.first, s_.last))
     conn.commit()
     return len(chunks)
 

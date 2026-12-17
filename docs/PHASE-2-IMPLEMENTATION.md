@@ -18,8 +18,8 @@ Living record; facts below are verified unless marked inference or untested.
 |---|---|
 | 08 Deterministic job identity and routing | done (fc2f40c) |
 | 09 Source collection and refresh | done (27de21d) |
-| 10 Source revisions and normalized posts | done |
-| 11 Evidence-preserving chunks | not started |
+| 10 Source revisions and normalized posts | done (b026f87) |
+| 11 Evidence-preserving chunks | done |
 | 12 Unified evidence selection and attribution | not started |
 | 13 Review identity and human decisions | not started |
 | 14 Factory spec applicability | not started |
@@ -132,6 +132,50 @@ pre-revision thread) written first (11 failed on the missing tables and CLI chec
 
 **Not run:** the page limit on real threads (none of the 46 error threads has its later pages cached). Revisions for
 manual sources are recorded on their next ingest; there is no backfill.
+
+## Task 11
+
+**Implemented.** `crawl.build_spans` builds chunks at post boundaries and returns each chunk with the first and last
+post it holds; `build_chunks` returns the texts. Migration 7 `SPANS` adds `chunks.first_post`/`last_post` and
+`posts.excluded` (the reason a post is left out, '' when kept).
+- A post under `crawl.min_post_chars` is left out only when `short_post_exclusion` finds nothing that can carry
+  evidence: a digit (value or code), a negation, an outcome or correction, or advice naming a check, an action or a
+  part. A bare "+1" is noise. Each exclusion is recorded with its reason.
+- No chunk is dropped: the old rule kept only discussion chunks of at least `min_chunk_chars` (falling back to the
+  first). A short last group now joins the chunk before it when it fits, or stays its own chunk.
+- Packing runs from the first post, so posts added later move no earlier chunk (tested).
+- A post split into parts is headed `(part k of n)`, in order. A later post by the opening author is headed
+  `(thread author)`, so the discussion chunk tells the author's answers from other replies. The headers still match
+  `grounding.post_bodies` and `POST_HEADER`.
+- A pre-revision thread whose stored chunks quote exactly the posts of the new reading is adopted, chunks kept,
+  even when today's chunker would cut it differently (`crawl._same_posts`). Re-chunking extracted threads is a
+  re-extraction decision (Task 18), not a side effect of re-reading. A post whose words changed is still `revised`.
+
+**Validation (verified, cache only):**
+- Replay of the review's sample: the first 200 one-page fetched or extracted threads with a fetch file (the same
+  1,624 posts; the old chunker omitted 309, matching the review). The new chunker omits 179 (176 short posts with no
+  evidence, 3 empty) and keeps 130. Chunks 213 → 214. Characters 620,082 → 634,936 (≈155.0k → 158.7k tokens at 4
+  chars/token, +2.4%). Duplicate cost: the per-chunk `THREAD:` head repeats 9,795 characters (1.5%); no post appears
+  in two chunks. No tail content was dropped by either chunker in this sample (all one-page threads); the tail rule is
+  covered by `test_a_short_tail_chunk_is_never_dropped`.
+- Labels (read by Claude, 2026-12-17, not a second person): every one of the 309 previously omitted posts was read.
+  Critical = states a value, code, check, cause, part, fitment, outcome or advice. A first rule (numbers, negation,
+  outcomes) still left out about 25 critical replies, for example "check the fusible links at the battery", "did the
+  relearn and it's good now", "sounds like a wheel bearing", "Main fuse box under the hood"; the vocabulary was widened
+  until none of the 179 left out was labelled critical. The 179 are thanks, compliments, housekeeping, "reserved",
+  image-only posts and questions; about 10 are one-word answers whose meaning depends on the question before them
+  ("Manual", "Front", "yes"), labelled context, not critical. The rule was tuned on this sample, so its recall on new
+  threads is unmeasured.
+- Migration and re-read on a copy of the production snapshot: version 7; all 2,350 forum threads replayed through
+  `store_thread`. All 803 extracted threads adopted (0 `revised`; without `_same_posts`, 663 would have become
+  `revised` only because the chunk format changed). The 936 extracted-chunk rows kept id and text; 1,116 pending chunk
+  rows of fetched threads were rebuilt under the new rules (they had not been extracted). 2,517 of 2,584 chunks carry
+  a span; the 67 without are manual-source chunks, which were not replayed. 3,146 of 26,708 posts carry an exclusion
+  reason. No network request.
+
+**Tests:** `tests/test_chunks.py` (8 cases) written first (failed at import), now pass. Full suite 312 passed.
+
+**Not run:** recall on unseen threads; token cost on multi-page threads; extraction of the newly kept posts (no GPU).
 
 ## Reproduction
 

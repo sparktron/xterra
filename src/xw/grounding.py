@@ -259,7 +259,7 @@ def spec_value_grounded(spec, text: str) -> bool:
     return spec_grounded(spec.value, spec.unit, text) and unit_grounded(spec.value, spec.unit, text)
 
 
-# The per-post header crawl.build_chunks writes: "### Post 24 by name (2013-11-23)", or "... (part)".
+# The per-post header crawl.build_spans writes: "### Post 24 by name (2013-11-23)", "... (thread author)" or "... (part 2 of 3)".
 POST_HEADER = re.compile(r"^### Post \d+\b.*$", re.M)
 _NUMBERED_POST = re.compile(r"^### Post (\d+) by [^\n]*$", re.M)
 
