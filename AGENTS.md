@@ -151,6 +151,10 @@ The local model is not trusted. Each item names the guarding test, or says none 
   thread URLs must be http(s) on its own site (`crawl.validate_source`) and discovery never leaves that site; every
   physical request (redirect hops, 429/503 retries) is throttled and counted for its own host, and backoff is per host.
   Tests: `tests/test_collection.py`.
+- **A reading is a revision and revisions are never mixed** (Task 10). `crawl.store_thread` is the one path for fetched
+  pages and saved files; unchanged input changes nothing; changed input after extraction marks the thread `revised` and
+  keeps its extracted chunks; a thread missing a middle page stores nothing; a page limit or cycle is an incomplete
+  revision with its reason. Tests: `tests/test_revisions.py`.
 - **Wiki scope years (`scope.years: [2000, 2016]`) are `[Unverified]`.** Facts stating only years outside it are dropped
   (`test_out_of_scope_years_are_dropped`); do not tighten the range without a source.
 - **Each generation is a completely separate section** (decided 2026-10-20: the first-gen WD22 and second-gen N50 "are

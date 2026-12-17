@@ -36,6 +36,9 @@ DEFAULTS: dict[str, Any] = {
         "max_listing_fetches": 60,     # listing pages per source per run, counted apart from thread pages
         "listing_ttl_h": 24,           # a cached forum listing is re-requested (conditionally) after this long
         "negative_ttl_h": 168,         # a cached 404/410 is re-requested after this long
+        "max_attempts": 3,             # tries per request for transient failures (timeouts, 500/502/504, 429/503)
+        "retry_delay_s": 10,           # first wait after a transient failure, doubled per try ...
+        "max_retry_delay_s": 60,       # ... up to this
         "respect_robots": False,  # crawler proceeds without robots.txt enforcement
         "stop_statuses": [401, 402, 403],
         "max_consecutive_429": 3,

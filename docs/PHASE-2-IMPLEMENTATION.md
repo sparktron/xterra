@@ -17,8 +17,8 @@ Living record; facts below are verified unless marked inference or untested.
 | Task | State |
 |---|---|
 | 08 Deterministic job identity and routing | done (fc2f40c) |
-| 09 Source collection and refresh | done |
-| 10 Source revisions and normalized posts | not started |
+| 09 Source collection and refresh | done (27de21d) |
+| 10 Source revisions and normalized posts | done |
 | 11 Evidence-preserving chunks | not started |
 | 12 Unified evidence selection and attribution | not started |
 | 13 Review identity and human decisions | not started |
@@ -95,6 +95,43 @@ the 402 could be seen). Full suite 292 passed.
 
 **Not run:** any live crawl; conditional refresh against a real forum (whether the forums send ETag/Last-Modified is
 unknown).
+
+## Task 10
+
+**Implemented.** Migration 6 `REVISIONS`: `thread_revisions` (content hash over normalized posts, origin fetch|file,
+pages, `complete` + `reason`, duplicates dropped), `page_snapshots` (page number, URL, body hash, cache or file path),
+`posts` (ordinal, forum post id, author, permalink, date, body hash, text), and `revision_id` on `threads` and `chunks`.
+- `crawl.store_thread` is the one path for fetched pages and saved files (`ingest_file` now passes its snapshot). The
+  same posts again change nothing (chunk rows and ids are kept). Different posts are a new revision: before any
+  extraction its chunks replace the pending ones; after extraction the thread becomes `revised` (its error names the
+  new revision), keeps its extracted chunks and facts, and `inspect_source`/`xw export` treat it as incomplete work.
+  Extract never sets a `revised` thread back to `extracted`. Chunks of two readings are never mixed.
+- A thread read before revisions existed and re-read unchanged is adopted (revision recorded, chunks tagged, status
+  restored), not flagged.
+- Duplicate posts are dropped by forum post id, or by author + date + body hash without ids, and counted.
+- XenForo posts carry their permalink (`Post.permalink`).
+- Harvest: a page that fails after the first stores nothing and names the page (`partial fetch: HTTP 404 on page 2`);
+  the page limit and a pagination cycle keep what was read as an incomplete revision with the reason (before: the
+  page limit discarded the whole thread as an error). Timeouts, connection errors and 500/502/504 are retried up to
+  `crawl.max_attempts` (3) with `retry_delay_s` doubling to `max_retry_delay_s` (60); a site's Retry-After is honoured
+  in full. A failure that outlasts its retries is `transient: ...`. Refusals (401/402/403) still stop the source and
+  leave the thread queued.
+- `xw ingest` refuses several files with one `--url`.
+
+**Validation (verified, disposable copy of the production snapshot, cache-only transport that refuses every
+request):** every cached forum thread re-harvested (2,304 extracted/fetched + 46 error threads, 106 s). 803 extracted
+threads adopted unchanged, 1,501 fetched threads kept their pending chunks; all 2,584 chunk rows kept the same id and
+text; 26,708 posts recorded, every one with a post id and a permalink; 0 duplicates and 0 incomplete revisions. The 46
+error threads stayed errors (their later pages were never cached; offline they end `transient: ...` after 3 refused
+attempts each, the 138 counted requests). No real network request.
+
+**Tests:** `tests/test_revisions.py` (12 cases: idempotent replay, changed file before and after extraction, two files
+one URL, normalized posts with permalinks and duplicate drop, missing middle page, 15-page limit, pagination cycle,
+transient retry with bounded delay, persistent transient failure, refusal is not a thread error, adoption of a
+pre-revision thread) written first (11 failed on the missing tables and CLI check), now pass. Full suite 304 passed.
+
+**Not run:** the page limit on real threads (none of the 46 error threads has its later pages cached). Revisions for
+manual sources are recorded on their next ingest; there is no backfill.
 
 ## Reproduction
 

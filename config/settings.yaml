@@ -35,6 +35,9 @@ crawl:
   max_listing_fetches: 60     # listing pages per source per run; budgets count every request and reset each run
   listing_ttl_h: 24           # a cached forum listing expires after this long and is re-requested conditionally
   negative_ttl_h: 168         # a cached 404/410 expires after this long
+  max_attempts: 3             # tries per request after a timeout, 500/502/504 or 429/503
+  retry_delay_s: 10           # first wait after a transient failure, doubled per try up to max_retry_delay_s
+  max_retry_delay_s: 60
   respect_robots: false   # crawler does not enforce robots.txt; sites are crawled directly
   # A site answering these status codes means "no automated access". The source is marked blocked.
   # Only use the strongest authentication/authorization responses (401, 402, 403) as stop signals.

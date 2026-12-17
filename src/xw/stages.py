@@ -34,6 +34,8 @@ def inspect_source(cfg, conn, sid, crawl_only=False):
                                "WHERE t.source_id=? GROUP BY c.status", (sid,)))
     if "error" in threads or "error" in chunks:
         return StageResult(sid, State.FAILED, "thread or chunk error")
+    if "revised" in threads:
+        return StageResult(sid, State.INCOMPLETE, f"{threads['revised']} revised thread(s) await re-extraction")
     if "queued" in threads or "skipped" in threads:
         return StageResult(sid, State.INCOMPLETE, "unread threads")
     if not chunks:
