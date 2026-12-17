@@ -261,26 +261,6 @@ def spec_value_grounded(spec, text: str) -> bool:
 
 # The per-post header crawl.build_spans writes: "### Post 24 by name (2013-11-23)", "... (thread author)" or "... (part 2 of 3)".
 POST_HEADER = re.compile(r"^### Post \d+\b.*$", re.M)
-_NUMBERED_POST = re.compile(r"^### Post (\d+) by [^\n]*$", re.M)
-
-
-def post_bodies(text: str, posts: list[int]) -> str | None:
-    """Select only the bodies of the claimed posts. Reject absent or ambiguous provenance."""
-    if not posts:
-        return None
-    headers = list(_NUMBERED_POST.finditer(text))
-    wanted = set(posts)
-    bodies: dict[int, list[str]] = {}
-    for i, header in enumerate(headers):
-        number = int(header[1])
-        end = headers[i + 1].start() if i + 1 < len(headers) else len(text)
-        if number in wanted and (body := text[header.end():end].strip()):
-            bodies.setdefault(number, []).append(body)
-    if set(bodies) != wanted:
-        return None
-    return "\n\n".join(body for parts in bodies.values() for body in parts)
-
-
 def grounded_years(years: list[int], text: str) -> list[int]:
     """Keep only model years the source text states. A post header's date and its author's name are not the text:
     decided 2026-10-26, after facts from a first-gen thread took a 2013 post date as their model year."""

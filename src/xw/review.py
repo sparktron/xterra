@@ -29,6 +29,7 @@ from typing import Any
 from . import corrections
 from .config import Config
 from .db import now
+from .evidence import CITED, select
 from .export import Policy, is_safety, load_rows, page_topic, pending_spec_keys, route_rows
 from .grounding import safety_values
 from .topics import TopicIndex
@@ -122,8 +123,10 @@ def build_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, tr
         if r.id not in gen_of:
             continue
         topic = page_topic(r, topics, gen_of[r.id])
-        text = r.text
+        text = r.labelled or r.text   # the fact's evidence with its post headers: the reviewer sees who said what
         evidence = {f"spec:{i}": s.evidence for i, s in enumerate(r.fact.specs)} | {f"part:{i}": p.evidence for i, p in enumerate(r.fact.parts)}
+        if r.fact.posts and r.citation != CITED:
+            continue   # an invalid or ambiguous citation: no reviewer can say which posts back it (export.gate)
         for key, claim in claims_for_fact(r.fact):
             kind, _, idx = key.partition(":")
             fix = proposals.get((r.thread_id, kind, corrections.claim_hash(claim))) if kind in corrections.CORRECTABLE else None
@@ -266,7 +269,7 @@ def apply_reviews(cfg: Config, conn: sqlite3.Connection, paths: list[Path] | Non
             if item_id in judged and judged[item_id] != shown[key]:
                 stale += 1
                 continue
-            if corrections.refusal(new, source):
+            if corrections.refusal(new, select(source, fact.posts).source):
                 refused += 1   # the same deterministic checks as any extracted claim
                 continue
             status = corrections.store(conn, thread_id, key, original, new, by, str(v.get("note", "")))

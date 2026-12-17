@@ -32,7 +32,8 @@ import json
 from . import generations, known_facts
 from .config import DEFAULTS, Config
 from .generations import Generation, other_marker
-from .grounding import clean_field, link_grounded, post_bodies, dtc_grounded, grounded_years, part_grounded, safety_values, spec_grounded, unit_grounded
+from .evidence import select
+from .grounding import clean_field, link_grounded, dtc_grounded, grounded_years, part_grounded, safety_values, spec_grounded, unit_grounded
 from .export import COMMENT_END, CURATED_DIR, GENERATED, PARTIAL, SAFETY_NOTE, UNVERIFIED_VALUE, is_safety
 
 SPEC_LINE = re.compile(r"^- \*\*(?P<item>.+?)\*\*: (?P<value>.+?) \[(?P<sids>t\d+(?:, t\d+)*)\] \((?P<tag>[^)]*)\)\s*$")
@@ -46,6 +47,14 @@ _YEAR_NAV = re.compile(r"(?:← )?(?:19|20)\d\d(?: →)?")   # "[2005](years/200
 _TABLE_RULE = re.compile(r"^\|?\s*:?-{3,}")
 _EMPTY_ITEM = re.compile(rf"^(?:-|\d+\.)(?:\s*(?:{re.escape(PARTIAL)}|{re.escape(UNVERIFIED_VALUE)}|\[t\d+(?:, t\d+)*\]))*\s*$")
 _LINK_TARGET = re.compile(r"\]\((?P<target>[^)\s]+)\)")
+
+
+
+def _evidence(text: str, posts) -> str:
+    """A fact's evidence as every stage selects it (`evidence.select`); "" for an invalid or ambiguous citation,
+    from which nothing may publish."""
+    ev = select(text, posts or [])
+    return ev.source if ev.attributed or not posts else ""
 
 
 def _metadata_end(lines: list[str]) -> int | None:
@@ -353,7 +362,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
                     if not set(claim["platforms"]) <= set(fact.get("shared_platform") or []):
                         violations.append(f"{rel}: interchange platform absent from source claim")
                     if claim["years"] and (claim["years_claim_key"] != "applies" or
-                                           not set(claim["years"]) <= set(grounded_years(fact.get("years") or [], source["text"]))):
+                                           not set(claim["years"]) <= set(grounded_years(fact.get("years") or [], _evidence(source["text"], fact.get("posts"))))):
                         violations.append(f"{rel}: interchange year absent from source claim")
                     platforms.update(claim["platforms"])
                     years.update(claim["years"])
@@ -459,6 +468,7 @@ def check_model_generation(model: dict, gen: Generation, gl: list[Generation],
     # Source attribution titles and URLs are citations, not claims about the page's generation.
     claims = [model["title"], json.dumps(model["metadata"], ensure_ascii=False)]
     claims += [n["value"] for n in model.get("field_notes", []) if isinstance(n["value"], str)]
+    claims += [n["action"] for n in model.get("field_notes", []) if n.get("action")]
     claims += [entry[0] for entries in model["lists"].values() for entry in entries]
     claims += [step for procedure in model["procedures"] for step in procedure["steps"]]
     claims += [" ".join([part["name"], part["part_number"], *part["notes"]]) for part in model["parts"]]
@@ -498,7 +508,7 @@ def check_dtc_provenance(model: dict, conn: sqlite3.Connection, rel: Path) -> li
         fact = json.loads(source["fact_json"])
         dtcs = fact.get("dtcs", [])
         posts = fact.get("posts", [])
-        evidence = (post_bodies(source["text"], posts) or "") if posts else source["text"]
+        evidence = _evidence(source["text"], posts)
         if claim.get("partial") and items[code].get("status") != "partial":
             violations.append(f"{rel}: lost partial DTC warning: {code}")
         index = int(match[1])
@@ -567,15 +577,17 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
                     "SELECT f.thread_id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id WHERE f.id=?",
                     (fact_id,),
                 ).fetchone()
-                originals = json.loads(row["fact_json"]).get("specs", []) if row else []
+                raw = json.loads(row["fact_json"]) if row else {}
+                originals = raw.get("specs", [])
+                evidence = _evidence(row["text"], raw.get("posts")) if row else ""
                 if not match or not row or int(match[1]) >= len(originals):
                     violations.append(f"{rel}: invalid specification provenance")
                     continue
                 value = originals[int(match[1])]
                 display = f"{value['value']} {value.get('unit', '')}".strip()
-                if (not spec_grounded(display, "", row["text"]) or not unit_grounded(display, "", row["text"])
-                        or not spec_grounded(spec["display"], "", row["text"])
-                        or not unit_grounded(spec["display"], "", row["text"])):
+                if (not spec_grounded(display, "", evidence) or not unit_grounded(display, "", evidence)
+                        or not spec_grounded(spec["display"], "", evidence)
+                        or not unit_grounded(spec["display"], "", evidence)):
                     violations.append(f"{rel}: specification claim or display lacks chunk grounding: {display}")
                 claimed_sources.add(f"t{row['thread_id']}")
             if claimed_sources != set(spec["sids"]):
@@ -613,10 +625,15 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
         row = conn.execute("SELECT f.thread_id, f.fact_json, c.text FROM facts f JOIN chunks c "
                            "ON c.id=f.chunk_id WHERE f.id=?", (note["fact_id"],)).fetchone()
         raw = json.loads(row["fact_json"]) if row else {}
-        evidence = post_bodies(row["text"], raw["posts"]) if raw.get("posts") else (row["text"] if row else "")
+        evidence = _evidence(row["text"], raw.get("posts")) if row else ""
         if (not evidence or note["sid"] != f"t{row['thread_id']}" or not clean_field(note["value"], evidence)
                 or safety_values(note["value"])):
             violations.append(f"{rel}: ungrounded condition or outcome")
+        # bound to its action and the posts it rests on (Task 12): only a valid citation says which posts those are
+        action = note.get("action") or ""
+        if (not raw.get("posts") or note.get("posts") != raw.get("posts") or not action or not evidence
+                or not clean_field(action, evidence) or safety_values(action)):
+            violations.append(f"{rel}: condition or outcome is not bound to its action and cited posts")
     for part in model["parts"]:
         if not part["sids"] or not all(clean_field(v, t) for t in texts(part["sids"])
                                        for v in [part["name"], *part["notes"]]):
@@ -651,7 +668,7 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
             fact = json.loads(source["fact_json"])
             values = fact.get(field) or []
             if field == "years":
-                values = grounded_years(values, source["text"])
+                values = grounded_years(values, _evidence(source["text"], fact.get("posts")))
             if not (item["value"] in values if isinstance(values, list) else item["value"] == values):
                 violations.append(f"{rel}: metadata value absent from source claim: {item['field']}: {item['value']}")
     published = set()

@@ -157,8 +157,15 @@ The local model is not trusted. Each item names the guarding test, or says none 
   revision with its reason. Tests: `tests/test_revisions.py`.
 - **Chunks keep evidence and name their posts** (Task 11). `crawl.build_spans` leaves out a short post only when
   `short_post_exclusion` finds no number, code, negation, outcome or advice, and records why; it never drops a tail
-  chunk. Header suffixes `(part k of n)` and `(thread author)` must keep matching `grounding.post_bodies`. Re-reading
+  chunk. Header suffixes `(part k of n)` and `(thread author)` must keep matching `evidence.HEADER`. Re-reading
   unchanged posts never re-chunks an extracted thread. Tests: `tests/test_chunks.py`.
+- **One evidence selector** (Task 12). Extraction, verification, corrections, the review queue, export and `qa` read a
+  fact's evidence only through `evidence.select(chunk, posts, thread_author)`. A citation is absent (whole chunk, as
+  before), cited, invalid (a post missing or empty) or ambiguous (a number used twice); an invalid or ambiguous one
+  withholds the whole fact in `export.gate`, whoever approved it, and is never queued. A fact's author is the writer of
+  its cited posts, or the one writer of its chunk; otherwise it is unknown ("") and never counts as an independent
+  report. A condition or outcome publishes only with a valid citation, beside its published action (the summary) and
+  its post numbers; `qa` refuses one that is not. Tests: `tests/test_evidence.py`.
 - **Wiki scope years (`scope.years: [2000, 2016]`) are `[Unverified]`.** Facts stating only years outside it are dropped
   (`test_out_of_scope_years_are_dropped`); do not tighten the range without a source.
 - **Each generation is a completely separate section** (decided 2026-10-20: the first-gen WD22 and second-gen N50 "are

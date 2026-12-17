@@ -49,7 +49,7 @@ def test_v2_uses_cited_post_body_and_queues_unknown_topic(cfg, conn):
     assert [dtc["code"] for dtc in stored[0]["dtcs"]] == ["P0420"]
     assert stored[0]["dtcs"][0]["tests"] == ["Read the codes"]
     assert stored[0]["steps"] == []
-    assert stored[1]["posts"] == []
+    assert stored[1]["posts"] == [99]   # kept: an invalid citation withholds the fact (evidence.select), never silently cleared
     routed, unmatched = route_rows(cfg, load_rows(conn))
     assert len(unmatched) == 1 and "closed job list" in unmatched[0][1]
     assert set(build_pages(routed["second-gen"], topics)) == {(topic.category, topic.slug)}
