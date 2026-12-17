@@ -242,6 +242,9 @@ def cmd_extract(args: argparse.Namespace) -> int:
 
 def cmd_ingest(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
+    if args.url and len(args.paths) > 1:
+        print(f"not ingested: --url names one thread, but {len(args.paths)} files were given; ingest them one at a time")
+        return 2
     count = 0
     for p in args.paths:
         try:
@@ -260,7 +263,7 @@ def cmd_export(args: argparse.Namespace) -> int:
     if getattr(args, "preview", None):
         cfg = projection(cfg, args.preview, create=True)
     elif (not cfg.verify.require_local_pass or not verification(conn, cfg.verify.consensus_runs, cfg=cfg)["complete"]
-          or conn.execute("SELECT 1 FROM threads WHERE status IN ('queued','error','skipped')").fetchone()
+          or conn.execute("SELECT 1 FROM threads WHERE status IN ('queued','error','skipped','revised')").fetchone()
           or conn.execute("SELECT 1 FROM chunks WHERE status NOT IN ('done','irrelevant')").fetchone()
           or conn.execute("SELECT 1 FROM sources WHERE enabled AND status IN "
                           "('failed','blocked','zero-yield','incomplete','retryable','in-progress')").fetchone()):

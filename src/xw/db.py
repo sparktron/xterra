@@ -42,7 +42,7 @@ CREATE TABLE IF NOT EXISTS threads(
   priority REAL DEFAULT 2,
   views INTEGER DEFAULT 0,
   replies INTEGER DEFAULT 0,
-  status TEXT DEFAULT 'queued',          -- queued | fetched | extracted | skipped | error
+  status TEXT DEFAULT 'queued',          -- queued | fetched | extracted | skipped | error | revised
   pages_fetched INTEGER DEFAULT 0,
   error TEXT DEFAULT ''
 );
@@ -201,7 +201,45 @@ CREATE TABLE IF NOT EXISTS frontier(
   PRIMARY KEY(source_id, url)
 );
 """
-MIGRATIONS = (SCHEMA, BINDINGS, JOBS, LEASES, COLLECTION)
+# Task 10: what was read, as revisions. A revision is one complete reading of a thread (every page, or a saved file):
+# its pages' hashes, its normalized posts and whether it is complete (with the reason when not). Chunks name the
+# revision they were built from, so two readings are never mixed. Rows from before this migration have no revision.
+REVISIONS = """
+CREATE TABLE IF NOT EXISTS thread_revisions(
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  thread_id INTEGER NOT NULL,
+  content_hash TEXT NOT NULL,            -- sha256 over the normalized posts (id, author, date, body hash)
+  origin TEXT NOT NULL,                  -- fetch | file
+  pages INTEGER NOT NULL,
+  complete INTEGER NOT NULL,             -- 0: something was not read; `reason` names it
+  reason TEXT NOT NULL DEFAULT '',
+  duplicates INTEGER NOT NULL DEFAULT 0, -- posts dropped as repeats of an earlier post
+  created_at TEXT NOT NULL,
+  UNIQUE(thread_id, content_hash)
+);
+CREATE TABLE IF NOT EXISTS page_snapshots(
+  revision_id INTEGER NOT NULL,
+  page_no INTEGER NOT NULL,
+  url TEXT NOT NULL,
+  body_hash TEXT NOT NULL,               -- sha256 of the page or file as read
+  path TEXT NOT NULL DEFAULT '',         -- raw cache file or the saved file
+  PRIMARY KEY(revision_id, page_no)
+);
+CREATE TABLE IF NOT EXISTS posts(
+  revision_id INTEGER NOT NULL,
+  ordinal INTEGER NOT NULL,              -- 1-based position after duplicates are dropped
+  original_id TEXT NOT NULL DEFAULT '',  -- the forum's post id, when the page has one
+  author TEXT NOT NULL DEFAULT '',
+  permalink TEXT NOT NULL DEFAULT '',
+  posted TEXT NOT NULL DEFAULT '',
+  body_hash TEXT NOT NULL,
+  text TEXT NOT NULL,
+  PRIMARY KEY(revision_id, ordinal)
+);
+ALTER TABLE threads ADD COLUMN revision_id INTEGER;
+ALTER TABLE chunks ADD COLUMN revision_id INTEGER;
+"""
+MIGRATIONS = (SCHEMA, BINDINGS, JOBS, LEASES, COLLECTION, REVISIONS)
 
 
 def now() -> str:

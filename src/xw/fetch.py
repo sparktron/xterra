@@ -176,6 +176,9 @@ class Fetcher:
     def _cache_path(self, url: str) -> Path:
         return self.cfg.cache_dir / (hashlib.sha256(url.encode()).hexdigest()[:32] + ".html")
 
+    def _backoff(self, attempt: int) -> float:
+        return float(min(self.c.retry_delay_s * (2 ** attempt), self.c.max_retry_delay_s))
+
     def _cached(self, row: sqlite3.Row, max_age: float | None) -> str | None:
         """The cached text of a fetch row, or None when it must be requested again: the file is gone, a negative
         result is older than the negative TTL, or the copy is older than `max_age` seconds."""
@@ -221,13 +224,26 @@ class Fetcher:
 
         host = urlparse(url).netloc
         resp: httpx.Response | None = None
-        for attempt in range(3):
+        tries = max(1, int(self.c.max_attempts))
+        last = ""
+        for attempt in range(tries):
             try:
                 resp, _final = self._request(url, source_id=source_id, kind=kind, headers=conditional)
+            except httpx.TransportError as exc:     # timeout, reset, DNS: transient
+                last = f"{type(exc).__name__}: {exc}"
+                resp = None
+                if attempt + 1 < tries:
+                    self.sleep(self._backoff(attempt))
+                continue
             except httpx.HTTPError as exc:
                 self.conn.commit()
                 raise FetchError(f"{type(exc).__name__}: {exc}") from exc
             status = resp.status_code
+            if status in (500, 502, 504):
+                last = f"HTTP {status}"
+                if attempt + 1 < tries:
+                    self.sleep(self._backoff(attempt))
+                continue
             if status in self.c.stop_statuses:
                 self.conn.commit()
                 raise Blocked(f"HTTP {status}: site refuses automated access", status)
@@ -236,12 +252,14 @@ class Fetcher:
                 if n >= self.c.max_consecutive_429:
                     self.conn.commit()
                     raise Blocked(f"HTTP {status} {n}x in a row from {host}: rate-limited", status)
-                self.sleep(_retry_after(resp) or 30.0 * (attempt + 1))
+                last = f"HTTP {status}"
+                if attempt + 1 < tries:
+                    self.sleep(_retry_after(resp) or self._backoff(attempt))   # a site's Retry-After is honoured in full
                 continue
             break
         else:
             self.conn.commit()
-            raise FetchError("still rate-limited after retries")
+            raise FetchError(f"transient: {last} on {url} after {tries} attempts")
         assert resp is not None
         self._consecutive[host] = 0
 

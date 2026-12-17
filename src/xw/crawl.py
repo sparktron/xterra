@@ -1,9 +1,11 @@
 """Discovery (forum listings -> thread queue) and harvest (thread pages -> text chunks)."""
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sqlite3
+from dataclasses import dataclass
 from typing import Callable
 
 from .config import Config
@@ -224,26 +226,111 @@ def build_chunks(title: str, posts: list[Post], max_chars: int, min_chars: int, 
             for i, (c, h) in enumerate(zip(guide + rest, heads))]
 
 
-def store_thread(cfg: Config, conn: sqlite3.Connection, thread_id: int, title: str, posts: list[Post], pages: int) -> int:
-    first = posts[0] if posts else None
-    conn.execute(
-        "UPDATE threads SET title=COALESCE(NULLIF(?, ''), title), author=COALESCE(NULLIF(?, ''), author), posted=?, pages_fetched=?, status='fetched', error='' WHERE id=?",
-        (title, first.author if first else "", first.posted if first else "", pages, thread_id),
-    )
-    conn.execute("DELETE FROM chunks WHERE thread_id=? AND status='pending'", (thread_id,))
-    stored_title = conn.execute("SELECT title FROM threads WHERE id=?", (thread_id,)).fetchone()[0]
+@dataclass
+class Snapshot:
+    """One page (or saved file) as read: where it came from and the hash of its bytes."""
+    page_no: int
+    url: str
+    body_hash: str
+    path: str = ""
+
+
+def _sha(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def normalize_posts(posts: list[Post]) -> tuple[list[Post], int]:
+    """Drop repeats of an earlier post (some forums repeat the opening post on every page, and a page read twice repeats
+    all of them): same forum post id, or, without ids, the same author, date and body. Returns (posts, repeats)."""
+    seen: set[tuple[str, ...]] = set()
+    kept: list[Post] = []
+    for p in posts:
+        key = ("id", p.post_id) if p.post_id else ("body", p.author, p.posted, _sha(p.text))
+        if key in seen:
+            continue
+        seen.add(key)
+        kept.append(p)
+    return kept, len(posts) - len(kept)
+
+
+def _settle(conn: sqlite3.Connection, thread_id: int) -> None:
+    """A re-read that changed nothing puts a re-queued thread back where its chunks say it is."""
+    conn.execute("UPDATE threads SET status=CASE WHEN EXISTS(SELECT 1 FROM chunks WHERE thread_id=? AND status IN "
+                 "('pending','error')) THEN 'fetched' ELSE 'extracted' END, error='' "
+                 "WHERE id=? AND status IN ('queued','fetched','skipped','error')", (thread_id, thread_id))
+    conn.commit()
+
+
+def store_thread(cfg: Config, conn: sqlite3.Connection, thread_id: int, title: str, posts: list[Post], pages: int, *,
+                 snapshots: list[Snapshot] | None = None, complete: bool = True, reason: str = "",
+                 origin: str = "fetch") -> int:
+    """Record one reading of a thread as a revision and chunk it. The one path for fetched pages and saved files.
+
+    The same posts again change nothing. Different posts become a new revision: if no chunk of the thread has been
+    extracted yet, its pending chunks are replaced by the new revision's; otherwise the thread is marked `revised` and
+    keeps its extracted chunks, so chunks of two readings are never mixed. Returns the number of chunks built."""
+    posts, repeats = normalize_posts(posts)
+    content = _sha(json.dumps([[p.post_id, p.author, p.posted, _sha(p.text)] for p in posts]))
+    t = conn.execute("SELECT url, title, revision_id FROM threads WHERE id=?", (thread_id,)).fetchone()
+    row = conn.execute("SELECT id FROM thread_revisions WHERE thread_id=? AND content_hash=?", (thread_id, content)).fetchone()
+    if row and row["id"] == t["revision_id"]:
+        _settle(conn, thread_id)
+        return conn.execute("SELECT count(*) FROM chunks WHERE thread_id=? AND revision_id=?", (thread_id, row["id"])).fetchone()[0]
+    if row:
+        rid = row["id"]
+    else:
+        rid = conn.execute(
+            "INSERT INTO thread_revisions(thread_id, content_hash, origin, pages, complete, reason, duplicates, created_at) "
+            "VALUES(?,?,?,?,?,?,?,?)", (thread_id, content, origin, pages, int(complete), reason, repeats, now())).lastrowid
+        for s_ in snapshots or []:
+            conn.execute("INSERT OR REPLACE INTO page_snapshots(revision_id, page_no, url, body_hash, path) VALUES(?,?,?,?,?)",
+                         (rid, s_.page_no, s_.url, s_.body_hash, s_.path))
+        for i, p in enumerate(posts, 1):
+            conn.execute("INSERT INTO posts(revision_id, ordinal, original_id, author, permalink, posted, body_hash, text) "
+                         "VALUES(?,?,?,?,?,?,?,?)", (rid, i, p.post_id, p.author, p.permalink, p.posted, _sha(p.text), p.text))
     chunks = build_chunks(
         title, posts, cfg.extract.max_chunk_chars, cfg.extract.min_chunk_chars, cfg.crawl.min_post_chars,
-        guide_first=is_guide_title(stored_title or title),
+        guide_first=is_guide_title(t["title"] or title),
     )
-    for idx, text in enumerate(chunks):
-        conn.execute("INSERT OR IGNORE INTO chunks(thread_id, idx, text) VALUES(?,?,?)", (thread_id, idx, text))
+    used = conn.execute("SELECT idx, text FROM chunks WHERE thread_id=? AND status != 'pending' ORDER BY idx",
+                        (thread_id,)).fetchall()
+    if used:
+        current = [r["text"] for r in conn.execute("SELECT text FROM chunks WHERE thread_id=? ORDER BY idx", (thread_id,))]
+        if t["revision_id"] is None and current == chunks:
+            # a thread read before revisions existed, read again unchanged: adopt the reading, change nothing else
+            conn.execute("UPDATE threads SET revision_id=? WHERE id=?", (rid, thread_id))
+            conn.execute("UPDATE chunks SET revision_id=? WHERE thread_id=?", (rid, thread_id))
+            _settle(conn, thread_id)
+            return len(chunks)
+        conn.execute("UPDATE threads SET status='revised', error=? WHERE id=?",
+                     (f"revision r{rid} differs from the extracted reading"
+                      f"{' r' + str(t['revision_id']) if t['revision_id'] else ''}; its facts are kept until it is "
+                      f"re-extracted", thread_id))
+        conn.commit()
+        return 0
+    first = posts[0] if posts else None
+    conn.execute(
+        "UPDATE threads SET title=COALESCE(NULLIF(?, ''), title), author=COALESCE(NULLIF(?, ''), author), posted=?, "
+        "pages_fetched=?, status='fetched', error='', revision_id=? WHERE id=?",
+        (title, first.author if first else "", first.posted if first else "", pages, rid, thread_id),
+    )
+    pending = [r[0] for r in conn.execute("SELECT text FROM chunks WHERE thread_id=? ORDER BY idx", (thread_id,))]
+    if pending == chunks:     # the same chunks again: keep their rows (and ids), only name the revision
+        conn.execute("UPDATE chunks SET revision_id=? WHERE thread_id=?", (rid, thread_id))
+    else:
+        conn.execute("DELETE FROM chunks WHERE thread_id=? AND status='pending'", (thread_id,))
+        for idx, text in enumerate(chunks):
+            conn.execute("INSERT INTO chunks(thread_id, idx, text, revision_id) VALUES(?,?,?,?)", (thread_id, idx, text, rid))
     conn.commit()
     return len(chunks)
 
 
 def harvest(cfg: Config, conn: sqlite3.Connection, fetcher: Fetcher, source: sqlite3.Row, limit: int | None = None,
             log: Log = print) -> int:
+    """Read queued threads page by page. A thread is stored only as a whole reading: a page that fails after the
+    first one stores nothing and names the page (`partial fetch: ...`); a transient failure that outlasts its retries
+    is `transient: ...`; a refusal (401/402/403) stops the source and leaves the thread queued. Stopping at the page
+    limit or at a page already read keeps what was read as an incomplete revision with the reason."""
     adapter = get_adapter(source["adapter"])
     sid = source["id"]
     budget = source_budget(cfg, source)
@@ -251,42 +338,59 @@ def harvest(cfg: Config, conn: sqlite3.Connection, fetcher: Fetcher, source: sql
         "SELECT * FROM threads WHERE source_id=? AND status='queued' ORDER BY priority, views DESC, id", (sid,)
     ).fetchall()
     done = 0
+    limit_pages = cfg.crawl.max_thread_pages
     for t in rows[: limit or None]:
-        url, pages, posts, title = t["url"], 0, [], t["title"]
-        status_note = ""
+        url, posts, title = t["url"], [], t["title"]
+        snaps: list[Snapshot] = []
+        visited: set[str] = set()
+        failure, incomplete = "", ""
         try:
-            while url and pages < cfg.crawl.max_thread_pages:
+            while url:
+                if url in visited:
+                    incomplete = f"pagination returned to page already read: {url}"
+                    break
+                if len(snaps) >= limit_pages:
+                    incomplete = f"page limit {limit_pages} reached; later pages not read (next: {url})"
+                    break
+                visited.add(url)
                 res = fetcher.get(url, sid, budget=budget)
                 if res.status != 200:
-                    status_note = f"HTTP {res.status}"
+                    failure = (f"HTTP {res.status}" if not snaps else
+                               f"partial fetch: HTTP {res.status} on page {len(snaps) + 1} ({url})")
                     break
                 tp = adapter.parse_thread(res.text, url)
-                if pages == 0:
+                if not snaps:
                     title = tp.title or title  # later pages must not overwrite the title
+                path = conn.execute("SELECT path FROM fetches WHERE url=?", (url,)).fetchone()
+                snaps.append(Snapshot(len(snaps) + 1, url, _sha(res.text), (path[0] or "") if path else ""))
                 posts.extend(tp.posts)
-                pages += 1
                 url = tp.next_url or ""
         except Disallowed:
             conn.execute("UPDATE threads SET status='skipped', error='robots.txt' WHERE id=?", (t["id"],))
             conn.commit()
             continue
         except FetchError as exc:
-            conn.execute("UPDATE threads SET status='error', error=? WHERE id=?", (str(exc)[:300], t["id"]))
+            msg = str(exc)
+            if snaps and not msg.startswith("transient:"):
+                msg = f"partial fetch: page {len(snaps) + 1}: {msg}"
+            conn.execute("UPDATE threads SET status='error', error=? WHERE id=?", (msg[:300], t["id"]))
             conn.commit()
             continue
         except BudgetExceeded:
             log("  fetch budget reached; remaining threads stay queued")
             break
-        if url and posts:
-            conn.execute("UPDATE threads SET status='error',error=? WHERE id=?",
-                         ("partial fetch: " + (status_note or "page limit"), t["id"]))
+        if failure and snaps:
+            conn.execute("UPDATE threads SET status='error', error=? WHERE id=?", (failure[:300], t["id"]))
             conn.commit()
             continue
         if not posts:
-            conn.execute("UPDATE threads SET status='skipped', error=? WHERE id=?", (status_note or "no posts parsed", t["id"]))
+            conn.execute("UPDATE threads SET status='skipped', error=? WHERE id=?", (failure or "no posts parsed", t["id"]))
             conn.commit()
             continue
-        n = store_thread(cfg, conn, t["id"], title, posts, pages)
+        n = store_thread(cfg, conn, t["id"], title, posts, len(snaps), snapshots=snaps, complete=not incomplete,
+                         reason=incomplete, origin="fetch")
         done += 1
-        log(f"  harvested: {title[:70]} ({pages} page(s), {n} chunk(s))")
+        if incomplete:
+            log(f"  incomplete: {incomplete}")
+        log(f"  harvested: {title[:70]} ({len(snaps)} page(s), {n} chunk(s))")
     return done

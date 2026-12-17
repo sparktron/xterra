@@ -6,11 +6,12 @@ wording and attributes the original URL.
 """
 from __future__ import annotations
 
+import hashlib
 import sqlite3
 from pathlib import Path
 
 from .config import Config
-from .crawl import store_thread
+from .crawl import Snapshot, store_thread
 from .parse import generic, xenforo
 from .parse.base import Post, ThreadPage
 from .generations import source_generation
@@ -55,7 +56,8 @@ def ingest_file(cfg: Config, conn: sqlite3.Connection, path: Path, *, url: str =
     if author or posted:
         posts[0].author = posts[0].author or author
         posts[0].posted = posts[0].posted or posted
-    # re-ingesting replaces pending chunks only; already-extracted chunks are kept to avoid duplicate facts
-    if row["status"] in ("queued", "fetched"):
-        store_thread(cfg, conn, row["id"], ttl, posts, 1)
+    # the same path as fetched pages: an unchanged file changes nothing; a changed file is a new revision, which
+    # replaces pending chunks or, once the thread has been extracted, waits as `revised` (chunks are never mixed)
+    snap = Snapshot(1, key, hashlib.sha256(raw.encode("utf-8")).hexdigest(), str(path.resolve()))
+    store_thread(cfg, conn, row["id"], ttl, posts, 1, snapshots=[snap], origin="file")
     return int(row["id"])
