@@ -1,13 +1,27 @@
 # Project status
 
-**Updated** 2026-12-16 · Phase 2 Task 08 and Phase 3 Task 15 on branch `phase-2-provenance` (not merged)
+**Updated** 2026-12-17 · Phase 2 Tasks 08–14 and Phase 3 Task 15 on branch `phase-2-provenance` (not merged, not pushed)
 
-Task 08 (closed-list job identity, `xw jobs`) and Task 15 (profiling, deferral of v2 facts with no job, SQL-limited
-queues, stage leases, schema 4) are recorded in [PHASE-2-IMPLEMENTATION.md](PHASE-2-IMPLEMENTATION.md) and
-[PHASE-3-IMPLEMENTATION.md](PHASE-3-IMPLEMENTATION.md). On the frozen production snapshot, export went from 513 s to
-42 s of CPU and QA from 478 s to 58 s, with byte-identical previews. The suite passed 277 tests. No production database
-was written, nothing was published, and no live LLM run was done. Phase 2 Tasks 09–14 and Phase 3 Tasks 16–21 remain.
+Phase 2 is implemented: closed-list job identity (08), one collection policy (09), source revisions and normalized
+posts (10), post-boundary chunks that keep evidence (11), one evidence selector with real attribution (12), review
+answers bound to batch, claim and evidence (13), and one factory comparison keyed on application and stated years
+(14). Task 15 (profiling and stage leases) is the only Phase 3 task done. Details, tests and measurements are in
+[PHASE-2-IMPLEMENTATION.md](PHASE-2-IMPLEMENTATION.md) and [PHASE-3-IMPLEMENTATION.md](PHASE-3-IMPLEMENTATION.md).
 
+- Schema version 7. Migrations 5–7 were run only on disposable copies of the production snapshot.
+- The suite passed 338 tests.
+- Preview export and QA on the production copy pass: 1,056 pages from 2,117 facts, 2,708 withheld. Export took 43 s and
+  QA 59 s.
+- Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.
+  As a result, 96 pages lose the `community-consensus` tag and 7 safety specs become marked unconfirmed. Nothing
+  newly publishes or is withheld.
+- Task 14 changes only the torque-reference report, which now shows store and drawing comparisons in separate columns.
+
+**Not run:** no production database was written and nothing was published or exported to `wiki/`. There was no live
+crawl, no conditional refresh against a real forum, no GPU or local-LLM run (the verifier was not run on the new
+labelled evidence, and newly kept posts were not extracted), no `wiki-reviewer` round on a new batch, and no
+interactive `xw triage`. Phase 3 Tasks 16, 17 and 19 can now start. Tasks 18, 20 and 21 need approval because they
+involve GPU work, rollout or crawling.
 
 See the [Phase 1 engineering record](PHASE-1-IMPLEMENTATION.md) for measurements, per-task tests,
 migration and host commands. Keep production on v1. The checked-in reports still contain rejected
