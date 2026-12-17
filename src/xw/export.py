@@ -394,9 +394,7 @@ def specification_context(rows: list[FactRow], policy: Policy, manual: tuple[Man
             entries[(row.id, i)] = key, status, citations
             if key:
                 values[key].add((spec.value, spec.unit))
-    disputes = {key for key, members in values.items()
-                if any(not spec_compare.equivalent(a, b) for a in members for b in members if a != b)}
-    return SpecificationContext(entries, disputes)
+    return SpecificationContext(entries, spec_compare.disputed(values))
 
 
 def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
@@ -1231,7 +1229,7 @@ class PendingModel:
     published: list[dict[str, Any]]
 
 
-def manual_comparison_files(rows, pending_model, systems, policy, entries):
+def manual_comparison_files(rows, pending_model, systems, policy, entries, notes=None):
     items = pending_model.published
     ids = {fid for item in items for fid, _ in item.get("keys", [])}
     scope = {}
@@ -1240,7 +1238,7 @@ def manual_comparison_files(rows, pending_model, systems, policy, entries):
             ok, tag, _ = gate(row, "applies", policy)
             if ok and tag != PARTIAL:
                 scope[row.id] = (row.fact.years, row.fact.engines)
-    comparisons = known_facts.compare_pending(items, systems, scope)
+    comparisons = known_facts.compare_pending(items, systems, scope, notes)
     by_claim = {tuple(claim): entry for entry in entries for claim in entry["claims"]}
     for item, result in zip(items, comparisons):
         published = [by_claim.get(tuple(claim)) for claim in item.get("keys", [])]
@@ -1519,7 +1517,8 @@ def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex
     _write(staged_models / g.id / "reports" / "pending_verification.json",
            json.dumps(asdict(pending_model), ensure_ascii=False, indent=2) + "\n")
     _write(out_dir / "pending_verification.md", render_pending_model(pending_model))
-    for name, body in manual_comparison_files(rows, pending_model, manual_systems, policy, comparisons).items():
+    for name, body in manual_comparison_files(rows, pending_model, manual_systems, policy, comparisons,
+                                              known_facts.load_notes(cfg.root)).items():
         _write(out_dir / name, body)
     for name, body in dispute_files(comparisons).items():
         _write(out_dir / name, body)

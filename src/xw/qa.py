@@ -394,7 +394,8 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
             target = cfg.wiki_dir / gen.id / "pending_verification.md"
             if not target.is_file() or target.read_text(encoding="utf-8") != render_pending_model(PendingModel(**saved)):
                 violations.append(f"{target.relative_to(cfg.wiki_dir)}: rendered report differs from pending model")
-            for name, body in manual_comparison_files(routed[gen.id], expected, manual_sections.get(gen.id, {}), policy, comparisons).items():
+            for name, body in manual_comparison_files(routed[gen.id], expected, manual_sections.get(gen.id, {}), policy, comparisons,
+                                                      known_facts.load_notes(cfg.root)).items():
                 report = target.with_name(name)
                 if not report.is_file() or report.read_text(encoding="utf-8") != body:
                     violations.append(f"{report.relative_to(cfg.wiki_dir)}: report differs from factory comparison")

@@ -21,8 +21,8 @@ Living record; facts below are verified unless marked inference or untested.
 | 10 Source revisions and normalized posts | done (b026f87) |
 | 11 Evidence-preserving chunks | done (8091a66) |
 | 12 Unified evidence selection and attribution | done (f7606de) |
-| 13 Review identity and human decisions | done |
-| 14 Factory spec applicability | not started |
+| 13 Review identity and human decisions | done (09a0e49) |
+| 14 Factory spec applicability | done |
 
 ## Task 08
 
@@ -269,6 +269,47 @@ different claim with its invalid verdict, since two answers to one id are now bo
 
 **Not run:** a real `wiki-reviewer` round on a new batch (needs Claude and the review step, which this task does not
 run); `xw triage` interactively.
+
+## Task 14
+
+**Implemented.** Pages, the pending-safety comparison, disputes and the torque sheet's factory column now use one rule:
+component, measure, variant, the claim's stated years, and evidence (`spec_compare`).
+- **One comparison.** `known_facts.compare_pending` no longer has its own oil-capacity logic. It identifies each item
+  with `spec_compare.identify` per claim (that claim's stated years and engines) and compares with `spec_compare.compare`.
+  Every claim behind an item must match, or all must conflict; otherwise the item is unproven. `spec_compare.application`
+  names the factory rows to show when no year is stated. The topic-name condition is gone (the engine and variant carry it).
+- **Year overlap.** `spec_compare.disputed` groups keys by application and compares keys whose year sets share a
+  year, so a 2013 report and a 2012-2013 report of one axle dispute. Before, only equal year tuples were compared.
+  `compare` still needs the store to cover every stated year: overlap never extends the manual's coverage.
+- **Row binding.** `manual.text_grounded` now requires a table value to sit on the line of the designation its variant
+  names (C200, M226, R180A, TX15B) when the page prints that designation. Before, "M226 1.6 L" passed because the C200
+  row prints 1.6. Run read-only against the real FSM text: all 19 store entries still pass `check_store` (16 text-verified, 3 human-verified).
+- **Cited notes with input hashes.** The thread-specific notes (`_review_note`, `_OWNER_REPORTS`), the A5/G37
+  "Rounded match (135 N·m)" override and the M225 label notes are now entries in
+  `facts/references/comparison-notes.json`. Each records its kind, the input it judged, `input_sha256` and a `basis`
+  (the FSM citation or the commit it came from). `load_notes` refuses a note without a basis or whose stored input no
+  longer hashes to `input_sha256`. A note applies only to the exact item, sheet cell plus drawing candidate, or section
+  heading it was written for: change the sheet's 100 ft-lb and the rounding note lapses (tested). The 16 pending notes
+  were pinned to the 16 items the production snapshot shows them on today.
+- **Separate sheet comparisons.** Each torque-sheet row has `factory_comparison` (store) and `drawing_comparison`
+  (unconfirmed drawing candidates) plus `label_note`; the Markdown shows them in separate columns. Before, a drawing
+  result overwrote the store result. `status` keeps the previous combined wording.
+
+**Validation (verified):** preview export + qa with Task 14 code. Production snapshot copy: 1,056 pages from 2,117
+facts, 2,708 withheld, `qa` passed; against Task 13's preview only `known-facts/torque-reference.{md,json}` differ
+(new columns and fields). All 91 row statuses and every drawing comparison are identical, the two rounding notes apply
+by hash, and no topic page, dispute report or `manual-comparison` file changed. Candidate snapshot copy: 18 pages, 74 facts,
+66 withheld, `qa` passed, the same two files differ. Export 43.1 s / 222,580 KB, qa 58.6 s / 227,444 KB (Task 13: 42.7 s, 59.0 s).
+No current pending item or published spec is affected by the year-overlap or row-binding change.
+
+**Tests:** `tests/test_factory_applicability.py` (10 cases) was written first and failed at import. The cases cover:
+neighbouring table cells, differing variants and uncovered years, overlapping year sets, owner measurements, pending
+items through the shared rule, a note lapsing when its item changes, refused notes, the rounding note held only for its cell,
+separate store and drawing fields, and the 19 checked entries retained. Existing `test_manual.py` cases pass unchanged.
+Full suite 338 passed.
+
+**Not run:** `xw manual check` through the CLI (the same `check_store` was called directly, read-only); human
+review of the drawing candidates; any new factory extraction.
 
 ## Reproduction
 

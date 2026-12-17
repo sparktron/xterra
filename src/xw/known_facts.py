@@ -1,12 +1,14 @@
 """Generate factory reference tables from the structured manual store."""
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from decimal import Decimal
 from pathlib import Path
 
 from .manual import ManualFact, load_store
+from .spec_compare import application, compare, identify, numeric
 
 DIRECTORY = "known-facts"
 TABLES = {"torque": "Torque specifications", "fluids": "Fluids and capacities",
@@ -16,15 +18,6 @@ CONVERSIONS = {"N·m": ("ft-lb", Decimal("0.737562149")),
                "US qt": ("L", Decimal("0.946352946")),
                "US pt": ("L", Decimal("0.473176473")),
                "L": ("US qt", Decimal("1.056688209"))}
-
-
-def numeric(value: str) -> Decimal | None:
-    if re.fullmatch(r"\d+(?:\.\d+)?", value):
-        return Decimal(value)
-    mixed = re.fullmatch(r"(\d+)[ -](\d+)/(\d+)", value)
-    if mixed and int(mixed[3]):
-        return Decimal(mixed[1]) + Decimal(mixed[2]) / Decimal(mixed[3])
-    return None
 
 
 def _alternative(fact: ManualFact) -> str:
@@ -108,61 +101,83 @@ def check_output(directory: Path, expected: dict[str, str]) -> list[str]:
     return errors
 
 
-_OIL_ITEMS = {
-    "oil capacity with filter": "VQ40DE, drain and refill with filter change",
-    "oil capacity without filter": "VQ40DE, drain and refill without filter change",
-}
-_OWNER_REPORTS = {
-    "new fluid capacity per bucket": "Fluid used in a service procedure; the manual table is total transmission capacity.",
-    "drain and refill torque": "The author describes a torque used with sealant. The applicable factory plug specification needs its own evidence.",
-}
+NOTES = "facts/references/comparison-notes.json"
+DEFAULT_NOTE = "No applicable factory specification has been mapped."
+# What each kind of note judged. A note applies only while its input is unchanged.
+NOTE_INPUTS = {"pending": ("topic", "item", "value", "url"),
+               "torque-cell": ("source", "section", "item", "value", "unit", "context", "candidate"),
+               "torque-section": ("section",)}
 
 
-def _review_note(item: dict) -> str:
-    name = item["item"].casefold()
-    url = item["url"].rstrip("/")
-    if url == "https://www.xterranation.org/index.php?threads/rear-diff-question.7116":
-        if name == "axle family classification" and item["value"] == "D60 variant":
-            return "The same forum author later retracted the D60 identification. No factory classification is available in the store."
-        if "strength" in item["topic"].casefold() or "failure" in name:
-            return "The source discusses relative strength or failures. The store has no applicable factory comparison."
-        return "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities."
-    if url == "https://www.xterranation.org/index.php?threads/fuel-mielage-on-the-pro-4x-vs-2nd-gen-2wd.566" and "fuel light trigger" in name:
-        return "Forum estimates vary by driving conditions. The store has no factory low-fuel warning threshold."
-    if url == "https://www.xterranation.org/index.php?threads/complete-front-rear-titan-swap.9928":
-        return "Describes a Titan donor component or a modified build. A stock Xterra specification cannot confirm it."
-    if url == "https://www.xterranation.org/index.php?threads/rear-diff-covers.5338" and name == "btf fill plug size":
-        return "The source gives an uncertain socket size for an aftermarket cover. The stock manual does not establish its size."
-    return _OWNER_REPORTS.get(name, "No applicable factory specification has been mapped.")
+def note_hash(kind: str, value: dict) -> str:
+    fields = {name: value.get(name) for name in NOTE_INPUTS[kind]}
+    text = json.dumps({"kind": kind, "input": fields}, sort_keys=True, ensure_ascii=False)
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def note_entry(kind: str, value: dict, **fields) -> dict:
+    """A reviewed note: who or what it rests on (`basis`), the input it judged, and that input's hash."""
+    data = {name: value.get(name) for name in NOTE_INPUTS[kind]}
+    return {"kind": kind, "input": data, "input_sha256": note_hash(kind, data), **fields}
+
+
+def load_notes(root: Path) -> dict[str, dict]:
+    """Reviewed comparison notes, by input hash. Each needs a basis (a citation or the review it records), and
+    its stored input must still hash to `input_sha256`, so a hand-edited input cannot carry an old judgement."""
+    path = root / NOTES
+    if not path.is_file():
+        return {}
+    notes = {}
+    for index, entry in enumerate(json.loads(path.read_text(encoding="utf-8"))["notes"], 1):
+        kind = entry.get("kind")
+        if kind not in NOTE_INPUTS:
+            raise ValueError(f"{path}, note {index}: unknown kind {kind!r}")
+        if not str(entry.get("basis", "")).strip():
+            raise ValueError(f"{path}, note {index}: a note needs a basis")
+        if not isinstance(entry.get("input"), dict) or note_hash(kind, entry["input"]) != entry.get("input_sha256"):
+            raise ValueError(f"{path}, note {index}: input does not match input_sha256")
+        if entry["input_sha256"] in notes:
+            raise ValueError(f"{path}, note {index}: duplicate input")
+        notes[entry["input_sha256"]] = entry
+    return notes
+
+
+def _split(display: str) -> tuple[str, str]:
+    match = re.fullmatch(r"\s*(\d+(?:\.\d+)?(?:[ -]\d+/\d+)?)\s*(.*?)\s*", display)
+    return (match[1].replace(" ", "-") if match and "/" in match[1] else match[1], match[2]) if match else (display, "")
 
 
 def compare_pending(items: list[dict], systems: dict[str, list[ManualFact]],
-                    applicability: dict[int, tuple[list[int], list[str]]]) -> list[dict]:
+                    applicability: dict[int, tuple[list[int], list[str]]],
+                    notes: dict[str, dict] | None = None) -> list[dict]:
+    """Compare pending safety values with the store through `spec_compare`, the rule the pages use. Every claim
+    behind an item must state an applicable year and engine; one that does not leaves the item unproven."""
     comparisons = []
     manual = [f for facts in systems.values() for f in facts if f.status != "drawing"]
     for item in items:
-        name = item["item"].casefold()
         result = {key: item[key] for key in ("topic", "item", "value", "url")}
-        result.update(status="insufficient evidence", detail=_review_note(item), manual=[])
-        if name in _OIL_ITEMS and item["topic"].casefold().endswith("fluids and capacities"):
-            candidates = [f for f in manual if f.component == "Engine oil" and f.measure == "capacity"
-                          and f.variant == _OIL_ITEMS[name] and f.unit == "US qt"]
-            raw = re.fullmatch(r"(\d+(?:\.\d+|[ -]\d+/\d+)?)\s*(?:US\s*)?qts?", item["value"], re.I)
-            observed = numeric(raw[1]) if raw else None
-            if candidates and observed is not None:
-                scope = [applicability.get(fid, ([], [])) for fid, _ in item.get("keys", [])]
-                applicable = [f for f in candidates if scope and all(
-                    years == [f.year] and {e.upper() for e in engines} == {"VQ40DE"} for years, engines in scope)]
-                result["manual"] = [{"citation": f.citation, "variant": f.variant, "value": f"{f.value} {f.unit}"}
-                                    for f in (applicable or candidates)]
-                if applicable and all(observed == numeric(f.value) for f in applicable):
-                    result.update(status="matches manual", detail="Model year, engine and filter condition match.")
-                elif applicable and all(observed != numeric(f.value) for f in applicable):
-                    result.update(status="conflicts with manual", detail="Forum and factory capacities differ.")
-                elif not applicable and all(observed == numeric(f.value) for f in candidates):
-                    result["detail"] = "The number agrees with the listed manual value. The post does not establish the applicable model year and engine."
-                else:
-                    result["detail"] = "Factory reference found. Applicability or the specification still needs clarification."
+        note = (notes or {}).get(note_hash("pending", item))
+        result.update(status="insufficient evidence", detail=note["note"] if note else DEFAULT_NOTE, manual=[])
+        value, unit = _split(item["value"])
+        scopes = [applicability.get(fid, ([], [])) for fid, _ in item.get("keys", [])]
+        keys = [identify(item["item"], "", "", tuple(sorted(set(years))), list(engines), manual)
+                for years, engines in scopes]
+        # The factory rows the item names are shown even when the reports state no year.
+        named = application(item["item"], "", "", sorted({e for _, engines in scopes for e in engines}), manual)
+        if named:
+            result["manual"] = [{"citation": f.citation, "variant": f.variant, "value": f"{f.value} {f.unit}"}
+                                for f in manual if (f.component, f.measure, f.variant) == named]
+        if not result["manual"]:
+            comparisons.append(result)
+            continue
+        outcomes = {compare(key, value, unit, manual)[0] for key in keys} if keys else {"not in manual"}
+        if outcomes == {"matches manual"}:
+            result.update(status="matches manual", detail="Model year, variant and service condition match.")
+        elif outcomes == {"conflicts with manual"}:
+            result.update(status="conflicts with manual", detail="Forum and factory values differ.")
+        elif not note:
+            result["detail"] = ("Factory reference found. The source does not establish the applicable model year "
+                                "and variant for every report.")
         comparisons.append(result)
     return comparisons
 
