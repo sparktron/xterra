@@ -114,15 +114,20 @@ def undo(conn: sqlite3.Connection, item: dict[str, Any]) -> None:
 
 def reapply_decisions(conn: sqlite3.Connection) -> int:
     """Copy stored human decisions onto facts that state the same claim in the same thread and have no human verdict
-    yet (a re-extraction creates new fact ids). Returns how many verdicts were added."""
+    yet (a re-extraction creates new fact ids). "The same claim" is the text a person is shown: with an accepted
+    correction applied, the corrected wording (a decision on it follows the claim), and a decision on the old wording
+    no longer counts once a correction rewords what is shown. Returns how many verdicts were added."""
     saved = {(r["thread_id"], r["claim_kind"], r["claim_hash"]): (r["verdict"], r["note"])
              for r in conn.execute("SELECT thread_id, claim_kind, claim_hash, verdict, note FROM human_decisions")}
     if not saved:
         return 0
     have = {(r["fact_id"], r["claim_key"]) for r in conn.execute("SELECT fact_id, claim_key FROM verdicts WHERE by='human'")}
-    added = 0
-    for row in conn.execute("SELECT id, thread_id, fact_json FROM facts").fetchall():
-        for key, text in claims_for_fact(Fact.model_validate_json(row["fact_json"])):
+    added, table = 0, corrections.load_accepted(conn)
+    for row in conn.execute("SELECT f.id, f.thread_id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id").fetchall():
+        fact = Fact.model_validate_json(row["fact_json"])
+        if table:
+            fact, _ = corrections.apply(fact, row["thread_id"], row["text"], table)
+        for key, text in claims_for_fact(fact):
             hit = saved.get((row["thread_id"], _kind(key), claim_hash(text)))
             if hit and (row["id"], key) not in have:
                 conn.execute("INSERT INTO verdicts(fact_id, claim_key, by, verdict, note, created_at) VALUES(?,?,?,?,?,?)",

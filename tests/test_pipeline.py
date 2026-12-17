@@ -158,17 +158,19 @@ def strict(cfg):
 
 
 def claude_verdicts(cfg, conn, verdicts, by="claude"):
-    path = cfg.data_dir / "review" / "manual.verdicts.json"
-    path.parent.mkdir(parents=True, exist_ok=True)
-    from xw.review import revision
+    """Write a real batch (`review.write_batch`) holding the claims these verdicts answer, as the pipeline shows them
+    now, and its verdicts file; then apply it like `xw review-apply`."""
     from xw.corrections import displayed_claims
+    from xw.review import revision, write_batch
     items = []
     for entry in verdicts:
         ident = entry["id"]
-        if revision(conn, ident):
-            fid, key = ident[1:].split(":", 1)
-            items.append(dict(id=ident, claim=displayed_claims(conn, int(fid)).get(key), revision=revision(conn, ident)))
-    (path.parent / "manual.json").write_text(json.dumps({"items":items}))
+        fid, _, key = ident[1:].partition(":")
+        claim = displayed_claims(conn, int(fid)).get(key) if fid.isdigit() else None
+        if revision(conn, ident) and claim is not None and ident not in {i["id"] for i in items}:
+            items.append(dict(id=ident, claim=claim, revision=revision(conn, ident)))
+    batch = write_batch(cfg.data_dir / "review", items)
+    path = batch.with_suffix(".verdicts.json")
     path.write_text(json.dumps({"verdicts": verdicts}))
     return apply_reviews(cfg, conn, [path], by=by)
 
@@ -311,7 +313,7 @@ def test_review_queue_prioritises_and_measures_the_verifier(cfg, conn, tmp_path)
         {"id": f"f{fid}:complete", "verdict": "approve", "note": "no step left out"},
         {"id": f"f{fid}:tip:0", "verdict": "reject", "note": "excerpt does not mention it"},   # audited 'supported' claim Claude rejects
         {"id": "f999:spec:0", "verdict": "approve"},                                           # unknown fact
-        {"id": f"f{fid}:spec:0", "verdict": "maybe"},                                          # invalid verdict
+        {"id": f"f{fid}:step:0", "verdict": "maybe"},                                          # invalid verdict
         {"id": "garbage", "verdict": "approve"},
     ])
     assert stats["applied"] == 4 and stats["invalid"] == 3
@@ -1418,7 +1420,7 @@ def test_a_review_verdict_for_a_claim_that_was_rewritten_is_not_applied(cfg, con
     import json as _json
     items = _json.loads(batches[0].read_text())["items"]
     assert any(i["id"] == f"f{fid}:summary" for i in items)
-    (review_dir / "batch-001.verdicts.json").write_text(_json.dumps({"verdicts": [{"id": i["id"], "verdict": "approve", "note": "ok"} for i in items]}))
+    batches[0].with_suffix(".verdicts.json").write_text(_json.dumps({"verdicts": [{"id": i["id"], "verdict": "approve", "note": "ok"} for i in items]}))
 
     # `xw summarize --redo` rewrites the summary and drops its verdicts, but the batch and the approval are still on disk
     fact = conn.execute("SELECT fact_json FROM facts").fetchone()[0]
@@ -1439,30 +1441,8 @@ def test_a_review_verdict_for_a_claim_that_was_rewritten_is_not_applied(cfg, con
 
 # ---- reviewer corrections (docs/proposals/reviewer-corrections.md: option A, number changes wait for a person) -------
 def correction_round(cfg, conn, name, verdicts, by="claude"):
-    """Write a batch holding the claims these verdicts answer, as the pipeline shows them now, and its verdicts file;
-    then apply it like `xw review-apply`."""
-    from xw.corrections import displayed_claims
-
-    review_dir = cfg.data_dir / "review"
-    review_dir.mkdir(parents=True, exist_ok=True)
-    items = []
-    for v in verdicts:
-        fid, key = v["id"][1:].split(":", 1)
-        from xw.review import revision
-        items.append({"id": v["id"], "revision":revision(conn,v["id"]), "claim": displayed_claims(conn, int(fid)).get(key, "")})
-    (review_dir / f"{name}.json").write_text(json.dumps({"items": items}))
-    path = review_dir / f"{name}.verdicts.json"
-    from xw.review import revision
-    from xw.corrections import displayed_claims
-    items = []
-    for entry in verdicts:
-        ident = entry["id"]
-        if revision(conn, ident):
-            fid, key = ident[1:].split(":", 1)
-            items.append(dict(id=ident, claim=displayed_claims(conn, int(fid)).get(key), revision=revision(conn, ident)))
-    (path.parent / "manual.json").write_text(json.dumps({"items":items}))
-    path.write_text(json.dumps({"verdicts": verdicts}))
-    return apply_reviews(cfg, conn, [path], by=by)
+    """A review round as `xw review-apply` sees it (`name` is kept for readability; batches name themselves)."""
+    return claude_verdicts(cfg, conn, verdicts, by=by)
 
 
 def _row(conn):

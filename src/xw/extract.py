@@ -368,18 +368,22 @@ def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: Top
 def resummarize(conn: sqlite3.Connection, llm: LLM, *, redo: bool = False, log: Log = print) -> int:
     """Write (or with `redo`, rewrite) the summary of stored facts. A changed summary loses its verdicts (they judged
     the old text), so the next `xw verify` re-checks it. Returns the number of summaries changed."""
+    from .verify import claims_for_fact
     changed = 0
     for row in conn.execute("SELECT id, fact_json FROM facts ORDER BY id").fetchall():
         fact = Fact.model_validate_json(row["fact_json"])
         if fact.summary.strip() and not redo:
             continue
+        before = dict(claims_for_fact(fact))
         old, fact.summary = fact.summary, ""
         fill_summary(llm, fact)
         if not fact.summary or fact.summary == old:
             fact.summary = old
             continue
         conn.execute("UPDATE facts SET fact_json=? WHERE id=?", (fact.model_dump_json(), row["id"]))
-        conn.execute("DELETE FROM verdicts WHERE fact_id=? AND claim_key IN ('summary','kind','posts','outcome')", (row["id"],))
+        after = dict(claims_for_fact(fact))   # every claim whose text embeds the summary (kind, job, posts, ...) changed too
+        stale = [k for k in before.keys() | after.keys() if before.get(k) != after.get(k)]
+        conn.executemany("DELETE FROM verdicts WHERE fact_id=? AND claim_key=?", [(row["id"], k) for k in stale])
         conn.commit()
         changed += 1
         log(f"  fact {row['id']}: {fact.summary[:100]}")

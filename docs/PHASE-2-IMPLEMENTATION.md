@@ -20,8 +20,8 @@ Living record; facts below are verified unless marked inference or untested.
 | 09 Source collection and refresh | done (27de21d) |
 | 10 Source revisions and normalized posts | done (b026f87) |
 | 11 Evidence-preserving chunks | done (8091a66) |
-| 12 Unified evidence selection and attribution | done |
-| 13 Review identity and human decisions | not started |
+| 12 Unified evidence selection and attribution | done (f7606de) |
+| 13 Review identity and human decisions | done |
 | 14 Factory spec applicability | not started |
 
 ## Task 08
@@ -223,6 +223,52 @@ and its private header regex are gone; a test fails if any stage selects evidenc
 **Not run:** the verifier on real data with the new labelled evidence (needs the GPU; the prompt is unchanged and only
 the text it is given now carries post headers); a measure of how many v1 facts would regain an author once re-extracted
 with citations (Task 18).
+
+## Task 13
+
+**Implemented.** A review verdict counts only for the batch, claim text and evidence it answers, and a person's answer is
+one durable decision whichever way it arrives.
+- **Batch identity.** `review.write_batch` names each batch `batch-<UTC time>-<8 random hex>.json`, records that
+  `batch_id` and its `verdict_file` inside, and never reuses a name. The old counter took the number of files on disk,
+  so deleting a batch handed its name (and any stale verdict file left beside it) to new claims.
+- **Claim identity.** Each item carries `claim_sha256` of the claim text shown, beside the Task 05 evidence `revision`.
+  `apply_reviews` reads only `_batch_items`: the batch beside the verdict file, whose `batch_id` matches its file name,
+  and items whose hash matches their text. A renamed or hand-edited batch answers nothing. A verdict for an id not in
+  the batch, or a second answer to the same id in one file, is invalid input (both answers are refused). A changed
+  claim or changed evidence is still counted stale, as before.
+- **One path for human answers.** `review-apply --by human` now goes only through `triage.decide` (verdict, identity
+  binding, `human_decisions`, judged `complete` list). It used to write the verdict itself and then call `decide` too.
+  A human verdict outranks a Claude one in `export`, so a later Claude file cannot override it (tested).
+- **Corrected claims.** `triage.reapply_decisions` matches stored decisions against the text a person is shown, with
+  accepted corrections applied, so a decision on a corrected step follows it across a re-extraction. A decision on the
+  old wording no longer applies once a correction rewords what is shown (it judged different text).
+- **Resummarize.** `xw summarize --redo` drops the verdicts of every claim whose text changed with the summary
+  (compares `claims_for_fact` before and after). That adds `job`, which embeds the summary and was missed; identity
+  binding had already made that verdict invalid, so this only removes a dead row.
+- The reviewer contract is unchanged (reviewers write to `verdict_file`; `batch-*.json` still matches), so the three
+  copies of the reviewer instructions were not edited.
+
+**Corrections accounting (production snapshot copy, verified):** 119 accepted corrections, all Claude's (60 steps,
+27 summaries, 27 tips, 5 mistakes), and 27 pending (10 steps, 13 summaries, 4 tips). Every one matches a current claim
+by thread, kind and original-text hash. 116 accepted apply; 3 are refused on every load because they give a number a
+unit the source does not (unchanged, the checks are not loosened). The 27 pending stay pending for `xw triage`. Task 13
+does not change correction keys, so all 146 carry over. The database holds no human decisions or human verdicts yet.
+
+**Legacy review files (main checkout, read only):** 502 batches and 43 verdict files. No batch carries a revision or a
+batch id, so none could apply after Task 05 and none can now: no pending work is lost by requiring a batch id.
+
+**Validation (verified):** preview export + qa of the production snapshot copy with Task 13 code: 1,056 pages from
+2,117 facts, 2,708 withheld, `qa` passed, and the preview tree is byte-identical to Task 12's (`diff -rq` empty), as
+expected with no human decisions stored. Export 42.7 s, qa 59.0 s.
+
+**Tests:** `tests/test_review_identity.py` (6 cases) written first; 4 failed before the change (batch id, batch/claim
+binding and duplicates, decision on a corrected claim, resummarize dropping `job`); the human-import and precedence
+cases already held and now guard the new single path. `claude_verdicts` and `correction_round` in `test_pipeline.py`
+now write real batches with `write_batch`; `test_review_queue_prioritises_and_measures_the_verifier` answers a
+different claim with its invalid verdict, since two answers to one id are now both refused. Full suite 328 passed.
+
+**Not run:** a real `wiki-reviewer` round on a new batch (needs Claude and the review step, which this task does not
+run); `xw triage` interactively.
 
 ## Reproduction
 
