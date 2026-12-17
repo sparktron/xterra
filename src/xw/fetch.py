@@ -7,8 +7,11 @@ Rules enforced here (not left to the caller):
   * a hard stop on 401/402/403 (configurable): the source is marked blocked and not retried
   * off-site redirects are refused (e.g. a bot-paywall redirect), never followed
   * bot-challenge / interstitial pages (captcha, "just a moment", payment walls) are treated as blocks
-  * per-source fetch budgets
-  * every successful response is cached on disk, so nothing is fetched twice
+  * per-source fetch budgets, per run, separate for listings and thread pages (Task 09)
+  * every physical request (each redirect hop and each 429/503 retry) is throttled per host and counted
+  * no network request without `crawl.contact` (the User-Agent must say who is asking)
+  * every successful response is cached on disk; a listing's copy expires after `crawl.listing_ttl_h` and a 404/410
+    after `crawl.negative_ttl_h`, then is re-requested conditionally (ETag / Last-Modified) where the site allows
 """
 from __future__ import annotations
 
@@ -17,6 +20,7 @@ import random
 import re
 import sqlite3
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Callable, NamedTuple
 from urllib.parse import urljoin, urlparse
@@ -35,6 +39,10 @@ class FetchError(Exception):
 
 class Disallowed(FetchError):
     """robots.txt disallows this URL."""
+
+
+class PolicyError(Exception):
+    """Collection is not allowed to start (e.g. no contact configured). Nothing was requested."""
 
 
 class BudgetExceeded(Exception):
@@ -68,6 +76,15 @@ def looks_like_challenge(text: str) -> bool:
     return len(text) < 6000 and bool(_CHALLENGE.search(text))
 
 
+def _age_s(stamp: str | None) -> float:
+    """Seconds since an ISO `fetched_at` stamp; a missing or unreadable stamp counts as very old."""
+    try:
+        t = datetime.strptime(stamp or "", "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return float("inf")
+    return (datetime.now(timezone.utc) - t).total_seconds()
+
+
 def _retry_after(resp: httpx.Response) -> float:
     raw = resp.headers.get("retry-after", "")
     try:
@@ -83,11 +100,13 @@ class Fetcher:
         conn: sqlite3.Connection,
         client: httpx.Client | None = None,
         sleep: Callable[[float], None] = time.sleep,
+        clock: Callable[[], float] = time.monotonic,
     ):
         self.cfg = cfg
         self.c = cfg.crawl
         self.conn = conn
         self.sleep = sleep
+        self.clock = clock
         self.ua = self.c.user_agent + (f" (+{self.c.contact})" if self.c.contact else "")
         self.client = client or httpx.Client(
             headers={"User-Agent": self.ua, "Accept": "text/html,application/xhtml+xml"},
@@ -96,21 +115,31 @@ class Fetcher:
         )
         self._last: dict[str, float] = {}
         self._robots: dict[str, RobotFileParser] = {}
-        self._consecutive_429 = 0
+        self._consecutive: dict[str, int] = {}   # 429/503 in a row, per host
+        self.requests: dict[str, int] = {}       # physical requests this run, per host
+        self._spent: dict[tuple[str, str], int] = {}   # (source, kind) -> logical fetches this run
 
     # -- politeness -------------------------------------------------------------------------
     def _throttle(self, host: str) -> None:
         delay = self.c.min_delay_s + random.uniform(0, self.c.jitter_s)
         last = self._last.get(host)
-        now_t = time.monotonic()
+        now_t = self.clock()
         if last is not None and now_t - last < delay:
             self.sleep(delay - (now_t - last))
-        self._last[host] = time.monotonic()
+        self._last[host] = self.clock()
 
-    def _request(self, url: str, allow_cross_host: bool = False) -> tuple[httpx.Response, str]:
+    def _request(self, url: str, allow_cross_host: bool = False, source_id: str = "", kind: str = "thread",
+                 headers: dict[str, str] | None = None) -> tuple[httpx.Response, str]:
+        """One logical fetch: every hop is throttled for its own host and counted as a request."""
         start = url
         for _ in range(6):
-            resp = self.client.get(url)
+            host = urlparse(url).netloc
+            self._throttle(host)
+            self.requests[host] = self.requests.get(host, 0) + 1
+            if source_id:
+                col = "listing_count" if kind == "listing" else "fetch_count"
+                self.conn.execute(f"UPDATE sources SET {col} = {col} + 1 WHERE id=?", (source_id,))
+            resp = self.client.get(url, headers=headers or None)
             if resp.status_code in (301, 302, 303, 307, 308):
                 loc = resp.headers.get("location")
                 if not loc:
@@ -130,7 +159,6 @@ class Fetcher:
         if rp is None:
             rp = RobotFileParser()
             try:
-                self._throttle(p.netloc)
                 resp, _ = self._request(f"{key}/robots.txt", allow_cross_host=True)
                 if resp.status_code == 200:
                     rp.parse(resp.text.splitlines())
@@ -148,53 +176,84 @@ class Fetcher:
     def _cache_path(self, url: str) -> Path:
         return self.cfg.cache_dir / (hashlib.sha256(url.encode()).hexdigest()[:32] + ".html")
 
-    def _used(self, source_id: str) -> int:
-        row = self.conn.execute("SELECT fetch_count FROM sources WHERE id=?", (source_id,)).fetchone()
-        return int(row["fetch_count"]) if row else 0
+    def _cached(self, row: sqlite3.Row, max_age: float | None) -> str | None:
+        """The cached text of a fetch row, or None when it must be requested again: the file is gone, a negative
+        result is older than the negative TTL, or the copy is older than `max_age` seconds."""
+        age = _age_s(row["fetched_at"])
+        if int(row["status"]) in (404, 410):
+            return "" if age < self.c.negative_ttl_h * 3600 else None
+        if max_age is not None and age >= max_age:
+            return None
+        if not row["path"]:
+            return ""
+        path = Path(row["path"])
+        if not path.exists():
+            return None
+        return path.read_text(encoding="utf-8", errors="replace")
 
     # -- main entry -------------------------------------------------------------------------
-    def get(self, url: str, source_id: str, *, budget: int | None = None, refresh: bool = False) -> FetchResult:
+    def get(self, url: str, source_id: str, *, budget: int | None = None, refresh: bool = False,
+            kind: str = "thread", max_age: float | None = None) -> FetchResult:
+        """`kind` is "listing" or "thread": each has its own per-run budget and counter. `max_age` (seconds) lets a
+        cached copy expire (listings); thread pages are kept until refreshed explicitly."""
         row = self.conn.execute("SELECT * FROM fetches WHERE url=?", (url,)).fetchone()
         if row and not refresh:
-            text = ""
-            if row["path"]:
-                text = Path(row["path"]).read_text(encoding="utf-8", errors="replace")
-            return FetchResult(url, int(row["status"]), text, True)
+            text = self._cached(row, max_age)
+            if text is not None:
+                return FetchResult(url, int(row["status"]), text, True)
 
+        if not self.c.contact:
+            raise PolicyError("crawl.contact is empty: set an email or URL in config/settings.local.yaml before "
+                              "collecting, so site admins can reach you")
         if self.c.respect_robots and not self.allowed(url):
             raise Disallowed(f"robots.txt disallows {url}")
-        if budget is not None and self._used(source_id) >= budget:
-            raise BudgetExceeded(f"fetch budget {budget} reached for {source_id}")
+        spent = self._spent.get((source_id, kind), 0)
+        if budget is not None and spent >= budget:
+            raise BudgetExceeded(f"{kind} fetch budget {budget} reached for {source_id} in this run")
+        self._spent[(source_id, kind)] = spent + 1
+
+        conditional: dict[str, str] = {}
+        if row and row["path"] and Path(row["path"]).exists() and int(row["status"]) == 200:
+            if row["etag"]:
+                conditional["If-None-Match"] = row["etag"]
+            if row["last_modified"]:
+                conditional["If-Modified-Since"] = row["last_modified"]
 
         host = urlparse(url).netloc
         resp: httpx.Response | None = None
         for attempt in range(3):
-            self._throttle(host)
             try:
-                resp, _final = self._request(url)
+                resp, _final = self._request(url, source_id=source_id, kind=kind, headers=conditional)
             except httpx.HTTPError as exc:
+                self.conn.commit()
                 raise FetchError(f"{type(exc).__name__}: {exc}") from exc
             status = resp.status_code
             if status in self.c.stop_statuses:
+                self.conn.commit()
                 raise Blocked(f"HTTP {status}: site refuses automated access", status)
             if status in (429, 503):
-                self._consecutive_429 += 1
-                if self._consecutive_429 >= self.c.max_consecutive_429:
-                    raise Blocked(f"HTTP {status} {self._consecutive_429}x in a row: rate-limited", status)
+                n = self._consecutive[host] = self._consecutive.get(host, 0) + 1
+                if n >= self.c.max_consecutive_429:
+                    self.conn.commit()
+                    raise Blocked(f"HTTP {status} {n}x in a row from {host}: rate-limited", status)
                 self.sleep(_retry_after(resp) or 30.0 * (attempt + 1))
                 continue
             break
         else:
+            self.conn.commit()
             raise FetchError("still rate-limited after retries")
         assert resp is not None
-        self._consecutive_429 = 0
+        self._consecutive[host] = 0
 
-        self.conn.execute("UPDATE sources SET fetch_count = fetch_count + 1 WHERE id=?", (source_id,))
         status = resp.status_code
+        if status == 304 and conditional:
+            self.conn.execute("UPDATE fetches SET fetched_at=?, kind=? WHERE url=?", (now(), kind, url))
+            self.conn.commit()
+            return FetchResult(url, int(row["status"]), Path(row["path"]).read_text(encoding="utf-8", errors="replace"), True)
         if status in (404, 410):
-            self._record(url, source_id, status, None)
+            self._record(url, source_id, status, None, kind)
             return FetchResult(url, status, "", False)
-        if status >= 400:
+        if status >= 400 or status == 304:
             self.conn.commit()
             raise FetchError(f"HTTP {status} for {url}")
 
@@ -205,12 +264,15 @@ class Fetcher:
         path = self._cache_path(url)
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text, encoding="utf-8")
-        self._record(url, source_id, status, str(path))
+        self._record(url, source_id, status, str(path), kind, resp.headers.get("etag", ""),
+                     resp.headers.get("last-modified", ""))
         return FetchResult(url, status, text, False)
 
-    def _record(self, url: str, source_id: str, status: int, path: str | None) -> None:
+    def _record(self, url: str, source_id: str, status: int, path: str | None, kind: str = "thread",
+                etag: str = "", last_modified: str = "") -> None:
         self.conn.execute(
-            "INSERT OR REPLACE INTO fetches(url, source_id, status, path, fetched_at) VALUES(?,?,?,?,?)",
-            (url, source_id, status, path, now()),
+            "INSERT OR REPLACE INTO fetches(url, source_id, status, path, fetched_at, kind, etag, last_modified) "
+            "VALUES(?,?,?,?,?,?,?,?)",
+            (url, source_id, status, path, now(), kind, etag, last_modified),
         )
         self.conn.commit()

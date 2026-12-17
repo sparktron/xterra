@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
@@ -183,11 +184,40 @@ CREATE TABLE IF NOT EXISTS leases (
 );
 """
 
-MIGRATIONS = (SCHEMA, BINDINGS, JOBS, LEASES)
+# Task 09: one collection policy. Fetch rows know their kind (listing | thread) and validators for conditional
+# refresh; listings get their own counter; discovery's frontier persists so an interrupted walk resumes.
+COLLECTION = """
+ALTER TABLE fetches ADD COLUMN kind TEXT NOT NULL DEFAULT 'thread';
+ALTER TABLE fetches ADD COLUMN etag TEXT NOT NULL DEFAULT '';
+ALTER TABLE fetches ADD COLUMN last_modified TEXT NOT NULL DEFAULT '';
+ALTER TABLE sources ADD COLUMN listing_count INTEGER NOT NULL DEFAULT 0;
+CREATE TABLE IF NOT EXISTS frontier(
+  source_id TEXT NOT NULL,
+  url TEXT NOT NULL,
+  depth INTEGER NOT NULL,
+  page_no INTEGER NOT NULL,
+  state TEXT NOT NULL DEFAULT 'queued',  -- queued | done (this pass)
+  updated_at TEXT,
+  PRIMARY KEY(source_id, url)
+);
+"""
+MIGRATIONS = (SCHEMA, BINDINGS, JOBS, LEASES, COLLECTION)
 
 
 def now() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+_ADD_COLUMN = re.compile(r"^\s*ALTER\s+TABLE\s+(\w+)\s+ADD\s+COLUMN\s+(\w+)", re.I)
+
+
+def _column_exists(conn: sqlite3.Connection, statement: str) -> bool:
+    """True when `statement` adds a column the table already has. An unversioned database is adopted by replaying
+    every migration, so an added column must be as idempotent as CREATE TABLE IF NOT EXISTS."""
+    m = _ADD_COLUMN.match(statement)
+    if not m:
+        return False
+    return any(r[1] == m.group(2) for r in conn.execute(f"PRAGMA table_info({m.group(1)})"))
 
 
 def connect(path: str | Path) -> sqlite3.Connection:
@@ -213,7 +243,8 @@ def connect(path: str | Path) -> sqlite3.Connection:
             for char in MIGRATIONS[next_version - 1]:
                 statement += char
                 if char == ";" and sqlite3.complete_statement(statement):
-                    conn.execute(statement)
+                    if not _column_exists(conn, statement):
+                        conn.execute(statement)
                     statement = ""
             if statement.strip():
                 raise RuntimeError(f"incomplete migration {next_version}")

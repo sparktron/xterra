@@ -10,10 +10,10 @@ from pathlib import Path
 
 from . import db, doctor as doctor_mod, manual
 from .config import Config
-from .crawl import discover, harvest
+from .crawl import SourceInvalid, discover, harvest
 from .export import export_all
 from .extract import extract_pending, resummarize
-from .fetch import Blocked, Fetcher, FetchError, BudgetExceeded
+from .fetch import Blocked, Fetcher, FetchError, BudgetExceeded, PolicyError
 from .stages import StageResult, State, inspect_source
 from .census import verification
 from .ingest import MANUAL_SOURCE, ingest_file
@@ -95,6 +95,13 @@ def cmd_collect(args: argparse.Namespace) -> int:
             db.set_source_status(conn, sid, state.value, str(exc))
             print(sid, state.value, exc)
             failed = True
+        except SourceInvalid as exc:
+            db.set_source_status(conn, sid, State.FAILED.value, f"invalid source: {exc}")
+            print(sid, "invalid source:", exc)
+            failed = True
+        except PolicyError as exc:
+            print(f"not collecting: {exc}")
+            return 2
     return int(failed)
 
 
@@ -316,6 +323,12 @@ def cmd_run(args: argparse.Namespace) -> int:
                     db.set_source_status(conn, sid, "blocked", exc.reason)
                 except (FetchError, BudgetExceeded) as exc:
                     errors[sid] = StageResult(sid, State.RETRY, str(exc))
+                except SourceInvalid as exc:
+                    errors[sid] = StageResult(sid, State.FAILED, f"invalid source: {exc}")
+                except PolicyError as exc:
+                    db.set_source_status(conn, sid, "queued", str(exc))
+                    print(f"not collecting: {exc}")
+                    return 2
             if not args.crawl_only:
                 with hold(conn, "extract"):
                     timed_stage("extract", sid, _extract, cfg, conn, sid, None)
@@ -356,9 +369,9 @@ def timed_stage(stage, sid, fn, *args, **kwargs):
 def cmd_reset_source(args: argparse.Namespace) -> int:
     _, conn = _open(args)
     db.set_source_status(conn, args.source, "queued")
-    conn.execute("UPDATE sources SET fetch_count=0 WHERE id=?", (args.source,))
+    conn.execute("UPDATE sources SET fetch_count=0, listing_count=0 WHERE id=?", (args.source,))
     conn.commit()
-    print(f"{args.source} reset to queued (fetch budget cleared)")
+    print(f"{args.source} reset to queued (status and request counters cleared; budgets are per run)")
     return 0
 
 
