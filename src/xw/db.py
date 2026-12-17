@@ -239,7 +239,14 @@ CREATE TABLE IF NOT EXISTS posts(
 ALTER TABLE threads ADD COLUMN revision_id INTEGER;
 ALTER TABLE chunks ADD COLUMN revision_id INTEGER;
 """
-MIGRATIONS = (SCHEMA, BINDINGS, JOBS, LEASES, COLLECTION, REVISIONS)
+# Task 11: a chunk names the posts it holds, and a post left out of the chunks says why.
+SPANS = """
+ALTER TABLE chunks ADD COLUMN first_post INTEGER;
+ALTER TABLE chunks ADD COLUMN last_post INTEGER;
+ALTER TABLE posts ADD COLUMN excluded TEXT NOT NULL DEFAULT '';
+"""
+
+MIGRATIONS = (SCHEMA, BINDINGS, JOBS, LEASES, COLLECTION, REVISIONS, SPANS)
 
 
 def now() -> str:

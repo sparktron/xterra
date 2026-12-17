@@ -155,6 +155,10 @@ The local model is not trusted. Each item names the guarding test, or says none 
   pages and saved files; unchanged input changes nothing; changed input after extraction marks the thread `revised` and
   keeps its extracted chunks; a thread missing a middle page stores nothing; a page limit or cycle is an incomplete
   revision with its reason. Tests: `tests/test_revisions.py`.
+- **Chunks keep evidence and name their posts** (Task 11). `crawl.build_spans` leaves out a short post only when
+  `short_post_exclusion` finds no number, code, negation, outcome or advice, and records why; it never drops a tail
+  chunk. Header suffixes `(part k of n)` and `(thread author)` must keep matching `grounding.post_bodies`. Re-reading
+  unchanged posts never re-chunks an extracted thread. Tests: `tests/test_chunks.py`.
 - **Wiki scope years (`scope.years: [2000, 2016]`) are `[Unverified]`.** Facts stating only years outside it are dropped
   (`test_out_of_scope_years_are_dropped`); do not tighten the range without a source.
 - **Each generation is a completely separate section** (decided 2026-10-20: the first-gen WD22 and second-gen N50 "are
