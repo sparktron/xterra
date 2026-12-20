@@ -257,7 +257,8 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
     from .export import (DiagramReportModel, DtcTableModel, IndexModel, InterchangeModel, PageModel, PendingModel, Policy, QuestionsModel, SourceReportModel, UnroutedModel, WikiIndexModel,
                          build_diagram_report, build_dtc_model, build_index_model, build_interchange_model,
                          build_page_model, build_pages, build_questions_model, build_source_report, build_unrouted_model, load_rows, render_diagram_report, render_dtc_model,
-                         comparison_entries, dispute_files, manual_comparison_files, render_index_model, render_interchange_model, render_model, render_pending_model, render_questions_model, render_source_report, render_unrouted_model, render_wiki_index, route_rows, specification_context, GUIDES_DIR)
+                         comparison_entries, dispute_files, manual_comparison_files, render_index_model, render_interchange_model, render_model, render_pending_model, render_questions_model, render_source_report, render_unrouted_model, render_wiki_index, route_rows, specification_context, GUIDES_DIR,
+                         generation_pages, listed_topics)
     from .topics import TopicIndex
 
     violations: list[str] = []
@@ -269,17 +270,19 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
     thread_gens = _thread_generations(cfg, conn, gl)
     topics, policy = TopicIndex(cfg.topics), Policy.from_cfg(cfg)
     expected_paths = set()
+    page_counts = {}
     for gen in gl:
         manual = tuple(f for group in manual_sections.get(gen.id, {}).values() for f in group)
         context = specification_context(routed[gen.id], policy, manual, gen, gl)
         summary = {}
         comparisons = []
         pending, unconfirmed, dropped, disputes, single = [], [], [], [], []
-        for (category, slug), page in sorted(build_pages(routed[gen.id], topics, gen.id).items()):
+        selected = generation_pages(routed[gen.id], topics, gen, gl, policy, manual, context, cfg.wiki_dir / gen.id)
+        shown = selected.rows
+        page_counts[gen.id] = len(selected.pages)
+        for category, slug, page, expected in selected.pages:
             rel = Path(gen.id) / category / f"{slug}.json"
             expected_paths.add(rel)
-            guide = f"../{GUIDES_DIR}/{slug}.md" if (cfg.wiki_dir / gen.id / GUIDES_DIR / f"{slug}.md").exists() else ""
-            expected = build_page_model(page, gen.years, policy, gl, guide, manual, context)
             comparisons += comparison_entries(expected, f"{category}/{slug}.md")
             summary[f"{category}/{slug}"] = {"title": page.topic.title, **render_model(expected)[1]}
             pending += [{"topic": page.topic.title, **d} for d in expected.pending]
@@ -306,7 +309,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            expected = build_dtc_model(routed[gen.id], policy, lambda text: other_marker(text, gen, gl) is None)
+            expected = build_dtc_model(shown, policy, lambda text: other_marker(text, gen, gl) is None)
             if saved != asdict(expected):
                 violations.append(f"{rel}: DTC model differs from source-grounded gate")
             for item in saved["items"]:
@@ -327,7 +330,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            if saved != asdict(build_diagram_report(routed[gen.id], topics, gen, policy)):
+            if saved != asdict(build_diagram_report(shown, topics, gen, policy)):
                 violations.append(f"{rel}: diagram model differs from source-grounded gate")
             for item in saved["items"]:
                 sid = item["source_id"]
@@ -343,7 +346,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            if saved != asdict(build_interchange_model(routed[gen.id], topics, gen, gl, policy)):
+            if saved != asdict(build_interchange_model(shown, topics, gen, gl, policy)):
                 violations.append(f"{rel}: interchange model differs from source-grounded gate")
             for item in saved["items"]:
                 if other_marker(" ".join(item["platforms"]), gen, gl):
@@ -377,7 +380,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            if saved != asdict(build_index_model(topics, gen, gl, cfg.wiki_dir / gen.id, summary)):
+            if saved != asdict(build_index_model(topics, gen, gl, cfg.wiki_dir / gen.id, summary, policy)):
                 violations.append(f"{rel}: index model differs from source-grounded pages")
             target = cfg.wiki_dir / gen.id / "index.md"
             if not target.is_file() or target.read_text(encoding="utf-8") != render_index_model(IndexModel(**saved)):
@@ -394,7 +397,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
             target = cfg.wiki_dir / gen.id / "pending_verification.md"
             if not target.is_file() or target.read_text(encoding="utf-8") != render_pending_model(PendingModel(**saved)):
                 violations.append(f"{target.relative_to(cfg.wiki_dir)}: rendered report differs from pending model")
-            for name, body in manual_comparison_files(routed[gen.id], expected, manual_sections.get(gen.id, {}), policy, comparisons,
+            for name, body in manual_comparison_files(shown, expected, manual_sections.get(gen.id, {}), policy, comparisons,
                                                       known_facts.load_notes(cfg.root)).items():
                 report = target.with_name(name)
                 if not report.is_file() or report.read_text(encoding="utf-8") != body:
@@ -409,7 +412,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            if saved != asdict(build_source_report(conn, routed[gen.id], topics, gen)):
+            if saved != asdict(build_source_report(conn, shown, topics, gen)):
                 violations.append(f"{rel}: source report model differs from database")
             target = cfg.wiki_dir / gen.id / "sources.json"
             if not target.is_file() or target.read_text(encoding="utf-8") != render_source_report(SourceReportModel(**saved)):
@@ -420,7 +423,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            missing = [t for t in topics.topics_for(gen.id) if f"{t.category}/{t.slug}" not in summary]
+            missing = [t for t in listed_topics(topics, gen.id, policy) if f"{t.category}/{t.slug}" not in summary]
             expected = build_questions_model(cfg, conn, gen, disputes, single, dropped, missing)
             if saved != asdict(expected):
                 violations.append(f"{rel}: questions model differs from source-grounded pages")
@@ -434,7 +437,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
     try:
         saved = json.loads((models / rel).read_text(encoding="utf-8"))
         expected = WikiIndexModel([{"id": gen.id, "title": gen.title,
-                                   "pages": len(build_pages(routed[gen.id], topics, gen.id)),
+                                   "pages": page_counts[gen.id],
                                    "facts": len(routed[gen.id])} for gen in gl])
         if saved != asdict(expected):
             violations.append(f"{rel}: wiki index model differs from source-grounded pages")

@@ -46,7 +46,7 @@ from .crawl import is_guide_chunk
 from .evidence import CITED, select
 from .grounding import clean_field, component_evidence, component_match, ground_fact, grounded_terms, grounded_years, safety_values, unit_grounded
 from .schemas import Fact
-from .topics import DEFAULT_GENERATION, Topic, TopicIndex
+from .topics import DEFAULT_GENERATION, Topic, TopicIndex, slugify
 from . import generations, known_facts, spec_compare
 from .generations import Generation, other_marker
 from .manual import ManualFact
@@ -69,12 +69,16 @@ class Policy:
     safety_min_threads: int = 2
     publish_unverified_safety: bool = True
     publish_partial: bool = True
+    layout: str = "legacy"   # export.layout: "legacy" model-titled pages, or JOBS (Task 17)
 
     @classmethod
     def from_cfg(cls, cfg: Config) -> "Policy":
         v = cfg.verify
         return cls(bool(v.require_local_pass), int(v.safety_min_threads), bool(v.get("publish_unverified_safety", True)),
-                   bool(v.get("publish_partial", True)))
+                   bool(v.get("publish_partial", True)), str(cfg.export.get("layout", "legacy")))
+
+
+JOBS = "jobs"   # export.layout: one page per approved job (Task 17)
 
 
 PARTIAL = "[Partial]"            # gate tag: published on the local verifier's `partial` (needs more work)
@@ -384,6 +388,8 @@ class PageModel:
     metadata_provenance: list[dict[str, Any]]
     metadata_withheld: list[dict[str, Any]]
     field_notes: list[dict[str, Any]] = field(default_factory=list)
+    variants: list[dict[str, Any]] = field(default_factory=list)   # jobs layout: reports by application and condition
+    layout: str = "legacy"
 
 
 @dataclass
@@ -632,6 +638,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
         return (False, "", why) if why else (True, tag, "")
 
     actions: dict[int, tuple[str, bool]] = {}   # fact id -> its published summary: the action a report is about
+    warnings: dict[int, list[dict[str, Any]]] = defaultdict(list)   # fact id -> its published mistakes and tips, in order
     for r in rows:
         f, g, sid = r.fact, r.grounding, r.sid
         copied, nums = g["copied"], g["numbers"]
@@ -686,6 +693,9 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                     page.reviewed_items += _reviewed(tag)
                     dest.append((text, sid, tag == PARTIAL, _scope(r)))
                     contrib.add(r.id)
+                    if key in ("mistake", "tip"):
+                        warnings[r.id].append({"label": "Warning" if key == "mistake" else "Tip", "text": text,
+                                               "partial": tag == PARTIAL})
                 else:
                     drop(r, key, text, why)
 
@@ -854,10 +864,76 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                 field_notes.append(note)
                 page.partial_items += note["partial"]
     fm["verification"]["partial_items"] = page.partial_items
+    variants = []
+    if policy.layout == JOBS:
+        variants = _variants(rows, contrib, policy, scope_years, other_gen, actions, warnings, field_notes,
+                             {r.id: i for i, (r, _, _) in enumerate(proc)})
     return PageModel(page.topic.title, guide, fm, lists, procedures, list(parts.values()), specifications,
                      sorted(set(diagrams)), sources, sorted(unconfirmed_values), list(page.dropped),
                      list(page.pending), list(page.unconfirmed), list(page.single_source_safety), metadata_provenance,
-                     metadata_withheld, field_notes)
+                     metadata_withheld, field_notes, variants, policy.layout)
+
+
+def _variants(rows: list[FactRow], contrib: set[int], policy: Policy, scope_years: tuple[int, int], other_gen,
+              actions: dict[int, tuple[str, bool]], warnings: dict[int, list[dict[str, Any]]],
+              field_notes: list[dict[str, Any]], procedure_of: dict[int, int]) -> list[dict[str, Any]]:
+    """A job's reports grouped by application (gated years, engines, drivetrain, trims) and condition, one card per
+    source report holding its action, procedure, outcome, warnings and citation together (Task 17). Every text here
+    already passed the gate in `build_page_model`; nothing is read from a fact that the page did not publish."""
+    groups: dict[tuple, dict[str, Any]] = {}
+    for r in rows:
+        if r.id not in contrib:
+            continue
+        notes = [n for n in field_notes if n["fact_id"] == r.id]
+        outcome = next(({"text": n["value"], "partial": n["partial"]} for n in notes if n["key"] == "outcome"), None)
+        action, action_partial = actions.get(r.id, ("", False))
+        card = {"fact_id": r.id, "sid": r.sid, "action": action, "action_partial": action_partial,
+                "kind": next((n["value"] for n in notes if n["key"] == "kind"), ""),
+                "posts": next((list(n["value"]) for n in notes if n["key"] == "posts"), []),
+                "procedure": procedure_of.get(r.id), "outcome": outcome, "warnings": list(warnings.get(r.id, []))}
+        if not (action or card["procedure"] is not None or outcome or card["warnings"]):
+            continue
+        ok, tag, _ = gate(r, "applies", policy)
+        f = r.fact
+        application = {"years": sorted({y for y in f.years if scope_years[0] <= y <= scope_years[1]}) if ok else [],
+                       **{k: sorted(str(v) for v in getattr(f, k) if not other_gen(str(v))) if ok else []
+                          for k in ("engines", "drivetrain", "trims")}}
+        conditions = sorted({(n["value"], n["partial"]) for n in notes if n["key"].startswith("condition:")})
+        key = (tuple(application["years"]), tuple(application["engines"]), tuple(application["drivetrain"]),
+               tuple(application["trims"]), tuple(c for c, _ in conditions))
+        variant = groups.setdefault(key, {"application": application, "conditions": [c for c, _ in conditions],
+                                          "partial": False, "cards": []})
+        variant["partial"] |= (ok and tag == PARTIAL and any(application.values())) or any(p for _, p in conditions)
+        variant["cards"].append((r, card))
+    out = []
+    for key, variant in groups.items():
+        ranked = sorted(variant["cards"], key=lambda rc: (not rc[1]["action"], rc[1]["action_partial"], -rc[0].trust, rc[0].id))
+        lead = next((i for i, (_, c) in enumerate(ranked) if c["action"]), None)
+        out.append({**variant, "cards": [c for _, c in ranked], "lead": lead})
+    out.sort(key=lambda v: (not v["application"]["years"], v["application"]["years"], _variant_label(v)))
+    return out
+
+
+def _years_label(years: list[int]) -> str:
+    if len(years) > 2 and years == list(range(years[0], years[-1] + 1)):
+        return f"{years[0]}-{years[-1]}"
+    return ", ".join(map(str, years))
+
+
+def _variant_label(variant: dict[str, Any]) -> str:
+    a = variant["application"]
+    parts = [p for p in (_years_label(a["years"]), ", ".join(a["engines"]), ", ".join(a["drivetrain"]),
+                         ", ".join(a["trims"])) if p]
+    if variant["conditions"]:
+        parts.append("when: " + "; ".join(variant["conditions"]))
+    label = " · ".join(parts) or "Application not stated"
+    return f"{PARTIAL} {label}" if variant["partial"] else label
+
+
+def has_body(model: PageModel) -> bool:
+    """Whether a page publishes anything a reader can use. A jobs-layout page without it is withheld and queued."""
+    return bool(any(model.lists.values()) or model.procedures or model.parts or model.specifications or model.diagrams
+                or model.field_notes or model.variants)
 
 
 def _guide_label(procedure: dict) -> str:
@@ -892,16 +968,37 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
         out += [PAGE_PARTIAL_NOTE, ""]
     if model.pending:
         out += ["> Some safety-critical values for this topic are withheld until verified. See `pending_verification.md`.", ""]
-    out += ["## Summary", ""]
-    if lists["summary"]:
-        for text, sids, part in lists["summary"]:
-            out += [f"{mark(text, part)}{_fmt_src(sids)}", ""]
-    else:
-        out += ["_No verified summary yet._", ""]
-    if lists["symptom"]:
-        out += ["## Symptoms / When you need this", ""] + [f"- {mark(t, part)}{_fmt_src(s)}" for t, s, part in lists["symptom"]] + [""]
-    if model.field_notes:
-        out += ["## Report details", ""]
+    jobs = model.layout == JOBS
+
+    def summary() -> list[str]:
+        out = ["## Summary", ""]
+        if jobs:
+            leads = [(v, v["cards"][v["lead"]]) for v in model.variants if v["lead"] is not None]
+            for v, card in leads:
+                scope = f" ({_variant_label(v)})" if len(model.variants) > 1 else ""
+                out += [f"{mark(card['action'], card['action_partial'])}{_fmt_src([card['sid']])}{scope}", ""]
+            more = sum(1 for v in model.variants for c in v["cards"] if c["action"]) - len(leads)
+            if more:
+                out += [f"_{more} more reports are under Field notes, each beside its source, application and outcome._"
+                        if more != 1 else "_1 more report is under Field notes, beside its source, application and outcome._", ""]
+            if not leads:
+                out += ["_No verified summary yet._", ""]
+        elif lists["summary"]:
+            for text, sids, part in lists["summary"]:
+                out += [f"{mark(text, part)}{_fmt_src(sids)}", ""]
+        else:
+            out += ["_No verified summary yet._", ""]
+        return out
+
+    def symptoms() -> list[str]:
+        if not lists["symptom"]:
+            return []
+        return ["## Symptoms / When you need this", ""] + [f"- {mark(t, part)}{_fmt_src(s)}" for t, s, part in lists["symptom"]] + [""]
+
+    def report_details() -> list[str]:
+        if not model.field_notes:
+            return []
+        out = ["## Report details", ""]
         for note in model.field_notes:
             key, value = note["key"], note["value"]
             if key == "posts":
@@ -913,11 +1010,41 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
                     posts = note["posts"]
                     text += f", for: {note['action']} (post{'s' if len(posts) > 1 else ''} " + ", ".join(f"#{n}" for n in posts) + ")"
             out.append(f"- {mark(text, note['partial'])}{_fmt_src([note['sid']])}")
-        out.append("")
-    if proc:
+        return out + [""]
+
+    def field_notes() -> list[str]:
+        """Jobs layout: one subsection per variant, one card per source report."""
+        if not model.variants:
+            return []
+        out = ["## Field notes", "", "Forum reports, grouped by the trucks and conditions they describe. Each report keeps "
+               "its own action, outcome and warnings beside its source.", ""]
+        for v in model.variants:
+            out += [f"### {_variant_label(v)}", ""]
+            for card in v["cards"]:
+                posts = card["posts"]
+                cite = (f"{card['kind']} report, " if card["kind"] else "") + \
+                    (f"post{'s' if len(posts) > 1 else ''} " + ", ".join(f"#{n}" for n in posts) if posts else "")
+                details = []
+                if card["procedure"] is not None:
+                    which = "the procedure above" if card["procedure"] == 0 else "an alternate procedure above"
+                    details.append(f"Procedure: {which}")
+                if card["outcome"]:
+                    details.append(f"Outcome: {mark(card['outcome']['text'], card['outcome']['partial'])}")
+                details += [f"{w['label']}: {mark(w['text'], w['partial'])}" for w in card["warnings"]]
+                # a card always leads with words: its action, or else its first detail (qa refuses a bare citation)
+                lead = mark(card["action"], card["action_partial"]) if card["action"] else details.pop(0)
+                cite = cite.rstrip(", ")
+                out.append(f"- [{card['sid']}] {cite}: {lead}" if cite else f"- [{card['sid']}] {lead}")
+                out += [f"  - {d}" for d in details]
+            out.append("")
+        return out
+
+    def procedure() -> list[str]:
+        if not proc:
+            return []
         r0 = proc[0]
         steps0, partial0 = r0["steps"], r0["step_partial"]
-        out += ["## Procedure", ""]
+        out = ["## Procedure", ""]
         if r0["partial"]:
             out += [PARTIAL_NOTE, ""]
         # the wiki rewrites the steps and does not copy the author's photos; it says where they are
@@ -937,18 +1064,29 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
                 out += [PARTIAL_NOTE, ""]
             out += \
                 [f"{i}. {mark(x, pt)}" for i, (x, pt) in enumerate(zip(s, sp), 1)] + ["", "</details>", ""]
-    if fm["tools"]:
-        out += ["## Tools", ""] + [f"- {mark(t, part)}{_fmt_src(s)}" for t, s, part in lists["tool"]] + [""]
-    if parts:
-        out += ["## Parts", ""]
+        return out
+
+    def tools() -> list[str]:
+        return ["## Tools", ""] + [f"- {mark(t, part)}{_fmt_src(s)}" for t, s, part in lists["tool"]] + [""] if fm["tools"] else []
+
+    def parts_section() -> list[str]:
+        if not parts:
+            return []
+        out = ["## Parts", ""]
         for p in sorted(parts, key=lambda p: p["name"].lower()):
             pn = f" ({p['part_number']})" if p["part_number"] else ""
             note = f": {'; '.join(_flat(n) for n in p['notes'])}" if p["notes"] else ""
             name = _flat(p["name"])
             out.append(f"- {mark(f'{name}{pn}{note}', p['partial'])}{_fmt_src(p['sids'])}")
-        out.append("")
-    if model.specifications:
-        out += ["## Specifications", ""]
+        return out + [""]
+
+    def specifications() -> list[str]:
+        if not model.specifications:
+            return []
+        out = ["## Specifications", ""]
+        if jobs:
+            out += ["Known facts first: each value below is compared with the factory service manual wherever the "
+                    "manual covers it. Field notes follow.", ""]
         if any(spec.get("disputed") for spec in model.specifications):
             out += ["[All sourced versions of disputed values](../conflicts-and-disputes.md)", ""]
         for spec in model.specifications:
@@ -964,13 +1102,21 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
                 out.append(f"  - Comparison: {status}{applicability}.")
                 for fact in spec.get("manual", []):
                     out.append(f"  - Factory reference: **{fact['value']} {fact['unit']}** · {fact['citation']} · {fact['variant']}.")
-        out.append("")
-    if lists["tip"]:
-        out += ["## Tips & gotchas", ""] + [f"- {mark(t, part)}{_fmt_src(s)}" for t, s, part in lists["tip"]] + [""]
-    if lists["mistake"]:
-        out += ["## Common mistakes", ""] + [f"- {mark(t, part)}{_fmt_src(s)}" for t, s, part in lists["mistake"]] + [""]
-    if diagrams:
-        out += ["## Diagrams (links only)", ""] + [f"- {'[Partial] ' if partial else ''}{u} [{s}]" for u, s, partial in sorted({tuple(d) for d in diagrams})] + [""]
+        return out + [""]
+
+    def flat(name: str, title: str) -> list[str]:
+        return [f"## {title}", ""] + [f"- {mark(t, part)}{_fmt_src(s)}" for t, s, part in lists[name]] + [""] if lists[name] else []
+
+    def diagram_links() -> list[str]:
+        return ["## Diagrams (links only)", ""] + [f"- {'[Partial] ' if partial else ''}{u} [{s}]" for u, s, partial in sorted({tuple(d) for d in diagrams})] + [""] if diagrams else []
+
+    if jobs:   # Task 17: known facts before field notes; a source's report is never split across sections
+        sections = [summary(), specifications(), procedure(), field_notes(), symptoms(), tools(), parts_section(),
+                    diagram_links()]
+    else:
+        sections = [summary(), symptoms(), report_details(), procedure(), tools(), parts_section(), specifications(),
+                    flat("tip", "Tips & gotchas"), flat("mistake", "Common mistakes"), diagram_links()]
+    out += [line for section in sections for line in section]
     out += ["## Source attributions", ""]
     for source in model.sources:
         who = f"{source['author']}, " if source['author'] else ""
@@ -979,6 +1125,53 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
     out.append("")
     return "\n".join(out), {"confidence": conf, "n_threads": len(model.sources), "years": fm["applies_to"]["years"]}
 
+
+
+@dataclass
+class GenerationPages:
+    """What one generation publishes: its pages with their models, the rows on them (what the section's reports are
+    built from) and, in the jobs layout, the private queue of what publishes nowhere yet."""
+    pages: list[tuple[str, str, Page, PageModel]]
+    rows: list[FactRow]
+    queue: list[dict[str, Any]]
+
+
+def generation_pages(rows: list[FactRow], topics: TopicIndex, g: Generation, gl: list[Generation], policy: Policy,
+                     manual: tuple[ManualFact, ...], context: SpecificationContext, live_dir: Path) -> GenerationPages:
+    """The one place that decides which pages a generation publishes; export and qa both call it. In the jobs layout
+    (Task 17) only an approved job (a seeded topics.yaml topic) gets a page; a model-titled topic, a v2 fact without a
+    job and a job page with nothing publishable go to the private queue (data/queue/, never wiki/)."""
+    jobs = policy.layout == JOBS
+    out: list[tuple[str, str, Page, PageModel]] = []
+    queue: dict[tuple[str, str, str], dict[str, Any]] = {}
+
+    def enqueue(category: str, slug: str, title: str, reason: str, page_rows: list[FactRow]) -> None:
+        entry = queue.setdefault((reason, category, slug), {"category": category, "slug": slug, "proposed_title": title,
+                                                             "reason": reason, "facts": []})
+        entry["facts"] += [{"fact_id": r.id, "source_id": r.sid} for r in page_rows]
+
+    if jobs:
+        for r in rows:
+            if page_topic(r, topics, g.id) is None:
+                enqueue(r.fact.category, slugify(r.fact.topic), r.fact.topic, "no job in this generation", [r])
+    for (cat, slug), page in sorted(build_pages(rows, topics, g.id).items()):
+        if jobs and not page.topic.seeded:
+            enqueue(cat, slug, page.topic.title, "no approved job", page.rows)
+            continue
+        guide = f"../{GUIDES_DIR}/{slug}.md" if (live_dir / GUIDES_DIR / f"{slug}.md").exists() else ""
+        model = build_page_model(page, g.years, policy, gl, guide, manual, context)
+        if jobs and not has_body(model):
+            enqueue(cat, slug, page.topic.title, "no publishable content", page.rows)
+            continue
+        out.append((cat, slug, page, model))
+    shown = {r.id for _, _, page, _ in out for r in page.rows}
+    return GenerationPages(out, rows if not jobs else [r for r in rows if r.id in shown],
+                           sorted(queue.values(), key=lambda e: (e["reason"], e["category"], e["slug"])))
+
+
+def listed_topics(topics: TopicIndex, generation: str, policy: Policy) -> list[Topic]:
+    """The topics a generation's index lists: in the jobs layout only approved jobs, never a model-made title."""
+    return [t for t in topics.topics_for(generation) if t.seeded or policy.layout != JOBS]
 
 
 def render_page(page: Page, scope_years: tuple[int, int], policy: Policy,
@@ -1237,8 +1430,8 @@ class IndexModel:
 
 
 def build_index_model(topics: TopicIndex, g: Generation, gl: list[Generation], live_dir: Path,
-                      summary: dict[str, dict[str, Any]]) -> IndexModel:
-    gen_topics = topics.topics_for(g.id)
+                      summary: dict[str, dict[str, Any]], policy: Policy | None = None) -> IndexModel:
+    gen_topics = listed_topics(topics, g.id, policy or Policy())
     categories = []
     for cat, title in topics.category_titles_for(g.id).items():
         items = []
@@ -1516,7 +1709,6 @@ def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex
     they are not part of an export."""
     out_dir = staged / g.id
     live_dir = cfg.wiki_dir / g.id
-    pages = build_pages(rows, topics, g.id)
     others = [o for o in gl if o.id != g.id]
     keep = lambda text: other_marker(text, g, gl) is None  # noqa: E731
 
@@ -1530,9 +1722,9 @@ def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex
     disputes: list[tuple[str, str]] = []
     single: list[tuple[str, str]] = []
     comparisons = []
-    for (cat, slug), page in sorted(pages.items()):
-        guide = f"../{GUIDES_DIR}/{slug}.md" if (live_dir / GUIDES_DIR / f"{slug}.md").exists() else ""
-        model = build_page_model(page, g.years, policy, gl, guide, manual, context)
+    selected = generation_pages(rows, topics, g, gl, policy, manual, context, live_dir)
+    pages, shown = selected.pages, selected.rows
+    for cat, slug, page, model in pages:
         text, meta = render_model(model)
         _write(staged_models / g.id / cat / f"{slug}.json", json.dumps(asdict(model), ensure_ascii=False, indent=2) + "\n")
         _write(out_dir / cat / f"{slug}.md", text + "\n")
@@ -1545,13 +1737,13 @@ def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex
         single += [(page.topic.title, d) for d in page.single_source_safety]
         comparisons += comparison_entries(model, f"{cat}/{slug}.md")
 
-    gen_topics = topics.topics_for(g.id)
-    index_model = build_index_model(topics, g, gl, live_dir, summary)
+    gen_topics = listed_topics(topics, g.id, policy)
+    index_model = build_index_model(topics, g, gl, live_dir, summary, policy)
     _write(staged_models / g.id / "reports" / "index.json",
            json.dumps(asdict(index_model), ensure_ascii=False, indent=2) + "\n")
     _write(out_dir / "index.md", render_index_model(index_model))
 
-    dtc_model = build_dtc_model(rows, policy, keep)
+    dtc_model = build_dtc_model(shown, policy, keep)
     dtc = dtc_model.items
     out_dir.mkdir(parents=True, exist_ok=True)
     with (out_dir / "dtc_table.csv").open("w", newline="", encoding="utf-8") as fh:
@@ -1559,17 +1751,17 @@ def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex
     _write(staged_models / g.id / "reports" / "dtc_table.json",
            json.dumps(asdict(dtc_model), ensure_ascii=False, indent=2) + "\n")
 
-    diagram_model = build_diagram_report(rows, topics, g, policy)
+    diagram_model = build_diagram_report(shown, topics, g, policy)
     _write(staged_models / g.id / "reports" / "parts_diagrams.json",
            json.dumps(asdict(diagram_model), ensure_ascii=False, indent=2) + "\n")
     _write(out_dir / "parts_diagrams.md", render_diagram_report(diagram_model))
 
-    interchange = build_interchange_model(rows, topics, g, gl, policy)
+    interchange = build_interchange_model(shown, topics, g, gl, policy)
     _write(staged_models / g.id / "reports" / "interchange.json",
            json.dumps(asdict(interchange), ensure_ascii=False, indent=2) + "\n")
     _write(out_dir / "interchange.md", render_interchange_model(interchange))
 
-    source_model = build_source_report(conn, rows, topics, g)
+    source_model = build_source_report(conn, shown, topics, g)
     _write(staged_models / g.id / "reports" / "sources.json",
            json.dumps(asdict(source_model), ensure_ascii=False, indent=2) + "\n")
     _write(out_dir / "sources.json", render_source_report(source_model))
@@ -1580,7 +1772,7 @@ def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex
     _write(staged_models / g.id / "reports" / "pending_verification.json",
            json.dumps(asdict(pending_model), ensure_ascii=False, indent=2) + "\n")
     _write(out_dir / "pending_verification.md", render_pending_model(pending_model))
-    for name, body in manual_comparison_files(rows, pending_model, manual_systems, policy, comparisons,
+    for name, body in manual_comparison_files(shown, pending_model, manual_systems, policy, comparisons,
                                               known_facts.load_notes(cfg.root)).items():
         _write(out_dir / name, body)
     for name, body in dispute_files(comparisons).items():
@@ -1593,7 +1785,23 @@ def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex
     _write(out_dir / "open_questions.md", render_questions_model(questions))
 
     return {"pages": len(pages), "facts": len(rows), "dtc_codes": len(dtc), "dropped": len(dropped), "pending": len(pending),
-            "unconfirmed": len(unconfirmed), "partial": partial_items, "disputes": len(disputes), "missing_topics": len(missing)}
+            "unconfirmed": len(unconfirmed), "partial": partial_items, "disputes": len(disputes), "missing_topics": len(missing),
+            "queue": selected.queue}
+
+
+QUEUE_DIR = "queue"   # under data/: private, gitignored
+
+
+def write_queues(cfg: Config, gl: list[Generation], policy: Policy, queues: dict[str, list[dict[str, Any]]]) -> None:
+    """The jobs layout's private queue of unassigned and empty pages, one file per generation under data/queue/. It
+    names fact ids, sources and the model's proposed titles, never forum text; nothing under wiki/ reads it."""
+    for g in gl:
+        path = cfg.data_dir / QUEUE_DIR / f"unassigned-{g.id}.json"
+        if policy.layout != JOBS:
+            path.unlink(missing_ok=True)
+            continue
+        _write(path, json.dumps({"generation": g.id, "layout": policy.layout, "items": queues.get(g.id, [])},
+                                ensure_ascii=False, indent=2) + "\n")
 
 
 def export_all(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, validate=None) -> dict[str, Any] | None:
@@ -1616,9 +1824,11 @@ def export_all(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, val
         staged_models = Path(model_tmp) / "model"
         totals: Counter[str] = Counter()
         per_gen: dict[str, dict[str, Any]] = {}
+        queues: dict[str, list[dict[str, Any]]] = {}
         for g in gl:
             systems = manual_sections.get(g.id, {})
             per_gen[g.id] = _export_generation(cfg, conn, topics, g, gl, by_gen[g.id], policy, staged, staged_models, systems)
+            queues[g.id] = per_gen[g.id].pop("queue")
             for name, body in torque_reference.add_report(cfg.root, g.id, systems, GENERATED, known_facts.render(systems, GENERATED)).items():
                 _write(staged / g.id / known_facts.DIRECTORY / name, body)
             totals.update(per_gen[g.id])
@@ -1647,6 +1857,7 @@ def export_all(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, val
         for old in model_dir.rglob("*.json"):
             if old.relative_to(model_dir) not in new_models:
                 old.unlink()
+        write_queues(cfg, gl, policy, queues)
 
     return {**{k: totals[k] for k in ("pages", "facts", "dtc_codes", "dropped", "pending", "unconfirmed", "partial",
                                       "disputes", "missing_topics")},

@@ -79,6 +79,9 @@ DEFAULTS: dict[str, Any] = {
         "defer_unmatched": True,           # Task 15: a v2 fact with no job in its generation is not verified until its job exists
     },
     "review": {"audit_rate": 0.1, "batch_size": 25, "excerpt_chars": 900},
+    # Task 17: "jobs" publishes one page per approved (topics.yaml) job with variants by application and condition, and
+    # queues everything else privately under data/queue/; "legacy" keeps the model-titled pages. Task 20 flips it.
+    "export": {"layout": "legacy"},
 }
 
 
@@ -141,6 +144,7 @@ class Config:
         self.scope = Section(raw["scope"])
         self.verify = Section(raw["verify"])
         self.review = Section(raw["review"])
+        self.export = Section(raw["export"])
         self.generations: dict[str, dict[str, Any]] = raw["generations"]
         self.sources = sources
         self.topics = topics   # {generation id: {"categories": {...}}}, from topics.yaml

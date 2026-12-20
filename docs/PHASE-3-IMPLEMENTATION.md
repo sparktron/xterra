@@ -135,3 +135,15 @@ are tested only with fakes, and their recall gain is unmeasured until the Task 1
 
 Scratch scripts are in the session scratchpad (`p2/scripts/bench.sh CODE_SRC ROOT OUT`). Each builds an isolated root
 from a sqlite-backup snapshot and runs the two timed previews. Compare the outputs with `diff -rq prev/pre prev/post`.
+
+## Task 17: job pages (done, behind `export.layout: jobs`)
+
+- `export.generation_pages` selects pages for export and qa; `listed_topics` limits the index to seeded jobs in the jobs layout.
+- `PageModel.variants`/`layout`; `_variants` groups gated reports by application and condition; jobs render order is Summary (one lead
+  per variant plus a count), Specifications (known facts, manual comparison), Procedure, Field notes, Symptoms, Tools, Parts, Diagrams.
+- Private queue `data/queue/unassigned-<gen>.json`; removed when the layout is legacy.
+- Validation (2026-12-20, snapshot copies): suite 356 passed. Legacy previews: wiki byte-identical to t16 on prod and candidate; models
+  differ only by the empty `variants` and `layout: legacy` keys. Jobs previews: prod 49 second-gen + 32 first-gen pages (legacy 1,056
+  second-gen), qa passed; candidate 18 + 17 pages, qa passed. Prod queue items by reason: no approved job: 1459; no publishable content: 2.
+- Not done: the written demonstration of three multi-source jobs and the before/after of the 24-summary diagnostics page; the layout
+  stays off by default until Task 20.

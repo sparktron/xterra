@@ -71,6 +71,10 @@ verify:
   defer_unmatched: true         # Task 15: a v2 fact with no job in its generation (unknown, ambiguous, cross-generation) publishes nowhere, so
                                 # verify skips it and export does not wait for it; adding its job to topics.yaml requeues it. v1 facts are unaffected
 
+export:
+  layout: legacy                # Task 17: "jobs" = one page per approved topics.yaml job, variants by application and condition,
+                                # unassigned and empty pages queued privately in data/queue/. "legacy" = model-titled pages (default until Task 20)
+
 review:                         # optional Claude review (opt-in; you run it, nothing is sent automatically)
   audit_rate: 0.1               # share of locally-"supported" claims sampled to measure the verifier's false-accept rate
   batch_size: 25
