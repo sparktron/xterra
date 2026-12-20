@@ -181,6 +181,18 @@ The local model is not trusted. Each item names the guarding test, or says none 
   `facts/references/comparison-notes.json`, each with a `basis` and the `input_sha256` of what it judged; a changed
   item, sheet cell or drawing candidate drops the note. The torque sheet's store and drawing comparisons are separate
   fields and columns. Tests: `tests/test_factory_applicability.py`.
+- **Secondary extraction calls stay inside the evidence and the generation** (Task 16). The guide-step and summary
+  prompts name the source generation's `prompt_vehicle` (`extract.guide_system`, `summary_system`; `resummarize` too).
+  A retry replaces only the first-run fact for the same job (`extract.job_key`: category, topic, title, kind, posts) and
+  never lends steps or content to another fact. Guide steps attach to a lone fact only if it is a procedure. In v2 a
+  reply whose own post numbers 3+ steps gets one post-scoped step call, which may lengthen that post's single procedure
+  and never creates a fact or shortens steps. A DTC or engine code the chunk states (outside post headers) but no fact
+  carries gets one targeted retry; only missing codes the chunk grounds are kept, the rest of the retry is discarded,
+  and the chunk's log records what was missed and recovered. A guide split over chunks (`export.guide_parts`)
+  publishes its fragments together in part order, labelled "guide part k of n" (the one exception to
+  complete-before-partial); on a page that holds two or more parts, fragments whose steps fall short of the guide's
+  numbering are all marked partial, a downgrade only, and `qa` refuses a short fragment without the mark.
+  Tests: `tests/test_extraction_context.py`.
 - **Wiki scope years (`scope.years: [2000, 2016]`) are `[Unverified]`.** Facts stating only years outside it are dropped
   (`test_out_of_scope_years_are_dropped`); do not tighten the range without a source.
 - **Each generation is a completely separate section** (decided 2026-10-20: the first-gen WD22 and second-gen N50 "are

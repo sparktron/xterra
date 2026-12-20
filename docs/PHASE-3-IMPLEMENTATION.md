@@ -8,7 +8,7 @@ tasks 15–21 in [PIPELINE-REVIEW-2026-12-15.md](PIPELINE-REVIEW-2026-12-15.md).
 | Task | State |
 |---|---|
 | 15 Profiling, queues, deferral, single writer | done (this commit) |
-| 16 Generation context in prompts, guide fragments, DTC retry | blocked: needs Phase 2 Tasks 11 and 12 |
+| 16 Generation context in prompts, guide fragments, DTC retry | done |
 | 17 One page per job | blocked: needs Phase 2 Tasks 12 and 14 |
 | 18 Holdout evaluation | needs approval (GPU run) and Tasks 16–17 |
 | 19 Staged manifest publishing | blocked: needs the Phase 2 provenance tasks |
@@ -82,6 +82,54 @@ On copies of prod and candidate, the migration took them to schema version 4. `i
   deferred facts cost zero calls.
 - `beat()` exists, but nothing calls it during long stages yet. Other hosts rely on the six-hour TTL.
 - Facts have no new indexes. The queues are id scans, and their cost did not show up in the profiles.
+
+## Task 16
+
+**Generation context.** `GUIDE_PROMPT` and `SUMMARY_PROMPT` carry a `<<VEHICLE>>` placeholder filled from the source
+generation's `prompt_vehicle`; before this, a first-gen guide or summary call was told it was reading about a second-gen
+vehicle. `resummarize` looks up each thread's source generation. The guide prompt now also covers a post that lists the
+steps of a job, not only a whole guide.
+
+**Retries.** `_merge_retry` keys facts by job (category, topic, title, kind, cited posts). A longer retry replaces only the
+same-job fact; a retry fact for no first-run job is appended only if it has more steps than anything in the first run,
+with no carry-over. Before, the longest retry procedure replaced the longest first-run procedure whatever job it was.
+`apply_guide_steps` no longer puts steps on a lone story or opinion.
+
+**Post-scoped steps (v2 only).** `numbered_steps` also counts `Step N` lines. When one post numbers three or more steps
+and exactly one procedure cites only that post with fewer steps, one guide-step call runs on that post's labelled
+evidence. Its result replaces the steps only if longer, after `reword_copied`. On the candidate snapshot, chunk 1651
+post 21 (the lost upper-control-arm job) numbers 6 steps and is the one v2 post that would get the call.
+
+**Literal codes.** `missing_literals` finds DTCs and Nissan engine codes (VQ/VK/VG/KA/QR/YD/ZD) stated outside post
+headers that no fact carries. One `_extract_once` call with a `MISSED LITERALS` note follows; `merge_literals` keeps only
+the missing codes that the chunk grounds, on the same-job fact or on the retry's fact stripped to those codes. Anything
+else the retry invents is dropped, and the chunk log records missed and recovered codes. On stored facts (read-only,
+candidate snapshot): 5 of 30 extracted chunks would retry (4 for codes, 1 for an engine), including the three pilot chunks
+that lost P0420/P1148, P0430 and P0301.
+
+**Guide fragments.** `export.guide_parts` maps each guide chunk to (part, parts, steps the whole guide numbers), per
+thread revision. Fragments of a multi-part guide sit together in part order and are labelled; a page holding two or more
+parts marks every fragment partial when their published steps fall short of the numbering (`guide_short`, refused by
+`qa` if unmarked). The prod snapshot has 151 guide chunks and 5 multi-part guides (threads 4, 286, 755, 1046, 2125); none
+is short there. A first version of the check also applied to a part routed alone to another job's page and marked 9
+pages short; it was narrowed, since such a part is judged by its own `complete` claim.
+
+**Verifier evidence.** The verifier request already carried the labelled evidence (post headers) since Task 12; a test
+now pins it.
+
+**Preview, prod snapshot** (load average 13–30; the Task 14 code re-run under the same load took 67 s / 77 s):
+
+| | pages | facts | withheld | export | qa | QA |
+|---|---|---|---|---|---|---|
+| Task 14 | 1,056 | 2,117 | 2,708 | 43 s (quiet host) | 59 s | passed |
+| Task 16 | 1,056 | 2,117 | 2,708 | 70 s | 80 s | passed |
+
+Diff: 23 pages change, only in guide labels and in one page (`titan-vk56-engine-swap-with-auto-trans`) whose two partial
+fragments of thread 286 now appear as part 1 then part 2. The candidate snapshot (no guide chunks) is unchanged: 18 pages,
+74 facts, QA passed.
+
+**Not run:** no extraction call against the local model. The prompt changes, the post-scoped call and the literal retry
+are tested only with fakes, and their recall gain is unmeasured until the Task 18 holdout run.
 
 ## Reproduction
 

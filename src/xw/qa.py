@@ -703,6 +703,8 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
     for procedure in model["procedures"]:
         if any(procedure.get("step_partial", [])) and not procedure.get("partial"):
             violations.append(f"{rel}: procedure lost partial warning")
+        if procedure.get("guide_short") and not procedure.get("partial"):
+            violations.append(f"{rel}: guide fragment falls short of its guide's numbered steps but is not marked partial")
         for step in procedure["steps"]:
             check_prose(step, [procedure["sid"]])
     from .export import _flat

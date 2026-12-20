@@ -16,7 +16,7 @@ from xw import export as export_module
 from xw.cli import main
 from xw.crawl import build_chunks, discover, harvest, is_guide_chunk, is_guide_title, store_thread
 from xw.export import GENERATED, SAFETY_NOTE, export_all
-from xw.extract import GUIDE_SYSTEM, extract_pending
+from xw.extract import GUIDE_PROMPT, extract_pending
 from xw.fetch import Blocked, Fetcher
 from xw.grounding import number_tokens, spec_grounded
 from xw.ingest import ingest_file
@@ -718,7 +718,7 @@ def test_guide_steps_publish_as_one_procedure_with_a_pointer_to_the_photos(cfg, 
 
     class GuideLLM(FakeLLM):
         def chat_json(self, system, user, schema=None):
-            return {"steps": steps} if system == GUIDE_SYSTEM else super().chat_json(system, user, schema)
+            return {"steps": steps} if system.startswith(GUIDE_PROMPT.split("<<VEHICLE>>")[0]) else super().chat_json(system, user, schema)
 
     topics = TopicIndex(cfg.topics)
     extract_pending(cfg, conn, GuideLLM(cfg, answers), topics, log=lambda m: None)
