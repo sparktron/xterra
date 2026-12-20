@@ -104,6 +104,7 @@ class FactRow:
     job: Any = None   # jobs.Assignment, set by `route_rows`
     citation: str = "absent"   # evidence.ABSENT | CITED | INVALID | AMBIGUOUS
     labelled: str = ""   # the same evidence with its post headers, for a reviewer
+    guide: tuple[int, int, int] | None = None   # (part k, of n parts, steps the whole guide numbers) for a guide chunk
 
     @property
     def sid(self) -> str:
@@ -230,6 +231,26 @@ def is_safety(value: str, unit: str, flag: bool, item: str = "") -> bool:
     return flag or bool(safety_values(text)) or bool(_TORQUE.search(text) or _SAFETY_UNITS.search(text) or _SAFETY_ITEMS.search(item))
 
 
+def guide_parts(conn: sqlite3.Connection) -> dict[int, tuple[int, int, int]]:
+    """For every chunk that holds part of an author's guide (`crawl.GUIDE_MARK`): its part number, how many parts the
+    guide has (the thread's guide chunks of the same revision, in order), and how many steps the whole guide numbers
+    (`extract.numbered_steps` over all its parts). A long write-up is split into chunks that are extracted and judged
+    separately, so no single verdict ever saw the whole list (Task 16)."""
+    from .crawl import GUIDE_MARK
+    from .extract import numbered_steps
+    groups: dict[tuple, list[tuple[int, str]]] = defaultdict(list)
+    for r in conn.execute("""SELECT id, thread_id, revision_id, text FROM chunks
+                             WHERE substr(text, instr(text, char(10)) + 1, ?) = ? ORDER BY thread_id, idx, id""",
+                          (len(GUIDE_MARK), GUIDE_MARK)):
+        groups[(r["thread_id"], r["revision_id"])].append((r["id"], r["text"]))
+    out: dict[int, tuple[int, int, int]] = {}
+    for parts in groups.values():
+        total = numbered_steps("\n".join(text for _, text in parts))
+        for k, (cid, _) in enumerate(parts, 1):
+            out[cid] = (k, len(parts), total)
+    return out
+
+
 def load_rows(conn: sqlite3.Connection, runs: int = 1) -> list[FactRow]:
     from .identity import invalid
     expired = invalid(conn, runs)
@@ -238,12 +259,13 @@ def load_rows(conn: sqlite3.Connection, runs: int = 1) -> list[FactRow]:
         if (v["fact_id"], v["claim_key"], v["by"]) in expired:
             continue
         verdicts[v["fact_id"]][v["claim_key"]][v["by"]] = v["verdict"]
-    q = """SELECT f.id, f.thread_id, f.fact_json, c.text AS chunk_text, t.url, t.title, t.author, t.posted,
+    q = """SELECT f.id, f.thread_id, f.fact_json, f.chunk_id, c.text AS chunk_text, t.url, t.title, t.author, t.posted,
                   s.id AS sid, s.type AS stype, s.trust
            FROM facts f JOIN chunks c ON c.id=f.chunk_id JOIN threads t ON t.id=f.thread_id JOIN sources s ON s.id=t.source_id
            ORDER BY f.id"""
     fixes = corrections.load_accepted(conn)
     judged = {(r["fact_id"], r["by"]): r["list_hash"] for r in conn.execute("SELECT fact_id, by, list_hash FROM complete_lists")}
+    guides = guide_parts(conn)
     rows = []
     for r in conn.execute(q):
         fact, done = corrections.apply(Fact.model_validate_json(r["fact_json"]), r["thread_id"], r["chunk_text"], fixes)
@@ -266,7 +288,7 @@ def load_rows(conn: sqlite3.Connection, runs: int = 1) -> list[FactRow]:
         rows.append(FactRow(r["id"], r["thread_id"], r["sid"], r["stype"], r["trust"], r["url"], r["title"], ev.author,
                             r["posted"], fact, ground_fact(fact, source), v,
                             source.count("[image:") if is_guide_chunk(r["chunk_text"]) else 0, done, source,
-                            citation=ev.status, labelled=ev.labelled))
+                            citation=ev.status, labelled=ev.labelled, guide=guides.get(r["chunk_id"])))
     return rows
 
 
@@ -674,7 +696,35 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                      else ", ".join(f.shared_platform), gate(r, key, policy)[2])
 
     proc = [(r, s, sp) for r, s, sp in steps_by_row if s]
+    # A guide split over several chunks publishes as fragments of one write-up. Their published steps together must
+    # reach the number of steps the whole guide numbers, or every fragment is marked partial (a downgrade only: a
+    # fragment that would be withheld stays withheld). Fragments stay together in part order, where the first of
+    # them sorts; that is the one exception to complete-before-partial (Task 16).
+    fragments: dict[int, list[tuple]] = defaultdict(list)
+    for item in proc:
+        if item[0].guide and item[0].guide[1] > 1:
+            fragments[item[0].thread_id].append(item)
+    guide_short: set[int] = set()
+    for tid, items in fragments.items():
+        # only a page that reassembles the guide (procedure records from two or more of its parts land here, published
+        # or withheld) is held to the guide's numbering; a part routed alone to its own job page is a job of its own,
+        # judged by its own `complete` claim
+        parts_here = {r.guide[0] for r in rows if r.thread_id == tid and r.guide and r.guide[1] > 1 and r.fact.steps}
+        need = max(r.guide[2] for r, _, _ in items)
+        if len(parts_here) > 1 and need and sum(len(steps) for _, steps, _ in items) < need:
+            guide_short.update(r.id for r, _, _ in items)
+            partial_ids.update(r.id for r, _, _ in items)
     proc.sort(key=lambda rs: (rs[0].id in partial_ids, -len(rs[1]), -rs[0].trust, rs[0].id))   # complete before partial
+    if fragments:
+        grouped, placed = [], set()
+        for item in proc:
+            tid = item[0].thread_id if item[0].guide and item[0].guide[1] > 1 else None
+            if tid is None:
+                grouped.append(item)
+            elif tid not in placed:
+                placed.add(tid)
+                grouped += sorted(fragments[tid], key=lambda rs: (rs[0].guide[0], rs[0].id))
+        proc = grouped
 
     # metadata is published only from facts whose metadata claim passed the gate; a field fed by a `partial` verdict is
     # listed in verification.partial_fields
@@ -770,7 +820,9 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                                               "claim_key": claim, "source_id": row.sid, "why": why})
     procedures = [{"sid": r.sid, "url": r.url, "photos": r.photos,
                    "corrected_steps": sum(k.startswith("step:") for k in r.corrected),
-                   "partial": r.id in partial_ids, "steps": steps, "step_partial": step_partial}
+                   "partial": r.id in partial_ids, "steps": steps, "step_partial": step_partial,
+                   "guide_part": list(r.guide[:2]) if r.guide and r.guide[1] > 1 else None,
+                   "guide_short": r.id in guide_short}
                   for r, steps, step_partial in proc]
     # Preserve procedure boundaries, attribution and applicability, including identical wording.
     field_notes = []
@@ -806,6 +858,14 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                      sorted(set(diagrams)), sources, sorted(unconfirmed_values), list(page.dropped),
                      list(page.pending), list(page.unconfirmed), list(page.single_source_safety), metadata_provenance,
                      metadata_withheld, field_notes)
+
+
+def _guide_label(procedure: dict) -> str:
+    part = procedure.get("guide_part")
+    if not part:
+        return ""
+    short = "; the guide numbers more steps than these parts publish" if procedure.get("guide_short") else ""
+    return f", guide part {part[0]} of {part[1]}{short}"
 
 
 def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
@@ -864,12 +924,15 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
         pics = f" Photos of this job are in the source: <{r0['url']}>" if r0["photos"] else ""
         n = r0["corrected_steps"]
         fixed = f"; {n} step{'s' if n != 1 else ''} reworded by a reviewer" if n else ""
+        part0 = _guide_label(r0)
         out += [f"{i}. {mark(s, pt)}" for i, (s, pt) in enumerate(zip(steps0, partial0), 1)] + \
-            ["", f"_Procedure reported by [{r0['sid']}]{fixed}.{pics}_", ""]
+            ["", f"_Procedure reported by [{r0['sid']}]{part0}{fixed}.{pics}_", ""]
         for r in proc[1:]:
             s, sp = r["steps"], r["step_partial"]
             alt = " [Partial]" if r["partial"] else ""
-            out += [f"<details><summary>Alternate procedure [{r['sid']}]{alt}</summary>", ""]
+            title = f"Guide part {r['guide_part'][0]} of {r['guide_part'][1]}" if r.get("guide_part") \
+                else "Alternate procedure"
+            out += [f"<details><summary>{title} [{r['sid']}]{alt}</summary>", ""]
             if r["partial"]:
                 out += [PARTIAL_NOTE, ""]
             out += \

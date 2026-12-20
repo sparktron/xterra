@@ -127,7 +127,7 @@ def _print_decoys(conn: sqlite3.Connection) -> None:
 def cmd_summarize(args: argparse.Namespace) -> int:
     cfg, conn = _open(args)
     with hold(conn, "summarize"):
-        n = resummarize(conn, LLM(cfg), redo=args.redo)
+        n = resummarize(conn, LLM(cfg), redo=args.redo, cfg=cfg)
     print(f"summarized {n} fact(s); run `xw verify` to check the new summaries")
     return 0
 
