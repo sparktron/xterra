@@ -232,6 +232,13 @@ The local model is not trusted. Each item names the guarding test, or says none 
   number to cite an `[S<n>]` listed under that page's `## Sources` (with a URL) or say `[Unverified]`; that checks
   traceability, not truth. Test: `test_curated_pages_survive_export_and_every_number_cites_a_source`.
 
+- **The jobs layout publishes only approved jobs** (Task 17, `export.layout: jobs`; default `legacy` until Task 20). `export.generation_pages`
+  is the single page selector for export and `qa`: a model-made (unseeded) topic, a v2 fact with no job and a job page with no publishable
+  body go to the private queue `data/queue/unassigned-<generation>.json` (fact ids, sources, proposed titles; never `wiki/`), and the index
+  lists seeded jobs only. Field notes group each source's action, outcome, warnings and citation in one card per variant (application and
+  condition); the summary shows one lead per variant and counts the rest, so dissent stays on the page. Every card text is a gated item from
+  `build_page_model`. Tests: `tests/test_job_pages.py`.
+
 ## Repository layout
 
 | Path | Role |
