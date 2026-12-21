@@ -23,6 +23,7 @@ import sqlite3
 from typing import Any
 
 from .db import now
+from .evidence import select
 from .grounding import has_long_overlap, numbers_grounded, same_measures, unit_grounded
 from .schemas import Fact
 from .verify import claims_for_fact
@@ -74,8 +75,10 @@ def load_pending(conn: sqlite3.Connection) -> dict[tuple[int, str, str], dict[st
 
 def apply(fact: Fact, thread_id: int, source: str, table: Table) -> tuple[Fact, dict[str, str]]:
     """A copy of `fact` with its accepted corrections swapped in, and {claim_key: by} of the claims that were corrected.
-    A correction that fails the deterministic checks against `source` is skipped."""
+    `source` is the fact's chunk; a correction that fails the deterministic checks against the fact's evidence (its
+    cited posts, `evidence.select`) is skipped."""
     out, done = fact.model_copy(deep=True), {}
+    source = select(source, fact.posts).source
     for key, text in claims_for_fact(fact):
         kind, _, idx = key.partition(":")
         hit = table.get((thread_id, kind, claim_hash(text))) if kind in CORRECTABLE else None

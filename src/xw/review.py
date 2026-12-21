@@ -22,24 +22,29 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import secrets
 import sqlite3
+from collections import Counter
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 from . import corrections
 from .config import Config
 from .db import now
-from .export import Policy, is_safety, load_rows, pending_spec_keys, route_rows
+from .evidence import CITED, select
+from .export import Policy, is_safety, load_rows, page_topic, pending_spec_keys, route_rows
 from .grounding import safety_values
 from .topics import TopicIndex
 from .verify import DECOY_FAILED, claims_for_fact
 
 REVIEW_VERDICTS = ("approve", "reject", "needs_human")
 CLAIM_KEY = re.compile(r"^(summary|symptom:\d+|step:\d+|complete|tool:\d+|tip:\d+|mistake:\d+|spec:\d+|part:\d+|dtc:\d+"
-                       r"|spec-map:\d+|applies|platform|difficulty|time|kind|condition:\d+|outcome|posts)$")
+                       r"|diagram:\d+|spec-map:\d+|applies|platform|difficulty|time|kind|condition:\d+|outcome|posts|job)$")
 _PROSE = {"step": "steps", "tip": "tips", "mistake": "mistakes", "symptom": "symptoms", "tool": "tools"}
 
 INSTRUCTIONS = (
+    "Approve a diagram only when the cited post identifies that exact URL as a service or parts diagram. Check every DTC advice item, part note, tool and condition for copied wording, numerical support and uncertainty. "
     "Judge each item ONLY against its `excerpt`. Do not use outside knowledge to approve anything. "
     "approve = the excerpt clearly states the claim (numbers, units, part numbers and conditions all match). "
     "reject = the excerpt does not state it, states something different, or it applies to another vehicle/year. "
@@ -108,7 +113,7 @@ def build_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, tr
     (`needs_human`) come first, Claude's confident approvals and rejections stay decided, nothing is sampled for audit,
     and each item carries its thread, a risk label and Claude's note."""
     policy = Policy.from_cfg(cfg)
-    rows = load_rows(conn)
+    rows = load_rows(conn, cfg.verify.consensus_runs)
     pending = pending_spec_keys(rows, topics, policy, cfg)
     by_gen, _ = route_rows(cfg, rows)   # a fact that publishes in no generation's section is not worth reviewing
     gen_of = {r.id: gid for gid, rs in by_gen.items() for r in rs}
@@ -120,9 +125,11 @@ def build_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, tr
     for r in rows:
         if r.id not in gen_of:
             continue
-        topic = topics.resolve(r.fact.topic, r.fact.category, gen_of[r.id])
-        text = r.text
+        topic = page_topic(r, topics, gen_of[r.id])
+        text = r.labelled or r.text   # the fact's evidence with its post headers: the reviewer sees who said what
         evidence = {f"spec:{i}": s.evidence for i, s in enumerate(r.fact.specs)} | {f"part:{i}": p.evidence for i, p in enumerate(r.fact.parts)}
+        if r.fact.posts and r.citation != CITED:
+            continue   # an invalid or ambiguous citation: no reviewer can say which posts back it (export.gate)
         for key, claim in claims_for_fact(r.fact):
             kind, _, idx = key.partition(":")
             fix = proposals.get((r.thread_id, kind, corrections.claim_hash(claim))) if kind in corrections.CORRECTABLE else None
@@ -139,11 +146,11 @@ def build_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, tr
             decided = r.verdicts.get(key, {})
             if decided.get("human") or (decided.get("claude") and not (triage and decided["claude"] == "needs_human")):
                 continue  # already reviewed (in triage, Claude's own "unsure" is still open)
-            if kind in ("spec", "part", "dtc") and not r.grounding[kind + "s"][int(idx)]:
+            if kind in ("spec", "part", "dtc", "diagram") and not r.grounding[kind + "s"][int(idx)]:
                 continue  # fails the deterministic evidence checks: a reviewer cannot rescue it
             if kind in _PROSE and not r.grounding["numbers"][_PROSE[kind]][int(idx)]:
                 continue
-            if kind in _PROSE and kind != "tool" and r.grounding["copied"][_PROSE[kind]][int(idx)]:
+            if kind in _PROSE and r.grounding["copied"][_PROSE[kind]][int(idx)]:
                 continue
             if kind == "condition" and not r.grounding["conditions"][int(idx)]:
                 continue
@@ -182,28 +189,65 @@ def build_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, tr
     return queue
 
 
+def revision(conn, item_id):
+    hit = re.fullmatch(r"f(\d+):(.+)", item_id)
+    ctx = corrections.fact_context(conn, int(hit[1])) if hit else None
+    if ctx is None:
+        return None
+    return hashlib.sha256(json.dumps([ctx[0].model_dump(), ctx[1], ctx[2]], sort_keys=True).encode()).hexdigest()
+
+
 def export_review(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex) -> list[Path]:
     review_dir = cfg.data_dir / "review"
     review_dir.mkdir(parents=True, exist_ok=True)
-    already: dict[str, set[str]] = {}
+    already: dict[str, set[tuple]] = {}
     for f in review_dir.glob("batch-*.json"):
         if f.name.endswith(".verdicts.json"):
             continue
         for i in json.loads(f.read_text(encoding="utf-8")).get("items", []):
-            already.setdefault(i["id"], set()).add(i["claim"])
+            already.setdefault(i["id"], set()).add((i["claim"], i.get("revision")))
     # an id counts as already queued only for the same claim text: a rewritten summary is a new claim to review
-    items = [q for q in build_queue(cfg, conn, topics) if q["claim"] not in already.get(q["id"], set())]
-    n = len([f for f in review_dir.glob("batch-*.json") if not f.name.endswith(".verdicts.json")])
+    items = []
+    for q in build_queue(cfg, conn, topics):
+        q["revision"] = revision(conn, q["id"])
+        if (q["claim"], q["revision"]) not in already.get(q["id"], set()):
+            items.append(q)
     size = int(cfg.review.batch_size)
-    written: list[Path] = []
-    for start in range(0, len(items), size):
-        n += 1
-        path = review_dir / f"batch-{n:03d}.json"
-        path.write_text(json.dumps({
-            "instructions": INSTRUCTIONS, "verdict_file": f"{path.stem}.verdicts.json", "items": items[start : start + size],
-        }, indent=2) + "\n", encoding="utf-8")
-        written.append(path)
-    return written
+    return [write_batch(review_dir, items[start : start + size]) for start in range(0, len(items), size)]
+
+
+def claim_sha256(claim: str) -> str:
+    return hashlib.sha256(claim.encode("utf-8")).hexdigest()
+
+
+def write_batch(review_dir: Path, items: list[dict[str, Any]]) -> Path:
+    """Write one review batch named by its id, which is never reused: a fresh random part, so deleting a batch (the
+    gap that let a counter hand an old name, and an old verdict file, to new claims) cannot make two batches share a
+    name. Each item carries the hash of the claim text shown, beside the claim's evidence `revision`."""
+    review_dir.mkdir(parents=True, exist_ok=True)
+    while True:
+        batch_id = f"{datetime.now(timezone.utc):%Y%m%dT%H%M%SZ}-{secrets.token_hex(4)}"
+        path = review_dir / f"batch-{batch_id}.json"
+        if not path.exists() and not path.with_name(f"batch-{batch_id}.verdicts.json").exists():
+            break
+    path.write_text(json.dumps({
+        "instructions": INSTRUCTIONS, "batch_id": batch_id, "verdict_file": f"batch-{batch_id}.verdicts.json",
+        "items": [dict(item, claim_sha256=claim_sha256(item["claim"])) for item in items],
+    }, indent=2) + "\n", encoding="utf-8")
+    return path
+
+
+def _batch_items(verdict_file: Path) -> list[dict[str, Any]]:
+    """The items of the batch a verdict file answers, or [] when there is no such batch: the batch must exist beside
+    it, carry the id its name says, and hold each claim with the hash of that claim (an edited batch answers nothing)."""
+    batch = verdict_file.with_name(verdict_file.name.replace(".verdicts.json", ".json"))
+    if not batch.exists():
+        return []
+    data = json.loads(batch.read_text(encoding="utf-8"))
+    if not data.get("batch_id") or batch.name != f"batch-{data['batch_id']}.json":
+        return []
+    return [i for i in data.get("items", []) if i.get("revision") and isinstance(i.get("claim"), str)
+            and i.get("claim_sha256") == claim_sha256(i["claim"])]
 
 
 def apply_reviews(cfg: Config, conn: sqlite3.Connection, paths: list[Path] | None = None, by: str = "claude") -> dict[str, Any]:
@@ -213,9 +257,21 @@ def apply_reviews(cfg: Config, conn: sqlite3.Connection, paths: list[Path] | Non
     applied = rejected_input = stale = fixed = waiting = refused = 0
     for f in files:
         data = json.loads(Path(f).read_text(encoding="utf-8"))
-        batch = Path(f).with_name(Path(f).name.replace(".verdicts.json", ".json"))   # the batch these verdicts answer
-        judged = {i["id"]: i["claim"] for i in json.loads(batch.read_text(encoding="utf-8")).get("items", [])} if batch.exists() else {}
-        entries = [(str(v.get("id", "")), str(v.get("verdict", "")).lower(), v) for v in data.get("verdicts", [])]
+        items = _batch_items(Path(f))   # the batch these verdicts answer, bound by its id and each claim's hash
+        judged = {i["id"]: i["claim"] for i in items}
+        revisions = {i["id"]: i.get("revision") for i in items}
+        answers = [v for v in data.get("verdicts", []) if isinstance(v, dict)]
+        rejected_input += len(data.get("verdicts", [])) - len(answers)
+        counts = Counter(str(v.get("id", "")) for v in answers)
+        entries = []
+        for v in answers:
+            ident = str(v.get("id", ""))
+            if not revisions.get(ident) or counts[ident] > 1:   # not in this batch, or two answers to one claim
+                rejected_input += 1
+            elif revisions[ident] != revision(conn, ident):
+                stale += 1
+            else:
+                entries.append((ident, str(v.get("verdict", "")).lower(), v))
 
         # corrections first, so that a `complete` verdict in the same file counts for the corrected list
         table = corrections.load_accepted(conn)
@@ -240,7 +296,7 @@ def apply_reviews(cfg: Config, conn: sqlite3.Connection, paths: list[Path] | Non
             if item_id in judged and judged[item_id] != shown[key]:
                 stale += 1
                 continue
-            if corrections.refusal(new, source):
+            if corrections.refusal(new, select(source, fact.posts).source):
                 refused += 1   # the same deterministic checks as any extracted claim
                 continue
             status = corrections.store(conn, thread_id, key, original, new, by, str(v.get("note", "")))
@@ -260,15 +316,25 @@ def apply_reviews(cfg: Config, conn: sqlite3.Connection, paths: list[Path] | Non
                 continue
             fid, key = int(m.group(1)), m.group(2)
             shown = corrections.displayed_claims(conn, fid, table)
+            if key not in shown:
+                rejected_input += 1
+                continue
             if item_id in judged:   # a verdict judged THAT text; if the claim has changed since, it says nothing about the new one
                 same_file = key == "complete" and fid in touched and judged[item_id] == before[fid].get(key)
                 if shown.get(key) != judged[item_id] and not same_file:
                     stale += 1
                     continue
-            conn.execute("INSERT OR REPLACE INTO verdicts(fact_id, claim_key, by, verdict, note, created_at) VALUES(?,?,?,?,?,?)",
-                         (fid, key, by, verdict, str(v.get("note", ""))[:500], now()))
-            if key == "complete" and key in shown:
-                corrections.record_judged_list(conn, fid, by, shown[key])
+            if by == "human":   # one path for a person's answer, wherever it comes from: durable, follows re-extraction
+                from .triage import decide
+                decide(conn, {"kind": key.split(":")[0], "id": item_id, "claim": shown[key],
+                              "thread_id": corrections.fact_context(conn, fid)[1]}, verdict, str(v.get("note", "")))
+            else:
+                conn.execute("INSERT OR REPLACE INTO verdicts(fact_id, claim_key, by, verdict, note, created_at) VALUES(?,?,?,?,?,?)",
+                             (fid, key, by, verdict, str(v.get("note", ""))[:500], now()))
+                from .identity import bind
+                bind(conn, fid, by, [key])
+                if key == "complete":
+                    corrections.record_judged_list(conn, fid, by, shown[key])
             applied += 1
     conn.commit()
     return {"applied": applied, "invalid": rejected_input, "stale": stale, "corrected": fixed, "pending": waiting,

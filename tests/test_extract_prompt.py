@@ -92,7 +92,7 @@ def test_every_chat_request_caps_the_output_length(cfg):
 
     def handler(request):
         seen.append(__import__("json").loads(request.content))
-        return httpx.Response(200, json={"choices": [{"message": {"content": "{}"}}]})
+        return httpx.Response(200, json={"model": cfg.llm.model, "choices": [{"finish_reason": "stop", "message": {"content": "{}"}}]})
 
     llm = LLM(cfg, client=httpx.Client(transport=httpx.MockTransport(handler)))
     llm.chat_json("sys", "user", {"type": "object"})
@@ -130,7 +130,7 @@ def test_a_reply_from_a_different_model_than_requested_is_refused(cfg):
 
     def answer(model):
         def handler(request):
-            return httpx.Response(200, json={"model": model, "choices": [{"message": {"content": "{}"}}]})
+            return httpx.Response(200, json={"model": model, "choices": [{"finish_reason": "stop", "message": {"content": "{}"}}]})
         return httpx.Client(transport=httpx.MockTransport(handler))
 
     llm = LLM(cfg, model="big-model", client=answer("small-model"))
@@ -203,12 +203,13 @@ def test_guide_steps_replace_procedure_fragments_and_keep_what_they_carried():
 
 
 def test_guide_steps_call_is_best_effort_and_cleans_its_answer():
-    from xw.extract import GUIDE_SYSTEM, guide_steps
+    from xw.extract import guide_steps, guide_system
 
     llm = _Scripted({"steps": ["  Pull   the panel ", "", 7, "Unclip the strut"]})
     assert guide_steps(llm, "How-to: Struts", "text") == ["Pull the panel", "Unclip the strut"]
     assert guide_steps(_Scripted(LLMError("down")), "t", "x") == [] and guide_steps(_Scripted({"relevant": True}), "t", "x") == []
-    assert "EVERY action" in GUIDE_SYSTEM and "own words" in GUIDE_SYSTEM and "no number" in GUIDE_SYSTEM
+    prompt = guide_system()
+    assert "EVERY action" in prompt and "own words" in prompt and "no number" in prompt and "<<" not in prompt
 
 
 def test_a_copied_guide_step_is_reworded_once_and_a_bad_rewording_is_not_used():

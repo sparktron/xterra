@@ -1,6 +1,38 @@
 # Project status
 
-**Updated:** 2026-12-13 · Extraction pilot, reference reports and image preservation
+**Updated** 2026-12-20 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 on branch `phase-2-provenance` (not merged, not pushed)
+
+Phase 2 is implemented: closed-list job identity (08), one collection policy (09), source revisions and normalized
+posts (10), post-boundary chunks that keep evidence (11), one evidence selector with real attribution (12), review
+answers bound to batch, claim and evidence (13), and one factory comparison keyed on application and stated years
+(14). Phase 3: profiling and stage leases (15), generation context in prompts with guide fragments and a DTC retry (16),
+one page per approved job behind `export.layout: jobs` (17; the default stays `legacy`; trim spellings share one variant), and staged manifest publishing
+with whole-set validation and a withheld-text leak check (19). Details, tests and measurements are in
+[PHASE-2-IMPLEMENTATION.md](PHASE-2-IMPLEMENTATION.md) and [PHASE-3-IMPLEMENTATION.md](PHASE-3-IMPLEMENTATION.md).
+
+- Schema version 7. Migrations 5–7 were run only on disposable copies of the production snapshot.
+- The suite passed 364 tests (2026-12-20).
+- Preview export and QA on the production copy pass: 1,056 pages from 2,117 facts, 2,708 withheld. Export took 43 s and
+  QA 59 s.
+- Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.
+  As a result, 96 pages lose the `community-consensus` tag and 7 safety specs become marked unconfirmed. Nothing
+  newly publishes or is withheld.
+- Task 14 changes only the torque-reference report, which now shows store and drawing comparisons in separate columns.
+
+**Not run:** no production database was written and nothing was published or exported to `wiki/`. There was no live
+crawl, no conditional refresh against a real forum, no GPU or local-LLM run (the verifier was not run on the new
+labelled evidence, and newly kept posts were not extracted), no `wiki-reviewer` round on a new batch, and no
+interactive `xw triage`. No non-preview export ran on a production copy (the snapshot has incomplete work, so `xw export`
+refuses). Tasks 18, 20 and 21 need approval because they involve GPU work, rollout or crawling.
+
+See the [Phase 1 engineering record](PHASE-1-IMPLEMENTATION.md) for measurements, per-task tests,
+migration and host commands. Keep production on v1. The checked-in reports still contain rejected
+excerpts. Do not publish or index those files. Use a new isolated preview for inspection.
+The main DB requires 1,328 new diagram classifications, six missing judgments and six decoy retries.
+The 1,520 pending chunks and 46 thread errors also remain. No working wiki pages were regenerated.
+The host finished the guarded arm independently. Resume returned complete for all 825 expected claims.
+The new LM Studio response checks still require a host smoke test and two-chunk sample.
+The final offline suite passed 250 tests. Both isolated previews passed QA. The 310-fact replay retained 176 topics and 203 procedures with zero of the 40 known excerpts.
 
 ## Objective
 
@@ -14,6 +46,23 @@ The exporter generates [Known facts](../wiki/second-gen/known-facts/index.md) fr
 compares forum values against applicable [factory evidence](../wiki/second-gen/conflicts-and-disputes.md).
 The [pending safety queue](../wiki/second-gen/manual-comparison.md) still identifies claims needing review.
 The extraction pilot uses the current seed topics as a closed list. Job-list expansion and search remain future work. See [ROADMAP.md](ROADMAP.md).
+
+### Crawl-to-wiki review · original snapshot on 2026-12-15
+
+The [pipeline review and 21-task implementation plan](PIPELINE-REVIEW-2026-12-15.md) covers collection,
+evidence, job selection, verification, publication and performance. [Inference] Hold expansion and the full
+v2 rebuild pending the publication and recovery checks. The interrupted arm had 707 missing verdicts at review time. The Phase 1 launcher now resumes existing arms.
+
+- The main snapshot contains 1,520 pending chunks and 3,110 v1 facts. Of 1,542 saved topic pages,
+  55 have no substantive content. Both generation reports together reproduce 40 rejected source overlaps.
+- On a copy of the completed attribution pilot, deriving category from a unique in-generation job title
+  routed 131 of 141 records instead of 119. A partial procedure appeared and the rejected list stayed out.
+- All 188 offline tests and the manual evidence check passed. Standard `xw qa` reported 272 violations
+  against the saved tree. An isolated replay with accelerated pair scoring found the same 272 before
+  regeneration and zero afterward. The rebuilt tree differed
+  in 271 wiki files. Caching final routing choices changed results and was rejected. See the review for
+  methods and scope. No live crawl, model inference, production export or publication ran for this review.
+  The review environment could not reach LM Studio or the GPU driver.
 
 ### Pre-push validation · 2026-12-13
 
@@ -33,13 +82,95 @@ The extraction pilot uses the current seed topics as a closed list. Job-list exp
   report. Legacy browser-session drafts are retained in the gitignored local
   archive. The wiki review reports are historical snapshots.
 
+### Fresh-thread pilot and batching benchmark · 2026-12-14
+
+Thirty chunks from threads not used before (`scripts/extraction_fresh_pilot.py`, sample frozen in the
+gitignored `data/step6-fresh/sample.json`) were run through both prompts with reasoning off, two consensus
+passes and decoys. Reference annotations (`data/step6-fresh/gold.md`) were written while the run was in
+progress, without reading its output, rather than before it started. Scores are in `data/step6-fresh/score.md`.
+
+| Measure | Previous prompt | Attribution prompt |
+|---|---|---|
+| Chunks done / irrelevant / failed | 28 / 2 / 0 | 27 / 3 / 0 |
+| Records | 147 | 141 |
+| Extraction wall time, calls, tokens | 1527.0 s, 38, 158,403 | 1111.1 s, 40, 177,012 |
+| Verification wall time, calls, tokens | 1604.5 s, 294, 367,016 | 1165.3 s, 282, 348,433 |
+| Verdicts supported / partial / unsupported | 462 / 280 / 173 | 369 / 291 / 182 |
+| Decoys planted / accepted | 340 / 0 | 320 / 0 |
+| Expected trouble codes captured as code records (of 16) | 6 | 10 |
+| False "worked" outcome that would publish | 1 (radiator advice in a reply) | 0 |
+| False consensus that would publish | 0 | 0 |
+| Runaway chunks (24 or more near-duplicate records) | 2 | 1 |
+| `spec` records with no values | 28 of 30 | 41 of 42 |
+
+The attribution prompt is better on outcome evidence, trouble-code capture and duplication, equal on false
+consensus, and faster end to end. Neither arm published the third-party email address in the sample. Both
+lose some codes (P0420, P1148, P0430) to symptom text and both fail to list the steps of the one written
+upper-control-arm procedure. Both emit `spec` records that carry no values, only a summary such as "values
+measured during diagnosis"; one chunk produced 28 of them under the attribution prompt. Adopt the attribution
+prompt only with a deterministic guard that drops a `spec` record without values and caps near-duplicate
+records per chunk. The guard was added on 2026-12-15 (below).
+
+The batching benchmark (`scripts/verify_batching_benchmark.py`) re-verified the attribution arm's 842 claims
+twice: once in the current layout and once with short facts from one chunk packed into shared calls of up to
+30 claims, keeping each claim's post labels, both consensus passes and decoys.
+
+| Layout | Wall time | Calls | Tokens | Supported / partial / unsupported |
+|---|---|---|---|---|
+| Current | 1173.2 s | 282 | 348,630 | 370 / 294 / 178 |
+| Grouped (54 units, 26 grouped) | 962.1 s | 108 | 221,978 | 408 / 274 / 160 |
+
+Grouping saved 18% of verification time but changed 284 of 842 verdicts; the current layout re-run changed
+43 against the pilot's own verdicts, so most of the change is the layout, not noise. In a source-checked
+sample of ten claims that grouping raised from unsupported, four were correct and four were wrong
+(empty `spec` summaries and a camber outcome the post does not report). In eight claims it dropped to
+unsupported, four were wrong losses, mostly post-attribution claims judged against the union of a group's
+posts. Grouping is rejected: precision did not hold. Revisit after the empty-`spec` guard, since those records
+account for much of the disagreement.
+
+Not run: pytest (no `src/` change), `xw export`, `xw qa`. The REPORT totals of the first pilot run counted
+old verdict rows copied from the main database; `seed()` now clears them and the figures above are recomputed
+for the pilot's own records.
+
+### Extraction guard · 2026-12-15
+
+`extract_pending` (v2) now drops, before storing, a `spec` record that carries no values and no steps, tips,
+mistakes, symptoms, tools, parts or codes (`extract.is_hollow_spec`), and a record that repeats an earlier one
+from the same chunk: same kind, posts, content and outcome, and a summary in near-identical words with the same
+numbers (`extract.is_repeat`). A `spec` record with no values but some other content is kept for the verifier to
+judge. The chunk log says how many were dropped. Tests:
+`test_v2_drops_spec_records_without_values_and_repeated_records`,
+`test_a_repeat_with_a_different_number_or_more_content_is_kept`; the full suite passed.
+
+The 30-chunk attribution arm was rerun with the guard (`scripts/extraction_fresh_pilot.py --guarded`, into the
+gitignored `data/step6-fresh/guarded.sqlite`):
+
+| Measure | Attribution prompt, 2026-12-14 | With guard, 2026-12-15 |
+|---|---|---|
+| Chunks done / irrelevant / failed | 27 / 3 / 0 | 28 / 2 / 0 |
+| Records stored (dropped by the guard) | 141 | 125 (9) |
+| `spec` records with no content at all | 34 | 0 |
+| `spec` records with no values | 41 of 42 | 3 of 4 |
+| Spec values | 6 | 3 |
+| Distinct trouble codes in code records | 7 | 4 |
+| Extraction wall time, calls, tokens | 1111.1 s, 40, 177,012 | 1530.7 s, 40, 181,013 |
+
+The guard removed every empty `spec` record. The model's output varied more between runs than the guard
+changed it: chunk 1371, which ran away to 30 records on 2026-12-14, produced 4 this time (1 dropped), while
+chunk 1696 split into 26 one-per-post records (4 dropped) and took 226 s. Those records cite different posts,
+so the guard keeps them; a per-chunk count cap would drop real per-post reports and was not added. The
+missing spec values and codes (P0134, P0328, P0452) are not guard drops (the guard never drops a record with a
+value or code); the model did not emit them on this run.
+
+During the first sitting the local LM Studio server disconnected after 29 verifier calls and refused
+connections, so only 118 verdicts (53 supported, 40 partial, 25 unsupported) and 34 decoys (none accepted)
+were recorded. The later host run finished verification. The final totals were 400 supported, 259
+partial and 166 unsupported with zero of 286 decoys accepted. A separate isolated export and QA passed.
+The gold set has not been rescored.
+
 ### Next experiment
 
-Validate the attribution prompt on fresh threads and hand-score false consensus,
-unsupported outcomes, structured DTC capture and useful details retained.
-The four-case candidate spent 235.7 of 437.8 seconds in verification. Benchmark
-verification batching separately on fixed extracted facts with the existing
-consensus passes and decoys. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
+Validate the new model client on a small fixture. Keep full re-extraction on hold. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
 
 The recorded DOMinatrix trials yielded zero usable pages from The New X. The first
 trial lacked Playwright rendering. The focused trial logged a navigation timeout,
@@ -497,3 +628,19 @@ Reviewed the 91 spreadsheet rows using cached 2006, 2007, 2012 and 2013 FSM page
   Curated QA, all 186 offline tests, and the local image checksums passed.
 - All 186 offline tests passed. A local decoder check accepted a PNG and rejected HTML at a
   `.jpg` URL. Wiki export and QA were outside this standalone script change.
+
+- Phase 1 01 · Record read-only pipeline manifests and claim coverage. See [engineering record](PHASE-1-IMPLEMENTATION.md).
+
+- Phase 1 02 · Separate rejected claims and private diagnostics from public models and reports. See [engineering record](PHASE-1-IMPLEMENTATION.md).
+
+- Phase 1 03 · Resume frozen pilot verification without recreating arms or clearing logs. See [engineering record](PHASE-1-IMPLEMENTATION.md).
+
+- Phase 1 04 · Gate unattended publication on complete stages and staged QA. See [engineering record](PHASE-1-IMPLEMENTATION.md).
+
+- Phase 1 05 · Require complete verifier batches and bind verdicts to claim and evidence revisions. See [engineering record](PHASE-1-IMPLEMENTATION.md).
+
+- Phase 1 06 · Keep measurement, component, context and procedure variants distinct. See [engineering record](PHASE-1-IMPLEMENTATION.md).
+
+- Phase 1 07 · Verify diagram classifications and ancillary text, preserve per-item uncertainty. See [engineering record](PHASE-1-IMPLEMENTATION.md).
+
+- Phase 1 Validation · Propagate standalone failures and preserve disabled reasoning across retries. See [engineering record](PHASE-1-IMPLEMENTATION.md).

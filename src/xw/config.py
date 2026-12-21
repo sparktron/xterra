@@ -33,6 +33,12 @@ DEFAULTS: dict[str, Any] = {
         "max_forum_depth": 3,
         "max_fetches_per_source": 150,
         "max_fetches_primary": 400,
+        "max_listing_fetches": 60,     # listing pages per source per run, counted apart from thread pages
+        "listing_ttl_h": 24,           # a cached forum listing is re-requested (conditionally) after this long
+        "negative_ttl_h": 168,         # a cached 404/410 is re-requested after this long
+        "max_attempts": 3,             # tries per request for transient failures (timeouts, 500/502/504, 429/503)
+        "retry_delay_s": 10,           # first wait after a transient failure, doubled per try ...
+        "max_retry_delay_s": 60,       # ... up to this
         "respect_robots": False,  # crawler proceeds without robots.txt enforcement
         "stop_statuses": [401, 402, 403],
         "max_consecutive_429": 3,
@@ -70,8 +76,12 @@ DEFAULTS: dict[str, Any] = {
         "publish_unverified_safety": True,   # an unconfirmed torque/capacity/pressure value publishes marked; still queued
         "verify_model": "",                # optional second model for the verifier pass (a different model catches different mistakes)
         "consensus_runs": 2,               # run the verifier this many times; a claim is "supported" only if every run said so
+        "defer_unmatched": True,           # Task 15: a v2 fact with no job in its generation is not verified until its job exists
     },
     "review": {"audit_rate": 0.1, "batch_size": 25, "excerpt_chars": 900},
+    # Task 17: "jobs" publishes one page per approved (topics.yaml) job with variants by application and condition, and
+    # queues everything else privately under data/queue/; "legacy" keeps the model-titled pages. Task 20 flips it.
+    "export": {"layout": "legacy"},
 }
 
 
@@ -134,6 +144,7 @@ class Config:
         self.scope = Section(raw["scope"])
         self.verify = Section(raw["verify"])
         self.review = Section(raw["review"])
+        self.export = Section(raw["export"])
         self.generations: dict[str, dict[str, Any]] = raw["generations"]
         self.sources = sources
         self.topics = topics   # {generation id: {"categories": {...}}}, from topics.yaml

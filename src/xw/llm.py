@@ -98,7 +98,10 @@ class LLM:
                 del body["think"]
                 r = self.client.post(f"{self.base}/api/chat", json=body, headers=self.headers)
             r.raise_for_status()
-            return r.json()["message"]["content"]
+            data = r.json()
+            if data.get("model") != self.model or data.get("done") is not True or data.get("done_reason", "stop") != "stop":
+                raise LLMError("Wrong model or incomplete Ollama response")
+            return data["message"]["content"]
 
         body = {
             "model": self.model,
@@ -113,7 +116,7 @@ class LLM:
         url = f"{self.base}/chat/completions"
         r = self.client.post(url, json=body, headers=self.headers)
         # Degrade step by step when a server rejects an optional field (HTTP 400).
-        if r.status_code == 400 and "reasoning_effort" in body:
+        if r.status_code == 400 and "reasoning_effort" in body and self.effort != "none":
             del body["reasoning_effort"]
             r = self.client.post(url, json=body, headers=self.headers)
         if r.status_code == 400 and schema is not None:  # server without json_schema support
@@ -122,11 +125,14 @@ class LLM:
         r.raise_for_status()
         data = r.json()
         served = data.get("model")
-        if self.provider == "lmstudio" and isinstance(served, str) and served != self.model:
+        if served != self.model:
             # The router can swap models under us (another client loads a different one). A verdict from the wrong
             # model must never be stored as if the configured verifier had made it.
             raise LLMError(f"server answered with model {served!r}, not the requested {self.model!r}")
-        return data["choices"][0]["message"]["content"]
+        choices = data["choices"]
+        if not isinstance(choices, list) or len(choices) != 1 or choices[0].get("finish_reason") != "stop":
+            raise LLMError("Incomplete model response")
+        return choices[0]["message"]["content"]
 
     def chat_json(self, system: str, user: str, schema: dict[str, Any] | None = None) -> dict[str, Any]:
         """Return a parsed JSON object; retry with a repair note when the output is not valid JSON."""
@@ -138,6 +144,8 @@ class LLM:
             except LLMError as exc:
                 last = exc
                 prompt = user + "\n\nYour previous reply was not valid JSON. Reply with ONLY one JSON object that matches the schema."
+            except (ValueError, KeyError, TypeError, AttributeError, IndexError) as exc:
+                raise LLMError("Malformed server response") from exc
             except httpx.HTTPError as exc:
                 raise LLMError(f"LLM server error: {type(exc).__name__}: {exc}") from exc
         raise LLMError(str(last))
