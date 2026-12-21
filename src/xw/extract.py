@@ -14,7 +14,7 @@ from .config import Config
 from .crawl import is_guide_chunk
 from .db import now
 from .evidence import select, split_posts
-from .grounding import POST_HEADER, dtc_grounded, grounded_terms, grounded_years, ground_fact, has_long_overlap, same_measures
+from .grounding import POST_HEADER, dtc_grounded, grounded_terms, grounded_years, ground_fact, has_long_overlap, same_measures, sort_applicability
 from .llm import LLM, LLMError
 from .manual import load_store
 from .schemas import MAX_FACTS, Extraction, Fact, extraction_schema, remove_blank_items
@@ -463,6 +463,8 @@ def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: Top
                 fact.trims = grounded_terms(fact.trims, source)
                 fact.engines = grounded_terms(fact.engines, source)
                 fact.drivetrain = grounded_terms(fact.drivetrain, source)
+                for field, values in sort_applicability(fact.trims, fact.engines, fact.drivetrain).items():
+                    setattr(fact, field, values)
                 fact.shared_platform = grounded_terms(fact.shared_platform, source)  # type: ignore[assignment]
                 if version == 2:
                     fact.conditions = grounded_terms(fact.conditions, source)

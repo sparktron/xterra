@@ -75,6 +75,10 @@ The local model is not trusted. Each item names the guarding test, or says none 
   decided 2026-10-26: facts took a 2013 post date as their model year). Extract, `export.load_rows` and `qa`'s routing all
   apply it, so stored facts lose a post-date year on the next export. Tests:
   `test_grounded_years_ignores_post_header_dates_and_author_names`, `test_a_post_date_is_not_a_model_year`.
+  Only a factory trim counts as a trim (`grounding.sort_applicability`): a drivetrain or engine filed as one moves to its own
+  field, anything else (a fluid, a colour, an axle) is dropped. Extract, `export.load_rows`, review answers and `qa` share it.
+  Tests: `test_only_factory_trim_names_count_as_trims`, `test_non_trims_are_kept_out_of_applicability_and_qa_refuses_one`,
+  `test_a_drivetrain_or_engine_filed_as_a_trim_keeps_limiting_the_report`.
 - **Safety classification is deterministic.** `export.is_safety` (torque, capacities, pressure, preload) never
   relies on the model's `safety_critical` flag, which defaults to false. `grounding.safety_values` does not read an
   engine's displacement ("VQ40DE 4.0L", "Ford 4.6L", "5.3L V8") as a fluid volume, or a part named "bar" before a
