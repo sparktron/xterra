@@ -877,6 +877,20 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                      metadata_withheld, field_notes, variants, policy.layout)
 
 
+# Spellings of one factory trim, keyed by the name lowercased with everything but letters and digits removed. The
+# canonical spellings follow the curated reference pages. Only variant grouping uses this; front matter keeps each
+# source's own spelling, which qa matches against its claim. A trim not listed here (or an extraction error such as a
+# fluid name) keeps its own spelling and its own variant.
+TRIM_SPELLINGS = {
+    "x": "X", "s": "S", "se": "SE", "le": "LE", "xe": "XE", "offroad": "Off-Road", "nismo": "NISMO",
+    "pro4x": "PRO-4X", "p4x": "PRO-4X", "pro4": "PRO-4X", "desertrunner": "Desert Runner",
+}
+
+
+def canonical_trim(trim: str) -> str:
+    return TRIM_SPELLINGS.get(re.sub(r"[^a-z0-9]", "", trim.lower()), trim.strip())
+
+
 def _variants(rows: list[FactRow], contrib: set[int], policy: Policy, scope_years: tuple[int, int], other_gen,
               actions: dict[int, tuple[str, bool]], warnings: dict[int, list[dict[str, Any]]],
               field_notes: list[dict[str, Any]], procedure_of: dict[int, int]) -> list[dict[str, Any]]:
@@ -900,7 +914,8 @@ def _variants(rows: list[FactRow], contrib: set[int], policy: Policy, scope_year
         f = r.fact
         application = {"years": sorted({y for y in f.years if scope_years[0] <= y <= scope_years[1]}) if ok else [],
                        **{k: sorted(str(v) for v in getattr(f, k) if not other_gen(str(v))) if ok else []
-                          for k in ("engines", "drivetrain", "trims")}}
+                          for k in ("engines", "drivetrain")},
+                       "trims": sorted({canonical_trim(str(v)) for v in f.trims if not other_gen(str(v))}) if ok else []}
         conditions = sorted({(n["value"], n["partial"]) for n in notes if n["key"].startswith("condition:")})
         key = (tuple(application["years"]), tuple(application["engines"]), tuple(application["drivetrain"]),
                tuple(application["trims"]), tuple(c for c, _ in conditions))
