@@ -193,8 +193,15 @@ Weaknesses these pages expose (recorded here, not fixed in Task 17):
 - **No factory comparison yet.** Every one of these specs, and every spec on every prod jobs page, compares as "owner-reported
   value": none has a factory value attached. The Known facts section is in place but has no manual data on these jobs until
   the factory store covers them (Task 14 keyed the comparison; Task 20 re-extraction is needed).
-- **Trim names are not normalised.** "PRO-4X", "Pro-4X" and "P4X" form separate variants (seen on `mods/performance-mods` and
-  `sway-bar-links`). A canonical trim vocabulary is needed before Task 20 turns the layout on.
+- **Trim names were not normalised (fixed after this demonstration).** "PRO-4X", "Pro-4X" and "P4X" formed separate variants
+  (seen on `mods/performance-mods` and `sway-bar-links`). `export.TRIM_SPELLINGS` now maps each spelling of a factory trim
+  (X, S, SE, LE, XE, Off-Road, NISMO, PRO-4X, Desert Runner) to the spelling the curated reference pages use, for variant
+  grouping and headings only. Front matter keeps each source's own spelling, because qa matches every metadata value against
+  its claim. A name not in the map, such as "Matic S", keeps its own variant. Test:
+  `test_spellings_of_one_trim_form_one_variant_and_unknown_trims_stay_apart`. Jobs preview of the production copy against
+  the Task 19 jobs preview: 6 second-gen pages change, and only in variant headings (P4X, Pro-4X, Off Road and Nismo take the
+  canonical spelling) and in the lead order those headings set. On `performance-mods` the two PRO-4X variants merge, so the
+  page has one lead fewer ("10 more reports" instead of 9). All 746 card lines are identical; export and qa pass.
 - **Extraction errors in `applies` become headings.** On atf-change, "Matic S" (a fluid name) heads a variant as if it were a
   trim. The jobs layout makes such errors visible; legacy hid them in metadata.
 - **Off-topic reports become visible.** One sway-bar-links lead describes pinion seal work. The topic assignment is wrong; the

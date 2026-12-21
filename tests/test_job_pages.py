@@ -194,3 +194,18 @@ def test_specifications_are_known_facts_shown_before_field_notes(cfg, conn):
 
 def test_legacy_layout_is_the_default(cfg):
     assert cfg.export.layout == "legacy"
+
+
+def test_spellings_of_one_trim_form_one_variant_and_unknown_trims_stay_apart(cfg, conn):
+    _jobs(cfg)
+    for i, spelling in enumerate(("PRO-4X", "Pro-4X", "P4X", "pro4x")):
+        _fact(conn, f"trim{i}", _post(f"trim{i}", f"My 2011 {spelling} had a cracked cooler and I bypassed it."),
+              _v2(years=[2011], trims=[spelling], summary=f"Owner {chr(65 + i)} bypassed a cracked cooler."))
+    _fact(conn, "golf", _post("golf", "My 2011 Matic S fluid turned pink after the cooler failed."),
+          _v2(years=[2011], trims=["Matic S"], summary="An owner saw pink fluid after the cooler failed."))
+    export_all(cfg, conn, TopicIndex(cfg.topics))
+    notes = _section(_page(cfg), "Field notes")
+    variants = re.findall(r"^### (.+)$", notes, re.M)
+    assert variants == ["2011 · Matic S", "2011 · PRO-4X"]
+    assert len(re.findall(r"^- \[t\d+\]", notes.split("### 2011 · PRO-4X")[1], re.M)) == 4
+    assert not check_wiki(cfg, conn)
