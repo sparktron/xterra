@@ -234,6 +234,18 @@ Weaknesses these pages expose (recorded here, not fixed in Task 17):
     `mods/mods`) disappears with f2533, and one page lists "Drill" twice because two reports now have different limits.
   - Not covered: the interchange table and the factory-value comparison use only `years`. No production fact with a span names
     a shared platform.
+- **The verifier judges the applicability that publishes (PR 27 review, 2026-12-21).** Sorting changed the published `applies`
+  claim, but `xw verify` still sent the stored one and the verdict's identity still hashed it. So a verdict on "trims Silver,
+  PRO-4X, 4x4" vouched for "trims PRO-4X; drivetrain 4x4", which nobody had judged. `verify.shown_claims` now supplies the
+  sorted claims to verify, verdict identity, the census, review answers and triage. A migration binds an old verdict to the
+  claim as extracted, so it expires if sorting changes that claim; every other verdict keeps its identity. Tests:
+  `test_the_verifier_judges_the_applicability_that_publishes`,
+  `test_an_old_verdict_on_unsorted_applicability_is_not_adopted_for_the_sorted_claim`.
+  - Production copy: sorting changes the `applies` claim of 393 of 3,110 facts. For 225 nothing is left to claim; the other
+    168 have a different claim and need `xw verify` again (not run). No other claim key changes.
+  - Until then those 168 are withheld, as for any claim without a verdict. Export and qa pass in both layouts with the same
+    set of pages. Some pages lose years, trims or engines from their metadata, and in the jobs layout some reports lose their
+    variant heading. The items are listed in `open_questions.md` as "local verifier: not run".
 - **Off-topic reports become visible.** One sway-bar-links lead describes pinion seal work. The topic assignment is wrong; the
   rendering only exposes it.
 - **No outcomes.** None of the cards carries an Outcome line, because the prod facts are v1 extractions without an outcome

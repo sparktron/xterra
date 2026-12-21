@@ -24,9 +24,9 @@ from typing import Any
 
 from .db import now
 from .evidence import select
-from .grounding import has_long_overlap, numbers_grounded, same_measures, sort_applicability, unit_grounded
+from .grounding import has_long_overlap, numbers_grounded, same_measures, unit_grounded
 from .schemas import Fact
-from .verify import claims_for_fact
+from .verify import claims_for_fact, shown_claims
 
 CORRECTABLE = {"step": "steps", "summary": "summary", "tip": "tips", "mistake": "mistakes", "symptom": "symptoms"}
 Table = dict[tuple[int, str, str], tuple[str, str]]   # (thread_id, kind, hash of original) -> (corrected, by)
@@ -96,13 +96,6 @@ def fact_context(conn: sqlite3.Connection, fact_id: int) -> tuple[Fact, int, str
     row = conn.execute("SELECT f.fact_json, f.thread_id, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id WHERE f.id=?",
                        (fact_id,)).fetchone()
     return (Fact.model_validate_json(row[0]), row[1], row[2]) if row else None
-
-
-def shown_claims(fact: Fact, text: str) -> list[tuple[str, str]]:
-    """The claims as export and the review queue show them: `export.load_rows` sorts the applicability fields against the
-    fact's evidence in chunk `text`, so an answer given on that text must be compared with the same sorted text, not with
-    the stored fact's."""
-    return claims_for_fact(fact.model_copy(update=sort_applicability(fact, select(text, fact.posts).source)))
 
 
 def displayed_claims(conn: sqlite3.Connection, fact_id: int, table: Table | None = None) -> dict[str, str]:
