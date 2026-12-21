@@ -271,6 +271,54 @@ def test_a_review_of_the_sorted_applicability_claim_applies_and_a_human_answer_c
     assert row.verdicts["applies"]["human"] == "approve"
 
 
+class _Judge:
+    """Refuses a claim that names the colour or a number the source lacks (so every decoy); keeps what it was asked."""
+
+    def __init__(self):
+        self.claims = []
+
+    def chat_json(self, system, user, schema=None):
+        source, _, listing = user.partition("\n\nCLAIMS:\n")
+        items = re.findall(r"^(\d+)\. (.*)$", listing, re.M)
+        self.claims += [claim for _, claim in items]
+        known = set(re.findall(r"\d+", source))
+        return {"verdicts": [{"id": int(n), "verdict": "supported" if "Silver" not in claim
+                              and set(re.findall(r"\d+", claim)) <= known else "unsupported"} for n, claim in items]}
+
+
+def test_the_verifier_judges_the_applicability_that_publishes(cfg, conn):
+    """A verdict on the stored claim ("trims Silver, PRO-4X, 4x4") says nothing about the sorted one that publishes."""
+    from xw.census import verification
+    from xw.export import load_rows
+    from xw.verify import verify_pending
+    text = _post("papa", "My Silver 2011 Xterra PRO-4X 4x4 had a cracked cooler.")
+    fact = _v2(years=[2011], trims=["Silver", "PRO-4X", "4x4"], summary="An owner found a cracked cooler.")
+    fid = _fact(conn, "papa", text, fact)
+    runs = cfg.verify.consensus_runs
+    judge = _Judge()
+    verify_pending(cfg, conn, judge, redo=True, log=lambda m: None)
+    applies = [c for c in judge.claims if c.startswith("This repair, part or information applies to")]
+    assert applies and not any("Silver" in c for c in applies) and any("drivetrain 4x4" in c for c in applies)
+    assert load_rows(conn, runs)[0].verdicts["applies"]["local"] == "supported"
+    assert verification(conn, runs)["complete"]
+    seen = len(judge.claims)
+    verify_pending(cfg, conn, judge, log=lambda m: None)
+    assert len(judge.claims) == seen     # the verdict is bound to the claim it judged, so nothing is asked twice
+
+
+def test_an_old_verdict_on_unsorted_applicability_is_not_adopted_for_the_sorted_claim(cfg, conn):
+    from xw.export import load_rows
+    from xw.identity import adopt
+    fact = _v2(years=[2011], trims=["Silver", "PRO-4X"], summary="An owner found a cracked cooler.")
+    changed = _fact(conn, "quebec", _post("quebec", "My Silver 2011 Xterra PRO-4X had a cracked cooler."), fact)
+    same = _fact(conn, "romeo", _post("romeo", "My 2011 Xterra PRO-4X had a cracked cooler."), fact | {"trims": ["PRO-4X"]})
+    conn.execute("DELETE FROM verdict_identity")
+    adopt(conn)     # what a migration does with verdicts from before they were bound
+    rows = {r.id: r.verdicts for r in load_rows(conn, cfg.verify.consensus_runs)}
+    assert "applies" not in rows[changed] and rows[changed]["summary"]["local"] == "supported"
+    assert rows[same]["applies"]["local"] == "supported"
+
+
 def test_years_filed_as_a_trim_keep_limiting_the_report(cfg, conn):
     _jobs(cfg)
     pre = _fact(conn, "lima", _post("lima", "This cooler bypass is best for pre-'08 models."),

@@ -82,6 +82,9 @@ The local model is not trusted. Each item names the guarding test, or says none 
   `test_years_and_year_ranges_filed_as_trims_are_kept_only_when_the_source_states_them`,
   `test_years_filed_as_a_trim_keep_limiting_the_report`. A year filed as a trim joins `years`; a span ("Pre-'08") stays as
   written in `year_ranges`, is never expanded, and routes with the years.
+  The verifier, reviewers, the census and a verdict's identity all use the sorted claim (`verify.shown_claims`), so a verdict on
+  the stored wording expires. Tests: `test_the_verifier_judges_the_applicability_that_publishes`,
+  `test_an_old_verdict_on_unsorted_applicability_is_not_adopted_for_the_sorted_claim`.
 - **Safety classification is deterministic.** `export.is_safety` (torque, capacities, pressure, preload) never
   relies on the model's `safety_critical` flag, which defaults to false. `grounding.safety_values` does not read an
   engine's displacement ("VQ40DE 4.0L", "Ford 4.6L", "5.3L V8") as a fluid volume, or a part named "bar" before a

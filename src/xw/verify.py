@@ -21,7 +21,7 @@ from typing import Any, Callable
 from .config import Config
 from .db import now
 from .evidence import select
-from .grounding import spec_grounded
+from .grounding import sort_applicability, spec_grounded
 from .llm import LLM, LLMError
 from .schemas import Fact
 
@@ -93,6 +93,13 @@ def claims_for_fact(fact: Fact) -> list[tuple[str, str]]:
     if fact.est_time:
         out.append(("time", f"The job takes about {fact.est_time}."))
     return [(key, _one_line(text)) for key, text in out]
+
+
+def shown_claims(fact: Fact, text: str) -> list[tuple[str, str]]:
+    """The claims as they publish: `export.load_rows` sorts the applicability fields against the fact's evidence in chunk
+    `text`, so the verifier, the reviewer, a person and the verdict's identity must all use the same sorted claim, not
+    the stored fact's."""
+    return claims_for_fact(fact.model_copy(update=sort_applicability(fact, select(text, fact.posts).source)))
 
 
 def _one_line(text: str) -> str:
@@ -264,9 +271,9 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
                 if v["verdict"] in VERDICTS:
                     have[v["fact_id"]].add(v["claim_key"])
             else:
-                stale += 1   # judged by fewer passes than verify.consensus_runs now demands
+                stale += 1
         if stale:
-            log(f"  re-judging {stale} claim(s) that were verified with fewer than {runs} pass(es)")
+            log(f"  {stale} stored verdict(s) no longer count (fewer than {runs} pass(es), or the claim or source changed)")
     from .jobs import deferred
     skip = deferred(cfg, conn, source)   # v2 facts with no job: no verifier calls until their job exists
     if skip:
@@ -282,14 +289,16 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
         if head["id"] in skip:
             continue
         fact = Fact.model_validate_json(head["fact_json"])
-        all_claims = claims_for_fact(fact)
-        claims = [c for c in all_claims if c[0] not in have[head["id"]]]
-        if not claims and (all_claims or "_none" in have[head["id"]]):
+        # sorting the applicability needs the chunk, but it can only reword or remove `applies`, never add a claim
+        stored = [key for key, _ in claims_for_fact(fact)]
+        if ("_none" in have[head["id"]] if not stored else all(key in have[head["id"]] for key in stored)):
             continue
         row = conn.execute("SELECT f.id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id WHERE f.id=?",
                            (head["id"],)).fetchone()
         if row is None or row["fact_json"] != head["fact_json"]:
             continue   # deleted or rewritten since the queue was read; the next run sees the current version
+        all_claims = shown_claims(fact, row["text"])
+        claims = [c for c in all_claims if c[0] not in have[row["id"]]]
         if not all_claims and "_none" not in have[row["id"]]:
             conn.execute("INSERT OR REPLACE INTO verdicts(fact_id, claim_key, by, verdict, created_at) VALUES(?,?,?,?,?)",
                          (row["id"], "_none", "local", "supported", now()))

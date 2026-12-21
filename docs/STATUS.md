@@ -11,7 +11,9 @@ with whole-set validation and a withheld-text leak check (19). Details, tests an
 [PHASE-2-IMPLEMENTATION.md](PHASE-2-IMPLEMENTATION.md) and [PHASE-3-IMPLEMENTATION.md](PHASE-3-IMPLEMENTATION.md).
 
 - Schema version 7. Migrations 5–7 were run only on disposable copies of the production snapshot.
-- The suite passed 370 tests (2026-12-21).
+- The suite passed 372 tests (2026-12-21).
+- Verdicts on applicability claims that sorting rewords no longer count. On the production copy 168 facts need `xw verify`
+  for that one claim, and it is withheld until then. That run has not been done.
 - Preview export and QA on the production copy pass: 1,056 pages from 2,117 facts, 2,708 withheld. Export took 43 s and
   QA 59 s.
 - Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.
