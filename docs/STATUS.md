@@ -123,6 +123,10 @@ gitignored `data/step6-fresh/guarded.sqlite`):
 | Spec values | 6 | 3 |
 | Distinct trouble codes in code records | 7 | 4 |
 | Extraction wall time, calls, tokens | 1111.1 s, 40, 177,012 | 1530.7 s, 40, 181,013 |
+| Verification wall time, calls, tokens | 1165.3 s, 282, 348,433 | 1691.2 s, 251, 315,008 (two sittings) |
+| Claims judged | 842 | 825 |
+| Verdicts supported / partial / unsupported | 369 / 291 / 182 | 400 / 259 / 166 |
+| Decoys planted / accepted | 320 / 0 | 286 / 0 |
 
 The guard removed every empty `spec` record. The model's output varied more between runs than the guard
 changed it: chunk 1371, which ran away to 30 records on 2026-12-14, produced 4 this time (1 dropped), while
@@ -131,15 +135,16 @@ so the guard keeps them; a per-chunk count cap would drop real per-post reports 
 missing spec values and codes (P0134, P0328, P0452) are not guard drops (the guard never drops a record with a
 value or code); the model did not emit them on this run.
 
-Verification did not finish: the local LM Studio server disconnected after 29 verifier calls and refused
-connections, so only 118 verdicts (53 supported, 40 partial, 25 unsupported) and 34 decoys (none accepted)
-were recorded. Not run: guarded verification of the remaining facts, `xw export`, `xw qa`, scoring against
-`gold.md` beyond the counts above.
+Verification ran in two sittings: the local LM Studio server disconnected after 29 calls, and the rest
+(222 calls, 1417.4 s) was resumed with the same settings after it was restarted; `verify_pending` skipped the
+claims already judged. Every fact now has local verdicts and no verifier call accepted a decoy. The
+verification wall time includes the first sitting's failed calls and is not directly comparable with the
+single-sitting run. Fewer records meant fewer claims; the share judged supported rose from 44% to 48%.
+Not run: `xw export`, `xw qa`, scoring against `gold.md` beyond the counts above.
 
 ### Next experiment
 
-Restart the local model server and finish verification of `guarded.sqlite`. Because runs vary this much,
-run the guarded arm a second time before judging detail loss, then decide on full re-extraction. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
+Because runs vary this much, run the guarded arm a second time before judging detail loss, then decide on full re-extraction. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
 
 The recorded DOMinatrix trials yielded zero usable pages from The New X. The first
 trial lacked Playwright rendering. The focused trial logged a navigation timeout,
