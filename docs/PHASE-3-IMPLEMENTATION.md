@@ -9,9 +9,9 @@ tasks 15–21 in [PIPELINE-REVIEW-2026-12-15.md](PIPELINE-REVIEW-2026-12-15.md).
 |---|---|
 | 15 Profiling, queues, deferral, single writer | done (this commit) |
 | 16 Generation context in prompts, guide fragments, DTC retry | done |
-| 17 One page per job | blocked: needs Phase 2 Tasks 12 and 14 |
+| 17 One page per job | done behind `export.layout: jobs` (default stays `legacy` until Task 20) |
 | 18 Holdout evaluation | needs approval (GPU run) and Tasks 16–17 |
-| 19 Staged manifest publishing | blocked: needs the Phase 2 provenance tasks |
+| 19 Staged manifest publishing | done |
 | 20 Shadow v2 rebuild / promotion | needs approval (full re-extraction, production rollout) |
 | 21 Collection expansion | needs approval (live crawling) and Task 09 |
 
@@ -147,3 +147,45 @@ from a sqlite-backup snapshot and runs the two timed previews. Compare the outpu
   second-gen), qa passed; candidate 18 + 17 pages, qa passed. Prod queue items by reason: no approved job: 1459; no publishable content: 2.
 - Not done: the written demonstration of three multi-source jobs and the before/after of the 24-summary diagnostics page; the layout
   stays off by default until Task 20.
+
+## Task 19: staged manifest publishing (done)
+
+- `src/xw/publish.py`. `export_all` still renders into `.wiki-export-*` and `.model-export-*` staging directories. Before anything
+  moves, `publish.validate` checks the staged set as a whole:
+  - every `.md` carries `GENERATED`, and JSON and CSV files parse;
+  - each generation has its seven supporting files (`index.md`, `dtc_table.csv`, `parts_diagrams.md`, `interchange.md`,
+    `sources.json`, `pending_verification.md`, `open_questions.md`), and the top level has `index.md` and `open_questions.md`;
+  - every page model has its page;
+  - every local link resolves to a staged file or a hand-made file in `wiki/` (guide paths included). A generated page that is
+    about to be replaced or removed does not count;
+  - nothing is staged under a curated `vehicle/` folder;
+  - no withheld item's text appears in a public file. The check matches the first 8 normalised words, then the full item. Texts
+    shorter than 8 words are not checked, and a text that a published item also states is excused.
+- Withheld texts come from `Page.withheld_text`, which is filled by the gate's `drop()` and is never serialised. The published
+  texts come from the page models (`export.published_strings`, which skips the withheld-item locators).
+- Any problem raises `PublishError`; `xw export` and `xw run` print each one as `VIOLATION:` and exit 1. Nothing moves.
+- Publish order: `data/publish/pending.json` (the manifest about to be applied, written atomically), then the page models and
+  their stale-file removal, then the wiki pages, then `_remove_stale`, then `data/publish/manifest.json` (SHA-256 of every wiki
+  file and model). The pending file is removed last. Models move first so that a stop during that step leaves the wiki whole.
+- `qa` (`publish.check_published`) refuses while `pending.json` exists. With a manifest, it also refuses a generated file that is
+  missing, has a different hash, or lost its header. This closes the old AGENTS gap "No test covers hand-editing".
+- "Public search input" is the staged wiki. There is no separate search index today; if one is added, it must be built into the
+  staged set so the leak check covers it.
+- Tests (`tests/test_publish_manifest.py`, 7; written first, 6 failed against the Task 17 export):
+  - a second identical export gives identical hashes and bytes, and curated pages are untouched;
+  - a staged page without the header publishes nothing;
+  - a withheld sentinel tip never reaches `wiki/` or the models, and an injected leak is refused;
+  - a stop during the model moves, and a stop during the wiki moves: pending is reported by qa, no page is deleted, and the next
+    export settles it and removes the stale page;
+  - qa refuses a published page that lost its header, was edited, or is missing;
+  - a validator unit test covering links, supporting files, JSON, orphan models and curated paths.
+- Validation (2026-12-20, snapshot copies):
+  - Suite: 363 passed.
+  - Legacy previews of prod and candidate, each run twice: the two `manifest.json` files are byte-identical (prod 1,584 wiki
+    files and 1,558 models; candidate 77 and 51). The wiki and models are byte-identical to the Task 17 previews. qa passed.
+  - Jobs-layout previews: qa passed, and the wiki is identical to the Task 17 jobs previews.
+  - Prod timings: export 44.8 s, 232 MB; qa 53.6 s (host load varies; Task 17 measured 75.6 s and 80.4 s). Measured alone,
+    `validate` takes 0.19 s and `build_manifest` 0.09 s on the prod output.
+- Not done: a non-preview export into an existing wiki on a production copy. The prod snapshot has incomplete work, so
+  `xw export` refuses with "Incomplete work" (an existing guard I left alone). That path is covered only by the unit tests
+  against the conftest database.

@@ -47,7 +47,7 @@ from .evidence import CITED, select
 from .grounding import clean_field, component_evidence, component_match, ground_fact, grounded_terms, grounded_years, safety_values, unit_grounded
 from .schemas import Fact
 from .topics import DEFAULT_GENERATION, Topic, TopicIndex, slugify
-from . import generations, known_facts, spec_compare
+from . import generations, known_facts, publish, spec_compare
 from .generations import Generation, other_marker
 from .manual import ManualFact
 from .verify import claims_for_fact
@@ -307,6 +307,7 @@ class Page:
     unconfirmed: list[dict[str, Any]] = field(default_factory=list)  # the same, with their claim keys, for re-checking
     reviewed_items: int = 0
     partial_items: int = 0
+    withheld_text: list[str] = field(default_factory=list)   # never serialised: only for the publish leak check
 
 
 def page_topic(row: FactRow, topics: TopicIndex, generation: str) -> Topic | None:
@@ -441,6 +442,8 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
         if why.startswith("safety-critical"):
             why = why.partition(":")[0]
         page.dropped.append({"kind": kind, "fact_id": r.id, "source_id": r.sid, "why": why})
+        if isinstance(text, str):
+            page.withheld_text.append(text)
 
     def other_gen(text: str) -> str:
         o = other_marker(text, gen, gens or []) if gen else None
@@ -1691,15 +1694,20 @@ def _remove_stale(wiki: Path, gl: list[Generation], topics: TopicIndex, new: set
             f.unlink()
 
 
-def _publish(staged: Path, wiki: Path, gl: list[Generation], topics: TopicIndex) -> None:
-    """Move a finished export into wiki/, then delete what it no longer produces. A stop at any point loses no page:
-    each move replaces its target atomically and nothing is deleted until every new page is in place. A stop during
-    the moves leaves a mix of old and new pages, which the next export settles."""
-    new = {p.relative_to(staged) for p in staged.rglob("*") if p.is_file()}
-    for rel in sorted(new):
-        (wiki / rel).parent.mkdir(parents=True, exist_ok=True)
-        os.replace(staged / rel, wiki / rel)
-    _remove_stale(wiki, gl, topics, new)
+_DIAGNOSTIC_KEYS = {"withheld", "metadata_withheld"}
+
+
+def published_strings(value: Any, key: str = "") -> list[str]:
+    """Every text a page model publishes (not its withheld-item locators), for the publish leak check."""
+    if key in _DIAGNOSTIC_KEYS:
+        return []
+    if isinstance(value, str):
+        return [value]
+    if isinstance(value, dict):
+        return [s for k, v in value.items() for s in published_strings(v, str(k))]
+    if isinstance(value, (list, tuple)):
+        return [s for v in value for s in published_strings(v)]
+    return []
 
 
 def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, g: Generation, gl: list[Generation],
@@ -1722,6 +1730,8 @@ def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex
     disputes: list[tuple[str, str]] = []
     single: list[tuple[str, str]] = []
     comparisons = []
+    withheld_text: list[str] = []
+    published_text: list[str] = []
     selected = generation_pages(rows, topics, g, gl, policy, manual, context, live_dir)
     pages, shown = selected.pages, selected.rows
     for cat, slug, page, model in pages:
@@ -1736,6 +1746,8 @@ def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex
         disputes += [(page.topic.title, d) for d in page.disputes]
         single += [(page.topic.title, d) for d in page.single_source_safety]
         comparisons += comparison_entries(model, f"{cat}/{slug}.md")
+        withheld_text += page.withheld_text
+        published_text += published_strings(asdict(model))
 
     gen_topics = listed_topics(topics, g.id, policy)
     index_model = build_index_model(topics, g, gl, live_dir, summary, policy)
@@ -1786,7 +1798,7 @@ def _export_generation(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex
 
     return {"pages": len(pages), "facts": len(rows), "dtc_codes": len(dtc), "dropped": len(dropped), "pending": len(pending),
             "unconfirmed": len(unconfirmed), "partial": partial_items, "disputes": len(disputes), "missing_topics": len(missing),
-            "queue": selected.queue}
+            "queue": selected.queue, "withheld_text": withheld_text, "published_text": published_text}
 
 
 QUEUE_DIR = "queue"   # under data/: private, gitignored
@@ -1825,10 +1837,14 @@ def export_all(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, val
         totals: Counter[str] = Counter()
         per_gen: dict[str, dict[str, Any]] = {}
         queues: dict[str, list[dict[str, Any]]] = {}
+        withheld_text: list[str] = []
+        published_text: list[str] = []
         for g in gl:
             systems = manual_sections.get(g.id, {})
             per_gen[g.id] = _export_generation(cfg, conn, topics, g, gl, by_gen[g.id], policy, staged, staged_models, systems)
             queues[g.id] = per_gen[g.id].pop("queue")
+            withheld_text += per_gen[g.id].pop("withheld_text")
+            published_text += per_gen[g.id].pop("published_text")
             for name, body in torque_reference.add_report(cfg.root, g.id, systems, GENERATED, known_facts.render(systems, GENERATED)).items():
                 _write(staged / g.id / known_facts.DIRECTORY / name, body)
             totals.update(per_gen[g.id])
@@ -1843,20 +1859,16 @@ def export_all(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, val
         _write(staged_models / "reports" / "open_questions.json",
                json.dumps(asdict(unrouted_model), ensure_ascii=False, indent=2) + "\n")
         _write(staged / "open_questions.md", render_unrouted_model(unrouted_model))
+        # Task 19: the staged set is checked as a whole and published from its manifest, or not at all
+        problems = publish.validate(staged, staged_models, wiki, [g.id for g in gl], header=GENERATED,
+                                    curated_dir=CURATED_DIR, withheld=withheld_text, published=published_text)
+        if problems:
+            raise publish.PublishError(problems)
         if validate and not validate(staged, staged_models):
             return None
-        _publish(staged, wiki, gl, topics)
-        model_dir = cfg.data_dir / "model"
-        new_models = set()
-        for source in sorted(staged_models.rglob("*.json")):
-            rel = source.relative_to(staged_models)
-            target = model_dir / rel
-            target.parent.mkdir(parents=True, exist_ok=True)
-            os.replace(source, target)
-            new_models.add(rel)
-        for old in model_dir.rglob("*.json"):
-            if old.relative_to(model_dir) not in new_models:
-                old.unlink()
+        manifest = publish.build_manifest(staged, staged_models)
+        publish.publish(staged, staged_models, wiki, cfg.data_dir / "model", cfg.data_dir / publish.PUBLISH_DIR, manifest,
+                        lambda new: _remove_stale(wiki, gl, topics, new))
         write_queues(cfg, gl, policy, queues)
 
     return {**{k: totals[k] for k in ("pages", "facts", "dtc_codes", "dropped", "pending", "unconfirmed", "partial",

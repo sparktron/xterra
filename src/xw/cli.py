@@ -12,6 +12,7 @@ from . import db, doctor as doctor_mod, manual
 from .config import Config
 from .crawl import SourceInvalid, discover, harvest
 from .export import export_all
+from .publish import PublishError
 from .extract import extract_pending, resummarize
 from .fetch import Blocked, Fetcher, FetchError, BudgetExceeded, PolicyError
 from .stages import StageResult, State, inspect_source
@@ -288,7 +289,13 @@ def cmd_export(args: argparse.Namespace) -> int:
 
     with (_nothing() if getattr(args, "preview", None) else hold(conn, "export")), \
             (Profile(conn) if getattr(args, "profile", False) else _nothing()) as prof:
-        result = export_all(cfg, conn, TopicIndex(cfg.topics), validate=validate if args.cmd == "run" else None)
+        try:
+            result = export_all(cfg, conn, TopicIndex(cfg.topics), validate=validate if args.cmd == "run" else None)
+        except PublishError as refused:
+            for problem in refused.problems:
+                print(f"VIOLATION: {problem}")
+            print("export refused: the staged pages failed validation; nothing was published", file=sys.stderr)
+            result = None
     _report(prof, "export")
     if result is None:
         return 1
