@@ -14,7 +14,7 @@ from .config import Config
 from .crawl import is_guide_chunk
 from .db import now
 from .evidence import select, split_posts
-from .grounding import POST_HEADER, dtc_grounded, grounded_terms, grounded_years, ground_fact, has_long_overlap, same_measures, sort_applicability
+from .grounding import POST_HEADER, dtc_grounded, grounded_terms, ground_fact, has_long_overlap, same_measures, sort_applicability
 from .llm import LLM, LLMError
 from .manual import load_store
 from .schemas import MAX_FACTS, Extraction, Fact, extraction_schema, remove_blank_items
@@ -98,7 +98,7 @@ def is_hollow_spec(fact: Fact) -> bool:
 
 
 def _scope(fact):
-    return fact.model_dump(include={"category", "topic", "title", "kind", "posts", "years", "trims", "engines",
+    return fact.model_dump(include={"category", "topic", "title", "kind", "posts", "years", "year_ranges", "trims", "engines",
                                     "drivetrain", "shared_platform", "conditions", "outcome", "est_time", "difficulty"})
 
 
@@ -456,15 +456,15 @@ def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: Top
                     source = ev.source if ev.attributed else POST_HEADER.sub("", source)
                 # Applicability metadata is only kept when the source text itself mentions it.
                 lo, hi = cfg.scope.years
-                stated = grounded_years(fact.years, source)
+                for field, values in sort_applicability(fact, source).items():
+                    setattr(fact, field, values)
+                stated = fact.years
                 if stated and not any(lo <= y <= hi for y in stated):
                     continue  # only model years no generation of the wiki covers
                 fact.years = [y for y in stated if lo <= y <= hi]
                 fact.trims = grounded_terms(fact.trims, source)
                 fact.engines = grounded_terms(fact.engines, source)
                 fact.drivetrain = grounded_terms(fact.drivetrain, source)
-                for field, values in sort_applicability(fact.trims, fact.engines, fact.drivetrain).items():
-                    setattr(fact, field, values)
                 fact.shared_platform = grounded_terms(fact.shared_platform, source)  # type: ignore[assignment]
                 if version == 2:
                     fact.conditions = grounded_terms(fact.conditions, source)

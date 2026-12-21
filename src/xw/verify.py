@@ -102,8 +102,8 @@ def _one_line(text: str) -> str:
 def _applies_claim(fact: Fact) -> str:
     """Years, trims, engines and drivetrain are printed in each page's front matter, so they are claims too."""
     parts = []
-    if fact.years:
-        parts.append("model years " + ", ".join(str(y) for y in fact.years))
+    if fact.years or fact.year_ranges:
+        parts.append("model years " + ", ".join([*map(str, fact.years), *fact.year_ranges]))
     for label, values in (("trims", fact.trims), ("engines", fact.engines), ("drivetrain", fact.drivetrain)):
         if values:
             parts.append(f"{label} " + ", ".join(values))

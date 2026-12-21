@@ -135,3 +135,19 @@ def test_only_factory_trim_names_count_as_trims():
     stored = ["Matic S", "Silver", "Xterra", "Pro-4x", "OR", "or", "4x4", "X", "M226", "Off Road", "Desert Runner", "2003"]
     assert factory_trims(stored) == ["Pro-4x", "OR", "X", "Off Road", "Desert Runner"]   # the source's spelling is kept
     assert [canonical_trim(t) for t in factory_trims(stored)] == ["PRO-4X", "Off-Road", "X", "Off-Road", "Desert Runner"]
+
+
+def test_years_and_year_ranges_filed_as_trims_are_kept_only_when_the_source_states_them():
+    from xw.grounding import sort_applicability
+    from xw.schemas import Fact
+    def sorted_years(trims, text, years=()):
+        out = sort_applicability(Fact(category="repair", topic="T", years=list(years), trims=trims), text)
+        assert out["trims"] == [t for t in trims if t == "SE"]
+        return out["years"], out["year_ranges"]
+    assert sorted_years(["2003", "SE"], "In my 2003 SE", [2002]) == ([2003], [])
+    assert sorted_years(["pre 07"], "a TSB for pre 07 trucks") == ([], ["pre 07"])
+    assert sorted_years(["09+", "02-04"], "09+ Xterras, and the 02-04's") == ([], ["09+", "02-04"])
+    # not stated, stated only in a post's header or inside a longer date, or not a year at all
+    assert sorted_years(["09+", "2013"], "### Post 1 by 09+ (2013-01-23)\nMine is fine") == ([], [])
+    assert sorted_years(["02-04"], "bought 2013-02-04") == ([], [])
+    assert sorted_years(["55", "285/75", "04-02", "K&N"], "55 285/75 04-02 K&N") == ([], [])

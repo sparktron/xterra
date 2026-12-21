@@ -6,12 +6,12 @@ Phase 2 is implemented: closed-list job identity (08), one collection policy (09
 posts (10), post-boundary chunks that keep evidence (11), one evidence selector with real attribution (12), review
 answers bound to batch, claim and evidence (13), and one factory comparison keyed on application and stated years
 (14). Phase 3: profiling and stage leases (15), generation context in prompts with guide fragments and a DTC retry (16),
-one page per approved job behind `export.layout: jobs` (17; the default stays `legacy`; trim spellings share one variant, and only factory trims count as trims), and staged manifest publishing
+one page per approved job behind `export.layout: jobs` (17; the default stays `legacy`; trim spellings share one variant, only factory trims count as trims, and years filed as trims still limit the report), and staged manifest publishing
 with whole-set validation and a withheld-text leak check (19). Details, tests and measurements are in
 [PHASE-2-IMPLEMENTATION.md](PHASE-2-IMPLEMENTATION.md) and [PHASE-3-IMPLEMENTATION.md](PHASE-3-IMPLEMENTATION.md).
 
 - Schema version 7. Migrations 5–7 were run only on disposable copies of the production snapshot.
-- The suite passed 368 tests (2026-12-21).
+- The suite passed 370 tests (2026-12-21).
 - Preview export and QA on the production copy pass: 1,056 pages from 2,117 facts, 2,708 withheld. Export took 43 s and
   QA 59 s.
 - Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.

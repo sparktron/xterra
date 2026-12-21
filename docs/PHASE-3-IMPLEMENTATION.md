@@ -215,9 +215,25 @@ Weaknesses these pages expose (recorded here, not fixed in Task 17):
     in `open_questions.md`; all card lines are identical. In the legacy layout 7 pages change visibly and 226 only in
     metadata: 4 lose the `[Partial]` banner because the only partial claim was a dropped trim, one merges a repeated tool,
     and the two `open_questions.md` pages lose applicability lines. Export and qa pass in both.
-  - Known loss: about 15 facts had years filed as a trim ("Pre-'08", "2003", "09+"), and a few had another vehicle's cab style
-    ("SE KC"). These are dropped, not turned into years, so those reports can read as "Application not stated". Ambiguous
-    values (NA, V8, VK, "SE/SC") are dropped too.
+  - Known loss: a few facts had another vehicle's cab style as a trim ("SE KC"), and ambiguous values (NA, V8, VK, "SE/SC")
+    are dropped too.
+- **Years filed as trims (kept 2026-12-21).** 14 production facts had a year (6) or a span of years (8) under `trims`. A bare year now
+  joins `years`. A span ("Pre-'08", "09+", "02-04") goes to the new `Fact.year_ranges` as the source writes it, never expanded
+  into years the source does not state. Either counts only if the evidence states it outside the post headers. A span heads the
+  variant ("09+ model years"), is in `applies_to.year_ranges` (written only when there is one) and in the `applies` claim, and
+  qa re-derives it. `sort_applicability` now does all of this in one place for extract, export, review, routing and qa; the
+  model's schema and prompts are unchanged. Tests:
+  `test_years_and_year_ranges_filed_as_trims_are_kept_only_when_the_source_states_them`,
+  `test_years_filed_as_a_trim_keep_limiting_the_report`, `test_a_source_without_a_generation_routes_by_stated_years`.
+  - Routing (`generations.route`): a closed span counts as its years; an open one must reach the generation the fact goes to.
+    So 6 facts now publish nowhere and are listed in `open_questions.md`: t383 f1818-f1822 (a 2003 truck in a second-gen forum)
+    and t1178 f2533 (2005 parts in a first-gen forum).
+  - Production-copy previews, against the previous commit: export and qa pass in both layouts, and every spec line is
+    identical in the jobs layout. There, t936 ("09+") and t2233 ("02-04") head their own `[Partial]` variants, which changes
+    one lead on door-window-electrical. In the legacy layout the span shows only in the page metadata; one page (first-gen
+    `mods/mods`) disappears with f2533, and one page lists "Drill" twice because two reports now have different limits.
+  - Not covered: the interchange table and the factory-value comparison use only `years`. No production fact with a span names
+    a shared platform.
 - **Off-topic reports become visible.** One sway-bar-links lead describes pinion seal work. The topic assignment is wrong; the
   rendering only exposes it.
 - **No outcomes.** None of the cards carries an Outcome line, because the prod facts are v1 extractions without an outcome

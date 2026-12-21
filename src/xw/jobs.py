@@ -139,7 +139,7 @@ def assign_rows(cfg: Any, rows: Iterable[Any]) -> list[tuple[Any, Assignment]]:
     out = []
     for r in rows:
         gid, why = generations.route(r.fact.years, generations.source_generation(cfg, r.source_id), gl,
-                                     f"{r.fact.title} {r.fact.topic}")
+                                     f"{r.fact.title} {r.fact.topic}", r.fact.year_ranges)
         out.append((r, assign_row(registry, r, gid, why)))
     return out
 
@@ -206,7 +206,7 @@ def deferred(cfg: Any, conn: sqlite3.Connection, source: str | None = None) -> d
     and `assign_rows`; `verify.defer_unmatched: false` turns it off. Legacy (v1) facts are never deferred."""
     from . import generations
     from .evidence import select
-    from .grounding import grounded_years
+    from .grounding import sort_applicability
     from .schemas import Fact
     if not cfg.verify.get("defer_unmatched", True):
         return {}
@@ -217,8 +217,9 @@ def deferred(cfg: Any, conn: sqlite3.Connection, source: str | None = None) -> d
             "JOIN threads t ON t.id=f.thread_id WHERE coalesce(json_extract(f.fact_json, '$.extraction_version'), 1) >= 2 "
             "AND (? IS NULL OR t.source_id=?) ORDER BY f.id", (source, source)):
         fact = Fact.model_validate_json(raw)
-        years = grounded_years(fact.years, select(text, fact.posts).source)
-        gid, why = generations.route(years, generations.source_generation(cfg, sid), gl, f"{fact.title} {fact.topic}")
+        limits = sort_applicability(fact, select(text, fact.posts).source)
+        gid, why = generations.route(limits["years"], generations.source_generation(cfg, sid), gl, f"{fact.title} {fact.topic}",
+                                     limits["year_ranges"])
         if gid is None:
             out[fid] = f"no_generation: {why}"
             continue

@@ -63,6 +63,7 @@ class Fact(_M):
     title: str = Field(description="Short specific headline (5-12 words) naming what this fact is or does; never empty")
     summary: str = Field(default="", description="One or two sentences, own words: what the job is and when to do it")
     years: list[int] = Field(default_factory=list)
+    year_ranges: list[str] = Field(default_factory=list)   # set by grounding.sort_applicability, never by the model
     trims: list[str] = Field(default_factory=list)
     engines: list[str] = Field(default_factory=list)
     drivetrain: list[str] = Field(default_factory=list)
@@ -157,6 +158,7 @@ def extraction_schema(version: int = 1) -> dict[str, Any]:
     facts["maxItems"] = MAX_FACTS
     item = facts["items"]
     item["properties"].pop("extraction_version")
+    item["properties"].pop("year_ranges")
     if version == 1:
         for field in ("kind", "posts", "conditions", "outcome"):
             item["properties"].pop(field)
