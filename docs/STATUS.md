@@ -1,6 +1,6 @@
 # Project status
 
-**Updated** 2026-12-20 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 on branch `phase-2-provenance` (not merged, not pushed)
+**Updated** 2026-12-21 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 merged to `master` in PR 26; the Task 17 applicability follow-ups (factory trims only, years filed as trims) are on branch `phase-2-provenance`
 
 Phase 2 is implemented: closed-list job identity (08), one collection policy (09), source revisions and normalized
 posts (10), post-boundary chunks that keep evidence (11), one evidence selector with real attribution (12), review
