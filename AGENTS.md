@@ -118,7 +118,9 @@ The local model is not trusted. Each item names the guarding test, or says none 
 - **`qa.py` is coupled to the page format.** Its `SPEC_LINE`/`PART_LINE` regexes parse what `export.render_page`
   writes, and an unparseable line is a violation. Change one, change the other. Test: `test_qa_catches_tampering`.
 - **The `GENERATED` first line is load-bearing.** `export` overwrites pages that carry it and `qa` checks only those.
-  Removing it from a page hides that page from `qa`. No test covers hand-editing.
+  Removing it from a page would hide that page from `qa`, so `qa` also compares every file the last export wrote with the
+  hash in `data/publish/manifest.json` and refuses one that is missing, edited or lost its header (Task 19). Test:
+  `test_qa_refuses_a_published_page_that_lost_its_header_or_was_edited_by_hand`.
 - **Nothing publishes blank, and a missing page fails `qa`.** The model sometimes returns `""` as a step, tip or mistake;
   export skips it without renumbering the stored claim keys, and `qa` refuses a step or list item that holds only marks
   and thread ids. `qa` refuses a local link in a generated `index.md` or topic page whose target is missing, so an
@@ -132,6 +134,14 @@ The local model is not trusted. Each item names the guarding test, or says none 
   every generation has rendered, and deletes stale pages last, so a stop leaves the old wiki or, during the moves, a mix the next export
   settles. An interrupted `xw run` exports nothing and exits 130. Tests: `test_an_export_stopped_in_the_second_generation_leaves_every_published_page_as_it_was`,
   `test_an_export_stopped_while_moving_pages_into_place_deletes_nothing`, `test_an_interrupted_run_exports_nothing_and_does_not_report_success`.
+- **An export publishes a validated staged manifest or nothing** (Task 19, `publish.py`). Before anything moves, `publish.validate`
+  checks the staged pages and models as a whole: every staged `.md` carries `GENERATED`, JSON and CSV parse, each generation has its
+  supporting files, every page model has its page, every local link resolves to a staged file or a hand-made file in `wiki/` (curated
+  guides included; a generated page about to be replaced does not count), nothing is staged under a curated `vehicle/` folder, and no
+  withheld item's text (8 or more words, unless a published item says the same) appears in any public file. A refusal raises
+  `PublishError`; `xw export` prints the problems and exits 1. Publishing writes `data/publish/pending.json`, moves models, then wiki
+  pages, removes stale files, writes `manifest.json` (SHA-256 of every file) and removes the pending file; `qa` refuses while it exists.
+  A future public search index must be built into the staged set so the leak check covers it. Tests: `tests/test_publish_manifest.py`.
 - **One writer per stage.** `extract` (including `--watch`), `verify`, `summarize`, a non-preview `export` and the matching
   stages of `xw run` each hold a named lease (`xw.lease`, table `leases`, migration 4); a second process gets exit 75. A lease
   whose pid is gone on this host, or whose heartbeat is over six hours old, is taken over. Tests:

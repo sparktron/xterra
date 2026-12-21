@@ -21,7 +21,7 @@ Exit status 1 on any violation, so it can gate commits and CI.
 """
 from __future__ import annotations
 
-from . import torque_reference
+from . import publish, torque_reference
 
 import re
 import sqlite3
@@ -103,6 +103,7 @@ def check_wiki(cfg: Config, conn: sqlite3.Connection) -> list[str]:
             )
     except (OSError, ValueError) as exc:
         violations.append(f"manual store: {exc}")
+    violations += publish.check_published(wiki, Path(cfg.data_dir) / publish.PUBLISH_DIR, GENERATED)
     for stray in sorted(wiki.glob("*/*.md")):   # the single-section layout from before the generations were split
         if stray.parent.name not in gen_ids and stray.read_text(encoding="utf-8", errors="ignore").startswith(GENERATED):
             violations.append(f"{stray.relative_to(wiki)}: generated page outside a generation's section")
