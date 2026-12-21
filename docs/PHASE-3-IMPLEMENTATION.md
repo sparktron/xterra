@@ -145,8 +145,64 @@ from a sqlite-backup snapshot and runs the two timed previews. Compare the outpu
 - Validation (2026-12-20, snapshot copies): suite 356 passed. Legacy previews: wiki byte-identical to t16 on prod and candidate; models
   differ only by the empty `variants` and `layout: legacy` keys. Jobs previews: prod 49 second-gen + 32 first-gen pages (legacy 1,056
   second-gen), qa passed; candidate 18 + 17 pages, qa passed. Prod queue items by reason: no approved job: 1459; no publishable content: 2.
-- Not done: the written demonstration of three multi-source jobs and the before/after of the 24-summary diagnostics page; the layout
-  stays off by default until Task 20.
+- The layout stays off by default until Task 20.
+
+### Before and after: the 24-summary diagnostics page
+
+This is the page the review cites: `second-gen/diagnostics/dtc-reference-vq40de` from the completed 30-chunk attribution arm (the
+candidate snapshot). It is built from 3 threads. Counts come from the Task 17 legacy and jobs previews of the same database.
+
+| | Legacy layout | Jobs layout |
+|---|---|---|
+| Lines (characters) | 167 (6,504) | 120 (6,422) |
+| Summary | 24 paragraphs, one per report | 2 leads (one per variant) and "22 more reports are under Field notes" |
+| Report details | 33 bullets of report type, post number and condition, apart from the text they describe | gone: each detail now sits in its report's card header (`[tN] {kind} report, post #N`) or variant heading |
+| Field notes | none | 27 cards under 2 variants: "Application not stated" (26) and "when: Cold weather" (1) |
+| Threads cited | t331, t465, t510 | the same three |
+
+Nothing was deleted to shorten the page. All 24 summaries are on the jobs page word for word (24 of 24 found after normalising
+case and punctuation): 2 as leads and 22 as card actions. Every fact behind a legacy report still has a card. The 3 extra cards
+are facts with no summary, which now lead with their first detail rather than disappearing into Report details. Dissent and
+uncertainty marks stay on the card where they apply.
+
+Limitation: 26 of the 27 reports state no gated application, so they fall into one "Application not stated" variant. One lead
+mentions a model year in its text, but the verified `applies` field carries none, so the year does not form a variant. Grouping
+is only as good as the verified applicability metadata.
+
+### Three multi-source jobs (production snapshot, second generation)
+
+Each page below draws on many threads. The figures compare the legacy and jobs previews (`t17-prod`, `t17j-prod`).
+
+| Job | Threads | Variants (headings) | Cards | Legacy summary paragraphs → jobs leads | Specs |
+|---|---|---|---|---|---|
+| `repair/sway-bar-links` | 14 | 4: 2005; 2005 · S; 2015 · P4X; Application not stated (16 cards) | 19 | 18 → 4 leads + "14 more" | 5, all single-report and marked |
+| `diagnostics/electrical-faults` | 19 | 5: 2005 · S; 2008 · X; 2011 · PRO-4X; X; Application not stated (16) | 20 | 20 → 5 leads + "15 more" | none |
+| `maintenance/atf-change` | 6 of 7 sources have cards | 4: 2011 · X; X; Matic S; Application not stated | 35 | 35 → 4 leads + "31 more" | 6, all single-report and marked |
+
+What the jobs layout shows on these pages:
+- **Each report keeps its own source.** A card holds one report's action, citation, report kind and post number, with its
+  procedure, warnings and tips as sub-lines. Legacy pooled the tips and mistakes in separate page-wide lists. Nothing was lost in
+  the move: sway-bar-links has 34 tip lines and 10 warning lines (legacy had 34 tips and 10 mistakes), electrical-faults has
+  28 and 5 (legacy 28 and 5), and atf-change has 6 and 2 (legacy 6 and 2).
+- **Known facts come first.** Specifications move ahead of Procedure, with the "Known facts first" intro and a comparison line on
+  each value.
+- **Marks are kept.** `[Partial]` and `[Unverified]` counts do not fall on any of the three pages. They rise slightly because a
+  variant heading carries `[Partial]` when its application is partly verified.
+
+Weaknesses these pages expose (recorded here, not fixed in Task 17):
+- **No factory comparison yet.** Every one of these specs, and every spec on every prod jobs page, compares as "owner-reported
+  value": none has a factory value attached. The Known facts section is in place but has no manual data on these jobs until
+  the factory store covers them (Task 14 keyed the comparison; Task 20 re-extraction is needed).
+- **Trim names are not normalised.** "PRO-4X", "Pro-4X" and "P4X" form separate variants (seen on `mods/performance-mods` and
+  `sway-bar-links`). A canonical trim vocabulary is needed before Task 20 turns the layout on.
+- **Extraction errors in `applies` become headings.** On atf-change, "Matic S" (a fluid name) heads a variant as if it were a
+  trim. The jobs layout makes such errors visible; legacy hid them in metadata.
+- **Off-topic reports become visible.** One sway-bar-links lead describes pinion seal work. The topic assignment is wrong; the
+  rendering only exposes it.
+- **No outcomes.** None of the cards carries an Outcome line, because the prod facts are v1 extractions without an outcome
+  field.
+- **Most reports state no application.** Most cards sit under "Application not stated", so variants split pages less than the
+  review hoped.
 
 ## Task 19: staged manifest publishing (done)
 
