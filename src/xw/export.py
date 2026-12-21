@@ -44,7 +44,7 @@ from . import corrections
 from .config import Config
 from .crawl import is_guide_chunk
 from .evidence import CITED, select
-from .grounding import clean_field, component_evidence, component_match, ground_fact, grounded_terms, grounded_years, safety_values, unit_grounded
+from .grounding import clean_field, component_evidence, component_match, ground_fact, grounded_terms, grounded_years, canonical_trim, safety_values, sort_applicability, unit_grounded
 from .schemas import Fact
 from .topics import DEFAULT_GENERATION, Topic, TopicIndex, slugify
 from . import generations, known_facts, publish, spec_compare
@@ -276,6 +276,8 @@ def load_rows(conn: sqlite3.Connection, runs: int = 1) -> list[FactRow]:
         ev = select(r["chunk_text"], fact.posts, r["author"] or "")
         source = ev.source
         fact.years = grounded_years(fact.years, source)
+        for field, values in sort_applicability(fact.trims, fact.engines, fact.drivetrain).items():
+            setattr(fact, field, values)
         if fact.extraction_version >= 2:
             fact.engines = grounded_terms(fact.engines, source)
         v = {k: dict(x) for k, x in verdicts.get(r["id"], {}).items()}
@@ -875,20 +877,6 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                      sorted(set(diagrams)), sources, sorted(unconfirmed_values), list(page.dropped),
                      list(page.pending), list(page.unconfirmed), list(page.single_source_safety), metadata_provenance,
                      metadata_withheld, field_notes, variants, policy.layout)
-
-
-# Spellings of one factory trim, keyed by the name lowercased with everything but letters and digits removed. The
-# canonical spellings follow the curated reference pages. Only variant grouping uses this; front matter keeps each
-# source's own spelling, which qa matches against its claim. A trim not listed here (or an extraction error such as a
-# fluid name) keeps its own spelling and its own variant.
-TRIM_SPELLINGS = {
-    "x": "X", "s": "S", "se": "SE", "le": "LE", "xe": "XE", "offroad": "Off-Road", "nismo": "NISMO",
-    "pro4x": "PRO-4X", "p4x": "PRO-4X", "pro4": "PRO-4X", "desertrunner": "Desert Runner",
-}
-
-
-def canonical_trim(trim: str) -> str:
-    return TRIM_SPELLINGS.get(re.sub(r"[^a-z0-9]", "", trim.lower()), trim.strip())
 
 
 def _variants(rows: list[FactRow], contrib: set[int], policy: Policy, scope_years: tuple[int, int], other_gen,

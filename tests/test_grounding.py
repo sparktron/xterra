@@ -128,3 +128,10 @@ def test_grounded_years_ignores_post_header_dates_and_author_names():
             "### Post 2 by b (2013-05-02) (part)\nSame job on a 2002, the bolts were seized.")
     assert grounded_years([2003, 2002, 2013, 2004], text) == [2003, 2002]   # title and body count; header dates and names do not
     assert grounded_years([2013], "Bought it in 2013.") == [2013]          # a year in the post text is still a year
+
+
+def test_only_factory_trim_names_count_as_trims():
+    from xw.grounding import canonical_trim, factory_trims
+    stored = ["Matic S", "Silver", "Xterra", "Pro-4x", "OR", "or", "4x4", "X", "M226", "Off Road", "Desert Runner", "2003"]
+    assert factory_trims(stored) == ["Pro-4x", "OR", "X", "Off Road", "Desert Runner"]   # the source's spelling is kept
+    assert [canonical_trim(t) for t in factory_trims(stored)] == ["PRO-4X", "Off-Road", "X", "Off-Road", "Desert Runner"]

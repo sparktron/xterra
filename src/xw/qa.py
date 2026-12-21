@@ -33,7 +33,7 @@ from . import generations, known_facts
 from .config import DEFAULTS, Config
 from .generations import Generation, other_marker
 from .evidence import select
-from .grounding import clean_field, link_grounded, dtc_grounded, grounded_years, part_grounded, safety_values, spec_grounded, unit_grounded
+from .grounding import clean_field, link_grounded, dtc_grounded, factory_trim, grounded_years, part_grounded, safety_values, sort_applicability, spec_grounded, unit_grounded
 from .export import COMMENT_END, CURATED_DIR, GENERATED, PARTIAL, SAFETY_NOTE, UNVERIFIED_VALUE, is_safety
 
 SPEC_LINE = re.compile(r"^- \*\*(?P<item>.+?)\*\*: (?P<value>.+?) \[(?P<sids>t\d+(?:, t\d+)*)\] \((?P<tag>[^)]*)\)\s*$")
@@ -662,6 +662,8 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
             violations.append(f"{rel}: metadata provenance does not cover published values")
     for item in model.get("metadata_provenance", []):
         field, claim_key = metadata_fields[item["field"]]
+        if field == "trims" and not factory_trim(item["value"]):
+            violations.append(f"{rel}: published trim is not a factory trim: {item['value']}")
         if not item["claims"]:
             violations.append(f"{rel}: metadata value has no source claim: {item['field']}: {item['value']}")
         for claim in item["claims"]:
@@ -672,6 +674,8 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
                 continue
             fact = json.loads(source["fact_json"])
             values = fact.get(field) or []
+            if field in ("trims", "engines", "drivetrain"):
+                values = sort_applicability(*(fact.get(k) or [] for k in ("trims", "engines", "drivetrain")))[field]
             if field == "years":
                 values = grounded_years(values, _evidence(source["text"], fact.get("posts")))
             if not (item["value"] in values if isinstance(values, list) else item["value"] == values):

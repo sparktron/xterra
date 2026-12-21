@@ -268,6 +268,49 @@ def grounded_years(years: list[int], text: str) -> list[int]:
     return [y for y in years if str(y) in body]
 
 
+# The factory trim names, keyed by the name lowercased with everything but letters and digits removed, with the spelling
+# the curated reference pages use. The model fills `trims` with colours, the vehicle's own name, drivetrains, axle codes,
+# fluids, brands and other vehicles ("Silver", "Xterra", "4x4", "M226", "Matic S"); only these names count as trims.
+# Supercharged first-generation models are an engine, not a trim, and are not listed.
+TRIM_SPELLINGS = {
+    "x": "X", "s": "S", "se": "SE", "le": "LE", "xe": "XE", "offroad": "Off-Road", "or": "Off-Road", "nismo": "NISMO",
+    "pro4x": "PRO-4X", "p4x": "PRO-4X", "desertrunner": "Desert Runner",
+}
+
+
+def factory_trim(trim: str) -> str | None:
+    """The canonical spelling of a factory trim, or None for anything else. "OR" counts as Off-Road; a lowercase "or" is
+    the word."""
+    key = re.sub(r"[^a-z0-9]", "", trim.lower())
+    if key == "or" and not re.fullmatch(r"\s*O/?R\s*", trim):
+        return None
+    return TRIM_SPELLINGS.get(key)
+
+
+def canonical_trim(trim: str) -> str:
+    return factory_trim(trim) or trim.strip()
+
+
+def factory_trims(trims: list[str]) -> list[str]:
+    """The factory trims among `trims`, each in the source's own spelling (front matter cites it; qa matches it)."""
+    return [t for t in trims if factory_trim(t)]
+
+
+# Real limits the model files under `trims`. Dropping them would make a 4x4-only report read as true of every truck.
+_DRIVETRAIN_TRIM = re.compile(r"4x4|4x2|4wd|2wd", re.I)
+_ENGINE_TRIM = re.compile(r"(?:non-?)?supercharged|s/?c|v6|vg33er?", re.I)
+
+
+def sort_applicability(trims: list[str], engines: list[str], drivetrain: list[str]) -> dict[str, list[str]]:
+    """The fact's trims, engines and drivetrain with each value in its own field, in the source's spelling: a drivetrain
+    or engine filed as a trim moves, and anything else that is not a factory trim is dropped. Extract, export and qa
+    all use this, so a stored fact is sorted the same way everywhere."""
+    def add(field: list[str], pattern: re.Pattern[str]) -> list[str]:
+        return list(dict.fromkeys([*field, *(t for t in trims if pattern.fullmatch(t.strip()))]))
+    return {"trims": factory_trims(trims), "engines": add(engines, _ENGINE_TRIM),
+            "drivetrain": add(drivetrain, _DRIVETRAIN_TRIM)}
+
+
 def grounded_terms(terms: list[str], text: str) -> list[str]:
     """Keep only terms (trims, engines, platforms) that the source text actually mentions."""
     out = []

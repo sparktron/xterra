@@ -196,7 +196,7 @@ def test_legacy_layout_is_the_default(cfg):
     assert cfg.export.layout == "legacy"
 
 
-def test_spellings_of_one_trim_form_one_variant_and_unknown_trims_stay_apart(cfg, conn):
+def test_spellings_of_one_trim_form_one_variant(cfg, conn):
     _jobs(cfg)
     for i, spelling in enumerate(("PRO-4X", "Pro-4X", "P4X", "pro4x")):
         _fact(conn, f"trim{i}", _post(f"trim{i}", f"My 2011 {spelling} had a cracked cooler and I bypassed it."),
@@ -206,6 +206,66 @@ def test_spellings_of_one_trim_form_one_variant_and_unknown_trims_stay_apart(cfg
     export_all(cfg, conn, TopicIndex(cfg.topics))
     notes = _section(_page(cfg), "Field notes")
     variants = re.findall(r"^### (.+)$", notes, re.M)
-    assert variants == ["2011 · Matic S", "2011 · PRO-4X"]
+    assert variants == ["2011", "2011 · PRO-4X"]           # a fluid name is not a trim and heads no variant
     assert len(re.findall(r"^- \[t\d+\]", notes.split("### 2011 · PRO-4X")[1], re.M)) == 4
     assert not check_wiki(cfg, conn)
+
+
+def test_non_trims_are_kept_out_of_applicability_and_qa_refuses_one(cfg, conn):
+    _jobs(cfg)
+    fid = _fact(conn, "hotel", _post("hotel", "My Silver 2011 Xterra PRO-4X 4x4 runs Matic S fluid with an M226 axle."),
+                _v2(years=[2011], trims=["Silver", "Xterra", "PRO-4X", "4x4", "Matic S", "M226"],
+                    summary="An owner runs a different fluid in the transmission."))
+    export_all(cfg, conn, TopicIndex(cfg.topics))
+    page = _page(cfg)
+    assert re.findall(r"^### (.+)$", _section(page, "Field notes"), re.M) == ["2011 · 4x4 · PRO-4X"]
+    rel = "second-gen/diagnostics/smod.json"
+    model_path = cfg.data_dir / "model" / rel
+    model = json.loads(model_path.read_text(encoding="utf-8"))
+    assert model["metadata"]["applies_to"]["trims"] == ["PRO-4X"]
+    assert not check_wiki(cfg, conn)
+    # a model that publishes a non-trim is refused, even though the stored fact names it
+    model["metadata"]["applies_to"]["trims"].append("Matic S")
+    sid = f"t{conn.execute('SELECT thread_id FROM facts WHERE id=?', (fid,)).fetchone()[0]}"
+    model["metadata_provenance"].append({"field": "trims", "value": "Matic S",
+                                         "claims": [{"fact_id": fid, "claim_key": "applies", "source_id": sid}]})
+    model_path.write_text(json.dumps(model), encoding="utf-8")
+    assert any("not a factory trim: Matic S" in v for v in check_wiki(cfg, conn))
+
+
+def test_a_drivetrain_or_engine_filed_as_a_trim_keeps_limiting_the_report(cfg, conn):
+    _jobs(cfg)
+    _fact(conn, "india", _post("india", "On my 2005 4x4 the cooler line rubs the front driveshaft."),
+          _v2(years=[2005], trims=["4x4"], summary="A cooler line can rub the front driveshaft."))
+    _fact(conn, "juliet", _post("juliet", "My 2006 Supercharged truck runs hotter, so I added a cooler."),
+          _v2(years=[2006], trims=["Supercharged"], summary="An owner added a cooler to a hotter-running truck."))
+    export_all(cfg, conn, TopicIndex(cfg.topics))
+    page = _page(cfg)
+    assert re.findall(r"^### (.+)$", _section(page, "Field notes"), re.M) == ["2005 · 4x4", "2006 · Supercharged"]
+    applies = json.loads((cfg.data_dir / "model/second-gen/diagnostics/smod.json").read_text(encoding="utf-8"))["metadata"]["applies_to"]
+    assert (applies["trims"], applies["engine"], applies["drivetrain"]) == ([], ["Supercharged"], ["4x4"])
+    assert not check_wiki(cfg, conn)
+
+
+def test_a_review_of_the_sorted_applicability_claim_applies_and_a_human_answer_carries_over(cfg, conn):
+    from xw.export import load_rows
+    from xw.review import apply_reviews, export_review
+    from xw.triage import reapply_decisions
+    text = _post("kilo", "My Silver 2011 Xterra PRO-4X 4x4 had a cracked cooler.")
+    fact = _v2(years=[2011], trims=["Silver", "PRO-4X", "4x4"], summary="An owner found a cracked cooler.")
+    fid = _fact(conn, "kilo", text, fact, {"applies": "partial"})
+    batch = export_review(cfg, conn, TopicIndex(cfg.topics))[0]
+    item = next(i for i in json.loads(batch.read_text(encoding="utf-8"))["items"] if i["id"] == f"f{fid}:applies")
+    assert "Silver" not in item["claim"] and "drivetrain 4x4" in item["claim"]     # judged as it publishes
+    answers = batch.with_name(batch.stem + ".verdicts.json")
+    answers.write_text(json.dumps({"verdicts": [{"id": item["id"], "verdict": "approve"}]}), encoding="utf-8")
+    result = apply_reviews(cfg, conn, by="human")
+    assert (result["applied"], result["stale"]) == (1, 0)
+    # a re-extraction makes a new fact in the same thread stating the same claim: the person's answer follows it
+    tid, cid = conn.execute("SELECT thread_id, chunk_id FROM facts WHERE id=?", (fid,)).fetchone()
+    new = conn.execute("INSERT INTO facts(thread_id, chunk_id, fact_json, grounding_json, created_at) VALUES(?,?,?,?,?)",
+                       (tid, cid, json.dumps(fact), "{}", now())).lastrowid
+    conn.commit()
+    reapply_decisions(conn)
+    row = next(r for r in load_rows(conn, cfg.verify.consensus_runs) if r.id == new)
+    assert row.verdicts["applies"]["human"] == "approve"
