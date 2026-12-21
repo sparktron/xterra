@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+from collections import Counter
 from dataclasses import dataclass, field
 from difflib import SequenceMatcher
 from typing import Any
@@ -31,6 +32,54 @@ def _score(a: str, b: str) -> float:
     ratio = SequenceMatcher(None, " ".join(sorted(ta)), " ".join(sorted(tb))).ratio() if ta and tb else 0.0
     jac = len(ta & tb) / len(ta | tb) if ta and tb else 0.0
     return max(ratio, jac)
+
+
+_PREP: dict[str, tuple[frozenset[str], str, Counter]] = {}
+
+
+def _prep(text: str) -> tuple[frozenset[str], str, Counter]:
+    """Tokens, the sorted-token string SequenceMatcher compares, and its character counts. Pure; cached per string."""
+    p = _PREP.get(text)
+    if p is None:
+        if len(_PREP) > 200_000:   # bound the cache; entries are cheap to rebuild
+            _PREP.clear()
+        toks = frozenset(_tokens(text))
+        joined = " ".join(sorted(toks))
+        p = _PREP[text] = (toks, joined, Counter(joined))
+    return p
+
+
+_PAIRS: dict[tuple[str, str, float], bool] = {}
+
+
+def _reaches(a: str, b: str, threshold: float) -> bool:
+    """`_score(a, b) >= threshold`, decided without SequenceMatcher when an upper bound already falls short.
+    SequenceMatcher.ratio() is 2*M/T with M matched characters, and M cannot exceed the shorter string's length or
+    the multiset intersection of the two strings' characters, so 2*min(|A|,|B|)/T and 2*|A∩B|/T bound the ratio from
+    above (the bound the review's scratch run used). The answer depends only on the two strings, so it is memoized;
+    the resolver's own choice, which depends on registration order, is never cached."""
+    key = (a, b, threshold)
+    hit = _PAIRS.get(key)
+    if hit is not None:
+        return hit
+    if len(_PAIRS) > 500_000:
+        _PAIRS.clear()
+    _PAIRS[key] = out = _decide(a, b, threshold)
+    return out
+
+
+def _decide(a: str, b: str, threshold: float) -> bool:
+    (ta, ja, ca), (tb, jb, cb) = _prep(a), _prep(b)
+    if not ta or not tb:
+        return False
+    if len(ta & tb) / len(ta | tb) >= threshold:
+        return True
+    total = len(ja) + len(jb)
+    if 2 * min(len(ja), len(jb)) < threshold * total:
+        return False
+    if 2 * sum((ca & cb).values()) < threshold * total:
+        return False
+    return SequenceMatcher(None, ja, jb).ratio() >= threshold
 
 
 @dataclass
@@ -85,13 +134,16 @@ class TopicIndex:
 
     def resolve(self, suggested: str, category: str, generation: str = DEFAULT_GENERATION) -> Topic:
         """Return the best matching topic (same generation and category), or register and return a new one."""
+        # Only a score at or above THRESHOLD can be chosen, so a pair whose upper bound falls short is skipped
+        # (scored 0) without changing the outcome; ties and the order topics were registered in are unchanged.
         best: tuple[float, Topic | None] = (0.0, None)
         for t in self.topics:
             if t.category != category or t.generation != generation:
                 continue
             names = [t.title, t.slug.replace("-", " "), *t.aliases]
             exact = any(suggested.strip().lower() == n.lower() for n in names)
-            score = 1.0 if exact else max(_score(suggested, n) for n in names)
+            score = 1.0 if exact else max(_score(suggested, n) if _reaches(suggested, n, self.THRESHOLD) else 0.0
+                                          for n in names)
             if score > best[0]:
                 best = (score, t)
         if best[1] is not None and best[0] >= self.THRESHOLD:

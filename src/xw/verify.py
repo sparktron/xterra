@@ -20,7 +20,8 @@ from typing import Any, Callable
 
 from .config import Config
 from .db import now
-from .grounding import post_bodies, spec_grounded
+from .evidence import select
+from .grounding import spec_grounded
 from .llm import LLM, LLMError
 from .schemas import Fact
 
@@ -60,6 +61,9 @@ def claims_for_fact(fact: Fact) -> list[tuple[str, str]]:
     if fact.outcome and fact.outcome.status != "unknown":
         duration = f" (follow-up: {fact.outcome.duration})" if fact.outcome.duration else ""
         out.append(("outcome", f"The source reports that this fix {fact.outcome.status}{duration}."))
+    if fact.extraction_version >= 2 and fact.topic.strip():
+        # the page a v2 fact lands on (Task 08); a rejected `job` claim sends the fact to the unrouted queue
+        out.append(("job", f"This report is about the job \"{fact.topic.strip()}\": " + (fact.summary or "")))
     if fact.posts:
         out.append(("posts", "The supplied post bodies support this report: " + (fact.summary or fact.topic)))
     out += [(f"symptom:{i}", t) for i, t in enumerate(fact.symptoms)]
@@ -77,6 +81,8 @@ def claims_for_fact(fact: Fact) -> list[tuple[str, str]]:
             for i, s in enumerate(fact.specs) if s.mapping]
     out += [(f"part:{i}", _part_claim(p)) for i, p in enumerate(fact.parts)]
     out += [(f"dtc:{i}", _dtc_claim(d)) for i, d in enumerate(fact.dtcs)]
+    out += [(f"diagram:{i}", f"The source identifies this exact link as a parts or service diagram: {url}")
+            for i, url in enumerate(fact.diagram_links)]
     applies = _applies_claim(fact)
     if applies:
         out.append(("applies", applies))
@@ -160,14 +166,16 @@ def _judge(llm: LLM, system: str, source_text: str, batch: list[tuple[str, str]]
     listing = "\n".join(f"{n}. {text}" for n, (_, text) in enumerate(items, 1))
     raw = llm.chat_json(system, f"SOURCE TEXT:\n{source_text}\n\nCLAIMS:\n{listing}", VERIFY_SCHEMA)
     got: dict[int, str] = {}
-    for item in raw.get("verdicts", []):
-        try:
-            idx = int(item["id"]) - 1
-            verdict = str(item["verdict"]).lower()
-        except (KeyError, TypeError, ValueError):
-            continue
-        if 0 <= idx < len(items) and verdict in VERDICTS:
-            got[idx] = verdict
+    responses = raw.get("verdicts") if isinstance(raw, dict) else None
+    if not isinstance(responses, list) or len(responses) != len(items):
+        raise LLMError("Missing or extra verifier responses")
+    for item in responses:
+        if not isinstance(item, dict) or type(item.get("id")) is not int:
+            raise LLMError("Malformed verifier response")
+        idx = item["id"] - 1
+        if idx in got or not 0 <= idx < len(items) or item.get("verdict") not in VERDICTS:
+            raise LLMError("Duplicate or invalid verifier response")
+        got[idx] = item["verdict"]
     accepted = sum(1 for i, (key, _) in enumerate(items) if key is None and got.get(i) == "supported")
     stats["calls"] += 1
     stats["decoys"] += len(decoys)
@@ -177,13 +185,19 @@ def _judge(llm: LLM, system: str, source_text: str, batch: list[tuple[str, str]]
 
 def _verify_once(llm: LLM, system: str, source_text: str, claims: list[tuple[str, str]], stats: dict[str, int],
                  salt: int) -> dict[str, str]:
-    """One full pass over `claims`: anything the model omits or garbles is 'unsupported'; anything judged in a call that
+    """One full pass over `claims`: malformed batches retry, then remain incomplete; anything judged in a call that
     also accepted a decoy (twice) is 'decoy_failed'. `salt` changes the planted decoys between passes."""
     verdicts = {key: "unsupported" for key, _ in claims}
     for start in range(0, len(claims), MAX_CLAIMS_PER_CALL):
         batch = claims[start : start + MAX_CLAIMS_PER_CALL]
         for attempt in range(DECOY_ATTEMPTS):
-            result, clean = _judge(llm, system, source_text, batch, attempt + DECOY_ATTEMPTS * salt, stats)
+            try:
+                result, clean = _judge(llm, system, source_text, batch, attempt + DECOY_ATTEMPTS * salt, stats)
+            except LLMError:
+                stats["discarded"] += 1
+                if attempt + 1 == DECOY_ATTEMPTS:
+                    raise
+                continue
             if clean:
                 verdicts.update(result)
                 break
@@ -229,30 +243,53 @@ def decoy_stats(conn: sqlite3.Connection) -> dict[str, Any]:
 
 
 def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: int | None = None, redo: bool = False,
-                   log: Log = print) -> int:
+                   log: Log = print, source=None) -> int:
     """Verify every claim that has no local verdict yet (so claims added to `claims_for_fact` later get checked on
     existing facts). `redo` re-verifies everything. Returns the number of facts verified."""
     system = (cfg.root / "prompts" / "verify.md").read_text(encoding="utf-8")
     runs = int(cfg.verify.get("consensus_runs") or 1)
+    from .identity import identities, invalid
+    if redo:
+        # Commit invalidation before any calls, even if the process stops on the first one.
+        conn.execute("DELETE FROM verdict_identity WHERE by='local' AND (? IS NULL OR fact_id IN "
+                     "(SELECT f.id FROM facts f JOIN threads t ON t.id=f.thread_id WHERE t.source_id=?))", (source, source))
+        conn.commit()
+    expired = invalid(conn, runs)
     have: dict[int, set[str]] = defaultdict(set)
     if not redo:
         stale = 0
-        for v in conn.execute("SELECT v.fact_id, v.claim_key, COALESCE(r.runs, 1) AS runs FROM verdicts v "
+        for v in conn.execute("SELECT v.fact_id, v.claim_key, v.verdict, COALESCE(r.runs, 1) AS runs FROM verdicts v "
                               "LEFT JOIN verdict_runs r ON r.fact_id=v.fact_id AND r.claim_key=v.claim_key WHERE v.by='local'"):
-            if v["runs"] >= runs:
-                have[v["fact_id"]].add(v["claim_key"])
+            if v["runs"] >= runs and (v["fact_id"], v["claim_key"], "local") not in expired:
+                if v["verdict"] in VERDICTS:
+                    have[v["fact_id"]].add(v["claim_key"])
             else:
                 stale += 1   # judged by fewer passes than verify.consensus_runs now demands
         if stale:
             log(f"  re-judging {stale} claim(s) that were verified with fewer than {runs} pass(es)")
-    rows = conn.execute("SELECT f.id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id ORDER BY f.id").fetchall()
+    from .jobs import deferred
+    skip = deferred(cfg, conn, source)   # v2 facts with no job: no verifier calls until their job exists
+    if skip:
+        log(f"  deferring {len(skip)} fact(s) with no job in their generation; they are verified once topics.yaml has their job")
+    # Queue: ids and fact JSON only; a fact's chunk text is read when that fact is verified, so a limit or an early
+    # stop never loads every chunk.
+    queue = conn.execute("SELECT f.id, f.fact_json FROM facts f JOIN threads t ON t.id=f.thread_id "
+                         "WHERE (? IS NULL OR t.source_id=?) ORDER BY f.id", (source, source)).fetchall()
     done = failures = 0
-    for row in rows:
+    for head in queue:
         if limit and done >= limit:
             break
-        fact = Fact.model_validate_json(row["fact_json"])
+        if head["id"] in skip:
+            continue
+        fact = Fact.model_validate_json(head["fact_json"])
         all_claims = claims_for_fact(fact)
-        claims = [c for c in all_claims if c[0] not in have[row["id"]]]
+        claims = [c for c in all_claims if c[0] not in have[head["id"]]]
+        if not claims and (all_claims or "_none" in have[head["id"]]):
+            continue
+        row = conn.execute("SELECT f.id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id WHERE f.id=?",
+                           (head["id"],)).fetchone()
+        if row is None or row["fact_json"] != head["fact_json"]:
+            continue   # deleted or rewritten since the queue was read; the next run sees the current version
         if not all_claims and "_none" not in have[row["id"]]:
             conn.execute("INSERT OR REPLACE INTO verdicts(fact_id, claim_key, by, verdict, created_at) VALUES(?,?,?,?,?)",
                          (row["id"], "_none", "local", "supported", now()))
@@ -264,14 +301,19 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
             continue
         stats = _new_stats()
         try:
-            cited = post_bodies(row["text"], fact.posts)
-            if fact.posts and cited is None:
+            # the cited posts with their headers, so the verifier sees who said what; an invalid or ambiguous
+            # citation is judged against the whole chunk and its posts claim is unsupported without a model call
+            ev = select(row["text"], fact.posts)
+            unattributed = bool(fact.posts) and not ev.attributed
+            if unattributed:
                 claims = [(key, claim) for key, claim in claims if key != "posts"]
-            verdicts = verify_claims(llm, system, cited or row["text"], claims, stats, runs=runs)
-            if cited is None and fact.posts and "posts" not in have[row["id"]]:
+            verdicts = verify_claims(llm, system, ev.labelled, claims, stats, runs=runs) if claims else {}
+            if unattributed and "posts" not in have[row["id"]]:
                 verdicts["posts"] = "unsupported"
         except LLMError as exc:
             failures += 1
+            conn.execute("INSERT INTO log(ts,msg) VALUES(?,?)", (now(), f"verification failed for fact {row['id']}"))
+            conn.commit()
             log(f"  fact {row['id']}: {exc}")
             if failures >= cfg.extract.max_consecutive_failures:
                 log("  too many consecutive LLM failures; stopping verification")
@@ -284,6 +326,10 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
         )
         conn.executemany("INSERT OR REPLACE INTO verdict_runs(fact_id, claim_key, runs) VALUES(?,?,?)",
                          [(row["id"], key, runs) for key in verdicts])
+        # Bind the snapshot actually sent, even if an editor changed it during inference.
+        hashes = identities(row["fact_json"], row["text"])
+        conn.executemany("INSERT OR REPLACE INTO verdict_identity VALUES(?,?,?,?)",
+                         [(row["id"], key, "local", hashes[key]) for key in verdicts])
         conn.execute("INSERT INTO decoy_checks(fact_id, calls, decoys, accepted, discarded, created_at) VALUES(?,?,?,?,?,?)",
                      (row["id"], stats["calls"], stats["decoys"], stats["accepted"], stats["discarded"], now()))
         conn.commit()

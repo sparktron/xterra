@@ -21,11 +21,10 @@ Exit status 1 on any violation, so it can gate commits and CI.
 """
 from __future__ import annotations
 
-from . import torque_reference
+from . import publish, torque_reference
 
 import re
 import sqlite3
-from difflib import SequenceMatcher
 from pathlib import Path
 
 import json
@@ -33,7 +32,8 @@ import json
 from . import generations, known_facts
 from .config import DEFAULTS, Config
 from .generations import Generation, other_marker
-from .grounding import dtc_grounded, grounded_years, number_tokens, part_grounded, safety_values, spec_grounded, unit_grounded
+from .evidence import select
+from .grounding import clean_field, link_grounded, dtc_grounded, grounded_years, part_grounded, safety_values, spec_grounded, unit_grounded
 from .export import COMMENT_END, CURATED_DIR, GENERATED, PARTIAL, SAFETY_NOTE, UNVERIFIED_VALUE, is_safety
 
 SPEC_LINE = re.compile(r"^- \*\*(?P<item>.+?)\*\*: (?P<value>.+?) \[(?P<sids>t\d+(?:, t\d+)*)\] \((?P<tag>[^)]*)\)\s*$")
@@ -47,6 +47,14 @@ _YEAR_NAV = re.compile(r"(?:← )?(?:19|20)\d\d(?: →)?")   # "[2005](years/200
 _TABLE_RULE = re.compile(r"^\|?\s*:?-{3,}")
 _EMPTY_ITEM = re.compile(rf"^(?:-|\d+\.)(?:\s*(?:{re.escape(PARTIAL)}|{re.escape(UNVERIFIED_VALUE)}|\[t\d+(?:, t\d+)*\]))*\s*$")
 _LINK_TARGET = re.compile(r"\]\((?P<target>[^)\s]+)\)")
+
+
+
+def _evidence(text: str, posts) -> str:
+    """A fact's evidence as every stage selects it (`evidence.select`); "" for an invalid or ambiguous citation,
+    from which nothing may publish."""
+    ev = select(text, posts or [])
+    return ev.source if ev.attributed or not posts else ""
 
 
 def _metadata_end(lines: list[str]) -> int | None:
@@ -95,6 +103,7 @@ def check_wiki(cfg: Config, conn: sqlite3.Connection) -> list[str]:
             )
     except (OSError, ValueError) as exc:
         violations.append(f"manual store: {exc}")
+    violations += publish.check_published(wiki, Path(cfg.data_dir) / publish.PUBLISH_DIR, GENERATED)
     for stray in sorted(wiki.glob("*/*.md")):   # the single-section layout from before the generations were split
         if stray.parent.name not in gen_ids and stray.read_text(encoding="utf-8", errors="ignore").startswith(GENERATED):
             violations.append(f"{stray.relative_to(wiki)}: generated page outside a generation's section")
@@ -249,7 +258,8 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
     from .export import (DiagramReportModel, DtcTableModel, IndexModel, InterchangeModel, PageModel, PendingModel, Policy, QuestionsModel, SourceReportModel, UnroutedModel, WikiIndexModel,
                          build_diagram_report, build_dtc_model, build_index_model, build_interchange_model,
                          build_page_model, build_pages, build_questions_model, build_source_report, build_unrouted_model, load_rows, render_diagram_report, render_dtc_model,
-                         comparison_entries, dispute_files, manual_comparison_files, render_index_model, render_interchange_model, render_model, render_pending_model, render_questions_model, render_source_report, render_unrouted_model, render_wiki_index, route_rows, specification_context, GUIDES_DIR)
+                         comparison_entries, dispute_files, manual_comparison_files, render_index_model, render_interchange_model, render_model, render_pending_model, render_questions_model, render_source_report, render_unrouted_model, render_wiki_index, route_rows, specification_context, GUIDES_DIR,
+                         generation_pages, listed_topics)
     from .topics import TopicIndex
 
     violations: list[str] = []
@@ -257,21 +267,23 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         manual_sections = known_facts.sections(cfg.root)
     models = cfg.data_dir / "model"
     gl = generations.load(cfg)
-    routed, unrouted = route_rows(cfg, load_rows(conn))
+    routed, unrouted = route_rows(cfg, load_rows(conn, cfg.verify.consensus_runs))
     thread_gens = _thread_generations(cfg, conn, gl)
     topics, policy = TopicIndex(cfg.topics), Policy.from_cfg(cfg)
     expected_paths = set()
+    page_counts = {}
     for gen in gl:
         manual = tuple(f for group in manual_sections.get(gen.id, {}).values() for f in group)
         context = specification_context(routed[gen.id], policy, manual, gen, gl)
         summary = {}
         comparisons = []
         pending, unconfirmed, dropped, disputes, single = [], [], [], [], []
-        for (category, slug), page in sorted(build_pages(routed[gen.id], topics, gen.id).items()):
+        selected = generation_pages(routed[gen.id], topics, gen, gl, policy, manual, context, cfg.wiki_dir / gen.id)
+        shown = selected.rows
+        page_counts[gen.id] = len(selected.pages)
+        for category, slug, page, expected in selected.pages:
             rel = Path(gen.id) / category / f"{slug}.json"
             expected_paths.add(rel)
-            guide = f"../{GUIDES_DIR}/{slug}.md" if (cfg.wiki_dir / gen.id / GUIDES_DIR / f"{slug}.md").exists() else ""
-            expected = build_page_model(page, gen.years, policy, gl, guide, manual, context)
             comparisons += comparison_entries(expected, f"{category}/{slug}.md")
             summary[f"{category}/{slug}"] = {"title": page.topic.title, **render_model(expected)[1]}
             pending += [{"topic": page.topic.title, **d} for d in expected.pending]
@@ -298,7 +310,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            expected = build_dtc_model(routed[gen.id], policy, lambda text: other_marker(text, gen, gl) is None)
+            expected = build_dtc_model(shown, policy, lambda text: other_marker(text, gen, gl) is None)
             if saved != asdict(expected):
                 violations.append(f"{rel}: DTC model differs from source-grounded gate")
             for item in saved["items"]:
@@ -319,12 +331,12 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            if saved != asdict(build_diagram_report(routed[gen.id], topics, gen)):
+            if saved != asdict(build_diagram_report(shown, topics, gen, policy)):
                 violations.append(f"{rel}: diagram model differs from source-grounded gate")
             for item in saved["items"]:
                 sid = item["source_id"]
                 source = _thread_text(conn, sid) if re.fullmatch(r"t\d+", sid) else None
-                if not source or item["url"] not in source:
+                if not source or not link_grounded(item["url"], source):
                     violations.append(f"{rel}: diagram link not found in cited thread: {item['url']}")
             target = cfg.wiki_dir / gen.id / "parts_diagrams.md"
             if not target.is_file() or target.read_text(encoding="utf-8") != render_diagram_report(DiagramReportModel(**saved)):
@@ -335,7 +347,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            if saved != asdict(build_interchange_model(routed[gen.id], topics, gen, gl, policy)):
+            if saved != asdict(build_interchange_model(shown, topics, gen, gl, policy)):
                 violations.append(f"{rel}: interchange model differs from source-grounded gate")
             for item in saved["items"]:
                 if other_marker(" ".join(item["platforms"]), gen, gl):
@@ -354,7 +366,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
                     if not set(claim["platforms"]) <= set(fact.get("shared_platform") or []):
                         violations.append(f"{rel}: interchange platform absent from source claim")
                     if claim["years"] and (claim["years_claim_key"] != "applies" or
-                                           not set(claim["years"]) <= set(grounded_years(fact.get("years") or [], source["text"]))):
+                                           not set(claim["years"]) <= set(grounded_years(fact.get("years") or [], _evidence(source["text"], fact.get("posts"))))):
                         violations.append(f"{rel}: interchange year absent from source claim")
                     platforms.update(claim["platforms"])
                     years.update(claim["years"])
@@ -369,7 +381,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            if saved != asdict(build_index_model(topics, gen, gl, cfg.wiki_dir / gen.id, summary)):
+            if saved != asdict(build_index_model(topics, gen, gl, cfg.wiki_dir / gen.id, summary, policy)):
                 violations.append(f"{rel}: index model differs from source-grounded pages")
             target = cfg.wiki_dir / gen.id / "index.md"
             if not target.is_file() or target.read_text(encoding="utf-8") != render_index_model(IndexModel(**saved)):
@@ -386,7 +398,8 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
             target = cfg.wiki_dir / gen.id / "pending_verification.md"
             if not target.is_file() or target.read_text(encoding="utf-8") != render_pending_model(PendingModel(**saved)):
                 violations.append(f"{target.relative_to(cfg.wiki_dir)}: rendered report differs from pending model")
-            for name, body in manual_comparison_files(routed[gen.id], expected, manual_sections.get(gen.id, {}), policy, comparisons).items():
+            for name, body in manual_comparison_files(shown, expected, manual_sections.get(gen.id, {}), policy, comparisons,
+                                                      known_facts.load_notes(cfg.root)).items():
                 report = target.with_name(name)
                 if not report.is_file() or report.read_text(encoding="utf-8") != body:
                     violations.append(f"{report.relative_to(cfg.wiki_dir)}: report differs from factory comparison")
@@ -400,7 +413,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            if saved != asdict(build_source_report(conn, routed[gen.id], topics, gen)):
+            if saved != asdict(build_source_report(conn, shown, topics, gen)):
                 violations.append(f"{rel}: source report model differs from database")
             target = cfg.wiki_dir / gen.id / "sources.json"
             if not target.is_file() or target.read_text(encoding="utf-8") != render_source_report(SourceReportModel(**saved)):
@@ -411,7 +424,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
         expected_paths.add(rel)
         try:
             saved = json.loads((models / rel).read_text(encoding="utf-8"))
-            missing = [t for t in topics.topics_for(gen.id) if f"{t.category}/{t.slug}" not in summary]
+            missing = [t for t in listed_topics(topics, gen.id, policy) if f"{t.category}/{t.slug}" not in summary]
             expected = build_questions_model(cfg, conn, gen, disputes, single, dropped, missing)
             if saved != asdict(expected):
                 violations.append(f"{rel}: questions model differs from source-grounded pages")
@@ -425,7 +438,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
     try:
         saved = json.loads((models / rel).read_text(encoding="utf-8"))
         expected = WikiIndexModel([{"id": gen.id, "title": gen.title,
-                                   "pages": len(build_pages(routed[gen.id], topics, gen.id)),
+                                   "pages": page_counts[gen.id],
                                    "facts": len(routed[gen.id])} for gen in gl])
         if saved != asdict(expected):
             violations.append(f"{rel}: wiki index model differs from source-grounded pages")
@@ -459,6 +472,8 @@ def check_model_generation(model: dict, gen: Generation, gl: list[Generation],
         violations.append(f"{rel}: model is in the wrong generation")
     # Source attribution titles and URLs are citations, not claims about the page's generation.
     claims = [model["title"], json.dumps(model["metadata"], ensure_ascii=False)]
+    claims += [n["value"] for n in model.get("field_notes", []) if isinstance(n["value"], str)]
+    claims += [n["action"] for n in model.get("field_notes", []) if n.get("action")]
     claims += [entry[0] for entries in model["lists"].values() for entry in entries]
     claims += [step for procedure in model["procedures"] for step in procedure["steps"]]
     claims += [" ".join([part["name"], part["part_number"], *part["notes"]]) for part in model["parts"]]
@@ -470,10 +485,11 @@ def check_model_generation(model: dict, gen: Generation, gl: list[Generation],
             violations.append(f"{rel}: model names the {other.title} on a {gen.title} page: {claim[:100]}")
     cited = {source["sid"] for source in model["sources"]}
     cited.update(sid for entries in model["lists"].values() for _, sids, _ in entries for sid in sids)
+    cited.update(n["sid"] for n in model.get("field_notes", []))
     cited.update(procedure["sid"] for procedure in model["procedures"])
     cited.update(sid for part in model["parts"] for sid in part["sids"])
     cited.update(sid for spec in model["specifications"] for value in spec.get("alternatives", [spec]) for sid in value["sids"])
-    cited.update(sid for _, sid in model["diagrams"])
+    cited.update(sid for _, sid, _ in model["diagrams"])
     for sid in sorted(cited):
         if not re.fullmatch(r"t\d+", sid) or gen.id not in thread_gens.get(int(sid[1:]), set()):
             violations.append(f"{rel}: model cites {sid}, which has no fact in the {gen.title}")
@@ -494,9 +510,14 @@ def check_dtc_provenance(model: dict, conn: sqlite3.Connection, rel: Path) -> li
         if not source or not match or claim["source_id"] != f"t{source['thread_id']}" or code not in items:
             violations.append(f"{rel}: invalid DTC source claim: {code}")
             continue
-        dtcs = json.loads(source["fact_json"]).get("dtcs", [])
+        fact = json.loads(source["fact_json"])
+        dtcs = fact.get("dtcs", [])
+        posts = fact.get("posts", [])
+        evidence = _evidence(source["text"], posts)
+        if claim.get("partial") and items[code].get("status") != "partial":
+            violations.append(f"{rel}: lost partial DTC warning: {code}")
         index = int(match[1])
-        if index >= len(dtcs) or dtcs[index].get("code", "").strip().upper() != code or not dtc_grounded(code, source["text"]):
+        if index >= len(dtcs) or dtcs[index].get("code", "").strip().upper() != code or not dtc_grounded(code, evidence):
             violations.append(f"{rel}: DTC source claim is not grounded: {code}")
             continue
         codes.add(code)
@@ -506,13 +527,10 @@ def check_dtc_provenance(model: dict, conn: sqlite3.Connection, rel: Path) -> li
                         "test_steps": dtc.get("tests", []), "fix": [dtc.get("fix", "")]}.get(field, [])
             published = [items[code][field]] if field == "description" else items[code].get(field, [])
             for value in values:
-                def corresponds(raw: str) -> bool:
-                    if raw == value or raw.strip() == value:
-                        return True
-                    normalize = lambda text: re.sub(r"\W+", " ", text.lower()).strip()
-                    return (field in ("test_steps", "fix") and sorted(number_tokens(raw)) == sorted(number_tokens(value))
-                            and SequenceMatcher(None, normalize(raw), normalize(value)).ratio() >= 0.88)
-                if value not in published or not any(corresponds(raw) for raw in original if raw):
+                if claim.get("partial") and value not in items[code].get("partial_fields", {}).get(field, []):
+                    violations.append(f"{rel}: lost partial DTC item warning: {code}")
+                if (value not in published or not clean_field(value, evidence)
+                        or not any(raw.strip().rstrip(".!") == value.strip().rstrip(".!") for raw in original if raw)):
                     violations.append(f"{rel}: DTC field lacks a matching source claim: {code}: {value}")
                 else:
                     covered.add((code, field, value))
@@ -564,15 +582,17 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
                     "SELECT f.thread_id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id WHERE f.id=?",
                     (fact_id,),
                 ).fetchone()
-                originals = json.loads(row["fact_json"]).get("specs", []) if row else []
+                raw = json.loads(row["fact_json"]) if row else {}
+                originals = raw.get("specs", [])
+                evidence = _evidence(row["text"], raw.get("posts")) if row else ""
                 if not match or not row or int(match[1]) >= len(originals):
                     violations.append(f"{rel}: invalid specification provenance")
                     continue
                 value = originals[int(match[1])]
                 display = f"{value['value']} {value.get('unit', '')}".strip()
-                if (not spec_grounded(display, "", row["text"]) or not unit_grounded(display, "", row["text"])
-                        or not spec_grounded(spec["display"], "", row["text"])
-                        or not unit_grounded(spec["display"], "", row["text"])):
+                if (not spec_grounded(display, "", evidence) or not unit_grounded(display, "", evidence)
+                        or not spec_grounded(spec["display"], "", evidence)
+                        or not unit_grounded(spec["display"], "", evidence)):
                     violations.append(f"{rel}: specification claim or display lacks chunk grounding: {display}")
                 claimed_sources.add(f"t{row['thread_id']}")
             if claimed_sources != set(spec["sids"]):
@@ -598,7 +618,31 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
                     violations.append(f"{rel}: model safety value without confirmation or mark: {spec['item']}: {display}")
                 if not confirmed and marked and not (model.get("single_source_safety") or model.get("unconfirmed_values")):
                     violations.append(f"{rel}: model safety value has no warning banner: {spec['item']}: {display}")
+    for url, sid, _ in model.get("diagrams", []):
+        if not any(link_grounded(url, t) for t in texts([sid])):
+            violations.append(f"{rel}: diagram absent from cited thread")
+    for value, sids, _ in model["lists"].get("tool", []):
+        if not sids or not all(clean_field(value, t) for t in texts(sids)):
+            violations.append(f"{rel}: tool lacks numerical support or copies the source")
+    for note in model.get("field_notes", []):
+        if not (note["key"].startswith("condition:") or note["key"] == "outcome"):
+            continue
+        row = conn.execute("SELECT f.thread_id, f.fact_json, c.text FROM facts f JOIN chunks c "
+                           "ON c.id=f.chunk_id WHERE f.id=?", (note["fact_id"],)).fetchone()
+        raw = json.loads(row["fact_json"]) if row else {}
+        evidence = _evidence(row["text"], raw.get("posts")) if row else ""
+        if (not evidence or note["sid"] != f"t{row['thread_id']}" or not clean_field(note["value"], evidence)
+                or safety_values(note["value"])):
+            violations.append(f"{rel}: ungrounded condition or outcome")
+        # bound to its action and the posts it rests on (Task 12): only a valid citation says which posts those are
+        action = note.get("action") or ""
+        if (not raw.get("posts") or note.get("posts") != raw.get("posts") or not action or not evidence
+                or not clean_field(action, evidence) or safety_values(action)):
+            violations.append(f"{rel}: condition or outcome is not bound to its action and cited posts")
     for part in model["parts"]:
+        if not part["sids"] or not all(clean_field(v, t) for t in texts(part["sids"])
+                                       for v in [part["name"], *part["notes"]]):
+            violations.append(f"{rel}: part text lacks numerical support or copies the source")
         if part["part_number"] and not any(part_grounded(part["part_number"], t) for t in texts(part["sids"])):
             violations.append(f"{rel}: model part number not found in cited thread(s): {part['name']} ({part['part_number']})")
     metadata_fields = {"years": ("years", "applies"), "trims": ("trims", "applies"),
@@ -629,7 +673,7 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
             fact = json.loads(source["fact_json"])
             values = fact.get(field) or []
             if field == "years":
-                values = grounded_years(values, source["text"])
+                values = grounded_years(values, _evidence(source["text"], fact.get("posts")))
             if not (item["value"] in values if isinstance(values, list) else item["value"] == values):
                 violations.append(f"{rel}: metadata value absent from source claim: {item['field']}: {item['value']}")
     published = set()
@@ -661,6 +705,10 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
         for text, sids, _ in items:
             check_prose(text, sids)
     for procedure in model["procedures"]:
+        if any(procedure.get("step_partial", [])) and not procedure.get("partial"):
+            violations.append(f"{rel}: procedure lost partial warning")
+        if procedure.get("guide_short") and not procedure.get("partial"):
+            violations.append(f"{rel}: guide fragment falls short of its guide's numbered steps but is not marked partial")
         for step in procedure["steps"]:
             check_prose(step, [procedure["sid"]])
     from .export import _flat

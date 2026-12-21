@@ -19,6 +19,25 @@ scripts/run_all.sh
 ```
 Defaults assume LM Studio at `http://localhost:1234` with model `qwen3.8-27b` and `reasoning_effort: none` (model id confirmed by the local server); `ollama` is also supported via `llm.provider`. `xw doctor` checks the endpoint and model id. Context 16384 is an `[Inference]` for a 24 GB 3090; set it in LM Studio when loading the model.
 
+## Checking a run
+
+Use `xw census > /tmp/xw-before.json` for a read-only baseline. The manifest includes hashes of the
+saved files. They can differ from what the database would produce today. Compare the verification
+keys and input hashes separately from timing data. Keep these manifests local.
+
+`xw run` verifies once and checks the staged output before installing it. Resolve incomplete stages
+and retry. `xw verify` and production export return nonzero for incomplete verification. For an
+isolated inspection of work in progress, use a new destination outside the wiki.
+
+```bash
+scratch=$(mktemp -d)
+xw export --preview "$scratch/view"
+xw qa --preview "$scratch/view"
+```
+
+Read the [Phase 1 engineering record](docs/PHASE-1-IMPLEMENTATION.md) before opening a legacy database
+or resuming the guarded pilot. Diagram links now need individual classification verdicts.
+
 ## Extraction development
 
 Keep reasoning off for local extraction and verification (`llm.reasoning_effort: "none"`).

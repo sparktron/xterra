@@ -13,7 +13,7 @@ llm:
   #   model: "<model ID listed by that server>"
   model: "qwen3.8-27b"           # must match the id your server lists: curl <endpoint>/v1/models
   api_key_env: XW_LLM_API_KEY    # if the server needs a key: export XW_LLM_API_KEY=... in your shell (the key never goes in a file)
-  reasoning_effort: "none"       # none | low | medium | high | "" (sent as `reasoning_effort`; dropped automatically if the server rejects it)
+  reasoning_effort: "none"       # none | low | medium | high | "" (sent as `reasoning_effort`; none is preserved on fallback)
   num_ctx: 24576                 # ollama only. For LM Studio set the context length when loading the model (24k+: ~2k prompt + ~4k chunk + max_output_tokens; [Inference] fits 24 GB)
   temperature: 0.1
   timeout_s: 900
@@ -32,6 +32,12 @@ crawl:
   max_forum_depth: 3      # subforum depth from the seeds
   max_fetches_per_source: 150
   max_fetches_primary: 400
+  max_listing_fetches: 60     # listing pages per source per run; budgets count every request and reset each run
+  listing_ttl_h: 24           # a cached forum listing expires after this long and is re-requested conditionally
+  negative_ttl_h: 168         # a cached 404/410 expires after this long
+  max_attempts: 3             # tries per request after a timeout, 500/502/504 or 429/503
+  retry_delay_s: 10           # first wait after a transient failure, doubled per try up to max_retry_delay_s
+  max_retry_delay_s: 60
   respect_robots: false   # crawler does not enforce robots.txt; sites are crawled directly
   # A site answering these status codes means "no automated access". The source is marked blocked.
   # Only use the strongest authentication/authorization responses (401, 402, 403) as stop signals.
@@ -62,6 +68,12 @@ verify:
                                     # under a warning banner and stays queued for corroboration. false = withhold it (pending_verification.md)
   verify_model: ""              # optional second local model for the verifier pass; empty = same model
   consensus_runs: 2             # verifier passes per claim (each shuffles the claims and plants its own decoys); "supported" needs every pass to agree. 1 = single pass
+  defer_unmatched: true         # Task 15: a v2 fact with no job in its generation (unknown, ambiguous, cross-generation) publishes nowhere, so
+                                # verify skips it and export does not wait for it; adding its job to topics.yaml requeues it. v1 facts are unaffected
+
+export:
+  layout: legacy                # Task 17: "jobs" = one page per approved topics.yaml job, variants by application and condition,
+                                # unassigned and empty pages queued privately in data/queue/. "legacy" = model-titled pages (default until Task 20)
 
 review:                         # optional Claude review (opt-in; you run it, nothing is sent automatically)
   audit_rate: 0.1               # share of locally-"supported" claims sampled to measure the verifier's false-accept rate

@@ -16,7 +16,7 @@ from xw import export as export_module
 from xw.cli import main
 from xw.crawl import build_chunks, discover, harvest, is_guide_chunk, is_guide_title, store_thread
 from xw.export import GENERATED, SAFETY_NOTE, export_all
-from xw.extract import GUIDE_SYSTEM, extract_pending
+from xw.extract import GUIDE_PROMPT, extract_pending
 from xw.fetch import Blocked, Fetcher
 from xw.grounding import number_tokens, spec_grounded
 from xw.ingest import ingest_file
@@ -158,8 +158,19 @@ def strict(cfg):
 
 
 def claude_verdicts(cfg, conn, verdicts, by="claude"):
-    path = cfg.data_dir / "review" / "manual.verdicts.json"
-    path.parent.mkdir(parents=True, exist_ok=True)
+    """Write a real batch (`review.write_batch`) holding the claims these verdicts answer, as the pipeline shows them
+    now, and its verdicts file; then apply it like `xw review-apply`."""
+    from xw.corrections import displayed_claims
+    from xw.review import revision, write_batch
+    items = []
+    for entry in verdicts:
+        ident = entry["id"]
+        fid, _, key = ident[1:].partition(":")
+        claim = displayed_claims(conn, int(fid)).get(key) if fid.isdigit() else None
+        if revision(conn, ident) and claim is not None and ident not in {i["id"] for i in items}:
+            items.append(dict(id=ident, claim=claim, revision=revision(conn, ident)))
+    batch = write_batch(cfg.data_dir / "review", items)
+    path = batch.with_suffix(".verdicts.json")
     path.write_text(json.dumps({"verdicts": verdicts}))
     return apply_reviews(cfg, conn, [path], by=by)
 
@@ -201,9 +212,9 @@ def test_single_source_safety_value_is_withheld_until_reviewed(cfg, conn):
     assert "https://example.invalid/diagrams/front-susp.png" in page
     assert "withheld until verified" in page
     pv = (gen2(cfg) / "pending_verification.md").read_text()
-    assert "Inner pivot bolt torque" in pv and "83 ft-lb" in pv and "only 1 thread" in pv
+    assert "Inner pivot bolt torque" not in pv and "83 ft-lb" not in pv and "only 1 thread" in pv
     oq = (gen2(cfg) / "open_questions.md").read_text()
-    assert "11111-ZZ999" in oq and "120 ft-lb" in oq and "not found in source" in oq
+    assert "11111-ZZ999" not in oq and "120 ft-lb" not in oq and "not found in source" in oq
     assert check_wiki(cfg, conn) == []
 
     # Claude approves the value against the excerpt -> it is published, and tagged as reviewed
@@ -302,7 +313,7 @@ def test_review_queue_prioritises_and_measures_the_verifier(cfg, conn, tmp_path)
         {"id": f"f{fid}:complete", "verdict": "approve", "note": "no step left out"},
         {"id": f"f{fid}:tip:0", "verdict": "reject", "note": "excerpt does not mention it"},   # audited 'supported' claim Claude rejects
         {"id": "f999:spec:0", "verdict": "approve"},                                           # unknown fact
-        {"id": f"f{fid}:spec:0", "verdict": "maybe"},                                          # invalid verdict
+        {"id": f"f{fid}:step:0", "verdict": "maybe"},                                          # invalid verdict
         {"id": "garbage", "verdict": "approve"},
     ])
     assert stats["applied"] == 4 and stats["invalid"] == 3
@@ -399,7 +410,7 @@ def test_dtc_table_and_interchange(cfg, conn, tmp_path):
     model_path = cfg.data_dir / "model/second-gen/reports/dtc_table.json"
     model = json.loads(model_path.read_text())
     assert [item["code"] for item in model["items"]] == ["P0340"]
-    assert any(item["code"] == "P0999" and item["why"] for item in model["withheld"])
+    assert any("code" not in item and item["claim_key"].startswith("dtc:") and item["why"] for item in model["withheld"])
     assert any(item["code"] == "P0340" and item["claim_key"] == "dtc:0" and item["source_id"] == "t1"
                for item in model["provenance"])
     interchange = json.loads((cfg.data_dir / "model/second-gen/reports/interchange.json").read_text())
@@ -641,7 +652,7 @@ def test_llm_failure_stops_cleanly_and_chunks_stay_pending(cfg, conn, tmp_path):
 
 
 def test_blocked_source_does_not_stop_the_run(cfg, conn):
-    conn.execute("UPDATE sources SET config_json=? WHERE id='thenewx'", (json.dumps({"seeds": ["https://wall.invalid/forums/"]}),))
+    conn.execute("UPDATE sources SET config_json=? WHERE id='thenewx'", (json.dumps({"seeds": ["https://www.thenewx.org/forums/wall.1/"]}),))
     conn.commit()
 
     def handler(req):
@@ -707,7 +718,7 @@ def test_guide_steps_publish_as_one_procedure_with_a_pointer_to_the_photos(cfg, 
 
     class GuideLLM(FakeLLM):
         def chat_json(self, system, user, schema=None):
-            return {"steps": steps} if system == GUIDE_SYSTEM else super().chat_json(system, user, schema)
+            return {"steps": steps} if system.startswith(GUIDE_PROMPT.split("<<VEHICLE>>")[0]) else super().chat_json(system, user, schema)
 
     topics = TopicIndex(cfg.topics)
     extract_pending(cfg, conn, GuideLLM(cfg, answers), topics, log=lambda m: None)
@@ -902,7 +913,7 @@ def test_safety_values_in_prose_need_a_published_spec(cfg, conn, tmp_path):
     export(cfg, conn)
     page, oq = page_text(cfg), (gen2(cfg) / "open_questions.md").read_text()
     assert "## Procedure" not in page and "2.75" not in page and "83 ft-lb" not in page   # spec is single-source -> pending
-    assert "not published as a corroborated spec: 83 ft-lb" in oq and "2.75 qt" in oq
+    assert "not published as a corroborated spec" in oq and "2.75 qt" not in oq and "83 ft-lb" not in oq
     assert check_wiki(cfg, conn) == []
 
     fid = fact_id(conn)
@@ -1027,11 +1038,11 @@ def test_applicability_and_interchange_need_their_own_verdict(cfg, conn, tmp_pat
     oq = (gen2(cfg) / "open_questions.md").read_text()
     assert "applicability" in oq and "shared platform" in oq
     report = json.loads((cfg.data_dir / "model/second-gen/reports/interchange.json").read_text())
-    assert any(item["platforms"] == ["Frontier"] and item["claim_key"] == "platform" and item["why"]
+    assert any("platforms" not in item and item["claim_key"] == "platform" and item["why"]
                for item in report["withheld"])
     topic = TopicIndex(cfg.topics).resolve("Engine trouble codes (VQ40DE)", "diagnostics")
     model = json.loads((cfg.data_dir / "model/second-gen" / topic.category / f"{topic.slug}.json").read_text())
-    assert any(item["field"] == "years" and item["value"] == 2008 and item["why"]
+    assert any(item["field"] == "years" and "value" not in item and item["why"]
                for item in model["metadata_withheld"])
 
 
@@ -1409,7 +1420,7 @@ def test_a_review_verdict_for_a_claim_that_was_rewritten_is_not_applied(cfg, con
     import json as _json
     items = _json.loads(batches[0].read_text())["items"]
     assert any(i["id"] == f"f{fid}:summary" for i in items)
-    (review_dir / "batch-001.verdicts.json").write_text(_json.dumps({"verdicts": [{"id": i["id"], "verdict": "approve", "note": "ok"} for i in items]}))
+    batches[0].with_suffix(".verdicts.json").write_text(_json.dumps({"verdicts": [{"id": i["id"], "verdict": "approve", "note": "ok"} for i in items]}))
 
     # `xw summarize --redo` rewrites the summary and drops its verdicts, but the batch and the approval are still on disk
     fact = conn.execute("SELECT fact_json FROM facts").fetchone()[0]
@@ -1422,26 +1433,16 @@ def test_a_review_verdict_for_a_claim_that_was_rewritten_is_not_applied(cfg, con
 
     conn.execute("INSERT INTO verdicts(fact_id, claim_key, by, verdict, created_at) VALUES(?,?,?,?,?)", (fid, "summary", "local", "partial", ""))
     conn.commit()
+    from xw.identity import bind
+    bind(conn, fid, "local", ["summary"])
     again = export_review(cfg, conn, TopicIndex(cfg.topics))                          # the rewritten claim is queued again
     assert again and any(i["id"] == f"f{fid}:summary" for p in again for i in _json.loads(p.read_text())["items"])
 
 
 # ---- reviewer corrections (docs/proposals/reviewer-corrections.md: option A, number changes wait for a person) -------
 def correction_round(cfg, conn, name, verdicts, by="claude"):
-    """Write a batch holding the claims these verdicts answer, as the pipeline shows them now, and its verdicts file;
-    then apply it like `xw review-apply`."""
-    from xw.corrections import displayed_claims
-
-    review_dir = cfg.data_dir / "review"
-    review_dir.mkdir(parents=True, exist_ok=True)
-    items = []
-    for v in verdicts:
-        fid, key = v["id"][1:].split(":", 1)
-        items.append({"id": v["id"], "claim": displayed_claims(conn, int(fid)).get(key, "")})
-    (review_dir / f"{name}.json").write_text(json.dumps({"items": items}))
-    path = review_dir / f"{name}.verdicts.json"
-    path.write_text(json.dumps({"verdicts": verdicts}))
-    return apply_reviews(cfg, conn, [path], by=by)
+    """A review round as `xw review-apply` sees it (`name` is kept for readability; batches name themselves)."""
+    return claude_verdicts(cfg, conn, verdicts, by=by)
 
 
 def _row(conn):
@@ -1697,7 +1698,7 @@ def test_a_safety_value_in_prose_without_a_spec_needs_its_unit_in_the_source_and
     page = page_text(cfg)
     assert "- [Unverified value] Top off the diff with 2.75 qt afterwards [t1]" in page
     assert "2.75 L" not in page                                        # the source never says litres
-    assert "does not state with that unit: 2.75 L" in (gen2(cfg) / "open_questions.md").read_text()
+    assert "does not state with that unit" in (gen2(cfg) / "open_questions.md").read_text()
     assert check_wiki(cfg, conn) == []
     fid = fact_id(conn)
     queued = {i["id"]: i for p in export_review(cfg, conn, TopicIndex(cfg.topics)) for i in json.loads(p.read_text())["items"]}
@@ -1933,7 +1934,10 @@ def test_model_safety_mark_check_uses_exporter_classification(monkeypatch):
     model = {"specifications": [{"item": "front differential", "display": "50-64 foot pounds",
                                   "sids": ["t1"], "tag": "[Unverified] single report"}],
              "parts": [], "lists": {}, "procedures": [], "unconfirmed_values": []}
-    assert qa.check_model_values(model, None, Path("test.json")) == []
+    assert any("warning banner" in v for v in qa.check_model_values(model, None, Path("test.json")))
+    model["unconfirmed_values"] = [["50","ft-lb"],["64","ft-lb"]]
+    assert not qa.check_model_values(model, None, Path("test.json"))
+    model["unconfirmed_values"] = []
     model["lists"] = {"tip": [["Use 50-64 foot pounds", ["t1"], False]]}
     assert any("repeated without a mark" in v for v in qa.check_model_values(model, None, Path("test.json")))
 
@@ -2088,4 +2092,277 @@ def test_model_mapping_cannot_confirm_safety_without_its_own_verdict(cfg, conn, 
     conn.commit()
     export(cfg, conn)
     assert "17.7 N·m [t1]" not in page_text(cfg)
-    assert "17.7 N·m" in (gen2(cfg) / "pending_verification.md").read_text()
+    assert "17.7 N·m" not in (gen2(cfg) / "pending_verification.md").read_text()
+
+
+def test_rejections_stay_private_across_all_outputs(cfg, conn, tmp_path):
+    copied = "winter ice covers the entire garage floor behind the bench beside our shop"
+    add_notes(cfg, conn, tmp_path, [("a", (copied+" 2008 ")*6, "alice")])
+    fact = arm_fact(summary=copied, tips=["ZPRIVATE rejected tip"], parts=[], specs=[],
+                    diagram_links=["https://example.invalid/ZPRIVATE"], trims=["ZPRIVATE"])
+    extract_and_verify(cfg, conn, [("winter", {"facts":[fact]})], verifier=FakeVerifier(cfg, bad=("ZPRIVATE",)))
+    conn.execute("update sources set status='blocked',reason='ZPRIVATE@example.invalid'")
+    conn.execute("update threads set status='error',error='ZPRIVATE traceback'")
+    conn.commit()
+    export(cfg, conn)
+    for root in (cfg.wiki_dir, cfg.data_dir / "model"):
+        for p in root.rglob("*"):
+            if p.is_file():
+                assert copied not in p.read_text() and "ZPRIVATE" not in p.read_text(), p
+    assert copied in conn.execute("select fact_json from facts").fetchone()[0]
+    assert not check_wiki(cfg, conn)
+
+
+@pytest.mark.parametrize("state,expected", [("empty","zero-yield"), ("error","failed"), ("pending","retryable"),
+                                             ("missing","incomplete"), ("blocked","blocked")])
+def test_incomplete_runs_cannot_publish(cfg, conn, monkeypatch, state, expected):
+    if state != "empty":
+        conn.execute("insert into threads(source_id,url,status) values('manual','a',?)",
+                     ("error" if state == "error" else "fetched",))
+        conn.execute("insert into chunks(thread_id,idx,text,status,attempts) values(1,0,'source',?,1)",
+                     ("pending" if state=="pending" else "done",))
+    if state == "blocked":
+        db.set_source_status(conn, "manual", "blocked")
+    if state == "missing":
+        conn.execute("insert into facts(thread_id,chunk_id,fact_json,grounding_json) values(1,1,?,'{}')",
+                     (json.dumps(arm_fact()),))
+    conn.commit()
+    monkeypatch.setattr("xw.cli._extract",lambda *a, **kw: 0)
+    monkeypatch.setattr("xw.cli._verify",lambda *a, **kw: 0)
+    monkeypatch.setattr("xw.cli.export_all",lambda *a: pytest.fail("exported"))
+    assert main(["--root",str(cfg.root),"run","--source","manual"]) == 1
+    assert conn.execute("select status from sources where id='manual'").fetchone()[0] == expected
+
+
+def test_successful_sibling_does_not_hide_error(cfg, conn):
+    conn.execute("insert into threads(source_id,url,status) values('manual','u','error')")
+    conn.executemany("insert into chunks(thread_id,idx,text,status) values(1,?,'abc',?)", [(0,'error'),(1,'pending')])
+    conn.commit()
+    extract_pending(cfg,conn,FakeLLM(cfg,[]),TopicIndex(cfg.topics))
+    assert conn.execute("select status from threads").fetchone()[0] == "error"
+
+
+def test_preview_is_isolated_and_incomplete_export_is_refused(cfg, conn):
+    conn.execute("insert into threads(source_id,url,status) values('manual','test','error')")
+    conn.commit()
+    args = ["--root",str(cfg.root)]
+    assert main(args+["export"]) == 1
+    preview = cfg.root / "draft"
+    assert main(args+["export","--preview",str(preview)]) == 0
+    assert not (cfg.wiki_dir / "index.md").exists()
+    assert main(args+["qa","--preview",str(preview)]) == 0
+
+
+def test_completed_run_owns_one_export_and_qa(cfg, conn, monkeypatch):
+    conn.execute("insert into threads(source_id,url,status) values('manual','test','extracted')")
+    conn.execute("insert into chunks(thread_id,idx,text,status) values(1,0,'source','irrelevant')")
+    conn.commit()
+    counts = []
+    monkeypatch.setattr("xw.cli._verify",lambda *a, **kw: counts.append("verify") or 0)
+    monkeypatch.setattr("xw.cli.check_wiki", lambda *a: counts.append("qa") or [])
+    for _ in range(2):
+        assert main(["--root",str(cfg.root),"run","--source","manual"]) == 0
+    assert counts == ["verify", "qa"] * 2
+
+
+@pytest.mark.parametrize("bad", [[], None, [{"id":True,"verdict":"supported"}], "omit", "duplicate", "contradict", "extra"])
+def test_verifier_rejects_malformed_batches(cfg, bad):
+    from xw.verify import verify_claims
+    from xw.llm import LLMError
+    class Broken(FakeVerifier):
+        def chat_json(self, *a):
+            valid = super().chat_json(*a)["verdicts"]
+            if bad == "omit":
+                return {"verdicts":[v for v in valid if v["verdict"]=="supported"]}
+            if bad in ("duplicate","contradict","extra"):
+                valid.append(dict(valid[0]) if bad=="duplicate" else
+                             {"id":1 if bad=="contradict" else 42,"verdict":"partial"})
+                return {"verdicts":valid}
+            return {"verdicts":bad}
+    fake = Broken(cfg)
+    with pytest.raises(LLMError):
+        verify_claims(fake, "system", "Check the wiring.", [("summary","Check wiring")])
+    assert fake.calls == 2
+
+
+def test_revision_pass_count_and_failed_redo_withhold_old_approval(cfg, conn, tmp_path):
+    from xw.llm import LLMError
+    from xw.census import verification
+    add_notes(cfg,conn,tmp_path,[("a",NOTE_A,"alice")])
+    extract_and_verify(cfg,conn,[("83 ft-lb",{"facts":[arm_fact()]})])
+    cfg.raw["verify"]["consensus_runs"]=2
+    def visible():
+        return export_module.load_rows(conn,2)[0].verdicts.get("summary",{}).get("local")
+    assert not visible()
+    verify_pending(cfg,conn,FakeVerifier(cfg))
+    assert visible()=="supported"
+    conn.execute("update chunks set text=text||' changed'")
+    assert not visible()
+    assert verification(conn,2)["stale"]
+    verify_pending(cfg,conn,FakeVerifier(cfg))
+    assert visible()=="supported"
+    class Offline:
+        def chat_json(self,*a):
+            raise LLMError("unavailable")
+    verify_pending(cfg,conn,Offline(),redo=True)
+    assert not visible() and not verification(conn,2)["complete"]
+    verify_pending(cfg,conn,FakeVerifier(cfg))
+    conn.execute("update facts set fact_json=json_set(fact_json,'$.summary','Different claim')")
+    assert not visible()
+
+
+@pytest.mark.parametrize("envelope",[{},[],{"choices":[]},{"choices":[{"message":{"content":"{}"},"finish_reason":"length"}]},
+                                      {"model":"wrong","choices":[{"message":{"content":"{}"}}]}])
+def test_bad_success_envelope_is_a_model_failure(cfg, envelope):
+    from xw.llm import LLMError
+    cfg.raw["llm"].update(provider="lmstudio",max_retries=0)
+    llm = LLM(cfg, client=httpx.Client(transport=httpx.MockTransport(lambda req:httpx.Response(200,json=envelope))))
+    with pytest.raises(LLMError):
+        llm.chat_json("system","test")
+
+
+def test_missing_review_batch_or_changed_evidence_has_no_authority(cfg, conn, tmp_path):
+    add_notes(cfg,conn,tmp_path,[("a",NOTE_A,"alice")])
+    extract_and_verify(cfg,conn,[("83 ft-lb",{"facts":[arm_fact()]})])
+    path = tmp_path / "batch-001.verdicts.json"
+    path.write_text(json.dumps({"verdicts":[{"id":"f1:summary","verdict":"approve"}]}))
+    assert apply_reviews(cfg,conn,[path])["applied"] == 0
+    batches = export_review(cfg,conn,TopicIndex(cfg.topics))
+    item = json.loads(batches[0].read_text())["items"][0]
+    path = batches[0].with_suffix(".verdicts.json")
+    path.write_text(json.dumps({"verdicts":[{"id":item["id"],"verdict":"approve"}]}))
+    conn.execute("update chunks set text='new evidence'")
+    assert apply_reviews(cfg,conn,[path])["applied"] == 0
+
+
+def test_safety_prose_cannot_borrow_another_component(cfg, conn, tmp_path):
+    add_notes(cfg,conn,tmp_path,[("a", NOTE_A, "alice")])
+    fact=arm_fact(tips=["Torque the rear caliper to 83 ft-lb"],steps=[],parts=[],diagram_links=[])
+    extract_and_verify(cfg,conn,[("83 ft-lb",{"facts":[fact]})])
+    claude_verdicts(cfg,conn,[{"id":f"f{fact_id(conn)}:spec:0","verdict":"approve"}])
+    export(cfg,conn)
+    assert "rear caliper" not in page_text(cfg)
+
+
+def test_diagram_requires_exact_url_classification_and_partial_mark(cfg, conn, tmp_path):
+    from xw.grounding import link_grounded
+    url = "https://example.invalid/diagram.png"
+    assert not link_grounded(url, url+"?not-the-same")
+    assert not link_grounded("javascript:bad", "javascript:bad")
+    add_notes(cfg,conn,tmp_path,[("a",NOTE_A+" See wiring diagram "+url,"alice")])
+    extract_and_verify(cfg,conn,[("83 ft-lb",{"facts":[arm_fact(diagram_links=[url]) ]})],
+                       verifier=FakeVerifier(cfg,partial=(url,)))
+    export(cfg,conn)
+    assert "[Partial] "+url in page_text(cfg)
+    assert "[Partial] "+url in (gen2(cfg)/"parts_diagrams.md").read_text()
+    assert not check_wiki(cfg,conn)
+    conn.execute("delete from verdicts where claim_key='diagram:0'")
+    export(cfg,conn)
+    assert url not in page_text(cfg) and url not in (gen2(cfg)/"parts_diagrams.md").read_text()
+
+
+def test_deterministic_checks_cover_ancillary_claims():
+    from xw.schemas import Fact
+    from xw.grounding import ground_fact
+    copied = "one garage shelf has a long line of old containers lined up along its edge"
+    f = Fact(category="repair",topic="t",tools=[copied],conditions=[copied],
+             parts=[{"name":"arm","notes":"use 321 bolts"},{"name":"nut","notes":copied}],
+             dtcs=[{"code":"P1234","tests":["use 928 volts"]},{"code":"P1234","fix":copied}])
+    g = ground_fact(f, copied+" P1234")
+    assert g["copied"]["tools"] == [True]
+    assert g["parts"] == [False,False] and g["dtcs"] == [False,False]
+    assert g["conditions"] == [False]
+
+
+def test_mixed_dtc_keeps_partial_advice_and_qa_checks_it(cfg,conn,tmp_path):
+    from xw.qa import check_dtc_provenance
+    add_notes(cfg,conn,tmp_path,[("a",NOTE_A+" P0340 inspect wiring","alice"),
+                                 ("b",NOTE_A+" P0340 replace relay","bob")])
+    extract_and_verify(cfg,conn,[(s,{"facts":[arm_fact(dtcs=[dict(code="P0340",tests=[s])])]})
+                                for s in ("inspect wiring","replace relay")],
+                       verifier=FakeVerifier(cfg,partial=("replace relay",)))
+    export(cfg,conn)
+    csv_text = (gen2(cfg)/"dtc_table.csv").read_text()
+    assert "[Partial] replace relay" in csv_text and "[Partial] inspect wiring" not in csv_text
+    report = json.loads((cfg.data_dir/"model/second-gen/reports/dtc_table.json").read_text())
+    assert not check_wiki(cfg,conn)
+    report["items"][0]["status"] = ""
+    assert check_dtc_provenance(report,conn,Path("dtc.json"))
+
+
+def test_partial_alternate_requires_banner_even_with_complete_primary(cfg,conn,tmp_path):
+    add_notes(cfg,conn,tmp_path,[("a",NOTE_A+" primary","alice"),("b",NOTE_A+" secondary","bob")])
+    extract_and_verify(cfg,conn,[(s,{"facts":[arm_fact(steps=[s],diagram_links=[],parts=[],specs=[])]})
+                                for s in ("primary","secondary")],
+                       verifier=FakeVerifier(cfg,partial=("secondary",)))
+    export(cfg,conn)
+    assert "Alternate procedure [t2] [Partial]" in page_text(cfg)
+    assert export_module.PARTIAL_NOTE in page_text(cfg)
+    assert "needs more work" in page_text(cfg).lower()
+
+
+def test_qa_checks_ancillary_values_independently(cfg, conn, tmp_path):
+    from xw.qa import check_model_values
+    copied = "one garage shelf has a long line of old containers lined up along its edge"
+    add_notes(cfg, conn, tmp_path, [("a", NOTE_A + copied, "alice")])
+    extract_and_verify(cfg, conn, [("83 ft-lb", {"facts": [arm_fact()]})])
+    model = dict(specifications=[], unconfirmed_values=[],
+                 diagrams=[("https://example.invalid/extra", "t1", False)],
+                 lists={"tool": [(copied, ["t1"], False)]},
+                 parts=[dict(name="nut", part_number="", notes=["use 934 bolts"], sids=["t1"])],
+                 field_notes=[dict(fact_id=1, sid="t1", key="condition:0", value="at 8732 rpm")],
+                 procedures=[dict(sid="t1", steps=["inspect"], step_partial=[True], partial=False)])
+    errors = check_model_values(model, conn, Path("test.json"))
+    for field in ("tool", "part", "diagram", "condition", "procedure"):
+        assert any(field in msg for msg in errors), errors
+
+
+def test_reviewer_copies_agree_on_diagram_classification():
+    from xw.review import INSTRUCTIONS
+    root = Path(__file__).resolve().parents[1]
+    for path in [".agents/skills/source-command-review-wiki/SKILL.md",
+                 ".claude/agents/wiki-reviewer.md", ".codex/agents/wiki-reviewer.toml"]:
+        assert INSTRUCTIONS.split(". ")[0] in (root / path).read_text()
+
+
+def test_tool_unit_and_range_must_match_the_source():
+    from xw.schemas import Fact
+    from xw.grounding import ground_fact
+    fact = Fact(category="repair", topic="t", tools=["19 mm socket", "3-4 lb hammer"])
+    assert ground_fact(fact, "19 cm extension, 3 lb hammer and 4 lb weights")["numbers"]["tools"] == [False, False]
+
+
+@pytest.mark.parametrize("stage", ["extract", "discover", "harvest"])
+def test_standalone_failure_cannot_report_success(cfg, conn, monkeypatch, stage):
+    from xw.fetch import FetchError
+    from xw.llm import LLMError
+
+    conn.execute("insert into threads(source_id,url,status) values('manual','test','fetched')")
+    conn.execute("insert into chunks(thread_id,idx,text,status) values(1,0,'source','pending')")
+    conn.commit()
+
+    def offline(*args, **kwargs):
+        if stage == "extract":
+            raise LLMError("offline")
+        raise FetchError("offline")
+
+    monkeypatch.setattr("xw.extract.extract_chunk" if stage == "extract" else "xw.cli." + stage, offline)
+    assert main(["--root", str(cfg.root), stage, "--source", "manual"]) == 1
+
+
+def test_failed_staged_qa_keeps_previous_release(cfg, conn, monkeypatch):
+    conn.execute("insert into threads(source_id,url,status) values('manual','test','extracted')")
+    conn.execute("insert into chunks(thread_id,idx,text,status) values(1,0,'source','irrelevant')")
+    conn.commit()
+    previous = cfg.wiki_dir / "index.md"
+    previous.write_text(export_module.GENERATED + "\nPrevious release")
+    monkeypatch.setattr("xw.cli.check_wiki", lambda *a: ["deliberate QA failure"])
+    assert main(["--root", str(cfg.root), "run", "--source", "manual"]) == 1
+    assert previous.read_text().endswith("Previous release")
+
+
+def test_production_export_refuses_disabled_local_verification(cfg, conn):
+    settings = cfg.root / "config/settings.local.yaml"
+    settings.write_text("verify:\n  require_local_pass: false\n")
+    assert main(["--root", str(cfg.root), "export"]) == 1
+    assert not (cfg.wiki_dir / "index.md").exists()

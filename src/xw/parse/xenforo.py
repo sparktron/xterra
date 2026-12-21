@@ -113,6 +113,8 @@ def parse_thread(html: str, url: str) -> ThreadPage:
             fallback = art.select_one("time.u-dt")
             posted = fallback.get("datetime", "") if fallback else ""
         name = art.select_one("meta[itemprop=name]")
+        link = (time_tag.find_parent("a") if time_tag else None) or art.select_one(
+            ".message-attribution a[href*='post-'], a[href*='/posts/'], a[href*='/post-']")
         posts.append(
             Post(
                 author=art.get("data-author", "") or (name.get("content", "") if name else "")
@@ -120,6 +122,7 @@ def parse_thread(html: str, url: str) -> ThreadPage:
                 posted=posted,
                 text=html_to_text(body, url),
                 post_id=art.get("id", ""),
+                permalink=absolute(url, link["href"]) if link is not None and link.get("href") else "",
             )
         )
     return ThreadPage(title=title, posts=posts, next_url=_next_url(soup, url))

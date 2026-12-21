@@ -49,7 +49,7 @@ def test_v2_uses_cited_post_body_and_queues_unknown_topic(cfg, conn):
     assert [dtc["code"] for dtc in stored[0]["dtcs"]] == ["P0420"]
     assert stored[0]["dtcs"][0]["tests"] == ["Read the codes"]
     assert stored[0]["steps"] == []
-    assert stored[1]["posts"] == []
+    assert stored[1]["posts"] == [99]   # kept: an invalid citation withholds the fact (evidence.select), never silently cleared
     routed, unmatched = route_rows(cfg, load_rows(conn))
     assert len(unmatched) == 1 and "closed job list" in unmatched[0][1]
     assert set(build_pages(routed["second-gen"], topics)) == {(topic.category, topic.slug)}
@@ -61,6 +61,8 @@ def test_v2_uses_cited_post_body_and_queues_unknown_topic(cfg, conn):
         "INSERT INTO verdicts(fact_id, claim_key, by, verdict, created_at) VALUES(?, ?, 'local', 'supported', ?)",
         [(fact_id, key, now()) for key in ("summary", "kind", "posts", "condition:0", "outcome")],
     )
+    from xw.identity import bind
+    bind(conn, fact_id, "local", ("summary", "kind", "posts", "condition:0", "outcome"))
     conn.commit()
     export_all(cfg, conn, topics)
     page = cfg.wiki_dir / "second-gen" / topic.category / f"{topic.slug}.md"
@@ -69,3 +71,50 @@ def test_v2_uses_cited_post_body_and_queues_unknown_topic(cfg, conn):
     assert not check_wiki(cfg, conn)
     page.write_text(published.replace("Forum post #1", "Forum post #2"))
     assert check_wiki(cfg, conn)
+
+
+def test_v2_drops_spec_records_without_values_and_repeated_records(cfg, conn):
+    cfg.raw["extract"]["version"] = 2
+    topics = TopicIndex(cfg.topics)
+    topic = topics.topics_for("second-gen")[0]
+    tid = conn.execute(
+        "INSERT INTO threads(source_id, url, title) VALUES(?, ?, ?)",
+        ("thenewx", "https://example.invalid/thread", "P0057"),
+    ).lastrowid
+    conn.execute(
+        "INSERT INTO chunks(thread_id, idx, text) VALUES(?, 0, ?)",
+        (tid, "### Post 1 by someone (2012-01-01)\nHarness reads 12.4 volts. I swapped the sensor and it worked.\n"
+              "### Post 2 by other (2012-01-02)\nCheck the fuse first."),
+    )
+    conn.commit()
+    base = {"category": topic.category, "topic": topic.title, "posts": [1]}
+    hollow = {**base, "kind": "spec", "summary": "Values measured during the diagnosis."}
+    real = {**base, "kind": "spec", "summary": "Harness voltage.", "specs": [{"item": "harness", "value": "12.4", "unit": "V"}]}
+    spec_with_tip = {**base, "kind": "spec", "summary": "Fuse advice.", "tips": ["Check the fuse first"], "posts": [2]}
+    story = {**base, "kind": "experience", "summary": "An owner swapped the sensor and it worked.",
+             "outcome": {"status": "worked"}}
+    reworded = {**story, "summary": "An owner swapped the sensor, and it worked."}
+    other_opinion = {**base, "kind": "opinion", "summary": "Check the fuse before anything else.", "posts": [2]}
+
+    class Model:
+        def chat_json(self, system, user, schema):
+            return {"facts": [hollow, {**hollow, "summary": "Readings recorded."}, real, spec_with_tip, story, reworded,
+                              other_opinion]}
+
+    logs = []
+    assert extract_pending(cfg, conn, Model(), topics, log=logs.append) == 1
+    stored = [json.loads(row["fact_json"]) for row in conn.execute("SELECT fact_json FROM facts ORDER BY id")]
+    assert [f["summary"] for f in stored] == [real["summary"], spec_with_tip["summary"], story["summary"],
+                                             other_opinion["summary"]]
+    assert "3 empty or repeated record(s) dropped" in logs[-1]
+
+
+def test_a_repeat_with_a_different_number_or_more_content_is_kept():
+    from xw.extract import is_repeat
+    from xw.schemas import Fact
+
+    a = Fact(category="repair", topic="t", kind="experience", posts=[1], summary="Torque the bolt to 80 ft-lb.")
+    assert is_repeat(Fact(**{**a.model_dump(), "summary": "Torque the bolt to 80 ft-lb!"}), [a])
+    assert not is_repeat(Fact(**{**a.model_dump(), "summary": "Torque the bolt to 90 ft-lb."}), [a])
+    assert not is_repeat(Fact(**{**a.model_dump(), "tips": ["Use a new bolt"]}), [a])
+    assert not is_repeat(Fact(**{**a.model_dump(), "posts": [2]}), [a])

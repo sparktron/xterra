@@ -118,7 +118,9 @@ The local model is not trusted. Each item names the guarding test, or says none 
 - **`qa.py` is coupled to the page format.** Its `SPEC_LINE`/`PART_LINE` regexes parse what `export.render_page`
   writes, and an unparseable line is a violation. Change one, change the other. Test: `test_qa_catches_tampering`.
 - **The `GENERATED` first line is load-bearing.** `export` overwrites pages that carry it and `qa` checks only those.
-  Removing it from a page hides that page from `qa`. No test covers hand-editing.
+  Removing it from a page would hide that page from `qa`, so `qa` also compares every file the last export wrote with the
+  hash in `data/publish/manifest.json` and refuses one that is missing, edited or lost its header (Task 19). Test:
+  `test_qa_refuses_a_published_page_that_lost_its_header_or_was_edited_by_hand`.
 - **Nothing publishes blank, and a missing page fails `qa`.** The model sometimes returns `""` as a step, tip or mistake;
   export skips it without renumbering the stored claim keys, and `qa` refuses a step or list item that holds only marks
   and thread ids. `qa` refuses a local link in a generated `index.md` or topic page whose target is missing, so an
@@ -132,9 +134,75 @@ The local model is not trusted. Each item names the guarding test, or says none 
   every generation has rendered, and deletes stale pages last, so a stop leaves the old wiki or, during the moves, a mix the next export
   settles. An interrupted `xw run` exports nothing and exits 130. Tests: `test_an_export_stopped_in_the_second_generation_leaves_every_published_page_as_it_was`,
   `test_an_export_stopped_while_moving_pages_into_place_deletes_nothing`, `test_an_interrupted_run_exports_nothing_and_does_not_report_success`.
+- **An export publishes a validated staged manifest or nothing** (Task 19, `publish.py`). Before anything moves, `publish.validate`
+  checks the staged pages and models as a whole: every staged `.md` carries `GENERATED`, JSON and CSV parse, each generation has its
+  supporting files, every page model has its page, every local link resolves to a staged file or a hand-made file in `wiki/` (curated
+  guides included; a generated page about to be replaced does not count), nothing is staged under a curated `vehicle/` folder, and no
+  withheld item's text (8 or more words, unless a published item says the same) appears in any public file. A refusal raises
+  `PublishError`; `xw export` prints the problems and exits 1. Publishing writes `data/publish/pending.json`, moves models, then wiki
+  pages, removes stale files, writes `manifest.json` (SHA-256 of every file) and removes the pending file; `qa` refuses while it exists.
+  A future public search index must be built into the staged set so the leak check covers it. Tests: `tests/test_publish_manifest.py`.
+- **One writer per stage.** `extract` (including `--watch`), `verify`, `summarize`, a non-preview `export` and the matching
+  stages of `xw run` each hold a named lease (`xw.lease`, table `leases`, migration 4); a second process gets exit 75. A lease
+  whose pid is gone on this host, or whose heartbeat is over six hours old, is taken over. Tests:
+  `test_a_second_writer_is_refused_while_the_first_holds_the_stage`, `test_a_lease_left_by_a_dead_process_is_taken_over`,
+  `test_the_cli_refuses_a_concurrent_verify`.
+- **A v2 fact with no job is deferred, not verified** (`jobs.deferred`, `verify.defer_unmatched`, default on). It publishes
+  nowhere, so `verify` spends no calls on it and `census.verification(cfg=...)` does not expect it; nothing is stored, so
+  adding its job to `topics.yaml` requeues it. It uses export's year grounding and routing; v1 facts are never deferred.
+  Test: `test_verify_defers_v2_facts_with_no_job_and_requeues_them_when_the_job_appears`.
+- **Speed-ups must give identical answers.** The resolver bound (`topics._reaches`) and the windowed sign check
+  (`grounding._signed`) are checked against the original code by `tests/test_profile_queues.py`; the 2026-12-16 previews of
+  the production and three pilot snapshots were byte-identical before and after.
 - **Blocks are signaled by authentication/authorization responses.** HTTP 401, 402, or 403 mark a source blocked.
   The crawler proceeds directly without robots.txt enforcement and does not attempt workarounds like header spoofing,
   proxies, mirrors, or cache fallbacks when a site refuses automated access. Tests: `tests/test_fetch.py`.
+- **One collection policy** (Task 09). No request without `crawl.contact` (`fetch.PolicyError`); a source's seeds and
+  thread URLs must be http(s) on its own site (`crawl.validate_source`) and discovery never leaves that site; every
+  physical request (redirect hops, 429/503 retries) is throttled and counted for its own host, and backoff is per host.
+  Tests: `tests/test_collection.py`.
+- **A reading is a revision and revisions are never mixed** (Task 10). `crawl.store_thread` is the one path for fetched
+  pages and saved files; unchanged input changes nothing; changed input after extraction marks the thread `revised` and
+  keeps its extracted chunks; a thread missing a middle page stores nothing; a page limit or cycle is an incomplete
+  revision with its reason. Tests: `tests/test_revisions.py`.
+- **Chunks keep evidence and name their posts** (Task 11). `crawl.build_spans` leaves out a short post only when
+  `short_post_exclusion` finds no number, code, negation, outcome or advice, and records why; it never drops a tail
+  chunk. Header suffixes `(part k of n)` and `(thread author)` must keep matching `evidence.HEADER`. Re-reading
+  unchanged posts never re-chunks an extracted thread. Tests: `tests/test_chunks.py`.
+- **One evidence selector** (Task 12). Extraction, verification, corrections, the review queue, export and `qa` read a
+  fact's evidence only through `evidence.select(chunk, posts, thread_author)`. A citation is absent (whole chunk, as
+  before), cited, invalid (a post missing or empty) or ambiguous (a number used twice); an invalid or ambiguous one
+  withholds the whole fact in `export.gate`, whoever approved it, and is never queued. A fact's author is the writer of
+  its cited posts, or the one writer of its chunk; otherwise it is unknown ("") and never counts as an independent
+  report. A condition or outcome publishes only with a valid citation, beside its published action (the summary) and
+  its post numbers; `qa` refuses one that is not. Tests: `tests/test_evidence.py`.
+- **A review answer is bound to its batch, claim and evidence** (Task 13). `review.write_batch` gives each batch a
+  never-reused `batch_id` (its file name) and each item `claim_sha256` and `revision`; `apply_reviews` ignores a verdict
+  file whose batch is missing, renamed or edited, refuses ids not in the batch and ids answered twice, and counts a
+  changed claim or evidence as stale. `review-apply --by human` goes only through `triage.decide`; decisions follow the
+  shown (corrected) text across re-extraction; `summarize --redo` drops every verdict whose claim text changed.
+  Tests: `tests/test_review_identity.py`.
+- **One factory comparison, keyed on application and stated years** (Task 14). Pages, the pending-safety comparison
+  and disputes all use `spec_compare.identify`/`compare` (component, measure, variant, the claim's stated years).
+  A comparison needs the store to cover every stated year; overlap never extends coverage. Two keys of one application
+  dispute when their year sets share a year (`spec_compare.disputed`), not only when the tuples are equal. A store
+  value whose variant names a designation the page prints (C200, M226, R180A, TX15B) must sit on that designation's
+  line (`manual._row_bound`), so a neighbouring table cell does not verify it. Case-specific notes live in
+  `facts/references/comparison-notes.json`, each with a `basis` and the `input_sha256` of what it judged; a changed
+  item, sheet cell or drawing candidate drops the note. The torque sheet's store and drawing comparisons are separate
+  fields and columns. Tests: `tests/test_factory_applicability.py`.
+- **Secondary extraction calls stay inside the evidence and the generation** (Task 16). The guide-step and summary
+  prompts name the source generation's `prompt_vehicle` (`extract.guide_system`, `summary_system`; `resummarize` too).
+  A retry replaces only the first-run fact for the same job (`extract.job_key`: category, topic, title, kind, posts) and
+  never lends steps or content to another fact. Guide steps attach to a lone fact only if it is a procedure. In v2 a
+  reply whose own post numbers 3+ steps gets one post-scoped step call, which may lengthen that post's single procedure
+  and never creates a fact or shortens steps. A DTC or engine code the chunk states (outside post headers) but no fact
+  carries gets one targeted retry; only missing codes the chunk grounds are kept, the rest of the retry is discarded,
+  and the chunk's log records what was missed and recovered. A guide split over chunks (`export.guide_parts`)
+  publishes its fragments together in part order, labelled "guide part k of n" (the one exception to
+  complete-before-partial); on a page that holds two or more parts, fragments whose steps fall short of the guide's
+  numbering are all marked partial, a downgrade only, and `qa` refuses a short fragment without the mark.
+  Tests: `tests/test_extraction_context.py`.
 - **Wiki scope years (`scope.years: [2000, 2016]`) are `[Unverified]`.** Facts stating only years outside it are dropped
   (`test_out_of_scope_years_are_dropped`); do not tighten the range without a source.
 - **Each generation is a completely separate section** (decided 2026-10-20: the first-gen WD22 and second-gen N50 "are
@@ -173,6 +241,13 @@ The local model is not trusted. Each item names the guarding test, or says none 
   to `topics.yaml`. Its pages must not carry the `GENERATED` line. `qa.check_curated` requires every line that states a
   number to cite an `[S<n>]` listed under that page's `## Sources` (with a URL) or say `[Unverified]`; that checks
   traceability, not truth. Test: `test_curated_pages_survive_export_and_every_number_cites_a_source`.
+
+- **The jobs layout publishes only approved jobs** (Task 17, `export.layout: jobs`; default `legacy` until Task 20). `export.generation_pages`
+  is the single page selector for export and `qa`: a model-made (unseeded) topic, a v2 fact with no job and a job page with no publishable
+  body go to the private queue `data/queue/unassigned-<generation>.json` (fact ids, sources, proposed titles; never `wiki/`), and the index
+  lists seeded jobs only. Field notes group each source's action, outcome, warnings and citation in one card per variant (application and
+  condition); the summary shows one lead per variant and counts the rest, so dissent stays on the page. Every card text is a gated item from
+  `build_page_model`. Tests: `tests/test_job_pages.py`.
 
 ## Repository layout
 
@@ -218,7 +293,8 @@ suite at exactly those floors on every change (it passed locally at the floors o
 
 ## Cross-repository contracts
 
-None. This repo is standalone. The internal contracts are the `data/review/batch-*.json` format written by
+None. This repo is standalone. The internal contracts are the `data/review/batch-<batch_id>.json` format (with `batch_id`, `verdict_file` and per-item
+`claim_sha256` and `revision`) written by
 `review.py` and read by the reviewer agents, and the `{"verdicts": [...]}` file they write back.
 
 ## Security / safety constraints

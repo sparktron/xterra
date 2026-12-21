@@ -31,6 +31,7 @@ class Post:
     posted: str
     text: str
     post_id: str = ""
+    permalink: str = ""
 
 
 @dataclass

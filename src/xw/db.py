@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
@@ -41,7 +42,7 @@ CREATE TABLE IF NOT EXISTS threads(
   priority REAL DEFAULT 2,
   views INTEGER DEFAULT 0,
   replies INTEGER DEFAULT 0,
-  status TEXT DEFAULT 'queued',          -- queued | fetched | extracted | skipped | error
+  status TEXT DEFAULT 'queued',          -- queued | fetched | extracted | skipped | error | revised
   pages_fetched INTEGER DEFAULT 0,
   error TEXT DEFAULT ''
 );
@@ -142,11 +143,126 @@ CREATE INDEX IF NOT EXISTS idx_chunks_status ON chunks(status, thread_id);
 
 # Each entry upgrades the preceding schema to the next version. Version 1 also
 # adopts existing pre-versioned databases through the idempotent CREATE statements.
-MIGRATIONS = (SCHEMA,)
+BINDINGS = """
+CREATE TABLE IF NOT EXISTS verdict_identity(
+  fact_id INTEGER NOT NULL, claim_key TEXT NOT NULL, by TEXT NOT NULL, signature TEXT NOT NULL,
+  PRIMARY KEY(fact_id,claim_key,by)
+);
+CREATE TRIGGER IF NOT EXISTS forget_signature AFTER DELETE ON verdicts
+BEGIN
+  DELETE FROM verdict_identity WHERE fact_id=OLD.fact_id AND claim_key=OLD.claim_key AND by=OLD.by;
+END;
+"""
+# Version 3 (Task 08): each fact's job assignment, recorded beside the untouched fact by `xw jobs --record`.
+# Rows are history: a changed assignment supersedes the old row instead of overwriting it.
+JOBS = """
+CREATE TABLE IF NOT EXISTS job_assignments(
+  id INTEGER PRIMARY KEY,
+  fact_id INTEGER NOT NULL,
+  fact_hash TEXT NOT NULL,
+  generation TEXT,
+  job_id TEXT,
+  status TEXT NOT NULL,
+  proposed_category TEXT NOT NULL DEFAULT '',
+  proposed_title TEXT NOT NULL DEFAULT '',
+  reason TEXT NOT NULL DEFAULT '',
+  registry TEXT NOT NULL,
+  assigned_at TEXT NOT NULL,
+  superseded_at TEXT
+);
+CREATE UNIQUE INDEX IF NOT EXISTS job_assignment_current ON job_assignments(fact_id) WHERE superseded_at IS NULL;
+"""
+# Task 15: one writer per stage (`xw.lease`).
+LEASES = """
+CREATE TABLE IF NOT EXISTS leases (
+    name        TEXT PRIMARY KEY,
+    owner       TEXT NOT NULL,
+    pid         INTEGER NOT NULL,
+    host        TEXT NOT NULL,
+    acquired_at TEXT NOT NULL,
+    heartbeat   REAL NOT NULL
+);
+"""
+
+# Task 09: one collection policy. Fetch rows know their kind (listing | thread) and validators for conditional
+# refresh; listings get their own counter; discovery's frontier persists so an interrupted walk resumes.
+COLLECTION = """
+ALTER TABLE fetches ADD COLUMN kind TEXT NOT NULL DEFAULT 'thread';
+ALTER TABLE fetches ADD COLUMN etag TEXT NOT NULL DEFAULT '';
+ALTER TABLE fetches ADD COLUMN last_modified TEXT NOT NULL DEFAULT '';
+ALTER TABLE sources ADD COLUMN listing_count INTEGER NOT NULL DEFAULT 0;
+CREATE TABLE IF NOT EXISTS frontier(
+  source_id TEXT NOT NULL,
+  url TEXT NOT NULL,
+  depth INTEGER NOT NULL,
+  page_no INTEGER NOT NULL,
+  state TEXT NOT NULL DEFAULT 'queued',  -- queued | done (this pass)
+  updated_at TEXT,
+  PRIMARY KEY(source_id, url)
+);
+"""
+# Task 10: what was read, as revisions. A revision is one complete reading of a thread (every page, or a saved file):
+# its pages' hashes, its normalized posts and whether it is complete (with the reason when not). Chunks name the
+# revision they were built from, so two readings are never mixed. Rows from before this migration have no revision.
+REVISIONS = """
+CREATE TABLE IF NOT EXISTS thread_revisions(
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  thread_id INTEGER NOT NULL,
+  content_hash TEXT NOT NULL,            -- sha256 over the normalized posts (id, author, date, body hash)
+  origin TEXT NOT NULL,                  -- fetch | file
+  pages INTEGER NOT NULL,
+  complete INTEGER NOT NULL,             -- 0: something was not read; `reason` names it
+  reason TEXT NOT NULL DEFAULT '',
+  duplicates INTEGER NOT NULL DEFAULT 0, -- posts dropped as repeats of an earlier post
+  created_at TEXT NOT NULL,
+  UNIQUE(thread_id, content_hash)
+);
+CREATE TABLE IF NOT EXISTS page_snapshots(
+  revision_id INTEGER NOT NULL,
+  page_no INTEGER NOT NULL,
+  url TEXT NOT NULL,
+  body_hash TEXT NOT NULL,               -- sha256 of the page or file as read
+  path TEXT NOT NULL DEFAULT '',         -- raw cache file or the saved file
+  PRIMARY KEY(revision_id, page_no)
+);
+CREATE TABLE IF NOT EXISTS posts(
+  revision_id INTEGER NOT NULL,
+  ordinal INTEGER NOT NULL,              -- 1-based position after duplicates are dropped
+  original_id TEXT NOT NULL DEFAULT '',  -- the forum's post id, when the page has one
+  author TEXT NOT NULL DEFAULT '',
+  permalink TEXT NOT NULL DEFAULT '',
+  posted TEXT NOT NULL DEFAULT '',
+  body_hash TEXT NOT NULL,
+  text TEXT NOT NULL,
+  PRIMARY KEY(revision_id, ordinal)
+);
+ALTER TABLE threads ADD COLUMN revision_id INTEGER;
+ALTER TABLE chunks ADD COLUMN revision_id INTEGER;
+"""
+# Task 11: a chunk names the posts it holds, and a post left out of the chunks says why.
+SPANS = """
+ALTER TABLE chunks ADD COLUMN first_post INTEGER;
+ALTER TABLE chunks ADD COLUMN last_post INTEGER;
+ALTER TABLE posts ADD COLUMN excluded TEXT NOT NULL DEFAULT '';
+"""
+
+MIGRATIONS = (SCHEMA, BINDINGS, JOBS, LEASES, COLLECTION, REVISIONS, SPANS)
 
 
 def now() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+_ADD_COLUMN = re.compile(r"^\s*ALTER\s+TABLE\s+(\w+)\s+ADD\s+COLUMN\s+(\w+)", re.I)
+
+
+def _column_exists(conn: sqlite3.Connection, statement: str) -> bool:
+    """True when `statement` adds a column the table already has. An unversioned database is adopted by replaying
+    every migration, so an added column must be as idempotent as CREATE TABLE IF NOT EXISTS."""
+    m = _ADD_COLUMN.match(statement)
+    if not m:
+        return False
+    return any(r[1] == m.group(2) for r in conn.execute(f"PRAGMA table_info({m.group(1)})"))
 
 
 def connect(path: str | Path) -> sqlite3.Connection:
@@ -172,10 +288,14 @@ def connect(path: str | Path) -> sqlite3.Connection:
             for char in MIGRATIONS[next_version - 1]:
                 statement += char
                 if char == ";" and sqlite3.complete_statement(statement):
-                    conn.execute(statement)
+                    if not _column_exists(conn, statement):
+                        conn.execute(statement)
                     statement = ""
             if statement.strip():
                 raise RuntimeError(f"incomplete migration {next_version}")
+            if MIGRATIONS[next_version - 1] == BINDINGS:
+                from .identity import adopt
+                adopt(conn)
             conn.execute("DELETE FROM schema_version")
             conn.execute("INSERT INTO schema_version(version) VALUES(?)", (next_version,))
         conn.commit()

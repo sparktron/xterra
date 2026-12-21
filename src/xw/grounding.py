@@ -14,6 +14,7 @@ procedure". Single-source safety-critical values stay labelled [Unverified] in t
 """
 from __future__ import annotations
 
+import functools
 import re
 from typing import Iterable
 
@@ -64,19 +65,29 @@ _UNIT_PATTERNS = (
     ("kPa", r"kpa\b"),
     ("bar", r"bar\b"),
     ("mm", r"mm\b"),
+    ("mph", r"mph\b"),
+    ("rpm", r"rpm\b"),
+    ("F", r"°?f\b|fahrenheit\b"),
+    ("lb", r"lbs?\b|pounds?\b"),
+    ("mi", r"miles?\b|mi\b"),
+    ("deg", r"degrees?\b|deg\b"),
+    ("cm", r"cm\b"),
+    ("MPa", r"mpa\b"),
+    ("V", r"volts?\b|v\b"),
+    ("A", r"amps?\b"),
+    ("in", r'inches\b|inch\b|"'),
+    ("s", r"sec(?:ond)?s?\b|s\b"),
 )
 _U = "(?<![a-z])(?:" + "|".join(f"(?P<u{i}>{p})" for i, (_, p) in enumerate(_UNIT_PATTERNS)) + ")"
 # A unit belongs to a number only when it sits right next to it: "83 ft-lb", "83ft-lbs", "80-90 ft lbs",
 # "80 to 90 N·m", or before it as "ft-lbs: 80". "2 sway bar bolts" gives 2 no unit.
 _UNIT_AFTER = re.compile(r"\s*(?:(?:-|–|to|or|/|~)\s*\d+(?:\.\d+)?\s*)?" + _U)
 _UNIT_BEFORE = re.compile(_U + r"\.?\s*[:=]?\s*$")
-SAFETY_UNITS = frozenset({"ft-lb", "in-lb", "N·m", "kgf·m", "qt", "gal", "pt", "fl oz", "ml", "L", "psi", "kPa", "bar"})
-# Engine displacements on this platform (QR25DE 2.5L, VQ40DE 4.0L, VK56DE 5.6L) are engine names, not fluid volumes.
-_DISPLACEMENTS = frozenset({"2.5", "4.0", "5.6"})
+SAFETY_UNITS = frozenset({"ft-lb", "in-lb", "N·m", "kgf·m", "qt", "gal", "pt", "fl oz", "ml", "L", "psi", "kPa", "MPa", "bar"})
 # So is a litre figure that names a swap engine by its make or layout: "Ford 4.6L", "5.3L V8", "6.0L LS", "3.3L SOHC".
 # "4.6L of oil" or "engine oil 4.6 L" stays a fluid volume.
-_ENGINE_BEFORE = re.compile(r"(?<![a-z])(?:ford|chevy|chevrolet|gm|dodge|jeep|toyota|cummins|hemi|displacement)\W{0,3}$")
-_ENGINE_AFTER = re.compile(r"\s*(?:l|lit(?:er|re)s?)\b\W{0,3}(?:v-?\d{1,2}|i-?[46]|inline|sohc|dohc|hemi|ls\d?|coyote|vortec|triton|cummins)\b")
+_ENGINE_BEFORE = re.compile(r"(?<![a-z])(?:vq40de|qr25de|vk56de|ford|chevy|chevrolet|gm|dodge|jeep|toyota|cummins|hemi|displacement)\W{0,3}$")
+_ENGINE_AFTER = re.compile(r"\s*(?:l|lit(?:er|re)s?)\b\W{0,3}(?:engine|motor|v-?\d{1,2}|i-?[46]|inline|sohc|dohc|hemi|ls\d?|coyote|vortec|triton|cummins)\b")
 
 
 def _canon(m: re.Match) -> str:
@@ -93,28 +104,87 @@ def _unit_near(flat: str, start: int, end: int) -> str | None:
     return None if unit == "bar" else unit
 
 
+_SIGN_END = re.compile(r"([+−-])\s*$")
+_NOT_A_SIGN_AFTER = re.compile(r"(?:\d\s*|[a-z])$")
+
+
+def _last_text(flat: str, end: int) -> int:
+    """Start of the window `flat[i:end]` holding the trailing whitespace before `end` and one character before it:
+    a pattern anchored at the end (`...\\s*$`) can only match inside it."""
+    i = end
+    while i > 0 and flat[i - 1].isspace():
+        i -= 1
+    return max(0, i - 1)
+
+
+def _signed(flat, match):
+    # Same patterns as searching all of `flat[:match.start()]`, applied only to the end window that can match
+    # (Task 15: the full-prefix search made every chunk quadratic in its numbers). test_profile_queues checks parity.
+    w = _last_text(flat, match.start())
+    sign = _SIGN_END.search(flat, w, match.start())
+    if sign:
+        at = sign.start()
+        if not _NOT_A_SIGN_AFTER.search(flat, _last_text(flat, at), at):
+            return sign[1].replace("−", "-") + match.group()
+    return match.group()
+
+
+_RANGE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:-|–|\bto\b)\s*(\d+(?:\.\d+)?)")
+
+
 def numbers_with_units(text: str) -> list[tuple[str, str | None]]:
     """(number, canonical unit or None) for every number in `text`."""
+    return list(_numbers_with_units(text))
+
+
+@functools.lru_cache(maxsize=2048)
+def _numbers_with_units(text: str) -> tuple[tuple[str, str | None], ...]:
+    # Pure in `text`; cached because every claim of a fact re-reads the same chunk (Task 15).
     flat = _flat(text)
-    return [(m.group(), _unit_near(flat, m.start(), m.end())) for m in _NUM.finditer(flat)]
+    return tuple((_signed(flat, m), _unit_near(flat, m.start(), m.end())) for m in _NUM.finditer(flat))
 
 
 def same_measures(a: str, b: str) -> bool:
     """`a` and `b` state the same numbers with the same units. A rewording that keeps "10" but turns "10mm" into
     "10 cm" or "10" changes the measurement (`number_tokens` alone sees no difference)."""
-    return sorted(numbers_with_units(a), key=str) == sorted(numbers_with_units(b), key=str)
+    def measures(s):
+        flat = _flat(s)
+        values = []
+        for m in _NUM.finditer(flat):
+            unit = _unit_near(flat, m.start(), m.end())
+            unknown = re.match(r"\s*([a-z]{1,5})\b", flat[m.end():])
+            values.append((_signed(flat, m), unit or (unknown[1] if unknown else None)))
+        return values, _RANGE.findall(flat)
+    return measures(a) == measures(b)
 
 
 def unit_grounded(value: str, unit: str, text: str) -> bool:
     """Every number the claim gives a unit to must carry that same unit somewhere in `text`.
     Catches "80 ft-lb" claimed from a source that says "80 in-lb" or "80 Nm" (spec_grounded only sees "80")."""
+    if unit.strip() and not re.fullmatch(_U, _flat(unit.strip())):
+        return False
+    requested = _flat(f"{value} {unit}")
+    # A range is one assertion. Two disconnected endpoints are insufficient.
+    for span in _RANGE.finditer(requested):
+        u = _unit_near(requested, span.start(2), span.end(2))
+        if not any(s.groups() == span.groups() and (not u or _unit_near(_flat(text), s.start(2), s.end(2)) == u)
+                         for s in _RANGE.finditer(_flat(text))):
+            return False
+    required = [(n, u) for n, u in numbers_with_units(f"{value} {unit}")
+                if u is not None or n.startswith(("-", "+"))]
+    if not required:
+        return True
     have: dict[str, set[str | None]] = {}
     for num, u in numbers_with_units(text):
         have.setdefault(num, set()).add(u)
-    return all(u in have.get(num, set()) for num, u in numbers_with_units(f"{value} {unit}") if u is not None)
+    return all(u in have.get(num, set()) for num, u in required)
 
 
 def _engine_name(flat: str, start: int, end: int) -> bool:
+    # Explicit fluid wording takes priority over a nearby engine identifier.
+    if re.match(r"\s*(?:l|lit(?:er|re)s?|ltrs?)\b\s+(?:of\s+)?(?:engine\s+|motor\s+)?"
+                r"(?:oil|coolant|fluid|water|fuel|atf)\b", flat[end:]):
+        return False
     return bool(_ENGINE_BEFORE.search(flat[max(0, start - 20):start]) or _ENGINE_AFTER.match(flat, end))
 
 
@@ -123,8 +193,8 @@ def safety_values(text: str) -> set[tuple[str, str]]:
     flat = _flat(text)
     out = set()
     for m in _NUM.finditer(flat):
-        n, u = m.group(), _unit_near(flat, m.start(), m.end())
-        if u in SAFETY_UNITS and not (u == "L" and (n in _DISPLACEMENTS or _engine_name(flat, m.start(), m.end()))):
+        n, u = _signed(flat, m), _unit_near(flat, m.start(), m.end())
+        if u in SAFETY_UNITS and not (u == "L" and (_engine_name(flat, m.start(), m.end()))):
             out.add((n, u))
     return out
 
@@ -135,8 +205,13 @@ _SMALL = ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight"
 def numbers_grounded(candidate: str, text: str) -> bool:
     """Every number in reworded prose must appear in the source (a small count may appear spelled out)."""
     hay = _flat(text)
-    for tok in number_tokens(candidate):
-        if _has_number(tok, hay):
+    flat = _flat(candidate)
+    for m in _NUM.finditer(flat):
+        tok = m.group()
+        signed = _signed(flat, m)
+        if signed != tok and not any(_signed(hay, n) == signed for n in _NUM.finditer(hay)):
+            return False
+        if _has_number(tok, hay) and any(_signed(hay, n) == signed for n in _NUM.finditer(hay)):
             continue
         if tok.isdigit() and int(tok) < len(_SMALL) and re.search(rf"\b{_SMALL[int(tok)]}\b", hay):
             continue
@@ -163,7 +238,14 @@ def dtc_grounded(code: str, text: str) -> bool:
 
 
 def link_grounded(url: str, text: str) -> bool:
-    return bool(url) and url in text
+    from urllib.parse import urlsplit
+    try:
+        parsed = urlsplit(url)
+        if parsed.scheme not in ("http", "https") or not parsed.hostname or parsed.username is not None:
+            return False
+    except ValueError:
+        return False
+    return url in re.findall(r"""(?<![\w/])https?://[^\s<>"'\[\]()]+""", text)
 
 
 def spec_value_grounded(spec, text: str) -> bool:
@@ -171,31 +253,14 @@ def spec_value_grounded(spec, text: str) -> bool:
     the unit `text` puts on that number. The model's `evidence` quote is not checked: decided 2026-10-16, only the
     value needs to be correct (a missing or paraphrased quote dropped 39 specs whose values were right). Whether the
     value belongs to that item is the verifier's and the reviewer's call; `evidence` only helps them find it."""
+    if not spec.unit.strip() and re.search(r"\d\s*[a-zA-Z]", spec.value):
+        if any(u is None for _, u in numbers_with_units(spec.value)):
+            return False
     return spec_grounded(spec.value, spec.unit, text) and unit_grounded(spec.value, spec.unit, text)
 
 
-# The per-post header crawl.build_chunks writes: "### Post 24 by name (2013-11-23)", or "... (part)".
+# The per-post header crawl.build_spans writes: "### Post 24 by name (2013-11-23)", "... (thread author)" or "... (part 2 of 3)".
 POST_HEADER = re.compile(r"^### Post \d+\b.*$", re.M)
-_NUMBERED_POST = re.compile(r"^### Post (\d+) by [^\n]*$", re.M)
-
-
-def post_bodies(text: str, posts: list[int]) -> str | None:
-    """Select only the bodies of the claimed posts. Reject absent or ambiguous provenance."""
-    if not posts:
-        return None
-    headers = list(_NUMBERED_POST.finditer(text))
-    wanted = set(posts)
-    bodies: dict[int, list[str]] = {}
-    for i, header in enumerate(headers):
-        number = int(header[1])
-        end = headers[i + 1].start() if i + 1 < len(headers) else len(text)
-        if number in wanted and (body := text[header.end():end].strip()):
-            bodies.setdefault(number, []).append(body)
-    if set(bodies) != wanted:
-        return None
-    return "\n\n".join(body for parts in bodies.values() for body in parts)
-
-
 def grounded_years(years: list[int], text: str) -> list[int]:
     """Keep only model years the source text states. A post header's date and its author's name are not the text:
     decided 2026-10-26, after facts from a first-gen thread took a 2013 post date as their model year."""
@@ -232,28 +297,36 @@ def _flags(items: Iterable[str], source: str) -> list[bool]:
     return [has_long_overlap(i, source) for i in items]
 
 
+def clean_field(value, source):
+    return (numbers_grounded(value, source) and unit_grounded(value, "", source)
+            and not has_long_overlap(value, source))
+
+
 def ground_fact(fact: Fact, text: str) -> dict:
     """Per-item grounding and copy flags, index-aligned with the lists inside `fact`."""
     return {
-        "conditions": [bool(grounded_terms([condition], POST_HEADER.sub("", text)))
+        "conditions": [bool(grounded_terms([condition], POST_HEADER.sub("", text))) and clean_field(condition, text)
                        for condition in fact.conditions],
         "outcome": fact.outcome is None or (
             not fact.outcome.duration
-            or bool(grounded_terms([fact.outcome.duration], POST_HEADER.sub("", text)))
+            or (bool(grounded_terms([fact.outcome.duration], POST_HEADER.sub("", text))) and clean_field(fact.outcome.duration, text))
         ),
-        "specs": [spec_value_grounded(s, text) for s in fact.specs],
-        "parts": [part_grounded(p.part_number, text) if p.part_number else True for p in fact.parts],
-        "dtcs": [dtc_grounded(d.code, text) for d in fact.dtcs],
+        "specs": [spec_value_grounded(s, text) and clean_field(s.item, text) and not has_long_overlap(s.value, text) for s in fact.specs],
+        "parts": [(not p.part_number or part_grounded(p.part_number, text)) and clean_field(p.notes, text)
+                  and clean_field(p.name, text) for p in fact.parts],
+        "dtcs": [dtc_grounded(d.code, text) and all(clean_field(v, text)
+                 for v in [d.description, *d.causes, *d.tests, d.fix]) for d in fact.dtcs],
         "diagrams": [link_grounded(u, text) for u in fact.diagram_links],
         "numbers": {
             "summary": numbers_grounded(fact.summary, text),
             "symptoms": [numbers_grounded(i, text) for i in fact.symptoms],
             "steps": [numbers_grounded(i, text) for i in fact.steps],
-            "tools": [numbers_grounded(i, text) for i in fact.tools],
+            "tools": [numbers_grounded(i, text) and unit_grounded(i, "", text) for i in fact.tools],
             "tips": [numbers_grounded(i, text) for i in fact.tips],
             "mistakes": [numbers_grounded(i, text) for i in fact.mistakes],
         },
         "copied": {
+            "tools": _flags(fact.tools, text),
             "summary": has_long_overlap(fact.summary, text),
             "symptoms": _flags(fact.symptoms, text),
             "steps": _flags(fact.steps, text),
@@ -261,3 +334,33 @@ def ground_fact(fact: Fact, text: str) -> dict:
             "mistakes": _flags(fact.mistakes, text),
         },
     }
+
+
+# Distinguish position and component when checking a repeated safety measurement.
+_COMPONENT = re.compile(r"\b(front|rear|left|right|upper|lower|inner|outer|pivot|caliper|wheel|lug|axle|hub|"
+                        r"transmission|transfer|engine|oil|fluid|coolant|pinion|filter|diff(?:erential)?|brake|"
+                        r"steering|control arm|tie rod|shock|strut|mount|drain|fill|plug|pan|rotor|bearing|"
+                        r"bushing|spring|knuckle|spindle|manifold|spark|head|cover|clutch|flywheel|belt|pulley|"
+                        r"shaft|sway|bracket|bolt|nut|tire|pump|radiator|hose|tank|battery)s?\b", re.I)
+
+
+def components(text):
+    return {name.lower().replace("differential", "diff") for name in _COMPONENT.findall(text)}
+
+
+def component_match(prose, item):
+    stated = components(prose)
+    target = components(item)
+    positions = {"front","rear","left","right","upper","lower","inner","outer"}
+    specific = stated - positions - {"bolt", "nut", "plug", "fluid"}
+    return bool(specific & target) and (stated & positions) <= target
+
+
+def component_evidence(prose, source):
+    """Look for the component in the clause actually stating the measurement."""
+    clauses = re.split(r"(?<!\d)[.!?;\n]|[.!?;\n](?!\d)", source)
+    for value in safety_values(prose):
+        if not any(value in safety_values(section) and components(prose) <= components(section)
+                   for section in clauses):
+            return False
+    return True

@@ -1,0 +1,253 @@
+{
+  "description": "Reviewed notes for factory comparisons. Each note applies only while the input it judged hashes to input_sha256 (known_facts.note_hash); a changed forum item, spreadsheet cell or drawing candidate drops it. Kinds: pending (a pending-verification item), torque-cell (one spreadsheet cell and one drawing candidate), torque-section (a spreadsheet section heading).",
+  "notes": [
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Rear differential failure patterns",
+        "item": "Axle part number",
+        "value": "M226",
+        "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/"
+      },
+      "input_sha256": "180f95e4c727fe2bea12943f95c8ddc1e1042045ffe59ce2928db2987d31e3e5",
+      "note": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Rear differential failure patterns",
+        "item": "Axle variant strength comparison",
+        "value": "M226 (D44)",
+        "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/"
+      },
+      "input_sha256": "f386eef51032d7745439bd82aefbe978c734ff34d4e3e6bc80326f2f519445ed",
+      "note": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Automatic transmission fluid change",
+        "item": "New fluid capacity per bucket",
+        "value": "12 qts",
+        "url": "https://www.xterranation.org/index.php?threads/automatic-transmision-service.5528/"
+      },
+      "input_sha256": "f785cbc830e4bcaa52d1394816495db453db7288c96cf7675b631aaf6d581890",
+      "note": "Fluid used in a service procedure; the manual table is total transmission capacity.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Rear differential fluid service and seal repair",
+        "item": "Drain and refill torque",
+        "value": "32 ft-lb",
+        "url": "https://www.xterranation.org/index.php?threads/rear-differential-plugs-and-rtv-gasket-maker.10963/"
+      },
+      "input_sha256": "4e337d44e2e7954a4a73dce727c0ec56ba8ad44b6d236d4a1ef2d88a4414920e",
+      "note": "The author describes a torque used with sealant. The applicable factory plug specification needs its own evidence.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Front vs Rear differential reliability comparison",
+        "item": "Front axle part number",
+        "value": "R180",
+        "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/"
+      },
+      "input_sha256": "17933d512905ddb1f293d1b0a2e273ff586337b88d9e188e9a30563fa66a3af2",
+      "note": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Rear differential failure frequency context",
+        "item": "Failure rate descriptor",
+        "value": "Much lower than R180",
+        "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/"
+      },
+      "input_sha256": "8101da93f992166126ff543ec3d43b2042b0e2a9b281c45b28c4df40ae59871b",
+      "note": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Rear differential model years and trims",
+        "item": "Model year range for 2-spider e-locker",
+        "value": "2005-2007",
+        "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/"
+      },
+      "input_sha256": "0bb8e5fe7c8b45dd298886d0b08cd75eca979bf83c741cbfdb6603b2850564bc",
+      "note": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Rear differential model years and trims",
+        "item": "Model year range for 4-spider gears",
+        "value": "2008+",
+        "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/"
+      },
+      "input_sha256": "c8856f7e981de45e150690adf5b163a699395a2f89def6b7b064f2490cd6aa98",
+      "note": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Rear differential spider gear count evolution",
+        "item": "Era definition",
+        "value": "2008+",
+        "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/"
+      },
+      "input_sha256": "7ebe91b6e39b70c895208ee4dc2f00df39e05a790f12666cd6758a4494ce517d",
+      "note": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Rear differential strength hierarchy overview",
+        "item": "Strongest link description",
+        "value": "M226 (Manual/Off-Road)",
+        "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/"
+      },
+      "input_sha256": "48ffa8f2bc37a349ec49df525370d09810caa020ddc0e19aa81461bc60076608",
+      "note": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Rear Differential Types and Gear Ratios",
+        "item": "Gear ratio",
+        "value": "3.69",
+        "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/"
+      },
+      "input_sha256": "0995913ab4492fbf6f2bce2f66cfd303f9793376c4d9725fd59751f5ed74dd15",
+      "note": "The thread discusses axle identifiers, fitment and model-year differences. The store covers axle fluid capacities.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "[reference] Fluids and capacities",
+        "item": "Fuel light trigger (lead foot driver)",
+        "value": "3-4 gallons",
+        "url": "https://www.xterranation.org/index.php?threads/fuel-mielage-on-the-pro-4x-vs-2nd-gen-2wd.566/"
+      },
+      "input_sha256": "ee3f89c5efbb8a0112f3b7b1b9097ff06086fc3522eb0b216b02705fac718b86",
+      "note": "Forum estimates vary by driving conditions. The store has no factory low-fuel warning threshold.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "[reference] Fluids and capacities",
+        "item": "Fuel light trigger (light footer)",
+        "value": "2-3 gallons",
+        "url": "https://www.xterranation.org/index.php?threads/fuel-mielage-on-the-pro-4x-vs-2nd-gen-2wd.566/"
+      },
+      "input_sha256": "57fd318d71aea8c1704cb6714a419c6b970ae4f4a24b1833afde04bd7c1efd15",
+      "note": "Forum estimates vary by driving conditions. The store has no factory low-fuel warning threshold.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Titan Front Brake Assembly Details",
+        "item": "Pressure Sensor Count on M/C",
+        "value": "2 (with one sensor from junk yard)",
+        "url": "https://www.xterranation.org/index.php?threads/complete-front-rear-titan-swap.9928/"
+      },
+      "input_sha256": "5b2d084d73ddbd7ec929632da20acdfdf9fc5e0f880f33353cd957e6f3750c74",
+      "note": "Describes a Titan donor component or a modified build. A stock Xterra specification cannot confirm it.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Titan Rear Suspension Components",
+        "item": "Spring Load Capacity",
+        "value": "+800 lbs",
+        "url": "https://www.xterranation.org/index.php?threads/complete-front-rear-titan-swap.9928/"
+      },
+      "input_sha256": "0d3f6f6c4ed030c0804daa8daf50da0001d8e75c83e8f0d0e8080dcb9c8f3257",
+      "note": "Describes a Titan donor component or a modified build. A stock Xterra specification cannot confirm it.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "pending",
+      "input": {
+        "topic": "Torque specifications",
+        "item": "BTF Fill Plug Size",
+        "value": "14mm",
+        "url": "https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/"
+      },
+      "input_sha256": "f07be1ec380a6719c48ff35d81da76268abaa2689b1cb6bc5ade791a22a2b9e5",
+      "note": "The source gives an uncertain socket size for an aftermarket cover. The stock manual does not establish its size.",
+      "basis": "Carried over unchanged from known_facts._review_note (a6f3665, 2026-12-06), which matched it by thread URL and item name; now pinned to this exact item"
+    },
+    {
+      "kind": "torque-cell",
+      "input": {
+        "source": "A5",
+        "section": "Front Suspension",
+        "item": "LCA Cam Bolt",
+        "value": "100",
+        "unit": "ft-lb",
+        "context": "LCA Cam Bolt: 100 ft-lbs [FSU-5]",
+        "candidate": {
+          "value": "99.6",
+          "unit": "ft-lb",
+          "citation": "2006 FSM FSU-5"
+        }
+      },
+      "input_sha256": "e122fe5f4193f10277887f93d250375d09d5e35ac80e896ec2e25349d4df4ac1",
+      "comparison": "Rounded match (135 N·m)",
+      "basis": "2006 FSM FSU-5 states the cam bolt as 135 N·m; the drawing review's 99.6 ft-lb is that value converted, and the sheet's 100 ft-lb is 135.6 N·m. Carried over from torque_reference.report (93880cf, 2026-12-13)"
+    },
+    {
+      "kind": "torque-cell",
+      "input": {
+        "source": "G37",
+        "section": "Suspension",
+        "item": "LCA bolts/camber bolts",
+        "value": "100",
+        "unit": "ft-lb",
+        "context": "",
+        "candidate": {
+          "value": "99.6",
+          "unit": "ft-lb",
+          "citation": "2006 FSM FSU-5"
+        }
+      },
+      "input_sha256": "0ecb0f8e2f36df0410fa1c24de12e216812da13d8974d87951a79007858fee7d",
+      "comparison": "Rounded match (135 N·m)",
+      "basis": "2006 FSM FSU-5 states the cam bolt as 135 N·m; the drawing review's 99.6 ft-lb is that value converted, and the sheet's 100 ft-lb is 135.6 N·m. Carried over from torque_reference.report (93880cf, 2026-12-13)"
+    },
+    {
+      "kind": "torque-section",
+      "input": {
+        "section": "Rear Diff (M225 w/ Locker)"
+      },
+      "input_sha256": "c1c2a7794f7f96902f65e6d7829dac7a98a098ad44dbf6ee4f5b744fdd2ed52c",
+      "note": "M225 label conflicts with M226 manual",
+      "basis": "2013 FSM MA-13 lists the C200 and M226 rear final drives and no M225. Carried over from torque_reference.report (93880cf, 2026-12-13)"
+    },
+    {
+      "kind": "torque-section",
+      "input": {
+        "section": "Rear Diff (M225 w/o Locker)"
+      },
+      "input_sha256": "0ac3d81244076775c8cdd68b2b88e14394aa8b13f8d01ff519bce02fec0cbc32",
+      "note": "M225 label conflicts with M226 manual",
+      "basis": "2013 FSM MA-13 lists the C200 and M226 rear final drives and no M225. Carried over from torque_reference.report (93880cf, 2026-12-13)"
+    }
+  ]
+}

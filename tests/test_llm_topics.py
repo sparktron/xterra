@@ -29,7 +29,7 @@ def test_ollama_request_shape_and_response(cfg):
     def handler(req):
         seen["url"] = str(req.url)
         seen["body"] = json.loads(req.content)
-        return httpx.Response(200, json={"message": {"content": '{"relevant": false, "facts": []}'}})
+        return httpx.Response(200, json={"model": cfg.llm.model, "done": True, "message": {"content": '{"relevant": false, "facts": []}'}})
 
     out = _llm(cfg, handler).chat_json("sys", "user", {"type": "object"})
     assert out == {"relevant": False, "facts": []}
@@ -43,14 +43,14 @@ def test_retry_on_invalid_json_then_success(cfg):
     replies = iter(["not json", '{"relevant": true, "facts": []}'])
 
     def handler(req):
-        return httpx.Response(200, json={"message": {"content": next(replies)}})
+        return httpx.Response(200, json={"model": cfg.llm.model, "done": True, "message": {"content": next(replies)}})
 
     assert _llm(cfg, handler).chat_json("s", "u", None)["relevant"] is True
 
 
 def test_gives_up_after_retries(cfg):
     def handler(req):
-        return httpx.Response(200, json={"message": {"content": "garbage"}})
+        return httpx.Response(200, json={"model": cfg.llm.model, "done": True, "message": {"content": "garbage"}})
 
     with pytest.raises(LLMError):
         _llm(cfg, handler).chat_json("s", "u", None)
@@ -73,7 +73,7 @@ def test_openai_backend_falls_back_when_json_schema_unsupported(cfg):
         formats.append(body["response_format"]["type"])
         if body["response_format"]["type"] == "json_schema":
             return httpx.Response(400, json={"error": "unsupported"})
-        return httpx.Response(200, json={"choices": [{"message": {"content": '{"ok": true}'}}]})
+        return httpx.Response(200, json={"model": cfg.llm.model, "choices": [{"finish_reason": "stop", "message": {"content": '{"ok": true}'}}]})
 
     assert _llm(cfg, handler, provider=None).chat_json("s", "u", {"type": "object"}) == {"ok": True}
     assert formats == ["json_schema", "json_object"]
@@ -105,7 +105,7 @@ def test_topic_resolution(cfg):
     assert slugify("  Weird / Title!! ") == "weird-title"
 
 
-def test_lmstudio_endpoint_gets_v1_and_effort_is_sent_then_dropped_on_400(cfg):
+def test_lmstudio_endpoint_gets_v1_and_disabling_reasoning_is_required(cfg):
     from xw.llm import base_url
     assert base_url("lmstudio", "http://127.0.0.1:42117") == "http://127.0.0.1:42117/v1"
     assert base_url("lmstudio", "http://127.0.0.1:42117/v1/") == "http://127.0.0.1:42117/v1"
@@ -117,10 +117,11 @@ def test_lmstudio_endpoint_gets_v1_and_effort_is_sent_then_dropped_on_400(cfg):
         seen.append((req.url.path, body.get("reasoning_effort")))
         if "reasoning_effort" in body:
             return httpx.Response(400, json={"error": "unknown field"})
-        return httpx.Response(200, json={"choices": [{"message": {"content": '{"ok": true}'}}]})
+        return httpx.Response(200, json={"model": cfg.llm.model, "choices": [{"finish_reason": "stop", "message": {"content": '{"ok": true}'}}]})
 
-    assert _llm(cfg, handler, provider=None).chat_json("s", "u", None) == {"ok": True}      # defaults: lmstudio, effort "none"
-    assert seen == [("/v1/chat/completions", "none"), ("/v1/chat/completions", None)]
+    with pytest.raises(LLMError):
+        _llm(cfg, handler, provider=None).chat_json("s", "u", None)
+    assert seen == [("/v1/chat/completions", "none")]
 
 
 def test_unknown_provider_is_rejected(cfg):
@@ -138,7 +139,7 @@ def test_ollama_forwards_named_effort_and_drops_it_on_400(cfg):
         seen.append(body.get("think"))
         if "think" in body:
             return httpx.Response(400, json={"error": "does not support levels"})
-        return httpx.Response(200, json={"message": {"content": '{"ok": true}'}})
+        return httpx.Response(200, json={"model": cfg.llm.model, "done": True, "message": {"content": '{"ok": true}'}})
 
     assert _llm(cfg, handler).chat_json("s", "u", None) == {"ok": True}
     assert seen == ["high", None]
@@ -196,3 +197,15 @@ def test_a_looping_fact_list_is_capped_and_its_repeats_dropped(cfg):
     assert [f.title for f in got.facts] == ["Antenna 1", "Antenna 2", "Antenna 3"]
     many = [fact(i) for i in range(MAX_FACTS + 10)]                                # a server that ignores maxItems
     assert len(_extract_once(Canned(cfg, many), "sys", {}, "src", "CBs", "text").facts) == MAX_FACTS
+
+def test_schema_fallback_keeps_reasoning_disabled(cfg):
+    seen = []
+    def handler(req):
+        body = json.loads(req.content)
+        seen.append(body.get("reasoning_effort"))
+        if body["response_format"]["type"] == "json_schema":
+            return httpx.Response(400, json={"error": "unsupported schema"})
+        return httpx.Response(200, json={"model": cfg.llm.model, "choices": [
+            {"finish_reason": "stop", "message": {"content": '{"ok":true}'}}]})
+    assert _llm(cfg, handler, provider=None).chat_json("s", "u", {})["ok"]
+    assert seen == ["none", "none"]
