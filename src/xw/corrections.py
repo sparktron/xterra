@@ -98,10 +98,11 @@ def fact_context(conn: sqlite3.Connection, fact_id: int) -> tuple[Fact, int, str
     return (Fact.model_validate_json(row[0]), row[1], row[2]) if row else None
 
 
-def shown_claims(fact: Fact) -> list[tuple[str, str]]:
-    """The claims as export and the review queue show them: `export.load_rows` sorts the applicability fields, so an
-    answer given on that text must be compared with the same sorted text, not with the stored fact's."""
-    return claims_for_fact(fact.model_copy(update=sort_applicability(fact.trims, fact.engines, fact.drivetrain)))
+def shown_claims(fact: Fact, text: str) -> list[tuple[str, str]]:
+    """The claims as export and the review queue show them: `export.load_rows` sorts the applicability fields against the
+    fact's evidence in chunk `text`, so an answer given on that text must be compared with the same sorted text, not with
+    the stored fact's."""
+    return claims_for_fact(fact.model_copy(update=sort_applicability(fact, select(text, fact.posts).source)))
 
 
 def displayed_claims(conn: sqlite3.Connection, fact_id: int, table: Table | None = None) -> dict[str, str]:
@@ -110,7 +111,7 @@ def displayed_claims(conn: sqlite3.Connection, fact_id: int, table: Table | None
     if ctx is None:
         return {}
     fact, _ = apply(ctx[0], ctx[1], ctx[2], load_accepted(conn) if table is None else table)
-    return dict(shown_claims(fact))
+    return dict(shown_claims(fact, ctx[2]))
 
 
 def store(conn: sqlite3.Connection, thread_id: int, key: str, original: str, corrected: str, by: str, note: str = "") -> str:

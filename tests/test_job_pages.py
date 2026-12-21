@@ -269,3 +269,28 @@ def test_a_review_of_the_sorted_applicability_claim_applies_and_a_human_answer_c
     reapply_decisions(conn)
     row = next(r for r in load_rows(conn, cfg.verify.consensus_runs) if r.id == new)
     assert row.verdicts["applies"]["human"] == "approve"
+
+
+def test_years_filed_as_a_trim_keep_limiting_the_report(cfg, conn):
+    _jobs(cfg)
+    pre = _fact(conn, "lima", _post("lima", "This cooler bypass is best for pre-'08 models."),
+                _v2(trims=["Pre-'08"], summary="A cooler bypass suits the earlier trucks."))
+    _fact(conn, "mike", _post("mike", "On my 2011 the cooler looked fine at inspection."),
+          _v2(trims=["2011"], summary="An owner inspected the cooler and found it sound."))
+    first_gen = _fact(conn, "november", _post("november", "In my 2003 I replaced the cooler lines."),
+                      _v2(trims=["2003"], summary="An owner replaced the cooler lines."))
+    older = _fact(conn, "oscar", _post("oscar", "The 02-04's use another cooler fitting."),
+                  _v2(trims=["02-04"], summary="Earlier trucks use another cooler fitting."))
+    export_all(cfg, conn, TopicIndex(cfg.topics))
+    page = _page(cfg)
+    assert re.findall(r"^### (.+)$", _section(page, "Field notes"), re.M) == ["2011", "Pre-'08 model years"]
+    path = cfg.data_dir / "model/second-gen/diagnostics/smod.json"
+    model = json.loads(path.read_text(encoding="utf-8"))
+    assert (model["metadata"]["applies_to"]["years"], model["metadata"]["applies_to"]["year_ranges"]) == ([2011], ["Pre-'08"])
+    # a second-generation source's report on 2003 or 2002-2004 trucks belongs to neither section
+    shown = {c["fact_id"] for v in model["variants"] for c in v["cards"]}
+    assert pre in shown and not shown & {first_gen, older}
+    assert not check_wiki(cfg, conn)
+    row = conn.execute("SELECT fact_json FROM facts WHERE id=?", (pre,)).fetchone()[0]
+    conn.execute("UPDATE facts SET fact_json=? WHERE id=?", (json.dumps(json.loads(row) | {"trims": []}), pre))
+    assert any("metadata value absent from source claim: year_ranges" in v for v in check_wiki(cfg, conn))

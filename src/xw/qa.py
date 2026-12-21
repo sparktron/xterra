@@ -33,7 +33,8 @@ from . import generations, known_facts
 from .config import DEFAULTS, Config
 from .generations import Generation, other_marker
 from .evidence import select
-from .grounding import clean_field, link_grounded, dtc_grounded, factory_trim, grounded_years, part_grounded, safety_values, sort_applicability, spec_grounded, unit_grounded
+from .schemas import Fact
+from .grounding import clean_field, link_grounded, dtc_grounded, factory_trim, part_grounded, safety_values, sort_applicability, spec_grounded, unit_grounded
 from .export import COMMENT_END, CURATED_DIR, GENERATED, PARTIAL, SAFETY_NOTE, UNVERIFIED_VALUE, is_safety
 
 SPEC_LINE = re.compile(r"^- \*\*(?P<item>.+?)\*\*: (?P<value>.+?) \[(?P<sids>t\d+(?:, t\d+)*)\] \((?P<tag>[^)]*)\)\s*$")
@@ -57,6 +58,12 @@ def _evidence(text: str, posts) -> str:
     return ev.source if ev.attributed or not posts else ""
 
 
+def _applicability(row: sqlite3.Row) -> dict[str, list]:
+    """A stored fact's applicability as the exporter sorts it, from its own evidence."""
+    fact = Fact.model_validate_json(row["fact_json"])
+    return sort_applicability(fact, _evidence(row["text"], fact.posts))
+
+
 def _metadata_end(lines: list[str]) -> int | None:
     """Index of the line after a generated page's metadata comment (export._metadata_comment), or None if the metadata
     is not wholly inside one: then it would show as text above the page's heading."""
@@ -78,10 +85,10 @@ def _thread_generations(cfg: Config, conn: sqlite3.Connection, gl: list[Generati
     out: dict[int, set[str]] = {}
     for r in conn.execute("SELECT f.thread_id, f.fact_json, t.source_id, c.text FROM facts f JOIN threads t ON t.id=f.thread_id "
                           "JOIN chunks c ON c.id=f.chunk_id"):
-        fact = json.loads(r["fact_json"])
-        years = grounded_years(fact.get("years") or [], r["text"])   # the exporter's rule: a post header's date is not a model year
-        gid, _ = generations.route(years, generations.source_generation(cfg, r["source_id"]), gl,
-                                   f"{fact.get('title', '')} {fact.get('topic', '')}")
+        fact = Fact.model_validate_json(r["fact_json"])
+        limits = sort_applicability(fact, select(r["text"], fact.posts).source)   # the exporter's rule
+        gid, _ = generations.route(limits["years"], generations.source_generation(cfg, r["source_id"]), gl,
+                                   f"{fact.title} {fact.topic}", limits["year_ranges"])
         if gid:
             out.setdefault(r["thread_id"], set()).add(gid)
     return out
@@ -366,7 +373,7 @@ def check_page_models(cfg: Config, conn: sqlite3.Connection, manual_sections=Non
                     if not set(claim["platforms"]) <= set(fact.get("shared_platform") or []):
                         violations.append(f"{rel}: interchange platform absent from source claim")
                     if claim["years"] and (claim["years_claim_key"] != "applies" or
-                                           not set(claim["years"]) <= set(grounded_years(fact.get("years") or [], _evidence(source["text"], fact.get("posts"))))):
+                                           not set(claim["years"]) <= set(_applicability(source)["years"])):
                         violations.append(f"{rel}: interchange year absent from source claim")
                     platforms.update(claim["platforms"])
                     years.update(claim["years"])
@@ -645,14 +652,14 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
             violations.append(f"{rel}: part text lacks numerical support or copies the source")
         if part["part_number"] and not any(part_grounded(part["part_number"], t) for t in texts(part["sids"])):
             violations.append(f"{rel}: model part number not found in cited thread(s): {part['name']} ({part['part_number']})")
-    metadata_fields = {"years": ("years", "applies"), "trims": ("trims", "applies"),
+    metadata_fields = {"years": ("years", "applies"), "year_ranges": ("year_ranges", "applies"), "trims": ("trims", "applies"),
                        "engine": ("engines", "applies"), "drivetrain": ("drivetrain", "applies"),
                        "shared_platform": ("shared_platform", "platform"), "difficulty": ("difficulty", "difficulty"),
                        "est_time": ("est_time", "time")}
     if "metadata" in model:
         fm = model["metadata"]
         expected_metadata = {(name, value) for name, values in (
-            ("years", fm["applies_to"]["years"]), ("trims", fm["applies_to"]["trims"]),
+            ("years", fm["applies_to"]["years"]), ("year_ranges", fm["applies_to"].get("year_ranges", [])), ("trims", fm["applies_to"]["trims"]),
             ("engine", fm["applies_to"]["engine"]), ("drivetrain", fm["applies_to"]["drivetrain"]),
             ("shared_platform", fm["shared_platform"]),
             ("difficulty", [fm["difficulty"]] if fm["difficulty"] else []),
@@ -674,10 +681,8 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
                 continue
             fact = json.loads(source["fact_json"])
             values = fact.get(field) or []
-            if field in ("trims", "engines", "drivetrain"):
-                values = sort_applicability(*(fact.get(k) or [] for k in ("trims", "engines", "drivetrain")))[field]
-            if field == "years":
-                values = grounded_years(values, _evidence(source["text"], fact.get("posts")))
+            if claim_key == "applies":
+                values = _applicability(source)[field]
             if not (item["value"] in values if isinstance(values, list) else item["value"] == values):
                 violations.append(f"{rel}: metadata value absent from source claim: {item['field']}: {item['value']}")
     published = set()

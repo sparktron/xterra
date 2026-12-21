@@ -44,7 +44,7 @@ from . import corrections
 from .config import Config
 from .crawl import is_guide_chunk
 from .evidence import CITED, select
-from .grounding import clean_field, component_evidence, component_match, ground_fact, grounded_terms, grounded_years, canonical_trim, safety_values, sort_applicability, unit_grounded
+from .grounding import clean_field, component_evidence, component_match, ground_fact, canonical_trim, safety_values, sort_applicability, unit_grounded
 from .schemas import Fact
 from .topics import DEFAULT_GENERATION, Topic, TopicIndex, slugify
 from . import generations, known_facts, publish, spec_compare
@@ -195,7 +195,7 @@ def _dedupe_marked(items):
 
 def _scope(row):
     f = row.fact
-    return (f.category, f.topic, f.title, tuple(f.years), tuple(f.trims), tuple(f.engines),
+    return (f.category, f.topic, f.title, tuple(f.years), tuple(f.year_ranges), tuple(f.trims), tuple(f.engines),
             tuple(f.drivetrain), tuple(f.conditions), f.kind, f.est_time, tuple(f.shared_platform),
             f.outcome.model_dump_json() if f.outcome else "", tuple(f.posts))
 
@@ -275,11 +275,8 @@ def load_rows(conn: sqlite3.Connection, runs: int = 1) -> list[FactRow]:
         fact, done = corrections.apply(Fact.model_validate_json(r["fact_json"]), r["thread_id"], r["chunk_text"], fixes)
         ev = select(r["chunk_text"], fact.posts, r["author"] or "")
         source = ev.source
-        fact.years = grounded_years(fact.years, source)
-        for field, values in sort_applicability(fact.trims, fact.engines, fact.drivetrain).items():
+        for field, values in sort_applicability(fact, source).items():
             setattr(fact, field, values)
-        if fact.extraction_version >= 2:
-            fact.engines = grounded_terms(fact.engines, source)
         v = {k: dict(x) for k, x in verdicts.get(r["id"], {}).items()}
         if not ev.attributed:
             v.pop("posts", None)
@@ -704,10 +701,10 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                 else:
                     drop(r, key, text, why)
 
-        for key, present, label in (("applies", bool(f.years or f.trims or f.engines or f.drivetrain), "applicability"),
+        for key, present, label in (("applies", bool(f.years or f.year_ranges or f.trims or f.engines or f.drivetrain), "applicability"),
                                     ("platform", bool(f.shared_platform), "shared platform")):
             if present and not gate(r, key, policy)[0]:
-                drop(r, label, ", ".join(map(str, f.years + f.trims + f.engines + f.drivetrain)) if key == "applies"
+                drop(r, label, ", ".join(map(str, f.years + f.year_ranges + f.trims + f.engines + f.drivetrain)) if key == "applies"
                      else ", ".join(f.shared_platform), gate(r, key, policy)[2])
 
     proc = [(r, s, sp) for r, s, sp in steps_by_row if s]
@@ -749,7 +746,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
     diffs = sorted(r.fact.difficulty for r in rows if r.fact.difficulty and gate(r, "difficulty", policy)[0])
     est = Counter(r.fact.est_time for r in rows if r.fact.est_time and gate(r, "time", policy)[0]).most_common(1)
     partial_fields = sorted(name for name, key, used in (
-        ("applies_to", "applies", [r for r in applies if r.fact.years or r.fact.trims or r.fact.engines or r.fact.drivetrain]),
+        ("applies_to", "applies", [r for r in applies if r.fact.years or r.fact.year_ranges or r.fact.trims or r.fact.engines or r.fact.drivetrain]),
         ("shared_platform", "platform", platform),
         ("difficulty", "difficulty", [r for r in rows if r.fact.difficulty]),
         ("est_time", "time", [r for r in rows if r.fact.est_time])) if any(gate(r, key, policy)[1] == PARTIAL for r in used))
@@ -773,13 +770,14 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                     out.add(v)
         return sorted(out)
 
+    ranges = meta(applies, "year_ranges")
     trims, engines, drivetrain = meta(applies, "trims"), meta(applies, "engines"), meta(applies, "drivetrain")
     shared = meta(platform, "shared_platform")
     fm = {
         "title": page.topic.title,
         "generation": page.topic.generation,
         "category": page.topic.category,
-        "applies_to": {"years": years, "trims": trims, "engine": engines, "drivetrain": drivetrain},
+        "applies_to": {"years": years, **({"year_ranges": ranges} if ranges else {}), "trims": trims, "engine": engines, "drivetrain": drivetrain},
         "shared_platform": shared,
         "difficulty": diffs[len(diffs) // 2] if diffs else None,
         "est_time": est[0][0] if est else None,
@@ -799,6 +797,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
     metadata_provenance = []
     for field, values, candidates, attr, claim in (
         ("years", years, applies, "years", "applies"),
+        ("year_ranges", ranges, applies, "year_ranges", "applies"),
         ("trims", trims, applies, "trims", "applies"),
         ("engine", engines, applies, "engines", "applies"),
         ("drivetrain", drivetrain, applies, "drivetrain", "applies"),
@@ -815,7 +814,8 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
             metadata_provenance.append({"field": field, "value": value, "claims": provenance})
     metadata_withheld = []
     for row in rows:
-        for field, attr, claim in (("years", "years", "applies"), ("trims", "trims", "applies"),
+        for field, attr, claim in (("years", "years", "applies"), ("year_ranges", "year_ranges", "applies"),
+                                   ("trims", "trims", "applies"),
                                    ("engine", "engines", "applies"), ("drivetrain", "drivetrain", "applies"),
                                    ("shared_platform", "shared_platform", "platform"),
                                    ("difficulty", "difficulty", "difficulty"), ("est_time", "est_time", "time")):
@@ -826,7 +826,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                 why = verdict_reason if not ok else ""
                 if ok and field == "years" and not scope_years[0] <= value <= scope_years[1]:
                     why = "outside the generation's scope"
-                elif ok and field in ("trims", "engine", "drivetrain", "shared_platform"):
+                elif ok and field in ("year_ranges", "trims", "engine", "drivetrain", "shared_platform"):
                     why = other_gen(str(value))
                 elif ok and field in ("difficulty", "est_time") and value != fm[field]:
                     why = "another value was selected for the page"
@@ -902,10 +902,10 @@ def _variants(rows: list[FactRow], contrib: set[int], policy: Policy, scope_year
         f = r.fact
         application = {"years": sorted({y for y in f.years if scope_years[0] <= y <= scope_years[1]}) if ok else [],
                        **{k: sorted(str(v) for v in getattr(f, k) if not other_gen(str(v))) if ok else []
-                          for k in ("engines", "drivetrain")},
+                          for k in ("year_ranges", "engines", "drivetrain")},
                        "trims": sorted({canonical_trim(str(v)) for v in f.trims if not other_gen(str(v))}) if ok else []}
         conditions = sorted({(n["value"], n["partial"]) for n in notes if n["key"].startswith("condition:")})
-        key = (tuple(application["years"]), tuple(application["engines"]), tuple(application["drivetrain"]),
+        key = (tuple(application["years"]), tuple(application["year_ranges"]), tuple(application["engines"]), tuple(application["drivetrain"]),
                tuple(application["trims"]), tuple(c for c, _ in conditions))
         variant = groups.setdefault(key, {"application": application, "conditions": [c for c, _ in conditions],
                                           "partial": False, "cards": []})
@@ -928,7 +928,8 @@ def _years_label(years: list[int]) -> str:
 
 def _variant_label(variant: dict[str, Any]) -> str:
     a = variant["application"]
-    parts = [p for p in (_years_label(a["years"]), ", ".join(a["engines"]), ", ".join(a["drivetrain"]),
+    parts = [p for p in (_years_label(a["years"]), ", ".join(a["year_ranges"]) + " model years" if a["year_ranges"] else "",
+                         ", ".join(a["engines"]), ", ".join(a["drivetrain"]),
                          ", ".join(a["trims"])) if p]
     if variant["conditions"]:
         parts.append("when: " + "; ".join(variant["conditions"]))

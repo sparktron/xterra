@@ -126,7 +126,7 @@ def reapply_decisions(conn: sqlite3.Connection) -> int:
         fact = Fact.model_validate_json(row["fact_json"])
         if table:
             fact, _ = corrections.apply(fact, row["thread_id"], row["text"], table)
-        for key, text in corrections.shown_claims(fact):
+        for key, text in corrections.shown_claims(fact, row["text"]):
             hit = saved.get((row["thread_id"], _kind(key), claim_hash(text)))
             if hit and (row["id"], key) not in have:
                 conn.execute("INSERT INTO verdicts(fact_id, claim_key, by, verdict, note, created_at) VALUES(?,?,?,?,?,?)",
