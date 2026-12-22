@@ -1,17 +1,19 @@
 # Project status
 
-**Updated** 2026-12-20 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 on branch `phase-2-provenance` (not merged, not pushed)
+**Updated** 2026-12-21 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 merged to `master` in PR 26; the Task 17 applicability follow-ups (factory trims only, years filed as trims) are on branch `phase-2-provenance`
 
 Phase 2 is implemented: closed-list job identity (08), one collection policy (09), source revisions and normalized
 posts (10), post-boundary chunks that keep evidence (11), one evidence selector with real attribution (12), review
 answers bound to batch, claim and evidence (13), and one factory comparison keyed on application and stated years
 (14). Phase 3: profiling and stage leases (15), generation context in prompts with guide fragments and a DTC retry (16),
-one page per approved job behind `export.layout: jobs` (17; the default stays `legacy`; trim spellings share one variant), and staged manifest publishing
+one page per approved job behind `export.layout: jobs` (17; the default stays `legacy`; trim spellings share one variant, only factory trims count as trims, and years filed as trims still limit the report), and staged manifest publishing
 with whole-set validation and a withheld-text leak check (19). Details, tests and measurements are in
 [PHASE-2-IMPLEMENTATION.md](PHASE-2-IMPLEMENTATION.md) and [PHASE-3-IMPLEMENTATION.md](PHASE-3-IMPLEMENTATION.md).
 
 - Schema version 7. Migrations 5–7 were run only on disposable copies of the production snapshot.
-- The suite passed 364 tests (2026-12-20).
+- The suite passed 372 tests (2026-12-21).
+- Verdicts on applicability claims that sorting rewords no longer count. On the production copy 168 facts need `xw verify`
+  for that one claim, and it is withheld until then. That run has not been done.
 - Preview export and QA on the production copy pass: 1,056 pages from 2,117 facts, 2,708 withheld. Export took 43 s and
   QA 59 s.
 - Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.
@@ -154,6 +156,10 @@ gitignored `data/step6-fresh/guarded.sqlite`):
 | Spec values | 6 | 3 |
 | Distinct trouble codes in code records | 7 | 4 |
 | Extraction wall time, calls, tokens | 1111.1 s, 40, 177,012 | 1530.7 s, 40, 181,013 |
+| Verification wall time, calls, tokens | 1165.3 s, 282, 348,433 | 1691.2 s, 251, 315,008 (two sittings) |
+| Claims judged | 842 | 825 |
+| Verdicts supported / partial / unsupported | 369 / 291 / 182 | 400 / 259 / 166 |
+| Decoys planted / accepted | 320 / 0 | 286 / 0 |
 
 The guard removed every empty `spec` record. The model's output varied more between runs than the guard
 changed it: chunk 1371, which ran away to 30 records on 2026-12-14, produced 4 this time (1 dropped), while
@@ -162,15 +168,17 @@ so the guard keeps them; a per-chunk count cap would drop real per-post reports 
 missing spec values and codes (P0134, P0328, P0452) are not guard drops (the guard never drops a record with a
 value or code); the model did not emit them on this run.
 
-During the first sitting the local LM Studio server disconnected after 29 verifier calls and refused
-connections, so only 118 verdicts (53 supported, 40 partial, 25 unsupported) and 34 decoys (none accepted)
-were recorded. The later host run finished verification. The final totals were 400 supported, 259
-partial and 166 unsupported with zero of 286 decoys accepted. A separate isolated export and QA passed.
-The gold set has not been rescored.
+Verification ran in two sittings: the local LM Studio server disconnected after 29 calls, and the rest
+(222 calls, 1417.4 s) was resumed with the same settings after it was restarted; `verify_pending` skipped the
+claims already judged. Every fact now has local verdicts and no verifier call accepted a decoy. The
+verification wall time includes the first sitting's failed calls and is not directly comparable with the
+single-sitting run. Fewer records meant fewer claims; the share judged supported rose from 44% to 48%.
+A separate isolated export and QA passed later. The gold set has not been rescored beyond the counts above.
 
 ### Next experiment
 
-Validate the new model client on a small fixture. Keep full re-extraction on hold. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
+Validate the new model client on a small fixture first. Because runs vary this much, then run the guarded arm a
+second time before judging detail loss. Keep full re-extraction on hold until that is decided. See [the benchmark plan](REBUILD_PROMPTS.md#prompt-6-extraction-v2-and-re-extraction).
 
 The recorded DOMinatrix trials yielded zero usable pages from The New X. The first
 trial lacked Playwright rendering. The focused trial logged a navigation timeout,

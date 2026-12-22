@@ -26,7 +26,7 @@ from .db import now
 from .evidence import select
 from .grounding import has_long_overlap, numbers_grounded, same_measures, unit_grounded
 from .schemas import Fact
-from .verify import claims_for_fact
+from .verify import claims_for_fact, shown_claims
 
 CORRECTABLE = {"step": "steps", "summary": "summary", "tip": "tips", "mistake": "mistakes", "symptom": "symptoms"}
 Table = dict[tuple[int, str, str], tuple[str, str]]   # (thread_id, kind, hash of original) -> (corrected, by)
@@ -104,7 +104,7 @@ def displayed_claims(conn: sqlite3.Connection, fact_id: int, table: Table | None
     if ctx is None:
         return {}
     fact, _ = apply(ctx[0], ctx[1], ctx[2], load_accepted(conn) if table is None else table)
-    return dict(claims_for_fact(fact))
+    return dict(shown_claims(fact, ctx[2]))
 
 
 def store(conn: sqlite3.Connection, thread_id: int, key: str, original: str, corrected: str, by: str, note: str = "") -> str:

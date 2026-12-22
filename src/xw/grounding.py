@@ -268,6 +268,97 @@ def grounded_years(years: list[int], text: str) -> list[int]:
     return [y for y in years if str(y) in body]
 
 
+# The factory trim names, keyed by the name lowercased with everything but letters and digits removed, with the spelling
+# the curated reference pages use. The model fills `trims` with colours, the vehicle's own name, drivetrains, axle codes,
+# fluids, brands and other vehicles ("Silver", "Xterra", "4x4", "M226", "Matic S"); only these names count as trims.
+# Supercharged first-generation models are an engine, not a trim, and are not listed.
+TRIM_SPELLINGS = {
+    "x": "X", "s": "S", "se": "SE", "le": "LE", "xe": "XE", "offroad": "Off-Road", "or": "Off-Road", "nismo": "NISMO",
+    "pro4x": "PRO-4X", "p4x": "PRO-4X", "desertrunner": "Desert Runner",
+}
+
+
+def factory_trim(trim: str) -> str | None:
+    """The canonical spelling of a factory trim, or None for anything else. "OR" counts as Off-Road; a lowercase "or" is
+    the word."""
+    key = re.sub(r"[^a-z0-9]", "", trim.lower())
+    if key == "or" and not re.fullmatch(r"\s*O/?R\s*", trim):
+        return None
+    return TRIM_SPELLINGS.get(key)
+
+
+def canonical_trim(trim: str) -> str:
+    return factory_trim(trim) or trim.strip()
+
+
+def factory_trims(trims: list[str]) -> list[str]:
+    """The factory trims among `trims`, each in the source's own spelling (front matter cites it; qa matches it)."""
+    return [t for t in trims if factory_trim(t)]
+
+
+# Real limits the model files under `trims`. Dropping them would make a 4x4-only report read as true of every truck.
+_DRIVETRAIN_TRIM = re.compile(r"4x4|4x2|4wd|2wd", re.I)
+_ENGINE_TRIM = re.compile(r"(?:non-?)?supercharged|s/?c|v6|vg33er?", re.I)
+
+
+# A span of model years as owners write it ("pre-'08", "09+", "2009 and up", "02-04"). It is kept as written, never
+# expanded into years the source does not state. The guards keep it from matching inside a date ("2013-02-04").
+_YEAR = r"(?:(?:19|20)\d\d|'?\d\d)"
+_YEAR_RANGE = re.compile(
+    rf"(?<![\w/.-])(?:(?P<pre>pre|before)[\s-]*(?P<until>{_YEAR})|(?P<post>post|after)[\s-]*(?P<since>{_YEAR})"
+    rf"|(?P<from>{_YEAR})\s*(?:\+|(?:and|&)\s+(?:up|newer|later|on)\b)"
+    rf"|(?P<lo>{_YEAR})\s*-\s*(?P<hi>{_YEAR})|(?P<one>'\d\d))(?![\w+]|[-/.]\d)", re.I)
+
+
+def _year(s: str) -> int:
+    n = int(s.lstrip("'"))
+    return n if n > 99 else n + (2000 if n < 50 else 1900)
+
+
+def _year_ranges(text: str) -> list[tuple[str, tuple[int | None, int | None]]]:
+    out = []
+    for m in _YEAR_RANGE.finditer(re.sub("[\u2018\u2019]", "'", re.sub("[\u2013\u2014]", "-", text))):
+        if m["pre"]:
+            span = (None, _year(m["until"]) - 1)
+        elif m["post"]:
+            span = (_year(m["since"]) + 1, None)
+        elif m["from"]:
+            span = (_year(m["from"]), None)
+        elif m["one"]:
+            span = (_year(m["one"]),) * 2
+        else:
+            span = (_year(m["lo"]), _year(m["hi"]))
+            if span[0] >= span[1]:
+                continue
+        out.append((m.group(), span))
+    return out
+
+
+def year_range(text: str) -> tuple[int | None, int | None] | None:
+    """(first, last) model year when the whole of `text` is a span of years, None at an open end; else None."""
+    found = _year_ranges(text.strip())
+    return found[0][1] if len(found) == 1 and len(found[0][0]) == len(text.strip()) else None
+
+
+def sort_applicability(fact: Fact, source: str) -> dict[str, list]:
+    """The fact's years, year ranges, trims, engines and drivetrain, each value in its own field and in the source's
+    spelling. A year, a span of years, a drivetrain or an engine filed as a trim moves, because dropping it would make a
+    limited report read as true of every truck; anything else that is not a factory trim is dropped. A year or span
+    counts only if `source` states it outside the post headers. Extract, export, review, routing and qa all use this,
+    so a stored fact is sorted the same way everywhere."""
+    def add(field: list[str], pattern: re.Pattern[str]) -> list[str]:
+        return list(dict.fromkeys([*field, *(t for t in fact.trims if pattern.fullmatch(t.strip()))]))
+    years = [*fact.years, *(int(t) for t in fact.trims if re.fullmatch(r"\s*(?:19|20)\d\d\s*", t))]
+    ranges = [t.strip() for t in dict.fromkeys([*fact.year_ranges, *fact.trims]) if year_range(t)]
+    stated = {span for _, span in _year_ranges(POST_HEADER.sub("", source))} if ranges else set()
+    engines = add(fact.engines, _ENGINE_TRIM)
+    return {"years": grounded_years(list(dict.fromkeys(years)), source),
+            "year_ranges": [t for t in ranges if year_range(t) in stated],
+            "trims": factory_trims(fact.trims),
+            "engines": grounded_terms(engines, source) if fact.extraction_version >= 2 else engines,
+            "drivetrain": add(fact.drivetrain, _DRIVETRAIN_TRIM)}
+
+
 def grounded_terms(terms: list[str], text: str) -> list[str]:
     """Keep only terms (trims, engines, platforms) that the source text actually mentions."""
     out = []

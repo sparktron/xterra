@@ -10,7 +10,7 @@ import time
 
 from .db import now
 from .schemas import Fact
-from .verify import claims_for_fact, decoy_stats, VERIFY_SCHEMA
+from .verify import claims_for_fact, decoy_stats, shown_claims, VERIFY_SCHEMA
 
 
 def digest(value):
@@ -42,7 +42,7 @@ def verification(conn, runs, source=None, cfg=None):
         if i in skip:
             continue
         fact = Fact.model_validate_json(raw)
-        for key, claim in claims_for_fact(fact):
+        for key, claim in claims_for_fact(fact) if text is None else shown_claims(fact, text):
             name = f"{i}:{key}"
             expected[name] = digest(claim)
             if (i, key) not in existing:

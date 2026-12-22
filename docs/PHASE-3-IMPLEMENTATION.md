@@ -194,16 +194,58 @@ Weaknesses these pages expose (recorded here, not fixed in Task 17):
   value": none has a factory value attached. The Known facts section is in place but has no manual data on these jobs until
   the factory store covers them (Task 14 keyed the comparison; Task 20 re-extraction is needed).
 - **Trim names were not normalised (fixed after this demonstration).** "PRO-4X", "Pro-4X" and "P4X" formed separate variants
-  (seen on `mods/performance-mods` and `sway-bar-links`). `export.TRIM_SPELLINGS` now maps each spelling of a factory trim
+  (seen on `mods/performance-mods` and `sway-bar-links`). `grounding.TRIM_SPELLINGS` now maps each spelling of a factory trim
   (X, S, SE, LE, XE, Off-Road, NISMO, PRO-4X, Desert Runner) to the spelling the curated reference pages use, for variant
   grouping and headings only. Front matter keeps each source's own spelling, because qa matches every metadata value against
-  its claim. A name not in the map, such as "Matic S", keeps its own variant. Test:
-  `test_spellings_of_one_trim_form_one_variant_and_unknown_trims_stay_apart`. Jobs preview of the production copy against
+  its claim. A name not in the map is not a trim (next item). Test: `test_spellings_of_one_trim_form_one_variant`. Jobs preview of the production copy against
   the Task 19 jobs preview: 6 second-gen pages change, and only in variant headings (P4X, Pro-4X, Off Road and Nismo take the
   canonical spelling) and in the lead order those headings set. On `performance-mods` the two PRO-4X variants merge, so the
   page has one lead fewer ("10 more reports" instead of 9). All 746 card lines are identical; export and qa pass.
-- **Extraction errors in `applies` become headings.** On atf-change, "Matic S" (a fluid name) heads a variant as if it were a
-  trim. The jobs layout makes such errors visible; legacy hid them in metadata.
+- **Non-trims headed variants (fixed after this demonstration).** On atf-change, "Matic S" (a fluid name) headed a variant as
+  if it were a trim. 315 production facts carry a value in `trims` that is not a factory trim. `grounding.sort_applicability`
+  now keeps only factory trims, moves a drivetrain (4x4, 2WD) or engine (Supercharged, V6, VG33) filed there to its own field
+  so the report stays limited (60 facts), and drops the rest. Extraction, `export.load_rows` and qa share it, so stored
+  facts change on the next export without re-extraction, and qa refuses a published trim that is not one. Review answers and
+  carried-over human decisions compare against the same sorted text (`corrections.shown_claims`). Tests:
+  `test_only_factory_trim_names_count_as_trims`, `test_non_trims_are_kept_out_of_applicability_and_qa_refuses_one`,
+  `test_a_drivetrain_or_engine_filed_as_a_trim_keeps_limiting_the_report`,
+  `test_a_review_of_the_sorted_applicability_claim_applies_and_a_human_answer_carries_over`.
+  - Production-copy previews, against the previous commit: atf-change now has three variants (2011 · X; X; Application not
+    stated). In the jobs layout 27 pages change visibly, in variant headings, leads and their counts, and applicability lines
+    in `open_questions.md`; all card lines are identical. In the legacy layout 7 pages change visibly and 226 only in
+    metadata: 4 lose the `[Partial]` banner because the only partial claim was a dropped trim, one merges a repeated tool,
+    and the two `open_questions.md` pages lose applicability lines. Export and qa pass in both.
+  - Known loss: a few facts had another vehicle's cab style as a trim ("SE KC"), and ambiguous values (NA, V8, VK, "SE/SC")
+    are dropped too.
+- **Years filed as trims (kept 2026-12-21).** 14 production facts had a year (6) or a span of years (8) under `trims`. A bare year now
+  joins `years`. A span ("Pre-'08", "09+", "02-04") goes to the new `Fact.year_ranges` as the source writes it, never expanded
+  into years the source does not state. Either counts only if the evidence states it outside the post headers. A span heads the
+  variant ("09+ model years"), is in `applies_to.year_ranges` (written only when there is one) and in the `applies` claim, and
+  qa re-derives it. `sort_applicability` now does all of this in one place for extract, export, review, routing and qa; the
+  model's schema and prompts are unchanged. Tests:
+  `test_years_and_year_ranges_filed_as_trims_are_kept_only_when_the_source_states_them`,
+  `test_years_filed_as_a_trim_keep_limiting_the_report`, `test_a_source_without_a_generation_routes_by_stated_years`.
+  - Routing (`generations.route`): a closed span counts as its years; an open one must reach the generation the fact goes to.
+    So 6 facts now publish nowhere and are listed in `open_questions.md`: t383 f1818-f1822 (a 2003 truck in a second-gen forum)
+    and t1178 f2533 (2005 parts in a first-gen forum).
+  - Production-copy previews, against the previous commit: export and qa pass in both layouts, and every spec line is
+    identical in the jobs layout. There, t936 ("09+") and t2233 ("02-04") head their own `[Partial]` variants, which changes
+    one lead on door-window-electrical. In the legacy layout the span shows only in the page metadata; one page (first-gen
+    `mods/mods`) disappears with f2533, and one page lists "Drill" twice because two reports now have different limits.
+  - Not covered: the interchange table and the factory-value comparison use only `years`. No production fact with a span names
+    a shared platform.
+- **The verifier judges the applicability that publishes (PR 27 review, 2026-12-21).** Sorting changed the published `applies`
+  claim, but `xw verify` still sent the stored one and the verdict's identity still hashed it. So a verdict on "trims Silver,
+  PRO-4X, 4x4" vouched for "trims PRO-4X; drivetrain 4x4", which nobody had judged. `verify.shown_claims` now supplies the
+  sorted claims to verify, verdict identity, the census, review answers and triage. A migration binds an old verdict to the
+  claim as extracted, so it expires if sorting changes that claim; every other verdict keeps its identity. Tests:
+  `test_the_verifier_judges_the_applicability_that_publishes`,
+  `test_an_old_verdict_on_unsorted_applicability_is_not_adopted_for_the_sorted_claim`.
+  - Production copy: sorting changes the `applies` claim of 393 of 3,110 facts. For 225 nothing is left to claim; the other
+    168 have a different claim and need `xw verify` again (not run). No other claim key changes.
+  - Until then those 168 are withheld, as for any claim without a verdict. Export and qa pass in both layouts with the same
+    set of pages. Some pages lose years, trims or engines from their metadata, and in the jobs layout some reports lose their
+    variant heading. The items are listed in `open_questions.md` as "local verifier: not run".
 - **Off-topic reports become visible.** One sway-bar-links lead describes pinion seal work. The topic assignment is wrong; the
   rendering only exposes it.
 - **No outcomes.** None of the cards carries an Outcome line, because the prod facts are v1 extractions without an outcome

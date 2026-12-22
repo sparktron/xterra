@@ -15,8 +15,10 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
+from typing import Iterable
 
 from .config import Config
+from .grounding import year_range
 
 DEFAULT = "second-gen"   # the generation of a legacy single-tree topics.yaml
 
@@ -58,11 +60,19 @@ def source_generation(cfg: Config, source_id: str) -> str | None:
     return None
 
 
-def route(years: list[int], source_gen: str | None, gens: list[Generation], title: str = "") -> tuple[str | None, str]:
+def route(years: list[int], source_gen: str | None, gens: list[Generation], title: str = "",
+          ranges: Iterable[str] = ()) -> tuple[str | None, str]:
     """(generation id, why) for a fact: why is empty when it is routed, else the reason it publishes nowhere.
     `title`: the fact's own title and topic. A fact whose title names another generation than the one it would go to
-    (a first-gen note posted in a second-gen forum, say) is not trusted to either and publishes nowhere."""
+    (a first-gen note posted in a second-gen forum, say) is not trusted to either and publishes nowhere.
+    `ranges`: spans the source states ("02-04", "pre-'08"). A closed one counts as its years; an open one only has to
+    reach into the generation the fact goes to, and places the fact when it reaches into one alone."""
+    spans = [s for s in map(year_range, ranges) if s]
     hit = {g.id for y in years for g in gens if g.covers(y)}
+    reach = [{g.id for g in gens if (lo is None or lo <= g.years[1]) and (hi is None or hi >= g.years[0])} for lo, hi in spans]
+    for (lo, hi), gids in zip(spans, reach):
+        if None not in (lo, hi) or len(gids) == 1:
+            hit |= gids
     if len(hit) > 1:
         return None, "its model years span " + " and ".join(g.title for g in gens if g.id in hit)
     src = source_gen if source_gen and any(g.id == source_gen for g in gens) else None
@@ -70,6 +80,8 @@ def route(years: list[int], source_gen: str | None, gens: list[Generation], titl
         return None, (f"its source is {next(g.title for g in gens if g.id == src)} "
                       f"but its model years are only {next(g.title for g in gens if g.id in hit)}")
     gid = hit.pop() if hit else src
+    if any(gid not in gids if gid else not gids for gids in reach):
+        return None, "its stated year range is outside the generation it would go to"
     if gid is None:
         return None, "it states no model year and its source has no generation"
     gen = next(g for g in gens if g.id == gid)

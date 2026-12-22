@@ -497,6 +497,14 @@ def test_a_source_without_a_generation_routes_by_stated_years():
     assert route([2013], None, gens) == ("second-gen", "")
     assert route([2013], "second-gen", gens) == ("second-gen", "")
     assert route([2013], "first-gen", gens)[0] is None
+    # a stated span: a closed one counts as its years, an open one must reach the generation the fact goes to
+    assert route([], "second-gen", gens, ranges=["pre-'08"]) == ("second-gen", "")
+    assert route([], None, gens, ranges=["09+"]) == ("second-gen", "")
+    assert route([], None, gens, ranges=["pre-'08"])[0] is None
+    assert route([], "second-gen", gens, ranges=["02-04"])[0] is None
+    assert route([], "second-gen", gens, ranges=["03-07"])[0] is None
+    assert route([], "first-gen", gens, ranges=["09+"])[0] is None
+    assert route([], "first-gen", gens, ranges=["pre-99"])[0] is None
 
 
 def test_a_fact_without_years_takes_its_sources_generation(cfg, conn, tmp_path):
