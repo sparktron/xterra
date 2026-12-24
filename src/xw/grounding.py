@@ -237,6 +237,14 @@ def dtc_grounded(code: str, text: str) -> bool:
     return re.search(rf"(?<![0-9a-z]){re.escape(code)}(?![0-9a-z])", text, re.I) is not None
 
 
+def link_address(link: str) -> str:
+    """The address in a stored diagram link. The parser writes a post's image as `[image: URL]` and the model often returns
+    the whole marker; anything that is not exactly one marker around one address comes back unchanged. The address still
+    has to pass `link_grounded`. A claim keeps the stored wording, so the verdicts already given on it still count."""
+    marker = re.fullmatch(r"\s*\[image:\s*(https?://[^\s\[\]]+)\s*\]\s*", link)
+    return marker[1] if marker else link
+
+
 def link_grounded(url: str, text: str) -> bool:
     from urllib.parse import urlsplit
     try:
@@ -407,7 +415,7 @@ def ground_fact(fact: Fact, text: str) -> dict:
                   and clean_field(p.name, text) for p in fact.parts],
         "dtcs": [dtc_grounded(d.code, text) and all(clean_field(v, text)
                  for v in [d.description, *d.causes, *d.tests, d.fix]) for d in fact.dtcs],
-        "diagrams": [link_grounded(u, text) for u in fact.diagram_links],
+        "diagrams": [link_grounded(link_address(u), text) for u in fact.diagram_links],
         "numbers": {
             "summary": numbers_grounded(fact.summary, text),
             "symptoms": [numbers_grounded(i, text) for i in fact.symptoms],

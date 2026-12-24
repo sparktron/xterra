@@ -1,4 +1,5 @@
-from xw.grounding import (dtc_grounded, grounded_terms, ground_fact, has_long_overlap, link_grounded, number_tokens,
+from xw.grounding import (dtc_grounded, grounded_terms, ground_fact, has_long_overlap, link_address, link_grounded,
+                          number_tokens,
                           part_grounded, spec_grounded, spec_value_grounded)
 from xw.schemas import Fact, Part, Spec
 
@@ -31,6 +32,26 @@ def test_part_dtc_link():
     assert not part_grounded("12", TEXT)
     assert dtc_grounded("p0340", TEXT) and not dtc_grounded("P0341", TEXT)
     assert link_grounded("https://x.invalid/a.png", TEXT) and not link_grounded("https://x.invalid/b.png", TEXT)
+
+
+def test_an_image_marker_is_read_as_the_address_inside_it():
+    """The parser writes a post's images as `[image: URL]` and the model often returns the whole marker: 239 links the
+    verifier supported were withheld on 2026-12-22 because the marker itself is not an address."""
+    assert link_address("[image: https://x.invalid/a.png]") == "https://x.invalid/a.png"
+    assert link_address(" [image:https://x.invalid/a.png ] ") == "https://x.invalid/a.png"
+    for other in ("https://x.invalid/a.png", "[image: URL]", "[image: Mufflers for details]", "[image: javascript:bad]",
+                  "see [image: https://x.invalid/a.png]", "[image: https://x.invalid/a.png] and more",
+                  "[image: https://x.invalid/a b.png]", "[image: https://x.invalid/a.png https://x.invalid/b.png]"):
+        assert link_address(other) == other
+
+
+def test_a_marked_image_link_still_needs_its_address_in_the_source():
+    links = ["[image: https://x.invalid/a.png]", "https://x.invalid/a.png",
+             "[image: https://x.invalid/b.png]", "[image: https://x.invalid/a.pn]", "[image: https://x.invalid/a.png?big]",
+             "[image: URL]", "see [image: https://x.invalid/a.png]"]
+    fact = Fact(topic="t", category="repair", diagram_links=links)
+    assert ground_fact(fact, TEXT)["diagrams"] == [True, True, False, False, False, False, False]
+    assert not link_grounded(links[0], TEXT)   # what publishes, and what `qa` re-checks, is the address alone
 
 
 def test_a_value_needs_to_be_in_the_source_not_the_models_quote():

@@ -1,6 +1,6 @@
 # Project status
 
-**Updated** 2026-12-21 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 merged to `master` in PR 26; the Task 17 applicability follow-ups (factory trims only, years filed as trims) are on branch `phase-2-provenance`
+**Updated** 2026-12-23 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 merged to `master` in PR 26, the Task 17 applicability follow-ups (factory trims only, years filed as trims) in PR 27; the production database is migrated and fully verified; `wiki/` has not been regenerated
 
 Phase 2 is implemented: closed-list job identity (08), one collection policy (09), source revisions and normalized
 posts (10), post-boundary chunks that keep evidence (11), one evidence selector with real attribution (12), review
@@ -10,27 +10,34 @@ one page per approved job behind `export.layout: jobs` (17; the default stays `l
 with whole-set validation and a withheld-text leak check (19). Details, tests and measurements are in
 [PHASE-2-IMPLEMENTATION.md](PHASE-2-IMPLEMENTATION.md) and [PHASE-3-IMPLEMENTATION.md](PHASE-3-IMPLEMENTATION.md).
 
-- Schema version 7. Migrations 5–7 were run only on disposable copies of the production snapshot.
-- The suite passed 372 tests (2026-12-21).
-- Verdicts on applicability claims that sorting rewords no longer count. On the production copy 168 facts need `xw verify`
-  for that one claim, and it is withheld until then. That run has not been done.
-- Preview export and QA on the production copy pass: 1,056 pages from 2,117 facts, 2,708 withheld. Export took 43 s and
-  QA 59 s.
+- The production database is at schema version 7 (migrated 2026-12-22 after a backup,
+  `data/xw.sqlite.bak-pre-phase2-verify-2026-12-22`).
+- `xw verify` ran on production on 2026-12-22 (862 facts, two passes): no claim is missing, stale or failed. It judged the
+  1,328 diagram claims (491 supported, 428 partial, 409 unsupported), 169 applicability claims (128, 36, 5) and the 11
+  other missing or failed ones. None of its 1,746 decoys was accepted.
+- Diagram links stored as the parser's whole `[image: URL]` marker are read as the address inside it
+  (`grounding.link_address`), which must still appear in the source. The marker had failed the Phase 1 link check, so 239
+  supported or partial links were withheld. The claim keeps its stored wording, so every verdict above still counts.
+- The suite passed 375 tests (2026-12-23).
+- Preview export and QA on a copy of the verified production database pass in both layouts. Legacy: 1,056 second-gen pages
+  from 2,112 facts, 2,109 withheld (2,289 before the link fix). Distinct links in the two diagram reports rise from 577 to
+  815. The live wiki has 1,041: of the 228 that go, 197 were judged unsupported, 29 fail the source check and 2 belong to
+  a fact that no longer routes to a generation; 2 are new.
+- Open: about 25 confirmed image links have a space in their address (old photo-host album names). `link_grounded` ends an
+  address at a space, so they stay withheld although the source has them.
 - Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.
   As a result, 96 pages lose the `community-consensus` tag and 7 safety specs become marked unconfirmed. Nothing
   newly publishes or is withheld.
 - Task 14 changes only the torque-reference report, which now shows store and drawing comparisons in separate columns.
 
-**Not run:** no production database was written and nothing was published or exported to `wiki/`. There was no live
-crawl, no conditional refresh against a real forum, no GPU or local-LLM run (the verifier was not run on the new
-labelled evidence, and newly kept posts were not extracted), no `wiki-reviewer` round on a new batch, and no
-interactive `xw triage`. No non-preview export ran on a production copy (the snapshot has incomplete work, so `xw export`
-refuses). Tasks 18, 20 and 21 need approval because they involve GPU work, rollout or crawling.
+**Not run:** nothing was published or exported to `wiki/`. There was no live crawl, no conditional refresh against a real
+forum, no extraction (newly kept posts were not extracted), no `wiki-reviewer` round on a new batch, and no interactive
+`xw triage`. No non-preview export ran: `xw export` refuses while production has 1,520 pending chunks and 46 threads in error. Tasks 18, 20 and 21 need approval because they involve GPU work, rollout or crawling.
 
 See the [Phase 1 engineering record](PHASE-1-IMPLEMENTATION.md) for measurements, per-task tests,
 migration and host commands. Keep production on v1. The checked-in reports still contain rejected
 excerpts. Do not publish or index those files. Use a new isolated preview for inspection.
-The main DB requires 1,328 new diagram classifications, six missing judgments and six decoy retries.
+The 1,328 diagram classifications, six missing judgments and six decoy retries the main DB needed were done on 2026-12-22.
 The 1,520 pending chunks and 46 thread errors also remain. No working wiki pages were regenerated.
 The host finished the guarded arm independently. Resume returned complete for all 825 expected claims.
 The new LM Studio response checks still require a host smoke test and two-chunk sample.
