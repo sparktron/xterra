@@ -2269,6 +2269,32 @@ def test_diagram_requires_exact_url_classification_and_partial_mark(cfg, conn, t
     assert url not in page_text(cfg) and url not in (gen2(cfg)/"parts_diagrams.md").read_text()
 
 
+def test_a_diagram_link_stored_as_an_image_marker_publishes_its_address_on_the_verdict_it_has(cfg, conn, tmp_path):
+    from xw.identity import invalid
+    from xw.schemas import Fact
+    from xw.verify import shown_claims
+    good, vague, absent = (f"https://example.invalid/{n}.png" for n in ("exploded", "photo", "invented"))
+    add_notes(cfg, conn, tmp_path, [("a", f"{NOTE_A} [image: {good}] [image: {vague}]", "alice")])
+    links = [f"[image: {u}]" for u in (good, vague, absent)]
+    extract_and_verify(cfg, conn, [("83 ft-lb", {"facts": [arm_fact(diagram_links=links)]})],
+                       verifier=FakeVerifier(cfg, partial=(vague,)))
+    raw, text = conn.execute("SELECT f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id").fetchone()
+    # the claim keeps the stored wording: rewording it would expire every verdict already given on one of these links
+    claims = dict(shown_claims(Fact.model_validate_json(raw), text))
+    assert [claims[f"diagram:{i}"].endswith(u) for i, u in enumerate(links)] == [True] * 3
+    assert not invalid(conn, cfg.verify.consensus_runs)
+    # even a verifier that accepts an address the source never gives cannot publish it
+    conn.execute("UPDATE verdicts SET verdict='supported' WHERE claim_key='diagram:2'")
+    export(cfg, conn)
+    for page in (page_text(cfg), (gen2(cfg) / "parts_diagrams.md").read_text()):
+        assert f"- {good} [" in page and f"- [Partial] {vague} [" in page
+        assert "[image:" not in page and absent not in page
+    assert not check_wiki(cfg, conn)
+    queued = {i["id"].split(":", 1)[1]: i["claim"] for b in export_review(cfg, conn, TopicIndex(cfg.topics))
+              for i in json.loads(b.read_text())["items"]}
+    assert queued["diagram:1"] == claims["diagram:1"] and "diagram:2" not in queued
+
+
 def test_deterministic_checks_cover_ancillary_claims():
     from xw.schemas import Fact
     from xw.grounding import ground_fact
