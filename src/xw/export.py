@@ -44,7 +44,7 @@ from . import corrections
 from .config import Config
 from .crawl import is_guide_chunk
 from .evidence import CITED, select
-from .grounding import clean_field, component_evidence, component_match, ground_fact, canonical_trim, safety_values, sort_applicability, unit_grounded
+from .grounding import clean_field, component_evidence, component_match, ground_fact, canonical_trim, link_address, safety_values, sort_applicability, unit_grounded
 from .schemas import Fact
 from .topics import DEFAULT_GENERATION, Topic, TopicIndex, slugify
 from . import generations, known_facts, publish, spec_compare
@@ -509,7 +509,7 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
             v["manufacturer"] = v["manufacturer"] or r.source_type == "manufacturer"
             slot["safety"] = slot["safety"] or is_safety(s.value, s.unit, s.safety_critical, s.item)
 
-        for i, u in enumerate(f.diagram_links):
+        for i, u in enumerate(map(link_address, f.diagram_links)):
             ok, tag, why = gate(r, f"diagram:{i}", policy)
             if g["diagrams"][i] and ok:
                 diagrams.append((u, sid, tag == PARTIAL))
@@ -1353,7 +1353,7 @@ def build_diagram_report(rows: list[FactRow], topics: TopicIndex, g: Generation,
     withheld = []
     for row in rows:
         title = page_topic(row, topics, g.id).title
-        for i, url in enumerate(row.fact.diagram_links):
+        for i, url in enumerate(map(link_address, row.fact.diagram_links)):
             ok, tag, why = gate(row, f"diagram:{i}", policy)
             if row.grounding["diagrams"][i] and ok:
                 items.add((title, url, row.sid, tag == PARTIAL))

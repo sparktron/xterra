@@ -68,6 +68,10 @@ The local model is not trusted. Each item names the guarding test, or says none 
   model's `evidence` quote is not a gate, it only helps the verifier and reviewer find the value
   (`test_a_value_needs_to_be_in_the_source_not_the_models_quote`,
   `test_a_value_with_a_paraphrased_or_missing_quote_publishes_and_a_wrong_value_does_not`).
+  A diagram link stored as the parser's `[image: URL]` marker is checked and published as the address inside it
+  (`grounding.link_address`); its claim keeps the stored wording, because rewording it would expire its verdict. Tests:
+  `test_a_marked_image_link_still_needs_its_address_in_the_source`,
+  `test_a_diagram_link_stored_as_an_image_marker_publishes_its_address_on_the_verdict_it_has`.
   `ground_fact` returns lists index-aligned with the fact's lists; a new list field on `Fact` needs a matching
   entry. `export.load_rows` recomputes grounding from chunk text on every export (`facts.grounding_json` is not read),
   so a tightened rule applies to old facts. Tests: `tests/test_grounding.py`.
