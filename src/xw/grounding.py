@@ -237,16 +237,25 @@ def dtc_grounded(code: str, text: str) -> bool:
     return re.search(rf"(?<![0-9a-z]){re.escape(code)}(?![0-9a-z])", text, re.I) is not None
 
 
+# one address with spaces in its path (old photo hosts put album names there); never two addresses side by side
+_SPACED_ADDRESS = r"""https?://[^\s<>"'\[\]()/]+/[^\s<>"'\[\]()]*(?: +(?!https?://)[^\s<>"'\[\]()]+)+"""
+
+
 def link_address(link: str) -> str:
     """The address in a stored diagram link. The parser writes a post's image as `[image: URL]` and the model often returns
-    the whole marker; anything that is not exactly one marker around one address comes back unchanged. The address still
-    has to pass `link_grounded`. A claim keeps the stored wording, so the verdicts already given on it still count."""
-    marker = re.fullmatch(r"\s*\[image:\s*(https?://[^\s\[\]]+)\s*\]\s*", link)
-    return marker[1] if marker else link
+    the whole marker; anything that is not exactly one marker around one address comes back unchanged, except that a space
+    inside an address becomes `%20`, because a raw one would break the published link. The address still has to pass
+    `link_grounded`. A claim keeps the stored wording, so the verdicts already given on it still count."""
+    marker = re.fullmatch(rf"\s*\[image:\s*(https?://[^\s\[\]]+|{_SPACED_ADDRESS})\s*\]\s*", link)
+    address = marker[1] if marker else link
+    return address.replace(" ", "%20") if re.fullmatch(_SPACED_ADDRESS, address) else address
 
 
 def link_grounded(url: str, text: str) -> bool:
+    """`url` is exactly an address the source gives. An address ends at a space, except inside an `[image: URL]` marker,
+    whose brackets show where it ends: there the whole address counts, written with `%20`, and a piece of it does not."""
     from urllib.parse import urlsplit
+    text = re.sub(rf"\[image: {_SPACED_ADDRESS}\]", lambda m: "[image: " + m[0][8:].replace(" ", "%20"), text)
     try:
         parsed = urlsplit(url)
         if parsed.scheme not in ("http", "https") or not parsed.hostname or parsed.username is not None:

@@ -2295,6 +2295,29 @@ def test_a_diagram_link_stored_as_an_image_marker_publishes_its_address_on_the_v
     assert queued["diagram:1"] == claims["diagram:1"] and "diagram:2" not in queued
 
 
+def test_a_diagram_address_with_a_space_publishes_encoded_on_the_verdict_it_has(cfg, conn, tmp_path):
+    from xw.identity import invalid
+    from xw.schemas import Fact
+    from xw.verify import shown_claims
+    good, vague, refused, absent = (f"https://example.invalid/my album/{n}.png" for n in ("a 1", "b 2", "c 3", "d 4"))
+    add_notes(cfg, conn, tmp_path, [("a", NOTE_A + "".join(f" [image: {u}]" for u in (good, vague, refused)), "alice")])
+    links = [good, f"[image: {vague}]", refused, absent]
+    extract_and_verify(cfg, conn, [("83 ft-lb", {"facts": [arm_fact(diagram_links=links)]})],
+                       verifier=FakeVerifier(cfg, partial=(vague,)))
+    raw, text = conn.execute("SELECT f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id").fetchone()
+    claims = dict(shown_claims(Fact.model_validate_json(raw), text))
+    assert all(claims[f"diagram:{i}"].endswith(u) for i, u in enumerate(links))   # the stored wording: verdicts stay valid
+    assert not invalid(conn, cfg.verify.consensus_runs)
+    conn.execute("UPDATE verdicts SET verdict='unsupported' WHERE claim_key='diagram:2'")
+    conn.execute("UPDATE verdicts SET verdict='supported' WHERE claim_key='diagram:3'")
+    export(cfg, conn)
+    for page in (page_text(cfg), (gen2(cfg) / "parts_diagrams.md").read_text()):
+        assert "- https://example.invalid/my%20album/a%201.png [" in page
+        assert "- [Partial] https://example.invalid/my%20album/b%202.png [" in page
+        assert "my album" not in page and "c%203" not in page and "d%204" not in page
+    assert not check_wiki(cfg, conn)
+
+
 def test_deterministic_checks_cover_ancillary_claims():
     from xw.schemas import Fact
     from xw.grounding import ground_fact
