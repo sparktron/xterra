@@ -65,6 +65,22 @@ def test_an_image_address_with_a_space_is_grounded_only_as_a_whole_marker_and_pu
     assert not link_grounded("https://x.invalid/a.png%20https://x.invalid/b.png", two)
 
 
+def test_an_image_address_with_a_parenthesis_is_grounded_only_as_a_whole_marker():
+    """Three links the verifier confirmed were withheld because the check ended every address at a parenthesis. A marker's
+    brackets show where its address ends; in prose a parenthesis may belong to the sentence, so nothing changes there."""
+    text = ("[image: https://x.invalid/$(KG,!os~~60_35.JPG] [image: https://x.invalid/s/T2)!,Gf.JPG] "
+            "[image: https://x.invalid/t.html?f=(3=SE;4=5AT)/] (see https://x.invalid/plain) https://x.invalid/list+(o2)+x")
+    whole = ["https://x.invalid/$(KG,!os~~60_35.JPG", "https://x.invalid/s/T2)!,Gf.JPG", "https://x.invalid/t.html?f=(3=SE;4=5AT)/"]
+    wrong = ["https://x.invalid/$", "https://x.invalid/s/T2", "https://x.invalid/t.html?f=", "https://x.invalid/$(KG",
+             "https://x.invalid/t.html?f=(3=SE;4=5AT)", "https://x.invalid/$(KG,!os~~60_36.JPG", "https://x.invalid/$KG,!os~~60_35.JPG",
+             "https://x.invalid/list+(o2)+x", "https://x.invalid/plain)", "https://x.invalid/s/T2)!,Gf.JPG]"]
+    links = whole + [f"[image: {u}]" for u in whole] + wrong
+    fact = Fact(topic="t", category="repair", diagram_links=links)
+    assert ground_fact(fact, text)["diagrams"] == [True] * 6 + [False] * len(wrong)
+    assert link_grounded("https://x.invalid/plain", text)
+    assert not link_grounded("https://x(y).invalid/a.png", "[image: https://x(y).invalid/a.png]")   # not a host name
+
+
 def test_a_marked_image_link_still_needs_its_address_in_the_source():
     links = ["[image: https://x.invalid/a.png]", "https://x.invalid/a.png",
              "[image: https://x.invalid/b.png]", "[image: https://x.invalid/a.pn]", "[image: https://x.invalid/a.png?big]",

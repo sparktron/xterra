@@ -23,13 +23,16 @@ with whole-set validation and a withheld-text leak check (19). Details, tests an
   `[image: URL]` marker, and publishes with `%20` for each space. A piece of such an address does not count, nor does a
   spaced address outside a marker. This recovers the 25 confirmed links (24 distinct) the check had cut at the space; the
   verdicts did not change, and 2 more that were judged unsupported stay withheld.
-- The suite passed 377 tests (2026-12-23).
+- An image address with parentheses counts the same way: the whole address inside a source marker, published as written.
+  In running text an address still ends at a parenthesis. This recovers 3 more confirmed links, verdicts unchanged.
+- The suite passed 379 tests (2026-12-24).
 - Preview export and QA on a copy of the verified production database pass in both layouts. Legacy: 1,056 second-gen pages
-  from 2,112 facts, 2,090 withheld (2,289 before the two link fixes). Distinct links in the two diagram reports rise from
-  577 to 839. The live wiki has 1,056 (counting a spaced address whole; an earlier count of 1,041 cut it at the space): of
-  the 219 that go, 206 were judged unsupported, 11 fail the source check and 2 belong to a fact that no longer routes to
+  from 2,112 facts, 2,089 withheld (2,289 before the link fixes). Distinct links in the two diagram reports rise from
+  577 to 842. The live wiki has 1,056 (counting a spaced address whole; an earlier count of 1,041 cut it at the space): of
+  the 216 that go, 206 were judged unsupported, 8 fail the source check and 2 belong to a fact that no longer routes to
   a generation; 2 are new.
-- Open: of those 11, 3 are confirmed links the source gives in full, but `link_grounded` ends an address at a bracket.
+- One of those 8 has a parenthesis too, but it is a forum-shortened address (`...`) in running text that would not open,
+  so it stays withheld.
 - Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.
   As a result, 96 pages lose the `community-consensus` tag and 7 safety specs become marked unconfirmed. Nothing
   newly publishes or is withheld.

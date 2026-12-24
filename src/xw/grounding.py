@@ -239,6 +239,8 @@ def dtc_grounded(code: str, text: str) -> bool:
 
 # one address with spaces in its path (old photo hosts put album names there); never two addresses side by side
 _SPACED_ADDRESS = r"""https?://[^\s<>"'\[\]()/]+/[^\s<>"'\[\]()]*(?: +(?!https?://)[^\s<>"'\[\]()]+)+"""
+# the parser's image marker, whole: its brackets show where an address with spaces or parentheses ends
+_IMAGE_MARKER = re.compile(rf"""\[image: ({_SPACED_ADDRESS}|https?://[^\s<>"'\[\]()/]+/[^\s<>"'\[\]]*)\]""")
 
 
 def link_address(link: str) -> str:
@@ -252,17 +254,18 @@ def link_address(link: str) -> str:
 
 
 def link_grounded(url: str, text: str) -> bool:
-    """`url` is exactly an address the source gives. An address ends at a space, except inside an `[image: URL]` marker,
-    whose brackets show where it ends: there the whole address counts, written with `%20`, and a piece of it does not."""
+    """`url` is exactly an address the source gives. In prose an address ends at a space or parenthesis; inside an
+    `[image: URL]` marker only the whole address counts (each space written `%20`), and a piece of it does not."""
     from urllib.parse import urlsplit
-    text = re.sub(rf"\[image: {_SPACED_ADDRESS}\]", lambda m: "[image: " + m[0][8:].replace(" ", "%20"), text)
     try:
         parsed = urlsplit(url)
         if parsed.scheme not in ("http", "https") or not parsed.hostname or parsed.username is not None:
             return False
     except ValueError:
         return False
-    return url in re.findall(r"""(?<![\w/])https?://[^\s<>"'\[\]()]+""", text)
+    if url in (address.replace(" ", "%20") for address in _IMAGE_MARKER.findall(text)):
+        return True
+    return url in re.findall(r"""(?<![\w/])https?://[^\s<>"'\[\]()]+""", _IMAGE_MARKER.sub(" ", text))
 
 
 def spec_value_grounded(spec, text: str) -> bool:
