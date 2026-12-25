@@ -72,6 +72,12 @@ The local model is not trusted. Each item names the guarding test, or says none 
   (`grounding.link_address`); its claim keeps the stored wording, because rewording it would expire its verdict. Tests:
   `test_a_marked_image_link_still_needs_its_address_in_the_source`,
   `test_a_diagram_link_stored_as_an_image_marker_publishes_its_address_on_the_verdict_it_has`.
+  An address with spaces or parentheses counts only as the whole address inside a source marker; a space publishes as
+  `%20`. Tests:
+  `test_an_image_address_with_a_space_is_grounded_only_as_a_whole_marker_and_publishes_encoded`,
+  `test_a_diagram_address_with_a_space_publishes_encoded_on_the_verdict_it_has`,
+  `test_an_image_address_with_a_parenthesis_is_grounded_only_as_a_whole_marker`,
+  `test_a_diagram_address_with_a_parenthesis_publishes_on_the_verdict_it_has`.
   `ground_fact` returns lists index-aligned with the fact's lists; a new list field on `Fact` needs a matching
   entry. `export.load_rows` recomputes grounding from chunk text on every export (`facts.grounding_json` is not read),
   so a tightened rule applies to old facts. Tests: `tests/test_grounding.py`.

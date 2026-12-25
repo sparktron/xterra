@@ -237,15 +237,25 @@ def dtc_grounded(code: str, text: str) -> bool:
     return re.search(rf"(?<![0-9a-z]){re.escape(code)}(?![0-9a-z])", text, re.I) is not None
 
 
+# one address with spaces in its path (old photo hosts put album names there); never two addresses side by side
+_SPACED_ADDRESS = r"""https?://[^\s<>"'\[\]()/]+/[^\s<>"'\[\]()]*(?: +(?!https?://)[^\s<>"'\[\]()]+)+"""
+# the parser's image marker, whole: its brackets show where an address with spaces or parentheses ends
+_IMAGE_MARKER = re.compile(rf"""\[image: ({_SPACED_ADDRESS}|https?://[^\s<>"'\[\]()/]+/[^\s<>"'\[\]]*)\]""")
+
+
 def link_address(link: str) -> str:
     """The address in a stored diagram link. The parser writes a post's image as `[image: URL]` and the model often returns
-    the whole marker; anything that is not exactly one marker around one address comes back unchanged. The address still
-    has to pass `link_grounded`. A claim keeps the stored wording, so the verdicts already given on it still count."""
-    marker = re.fullmatch(r"\s*\[image:\s*(https?://[^\s\[\]]+)\s*\]\s*", link)
-    return marker[1] if marker else link
+    the whole marker; anything that is not exactly one marker around one address comes back unchanged, except that a space
+    inside an address becomes `%20`, because a raw one would break the published link. The address still has to pass
+    `link_grounded`. A claim keeps the stored wording, so the verdicts already given on it still count."""
+    marker = re.fullmatch(rf"\s*\[image:\s*(https?://[^\s\[\]]+|{_SPACED_ADDRESS})\s*\]\s*", link)
+    address = marker[1] if marker else link
+    return address.replace(" ", "%20") if re.fullmatch(_SPACED_ADDRESS, address) else address
 
 
 def link_grounded(url: str, text: str) -> bool:
+    """`url` is exactly an address the source gives. In prose an address ends at a space or parenthesis; inside an
+    `[image: URL]` marker only the whole address counts (each space written `%20`), and a piece of it does not."""
     from urllib.parse import urlsplit
     try:
         parsed = urlsplit(url)
@@ -253,7 +263,9 @@ def link_grounded(url: str, text: str) -> bool:
             return False
     except ValueError:
         return False
-    return url in re.findall(r"""(?<![\w/])https?://[^\s<>"'\[\]()]+""", text)
+    if url in (address.replace(" ", "%20") for address in _IMAGE_MARKER.findall(text)):
+        return True
+    return url in re.findall(r"""(?<![\w/])https?://[^\s<>"'\[\]()]+""", _IMAGE_MARKER.sub(" ", text))
 
 
 def spec_value_grounded(spec, text: str) -> bool:

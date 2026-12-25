@@ -41,8 +41,44 @@ def test_an_image_marker_is_read_as_the_address_inside_it():
     assert link_address(" [image:https://x.invalid/a.png ] ") == "https://x.invalid/a.png"
     for other in ("https://x.invalid/a.png", "[image: URL]", "[image: Mufflers for details]", "[image: javascript:bad]",
                   "see [image: https://x.invalid/a.png]", "[image: https://x.invalid/a.png] and more",
-                  "[image: https://x.invalid/a b.png]", "[image: https://x.invalid/a.png https://x.invalid/b.png]"):
+                  "https://x.invalid/a.png (the good one)", "page EC-91 of the manual", "https://x invalid/a.png",
+                  "[image: https://x.invalid/a.png https://x.invalid/b.png]"):
         assert link_address(other) == other
+
+
+def test_an_image_address_with_a_space_is_grounded_only_as_a_whole_marker_and_publishes_encoded():
+    """Old photo hosts put album names in the address. 25 links the verifier confirmed were withheld because the check
+    ended every address at a space; a raw space would also break the published link, so the space becomes %20."""
+    text = "Wiring: [image: https://x.invalid/switch install/a b.png] and see https://x.invalid/plain c.png for more"
+    encoded = "https://x.invalid/switch%20install/a%20b.png"
+    assert link_address("https://x.invalid/switch install/a b.png") == encoded
+    assert link_address("[image: https://x.invalid/switch install/a b.png]") == encoded
+    links = ["https://x.invalid/switch install/a b.png", "[image: https://x.invalid/switch install/a b.png]", encoded,
+             "https://x.invalid/switch", "https://x.invalid/switch install/a", "https://x.invalid/switch install/a c.png",
+             "https://x.invalid/switch install/a b.png?big", "https://x.invalid/switchinstall/ab.png",
+             "https://x.invalid/plain c.png"]      # outside a marker nothing says where a spaced address ends
+    fact = Fact(topic="t", category="repair", diagram_links=links)
+    assert ground_fact(fact, text)["diagrams"] == [True] * 3 + [False] * 6
+    assert not link_grounded(links[0], text)       # `qa` refuses a published address that still holds a raw space
+    assert link_grounded("https://x.invalid/plain", text)
+    two = "[image: https://x.invalid/a.png https://x.invalid/b.png]"
+    assert not link_grounded("https://x.invalid/a.png%20https://x.invalid/b.png", two)
+
+
+def test_an_image_address_with_a_parenthesis_is_grounded_only_as_a_whole_marker():
+    """Three links the verifier confirmed were withheld because the check ended every address at a parenthesis. A marker's
+    brackets show where its address ends; in prose a parenthesis may belong to the sentence, so nothing changes there."""
+    text = ("[image: https://x.invalid/$(KG,!os~~60_35.JPG] [image: https://x.invalid/s/T2)!,Gf.JPG] "
+            "[image: https://x.invalid/t.html?f=(3=SE;4=5AT)/] (see https://x.invalid/plain) https://x.invalid/list+(o2)+x")
+    whole = ["https://x.invalid/$(KG,!os~~60_35.JPG", "https://x.invalid/s/T2)!,Gf.JPG", "https://x.invalid/t.html?f=(3=SE;4=5AT)/"]
+    wrong = ["https://x.invalid/$", "https://x.invalid/s/T2", "https://x.invalid/t.html?f=", "https://x.invalid/$(KG",
+             "https://x.invalid/t.html?f=(3=SE;4=5AT)", "https://x.invalid/$(KG,!os~~60_36.JPG", "https://x.invalid/$KG,!os~~60_35.JPG",
+             "https://x.invalid/list+(o2)+x", "https://x.invalid/plain)", "https://x.invalid/s/T2)!,Gf.JPG]"]
+    links = whole + [f"[image: {u}]" for u in whole] + wrong
+    fact = Fact(topic="t", category="repair", diagram_links=links)
+    assert ground_fact(fact, text)["diagrams"] == [True] * 6 + [False] * len(wrong)
+    assert link_grounded("https://x.invalid/plain", text)
+    assert not link_grounded("https://x(y).invalid/a.png", "[image: https://x(y).invalid/a.png]")   # not a host name
 
 
 def test_a_marked_image_link_still_needs_its_address_in_the_source():
