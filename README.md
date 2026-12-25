@@ -68,7 +68,9 @@ usable pages in both recorded The New X attempts. See the [crawl and ingestion g
 The second generation's reference section, `wiki/second-gen/vehicle/` (each generation has its own `vehicle/`), holds pages written by hand rather than extracted: one page per model year (2005-2015) plus trims, paint codes, dimensions, engine and drivetrain, fuel economy, fluids, oil change, maintenance schedule, part numbers, recalls and VIN decoding. Sources are Nissan press kits, owner's manuals and maintenance schedules, EPA, NHTSA, and paint and parts catalogs. `xw export` leaves these pages alone and links their hub from the top of the section's `index.md`; `xw qa` fails if a line on them states a number without citing a source listed on that page or marking it `[Unverified]`.
 
 ## Commands
-`init doctor status discover harvest extract ingest summarize verify export review-export review-apply triage qa run reset-source`
+`init doctor status discover harvest extract ingest summarize verify export review-export review-apply triage qa run reset-source retry-errors`
+
+`xw retry-errors` puts threads whose download failed back in the queue (`--dry-run` lists them, `--source` and `--limit` narrow it); the next `xw harvest` downloads them.
 
 ## Legal
 Honors rate limits and never circumvents paywalls or blocks (401/402/403 hard stop). robots.txt checking is off by default (`respect_robots` in settings.yaml) — re-enable it before crawling a site that asks you not to. Forum text is others' content: the wiki publishes paraphrased facts with source links, not copies. Check each site's terms.
