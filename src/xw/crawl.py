@@ -415,6 +415,24 @@ def store_thread(cfg: Config, conn: sqlite3.Connection, thread_id: int, title: s
     return len(chunks)
 
 
+def requeue_failed(conn: sqlite3.Connection, source: str | None = None, limit: int | None = None,
+                   dry_run: bool = False) -> list[sqlite3.Row]:
+    """Put threads whose download failed back in the queue, in harvest order, and return them as they were. `harvest`
+    reads only queued threads, so without this a failed download is never tried again. A thread that stored text, one
+    that failed in extraction, a skipped one, and a blocked or disabled source are left alone. Makes no request."""
+    rows = conn.execute(
+        "SELECT t.* FROM threads t JOIN sources s ON s.id=t.source_id WHERE t.status='error' "
+        "AND t.error NOT LIKE 'extraction failed%' AND s.enabled=1 AND s.status != 'blocked' "
+        "AND NOT EXISTS (SELECT 1 FROM chunks c WHERE c.thread_id=t.id) AND (? IS NULL OR t.source_id=?) "
+        "ORDER BY s.rank, t.priority, t.views DESC, t.id LIMIT ?",
+        (source, source, -1 if limit is None else limit)).fetchall()
+    if not dry_run:
+        conn.executemany("UPDATE threads SET status='queued', error='' WHERE id=? AND status='error'",
+                         [(r["id"],) for r in rows])
+        conn.commit()
+    return rows
+
+
 def harvest(cfg: Config, conn: sqlite3.Connection, fetcher: Fetcher, source: sqlite3.Row, limit: int | None = None,
             log: Log = print) -> int:
     """Read queued threads page by page. A thread is stored only as a whole reading: a page that fails after the
