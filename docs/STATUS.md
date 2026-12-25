@@ -17,14 +17,22 @@ with whole-set validation and a withheld-text leak check (19). Details, tests an
   other missing or failed ones. None of its 1,746 decoys was accepted.
 - Diagram links stored as the parser's whole `[image: URL]` marker are read as the address inside it
   (`grounding.link_address`), which must still appear in the source. The marker had failed the Phase 1 link check, so 239
-  supported or partial links were withheld. The claim keeps its stored wording, so every verdict above still counts.
-- The suite passed 375 tests (2026-12-23).
+  supported or partial links were withheld (merged in PR 28). The claim keeps its stored wording, so every verdict above
+  still counts.
+- An image address with spaces (old photo-host album names) counts when it is the whole address inside a source
+  `[image: URL]` marker, and publishes with `%20` for each space. A piece of such an address does not count, nor does a
+  spaced address outside a marker. This recovers the 25 confirmed links (24 distinct) the check had cut at the space; the
+  verdicts did not change, and 2 more that were judged unsupported stay withheld.
+- An image address with parentheses counts the same way: the whole address inside a source marker, published as written.
+  In running text an address still ends at a parenthesis. This recovers 3 more confirmed links, verdicts unchanged.
+- The suite passed 379 tests (2026-12-24).
 - Preview export and QA on a copy of the verified production database pass in both layouts. Legacy: 1,056 second-gen pages
-  from 2,112 facts, 2,109 withheld (2,289 before the link fix). Distinct links in the two diagram reports rise from 577 to
-  815. The live wiki has 1,041: of the 228 that go, 197 were judged unsupported, 29 fail the source check and 2 belong to
-  a fact that no longer routes to a generation; 2 are new.
-- Open: about 25 confirmed image links have a space in their address (old photo-host album names). `link_grounded` ends an
-  address at a space, so they stay withheld although the source has them.
+  from 2,112 facts, 2,089 withheld (2,289 before the link fixes). Distinct links in the two diagram reports rise from
+  577 to 842. The live wiki has 1,056 (counting a spaced address whole; an earlier count of 1,041 cut it at the space): of
+  the 216 that go, 206 were judged unsupported, 8 fail the source check and 2 belong to a fact that no longer routes to
+  a generation; 2 are new.
+- One of those 8 has a parenthesis too, but it is a forum-shortened address (`...`) in running text that would not open,
+  so it stays withheld.
 - Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.
   As a result, 96 pages lose the `community-consensus` tag and 7 safety specs become marked unconfirmed. Nothing
   newly publishes or is withheld.
