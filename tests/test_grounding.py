@@ -1,3 +1,5 @@
+import pytest
+
 from xw.grounding import (dtc_grounded, grounded_terms, ground_fact, has_long_overlap, link_address, link_grounded,
                           number_tokens,
                           part_grounded, spec_grounded, spec_value_grounded)
@@ -41,7 +43,7 @@ def test_an_image_marker_is_read_as_the_address_inside_it():
     assert link_address(" [image:https://x.invalid/a.png ] ") == "https://x.invalid/a.png"
     for other in ("https://x.invalid/a.png", "[image: URL]", "[image: Mufflers for details]", "[image: javascript:bad]",
                   "see [image: https://x.invalid/a.png]", "[image: https://x.invalid/a.png] and more",
-                  "https://x.invalid/a.png (the good one)", "page EC-91 of the manual", "https://x invalid/a.png",
+                  "page EC-91 of the manual", "https://x invalid/a.png",
                   "[image: https://x.invalid/a.png https://x.invalid/b.png]"):
         assert link_address(other) == other
 
@@ -61,6 +63,8 @@ def test_an_image_address_with_a_space_is_grounded_only_as_a_whole_marker_and_pu
     assert ground_fact(fact, text)["diagrams"] == [True] * 3 + [False] * 6
     assert not link_grounded(links[0], text)       # `qa` refuses a published address that still holds a raw space
     assert link_grounded("https://x.invalid/plain", text)
+    annotation = "https://x.invalid/a.png (the good one)"
+    assert not link_grounded(link_address(annotation), annotation)
     two = "[image: https://x.invalid/a.png https://x.invalid/b.png]"
     assert not link_grounded("https://x.invalid/a.png%20https://x.invalid/b.png", two)
 
@@ -79,6 +83,66 @@ def test_an_image_address_with_a_parenthesis_is_grounded_only_as_a_whole_marker(
     assert ground_fact(fact, text)["diagrams"] == [True] * 6 + [False] * len(wrong)
     assert link_grounded("https://x.invalid/plain", text)
     assert not link_grounded("https://x(y).invalid/a.png", "[image: https://x(y).invalid/a.png]")   # not a host name
+
+
+@pytest.mark.parametrize("address", [
+    "https://x.invalid/my album/photo(1).png",
+    "https://x.invalid/a (broken.png",
+    "https://x.invalid/a b).png",
+    "https://x.invalid?photo=(front)",
+])
+@pytest.mark.parametrize("padding", ["", " ", "  "])
+def test_combined_image_address_requires_the_complete_marker(address, padding):
+    encoded = address.replace(" ", "%20")
+    text = f"[image:{padding}{address}{padding}]"
+    for candidate in (address, text, encoded):
+        assert link_address(candidate) == encoded
+        assert link_grounded(link_address(candidate), text)
+    truncated = address.split(" ")[0].split("(")[0].split(")")[0]
+    assert not link_grounded(truncated, text)
+    assert not link_grounded(encoded, f"In prose: {address}")
+    assert link_grounded(truncated, f"In prose: {address}")
+    # A separate, legitimate occurrence of the shorter URL is still evidence.
+    assert link_grounded(truncated, f"{text} See {truncated} for more.")
+
+
+@pytest.mark.parametrize("marker", [
+    "[image: https://x.invalid/a.png https://y.invalid/b.png]",
+    "[image: https://x.invalid/a.png HTTPS://y.invalid/b.png]",
+    "[image: https://x.invalid/a.png HtTp://y.invalid/b.png]",
+    "[image: https://x.invalid/a.png ftp://y.invalid/b.png]",
+    "[image: https://x.invalid/a.png //y.invalid/b.png]",
+    "[image: \nhttps://x.invalid/a.png https://y.invalid/b.png]",
+    "[image: https://x.invalid/a.png [extra] https://y.invalid/b.png]",
+    "[image: https://x.invalid/a.png\t https://y.invalid/b.png]",
+    "[image: https://x.invalid/a.png \"remark\"]",
+])
+def test_invalid_marker_cannot_supply_prose_fragments(marker):
+    assert link_address(marker) == marker
+    for url in ("https://x.invalid/a.png", "https://y.invalid/b.png",
+                "https://x.invalid/a.png%20HTTPS://y.invalid/b.png"):
+        assert not link_grounded(url, marker)
+    separate = "https://z.invalid/okay.png"
+    assert link_grounded(separate, marker + "\nSee " + separate)
+
+
+def test_unclosed_marker_masks_ambiguous_text():
+    before = "https://z.invalid/before.png"
+    text = f"{before} [image: https://x.invalid/a.png\nhttps://y.invalid/b.png"
+    assert link_grounded(before, text)
+    assert not link_grounded("https://x.invalid/a.png", text)
+    assert not link_grounded("https://y.invalid/b.png", text)
+
+
+def test_parser_image_with_combined_punctuation_grounds_as_whole():
+    from bs4 import BeautifulSoup
+    from xw.parse.base import html_to_text
+
+    node = BeautifulSoup('<div><img src="https://x.invalid/my album/photo(1).png"></div>', "lxml").div
+    text = html_to_text(node, "https://forum.invalid/thread")
+    assert "[image: https://x.invalid/my album/photo(1).png]" in text
+    assert link_grounded("https://x.invalid/my%20album/photo(1).png", text)
+    assert not link_grounded("https://x.invalid/my", text)
 
 
 def test_a_marked_image_link_still_needs_its_address_in_the_source():
