@@ -23,6 +23,8 @@ def test_inventory_preserves_duplicate_sources_and_resolves_threads(tmp_path):
     second.write_text(
         "## Service\n\n- https://example.org/A%20B.png#note [t2]\n- page EC-89 [t2]\n"
     )
+    with second.open("a") as file:
+        file.write("- [Partial] <https://example.org/A%20B.png> [t2]\n")
     (tmp_path / "data").mkdir()
     with sqlite3.connect(tmp_path / "data/xw.sqlite") as db:
         db.execute("CREATE TABLE threads(id INTEGER PRIMARY KEY, url TEXT)")
@@ -32,7 +34,7 @@ def test_inventory_preserves_duplicate_sources_and_resolves_threads(tmp_path):
     entries, unresolved = archive_images.inventory(tmp_path)
     assert list(entries) == ["https://example.org/A%20B.png"]
     assert [entry["threads"][0]["url"] for entry in next(iter(entries.values()))] == [
-        "https://forum.example/one", "https://forum.example/two",
+        "https://forum.example/one", "https://forum.example/two", "https://forum.example/two",
     ]
     assert unresolved[0]["listed_as"] == "page EC-89"
 
