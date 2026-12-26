@@ -33,20 +33,27 @@ with whole-set validation and a withheld-text leak check (19). Details, tests an
   a generation; 2 are new.
 - One of those 8 has a parenthesis too, but it is a forum-shortened address (`...`) in running text that would not open,
   so it stays withheld.
+- The 46 threads in error were read on 2026-12-25, after a backup (`data/xw.sqlite.bak-pre-retry-errors-2026-12-25`). Each had
+  failed on one dropped connection, before the fetcher retried those (Task 10). `xw retry-errors` puts threads whose download
+  failed back in the queue; `xw harvest` then read all 46 (49 pages, 48 new pending chunks), each with as many posts as the
+  forum listing gave. No thread is in error now. No fact or verdict changed. Tests: `tests/test_retry_errors.py`; the suite
+  passed 387.
+- `xw status` still shows `xterranation` as `failed` ("thread or chunk error"), set by the first trial harvest while other
+  threads were still in error. A harvest that ends clean does not clear an earlier status; the next `xw run` sets it again.
 - Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.
   As a result, 96 pages lose the `community-consensus` tag and 7 safety specs become marked unconfirmed. Nothing
   newly publishes or is withheld.
 - Task 14 changes only the torque-reference report, which now shows store and drawing comparisons in separate columns.
 
-**Not run:** nothing was published or exported to `wiki/`. There was no live crawl, no conditional refresh against a real
+**Not run:** nothing was published or exported to `wiki/`. There was no live crawl beyond those 46 threads, no conditional refresh against a real
 forum, no extraction (newly kept posts were not extracted), no `wiki-reviewer` round on a new batch, and no interactive
-`xw triage`. No non-preview export ran: `xw export` refuses while production has 1,520 pending chunks and 46 threads in error. Tasks 18, 20 and 21 need approval because they involve GPU work, rollout or crawling.
+`xw triage`. No non-preview export ran: `xw export` refuses while production has 1,568 pending chunks. Tasks 18, 20 and 21 need approval because they involve GPU work, rollout or crawling.
 
 See the [Phase 1 engineering record](PHASE-1-IMPLEMENTATION.md) for measurements, per-task tests,
 migration and host commands. Keep production on v1. The checked-in reports still contain rejected
 excerpts. Do not publish or index those files. Use a new isolated preview for inspection.
 The 1,328 diagram classifications, six missing judgments and six decoy retries the main DB needed were done on 2026-12-22.
-The 1,520 pending chunks and 46 thread errors also remain. No working wiki pages were regenerated.
+The 1,568 pending chunks (1,520 before the 46 failed threads were read) also remain. No working wiki pages were regenerated.
 The host finished the guarded arm independently. Resume returned complete for all 825 expected claims.
 The new LM Studio response checks still require a host smoke test and two-chunk sample.
 The final offline suite passed 250 tests. Both isolated previews passed QA. The 310-fact replay retained 176 topics and 203 procedures with zero of the 40 known excerpts.
