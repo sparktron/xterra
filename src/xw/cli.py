@@ -10,7 +10,7 @@ from pathlib import Path
 
 from . import db, doctor as doctor_mod, manual
 from .config import Config
-from .crawl import SourceInvalid, discover, harvest
+from .crawl import SourceInvalid, discover, harvest, requeue_failed
 from .export import export_all
 from .publish import PublishError
 from .extract import extract_pending, resummarize
@@ -385,6 +385,26 @@ def cmd_reset_source(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_retry_errors(args: argparse.Namespace) -> int:
+    _, conn = _open(args)
+    if args.source and not conn.execute("SELECT 1 FROM sources WHERE id=?", (args.source,)).fetchone():
+        print(f"no such source: {args.source}")
+        return 1
+    rows = requeue_failed(conn, args.source, args.limit, dry_run=args.dry_run)
+    for r in rows:
+        print(f"  t{r['id']} {r['source_id']}: {r['title'][:70]} ({r['error'][:80]})")
+    print(f"{'would requeue' if args.dry_run else 'requeued'} {len(rows)} thread(s)"
+          + ("" if args.dry_run or not rows else "; `xw harvest` downloads them"))
+    return 0
+
+
+def _at_least_one(text: str) -> int:
+    n = int(text)
+    if n < 1:
+        raise argparse.ArgumentTypeError("must be 1 or more")
+    return n
+
+
 def cmd_jobs(args: argparse.Namespace) -> int:
     import json as _json
     from .jobs import record_assignments, routing_report
@@ -483,6 +503,11 @@ def build_parser() -> argparse.ArgumentParser:
     rs = sub.add_parser("reset-source", help="clear blocked status and fetch budget for a source")
     rs.add_argument("source")
     rs.set_defaults(fn=cmd_reset_source)
+    re_ = sub.add_parser("retry-errors", help="requeue threads whose download failed, for the next harvest (no requests)")
+    re_.add_argument("--source")
+    re_.add_argument("--limit", type=_at_least_one, help="requeue at most this many")
+    re_.add_argument("--dry-run", action="store_true", help="only list the threads")
+    re_.set_defaults(fn=cmd_retry_errors)
     return p
 
 
