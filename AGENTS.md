@@ -72,12 +72,20 @@ The local model is not trusted. Each item names the guarding test, or says none 
   (`grounding.link_address`); its claim keeps the stored wording, because rewording it would expire its verdict. Tests:
   `test_a_marked_image_link_still_needs_its_address_in_the_source`,
   `test_a_diagram_link_stored_as_an_image_marker_publishes_its_address_on_the_verdict_it_has`.
-  An address with spaces or parentheses counts only as the whole address inside a source marker; a space publishes as
-  `%20`. Tests:
+  An address with spaces, parentheses or both counts only as the whole address inside a source marker; a space publishes
+  as `%20`. Marker boundaries are identified before URL validation: malformed, nested, multiline and multiple-address
+  markers cannot supply prose URL fragments. An unclosed marker masks the remaining ambiguous text. Running-text URL
+  delimiters are unchanged. Complex addresses render as explicit Markdown autolinks (not bare URLs), without altering
+  the model URL or claim identity; the image archive inventory recognizes that form and the partial label. Tests:
   `test_an_image_address_with_a_space_is_grounded_only_as_a_whole_marker_and_publishes_encoded`,
   `test_a_diagram_address_with_a_space_publishes_encoded_on_the_verdict_it_has`,
   `test_an_image_address_with_a_parenthesis_is_grounded_only_as_a_whole_marker`,
-  `test_a_diagram_address_with_a_parenthesis_publishes_on_the_verdict_it_has`.
+  `test_a_diagram_address_with_a_parenthesis_publishes_on_the_verdict_it_has`,
+  `test_combined_image_address_requires_the_complete_marker`,
+  `test_invalid_marker_cannot_supply_prose_fragments`, `test_unclosed_marker_masks_ambiguous_text`,
+  `test_parser_image_with_combined_punctuation_grounds_as_whole`,
+  `test_complex_diagram_links_render_exact_targets_and_withhold_fragments` (both layouts), and
+  `test_inventory_preserves_duplicate_sources_and_resolves_threads`.
   `ground_fact` returns lists index-aligned with the fact's lists; a new list field on `Fact` needs a matching
   entry. `export.load_rows` recomputes grounding from chunk text on every export (`facts.grounding_json` is not read),
   so a tightened rule applies to old facts. Tests: `tests/test_grounding.py`.

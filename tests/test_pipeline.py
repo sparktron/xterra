@@ -2312,13 +2312,15 @@ def test_a_diagram_address_with_a_space_publishes_encoded_on_the_verdict_it_has(
     conn.execute("UPDATE verdicts SET verdict='supported' WHERE claim_key='diagram:3'")
     export(cfg, conn)
     for page in (page_text(cfg), (gen2(cfg) / "parts_diagrams.md").read_text()):
-        assert "- https://example.invalid/my%20album/a%201.png [" in page
-        assert "- [Partial] https://example.invalid/my%20album/b%202.png [" in page
+        assert "- <https://example.invalid/my%20album/a%201.png> [" in page
+        assert "- [Partial] <https://example.invalid/my%20album/b%202.png> [" in page
         assert "my album" not in page and "c%203" not in page and "d%204" not in page
     assert not check_wiki(cfg, conn)
 
 
 def test_a_diagram_address_with_a_parenthesis_publishes_on_the_verdict_it_has(cfg, conn, tmp_path):
+    from bs4 import BeautifulSoup
+    from markdown_it import MarkdownIt
     from xw.identity import invalid
     from xw.schemas import Fact
     from xw.verify import shown_claims
@@ -2336,11 +2338,54 @@ def test_a_diagram_address_with_a_parenthesis_publishes_on_the_verdict_it_has(cf
     export(cfg, conn)
     report = gen2(cfg) / "parts_diagrams.md"
     for page in (page_text(cfg), report.read_text()):
-        assert f"- {good} [" in page and f"- [Partial] {vague} [" in page
+        assert f"- <{good}> [" in page and f"- [Partial] <{vague}> [" in page
         assert refused not in page and absent not in page
+        hrefs = {a["href"] for a in BeautifulSoup(MarkdownIt("commonmark").render(page), "html.parser").select("a[href]")}
+        assert {good, vague} <= hrefs
     assert not check_wiki(cfg, conn)
     report.write_text(report.read_text().replace(good, "https://example.invalid/$(Kz!~~60.JPG"))
     assert check_wiki(cfg, conn)      # one character off is refused
+
+
+@pytest.mark.parametrize("layout", ["legacy", "jobs"])
+def test_complex_diagram_links_render_exact_targets_and_withhold_fragments(cfg, conn, tmp_path, layout):
+    from bs4 import BeautifulSoup
+    from markdown_it import MarkdownIt
+    from xw.identity import invalid
+    from xw.schemas import Fact
+    from xw.verify import shown_claims
+
+    cfg.raw["export"]["layout"] = layout
+    good = "https://example.invalid/my album/photo(1).png"
+    partial = "https://example.invalid/my album/other).png"
+    refused = "https://example.invalid/my album/refused(.png"
+    truncated = "https://example.invalid/my"
+    invalid_marker = "https://example.invalid/bad.png HTTPS://other.invalid/a.png"
+    links = [good, f"[image: {partial}]", refused, truncated,
+             "https://example.invalid/bad.png", invalid_marker.replace(" ", "%20")]
+    add_notes(cfg, conn, tmp_path, [("a", NOTE_A + "".join(f" [image: {u}]" for u in
+              (good, partial, refused, invalid_marker)), "alice")])
+    extract_and_verify(cfg, conn, [("83 ft-lb", {"facts": [arm_fact(diagram_links=links)]})],
+                       verifier=FakeVerifier(cfg, partial=(partial,)))
+    raw, text = conn.execute("SELECT f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id").fetchone()
+    claims = dict(shown_claims(Fact.model_validate_json(raw), text))
+    assert all(claims[f"diagram:{i}"].endswith(u) for i, u in enumerate(links))
+    assert not invalid(conn, cfg.verify.consensus_runs)
+    conn.execute("UPDATE verdicts SET verdict='unsupported' WHERE claim_key='diagram:2'")
+    conn.execute("UPDATE verdicts SET verdict='supported' WHERE claim_key IN ('diagram:3','diagram:4','diagram:5')")
+    # A stale stored grounding result cannot overrule the recomputed evidence gate.
+    conn.execute("UPDATE facts SET grounding_json='{}'")
+    export(cfg, conn)
+    report = gen2(cfg) / "parts_diagrams.md"
+    expected = {good.replace(" ", "%20"), partial.replace(" ", "%20")}
+    for page in (page_text(cfg), report.read_text()):
+        soup = BeautifulSoup(MarkdownIt("commonmark").render(page), "html.parser")
+        actual = {a["href"] for a in soup.select("a[href]") if a["href"].startswith("https://example.invalid/")}
+        assert actual == expected
+        assert f"- [Partial] <{partial.replace(' ', '%20')}> [" in page
+    assert not check_wiki(cfg, conn)
+    report.write_text(report.read_text().replace(good.replace(" ", "%20"), truncated))
+    assert check_wiki(cfg, conn)
 
 
 def test_deterministic_checks_cover_ancillary_claims():

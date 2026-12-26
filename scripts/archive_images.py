@@ -93,8 +93,11 @@ def inventory(root):
                 continue
             match = ENTRY.fullmatch(line)
             label, citations = match.groups() if match else (line[2:], "")
-            wrapped = label.startswith("[image: ") and label.endswith("]")
-            raw = label[len("[image: "):-1] if wrapped else label
+            raw = label.removeprefix("[Partial] ")
+            if raw.startswith("[image: ") and raw.endswith("]"):
+                raw = raw[len("[image: "):-1]
+            elif raw.startswith("<") and raw.endswith(">"):
+                raw = raw[1:-1]
             url = canonical_url(raw)
             ids = [int(thread_id) for thread_id in re.findall(r"\[t(\d+)\]", citations)]
             reference = {

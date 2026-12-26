@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import functools
 import re
-from typing import Iterable
+from typing import Iterable, Iterator
 
 from .schemas import Fact
 
@@ -237,35 +237,80 @@ def dtc_grounded(code: str, text: str) -> bool:
     return re.search(rf"(?<![0-9a-z]){re.escape(code)}(?![0-9a-z])", text, re.I) is not None
 
 
-# one address with spaces in its path (old photo hosts put album names there); never two addresses side by side
-_SPACED_ADDRESS = r"""https?://[^\s<>"'\[\]()/]+/[^\s<>"'\[\]()]*(?: +(?!https?://)[^\s<>"'\[\]()]+)+"""
-# the parser's image marker, whole: its brackets show where an address with spaces or parentheses ends
-_IMAGE_MARKER = re.compile(rf"""\[image: ({_SPACED_ADDRESS}|https?://[^\s<>"'\[\]()/]+/[^\s<>"'\[\]]*)\]""")
+# Find marker boundaries independently of URL validity, so malformed markers cannot become prose evidence.
+_IMAGE_OPEN = re.compile(r"\[image:")
+_PROSE_ADDRESS = re.compile(r"""(?<![\w/])https?://[^\s<>"'\[\]()]+""")
+_IMAGE_ADDRESS = re.compile(r"""https?://[^\s<>"'\[\]()/\\?#]+(?:[/?#][^\s<>"'\[\]\\]*(?: +[^\s<>"'\[\]\\]+)*)?""")
+_SECOND_ADDRESS = re.compile(r" +(?:[a-z][a-z0-9+.-]*:)?//", re.I)
 
 
-def link_address(link: str) -> str:
-    """The address in a stored diagram link. The parser writes a post's image as `[image: URL]` and the model often returns
-    the whole marker; anything that is not exactly one marker around one address comes back unchanged, except that a space
-    inside an address becomes `%20`, because a raw one would break the published link. The address still has to pass
-    `link_grounded`. A claim keeps the stored wording, so the verdicts already given on it still count."""
-    marker = re.fullmatch(rf"\s*\[image:\s*(https?://[^\s\[\]]+|{_SPACED_ADDRESS})\s*\]\s*", link)
-    address = marker[1] if marker else link
-    return address.replace(" ", "%20") if re.fullmatch(_SPACED_ADDRESS, address) else address
-
-
-def link_grounded(url: str, text: str) -> bool:
-    """`url` is exactly an address the source gives. In prose an address ends at a space or parenthesis; inside an
-    `[image: URL]` marker only the whole address counts (each space written `%20`), and a piece of it does not."""
+def _http_address(url: str) -> bool:
     from urllib.parse import urlsplit
     try:
         parsed = urlsplit(url)
-        if parsed.scheme not in ("http", "https") or not parsed.hostname or parsed.username is not None:
-            return False
+        return parsed.scheme in ("http", "https") and bool(parsed.hostname) and parsed.username is None
     except ValueError:
         return False
-    if url in (address.replace(" ", "%20") for address in _IMAGE_MARKER.findall(text)):
-        return True
-    return url in re.findall(r"""(?<![\w/])https?://[^\s<>"'\[\]()]+""", _IMAGE_MARKER.sub(" ", text))
+
+
+def _image_address(payload: str) -> str | None:
+    """Validate the entire marker payload; encode spaces, never guess a shorter address."""
+    address = payload.strip(" ")
+    if (not _IMAGE_ADDRESS.fullmatch(address) or _SECOND_ADDRESS.search(address)
+            or any(ord(c) < 32 or ord(c) == 127 for c in address)):
+        return None
+    encoded = address.replace(" ", "%20")
+    return encoded if _http_address(encoded) else None
+
+
+def _image_markers(text: str) -> Iterator[tuple[int, int, str | None]]:
+    """Yield (start, end, complete payload or None). Nested brackets are invalid, but still masked.
+    A multiline marker is invalid; an unclosed marker masks the remaining ambiguous text."""
+    pos = 0
+    while match := _IMAGE_OPEN.search(text, pos):
+        start, end = match.span()
+        depth = 1
+        malformed = False
+        while end < len(text):
+            char = text[end]
+            end += 1
+            if char == "[":
+                depth += 1
+                malformed = True
+            elif char in "\r\n":
+                malformed = True
+            elif char == "]":
+                depth -= 1
+                if not depth:
+                    break
+        yield start, end, text[match.end():end - 1] if not depth and not malformed else None
+        pos = end
+
+
+def link_address(link: str) -> str:
+    """Normalize one diagram address, keeping the stored claim wording for verdict identity."""
+    stripped = link.strip()
+    if stripped.startswith("[image:"):
+        start, end, payload = next(_image_markers(stripped))
+        if start == 0 and end == len(stripped) and payload is not None:
+            return _image_address(payload) or link
+        return link
+    # Do not silently strip padding on an unmarked address.
+    return (_image_address(link) or link) if link == link.strip() else link
+
+
+def link_grounded(url: str, text: str) -> bool:
+    """Exact marker address or an unchanged whole prose URL; never a fragment of a marker."""
+    if not _http_address(url):
+        return False
+    pos = 0
+    for start, end, payload in _image_markers(text):
+        if url in _PROSE_ADDRESS.findall(text[pos:start]):
+            return True
+        if payload is not None and _image_address(payload) == url:
+            return True
+        pos = end
+    return url in _PROSE_ADDRESS.findall(text[pos:])
 
 
 def spec_value_grounded(spec, text: str) -> bool:

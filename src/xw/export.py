@@ -951,6 +951,11 @@ def _guide_label(procedure: dict) -> str:
     return f", guide part {part[0]} of {part[1]}{short}"
 
 
+def _diagram_address(url: str) -> str:
+    """Use explicit Markdown autolinks for addresses a bare-URL renderer can truncate."""
+    return f"<{url}>" if "%20" in url or "(" in url or ")" in url else url
+
+
 def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
     """Render an already-gated page without consulting the database or policy."""
     fm, guide, lists = model.metadata, model.guide, model.lists
@@ -1115,7 +1120,7 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
         return [f"## {title}", ""] + [f"- {mark(t, part)}{_fmt_src(s)}" for t, s, part in lists[name]] + [""] if lists[name] else []
 
     def diagram_links() -> list[str]:
-        return ["## Diagrams (links only)", ""] + [f"- {'[Partial] ' if partial else ''}{u} [{s}]" for u, s, partial in sorted({tuple(d) for d in diagrams})] + [""] if diagrams else []
+        return ["## Diagrams (links only)", ""] + [f"- {'[Partial] ' if partial else ''}{_diagram_address(u)} [{s}]" for u, s, partial in sorted({tuple(d) for d in diagrams})] + [""] if diagrams else []
 
     if jobs:   # Task 17: known facts before field notes; a source's report is never split across sections
         sections = [summary(), specifications(), procedure(), field_notes(), symptoms(), tools(), parts_section(),
@@ -1369,7 +1374,7 @@ def render_diagram_report(model: DiagramReportModel) -> str:
     for item in model.items:
         grouped[item["topic"]].append(item)
     for title in sorted(grouped):
-        lines += [f"## {title}", ""] + [f"- {'[Partial] ' if item['partial'] else ''}{item['url']} [{item['source_id']}]" for item in grouped[title]] + [""]
+        lines += [f"## {title}", ""] + [f"- {'[Partial] ' if item['partial'] else ''}{_diagram_address(item['url'])} [{item['source_id']}]" for item in grouped[title]] + [""]
     if not grouped:
         lines.append("_None found yet._")
     return "\n".join(lines) + "\n"

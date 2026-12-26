@@ -1,6 +1,6 @@
 # Project status
 
-**Updated** 2026-12-23 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 merged to `master` in PR 26, the Task 17 applicability follow-ups (factory trims only, years filed as trims) in PR 27; the production database is migrated and fully verified; `wiki/` has not been regenerated
+**Updated** 2026-12-25 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 merged to `master` in PR 26, the Task 17 applicability follow-ups (factory trims only, years filed as trims) in PR 27; the production database is migrated and fully verified; `wiki/` has not been regenerated
 
 Phase 2 is implemented: closed-list job identity (08), one collection policy (09), source revisions and normalized
 posts (10), post-boundary chunks that keep evidence (11), one evidence selector with real attribution (12), review
@@ -33,6 +33,19 @@ with whole-set validation and a withheld-text leak check (19). Details, tests an
   a generation; 2 are new.
 - One of those 8 has a parenthesis too, but it is a forum-shortened address (`...`) in running text that would not open,
   so it stays withheld.
+- **PR 29 follow-up (2026-12-25):** The source marker boundary is now independent of URL validity. Complete addresses
+  containing both spaces and parentheses ground exactly; malformed, nested, multiline and multiple-address markers
+  cannot lend fragments to the prose matcher. Unclosed markers withhold the remaining ambiguous text. Mixed-case
+  second schemes are rejected. Complex diagram addresses use explicit Markdown autolinks on topic pages and reports,
+  retaining the model URL and verdict identity; archive inventory accepts the new representation, including partial links.
+- Follow-up validation: 23 new grounding regression cases failed on the merged PR 29 code. The updated offline suite
+  passed 404 tests (Python 3.12, current dependencies). Synthetic export and QA pass in both legacy and jobs layouts,
+  with actual CommonMark hyperlink destinations checked independently, supported/partial verdicts retained,
+  unsupported/fragment claims withheld despite a supported verdict, and tampering refused. Production validation was
+  **not run**: the private database is unavailable in this checkout. The preceding production counts are PR 29's historical
+  results, not measurements of this follow-up. Before production export, repeat isolated export and QA in both layouts
+  on the verified production database and compare the full diagram claim/URL sets, including the 27 recovered addresses.
+  No parser, prompts, model, database schema, or verification claim wording changed; no live LLM run or wiki regeneration.
 - Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.
   As a result, 96 pages lose the `community-consensus` tag and 7 safety specs become marked unconfirmed. Nothing
   newly publishes or is withheld.
