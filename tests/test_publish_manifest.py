@@ -109,6 +109,50 @@ def test_a_rejected_text_sentinel_never_reaches_public_output_and_a_leak_is_refu
     assert _files(cfg.wiki_dir) == wiki
 
 
+PRODUCT, NUMBERS = "Acme Trail Pro GT gas engine tuner module", "PN-40410, 40415"
+
+
+def _tuner_fact(conn, who, fact, verdicts=None):
+    body = f"On my 2008 I used the {PRODUCT} ({NUMBERS}) after the radiator swap and set the idle hold time to 45 seconds."
+    return _fact(conn, who, _post(who, body), _v2(years=[2008], summary=f"An owner used a tuner, reports {who}.", **fact), verdicts)
+
+
+def test_a_withheld_tool_that_a_published_part_line_states_is_not_a_leak(cfg, conn):
+    """The page prints a part as "name (number)" on one line, and the check compared a withheld tool with the name and
+    the number apart, so it refused the whole export (2026-12-30)."""
+    _three_reports(conn)
+    _tuner_fact(conn, "hotel", {"tools": [f"{PRODUCT} ({NUMBERS})"], "parts": [{"name": PRODUCT, "part_number": NUMBERS}]},
+                {"tool:0": "unsupported"})
+    _export(cfg, conn)
+    page = (cfg.wiki_dir / "second-gen" / JOB[0] / f"{JOB[1]}.md").read_text()
+    assert f"- {PRODUCT} ({NUMBERS}) [" in page and "## Tools" not in page
+    assert check_wiki(cfg, conn) == []
+
+
+def test_a_withheld_spec_that_another_source_published_is_not_a_leak(cfg, conn):
+    _three_reports(conn)
+    spec = {"item": "Idle hold time after the radiator swap", "value": "45", "unit": "seconds", "evidence": "45 seconds"}
+    _tuner_fact(conn, "hotel", {"specs": [spec]})
+    _tuner_fact(conn, "india", {"specs": [spec]}, {"spec:0": "unsupported"})
+    _export(cfg, conn)
+    assert "**Idle hold time after the radiator swap**: 45 seconds" in \
+        (cfg.wiki_dir / "second-gen" / JOB[0] / f"{JOB[1]}.md").read_text()
+
+
+def test_a_published_part_never_excuses_a_different_withheld_text():
+    """Only the line the page prints is excused: the same product with another number, or the number moved, is a leak."""
+    line = export_module.published_strings({"parts": [{"name": PRODUCT, "part_number": NUMBERS, "notes": [], "sids": ["T1"]}]})
+    for leak in (f"{PRODUCT} PN-40410, 40417", f"{NUMBERS} {PRODUCT}", f"{PRODUCT} ({NUMBERS}) with a stripped thread"):
+        assert publish.withheld_leaks({"p.md": leak}, [leak], line), leak
+    assert publish.withheld_leaks({"p.md": f"{PRODUCT} ({NUMBERS})"}, [f"{PRODUCT} {NUMBERS}"], line) == []
+    # a disputed or withheld spec has no printed "item: value" line, so nothing excuses one
+    item = "Idle hold time after the radiator swap"
+    disputed = export_module.published_strings({"specifications": [{"item": item, "alternatives": [{"display": "45 seconds"}]}],
+                                                "withheld": [{"item": item, "display": "45 seconds"}]})
+    text = f"{item}: 45 seconds"
+    assert publish.withheld_leaks({"p.md": text}, [text], disputed)
+
+
 def _stale_and_stop_at(cfg, conn, monkeypatch, call):
     _three_reports(conn)
     _export(cfg, conn)
