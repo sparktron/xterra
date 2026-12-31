@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - Sport
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -54,5 +53,5 @@ _Procedure reported by [t455]._
 
 ## Source attributions
 
-- **t455**: JtaoJ, "Wet Okoles", 2012-02-11. https://www.xterranation.org/index.php?threads/wet-okoles.972/
+- **t455**: "Wet Okoles", 2012-02-11. https://www.xterranation.org/index.php?threads/wet-okoles.972/
 

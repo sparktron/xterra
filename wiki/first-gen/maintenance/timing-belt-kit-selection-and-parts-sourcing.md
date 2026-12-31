@@ -49,5 +49,5 @@ _Procedure reported by [t1869]._
 
 ## Source attributions
 
-- **t1869**: tthomasd614, "Timing belt change", 2015-09-21. https://www.xterranation.org/index.php?threads/timing-belt-change.7200/
+- **t1869**: "Timing belt change", 2015-09-21. https://www.xterranation.org/index.php?threads/timing-belt-change.7200/
 

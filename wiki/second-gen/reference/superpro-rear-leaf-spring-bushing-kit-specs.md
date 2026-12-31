@@ -25,7 +25,7 @@ verification:
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -48,12 +48,7 @@ Install the complete SuperPro rear leaf spring bushing kit on both left and righ
 
 _Procedure reported by [t140]._
 
-## Specifications
-
-- **Part Number**: KIT141K [t140] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Source attributions
 
-- **t140**: xyoverland, "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
+- **t140**: "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
 

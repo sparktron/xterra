@@ -56,5 +56,5 @@ _Procedure reported by [t803]._
 
 ## Source attributions
 
-- **t803**: gorillamel, "Gen I t-case vs. Gen II t-case", 2013-09-13. https://www.xterranation.org/index.php?threads/gen-i-t-case-vs-gen-ii-t-case.4074/
+- **t803**: "Gen I t-case vs. Gen II t-case", 2013-09-13. https://www.xterranation.org/index.php?threads/gen-i-t-case-vs-gen-ii-t-case.4074/
 

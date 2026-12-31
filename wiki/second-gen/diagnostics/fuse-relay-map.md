@@ -14,18 +14,21 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: Replacement Fuse Type
+  oem_part_no: Type A
 sources:
+- t175
 - t580
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 2
+  reviewed_items: 1
+  partial_items: 8
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -42,6 +45,18 @@ verification:
 
 Open the lower glove box to locate the small fuse panel and check its chart. [t580]
 
+[Partial] Identifies the location of the fuse designation diagram for the passenger cabin, found on the reverse side of the fuse box cover within the glove compartment. [t175]
+
+[Partial] Confirms that a blown Type B fuse in position #5 can be temporarily replaced with a Type A fuse to test the circuit. [t175]
+
+Differentiates the center console 12V outlet (glove box fuse) from other outlets that are unswitched and protected by a fuse under the hood. [t175]
+
+## Symptoms / When you need this
+
+- Center console 12V power output failure [t175]
+- Center console 12V power output not working despite dash auxiliary plug functioning [t175]
+- [Partial] Power output failure in specific locations [t175]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -51,6 +66,10 @@ Open the lower glove box to locate the small fuse panel and check its chart. [t5
 
 _Procedure reported by [t580]._
 
+## Parts
+
+- Replacement Fuse Type (Type A) [t175]
+
 ## Specifications
 
 - **Trailer plug light fuse rating**: 10 amp [t580] ([Partial] [Unverified] single report)
@@ -59,12 +78,17 @@ _Procedure reported by [t580]._
 ## Tips & gotchas
 
 - Check the chart printed on the back of the fuse panel cover for identification. [t580]
+- [Partial] Check the back of the panel hiding the fuses for a diagram and descriptions. [t175]
+- [Partial] The dash auxiliary plug and center console power output may not share the same fuse circuit. [t175]
+- Ensure testing is performed with the ignition key in ACC or ON position. [t175]
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/15/15130-b3b08a9260d71bdd9c53339e429b6203.jpg [t580]
+- https://www.xterranation.org/data/attachments/26/26817-117ebd132a8f9dba0b2d3cb308daa650.jpg [t175]
+- [Partial] https://www.xterranation.org/data/attachments/26/26818-bfa2bddabe611b756906173f62ab5df4.jpg [t175]
 
 ## Source attributions
 
-- **t580**: Agostino, "Auxiliary Power Outlets Problem", 2020-11-29. https://www.xterranation.org/index.php?threads/auxiliary-power-outlets-problem.9801/
+- **t175**: "Fuse designation in passenger cabin?", 2023-03-27. https://www.xterranation.org/index.php?threads/fuse-designation-in-passenger-cabin.10905/
+- **t580**: "Auxiliary Power Outlets Problem", 2020-11-29. https://www.xterranation.org/index.php?threads/auxiliary-power-outlets-problem.9801/
 

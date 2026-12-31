@@ -18,6 +18,8 @@ tools: []
 parts:
 - name: Reservoir
   oem_part_no: ''
+- name: Reservoir
+  oem_part_no: ''
 sources:
 - t2289
 confidence: '[Unverified]'
@@ -47,7 +49,8 @@ A full bottle of fluid is poured into the reservoir, with extra in the rear for 
 
 ## Parts
 
-- Reservoir: Holds enough fluid to fill the box and back seat.; Cracks often appear right where the hose clamp sits. [t2289]
+- Reservoir: Holds enough fluid to fill the box and back seat. [t2289]
+- Reservoir: Cracks often appear right where the hose clamp sits. [t2289]
 
 ## Tips & gotchas
 
@@ -57,5 +60,5 @@ A full bottle of fluid is poured into the reservoir, with extra in the rear for 
 
 ## Source attributions
 
-- **t2289**: AZhiAZiAM, "Power Steering.", 2012-12-05. https://www.xterranation.org/index.php?threads/power-steering.2581/
+- **t2289**: "Power Steering.", 2012-12-05. https://www.xterranation.org/index.php?threads/power-steering.2581/
 

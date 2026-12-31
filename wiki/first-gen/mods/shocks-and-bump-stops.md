@@ -5,8 +5,12 @@ title: Shocks and bump stops
 generation: first-gen
 category: mods
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2000
+  - 2002
+  - 2004
+  trims:
+  - X
   engine: []
   drivetrain: []
 shared_platform: []
@@ -14,33 +18,60 @@ difficulty: null
 est_time: null
 tools: []
 parts:
+- name: Bilstein 5100 Series Front Shock
+  oem_part_no: ''
+- name: Bilstein 5100 Series Rear Shock
+  oem_part_no: ''
+- name: Bilstein 5100 Shocks
+  oem_part_no: ''
 - name: Bilstein Shock Absorber
   oem_part_no: ''
+- name: Bilstein Shocks
+  oem_part_no: 24-184908
 - name: Calmini Idler Arm Brace
+  oem_part_no: ''
+- name: Rancho 9000 Shocks
   oem_part_no: ''
 sources:
 - t1045
-confidence: '[Unverified]'
+- t1151
+- t1304
+- t1375
+- t1577
+- t1596
+- t1832
+confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
-  partial_fields: []
+  partial_items: 13
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
 
 # Shocks and bump stops
 
-> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
-
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
 Install Bilstein shock absorbers and add a Calmini idler arm brace. [t1045]
+
+[Partial] Eliminates the rear sway bar to improve articulation and replaces shocks with longer travel units to accommodate axle drop. [t1577]
+
+[Partial] Mount Bilstein 4600 series shock absorbers to all four suspension corners without jacking up the truck or removing tires in approximately one and a half hours. [t1832]
+
+[Partial] Select Bilstein 5100 series shocks, valved better for truck weight, or the cheaper, stiffer KYB G2 alternative. [t1304]
+
+[Partial] Install Bilstein Shocks 24-184908 for the first-generation Nissan Xterra with a rear sway bar removal recommendation. [t1596]
+
+[Partial] Compare Rancho 9000 adjustable shocks versus Bilstein 5100 firmness, selecting Rancho for adjustable damping and considering Bilstein as a popular alternative. [t1151]
+
+Bilstein 5100 Series front shocks are recommended as the best off-the-shelf option for smoother ride quality compared to Rancho. [t1375]
 
 ## Procedure
 
@@ -53,18 +84,43 @@ _Procedure reported by [t1045]._
 
 ## Parts
 
+- Bilstein 5100 Series Front Shock [t1577]
+- Bilstein 5100 Series Rear Shock [t1577]
+- Bilstein 5100 Shocks [t1151]
 - [Partial] Bilstein Shock Absorber [t1045]
+- Bilstein Shocks (24-184908) [t1596]
 - [Partial] Calmini Idler Arm Brace [t1045]
+- Rancho 9000 Shocks [t1151]
 
 ## Tips & gotchas
 
 - [Partial] Combines suspension upgrade with steering linkage reinforcement. [t1045]
+- Removing the rear sway bar significantly improves off-road capabilities. [t1577]
+- If the rear shackle is removed, the axle will drop further, increasing stress on shocks. [t1577]
+- Installation can be completed in approximately one and a half hours. [t1832]
+- The procedure does not require jacking up the truck or removing tires. [t1832]
+- Bilstein 5100 shocks are valved better for the weight of the truck compared to other series. [t1304]
+- [Partial] KYB G2 shocks are a cheaper alternative but may feel stiffer and less effective at reducing bounce than Bilstein. [t1304]
+- [Partial] Select Rancho 9000 shocks for adjustable damping characteristics. [t1151]
+- Consider Bilstein 5100 shocks as a popular alternative known for firmness. [t1151]
+- [Partial] Bilstein shocks are recommended as the best off-the-shelf option for smoother ride quality compared to Rancho. [t1375]
+- Rancho shocks may be too stiff for this vehicle and can cause premature failure of center links. [t1375]
+
+## Common mistakes
+
+- Failing to lengthen shocks when removing the rear shackle can cause eyelets to pull off due to added stress. [t1577]
 
 ## Diagrams (links only)
 
-- http://www.xterranation.org/showthread.php?178-Bilstein-Shock-and-Calmini-Idler-Arm-Brace-Install [t1045]
+- [Partial] http://www.xterranation.org/showthread.php?178-Bilstein-Shock-and-Calmini-Idler-Arm-Brace-Install [t1045]
 
 ## Source attributions
 
 - **t1045**: Hugetanker, "List of DIY's 2000-2004", 2011-11-08. https://www.xterranation.org/index.php?threads/list-of-diys-2000-2004.293/
+- **t1151**: UncleA, "Rancho 9000 vs Bilstein 5100", 2021-12-02. https://www.xterranation.org/index.php?threads/rancho-9000-vs-bilstein-5100.10405/
+- **t1304**: "New shocks needed", 2021-11-16. https://www.xterranation.org/index.php?threads/new-shocks-needed.10370/
+- **t1375**: "Suspension??.....shocks would be great!  Advice needed.", 2021-04-30. https://www.xterranation.org/index.php?threads/suspension-shocks-would-be-great-advice-needed.10034/
+- **t1577**: "sick of my open axles", 2015-11-08. https://www.xterranation.org/index.php?threads/sick-of-my-open-axles.7323/
+- **t1596**: "Bilstien Shocks", 2018-09-15. https://www.xterranation.org/index.php?threads/bilstien-shocks.8553/
+- **t1832**: "Granite4x2's 2004 build", 2013-04-02. https://www.xterranation.org/index.php?threads/granite4x2s-2004-build.3211/
 

@@ -6,8 +6,7 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - F-150
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -26,8 +25,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
   pending_safety_values: 0
@@ -51,5 +49,5 @@ verification:
 
 ## Source attributions
 
-- **t2278**: Dirthouse, "V8 swap?", 2015-01-18. https://www.xterranation.org/index.php?threads/v8-swap.6403/
+- **t2278**: "V8 swap?", 2015-01-18. https://www.xterranation.org/index.php?threads/v8-swap.6403/
 

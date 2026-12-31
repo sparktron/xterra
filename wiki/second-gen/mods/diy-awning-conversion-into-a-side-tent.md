@@ -66,5 +66,5 @@ _Procedure reported by [t939]._
 
 ## Source attributions
 
-- **t939**: jmnielsen, "How To: Homebrew X-Awning", 2012-05-17. https://www.xterranation.org/index.php?threads/how-to-homebrew-x-awning.1611/
+- **t939**: "How To: Homebrew X-Awning", 2012-05-17. https://www.xterranation.org/index.php?threads/how-to-homebrew-x-awning.1611/
 

@@ -33,7 +33,7 @@ verification:
   partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -88,15 +88,6 @@ _Procedure reported by [t31]; 2 steps reworded by a reviewer. Photos of this job
 - 2 LED bulbs, T10 W5W 194: Low brightness, white 4k color SMD LEDs. [t31]
 - Westin Automotive License Plate Kit 00007153 (00007153): Includes new mounting screws and plastic inserts; comes in chrome metal finish. [t31]
 
-## Specifications
-
-- **Base coat coats**: 2-3 coats [t31] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Clear coat coats**: Wet but not running, 2 total [t31] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Primer coats**: 2-3 good coats [t31] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - [Partial] Cut small pieces of cardboard from the kit box to cover clear plastic windows during painting. [t31]
@@ -106,11 +97,6 @@ _Procedure reported by [t31]; 2 steps reworded by a reviewer. Photos of this job
 ## Common mistakes
 
 - [Partial] Not covering the original halogen bulbs if keeping them for emergency use, leading to heat damage on new housings (though this applies more to originals). [t31]
-
-## Diagrams (links only)
-
-- https://i.imgur.com/06xGiOz.jpg [t31]
-- https://i.imgur.com/C5ToCy3.jpg [t31]
 
 ## Source attributions
 

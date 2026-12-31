@@ -6,8 +6,7 @@ generation: second-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -27,9 +26,8 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 7
   partial_fields:
-  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -67,10 +65,10 @@ _Procedure reported by [t525]._
 
 ## Diagrams (links only)
 
-- https://www.dennysdriveshaft.com/p1...ion_yoke_24_spline_1350_series_fits_2007.html [t525]
-- https://www.thenewx.org/threads/custom-drive-shaft.161770/page-4#post-4330252 [t525]
+- [Partial] https://www.dennysdriveshaft.com/p1...ion_yoke_24_spline_1350_series_fits_2007.html [t525]
+- [Partial] https://www.thenewx.org/threads/custom-drive-shaft.161770/page-4#post-4330252 [t525]
 
 ## Source attributions
 
-- **t525**: TerryD, "Driveshafts, Yokes, Flanges, Ect (thinking Outloud)", 2020-08-17. https://www.xterranation.org/index.php?threads/driveshafts-yokes-flanges-ect-thinking-outloud.9644/
+- **t525**: "Driveshafts, Yokes, Flanges, Ect (thinking Outloud)", 2020-08-17. https://www.xterranation.org/index.php?threads/driveshafts-yokes-flanges-ect-thinking-outloud.9644/
 

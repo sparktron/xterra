@@ -21,7 +21,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
@@ -41,9 +41,9 @@ verification:
 
 ## Diagrams (links only)
 
-- https://imgur.com/gallery/upFrGa6 [t479]
+- [Partial] https://imgur.com/gallery/upFrGa6 [t479]
 
 ## Source attributions
 
-- **t479**: xyoverland, "How To: Rago Fab Ditch Light Bracket Install - 2nd Gen Xterra", 2021-02-20. https://www.xterranation.org/index.php?threads/how-to-rago-fab-ditch-light-bracket-install-2nd-gen-xterra.9917/
+- **t479**: "How To: Rago Fab Ditch Light Bracket Install - 2nd Gen Xterra", 2021-02-20. https://www.xterranation.org/index.php?threads/how-to-rago-fab-ditch-light-bracket-install-2nd-gen-xterra.9917/
 

@@ -54,5 +54,5 @@ _Procedure reported by [t1231]._
 
 ## Source attributions
 
-- **t1231**: ddddddd, "Leather treatment/repair/replacement options?", 2014-02-18. https://www.xterranation.org/index.php?threads/leather-treatment-repair-replacement-options.4842/
+- **t1231**: "Leather treatment/repair/replacement options?", 2014-02-18. https://www.xterranation.org/index.php?threads/leather-treatment-repair-replacement-options.4842/
 

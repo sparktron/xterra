@@ -62,5 +62,5 @@ _Procedure reported by [t180]._
 
 ## Source attributions
 
-- **t180**: gorillamel, "Aftermarket Rear Bumpers for 2nd Gens", 2011-11-02. https://www.xterranation.org/index.php?threads/aftermarket-rear-bumpers-for-2nd-gens.187/
+- **t180**: "Aftermarket Rear Bumpers for 2nd Gens", 2011-11-02. https://www.xterranation.org/index.php?threads/aftermarket-rear-bumpers-for-2nd-gens.187/
 

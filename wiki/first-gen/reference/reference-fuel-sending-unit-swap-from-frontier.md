@@ -25,7 +25,7 @@ verification:
   partial_items: 0
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 9
+  withheld_items: 12
   pending_safety_values: 0
 ---
 -->
@@ -44,5 +44,5 @@ The owner swapped out the old fuel sender after noticing copper corrosion on its
 
 ## Source attributions
 
-- **t1303**: XGrrl, "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
+- **t1303**: "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
 

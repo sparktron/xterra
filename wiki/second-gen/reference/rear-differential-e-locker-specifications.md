@@ -20,26 +20,30 @@ parts: []
 sources:
 - t669
 - t3206
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 5
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
 
 # Rear differential e-locker specifications
 
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
+
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
 [Partial] Inspect the rear axle to determine if it features an E-locker. [t669]
+
+Determine if the rear differential e-locker variant is an early or late model. [t669]
 
 Determine if the rear differential e-locker variant is an early or late model. [t669]
 
@@ -55,11 +59,15 @@ _Procedure reported by [t669]._
 
 <details><summary>Alternate procedure [t669] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Determine if the unit is an early or late model e-lock.
 
 </details>
 
 <details><summary>Alternate procedure [t669] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Determine if the unit is an early or late model e-lock.
 
@@ -67,16 +75,11 @@ _Procedure reported by [t669]._
 
 <details><summary>Alternate procedure [t3206] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Select a gear oil that meets the specific viscosity requirements for your application.
 
 </details>
-
-## Specifications
-
-- **Front Differential Viscosity**: 75W-90 or 80W-90 [t3206] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Rear Differential (Earlier Pro-4X) Viscosity**: 75W-140 [t3206] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -84,6 +87,6 @@ _Procedure reported by [t669]._
 
 ## Source attributions
 
-- **t669**: jhill15, "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
-- **t3206**: Pro-2X, "Gear Oil", 2013-07-15. https://www.xterranation.org/index.php?threads/gear-oil.3785/
+- **t669**: "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
+- **t3206**: "Gear Oil", 2013-07-15. https://www.xterranation.org/index.php?threads/gear-oil.3785/
 

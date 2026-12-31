@@ -53,5 +53,5 @@ _Procedure reported by [t870]._
 
 ## Source attributions
 
-- **t870**: metzican, "Aux fuel tank", 2015-01-27. https://www.xterranation.org/index.php?threads/aux-fuel-tank.6436/
+- **t870**: "Aux fuel tank", 2015-01-27. https://www.xterranation.org/index.php?threads/aux-fuel-tank.6436/
 

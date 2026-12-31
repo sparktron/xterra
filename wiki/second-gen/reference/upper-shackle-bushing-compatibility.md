@@ -50,5 +50,5 @@ verification:
 
 ## Source attributions
 
-- **t560**: outback97, "OME (Old Man Emu) leaf spring bushings questions", 2021-05-18. https://www.xterranation.org/index.php?threads/ome-old-man-emu-leaf-spring-bushings-questions.10055/
+- **t560**: "OME (Old Man Emu) leaf spring bushings questions", 2021-05-18. https://www.xterranation.org/index.php?threads/ome-old-man-emu-leaf-spring-bushings-questions.10055/
 

@@ -55,5 +55,5 @@ _Procedure reported by [t126]._
 
 ## Source attributions
 
-- **t126**: xyoverland, "Noise from rear after installing M226", 2024-03-25. https://www.xterranation.org/index.php?threads/noise-from-rear-after-installing-m226.11155/
+- **t126**: "Noise from rear after installing M226", 2024-03-25. https://www.xterranation.org/index.php?threads/noise-from-rear-after-installing-m226.11155/
 

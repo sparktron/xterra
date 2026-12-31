@@ -54,5 +54,5 @@ _Procedure reported by [t257]._
 
 ## Source attributions
 
-- **t257**: Prawn, "Almost Swapped...", 2020-12-15. https://www.xterranation.org/index.php?threads/almost-swapped.9826/
+- **t257**: "Almost Swapped...", 2020-12-15. https://www.xterranation.org/index.php?threads/almost-swapped.9826/
 

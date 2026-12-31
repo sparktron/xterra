@@ -16,15 +16,16 @@ est_time: null
 tools: []
 parts: []
 sources:
+- t371
 - t2943
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -48,6 +49,15 @@ verification:
 
 _Procedure reported by [t2943]._
 
+<details><summary>Alternate procedure [t371] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Check the sway bar end links for wear.
+2. Ensure the nuts on the end links are tight.
+
+</details>
+
 ## Tips & gotchas
 
 - Check if the noise is rotational, changing pitch with speed differences. [t2943]
@@ -59,5 +69,6 @@ _Procedure reported by [t2943]._
 
 ## Source attributions
 
-- **t2943**: jorge.alves.5015, "Anyone recommend a dealership in Suffolk,  Long Island area? Story in description.", 2016-07-26. https://www.xterranation.org/index.php?threads/anyone-recommend-a-dealership-in-suffolk-long-island-area-story-in-description.7734/
+- **t371**: "“Pop!” Over bumps and when I turn wheel.", 2022-07-14. https://www.xterranation.org/index.php?threads/%E2%80%9Cpop-%E2%80%9D-over-bumps-and-when-i-turn-wheel.10671/
+- **t2943**: "Anyone recommend a dealership in Suffolk,  Long Island area? Story in description.", 2016-07-26. https://www.xterranation.org/index.php?threads/anyone-recommend-a-dealership-in-suffolk-long-island-area-story-in-description.7734/
 

@@ -60,5 +60,5 @@ _Procedure reported by [t3206]._
 
 ## Source attributions
 
-- **t3206**: Pro-2X, "Gear Oil", 2013-07-15. https://www.xterranation.org/index.php?threads/gear-oil.3785/
+- **t3206**: "Gear Oil", 2013-07-15. https://www.xterranation.org/index.php?threads/gear-oil.3785/
 

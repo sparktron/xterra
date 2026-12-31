@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -21,11 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_items: 0
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -34,21 +32,9 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
-
-> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
-
 ## Summary
 
-[Partial] [Unverified value] Fill the transmission with 16 quarts of Matic S. [t286]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. [Partial] [Unverified value] Fill the transmission with 16 quarts of Matic S.
-
-_Procedure reported by [t286]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
+_No verified summary yet._
 
 ## Source attributions
 

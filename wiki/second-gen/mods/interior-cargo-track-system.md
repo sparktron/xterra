@@ -24,7 +24,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -53,12 +53,7 @@ _Procedure reported by [t450]._
 - [Partial] The system is designed for X models but may be found on others as a dealer upgrade or option. [t450]
 - Similar engineering was used by Jeep for larger gas tanks where dealers cut filler funnels to expose extra capacity. [t450]
 
-## Diagrams (links only)
-
-- https://sphotos-a.xx.fbcdn.net/hphotos-ash4/304455_10151091941016596_1613855208_n.jpg [t450]
-- https://sphotos-b.xx.fbcdn.net/hphotos-prn1/644749_10151091941266596_1908404236_n.jpg [t450]
-
 ## Source attributions
 
-- **t450**: drbandkgb, "2005-2012 Hidden track X model", 2012-10-25. https://www.xterranation.org/index.php?threads/2005-2012-hidden-track-x-model.2388/
+- **t450**: "2005-2012 Hidden track X model", 2012-10-25. https://www.xterranation.org/index.php?threads/2005-2012-hidden-track-x-model.2388/
 

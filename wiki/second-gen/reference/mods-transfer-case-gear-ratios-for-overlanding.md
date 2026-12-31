@@ -21,11 +21,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -40,23 +40,12 @@ verification:
 
 [Partial] Select a 4.10 ratio transfer case gear set to improve descent capability. [t803]
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Select a 4.10 ratio transfer case gear set to improve descent capability.
-2. [Partial] Install the new gears if custom ring spacers are needed for fitment.
-
-_Procedure reported by [t803]._
-
 ## Specifications
 
 - **Stock Gear Ratio**: 3.13 [t803] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Target Gear Ratio**: 4.10 [t803] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 
-- **t803**: gorillamel, "Gen I t-case vs. Gen II t-case", 2013-09-13. https://www.xterranation.org/index.php?threads/gen-i-t-case-vs-gen-ii-t-case.4074/
+- **t803**: "Gen I t-case vs. Gen II t-case", 2013-09-13. https://www.xterranation.org/index.php?threads/gen-i-t-case-vs-gen-ii-t-case.4074/
 

@@ -64,5 +64,5 @@ _Procedure reported by [t593]._
 
 ## Source attributions
 
-- **t593**: smplone, "Portable Body Armor", 2013-08-21. https://www.xterranation.org/index.php?threads/portable-body-armor.3965/
+- **t593**: "Portable Body Armor", 2013-08-21. https://www.xterranation.org/index.php?threads/portable-body-armor.3965/
 

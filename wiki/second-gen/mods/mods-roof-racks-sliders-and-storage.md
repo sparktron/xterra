@@ -23,7 +23,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -56,15 +56,15 @@ verification:
 ## Common mistakes
 
 - Ordering a generic 40-inch fairing cutout without verifying the specific rack model first, leading to extra costs. [t191]
-- Installing front support feet that only use one rivnut per side on a curved roof, causing paint buckling and bottoming out. [t191]
+- The rack's front feet rest on only one rivnut per side, so the roof flexes when the rack is pressed, and their flat brackets contact the paint where the roof curves up. [t191]
 
 ## Diagrams (links only)
 
-- [image: https://www.thenewx.org/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://uploads.tapatalk-cdn.com/20190531/d6774479c6412632b381f7a64e7c496f.jpg] [t191]
-- [image: https://www.xterranation.org/data/attachments/14/14802-4b36b47b48aeb85396ccd1e556f1c906.jpg] [t191]
-- [image: https://www.xterranation.org/data/attachments/14/14803-6ab1a6cc1c1da4785251c0f453343a59.jpg] [t191]
+- https://www.thenewx.org/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://uploads.tapatalk-cdn.com/20190531/d6774479c6412632b381f7a64e7c496f.jpg [t191]
+- https://www.xterranation.org/data/attachments/14/14802-4b36b47b48aeb85396ccd1e556f1c906.jpg [t191]
+- https://www.xterranation.org/data/attachments/14/14803-6ab1a6cc1c1da4785251c0f453343a59.jpg [t191]
 
 ## Source attributions
 
-- **t191**: Pro-4K, "Roof Racks", 2020-10-21. https://www.xterranation.org/index.php?threads/roof-racks.9746/
+- **t191**: "Roof Racks", 2020-10-21. https://www.xterranation.org/index.php?threads/roof-racks.9746/
 

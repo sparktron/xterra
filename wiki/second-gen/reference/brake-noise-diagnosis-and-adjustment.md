@@ -22,8 +22,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
   pending_safety_values: 0
@@ -54,5 +53,5 @@ _Procedure reported by [t495]._
 
 ## Source attributions
 
-- **t495**: jconway23, "Front End Noise", 2014-09-10. https://www.xterranation.org/index.php?threads/front-end-noise.5906/
+- **t495**: "Front End Noise", 2014-09-10. https://www.xterranation.org/index.php?threads/front-end-noise.5906/
 

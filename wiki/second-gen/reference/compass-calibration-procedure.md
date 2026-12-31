@@ -48,5 +48,5 @@ _Procedure reported by [t236]._
 
 ## Source attributions
 
-- **t236**: BrettX, "Auto-Dim Mirror Install", 2019-08-21. https://www.xterranation.org/index.php?threads/auto-dim-mirror-install.9008/
+- **t236**: "Auto-Dim Mirror Install", 2019-08-21. https://www.xterranation.org/index.php?threads/auto-dim-mirror-install.9008/
 

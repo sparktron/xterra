@@ -12,9 +12,7 @@ applies_to:
   trims:
   - Off Road
   - PRO-4X
-  - Silver
   - X
-  - Xterra
   engine: []
   drivetrain: []
 shared_platform:
@@ -50,8 +48,6 @@ parts:
   oem_part_no: ''
 - name: Up Rev data cable for ECU programming
   oem_part_no: ''
-- name: VK56 V8 Engine
-  oem_part_no: ''
 sources:
 - t112
 - t146
@@ -67,13 +63,13 @@ confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 26
+  partial_items: 50
   partial_fields:
   - applies_to
   - est_time
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 10
+  withheld_items: 20
   pending_safety_values: 0
 ---
 -->
@@ -126,10 +122,6 @@ Clean the oil cooler o-ring by dunking it in carb cleaner before reinstalling. [
 
 Install a Titan VK56 engine into a 2006 Xterra chassis and address harness cable issues where plug shapes differ. [t328]
 
-[Partial] Install a 2014 or newer Nissan Frontier Pro-4X M226 rear differential with fresh bearings and seals if necessary. [t246]
-
-[Partial] Install a 2014 or newer Nissan Frontier Pro-4X M226 rear differential and rebuild it with fresh bearings. [t246]
-
 [Partial] Swap the V8 Titan engine and install a matching drivetrain. [t320]
 
 ## Procedure
@@ -147,9 +139,11 @@ Install a Titan VK56 engine into a 2006 Xterra chassis and address harness cable
 9. Detach all bolts securing the transmission crossmember, leaving just one bolt on each side as a pivot point.
 10. Lift the entire powertrain assembly (engine, transmission, and xfer case) out of the truck using an engine hoist.
 
-_Procedure reported by [t286]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
+_Procedure reported by [t286], guide part 3 of 5. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
 
 <details><summary>Alternate procedure [t246] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the original Nissan spindles from a donor vehicle.
 2. Clean the removed Titan engine spindles thoroughly before installation.
@@ -158,12 +152,16 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove both the donor Titan and recipient Xterra engine harnesses.
 2. Disconnect the Xterra alternator harness, excluding the Titan knock sensor harness.
 
 </details>
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Recover refrigerant from the A/C system before removing the engine.
 2. Drain antifreeze and power steering fluid from the vehicle.
@@ -172,12 +170,16 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t146] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the front sway bar to improve articulation.
 2. Install Rough Country Titan upper control arms designed for lifted applications.
 
 </details>
 
 <details><summary>Alternate procedure [t112] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Source a 2008 Titan Pro-4x donor vehicle equipped with the VK56 engine.
 2. Verify that the donor has a factory locker and E85 fuel compatibility.
@@ -186,6 +188,8 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t885] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Assemble the extended chromoly axle shafts using factory-style CV boot retainers to aid grease retention.
 2. [Partial] Install the assembled axles onto existing stock or OEM front wheel hubs.
 
@@ -193,26 +197,16 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t328] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the Titan VK56 engine into the 2006 Xterra chassis.
 2. [Partial] Address harness cable issues where plug shapes differ in the black box beside the IPDM.
 
 </details>
 
-<details><summary>Alternate procedure [t246] [Partial]</summary>
-
-1. [Partial] Install a 2014 or newer Nissan Frontier Pro-4X M226 rear differential.
-2. Rebuild the new differential with fresh bearings and seals if necessary.
-
-</details>
-
-<details><summary>Alternate procedure [t246] [Partial]</summary>
-
-1. Install a 2014 or newer Nissan Frontier Pro-4X M226 rear differential.
-2. Rebuild the new differential with fresh bearings and seals if necessary.
-
-</details>
-
 <details><summary>Alternate procedure [t320] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Swap the V8 Titan engine into the Xterra.
 2. Install a matching drivetrain.
@@ -221,11 +215,15 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the transmission/transfer case crossmember, supporting it with a floor jack to prevent binding.
 
 </details>
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the front wheels to lower the vehicle onto short 2-Ton jackstands for better crane clearance.
 
@@ -233,11 +231,15 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the front heat shields and catalytic converters to clear path for the transmission.
 
 </details>
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the oil pan to prevent it from hitting the front differential during extraction.
 
@@ -245,11 +247,15 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Loosen the rear differential bolt and remove two front bolts to free up movement.
 
 </details>
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Pull the engine and transmission/transfer case out as a single assembly.
 
@@ -257,11 +263,15 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the shifter lever and cap off the transmission opening to prevent debris from falling in.
 
 </details>
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Replace the oil pan gasket o-rings, rear crank seal, and oil pressure regulator.
 
@@ -269,11 +279,15 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Clean out sludge from the bottom of the oil pan and inspect rod bearings.
 
 </details>
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install new valve cover gaskets and torque bolts in the correct sequence.
 
@@ -281,11 +295,15 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Replace the water pump, serpentine belt tensioner (noting reversed thread), and idler pulleys.
 
 </details>
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Replace intake and throttle body seals along with the thermostat.
 
@@ -293,11 +311,15 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Cap off the small coolant outlet below the thermostat that originally fed an overflow bottle.
 
 </details>
 
 <details><summary>Alternate procedure [t639] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Clean the oil cooler o-ring by dunking it in carb cleaner before reinstalling.
 
@@ -323,12 +345,9 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 - [Partial] Titan VK56 Engine [t328]
 - Transfer Case [t286]
 - Up Rev data cable for ECU programming [t639]
-- [Partial] VK56 V8 Engine [t286]
 
 ## Specifications
 
-- **Serpentine belt ribs**: 3 rib [t249] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Shock spring rate**: 610 lbs [t146] (Claude-reviewed)
   - Comparison: owner-reported value.
 - **Sticker diameter size**: 3" " [t463] ([Unverified] single report)
@@ -348,25 +367,23 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 ## Diagrams (links only)
 
-- http://www.semperx.com/images/gallery/TSsticker.jpg [t463]
-- https://ruggedrocksoffroad.com/Niss...hromoly-Axle-Shafts-By-Rugged-Rocks-Pair.html [t885]
-- https://www.xterranation.org/data/attachments/31/31264-8f8c00d99cbeb52410819e24428a21d5.jpg [t146]
-- https://www.xterranation.org/data/attachments/31/31265-718d8dcdd3c55d2fbfe78a30e5b43b50.jpg [t146]
-- https://www.xterranation.org/data/attachments/36/36044-5c020327cedb6a342e378279626720b2.jpg [t246]
-- https://www.xterranation.org/data/attachments/36/36045-8487a4f179f33f4cee1b52d45370a125.jpg [t246]
+- [Partial] http://www.semperx.com/images/gallery/TSsticker.jpg [t463]
+- [Partial] https://www.xterranation.org/data/attachments/31/31265-718d8dcdd3c55d2fbfe78a30e5b43b50.jpg [t146]
+- [Partial] https://www.xterranation.org/data/attachments/36/36044-5c020327cedb6a342e378279626720b2.jpg [t246]
+- [Partial] https://www.xterranation.org/data/attachments/36/36045-8487a4f179f33f4cee1b52d45370a125.jpg [t246]
 - https://www.xterranation.org/data/attachments/36/36095-8487a4f179f33f4cee1b52d45370a125.jpg [t249]
 - https://www.xterranation.org/data/attachments/36/36096-50e4cc9f35eaec06ee5ac92300de5e50.jpg [t249]
 
 ## Source attributions
 
-- **t112**: kking74110, "Engine swap", 2023-04-04. https://www.xterranation.org/index.php?threads/engine-swap.10909/
-- **t146**: ElGuevara, "Nemesis' Titan Swap Project", 2024-01-18. https://www.xterranation.org/index.php?threads/nemesis-titan-swap-project.11117/
-- **t246**: sleeper00, "Titan Swap Registry", 2011-12-20. https://www.xterranation.org/index.php?threads/titan-swap-registry.599/
+- **t112**: "Engine swap", 2023-04-04. https://www.xterranation.org/index.php?threads/engine-swap.10909/
+- **t146**: "Nemesis' Titan Swap Project", 2024-01-18. https://www.xterranation.org/index.php?threads/nemesis-titan-swap-project.11117/
+- **t246**: Beard, "Titan Swap Registry", 2011-12-20. https://www.xterranation.org/index.php?threads/titan-swap-registry.599/
 - **t249**: Beard, "Project Moanin' Rona", 2025-04-13. https://www.xterranation.org/index.php?threads/project-moanin-rona.11338/
 - **t286**: josx2, "How-to: VK-swap with Auto Trans", 2019-08-04. https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/
-- **t320**: Maxxpags, "Super charged Xterra??", 2022-12-28. https://www.xterranation.org/index.php?threads/super-charged-xterra.10810/
+- **t320**: "Super charged Xterra??", 2022-12-28. https://www.xterranation.org/index.php?threads/super-charged-xterra.10810/
 - **t328**: Akram Eshilli, "VK 56 swap for Xterra 2006 auto transmission.", 2022-03-14. https://www.xterranation.org/index.php?threads/vk-56-swap-for-xterra-2006-auto-transmission.10552/
-- **t463**: Oz_X, "Titan Swap Sticker", 2012-05-14. https://www.xterranation.org/index.php?threads/titan-swap-sticker.1585/
+- **t463**: "Titan Swap Sticker", 2012-05-14. https://www.xterranation.org/index.php?threads/titan-swap-sticker.1585/
 - **t639**: XB3TERRA, "HOW TO: 6-SPEED W/ VK56", 2019-08-03. https://www.xterranation.org/index.php?threads/how-to-6-speed-w-vk56.8899/
 - **t885**: Trexterra, "Rugged Rocks R180 Titan Swap Extended Front Chromoly Axle Shafts", 2017-08-09. https://www.xterranation.org/index.php?threads/rugged-rocks-r180-titan-swap-extended-front-chromoly-axle-shafts.8199/
 

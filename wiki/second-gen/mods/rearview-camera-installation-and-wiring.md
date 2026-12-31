@@ -70,5 +70,5 @@ _Procedure reported by [t915]._
 
 ## Source attributions
 
-- **t915**: Simmo, "Rearview Camera Questions", 2015-12-07. https://www.xterranation.org/index.php?threads/rearview-camera-questions.7375/
+- **t915**: "Rearview Camera Questions", 2015-12-07. https://www.xterranation.org/index.php?threads/rearview-camera-questions.7375/
 

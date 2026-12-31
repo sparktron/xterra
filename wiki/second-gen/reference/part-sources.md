@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - Titan
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -79,12 +78,11 @@ sources:
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 16
-  partial_fields:
-  - applies_to
+  reviewed_items: 1
+  partial_items: 20
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -128,11 +126,15 @@ _Procedure reported by [t631]._
 
 <details><summary>Alternate procedure [t154] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Take the remote reservoir shocks to Jensen Bros. Off-Road in Salt Lake City for a rebuild.
 
 </details>
 
 <details><summary>Alternate procedure [t154] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Source remote reservoir shocks from Radflo for a Titan engine swap application.
 
@@ -140,11 +142,15 @@ _Procedure reported by [t631]._
 
 <details><summary>Alternate procedure [t154] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Identify the specific spherical bearing piece that Radflo no longer manufactures.
 
 </details>
 
 <details><summary>Alternate procedure [t594] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Contract a vendor capable of using a heated press.
 
@@ -202,15 +208,11 @@ _Procedure reported by [t631]._
 - Expect the manufacturing process to require a heated press, which is not an easy setup. [t594]
 - Budget approximately $1000 for raw materials with excess material available for other projects. [t594]
 
-## Diagrams (links only)
-
-- https://jensenbrosoffroad.com/ [t154]
-
 ## Source attributions
 
-- **t154**: IM1RU, "Shock Shop in Salt Lake City now Rebuilding Radflo's", 2023-05-20. https://www.xterranation.org/index.php?threads/shock-shop-in-salt-lake-city-now-rebuilding-radflos.10942/
-- **t201**: njnewb, "Black widow rear bumper", 2017-02-10. https://www.xterranation.org/index.php?threads/black-widow-rear-bumper.8008/
+- **t154**: "Shock Shop in Salt Lake City now Rebuilding Radflo's", 2023-05-20. https://www.xterranation.org/index.php?threads/shock-shop-in-salt-lake-city-now-rebuilding-radflos.10942/
+- **t201**: "Black widow rear bumper", 2017-02-10. https://www.xterranation.org/index.php?threads/black-widow-rear-bumper.8008/
 - **t594**: Zombieitch, "Carbonfiber skids", 2013-06-26. https://www.xterranation.org/index.php?threads/carbonfiber-skids.3665/
 - **t631**: westslope, "How To Find Original Equipment Part Numbers", 2020-05-03. https://www.xterranation.org/index.php?threads/how-to-find-original-equipment-part-numbers.9500/
-- **t3220**: Diadaga, "Aftermarket Parts", 2012-02-01. https://www.xterranation.org/index.php?threads/aftermarket-parts.885/
+- **t3220**: "Aftermarket Parts", 2012-02-01. https://www.xterranation.org/index.php?threads/aftermarket-parts.885/
 

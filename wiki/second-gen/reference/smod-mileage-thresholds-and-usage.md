@@ -20,7 +20,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields:
   - applies_to
@@ -51,5 +51,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t808**: ahefner, "SMOD (Strawberry Milkshake Of Death) Warranty Extension", 2012-12-13. https://www.xterranation.org/index.php?threads/smod-strawberry-milkshake-of-death-warranty-extension.2621/
+- **t808**: "SMOD (Strawberry Milkshake Of Death) Warranty Extension", 2012-12-13. https://www.xterranation.org/index.php?threads/smod-strawberry-milkshake-of-death-warranty-extension.2621/
 

@@ -47,5 +47,5 @@ verification:
 
 ## Source attributions
 
-- **t123**: John2007Xterra, "M226 ELocker Swap installed ... Issue discovered... won't unlock!  Help...", 2024-08-04. https://www.xterranation.org/index.php?threads/m226-elocker-swap-installed-issue-discovered-wont-unlock-help.11239/
+- **t123**: "M226 ELocker Swap installed ... Issue discovered... won't unlock!  Help...", 2024-08-04. https://www.xterranation.org/index.php?threads/m226-elocker-swap-installed-issue-discovered-wont-unlock-help.11239/
 

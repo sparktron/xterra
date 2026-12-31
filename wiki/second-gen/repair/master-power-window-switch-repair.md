@@ -17,6 +17,7 @@ tools:
 - Sandpaper (one sheet)
 - Two small flat-tip screwdrivers or eyeglass repair toolkit size tools
 - One Phillips tip screwdriver or snow crab pick
+- Electrical contact cleaner
 - Sheet of sandpaper or wire brush (fine grit)
 - Interior removal tool, plastic pry tool, or small flat-tip screwdrivers
 - Phillips head screwdriver
@@ -28,7 +29,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 2
-  partial_items: 10
+  partial_items: 12
   partial_fields:
   - difficulty
   unconfirmed_safety_values: 0
@@ -75,10 +76,11 @@ _Procedure reported by [t58]. Photos of this job are in the source: <https://www
 
 ## Tools
 
-- Electrical Contact Cleaner [t39, t58]
+- Electrical Contact Cleaner [t39]
 - Sandpaper (one sheet) [t39]
 - Two small flat-tip screwdrivers or eyeglass repair toolkit size tools [t39]
 - One Phillips tip screwdriver or snow crab pick [t39]
+- Electrical contact cleaner [t58]
 - Sheet of sandpaper or wire brush (fine grit) [t58]
 - Interior removal tool, plastic pry tool, or small flat-tip screwdrivers [t58]
 - Phillips head screwdriver [t58]
@@ -97,8 +99,8 @@ _Procedure reported by [t58]. Photos of this job are in the source: <https://www
 
 ## Diagrams (links only)
 
-- http://drive.google.com/uc?export=view&id=0B3zyMPBsTqO9SUhlUEZQaWNNLWM [t39]
-- http://drive.google.com/uc?export=view&id=0B3zyMPBsTqO9VWdiWmtPR1pzRWs [t39]
+- [Partial] http://drive.google.com/uc?export=view&id=0B3zyMPBsTqO9SUhlUEZQaWNNLWM [t39]
+- [Partial] http://drive.google.com/uc?export=view&id=0B3zyMPBsTqO9VWdiWmtPR1pzRWs [t39]
 
 ## Source attributions
 

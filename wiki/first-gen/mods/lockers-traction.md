@@ -11,21 +11,39 @@ applies_to:
   - 2002
   - 2004
   trims:
-  - 4x4
-  - H233b
   - X
   engine: []
-  drivetrain: []
-shared_platform: []
-difficulty: null
+  drivetrain:
+  - 4x4
+shared_platform:
+- Frontier
+difficulty: 3
 est_time: null
 tools:
 - Air compressor
 - Power tank (optional)
 parts:
+- name: Air compressor
+  oem_part_no: ''
+- name: Air compressor
+  oem_part_no: ''
+- name: ARB Air Locker (Front)
+  oem_part_no: R200
+- name: ARB Air Locker (Rear)
+  oem_part_no: 33 spline
+- name: ARB Compressor
+  oem_part_no: ''
+- name: Contura Switches
+  oem_part_no: ''
 - name: Lokka Auto-Locker
   oem_part_no: ''
+- name: Lokka front auto locker
+  oem_part_no: ''
+- name: Manual hubs (Mile Marker or Warn)
+  oem_part_no: ''
 - name: Nitro Rear Locker
+  oem_part_no: ''
+- name: Plumber's epoxy or JB Weld
   oem_part_no: ''
 - name: Powertank manifold
   oem_part_no: ''
@@ -34,25 +52,40 @@ parts:
 - name: Rear ARB Locker
   oem_part_no: ''
 sources:
+- t1049
+- t1129
 - t1240
 - t1352
+- t1357
 - t1477
 - t1564
+- t1577
+- t1758
+- t1837
+- t1913
 - t2061
-confidence: community-consensus
+- t2181
+- t2194
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 8
+  partial_items: 35
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 0
-  withheld_items: 1
+  - difficulty
+  - shared_platform
+  unconfirmed_safety_values: 2
+  withheld_items: 23
   pending_safety_values: 0
 ---
 -->
 
 # Lockers and traction aids
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
+
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -68,16 +101,66 @@ Install a rear locker into the differential that re-uses existing side gears wit
 
 Install the Lokka auto-locker into the front differential and ensure cam gears mesh. [t2061]
 
+[Partial] Recommends the installation of a rear locker as a high-impact modification that offers significant performance gains compared to minor tire size increases. [t1837]
+
+[Partial] Replaces the open front differential with a Lokka auto locker to improve off-road traction, requiring manual hubs for operation. [t1577]
+
+[Partial] Discusses the strategic advantage of installing a front locker first to leverage independent front suspension articulation, allowing the vehicle to pull through obstacles rather than push. [t2194]
+
+[Partial] Explores the option of swapping in a Toyota front differential with a locker and re-gearing it to match the rear, noting potential cost implications. [t2194]
+
+Describes the Lokka as an automatic locking differential available exclusively for the front axle of 2000-2004 Xterra models, offering a lower-cost alternative to selectable air lockers. [t1758]
+
+[Partial] Outlines specific driving adjustments required when operating a vehicle with a front automatic locker in 4WD, including handling tight turns and managing ratcheting noises. [t1758]
+
+[Partial] Recommends pairing the front Lokka with manual locking hubs to maximize control, allowing drivers to lock individual wheels or both as needed. [t1758]
+
+[Partial] [Unverified value] The ARB locker compressor requires 80psi operating pressure and runs for approximately one second to engage the locker. [t1913]
+
+[Unverified value] The CO2 system utilizes liquid-to-gas conversion to provide 800 psi unregulated pressure, offering a DIY alternative under $200 or a Smittybilt factory version. [t1913]
+
+[Partial] Relocates the air compressor to the interior space previously occupied by the factory jack, providing a cooler environment with reduced noise compared to underhood mounting. [t2181]
+
+[Partial] Installs the air compressor in the engine bay on the passenger side, routing hoses along the frame rails to connect with both axles. [t2181]
+
+[Partial] Confirms the correct ARB air locker configuration for a 2004 model year vehicle, specifying a 33-spline rear axle and R200 front differential. This ensures compatibility before purchasing components from Nsstec. [t1357]
+
+[Partial] Describes the standard installation package for ARB air lockers, which includes a compressor, full wiring harness, and Contura switches. Notes that stock switches use incandescent bulbs which may be difficult to read at night. [t1357]
+
+Replaces the plan to superpack limited slip differentials with the installation of TRE 4x4 electronic lockers for enhanced off-road capability. [t1049]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Order a Lokka front auto locker kit.
+2. [Partial] Acquire a set of manual hubs, specifically Mile Marker or Warn brands.
+3. Apply red thread lock to the hub studs during installation.
+
+_Procedure reported by [t1577]._
+
+<details><summary>Alternate procedure [t1758] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Navigate tight turns with increased finesse by coasting and removing foot pressure from the accelerator.
+2. Utilize three-point turning maneuvers when space is limited to accommodate reduced steering differentiation.
+3. Shift into 2WD mode to unlock the front differential if steering becomes too difficult during a turn.
+
+</details>
+
+<details><summary>Alternate procedure [t1564] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install an air-activated locker into the differential.
 2. [Partial] Ensure the axle has a 33-spline inner shaft to match the locker.
 
-_Procedure reported by [t1564]._
+</details>
 
 <details><summary>Alternate procedure [t1240] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Follow the manufacturer's wiring instructions to connect Solenoid 1 for the rear locker.
 2. Connect Solenoid 2 for the front locker so it can only actuate when Solenoid 1 is already engaged.
@@ -86,6 +169,8 @@ _Procedure reported by [t1564]._
 
 <details><summary>Alternate procedure [t1352] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the PowerTrax or Nitro rear locker into the differential.
 2. Ensure the unit re-uses the existing side gears from the carrier.
 
@@ -93,8 +178,19 @@ _Procedure reported by [t1564]._
 
 <details><summary>Alternate procedure [t2061] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install the Lokka auto-locker into the front differential.
 2. Ensure cam gears mesh with axle gears to lock both tires at the same RPM.
+
+</details>
+
+<details><summary>Alternate procedure [t1758] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Lock both front hubs for general off-road driving to maximize traction.
+2. [Partial] Unlock one hub manually if the vehicle becomes difficult to turn while stationary on steep or rocky terrain.
 
 </details>
 
@@ -105,8 +201,17 @@ _Procedure reported by [t1564]._
 
 ## Parts
 
+- Air compressor [t2181]
+- [Partial] Air compressor [t2181]
+- ARB Air Locker, Front (R200) [t1357]
+- ARB Air Locker, Rear (33 spline) [t1357]
+- ARB Compressor [t1357]
+- Contura Switches [t1357]
 - Lokka Auto-Locker [t2061]
+- Lokka front auto locker [t1577]
+- Manual hubs, Mile Marker or Warn [t1577]
 - Nitro Rear Locker [t1352]
+- Plumber's epoxy or JB Weld [t2181]
 - Powertank manifold [t1477]
 - PowerTrax Rear Locker, PT3220 [t1352]
 - Rear ARB Locker [t1477]
@@ -117,7 +222,9 @@ _Procedure reported by [t1564]._
   - Comparison: owner-reported value.
 - **Locker spline count**: 33 [t1564] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Spline compatibility (Side gears)**: 31 or 33 [t1352] ([Partial] [Unverified] single report)
+- **Required operating pressure**: 80psi [t1913] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Unregulated tank pressure**: 800 psi [t1913] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -126,18 +233,68 @@ _Procedure reported by [t1564]._
 - Consider installing manual hubs on the front end before adding a front locker. [t1477]
 - Use with manual hubs to dial one side out for tight turns on slippery ground. [t2061]
 - [Partial] Consider a front diff drop if the locker installation requires it. [t2061]
+- A rear locker provides a more noticeable improvement in traction than increasing tire size by one inch. [t1837]
+- [Partial] Mini spools have been observed to make a huge difference in vehicle performance. [t1837]
+- A front locker improves traction but does not always overcome poor line selection. [t1577]
+- Consider installing sliders or upgrading tires before adding a locker to determine if re-gearing is needed. [t1577]
+- Front lockers are advantageous on IFS rigs because the rear axle has better articulation, reducing the likelihood of a tire hanging in the air. [t2194]
+- Locking the front axle allows for easier traversal of straight ledges and difficult terrain by preventing slip and bounce that strain the drivetrain. [t2194]
+- Swapping a Toyota front differential with a locker and re-gearing it to match the rear axle is considered a cost-effective route compared to other options. [t2194]
+- The time and expense required to make a Toyota front diff work in a Nissan application may be cost-prohibitive for some builds. [t2194]
+- The Lokka is an automatic locker that remains locked in 4WD and allows some wheel differentiation, unlike fully locked selectable lockers. [t1758]
+- [Partial] In 2WD mode with manual locking hubs, the front Lokka is effectively invisible as there is no input from the differential. [t1758]
+- The Lokka requires less rotation to differentiate than other auto-lockers, resulting in smoother operation and less drivetrain wind-up. [t1758]
+- Ratcheting noises are expected during tight turns in 4WD but should be minimal or silent in 2WD. [t1758]
+- Manual locking hubs allow the driver to isolate wheel lock-up, making it easier to manage tight turns in challenging conditions. [t1758]
+- Driving in 2WD with front hubs locked produces very slight ratcheting that is barely audible with windows down. [t1758]
+- Once the locker is engaged, it holds pressure until turned off. [t1913]
+- Compressor run time upon engagement is approximately one second. [t1913]
+- The compressor sound is comparable to a standard cigarette lighter plug-in unit. [t1913]
+- Space under the hood is limited, requiring careful placement near existing modules. [t1913]
+- Mounting near the passenger side rear speaker is a viable alternative location. [t1913]
+- The compressor can be laid on its side to fit within tight interior spaces. [t1913]
+- CO2 exists in liquid form within the tank and boils off to create compressed gas. [t1913]
+- DIY CO2 setups can cost under $200 upfront with refilling required as needed. [t1913]
+- Smittybilt offers a reasonably priced factory version of this system. [t1913]
+- Mounting inside the cabin provides cleaner air and cooler temperatures than underhood locations. [t2181]
+- The compressor in this location is barely audible due to short run times. [t2181]
+- This location places the compressor in a dustier and hotter environment compared to interior mounting. [t2181]
+- [Partial] Hoses can be routed alongside existing brake lines for protection. [t2181]
+- [Partial] Verify stock availability for front lockers as they may require special ordering compared to rear units and compressors. [t1357]
+- Consider upgrading to alternative switches from www.ortattw.com for improved nighttime visibility. [t1357]
+- Check for promotional offers where purchasing both lockers may include a free compressor. [t1357]
+- [Partial] The Ratech 1100 pinion shim kit has been identified as a close fit alternative for this installation. [t1129]
+- TRE 4x4 lockers are suitable for vehicles that do not undergo heavy off-road abuse. [t1049]
+- Installing lockers is an efficient use of time when differentials are already out for other modifications. [t1049]
+
+## Common mistakes
+
+- Relying solely on an open rear axle without a locker or LSD results in unequal power application to each tire. [t2194]
+- [Partial] Installing a lift before lockers, tires, and armor may not yield the most significant difference for off-road capability. [t2194]
+- Using a locked front differential on dry roads without snow cover can cause difficult steering and a different driving experience compared to an open differential. [t1758]
+- Driving at highway speeds (e.g., 50 mph) on slippery surfaces while in 4WD can lead to loss of control, as braking distance does not improve significantly with 4WD engagement alone. [t1758]
+- [Partial] Using only a shop compressor without a tank results in limited air volume for lockers. [t1913]
+- [Partial] Do not assume Nissan sells these specific internal shimming parts for the Lokka locker, as they are likely aftermarket components. [t1129]
 
 ## Diagrams (links only)
 
-- http://lokka.com/site/ [t2061]
-- http://www.tjmusa.com/en-oceania/pro-locker-air-activated-diff-lock [t1564]
+- [Partial] http://www.tjmusa.com/en-oceania/pro-locker-air-activated-diff-lock [t1564]
 - https://www.justdifferentials.com/PT3220-p/pt3220.htm [t1352]
 
 ## Source attributions
 
-- **t1240**: Bklyn.X, "Locked & locked?", 2018-10-13. https://www.xterranation.org/index.php?threads/locked-locked.8581/
-- **t1352**: amateurhour, "PowerTrax Rear Locker", 2019-02-22. https://www.xterranation.org/index.php?threads/powertrax-rear-locker.8699/
-- **t1477**: CrazySteve911, "Sas or locker?", 2013-06-02. https://www.xterranation.org/index.php?threads/sas-or-locker.3502/
-- **t1564**: Neogixxer, "TJM Prolocker Install", 2017-03-06. https://www.xterranation.org/index.php?threads/tjm-prolocker-install.8043/
-- **t2061**: yellowx16, "front limited slip locker", 2013-11-11. https://www.xterranation.org/index.php?threads/front-limited-slip-locker.4361/
+- **t1049**: "'04 regear final drive from 4.90 to 4.363.", 2025-09-02. https://www.xterranation.org/index.php?threads/04-regear-final-drive-from-4-90-to-4-363.11389/
+- **t1129**: "Differential Shims for Lokka", 2021-06-14. https://www.xterranation.org/index.php?threads/differential-shims-for-lokka.10104/
+- **t1240**: "Locked & locked?", 2018-10-13. https://www.xterranation.org/index.php?threads/locked-locked.8581/
+- **t1352**: "PowerTrax Rear Locker", 2019-02-22. https://www.xterranation.org/index.php?threads/powertrax-rear-locker.8699/
+- **t1357**: "It's Locker Time!", 2018-05-07. https://www.xterranation.org/index.php?threads/its-locker-time.8416/
+- **t1477**: "Sas or locker?", 2013-06-02. https://www.xterranation.org/index.php?threads/sas-or-locker.3502/
+- **t1564**: "TJM Prolocker Install", 2017-03-06. https://www.xterranation.org/index.php?threads/tjm-prolocker-install.8043/
+- **t1577**: "sick of my open axles", 2015-11-08. https://www.xterranation.org/index.php?threads/sick-of-my-open-axles.7323/
+- **t1758**: "Lokka", 2015-03-16. https://www.xterranation.org/index.php?threads/lokka.6607/
+- **t1837**: "35's the big question", 2012-10-04. https://www.xterranation.org/index.php?threads/35s-the-big-question.2303/
+- **t1913**: "ARB Locker Air Supply location", 2014-06-10. https://www.xterranation.org/index.php?threads/arb-locker-air-supply-location.5485/
+- **t2061**: "front limited slip locker", 2013-11-11. https://www.xterranation.org/index.php?threads/front-limited-slip-locker.4361/
+- **t2181**: "Locker plumbing", 2013-01-06. https://www.xterranation.org/index.php?threads/locker-plumbing.2760/
+- **t2194**: "Front Or rear locker", 2012-06-19. https://www.xterranation.org/index.php?threads/front-or-rear-locker.1828/
 

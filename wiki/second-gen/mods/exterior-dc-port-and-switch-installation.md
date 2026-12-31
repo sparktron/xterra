@@ -63,5 +63,5 @@ _Procedure reported by [t41]._
 
 ## Source attributions
 
-- **t41**: Keevohh, "How-to: Xterra Interior Buildout Drawer and Kitchen System", 2021-09-01. https://www.thenewx.org/threads/how-to-xterra-interior-buildout-drawer-and-kitchen-system.282917/
+- **t41**: "How-to: Xterra Interior Buildout Drawer and Kitchen System", 2021-09-01. https://www.thenewx.org/threads/how-to-xterra-interior-buildout-drawer-and-kitchen-system.282917/
 

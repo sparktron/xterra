@@ -66,5 +66,5 @@ _Procedure reported by [t2183]._
 
 ## Source attributions
 
-- **t2183**: ChiXterra, "Re-gear?", 2012-02-15. https://www.xterranation.org/index.php?threads/re-gear.1009/
+- **t2183**: "Re-gear?", 2012-02-15. https://www.xterranation.org/index.php?threads/re-gear.1009/
 

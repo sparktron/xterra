@@ -9,7 +9,8 @@ applies_to:
   trims: []
   engine: []
   drivetrain: []
-shared_platform: []
+shared_platform:
+- Frontier
 difficulty: null
 est_time: null
 tools:
@@ -18,18 +19,30 @@ tools:
 parts:
 - name: 2-inch spacer (optional)
   oem_part_no: ''
+- name: AC adjustable shackles
+  oem_part_no: ''
+- name: AC4x4 AAL package
+  oem_part_no: ''
 - name: PML Leaf Spring Shackles
+  oem_part_no: ''
+- name: Rancho 9000 shocks (extended length)
+  oem_part_no: ''
+- name: Timbren rear bump stops
   oem_part_no: ''
 sources:
 - t1046
+- t1590
+- t2085
+- t2214
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
-  partial_fields: []
+  partial_items: 17
+  partial_fields:
+  - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 11
   pending_safety_values: 0
 ---
 -->
@@ -43,6 +56,14 @@ verification:
 ## Summary
 
 [Partial] Disconnect rear shocks and install longer shackles using a scissor jack. [t1046]
+
+[Partial] Details the actual lift gain provided by revolver shackles based on measured eye-to-eye distances, showing that advertised 2-inch claims are often inaccurate for Gen1 applications. [t2214]
+
+[Partial] Recommends using lift blocks as a cost-effective alternative to revolver shackles for single-axle trailers, noting that 2-inch blocks are stable while larger sizes may introduce issues. [t2214]
+
+[Partial] The Nisstec single-leaf AAL provides approximately 1 inch of lift for leaf spring and shackle repair, working well with no issues over long-term use. [t2085]
+
+Select two AC4x4 AAL leaves, remove the overload leaf, install AC adjustable shackles, mount extended length Rancho 9000 shocks, remove the rear sway bar, and replace factory rear bump stops with Timbren units. [t1590]
 
 ## Procedure
 
@@ -60,18 +81,56 @@ _Procedure reported by [t1046]._
 ## Parts
 
 - [Partial] 2-inch spacer, optional [t1046]
+- AC adjustable shackles [t1590]
+- AC4x4 AAL package [t1590]
 - [Partial] PML Leaf Spring Shackles [t1046]
+- Rancho 9000 shocks, extended length [t1590]
+- Timbren rear bump stops [t1590]
+
+## Specifications
+
+- **OEM shackle eye-to-eye distance**: ~ 3" [t2214] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended lift block height limit**: no more then 2" [t2214] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Revolver shackle lift gain (4-inch set)**: ~ 1/2" [t2214] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Revolver shackle lift gain (4.5-inch set)**: ~ 0.75" [t2214] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - Use a scissor jack to push the spring out approximately 2 inches if using an extra jack. [t1046]
+- AC's advertised 2-inch lift claim requires a shackle length of approximately 7 inches when folded. [t2214]
+- [Partial] Actual lift amounts from revolver shackles can vary significantly between manufacturers. [t2214]
+- Lift blocks function similarly to a body lift and work well in moderation. [t2214]
+- [Partial] Blocks exceeding 4-6 inches may cause stability issues or excessive leverage stress. [t2214]
+- For trailers without driveline torque, axle wrap is not a concern for block usage. [t2214]
+- Removing the overload leaf and installing a single-leaf AAL may reduce suspension flex compared to stock. [t2085]
+- A two-leaf AAL is recommended as a better alternative to the single-leaf option for overall performance. [t2085]
+- The Nisstec single-leaf AAL is reported to work well with no issues over long-term use. [t2085]
+- The PRG two-leaf pack is an available option for those seeking greater lift than the single-leaf alternative. [t2085]
+- This configuration prioritizes load capacity over lift height. [t1590]
+- [Partial] Removing the overload leaf helps prevent mud buildup in off-road conditions. [t1590]
 
 ## Common mistakes
 
 - Lifting both sides of the rear end simultaneously with one high-lift jack, which can restrict axle droop. [t1046]
 - Failing to disconnect shocks before jacking up enough for shackle clearance. [t1046]
+- [Partial] Installing revolver shackles on non-driven trailer axles where they provide no functional benefit over simpler solutions. [t2214]
+- [Partial] Using a single-leaf AAL alone can result in reduced flex and less than ideal lift if not paired with other modifications. [t2085]
+- [Partial] Using all three AAL leaves may result in the overload leaf acting as a digger in muddy terrain. [t1590]
+
+## Diagrams (links only)
+
+- [Partial] https://farm3.staticflickr.com/2737/4537283159_538e4285fd_o.jpg [t2214]
+- [Partial] https://farm5.staticflickr.com/4104/5190506409_297d0e110b_b.jpg [t2214]
+- [Partial] https://farm6.staticflickr.com/5265/5690988452_8e6d92f0b9_b.jpg [t2214]
 
 ## Source attributions
 
-- **t1046**: robcarync, "How To:  PML Fully Explained!", 2013-01-14. https://www.xterranation.org/index.php?threads/how-to-pml-fully-explained.2812/
+- **t1046**: "How To:  PML Fully Explained!", 2013-01-14. https://www.xterranation.org/index.php?threads/how-to-pml-fully-explained.2812/
+- **t1590**: Bushnut, "leaf spring questions", 2018-03-18. https://www.xterranation.org/index.php?threads/leaf-spring-questions.8375/
+- **t2085**: "Add a leaf question", 2015-10-15. https://www.xterranation.org/index.php?threads/add-a-leaf-question.7272/
+- **t2214**: "Gen2 Revolver Shackles On Gen1 For More Lift?", 2015-03-19. https://www.xterranation.org/index.php?threads/gen2-revolver-shackles-on-gen1-for-more-lift.6623/
 

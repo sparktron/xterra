@@ -23,7 +23,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -58,5 +58,5 @@ _Procedure reported by [t1734]._
 
 ## Source attributions
 
-- **t1734**: mantree, "Has anyone installed an engine driven oba on the 3.3", 2017-08-02. https://www.xterranation.org/index.php?threads/has-anyone-installed-an-engine-driven-oba-on-the-3-3.8185/
+- **t1734**: "Has anyone installed an engine driven oba on the 3.3", 2017-08-02. https://www.xterranation.org/index.php?threads/has-anyone-installed-an-engine-driven-oba-on-the-3-3.8185/
 

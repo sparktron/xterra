@@ -30,11 +30,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 8
+  partial_items: 11
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -70,10 +70,10 @@ _No verified summary yet._
 ## Diagrams (links only)
 
 - https://www.xterranation.org/data/attachments/26/26290-9ff2bcf0060430bdd35fc09272bf8b02.jpg [t1066]
-- https://www.xterranation.org/data/attachments/26/26291-ae515448c7b6f8e32ff6841fe44f2049.jpg [t1066]
+- [Partial] https://www.xterranation.org/data/attachments/26/26291-ae515448c7b6f8e32ff6841fe44f2049.jpg [t1066]
 - https://www.xterranation.org/data/attachments/26/26292-0c02d340b3a147669b79e3f754e41c74.jpg [t1066]
-- https://www.xterranation.org/data/attachments/26/26293-6a9e130b49ddfb3e9fda0f13b3be8a27.jpg [t1066]
-- https://www.xterranation.org/data/attachments/26/26294-6d7b71fe819514bf7f9c005a9c3cebb1.jpg [t1066]
+- [Partial] https://www.xterranation.org/data/attachments/26/26293-6a9e130b49ddfb3e9fda0f13b3be8a27.jpg [t1066]
+- [Partial] https://www.xterranation.org/data/attachments/26/26294-6d7b71fe819514bf7f9c005a9c3cebb1.jpg [t1066]
 
 ## Source attributions
 

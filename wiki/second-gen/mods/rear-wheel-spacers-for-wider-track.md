@@ -24,7 +24,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -67,5 +67,5 @@ _Procedure reported by [t257]._
 
 ## Source attributions
 
-- **t257**: Prawn, "Almost Swapped...", 2020-12-15. https://www.xterranation.org/index.php?threads/almost-swapped.9826/
+- **t257**: "Almost Swapped...", 2020-12-15. https://www.xterranation.org/index.php?threads/almost-swapped.9826/
 

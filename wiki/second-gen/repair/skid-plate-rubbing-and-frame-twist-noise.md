@@ -64,5 +64,5 @@ _Procedure reported by [t141]._
 
 ## Source attributions
 
-- **t141**: Plucky, "This problem is making me crazy...", 2024-08-28. https://www.xterranation.org/index.php?threads/this-problem-is-making-me-crazy.11249/
+- **t141**: "This problem is making me crazy...", 2024-08-28. https://www.xterranation.org/index.php?threads/this-problem-is-making-me-crazy.11249/
 

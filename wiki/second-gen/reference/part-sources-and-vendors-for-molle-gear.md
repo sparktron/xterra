@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - CoverKing
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -21,11 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
-  partial_fields:
-  - applies_to
+  partial_items: 4
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -55,11 +53,13 @@ _Procedure reported by [t231]._
 
 <details><summary>Alternate procedure [t231] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Find a local shop with a plasma table to custom cut a Molle panel from existing material.
 
 </details>
 
 ## Source attributions
 
-- **t231**: emtmark, "Molle mania", 2015-09-15. https://www.xterranation.org/index.php?threads/molle-mania.7188/
+- **t231**: "Molle mania", 2015-09-15. https://www.xterranation.org/index.php?threads/molle-mania.7188/
 

@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -41,8 +41,6 @@ Shift into lower gear to keep RPM above 2500 and back off throttle when ATF temp
 ## Specifications
 
 - **Converter nominal stall speed**: ~2500 rpm [t25] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Optimal highway driving range**: 45-70 mph [t25] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas

@@ -21,25 +21,44 @@ tools:
 - Tape measure
 - Skilsaw with carbide blade
 - MIG welder (spool gun)
-parts: []
+parts:
+- name: Fuel tank skid plate
+  oem_part_no: ''
+- name: Oil pan skid plate
+  oem_part_no: ''
+- name: Radiator skid plate
+  oem_part_no: ''
+- name: Shrock front bumper
+  oem_part_no: ''
+- name: Steel Engine Skid
+  oem_part_no: ''
+- name: Steel Radiator Skid
+  oem_part_no: ''
+- name: Transfer case skid plate
+  oem_part_no: ''
 sources:
 - t179
 - t181
 - t195
-confidence: community-consensus
+- t603
+- t736
+- t886
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 20
+  partial_items: 43
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 8
+  withheld_items: 12
   pending_safety_values: 0
 ---
 -->
 
 # [mods] Bumpers, sliders and skid plates
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -81,6 +100,21 @@ Mount a 2-inch body lift to clear the slider angles. [t181]
 
 [Partial] Install a 25-degree angled step tube on the slider assembly. [t181]
 
+[Partial] Mount a 10-degree angled step tube on the slider assembly for better roof rack access. [t181]
+
+Install a 2-bar support structure to the vehicle body. [t181]
+
+Provides specific pricing information for a complete set of Hefty skid plates, distinguishing between configurations that include or exclude the gas tank skid. [t736]
+
+[Partial] Compares the weight of individual steel skid components to illustrate the handling challenges associated with heavy aftermarket protection. [t736]
+
+[Partial] Documents the specific weight of a Shrock front steel bumper to assist in calculating total added mass for suspension planning. [t886]
+
+## Symptoms / When you need this
+
+- [Partial] Need to verify existing underbody protection before ordering parts or planning off-road trips. [t603]
+- Awkward installation due to component weight [t736]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -92,12 +126,16 @@ _Procedure reported by [t179]._
 
 <details><summary>Alternate procedure [t179] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the factory lightweight aluminum gas tank skid.
 2. [Partial] Install a heavier steel version to prevent tearing loose on ledges.
 
 </details>
 
 <details><summary>Alternate procedure [t179] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Cut the plate to size using a fine-tooth carbide plywood Skilsaw blade.
 2. Glue cut sections together using spoolgun MIG welding.
@@ -106,11 +144,15 @@ _Procedure reported by [t179]._
 
 <details><summary>Alternate procedure [t179] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Drill holes directly into the frame rails based on provided dimensions.
 
 </details>
 
 <details><summary>Alternate procedure [t181] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a 2-inch body lift to accommodate the slider angles.
 
@@ -118,11 +160,15 @@ _Procedure reported by [t179]._
 
 <details><summary>Alternate procedure [t181] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Reduce the angles of specific tubing sections to allow for a proper step function.
 
 </details>
 
 <details><summary>Alternate procedure [t181] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a 10-degree angled step tube on the slider assembly for better roof rack access.
 
@@ -130,11 +176,15 @@ _Procedure reported by [t179]._
 
 <details><summary>Alternate procedure [t181] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Construct custom sliders from drill steel tubing.
 
 </details>
 
 <details><summary>Alternate procedure [t181] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Line the slider surface with Rhino-Liner for improved grip when wet.
 
@@ -142,17 +192,23 @@ _Procedure reported by [t179]._
 
 <details><summary>Alternate procedure [t181] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a 'kickout' style extension at the rear tire area for easier access.
 
 </details>
 
 <details><summary>Alternate procedure [t181] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a 'flattened circle' shaped kickout step for improved geometry.
 
 </details>
 
 <details><summary>Alternate procedure [t181] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount a 10-degree angled step tube on the slider assembly for better roof rack access.
 
@@ -167,6 +223,16 @@ _Procedure reported by [t179]._
 - Skilsaw with carbide blade [t179]
 - MIG welder (spool gun) [t179]
 
+## Parts
+
+- [Partial] Fuel tank skid plate: Included on Off-Road and PRO-4X trims. [t603]
+- [Partial] Oil pan skid plate: Included on Off-Road and PRO-4X trims. [t603]
+- [Partial] Radiator skid plate: Standard on all second-generation models. [t603]
+- Shrock front bumper [t886]
+- [Partial] Steel Engine Skid [t736]
+- [Partial] Steel Radiator Skid [t736]
+- [Partial] Transfer case skid plate: Included on Off-Road and PRO-4X trims. [t603]
+
 ## Tips & gotchas
 
 - [Partial] Consider 1/4" aluminum for lightweight applications if a brake press is available. [t179]
@@ -179,10 +245,18 @@ _Procedure reported by [t179]._
 - Print PDFs on regular letter paper and tape them together to create a cut pattern. [t179]
 - Factory skid plates are adequate for intermediate trails but may require upgrading if tackling jagged, pointy rocks. [t195]
 - The transmission pan is often exposed on the PRO-4X unless a specific skid plate was installed during previous maintenance. [t195]
+- OEM skids are considered 'nice to have' but may lack sturdiness for serious wheeling or rock impacts. [t603]
+- Consider upgrading to thicker sheet metal plates before undertaking serious off-road driving. [t603]
+- [Partial] The price range for ARB skids is approximately $700, comparable to Shrockworks. [t736]
+- A full set of steel skids adds significant weight, comparable to carrying an extra person in the vehicle. [t736]
+- Weight specification of 130 lbs applies before adding a winch. [t886]
 
 ## Source attributions
 
-- **t179**: GPD605X, "2nd Gen Skid Plans", 2013-09-04. https://www.xterranation.org/index.php?threads/2nd-gen-skid-plans.4029/
-- **t181**: civicjoe, "Sliders Styles for 2nd Gens", 2011-11-03. https://www.xterranation.org/index.php?threads/sliders-styles-for-2nd-gens.229/
-- **t195**: Henry, "2013 Pro 4x Question", 2020-04-20. https://www.xterranation.org/index.php?threads/2013-pro-4x-question.9474/
+- **t179**: "2nd Gen Skid Plans", 2013-09-04. https://www.xterranation.org/index.php?threads/2nd-gen-skid-plans.4029/
+- **t181**: "Sliders Styles for 2nd Gens", 2011-11-03. https://www.xterranation.org/index.php?threads/sliders-styles-for-2nd-gens.229/
+- **t195**: "2013 Pro 4x Question", 2020-04-20. https://www.xterranation.org/index.php?threads/2013-pro-4x-question.9474/
+- **t603**: "OEM Skids Question", 2012-08-20. https://www.xterranation.org/index.php?threads/oem-skids-question.2138/
+- **t736**: "arb skids?", 2011-12-29. https://www.xterranation.org/index.php?threads/arb-skids.663/
+- **t886**: "Newbie Suspension Lift Questions", 2017-08-11. https://www.xterranation.org/index.php?threads/newbie-suspension-lift-questions.8202/
 

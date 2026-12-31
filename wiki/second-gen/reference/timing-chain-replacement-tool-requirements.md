@@ -21,10 +21,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -47,12 +47,7 @@ verification:
 
 _Procedure reported by [t990]._
 
-## Specifications
-
-- **Crank Pulley Wrench Length**: 2 foot long [t990] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Source attributions
 
-- **t990**: Deadpilot, "2005-2012 Timing Chain Replacement", 2011-11-05. https://www.xterranation.org/index.php?threads/2005-2012-timing-chain-replacement.252/
+- **t990**: "2005-2012 Timing Chain Replacement", 2011-11-05. https://www.xterranation.org/index.php?threads/2005-2012-timing-chain-replacement.252/
 

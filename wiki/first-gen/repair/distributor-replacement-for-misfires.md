@@ -7,8 +7,7 @@ category: repair
 applies_to:
   years:
   - 2002
-  trims:
-  - Project Beast
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -17,6 +16,7 @@ est_time: null
 tools: []
 parts: []
 sources:
+- t1111
 - t1555
 confidence: '[Unverified]'
 verification:
@@ -25,7 +25,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -50,5 +50,6 @@ _Procedure reported by [t1555]._
 
 ## Source attributions
 
+- **t1111**: "'02 X Cranks, Starts, Revs, Dies Immediately", 2019-01-31. https://www.xterranation.org/index.php?threads/02-x-cranks-starts-revs-dies-immediately.8677/
 - **t1555**: Will O'Brien, "Minon - VG33 Resurrection/rebuild", 2019-03-31. https://www.xterranation.org/index.php?threads/minon-vg33-resurrection-rebuild.8731/
 

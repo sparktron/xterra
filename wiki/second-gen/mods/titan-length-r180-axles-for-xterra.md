@@ -20,12 +20,12 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -51,5 +51,5 @@ _Procedure reported by [t260]._
 
 ## Source attributions
 
-- **t260**: Mixdnuts, "R180 Length Axles", 2020-05-23. https://www.xterranation.org/index.php?threads/r180-length-axles.9535/
+- **t260**: "R180 Length Axles", 2020-05-23. https://www.xterranation.org/index.php?threads/r180-length-axles.9535/
 

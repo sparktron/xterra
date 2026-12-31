@@ -55,5 +55,5 @@ _Procedure reported by [t786]._
 
 ## Source attributions
 
-- **t786**: Killswitch, "Transmission cooler and the bypass...Question", 2012-06-12. https://www.xterranation.org/index.php?threads/transmission-cooler-and-the-bypass-question.1783/
+- **t786**: "Transmission cooler and the bypass...Question", 2012-06-12. https://www.xterranation.org/index.php?threads/transmission-cooler-and-the-bypass-question.1783/
 

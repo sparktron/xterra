@@ -65,5 +65,5 @@ _Procedure reported by [t747]._
 
 ## Source attributions
 
-- **t747**: dhyde79, "help me understand.....", 2012-02-19. https://www.xterranation.org/index.php?threads/help-me-understand.1032/
+- **t747**: "help me understand.....", 2012-02-19. https://www.xterranation.org/index.php?threads/help-me-understand.1032/
 

@@ -31,11 +31,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 5
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -70,17 +70,15 @@ _Procedure reported by [t1028]._
 
 - **Antenna Length (Heavy Duty Spring)**: 4' [t1028] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Coax Cable Type**: Firestik MU-8R18 "2 Piece EZ Install" [t1028] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 
 - http://i1207.photobucket.com/albums/bb465/BleednBlues/Xterra/CBAntenna2.jpg [t1028]
 - http://i1207.photobucket.com/albums/bb465/BleednBlues/Xterra/CBAntenna4.jpg [t1028]
-- http://www.thenewx.org/forum/showthread.php?t=56073&referrerid=13436 [t1028]
+- [Partial] http://www.thenewx.org/forum/showthread.php?t=56073&referrerid=13436 [t1028]
 - http://www.universal-radio.com/catalog/hamantm/1030lrg.jpg [t1028]
 
 ## Source attributions
 
-- **t1028**: RioDeColumbia, "CB Radio Antenna Mounting?", 2014-12-18. https://www.xterranation.org/index.php?threads/cb-radio-antenna-mounting.6261/
+- **t1028**: "CB Radio Antenna Mounting?", 2014-12-18. https://www.xterranation.org/index.php?threads/cb-radio-antenna-mounting.6261/
 

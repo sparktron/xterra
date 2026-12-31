@@ -17,13 +17,21 @@ applies_to:
   drivetrain: []
 shared_platform:
 - Frontier
-difficulty: null
+difficulty: 4
 est_time: null
 tools:
 - Nut inserts
+- Basic hand tools
+- Welding equipment (for muffler installation)
 parts:
 - name: 90-degree elbow (or straight pipe)
   oem_part_no: ''
+- name: 90mm GM throttle body kit
+  oem_part_no: ''
+- name: Adapter harnesses
+  oem_part_no: ''
+- name: Airaid Intake Kit
+  oem_part_no: 521-188
 - name: Audi/VW style female connector
   oem_part_no: ''
 - name: Dynomax Cat-Back System (Optional)
@@ -36,17 +44,21 @@ parts:
   oem_part_no: ''
 - name: Gasket set for spacer
   oem_part_no: ''
+- name: Ignition coils
+  oem_part_no: ''
 - name: Intake Manifold Spacer
   oem_part_no: ''
 - name: K&N Drop-in Intake
   oem_part_no: ''
 - name: Longer bolts and washers
   oem_part_no: ''
+- name: MagnaFlow muffler
+  oem_part_no: '12368'
 - name: NISMO CAI
   oem_part_no: ''
 - name: Nissan style male connector (optional)
   oem_part_no: ''
-- name: Snorkel tubing
+- name: OBX shortie headers
   oem_part_no: ''
 - name: UpRev Tuner
   oem_part_no: ''
@@ -57,25 +69,30 @@ parts:
 sources:
 - t26
 - t43
+- t105
+- t111
 - t280
+- t310
 - t320
 - t509
 - t521
+- t646
 - t778
 - t783
 - t789
 - t796
+- t873
 - t925
 - t926
 confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 27
+  partial_items: 55
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 13
+  withheld_items: 27
   pending_safety_values: 0
 ---
 -->
@@ -112,11 +129,27 @@ Install and position a single-inlet, single-outlet MagnaFlow XL muffler. [t789]
 
 [Partial] Install a cold air intake system then check fuel economy. [t778]
 
-Add 4 ounces of acetone to the gas tank and drive gently. [t778]
-
 Replace the stock air filter with a drop-in dry-flow style filter. [t778]
 
 [Partial] Install a Flowmaster 40 exhaust system to the vehicle. [t925]
+
+[Partial] Install OBX shortie headers and MagnaFlow muffler 12368 with a 2.5 inch pipe using basic hand tools, welding equipment, or a lift. [t873]
+
+[Partial] Replaces the standard 70 mm throttle body with a larger 90 mm unit from General Motors to support increased airflow for modified engines. [t111]
+
+[Partial] Upgrades ignition system by installing Audi R8 coils which require fabricating or purchasing adapter harnesses to bridge the pin difference between Nissan and Audi connectors. [t310]
+
+[Partial] Installs an Airaid quick fit intake system available with either oiled or dry filters to replace the stock airbox assembly. [t646]
+
+Assesses the viability of installing a larger throttle body on a stock engine, noting potential negative effects on fuel mapping without performance gains. [t105]
+
+## Symptoms / When you need this
+
+- [Partial] Desire to improve exhaust flow and engine sound [t873]
+- Desire for improved performance when paired with horsepower chips and larger fuel injectors [t111]
+- [Partial] Desire for improved idle smoothness [t310]
+- [Partial] Desire for improved early acceleration [t310]
+- Desire for increased airflow capacity beyond the standard 72 mm unit [t105]
 
 ## Procedure
 
@@ -136,12 +169,16 @@ _Procedure reported by [t280]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t43] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install the Walker Quiet Flow muffler into an existing Dynomax cat-back system.
 2. Modify the assembly slightly to ensure a proper fit between the two systems.
 
 </details>
 
 <details><summary>Alternate procedure [t320] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Rebuild the engine completely.
 2. [Partial] Install a supercharger kit.
@@ -150,12 +187,16 @@ _Procedure reported by [t280]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t796] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the restrictive stock Y-pipe.
 2. [Partial] Cut the new piping to fit if necessary.
 
 </details>
 
 <details><summary>Alternate procedure [t509] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Connect the UPREV tuner to the vehicle's computer system.
 2. [Partial] Perform a custom tune while driving for live tuning adjustments.
@@ -164,12 +205,16 @@ _Procedure reported by [t280]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t521] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the factory Y-pipe from the exhaust system.
 2. Weld a Magnaflow 12580 muffler into place where the Y-pipe used to be.
 
 </details>
 
 <details><summary>Alternate procedure [t778] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a cold air intake (CAI) system.
 2. [Partial] Check fuel economy after installation to see if mileage improves.
@@ -178,6 +223,8 @@ _Procedure reported by [t280]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t778] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Add 4 ounces of acetone to the gas tank every time you fill up.
 2. [Partial] Drive gently for about a month while using this treatment.
 
@@ -185,17 +232,23 @@ _Procedure reported by [t280]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t26] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Replace the stock Y-pipe with a Dynomax VT muffler.
 
 </details>
 
 <details><summary>Alternate procedure [t26] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install an UpRev tuner software for advanced diagnostics.
 
 </details>
 
 <details><summary>Alternate procedure [t778] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Replace the stock air filter with a drop-in dry-flow style filter.
 
@@ -204,22 +257,29 @@ _Procedure reported by [t280]. Photos of this job are in the source: <https://ww
 ## Tools
 
 - [Partial] Nut inserts [t926]
+- [Partial] Basic hand tools [t873]
+- [Partial] Welding equipment (for muffler installation) [t873]
 
 ## Parts
 
 - [Partial] 90-degree elbow, or straight pipe [t926]
+- [Partial] 90mm GM throttle body kit [t111]
+- Adapter harnesses [t310]
+- Airaid Intake Kit (521-188) [t646]
 - Audi/VW style female connector [t280]
 - [Partial] Dynomax Cat-Back System, Optional [t43]
 - Dynomax VT Muffler [t26]
 - Exhaust [t925]
 - [Partial] Exhaust flange [t926]
 - [Partial] Gasket set for spacer [t26]
+- Ignition coils [t310]
 - Intake Manifold Spacer: CNC machined from 6061 Billet Aluminum; available in Blue, Black, Silver, Gold, or Red [t26]
 - [Partial] K&N Drop-in Intake [t783]
 - Longer bolts and washers [t26]
+- MagnaFlow muffler (12368) [t873]
 - NISMO CAI [t783]
 - [Partial] Nissan style male connector, optional [t280]
-- [Partial] Snorkel tubing: 3.5" head, 3-4" body [t926]
+- OBX shortie headers [t873]
 - [Partial] UpRev Tuner [t26]
 - Volant CAI [t783]
 - Walker Quiet Flow Muffler (9398521) [t43]
@@ -240,9 +300,7 @@ _Procedure reported by [t280]. Photos of this job are in the source: <https://ww
   - Comparison: owner-reported value.
 - **Muffler part number**: 12580 [t796] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Peak horsepower gain at 5600rpm**: 8hp [t26] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Price range target**: $300 or below [t783] ([Unverified] single report)
+- **Muffler pipe diameter**: 2.5 inch [t873] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Spacer thickness (initial)**: 3/8 inch [t26] ([Unverified] single report)
   - Comparison: owner-reported value.
@@ -263,28 +321,43 @@ _Procedure reported by [t280]. Photos of this job are in the source: <https://ww
 - Consider that NISMO parts may complicate warranty claims if a third-party part is blamed for an issue. [t783]
 - Note that oiled filters clogging the MAF sensor was historically considered 'BS' by some owners. [t783]
 - [Partial] Provides improved sound and flow [t925]
+- [Partial] Using a lift (BL) may make header installation easier. [t873]
+- The system produces a mean sound that encourages higher RPM driving. [t873]
+- The manufacturer primarily operates through Facebook, though they have served many customers previously. [t111]
+- Check local emissions rules and regulations before attempting this modification. [t310]
+- The Nissan harness uses 3-pin plugs while Audi coils use 4-pin plugs. [t310]
+- The intake kit is available with either oiled or dry filters. [t646]
+- Volant is noted as the most popular choice for intakes. [t646]
+- Prioritize exhaust system upgrades and headers before modifying intake components to ensure efficient airflow exit. [t105]
+
+## Common mistakes
+
+- Failing to manage engine revving can waste the gained fuel economy. [t873]
+- [Partial] Installing a larger throttle body on an otherwise stock engine without adjusting fueling tables, which can disrupt performance rather than improve it. [t105]
 
 ## Diagrams (links only)
 
-- http://i1198.photobucket.com/albums/aa448/Xterra07S/th_1338140140.jpg [t796]
-- http://uprev.com/secure/ [t509]
-- http://www.magnaflow.com/02product/displayapplications.asp?partnumber=12580 [t796]
-- http://www.offroadperformanceparts.com/nissan/2005-2010-xterra/engine-performance/intake-systems-en.html [t783]
-- http://www.offroadperformanceparts.com/volant-cleaning-kit.html [t783]
+- [Partial] http://www.magnaflow.com/02product/displayapplications.asp?partnumber=12580 [t796]
+- [Partial] http://www.offroadperformanceparts.com/volant-cleaning-kit.html [t783]
 - https://www.xterranation.org/data/attachments/14/14170-478d2ce07327c8bda65caab123aa2533.jpg [t280]
 
 ## Source attributions
 
-- **t26**: N.Y.X., "Want a Little More Power from Your X? Start Here", 2014-04-09. https://www.thenewx.org/threads/want-a-little-more-power-from-your-x-start-here.98161/
+- **t26**: "Want a Little More Power from Your X? Start Here", 2014-04-09. https://www.thenewx.org/threads/want-a-little-more-power-from-your-x-start-here.98161/
 - **t43**: Old Army, "How-to: Exhaust without the Drone", 2006-07-10. https://www.thenewx.org/threads/how-to-exhaust-without-the-drone.285733/
+- **t105**: "Throttle body", 2024-06-13. https://www.xterranation.org/index.php?threads/throttle-body.11195/
+- **t111**: "Throttle body", 2023-04-04. https://www.xterranation.org/index.php?threads/throttle-body.10910/
 - **t280**: Zack., "How-to: Audi R8 Coilpack Conversion", 2020-08-24. https://www.xterranation.org/index.php?threads/how-to-audi-r8-coilpack-conversion.9654/
-- **t320**: Maxxpags, "Super charged Xterra??", 2022-12-28. https://www.xterranation.org/index.php?threads/super-charged-xterra.10810/
-- **t509**: TheStewart13, "UPREV", 2018-08-15. https://www.xterranation.org/index.php?threads/uprev.8520/
-- **t521**: Devon, "Opinions/Ideas on Exhausts?", 2019-08-18. https://www.xterranation.org/index.php?threads/opinions-ideas-on-exhausts.8997/
-- **t778**: rolling rock, "winter gas mileage", 2013-12-14. https://www.xterranation.org/index.php?threads/winter-gas-mileage.4509/
-- **t783**: Xterradude05, "CAI Ideas", 2012-02-07. https://www.xterranation.org/index.php?threads/cai-ideas.935/
-- **t789**: dhyde79, "Magnaflow or Flowmaster?", 2012-03-12. https://www.xterranation.org/index.php?threads/magnaflow-or-flowmaster.1195/
-- **t796**: ISBoost300, "!!! Gen 2 Exhaust Thread !!!", 2012-05-14. https://www.xterranation.org/index.php?threads/gen-2-exhaust-thread.1581/
-- **t925**: HAIRY_XTERRY, "lots of New Parts", 2014-07-08. https://www.xterranation.org/index.php?threads/lots-of-new-parts.5636/
-- **t926**: Oz_X, "Mini How to: DIY Raised Air Intake (Snorkel)", 2012-03-20. https://www.xterranation.org/index.php?threads/mini-how-to-diy-raised-air-intake-snorkel.1267/
+- **t310**: "Tune up questions", 2022-05-09. https://www.xterranation.org/index.php?threads/tune-up-questions.10617/
+- **t320**: "Super charged Xterra??", 2022-12-28. https://www.xterranation.org/index.php?threads/super-charged-xterra.10810/
+- **t509**: "UPREV", 2018-08-15. https://www.xterranation.org/index.php?threads/uprev.8520/
+- **t521**: "Opinions/Ideas on Exhausts?", 2019-08-18. https://www.xterranation.org/index.php?threads/opinions-ideas-on-exhausts.8997/
+- **t646**: rolling rock, "Airaid intakes", 2016-03-22. https://www.xterranation.org/index.php?threads/airaid-intakes.7585/
+- **t778**: "winter gas mileage", 2013-12-14. https://www.xterranation.org/index.php?threads/winter-gas-mileage.4509/
+- **t783**: "CAI Ideas", 2012-02-07. https://www.xterranation.org/index.php?threads/cai-ideas.935/
+- **t789**: "Magnaflow or Flowmaster?", 2012-03-12. https://www.xterranation.org/index.php?threads/magnaflow-or-flowmaster.1195/
+- **t796**: "!!! Gen 2 Exhaust Thread !!!", 2012-05-14. https://www.xterranation.org/index.php?threads/gen-2-exhaust-thread.1581/
+- **t873**: "Aftermarket Exhaust system", 2011-11-20. https://www.xterranation.org/index.php?threads/aftermarket-exhaust-system.404/
+- **t925**: "lots of New Parts", 2014-07-08. https://www.xterranation.org/index.php?threads/lots-of-new-parts.5636/
+- **t926**: "Mini How to: DIY Raised Air Intake (Snorkel)", 2012-03-20. https://www.xterranation.org/index.php?threads/mini-how-to-diy-raised-air-intake-snorkel.1267/
 

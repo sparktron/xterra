@@ -7,8 +7,7 @@ category: mods
 applies_to:
   years:
   - 2014
-  trims:
-  - Gen2
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -18,14 +17,15 @@ tools: []
 parts: []
 sources:
 - t933
+- t2944
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -40,7 +40,19 @@ verification:
 
 [Partial] Relocate the front bumper using brackets designed for a body lift. [t933]
 
+[Partial] An exploration of installing resistors inline with oxygen sensors to send proper signals to the computer, potentially eliminating codes caused by removed catalytic converters. [t2944]
+
+## Symptoms / When you need this
+
+- [Partial] Persistent P0420 and P0430 codes despite functional engine performance [t2944]
+
+## Tips & gotchas
+
+- Research is required to determine the specific resistor value needed for the vehicle. [t2944]
+- A single resistor may not suffice if the ECU expects a changing signal over time. [t2944]
+
 ## Source attributions
 
-- **t933**: TKDx00, "Purpose for a GEN2 BL", 2014-02-09. https://www.xterranation.org/index.php?threads/purpose-for-a-gen2-bl.4784/
+- **t933**: "Purpose for a GEN2 BL", 2014-02-09. https://www.xterranation.org/index.php?threads/purpose-for-a-gen2-bl.4784/
+- **t2944**: "New to me '05, need guru advice", 2016-07-15. https://www.xterranation.org/index.php?threads/new-to-me-05-need-guru-advice.7721/
 

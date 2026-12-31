@@ -24,10 +24,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -63,10 +63,9 @@ _Procedure reported by [t1458]._
 
 ## Diagrams (links only)
 
-- [image: http://i741.photobucket.com/albums/xx56/KChurch86/tootsie-roll-pop-owl_zpse35e4ccd.jpg] [t1458]
-- [image: http://img.tapatalk.com/d/14/04/08/bypuseja.jpg] [t1458]
+- [Partial] http://i741.photobucket.com/albums/xx56/KChurch86/tootsie-roll-pop-owl_zpse35e4ccd.jpg [t1458]
 
 ## Source attributions
 
-- **t1458**: KChurch86, "Roof supports? ATTN: HEADLINER DIY'ers", 2014-04-07. https://www.xterranation.org/index.php?threads/roof-supports-attn-headliner-diyers.5123/
+- **t1458**: "Roof supports? ATTN: HEADLINER DIY'ers", 2014-04-07. https://www.xterranation.org/index.php?threads/roof-supports-attn-headliner-diyers.5123/
 

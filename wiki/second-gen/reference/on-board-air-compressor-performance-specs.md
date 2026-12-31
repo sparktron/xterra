@@ -20,11 +20,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 1
+  reviewed_items: 0
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -32,8 +32,6 @@ verification:
 # On-board air compressor performance specs
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
-
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -55,10 +53,9 @@ _Procedure reported by [t272]._
 
 ## Tips & gotchas
 
-- [Unverified value] Expect approximately 1 minute to add 9-10 PSI at ~4,300 feet elevation and 40°F ambient temperature. [t272]
 - Note that higher elevations or starting pressures may require longer run times. [t272]
 
 ## Source attributions
 
-- **t272**: outback97, "How To: ARB CKMA12 Install - On Board Air for 2nd Gen Xterras", 2019-09-10. https://www.xterranation.org/index.php?threads/how-to-arb-ckma12-install-on-board-air-for-2nd-gen-xterras.9074/
+- **t272**: "How To: ARB CKMA12 Install - On Board Air for 2nd Gen Xterras", 2019-09-10. https://www.xterranation.org/index.php?threads/how-to-arb-ckma12-install-on-board-air-for-2nd-gen-xterras.9074/
 

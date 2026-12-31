@@ -23,7 +23,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -54,5 +54,5 @@ Install a high steer kit on the front axle to allow for flat draglink operation.
 
 ## Source attributions
 
-- **t1237**: ruination fan, "SAS SUA swap gathered info", 2019-02-16. https://www.xterranation.org/index.php?threads/sas-sua-swap-gathered-info.8688/
+- **t1237**: "SAS SUA swap gathered info", 2019-02-16. https://www.xterranation.org/index.php?threads/sas-sua-swap-gathered-info.8688/
 

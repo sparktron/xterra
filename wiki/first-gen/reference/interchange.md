@@ -7,39 +7,105 @@ category: reference
 applies_to:
   years:
   - 2000
+  - 2001
+  - 2002
+  - 2003
+  - 2004
   trims:
+  - Desert Runner
+  - SE
   - XE
-  engine: []
+  engine:
+  - S/C
   drivetrain: []
 shared_platform:
 - Frontier
-difficulty: null
+difficulty: 1
 est_time: null
 tools: []
 parts:
+- name: ARB Locker
+  oem_part_no: ''
+- name: Auto locking hub assembly
+  oem_part_no: ''
+- name: Detroit Locker
+  oem_part_no: ''
 - name: Flywheel
+  oem_part_no: ''
+- name: Front differential
+  oem_part_no: ''
+- name: H233B rear axle
+  oem_part_no: ''
+- name: Hub rings
+  oem_part_no: ''
+- name: Jeep Cherokee (XJ) front differential
+  oem_part_no: ''
+- name: Lower Control Arm Bushing
+  oem_part_no: 54560A
+- name: Modified centerlink
   oem_part_no: ''
 - name: Output bushing
   oem_part_no: ''
+- name: Output bushing
+  oem_part_no: ''
+- name: Titan rims with tires
+  oem_part_no: ''
+- name: Upper Ball Joint
+  oem_part_no: ''
+- name: Warn manual hubs
+  oem_part_no: ''
 sources:
+- t1111
+- t1112
 - t1116
+- t1127
+- t1148
+- t1156
+- t1203
 - t1263
+- t1348
+- t1358
+- t1361
+- t1529
+- t1568
+- t1585
 - t1619
+- t1752
+- t1826
+- t1902
+- t1903
+- t1930
+- t1951
+- t2060
+- t2066
+- t2082
 - t2133
-confidence: community-consensus
+- t2167
+- t2207
+- t2212
+- t2216
+- t2217
+- t2264
+- t2286
+- t2320
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 4
+  reviewed_items: 1
+  partial_items: 65
   partial_fields:
+  - applies_to
+  - difficulty
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 56
   pending_safety_values: 0
 ---
 -->
 
 # Xterra and Frontier parts interchange
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -53,16 +119,107 @@ Ensure the donor engine has matching numbers to avoid future compatibility issue
 
 [Partial] Verify if the bumper fits a first-generation Frontier without modification. [t1619]
 
+[Partial] Confirms that the FS5R30A manual transmission in V6 Xterra models shares a part number with the Nissan 300ZX Z32, though gear ratios differ and 4WD tail sections vary. [t1127]
+
+[Partial] For the 2000 model, factory stock Lower Control Arm Bushing part number 54560A is preferred over aftermarket options. [t2320]
+
+Identify the VG33E engine and source replacement distributors from Nissan Quest mini vans or R50 Pathfinder models. [t1111]
+
+Notes that Nissan utilized slightly shorter leaf springs on later model years of the first generation, affecting shackle angles and lift characteristics. [t2212]
+
+Confirms that front and rear differential housings are interchangeable between 2000 and 2004 Xterra models, allowing direct bolt-on swaps despite gear ratio differences. [t1361]
+
+[Partial] Identifies the TX-10A as the standard transfer case model for all first-generation Xterras and Frontiers, noting its compatibility with earlier Pathfinder units. [t2060]
+
+Describes the visual difference between the two transfer case models, specifically an aluminum ledge on the passenger side rear used for exhaust mounting. [t2060]
+
+[Partial] Confirms that the TX10/10A transfer case remains compatible during engine or transmission changes, provided the front axle is a driver drop configuration. [t2060]
+
+Highlights the mechanical difference in shift levers, where 2001 models use a solid lever with motion at the case top, while 2004 models use a jointed telescoping lever. [t2060]
+
+[Partial] Identifies that secondary catalytic converters from 2000 Xterra models may be interchangeable with 2001 models, preserving rear O2 bungs for custom exhaust builds. [t2167]
+
+Documents specific dimensions and cost for a Magnaflow straight-through muffler used in a dual-inlet, single-outlet exhaust configuration. [t2167]
+
+Grassroots 4x4 has started a new production run of modified centerlinks designed for off-road use for Xterra and Frontier. [t1148]
+
+Compares the center bore of Titan wheels to the first-generation Xterra hub, indicating that Titan wheels require hub rings due to a larger bore size. [t1203]
+
+[Partial] The H233b axle is stronger than the C200 and comparable to or stronger than a Ford 9-inch, while tires larger than 35 inches like 37 inches may require a Corp 14 swap. [t2066]
+
+The H233b features a 233 mm ring gear measuring over 9 inches in diameter with greater thickness than Ford 9-inch axles. [t2066]
+
+[Partial] The H233b axle demonstrates durability under heavy impact conditions for Xterra and Frontier parts interchange. [t2066]
+
+H233b axles are readily available for acquisition through salvage yards and Nissan-specific online boards. [t2066]
+
+The Ford 9-inch axle offers a lower cost for gearing and locker options compared to the H233b. [t2066]
+
+[Partial] Identifies that first-generation Frontiers utilize both spring-over and spring-under leaf spring designs depending on the specific model variant, such as the Desert Runner. [t2217]
+
+[Partial] Highlights that the first-generation Desert Runner trim is an exception among Frontiers, utilizing a spring-under design while other variants are typically spring-over. [t2217]
+
+[Partial] The 2002 supercharged version radiator fits naturally aspirated engines, with identical top and bottom caps but differing core thickness. [t2264]
+
+[Partial] Confirms that fog light housings are interchangeable between the Xterra, Frontier, and Maxima, allowing for cross-vehicle part sourcing despite bulb type variations. [t1156]
+
+[Partial] Notes that while the 2003 owner's manual lists H3 bulbs, some vehicles were equipped with 89x style bulbs, requiring verification of physical components against documentation. [t1156]
+
+Confirms that transmissions for the VG33E and VG33ER engines share the same part numbers, though year-specific differences exist. [t1568]
+
+[Partial] Determines if Detroit Lockers are compatible with first-generation Xterras based on the presence of an open carrier differential and specific axle spline counts. [t1902]
+
+[Partial] Identifies interchangeable off-the-shelf tie-rod ends for the Calmini center drag link system, allowing owners to source replacements from multiple manufacturers. [t2216]
+
+[Partial] Provides specific part numbers for the outer tie-rod end used in SLR steering systems, compatible with older Chevy 2WD vehicles. [t2216]
+
+[Partial] Confirms that the Engine Control Unit is identical for both drivetrain configurations, allowing a direct swap without replacement during a conversion. [t2286]
+
+[Partial] Identifies that the FS5R30A transmission in supercharged Xterra models uses a different synchro setup with varying ring tooth counts compared to naturally aspirated versions. [t1529]
+
+Suggests that a rebuild kit designed for the Nissan 300ZX may be compatible with the Xterra FS5R30A transmission, though interchangeability requires verification. [t1529]
+
+[Partial] Identifies that the auto locking hub assembly is incompatible with Warn manual hubs, explaining installation difficulties when both are present. [t1752]
+
+Evaluates the compatibility of Nissan Titan wheels with the 2001 Xterra, noting that while lug patterns match, hub dimensions require modification for 4x4 models. [t1826]
+
+[Partial] Identifies that aftermarket Upper Control Arms have distinct part numbers for two-wheel drive versus four-wheel drive variants, despite similar physical construction. [t2082]
+
+[Partial] Explains that while part numbers differ, the actual control arm components are physically similar, with the primary distinction being the knuckle required for axle shaft passage on 4WD models. [t2082]
+
+[Partial] Evaluates the robustness of the stock H233B rear differential found in first-generation Xterras, noting its heavy-duty construction relative to contemporary Toyota axles. [t1112]
+
+[Partial] Presents a side-by-side visual assessment of the 2001 Xterra front differential against a 2000 Jeep Cherokee (XJ) unit to illustrate component sizing and design. [t1112]
+
+## Symptoms / When you need this
+
+- Sloppy steering [t1148]
+- [Partial] Wheels from other Nissan models do not seat flush on Xterra hubs without modification. [t1203]
+- Desire to add a locker to a 2WD model without using an ARB unit [t1902]
+- Difficulty installing a component over an existing part [t1752]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Identify the engine type as VG33E for parts compatibility.
+2. Source replacement distributors from Nissan Quest mini vans.
+3. Source replacement distributors from R50 Pathfinder models.
+
+_Procedure reported by [t1111]._
+
+<details><summary>Alternate procedure [t1263] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Select an engine from a manual transmission if possible.
 2. [Partial] Replace the flex plate with a flywheel to match the clutch setup.
 
-_Procedure reported by [t1263]._
+</details>
 
 <details><summary>Alternate procedure [t1263] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Replace the output bushing at a minimum to ensure compatibility.
 
@@ -70,28 +227,166 @@ _Procedure reported by [t1263]._
 
 <details><summary>Alternate procedure [t1263] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Ensure the donor engine has matching numbers to avoid future compatibility issues.
 
 </details>
 
 ## Parts
 
+- ARB Locker [t1902]
+- Auto locking hub assembly [t1752]
+- Detroit Locker [t1902]
 - [Partial] Flywheel [t1263]
+- [Partial] Front differential [t1112]
+- H233B rear axle [t1112]
+- Hub rings: Required to adapt larger center bore wheels to the Xterra hub. [t1203]
+- Jeep Cherokee, XJ front differential [t1112]
+- Lower Control Arm Bushing (54560A): Applicable to 2000 Xterra; requires ball joint press kit or socket for installation. [t2320]
+- Modified centerlink [t1148]
 - Output bushing [t1263]
+- [Partial] Output bushing [t1263]
+- Titan rims with tires [t1826]
+- Upper Ball Joint [t1930]
+- Warn manual hubs [t1752]
+
+## Specifications
+
+- **Tie-Rod End Size**: 11/16" [t2216] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Titan center bore**: 78 [t1203] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Xterra center bore**: 66.1 [t1203] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - [Partial] Verify engine numbers match between donor and recipient. [t1263]
 - Check for other potential differences between automatic and manual donor engines. [t1263]
+- The transmission shares a part number with the Z32 but features different gear ratios. [t1127]
+- 4WD models utilize a distinct tail section housing 5th gear that bolts to the transfer case. [t1127]
+- Upper ball joints can be sourced from various vendors, not just AC. [t2320]
+- Factory stock LCAs are preferred over aftermarket options which may have lower quality parts. [t2320]
+- Nissan sells the LCA as one unit, but bushings can be sourced directly from Nissan. [t2320]
+- Shorter leaf springs on later first-generation models change the shackle angle, resulting in increased lift compared to earlier years. [t2212]
+- [Partial] The Limited Slip Differential (LSD) is tighter on earlier models, but this does not affect the physical interchangeability of the axles. [t1361]
+- [Partial] Front housing and third member are identical across all first-generation years. [t1361]
+- The TX-10 from earlier Pathfinders is swappable with the TX-10A but features a different shift lever mount style. [t2060]
+- Swapping the shifter from a Pathfinder unit ensures compatibility and maintains interior appearance. [t2060]
+- The TX-10 features a thicker, stronger chain compared to the TX-10A. [t2060]
+- The TX-10A has an aluminum ledge on the passenger's side rear to hold an exhaust mount. [t2060]
+- This ledge is missing on the stronger TX-10 model. [t2060]
+- [Partial] The TX10/10A does not require replacement during engine or transmission swaps. [t2060]
+- [Partial] When swapping, the front axle must be a driver drop type with the pumpkin on the driver's side. [t2060]
+- The 2001 version uses a solid lever where up/down motion occurs at the case top attachment point. [t2060]
+- The 2004 version uses a jointed lever that telescopes in and out to achieve high/low shifting. [t2060]
+- [Partial] Mixing these levers between years prevents proper engagement through the shift gate. [t2060]
+- Automatic transfer cases feature a seal on the front input shaft. [t2060]
+- Manual transfer cases include a scoop at the input shaft to catch splash fluid for cooling in front of the seal. [t2060]
+- Upgrading to a Pathfinder case provides a larger chain and allows for gear swapping into the stock box. [t2060]
+- Secondary cats on a 2001 Xterra can potentially be replaced by pipes from the same position on 2000 models. [t2167]
+- Parts listed for Frontier may not directly fit the Xterra without verification. [t2167]
+- Straight-through mufflers are non-directional, allowing flexible inlet and outlet configurations. [t2167]
+- [Partial] Grassroots 4x4 has started a new production run of modified centerlinks designed for off-road use. [t1148]
+- [Partial] Consider wheel offset and ride height (2 inches taller than stock) when fitting larger tires like 33-inch. [t1203]
+- [Partial] Some databases and Warn's own website may incorrectly list compatibility only for the 2000 model year. [t1348]
+- [Partial] Sources for purchase include 4wheelparts, Nisstec, Amazon, O'Reilly's, and salvage yards. [t1348]
+- The replacement transfer case is almost a bolt-on installation. [t1903]
+- Pathfinder boxes generally have lower pricing compared to Xterra units. [t1903]
+- The H233b is considered stronger than the C200 and comparable to or stronger than a Ford 9-inch axle. [t2066]
+- For tire sizes larger than 35 inches, such as 37 inches, consider swapping to a Corp 14 axle instead of using the H233b. [t2066]
+- The H233b features a 233 mm ring gear which measures over 9 inches in diameter. [t2066]
+- The thickness of the H233b ring gear is more substantial than that found on Ford 9-inch axles. [t2066]
+- The H233b has demonstrated the ability to withstand full-weight impacts on rocks without cracking the differential casing. [t2066]
+- H233b axles are readily available for acquisition through salvage yards and Nissan-specific online boards. [t2066]
+- [Partial] The primary advantage of the Ford 9-inch axle over the H233b is the lower cost associated with gearing and locker options. [t2066]
+- The H233b is utilized as an upgrade axle in Ranger vehicle communities specifically due to its strength. [t2066]
+- [Partial] Spring-over designs generally offer better load handling capabilities compared to spring-under configurations. [t2217]
+- Lift blocks are a cost-effective solution for both raising and lowering vehicle height. [t2217]
+- The 2004 Frontier with a regular box was observed to have a spring-under design. [t2217]
+- Some Desert Runner models may appear stock with front auto hubs despite their unique suspension layout. [t2217]
+- The 2002 supercharged version radiator will fit the engine of naturally aspirated models. [t2264]
+- Top and bottom caps are identical between versions; only the core thickness differs. [t2264]
+- A new ECM is not strictly necessary for the swap; the vehicle will run properly without one. [t1358]
+- Using a non-matching ECM may result in OBDII codes that do not trigger the check engine light. [t1358]
+- [Partial] Transmissions for the VG33E and VG33ER engines have the same part numbers. [t1568]
+- [Partial] Select a transmission from the same model year as the donor vehicle to avoid minor differences, such as shifter cable bolt patterns. [t1568]
+- Most first-generation Xterras came equipped with a Limited Slip Differential (LSD) rather than an open carrier. [t1902]
+- The Detroit Locker may require swapping the entire rear end if the factory differential does not match the required spline count. [t1902]
+- New old stock OEM parts may be available on eBay. [t1930]
+- [Partial] AC/4x4parts.com upper A-Arms utilize these Hardbody-style joints. [t1930]
+- [Partial] Verify fitment of Moog ES3660 (front inner) and ES3466 (front outer) when replacing tie rod ends alongside HD Tie Rod Adjustors. [t2207]
+- U-bolts may require cutting if too long after installation. [t2207]
+- Adding an AAL while removing the load leaf typically results in a similar final U-bolt length requirement. [t2207]
+- The center drag link is completely rebuildable with parts available directly from Calmini. [t2216]
+- [Partial] If the specific manufacturer part number is unavailable, comparable ends may be found from Moog or Raybestos. [t2216]
+- This outer tie-rod end is compatible with an old Chevy 2WD vehicle. [t2216]
+- The ECU does not require replacement when converting a vehicle from 2WD to 4WD. [t2286]
+- [Partial] Most Frontiers utilize spring-over axle configurations. [t1585]
+- [Partial] Distinguish between Titan and Frontier wheel designs when sourcing parts. [t1826]
+- [Partial] Verify part numbers in the manufacturer catalog before purchasing to ensure compatibility with your specific drive configuration. [t2082]
+- The H233B rear axle is considered heavy duty compared to stock Toyota axles from the same era, such as those in 4Runners and Tacomas. [t1112]
+- The Xterra front differential is compared directly to the 2000 Jeep Cherokee unit, which is respected as a reputable entry-level 4x4 from the same era. [t1112]
+
+## Common mistakes
+
+- Attempting to install a solid 2001 lever on a 2004 transfer case will prevent shifting into 4 Low due to incompatible motion mechanics. [t2060]
+- Swapping transfer cases between manual and automatic vehicles requires exchanging the front nose piece to match the transmission type. [t2060]
+- Using lift blocks is not recommended for off-road rigs intended for serious dirt use, though acceptable for daily drivers. [t2217]
+- [Partial] Overlooking that the C200 differential in 2WD models is a 33-spline unit. [t1902]
+- Keeping the load leaf with an AAL requires a U-bolt that is 1 inch longer, which lowers the leaf pack plate and reduces off-road clearance due to flat load leaf ends. [t2207]
 
 ## Diagrams (links only)
 
-- https://i.ebayimg.com/images/g/7WgAAOSwQ7haxTU1/s-l1600.jpg [t1116]
+- [Partial] http://i1003.photobucket.com/albums/af154/caseycamby2/6D1D623A-6CCF-40D1-99AC-5E67D9CDCFF5_zpstt1ngzbj.jpg [t1951]
+- [Partial] http://i1003.photobucket.com/albums/af154/caseycamby2/C80729E7-4E61-4DB8-B4FC-7E5C6B578E78_zpsczxwbohf.jpg [t1951]
+- [Partial] http://www.4x4parts.com/i-18915813-detroit-locker.html [t1902]
+- http://www.4x4parts.com/i-18981300-leaf-spring-u-bolt-kit.html [t2207]
+- [Partial] http://www.autozone.com/suspension-...rior-automotive-suspension-u-bolt/541726_0_0/ [t2207]
+- http://www.summitracing.com/parts/rnb-35626 [t2207]
+- [Partial] http://www.sup-auto.com/assets/rideeffex2.pdf [t2207]
+- [Partial] https://i.ebayimg.com/images/g/7WgAAOSwQ7haxTU1/s-l1600.jpg [t1116]
+- [Partial] https://www.midwesttrans.com/nissan-fs5r30-5-speed-transmission/ [t1529]
+- [Partial] https://www.xterranation.org/data/attachments/1/1095-f6a51cf2731005fe94da144e0a5a82cc.jpg [t1826]
+- [Partial] https://www.xterranation.org/data/attachments/17/17301-54bc9aa8ade66eb27606283f602be6c6.jpg [t1203]
+- [Partial] https://www.xterranation.org/data/attachments/20/20744-4e02b55a1edb07c7e2fbca14288730a0.jpg [t1127]
+- https://www.xterranation.org/data/attachments/39/39191-c7848e902bc3b909cad177bcb3771eab.jpg [t1112]
+- [Partial] https://www.xterranation.org/data/attachments/39/39191-c7848e902bc3b909cad177bcb3771eab.jpg [t1112]
 
 ## Source attributions
 
-- **t1116**: Overbrook, "Replacing engine- is this correct?", 2024-07-28. https://www.xterranation.org/index.php?threads/replacing-engine-is-this-correct.11235/
-- **t1263**: D_Ray, "Replace Engine", 2022-01-31. https://www.xterranation.org/index.php?threads/replace-engine.10497/
-- **t1619**: Xterraforce, "RLC Welding and Fabrication", 2011-10-31. https://www.xterranation.org/index.php?threads/rlc-welding-and-fabrication.140/
+- **t1111**: "'02 X Cranks, Starts, Revs, Dies Immediately", 2019-01-31. https://www.xterranation.org/index.php?threads/02-x-cranks-starts-revs-dies-immediately.8677/
+- **t1112**: Pauly, "Our diffs are pretty solid...", 2026-08-07. https://www.xterranation.org/index.php?threads/our-diffs-are-pretty-solid.11682/
+- **t1116**: "Replacing engine- is this correct?", 2024-07-28. https://www.xterranation.org/index.php?threads/replacing-engine-is-this-correct.11235/
+- **t1127**: "2000 Xterra transmission = Z32?", 2018-04-15. https://www.xterranation.org/index.php?threads/2000-xterra-transmission-z32.8402/
+- **t1148**: "Steering mods in 2022", 2022-02-01. https://www.xterranation.org/index.php?threads/steering-mods-in-2022.10500/
+- **t1156**: "Total confusion on fog light wiring", 2025-03-24. https://www.xterranation.org/index.php?threads/total-confusion-on-fog-light-wiring.11328/
+- **t1203**: "Will these fit on my 04 xterra ?", 2021-06-21. https://www.xterranation.org/index.php?threads/will-these-fit-on-my-04-xterra.10119/
+- **t1263**: "Replace Engine", 2022-01-31. https://www.xterranation.org/index.php?threads/replace-engine.10497/
+- **t1348**: "Warn manual locking hubs for 2002 Xterra?", 2017-03-24. https://www.xterranation.org/index.php?threads/warn-manual-locking-hubs-for-2002-xterra.8063/
+- **t1358**: "03 SC AUTO TO MAN - ECM QUESTIONS", 2017-12-22. https://www.xterranation.org/index.php?threads/03-sc-auto-to-man-ecm-questions.8297/
+- **t1361**: "2004 axles into my 2000?", 2013-03-21. https://www.xterranation.org/index.php?threads/2004-axles-into-my-2000.3163/
+- **t1529**: "Transmission synchro kit?", 2019-10-15. https://www.xterranation.org/index.php?threads/transmission-synchro-kit.9130/
+- **t1568**: "It's alive!!!!", 2016-11-27. https://www.xterranation.org/index.php?threads/its-alive.7853/
+- **t1585**: "Broken leaf", 2019-06-20. https://www.xterranation.org/index.php?threads/broken-leaf.8788/
+- **t1619**: "RLC Welding and Fabrication", 2011-10-31. https://www.xterranation.org/index.php?threads/rlc-welding-and-fabrication.140/
+- **t1752**: "Help!!", 2015-05-16. https://www.xterranation.org/index.php?threads/help.6870/
+- **t1826**: "New Rims with questions", 2013-12-01. https://www.xterranation.org/index.php?threads/new-rims-with-questions.4454/
+- **t1902**: "These Detroit Lockers work in a First Gen?", 2015-02-07. https://www.xterranation.org/index.php?threads/these-detroit-lockers-work-in-a-first-gen.6472/
+- **t1903**: "Clicking sound on drive train", 2014-12-07. https://www.xterranation.org/index.php?threads/clicking-sound-on-drive-train.6225/
+- **t1930**: "steering feels like it pulls at higher speeds", 2016-11-22. https://www.xterranation.org/index.php?threads/steering-feels-like-it-pulls-at-higher-speeds.7850/
+- **t1951**: "Keyless Entry Crossover", 2016-01-19. https://www.xterranation.org/index.php?threads/keyless-entry-crossover.7453/
+- **t2060**: "TC - Transfer Case", 2013-12-15. https://www.xterranation.org/index.php?threads/tc-transfer-case.4513/
+- **t2066**: "Which is worth locking, C200 or H233b", 2013-09-26. https://www.xterranation.org/index.php?threads/which-is-worth-locking-c200-or-h233b.4133/
+- **t2082**: "Question about UCA's", 2015-11-09. https://www.xterranation.org/index.php?threads/question-about-ucas.7324/
 - **t2133**: Erich, "DIY Windshield: what other models are compatible?", 2015-02-21. https://www.xterranation.org/index.php?threads/diy-windshield-what-other-models-are-compatible.6522/
+- **t2167**: "Custom Exhaust", 2015-04-17. https://www.xterranation.org/index.php?threads/custom-exhaust.6767/
+- **t2207**: "AAL and Tie Rod question", 2015-05-09. https://www.xterranation.org/index.php?threads/aal-and-tie-rod-question.6846/
+- **t2212**: "3" SL Setup Questions", 2015-03-02. https://www.xterranation.org/index.php?threads/3-sl-setup-questions.6558/
+- **t2216**: "Calmini Center Link", 2015-03-10. https://www.xterranation.org/index.php?threads/calmini-center-link.6590/
+- **t2217**: "Xterra Spring Under, Frontier Spring Over?", 2014-12-10. https://www.xterranation.org/index.php?threads/xterra-spring-under-frontier-spring-over.6238/
+- **t2264**: "Out of commission", 2014-05-07. https://www.xterranation.org/index.php?threads/out-of-commission.5283/
+- **t2286**: "2wd to 4wd ECU question", 2014-08-27. https://www.xterranation.org/index.php?threads/2wd-to-4wd-ecu-question.5842/
+- **t2320**: "Funky Steering", 2014-09-08. https://www.xterranation.org/index.php?threads/funky-steering.5896/
 

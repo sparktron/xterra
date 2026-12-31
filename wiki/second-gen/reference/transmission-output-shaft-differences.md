@@ -6,10 +6,10 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - 4x2
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x2
 shared_platform: []
 difficulty: null
 est_time: null
@@ -22,8 +22,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 2
   pending_safety_values: 0
@@ -51,5 +50,5 @@ _Procedure reported by [t800]._
 
 ## Source attributions
 
-- **t800**: BigTim55, "Difference between 4x4 and 4x2 transmission", 2013-06-20. https://www.xterranation.org/index.php?threads/difference-between-4x4-and-4x2-transmission.3613/
+- **t800**: "Difference between 4x4 and 4x2 transmission", 2013-06-20. https://www.xterranation.org/index.php?threads/difference-between-4x4-and-4x2-transmission.3613/
 

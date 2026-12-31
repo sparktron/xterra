@@ -21,10 +21,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -52,9 +52,8 @@ _Procedure reported by [t278]. Photos of this job are in the source: <https://ww
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/23/23948-4373d6708dfde84e7da596c3bd91a244.jpg [t278]
-- https://www.xterranation.org/data/attachments/23/23949-3596b3baa8118b7b1c05db9433746a4c.jpg [t278]
-- https://www.xterranation.org/data/attachments/23/23950-5250338782ee03025fa94af1ac764984.jpg [t278]
+- [Partial] https://www.xterranation.org/data/attachments/23/23948-4373d6708dfde84e7da596c3bd91a244.jpg [t278]
+- [Partial] https://www.xterranation.org/data/attachments/23/23950-5250338782ee03025fa94af1ac764984.jpg [t278]
 
 ## Source attributions
 

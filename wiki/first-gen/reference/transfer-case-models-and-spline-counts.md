@@ -8,7 +8,8 @@ applies_to:
   years: []
   trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4WD
 shared_platform:
 - Frontier
 difficulty: null
@@ -21,7 +22,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 0
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 3
@@ -33,15 +34,17 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
+> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
+
 ## Summary
 
 _No verified summary yet._
 
 ## Diagrams (links only)
 
-- http://i3.photobucket.com/albums/y72/silverdude/P1020383.jpg [t1904]
+- [Partial] http://i3.photobucket.com/albums/y72/silverdude/P1020383.jpg [t1904]
 
 ## Source attributions
 
-- **t1904**: xterraminator, "Transfer Case replacement", 2014-12-31. https://www.xterranation.org/index.php?threads/transfer-case-replacement.6323/
+- **t1904**: "Transfer Case replacement", 2014-12-31. https://www.xterranation.org/index.php?threads/transfer-case-replacement.6323/
 

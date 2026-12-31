@@ -7,6 +7,7 @@ category: repair
 applies_to:
   years:
   - 2003
+  - 2004
   trims: []
   engine: []
   drivetrain: []
@@ -21,19 +22,33 @@ parts:
   oem_part_no: ''
 - name: Length of hose
   oem_part_no: ''
+- name: Plenum Gasket
+  oem_part_no: ''
+- name: Upper intake
+  oem_part_no: ''
+- name: Upper intake
+  oem_part_no: ''
+- name: Upper intake
+  oem_part_no: ''
+- name: Upper intake
+  oem_part_no: ''
 - name: Upper intake manifold gasket
   oem_part_no: ''
 - name: Valve cover gasket kit with grommets
   oem_part_no: ''
+- name: Valve cover gaskets
+  oem_part_no: ''
 sources:
 - t1061
 - t1549
-confidence: community-consensus
+- t2172
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 7
+  reviewed_items: 1
+  partial_items: 16
   partial_fields:
+  - applies_to
   - difficulty
   unconfirmed_safety_values: 0
   withheld_items: 2
@@ -43,13 +58,25 @@ verification:
 
 # Valve cover gasket replacement
 
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
+
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
 [Partial] Disconnect wires and remove components above the driver side intake plenum before replacing valve cover gaskets. [t1549]
 
-Remove the upper intake manifold gasket first, then cut two back engine coolant lines to avoid removing clamps. [t1061]
+The upper intake has to come off, so a new upper intake gasket is useful, and two rear coolant lines that may be in the way are easier to cut than unclamp, so have spare hose ready. [t1061]
+
+[Partial] Removing the upper intake on the 3.3L engine facilitates service for valve cover and plenum gaskets. [t2172]
+
+[Partial] Steps to remove upper intake on 3.3L engine for gasket service involve cutting the two hoses in the back. [t2172]
+
+[Partial] This procedure removes the upper intake on a 3.3L engine to replace valve cover and plenum gaskets, with a tip to cut the two rear hoses. [t2172]
+
+[Partial] Remove the upper intake by undoing five top bolts, disconnecting rear components, and cutting the two hoses in the back. [t2172]
+
+[Partial] Disconnect two rear hoses, electrical connectors, and intake hose for upper intake removal to replace valve cover and plenum gaskets. [t2172]
 
 ## Procedure
 
@@ -62,6 +89,8 @@ Remove the upper intake manifold gasket first, then cut two back engine coolant 
 _Procedure reported by [t1549]._
 
 <details><summary>Alternate procedure [t1061] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the upper intake manifold gasket first.
 2. Cut two coolant lines located at the back of the engine to avoid removing clamps.
@@ -77,8 +106,14 @@ _Procedure reported by [t1549]._
 
 - [Partial] Coolant hoses or bungee cords [t1549]
 - [Partial] Length of hose [t1061]
+- Plenum Gasket [t2172]
+- [Partial] Upper intake [t2172]
+- Upper intake [t2172]
+- [Partial] Upper intake [t2172]
+- [Partial] Upper intake [t2172]
 - [Partial] Upper intake manifold gasket [t1061]
 - Valve cover gasket kit with grommets [t1549]
+- Valve cover gaskets [t2172]
 
 ## Tips & gotchas
 
@@ -86,6 +121,11 @@ _Procedure reported by [t1549]._
 - Use a short bungee cord to hang the plenum from the hood if you want to leave coolant hoses connected in the back. [t1549]
 - Cutting coolant lines is easier than removing clamps. [t1061]
 - [Partial] Using an upper intake gasket prevents future removal issues. [t1061]
+- The 3.3L engine valve cover replacement is straightforward, but removing the upper intake is the difficult part. [t2172]
+- Cutting the two hoses in the back can save trouble during removal. [t2172]
+- Cutting the two hoses in the back can save trouble during removal. [t2172]
+- Cutting the two hoses in the back can save trouble during removal. [t2172]
+- Cutting the two hoses in the back can save trouble during removal. [t2172]
 
 ## Common mistakes
 
@@ -93,6 +133,7 @@ _Procedure reported by [t1549]._
 
 ## Source attributions
 
-- **t1061**: @Andretti14, "Replacing valve cover gasket", 2024-05-23. https://www.xterranation.org/index.php?threads/replacing-valve-cover-gasket.11184/
-- **t1549**: xterraminator, "Replacing valve cover gasket", 2015-06-29. https://www.xterranation.org/index.php?threads/replacing-valve-cover-gasket.6997/
+- **t1061**: "Replacing valve cover gasket", 2024-05-23. https://www.xterranation.org/index.php?threads/replacing-valve-cover-gasket.11184/
+- **t1549**: "Replacing valve cover gasket", 2015-06-29. https://www.xterranation.org/index.php?threads/replacing-valve-cover-gasket.6997/
+- **t2172**: "Rough, low idle/ Low power below 35 MPH", 2014-10-07. https://www.xterranation.org/index.php?threads/rough-low-idle-low-power-below-35-mph.6007/
 

@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -48,9 +48,9 @@ _Procedure reported by [t581]._
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/index.php?threads/m226-factory-e-locker-plug-n-play-mod.9513/ [t581]
+- [Partial] https://www.xterranation.org/index.php?threads/m226-factory-e-locker-plug-n-play-mod.9513/ [t581]
 
 ## Source attributions
 
-- **t581**: MealWheel, "Factory Locker Bypass", 2020-11-19. https://www.xterranation.org/index.php?threads/factory-locker-bypass.9788/
+- **t581**: "Factory Locker Bypass", 2020-11-19. https://www.xterranation.org/index.php?threads/factory-locker-bypass.9788/
 

@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -38,7 +38,7 @@ verification:
 
 ## Summary
 
-[Partial] [Unverified value] Torque the manual transmission fill plug, remove then torque the drain plug, both at 25 ft-lbs. [t73]
+_No verified summary yet._
 
 ## Tips & gotchas
 
@@ -46,5 +46,5 @@ verification:
 
 ## Source attributions
 
-- **t73**: Just a Hunter, "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
+- **t73**: "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
 

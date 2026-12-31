@@ -51,5 +51,5 @@ verification:
 
 ## Source attributions
 
-- **t1380**: G34RH34D, "Lower Ball Joint Stuck To Knuckle", 2020-05-30. https://www.xterranation.org/index.php?threads/lower-ball-joint-stuck-to-knuckle.9545/
+- **t1380**: "Lower Ball Joint Stuck To Knuckle", 2020-05-30. https://www.xterranation.org/index.php?threads/lower-ball-joint-stuck-to-knuckle.9545/
 

@@ -23,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -51,12 +51,7 @@ _Procedure reported by [t1779]._
 
 - Expect significant rust on fasteners and be prepared to spend several hours removing bolts. [t1779]
 
-## Diagrams (links only)
-
-- http://first.thexterra.org/forum/showthread.php?t=173 [t1779]
-- http://www.clubxterra.org/forums/showthread.php?t=14997 [t1779]
-
 ## Source attributions
 
-- **t1779**: Noltamsinned, "Power steering rebuild", 2017-07-23. https://www.xterranation.org/index.php?threads/power-steering-rebuild.8177/
+- **t1779**: "Power steering rebuild", 2017-07-23. https://www.xterranation.org/index.php?threads/power-steering-rebuild.8177/
 

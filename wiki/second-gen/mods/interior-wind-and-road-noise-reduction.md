@@ -22,7 +22,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 2
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -56,9 +56,9 @@ _No verified summary yet._
 
 ## Diagrams (links only)
 
-- http://img.tapatalk.com/4c7072e3-d057-ba97.jpg [t55]
+- [Partial] http://img.tapatalk.com/4c7072e3-d057-ba97.jpg [t55]
 
 ## Source attributions
 
-- **t55**: Macguyvermedic, "How To: reduce interior wind and road noise FREE", 2012-05-04. https://www.xterranation.org/index.php?threads/how-to-reduce-interior-wind-and-road-noise-free.1545/
+- **t55**: "How To: reduce interior wind and road noise FREE", 2012-05-04. https://www.xterranation.org/index.php?threads/how-to-reduce-interior-wind-and-road-noise-free.1545/
 

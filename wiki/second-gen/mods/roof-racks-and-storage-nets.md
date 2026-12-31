@@ -25,7 +25,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -71,5 +71,5 @@ _Procedure reported by [t999]._
 
 ## Source attributions
 
-- **t999**: civicjoe, "Raingler RSXN Xterra Shelf Net", 2011-10-31. https://www.xterranation.org/index.php?threads/raingler-rsxn-xterra-shelf-net.124/
+- **t999**: "Raingler RSXN Xterra Shelf Net", 2011-10-31. https://www.xterranation.org/index.php?threads/raingler-rsxn-xterra-shelf-net.124/
 

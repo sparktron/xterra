@@ -13,9 +13,7 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts:
-- name: Odyssey AGM Battery
-  oem_part_no: ''
+parts: []
 sources:
 - t165
 confidence: '[Unverified]'
@@ -25,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 6
   pending_safety_values: 0
 ---
 -->
@@ -49,16 +47,7 @@ verification:
 
 _Procedure reported by [t165]._
 
-## Parts
-
-- Odyssey AGM Battery: Group 34 size [t165]
-
-## Specifications
-
-- **Base Width Difference**: ~1/4 wider at base [t165] (Claude-reviewed)
-  - Comparison: owner-reported value.
-
 ## Source attributions
 
-- **t165**: outback97, "Seeking AGM battery recommendations.  What's good in 2024? Edit - got another Odyssey", 2024-05-31. https://www.xterranation.org/index.php?threads/seeking-agm-battery-recommendations-whats-good-in-2024-edit-got-another-odyssey.11188/
+- **t165**: "Seeking AGM battery recommendations.  What's good in 2024? Edit - got another Odyssey", 2024-05-31. https://www.xterranation.org/index.php?threads/seeking-agm-battery-recommendations-whats-good-in-2024-edit-got-another-odyssey.11188/
 

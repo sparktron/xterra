@@ -58,5 +58,5 @@ _Procedure reported by [t335]._
 
 ## Source attributions
 
-- **t335**: Ishmillion27, "Overheating", 2021-07-18. https://www.xterranation.org/index.php?threads/overheating.10179/
+- **t335**: "Overheating", 2021-07-18. https://www.xterranation.org/index.php?threads/overheating.10179/
 

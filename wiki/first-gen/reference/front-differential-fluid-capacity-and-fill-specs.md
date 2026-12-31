@@ -45,7 +45,7 @@ verification:
 1. Ensure the drain plug is installed with Teflon tape for a solid seal.
 2. [Partial] Pour fresh fluid into the differential until it reaches the fill line or overflows slightly.
 
-_Procedure reported by [t2125]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/>_
+_Procedure reported by [t2125], guide part 2 of 2. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/>_
 
 ## Specifications
 

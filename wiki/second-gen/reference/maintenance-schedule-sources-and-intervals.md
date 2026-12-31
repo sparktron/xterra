@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 2
@@ -54,10 +54,10 @@ _Procedure reported by [t84]._
 
 ## Diagrams (links only)
 
-- https://cdn.dealereprocess.org/cdn/servicemanuals/nissan/2012-xterra.pdf [t84]
-- https://www.nicoclub.com/nissan-service-manuals [t84]
+- [Partial] https://cdn.dealereprocess.org/cdn/servicemanuals/nissan/2012-xterra.pdf [t84]
+- [Partial] https://www.nicoclub.com/nissan-service-manuals [t84]
 
 ## Source attributions
 
-- **t84**: Kira, "Maintenance Schedules", 2024-06-26. https://www.xterranation.org/index.php?threads/maintenance-schedules.11213/
+- **t84**: "Maintenance Schedules", 2024-06-26. https://www.xterranation.org/index.php?threads/maintenance-schedules.11213/
 

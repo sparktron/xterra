@@ -25,7 +25,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -66,7 +66,7 @@ _Procedure reported by [t1110]._
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/20/20104-13f298f933a732a2dedaa3eda19d2b1d.jpg [t1110]
+- [Partial] https://www.xterranation.org/data/attachments/20/20104-13f298f933a732a2dedaa3eda19d2b1d.jpg [t1110]
 
 ## Source attributions
 

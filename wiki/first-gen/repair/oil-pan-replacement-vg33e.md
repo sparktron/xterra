@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -38,15 +38,6 @@ verification:
 
 [Partial] Drop the entire front subframe and remove all perimeter oil pan bolts. [t1889]
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. [Partial] Drop the entire front subframe to clear the axle.
-2. Remove all bolts around the perimeter of the oil pan.
-
-_Procedure reported by [t1889]._
-
 ## Tips & gotchas
 
 - Note that this procedure is specific to vehicles with 4WD where the differential interferes with access. [t1889]
@@ -57,5 +48,5 @@ _Procedure reported by [t1889]._
 
 ## Source attributions
 
-- **t1889**: Rhaas, "Oil Pan replacement", 2017-02-06. https://www.xterranation.org/index.php?threads/oil-pan-replacement.7999/
+- **t1889**: "Oil Pan replacement", 2017-02-06. https://www.xterranation.org/index.php?threads/oil-pan-replacement.7999/
 

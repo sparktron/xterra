@@ -28,11 +28,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 7
+  partial_items: 12
   partial_fields:
   - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -86,12 +86,11 @@ _Procedure reported by [t1003]. Photos of this job are in the source: <https://w
 
 ## Diagrams (links only)
 
-- https://i.imgur.com/2s92bpU.jpg [t1003]
-- https://i.imgur.com/9aJVuMc.jpg [t1003]
-- https://i.imgur.com/QB56uwn.jpg [t1003]
-- https://i.imgur.com/U8zTfPf.jpg [t1003]
-- https://i.imgur.com/daL7OIX.jpg [t1003]
-- https://i.imgur.com/rAGggwv.jpg [t1003]
+- [Partial] https://i.imgur.com/2s92bpU.jpg [t1003]
+- [Partial] https://i.imgur.com/9aJVuMc.jpg [t1003]
+- [Partial] https://i.imgur.com/QB56uwn.jpg [t1003]
+- [Partial] https://i.imgur.com/U8zTfPf.jpg [t1003]
+- [Partial] https://i.imgur.com/rAGggwv.jpg [t1003]
 
 ## Source attributions
 

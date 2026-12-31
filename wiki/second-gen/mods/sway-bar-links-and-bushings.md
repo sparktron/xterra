@@ -11,26 +11,32 @@ applies_to:
   engine: []
   drivetrain: []
 shared_platform: []
-difficulty: null
+difficulty: 2
 est_time: null
 tools: []
 parts:
+- name: LCA Cam Bolt Kit (4 pieces)
+  oem_part_no: ''
 - name: Replacement hardware (bolts)
   oem_part_no: ''
 - name: Steel Complete UCA Shackle Kit
   oem_part_no: ''
 sources:
+- t152
 - t763
 - t893
+- t963
+- t1016
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 12
   partial_fields:
   - applies_to
+  - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 10
   pending_safety_values: 0
 ---
 -->
@@ -45,6 +51,16 @@ verification:
 
 [Partial] Replace the upper control arm with a spacer or shackle kit and swap out original hardware. [t893]
 
+Removing the front sway bar on a vehicle with stock coils, SPC UCAs, Bilstein 5100 shocks, and 33-inch tires increases total suspension travel from 4.5 to 7 inches. [t152]
+
+[Partial] Install extended front sway bar links for lifted vehicles to prevent bushing washout or fabricate custom longer links using a longer bolt and pipe spacer. [t963]
+
+[Partial] Installs a set of four cam bolts to adjust lower control arm alignment, offering an affordable alternative to other options. [t1016]
+
+## Symptoms / When you need this
+
+- [Partial] Accelerated wear on front sway bar links due to increased stress angles from lifting [t963]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -56,6 +72,7 @@ _Procedure reported by [t893]._
 
 ## Parts
 
+- LCA Cam Bolt Kit, 4 pieces [t1016]
 - [Partial] Replacement hardware, bolts: To replace 'Chinese garbage' original bolts [t893]
 - [Partial] Steel Complete UCA Shackle Kit: Description claims shackles rather than blocks [t893]
 
@@ -63,13 +80,22 @@ _Procedure reported by [t893]._
 
 - Verify if the kit uses actual shackle links or solid blocks before buying. [t893]
 - Consider replacing uniballs as they often fail quickly without offloading. [t893]
+- [Partial] Removing the sway bar provides a nearly perfect balance in up and down travel for off-road use. [t152]
+- [Partial] Rear leaf packs that are beefier than stock may see less drastic improvement from rear sway bar removal. [t152]
+- Extended links allow the sway bar to move freely, preventing bushings from washing out. [t963]
+- Custom longer links can be fabricated using a longer bolt and a section of pipe as a spacer. [t963]
+- The kit includes four bolts and is available from Rough Country. [t1016]
 
 ## Diagrams (links only)
 
-- http://m.ebay.com/itm/Steel-Complet...ckle-For-Xterra-2005-/331769011663?nav=SEARCH [t893]
+- [Partial] http://m.ebay.com/itm/Steel-Complet...ckle-For-Xterra-2005-/331769011663?nav=SEARCH [t893]
+- [Partial] http://www.roughcountry.com/nissan-cam-bolts-1004.html [t1016]
 
 ## Source attributions
 
+- **t152**: "Sway Bar and impact on suspension travel", 2023-02-03. https://www.xterranation.org/index.php?threads/sway-bar-and-impact-on-suspension-travel.10850/
 - **t763**: General_Tarfun, "How-to: Build A Bilstein 5125 Lower Mount Bushing", 2019-08-05. https://www.xterranation.org/index.php?threads/how-to-build-a-bilstein-5125-lower-mount-bushing.8916/
-- **t893**: X4Life, "ebay uca lift kit", 2016-02-10. https://www.xterranation.org/index.php?threads/ebay-uca-lift-kit.7505/
+- **t893**: "ebay uca lift kit", 2016-02-10. https://www.xterranation.org/index.php?threads/ebay-uca-lift-kit.7505/
+- **t963**: "Extended Sway Links Worth It?", 2015-04-29. https://www.xterranation.org/index.php?threads/extended-sway-links-worth-it.6806/
+- **t1016**: Fromfrontier2Xterra, "LCA Cam bolt option", 2014-09-07. https://www.xterranation.org/index.php?threads/lca-cam-bolt-option.5892/
 

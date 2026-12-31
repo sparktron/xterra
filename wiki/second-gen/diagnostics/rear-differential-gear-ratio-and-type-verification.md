@@ -46,5 +46,5 @@ Determine if the specific model has a limited slip or open differential. [t958]
 
 ## Source attributions
 
-- **t958**: jasandunlop, "Clicking from left rear, sounds like bearings to me, what do you think?", 2015-05-06. https://www.xterranation.org/index.php?threads/clicking-from-left-rear-sounds-like-bearings-to-me-what-do-you-think.6831/
+- **t958**: "Clicking from left rear, sounds like bearings to me, what do you think?", 2015-05-06. https://www.xterranation.org/index.php?threads/clicking-from-left-rear-sounds-like-bearings-to-me-what-do-you-think.6831/
 

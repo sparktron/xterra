@@ -59,5 +59,5 @@ _Procedure reported by [t191]._
 
 ## Source attributions
 
-- **t191**: Pro-4K, "Roof Racks", 2020-10-21. https://www.xterranation.org/index.php?threads/roof-racks.9746/
+- **t191**: "Roof Racks", 2020-10-21. https://www.xterranation.org/index.php?threads/roof-racks.9746/
 

@@ -34,7 +34,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 6
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -84,9 +84,9 @@ _Procedure reported by [t939]._
 
 ## Diagrams (links only)
 
-- https://i.imgur.com/6rcnJ2z.jpg [t939]
+- [Partial] https://i.imgur.com/6rcnJ2z.jpg [t939]
 
 ## Source attributions
 
-- **t939**: jmnielsen, "How To: Homebrew X-Awning", 2012-05-17. https://www.xterranation.org/index.php?threads/how-to-homebrew-x-awning.1611/
+- **t939**: "How To: Homebrew X-Awning", 2012-05-17. https://www.xterranation.org/index.php?threads/how-to-homebrew-x-awning.1611/
 

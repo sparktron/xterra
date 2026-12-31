@@ -5,12 +5,13 @@ title: Gear ratios and tire sizes
 generation: first-gen
 category: reference
 applies_to:
-  years: []
+  years:
+  - 2000
+  - 2001
+  - 2004
   trims:
-  - Pathfinder
   - SE
   - XE
-  - Xterra
   engine: []
   drivetrain: []
 shared_platform:
@@ -19,31 +20,43 @@ difficulty: null
 est_time: null
 tools: []
 parts:
+- name: Axle Code HG46
+  oem_part_no: ''
+- name: Axle Code HG49
+  oem_part_no: ''
 - name: Front limited slip differential
   oem_part_no: ''
 - name: Rear gears (H233B)
   oem_part_no: ''
 sources:
+- t1360
+- t1361
+- t1367
 - t1474
 - t1476
+- t1571
 - t1575
+- t1750
 - t1760
+- t2060
 - t2183
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 6
+  partial_items: 30
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 13
   pending_safety_values: 0
 ---
 -->
 
 # Gear ratios and tire sizes
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -55,16 +68,57 @@ Multiply the new tire diameter by the old differential ratio and divide that res
 
 [Partial] Select a 5.57 rear axle gear ratio for the front and rear differentials. [t1474]
 
+[Partial] Outlines common factory gear ratios (4.6, 4.9) and their relationship to tire sizes ranging from 30 inches to 35 inches for performance optimization. [t1361]
+
+[Partial] Describes how to locate and interpret the axle label on the driver's door sticker to determine the vehicle's gear ratio. [t1367]
+
+Locate the sticker inside the door frame to read the HG number, which directly indicates the installed differential gear ratio for identification purposes. [t1750]
+
+[Partial] When upgrading to 34-inch or 35-inch tires, install a 5.15:1 gear ratio in the differentials to maintain engine power and torque. [t1750]
+
+[Partial] For vehicles primarily used as daily drivers with 33-inch tires, a 5.13:1 gear ratio provides a balance between off-road capability and fuel economy. [t1750]
+
+For vehicles with automatic transmissions, prioritize re-gearing the differentials before modifying the transfer case to address torque needs. [t1750]
+
+For dedicated rock crawler builds undergoing a Solid Axle Swap (SAS), consider installing extreme gear ratios such as 5.77. [t1750]
+
+Confirms that the H233B rear differential supports a 5.13:1 ring and pinion set, offering a cost-effective alternative for re-gearing. [t1571]
+
+[Partial] Identifies the lowest compatible gear ratio for the R200A front differential and compares it to rear axle capabilities. [t1571]
+
+Analyzes the performance difference between 4.9 and 5.13/5.14 gear ratios regarding crawl ratios and tire compatibility. [t1571]
+
+[Partial] Provides the specific gear reduction ratios used in stock TX-10A transfer cases for high and low range four-wheel drive operation. [t2060]
+
+## Symptoms / When you need this
+
+- [Partial] Need to determine existing gear ratio before ordering parts or planning modifications [t1750]
+- [Partial] Loss of power when moving from stock tire sizes to 34 or 35 inch tires [t1750]
+- [Partial] Desire to maintain stock-like MPG while running larger 33 inch tires [t1750]
+- [Partial] Automatic transmission struggling with taller tires and low RPM in off-road conditions [t1750]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Locate the door sticker inside the driver's door near the bottom.
+2. Find the axle label at the lower end of the decal.
+3. Read the code to identify if it is HG46 or HG49.
+
+_Procedure reported by [t1367]._
+
+<details><summary>Alternate procedure [t2183] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Multiply the new tire diameter by the old differential ratio.
 2. [Partial] Divide that result by the original factory tire diameter.
 
-_Procedure reported by [t2183]._
+</details>
 
 <details><summary>Alternate procedure [t1476] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select gear ratio based on intended tire size (e.g., 5.13s or 4.88s for 35-inch tires).
 
@@ -72,22 +126,42 @@ _Procedure reported by [t2183]._
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Select 5.57 gear ratio for the rear axle.
 
 </details>
 
 ## Parts
 
+- Axle Code HG46 [t1360]
+- Axle Code HG49 [t1360]
 - Front limited slip differential [t1474]
 - Rear gears, H233B [t1474]
 
 ## Specifications
 
+- **4 High Gear Ratio**: 1.00 [t2060] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **4 Low Gear Ratio**: 2.02 [t2060] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Calculated ratio for 33-inch tires (mathematical)**: 5.16 [t2183] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Crawl ratio with 4.9 gears**: ~27:1 [t1571] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Crawl ratio with 5.13/5.14 gears**: ~29:1 [t1571] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Gear ratio code for 4.90 gears**: HG49 [t1367] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Maximum gear ratio for H233B**: 5.13 [t1571] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Minimum gear ratio for R200A**: 5.143 [t1571] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Stock front tire diameter**: 29.6" [t2183] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Stock rear differential ratio (V6)**: 4.63 [t2183] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Stock tire size for 16-inch wheels**: 265/70/16 [t1361] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Target gear for 33-inch tires to restore stock feel**: 5.142 [t2183] ([Unverified] single report)
   - Comparison: owner-reported value.
@@ -101,20 +175,55 @@ _Procedure reported by [t2183]._
 - [Partial] Run 5.13 gears with 35-inch tires to maintain normal overdrive and cruise speeds. [t1476]
 - Consider 4.90 or 4.88 ratios if running slightly larger tires. [t1476]
 - [Partial] The 5.57 gear ratio is paired with large tires, such as Goodyear Wrangler Duratrac 37s. [t1474]
+- A 4.9 gear ratio paired with 32-inch tires provides performance closer to stock levels than a 4.6 ratio with 31-inch tires. [t1361]
+- Running 5.13 gears is recommended for those seeking significant torque gains, particularly when using larger tires like 35s. [t1361]
+- [Partial] Vehicles with the SE trim and manual transmission are likely to have the 4.90 gear ratio (HG49). [t1367]
+- The 4.90 gear ratio allows for comfortable operation with 33-inch tires without driveline issues. [t1367]
+- Even with existing 4.6 gears, it is recommended to skip the 4.9 option and jump directly to 5.15 for these tire sizes. [t1750]
+- Larger tires have significantly higher rolling resistance, requiring lower gearing to compensate. [t1750]
+- The 5.13 gear option is often priced similarly to the 4.9 option, offering better value for larger tires. [t1750]
+- [Partial] This setup works well with a rear-only locker for good driving and off-road performance. [t1750]
+- A lower range transfer case can double engine RPM at any given speed, reducing torque converter slippage. [t1750]
+- Installing a secondary cooler for the transmission system is recommended if relying on the torque converter to manage heat from slippage. [t1750]
+- When performing a SAS, the available ratios for the new differential dictate what the rear end must match. [t1750]
+- First-generation Xterra vehicles can run 35-inch tires with stock suspension if sheet-metal cutting is acceptable. [t1750]
+- The door tag located toward the bottom contains the axle code indicating gear ratio. [t1360]
+- HG46 indicates a 4.60 gear ratio while HG49 indicates a 4.90 gear ratio. [t1360]
+- Motive Gear offers a 5.13 set for approximately $200 with free shipping via JEGS. [t1571]
+- The eBay listing may indicate 'front' application, but the JEGS listing confirms rear compatibility. [t1571]
+- Owners with 4.6 gears may see more significant benefits from re-gearing than those with 4.9 gears. [t1571]
+- [Partial] Re-gearing to 5.13 or 5.14 provides approximately a 5% reduction in gear ratio compared to 4.9. [t1571]
+- The upgrade is most beneficial for vehicles running 35-inch tires, while 33-inch tires with 4.9 gears drive well. [t1571]
+- All stock TX-10A cases maintain the same gear ratios across different models. [t2060]
+
+## Common mistakes
+
+- Upgrading from 4.6 to 4.9 gears may not significantly improve highway performance if the vehicle already runs near optimal RPM at cruising speeds. [t1361]
+- [Partial] Switching tire sizes without changing gear ratios can result in high RPMs on the interstate, potentially increasing fuel consumption. [t1361]
+- Failing to re-gear both front and rear differentials simultaneously when using 4x4 mode can cause wheels to turn at different speeds. [t1750]
 
 ## Diagrams (links only)
 
 - http://i1269.photobucket.com/albums/jj593/michaelrice14/2813FFBD-A9B2-49B2-9788-93D3045471AF_zpsp2bemc23.jpg [t1760]
-- http://i3.photobucket.com/albums/y72/silverdude/20160314_172231_zpsorektf4g.jpg [t1575]
-- http://i3.photobucket.com/albums/y72/silverdude/Screenshot_2016-03-08-20-54-34_zpsxh38gokq.png [t1575]
-- http://i3.photobucket.com/albums/y72/silverdude/silverdude004/GOPR0697_zpsihqft7c0.jpg [t1575]
+- [Partial] http://i3.photobucket.com/albums/y72/silverdude/20160314_172231_zpsorektf4g.jpg [t1575]
+- [Partial] http://i3.photobucket.com/albums/y72/silverdude/Screenshot_2016-03-08-20-54-34_zpsxh38gokq.png [t1575]
+- [Partial] http://i3.photobucket.com/albums/y72/silverdude/silverdude004/GOPR0697_zpsihqft7c0.jpg [t1575]
+- [Partial] http://img.photobucket.com/albums/v157/akuria/0AC424B9-C335-485B-A0B5-6DEFDE6F5017.jpg [t1571]
+- [Partial] http://img.photobucket.com/albums/v157/akuria/943E4CBE-BFE1-4E07-86C9-51579F75815F.jpg [t1571]
+- [Partial] http://uploads.tapatalk-cdn.com/20160711/27ae10159df0a34bb3d2dd8ea3fcbcf5.jpg [t1571]
 - https://www.xterranation.org/data/attachments/1/1198-6c079f471f2d99fcc49a03f97dab7663.jpg [t1760]
 
 ## Source attributions
 
-- **t1474**: SteeevO, "Gen 1 Xterra (D22) Rugged Rocks Diamond SAS", 2014-02-12. https://www.xterranation.org/index.php?threads/gen-1-xterra-d22-rugged-rocks-diamond-sas.4808/
-- **t1476**: ChiXterra, "SAS'ing", 2012-03-26. https://www.xterranation.org/index.php?threads/sasing.1307/
-- **t1575**: Silver dude, "Swapping a Pathfinder 5 speed transmission for lower gearing", 2016-03-06. https://www.xterranation.org/index.php?threads/swapping-a-pathfinder-5-speed-transmission-for-lower-gearing.7551/
-- **t1760**: 01XterraPhilly, "5.13 gears for H233b rear axle", 2014-02-14. https://www.xterranation.org/index.php?threads/5-13-gears-for-h233b-rear-axle.4818/
-- **t2183**: ChiXterra, "Re-gear?", 2012-02-15. https://www.xterranation.org/index.php?threads/re-gear.1009/
+- **t1360**: "Bought Xterra with mismatched gearing?", 2017-11-08. https://www.xterranation.org/index.php?threads/bought-xterra-with-mismatched-gearing.8256/
+- **t1361**: "2004 axles into my 2000?", 2013-03-21. https://www.xterranation.org/index.php?threads/2004-axles-into-my-2000.3163/
+- **t1367**: "4x4parts lift kits: which one?", 2021-08-04. https://www.xterranation.org/index.php?threads/4x4parts-lift-kits-which-one.10203/
+- **t1474**: "Gen 1 Xterra (D22) Rugged Rocks Diamond SAS", 2014-02-12. https://www.xterranation.org/index.php?threads/gen-1-xterra-d22-rugged-rocks-diamond-sas.4808/
+- **t1476**: "SAS'ing", 2012-03-26. https://www.xterranation.org/index.php?threads/sasing.1307/
+- **t1571**: "will this ring gear fit in our rear h233b axle?", 2016-06-14. https://www.xterranation.org/index.php?threads/will-this-ring-gear-fit-in-our-rear-h233b-axle.7673/
+- **t1575**: "Swapping a Pathfinder 5 speed transmission for lower gearing", 2016-03-06. https://www.xterranation.org/index.php?threads/swapping-a-pathfinder-5-speed-transmission-for-lower-gearing.7551/
+- **t1750**: "Gearing questions", 2015-05-24. https://www.xterranation.org/index.php?threads/gearing-questions.6896/
+- **t1760**: "5.13 gears for H233b rear axle", 2014-02-14. https://www.xterranation.org/index.php?threads/5-13-gears-for-h233b-rear-axle.4818/
+- **t2060**: "TC - Transfer Case", 2013-12-15. https://www.xterranation.org/index.php?threads/tc-transfer-case.4513/
+- **t2183**: "Re-gear?", 2012-02-15. https://www.xterranation.org/index.php?threads/re-gear.1009/
 

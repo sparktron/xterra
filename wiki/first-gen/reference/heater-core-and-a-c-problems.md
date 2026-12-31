@@ -7,10 +7,10 @@ category: reference
 applies_to:
   years:
   - 2003
-  trims:
-  - 2WD
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 2WD
 shared_platform: []
 difficulty: null
 est_time: null
@@ -20,13 +20,13 @@ parts:
   oem_part_no: ''
 sources:
 - t1521
+- t1617
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
-  partial_fields:
-  - applies_to
+  partial_items: 4
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -43,6 +43,8 @@ verification:
 
 [Partial] The all-aluminum hose/tube is generally L-shaped and smaller than other hoses. [t1521]
 
+[Partial] Confirm heater fan operation in accessory key position, as it is normal for the fan to remain on. [t1617]
+
 ## Parts
 
 - All-aluminum hose/tube [t1521]
@@ -51,8 +53,10 @@ verification:
 
 - [Partial] The tube is generally L-shaped and smaller than other hoses. [t1521]
 - [Partial] It connects to the condenser on the driver's side, crosses over top of the condenser to the passenger side, then snakes back to the firewall. [t1521]
+- It is normal for the heater fan to remain on when the ignition key is in the accessory position. [t1617]
 
 ## Source attributions
 
-- **t1521**: todd, "2003 air conditioner aluminum tube replacement", 2018-08-19. https://www.xterranation.org/index.php?threads/2003-air-conditioner-aluminum-tube-replacement.8526/
+- **t1521**: "2003 air conditioner aluminum tube replacement", 2018-08-19. https://www.xterranation.org/index.php?threads/2003-air-conditioner-aluminum-tube-replacement.8526/
+- **t1617**: "Things that make you go hmmmmmm?", 2018-11-03. https://www.xterranation.org/index.php?threads/things-that-make-you-go-hmmmmmm.8594/
 

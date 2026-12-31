@@ -45,5 +45,5 @@ Identify front speaker wire polarity by side using a wire harness connector. [t1
 
 ## Source attributions
 
-- **t1858**: AZhiAZiAM, "How To Front Speaker replacement (6.5)", 2012-08-27. https://www.xterranation.org/index.php?threads/how-to-front-speaker-replacement-6-5.2165/
+- **t1858**: "How To Front Speaker replacement (6.5)", 2012-08-27. https://www.xterranation.org/index.php?threads/how-to-front-speaker-replacement-6-5.2165/
 

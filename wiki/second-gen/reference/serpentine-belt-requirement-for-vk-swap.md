@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -22,8 +21,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 1
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -46,7 +44,7 @@ Install a new serpentine belt. [t286]
 
 1. [Partial] Install a new serpentine belt.
 
-_Procedure reported by [t286]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
+_Procedure reported by [t286], guide part 3 of 5. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
 
 ## Source attributions
 

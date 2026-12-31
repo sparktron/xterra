@@ -20,7 +20,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields:
   - applies_to
@@ -38,7 +38,7 @@ verification:
 
 ## Summary
 
-Inspect the radiator fluid condition to look for a milky texture indicating cross-contamination. [t874]
+Check the radiator fluid; if it is milky, both the transmission and the radiator are ruined. [t874]
 
 ## Procedure
 
@@ -55,5 +55,5 @@ _Procedure reported by [t874]._
 
 ## Source attributions
 
-- **t874**: Xybergeek, "Unknown Rumble", 2012-04-30. https://www.xterranation.org/index.php?threads/unknown-rumble.1520/
+- **t874**: "Unknown Rumble", 2012-04-30. https://www.xterranation.org/index.php?threads/unknown-rumble.1520/
 

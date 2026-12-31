@@ -22,8 +22,6 @@ tools:
 parts:
 - name: Brackets
   oem_part_no: ''
-- name: Gas spring (e.g., Stabilus Genesis, Strongarm)
-  oem_part_no: ''
 - name: Hood struts
   oem_part_no: ''
 - name: Mounting brackets
@@ -40,7 +38,7 @@ verification:
   partial_fields:
   - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -78,7 +76,6 @@ _Procedure reported by [t1686]._
 ## Parts
 
 - [Partial] Brackets: Often sold as part of a kit or sourced separately, e.g., Austin Hardware. [t1686]
-- Gas spring, e.g., Stabilus Genesis, Strongarm: Weight ratings vary from 22.5 lbs to 90 lbs; 67 lbs is a common choice. [t1686]
 - [Partial] Hood struts: 90 lbs of force each, 60 lb also acceptable [t1686]
 - Mounting brackets: 4 pieces, 90-degree style with a 10mm ball [t1686]
 - Screws: 16 total; size depends on bracket holes chosen [t1686]

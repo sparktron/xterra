@@ -8,76 +8,263 @@ applies_to:
   years:
   - 2000
   - 2001
+  - 2002
   - 2004
   trims:
   - SE
+  - X
+  - XE
   engine: []
   drivetrain: []
 shared_platform:
 - Frontier
-difficulty: null
+difficulty: 2
 est_time: null
 tools:
 - Hammer
 - Lighter
 - Pipe tape (optional)
 - Ball peen hammer (BFH)
+- Chalk for contact patch testing
+- Tin snips
+- Small hammer
+- Dremel tool (or hack saw, angle grinder, sawsall, sharp knife)
+- File
+- Drill
+- Tin snips
+- Small hammer
+- Dremel tool or alternative cutting tools
+- Small hammer
+- File
+- 150 grit sand paper
+- Sandpaper
+- Acetone for cleaning
+- Dremel tool
+- Wheel adapters (if using 295/70R17)
+- Trimming tools for fender modification
 parts:
 - name: 1/4 inch male to male connector
   oem_part_no: ''
 - name: 106mm to 100mm Hub Rings
   oem_part_no: ''
+- name: 15-inch wheels (Soft 8, Pro Comp)
+  oem_part_no: ''
+- name: 15x7 inch wheels
+  oem_part_no: ''
+- name: 15x8 inch Cragar soft 8s wheels
+  oem_part_no: ''
+- name: 2 inch body lift
+  oem_part_no: ''
 - name: 3/8 inch inner diameter hose (approx. 3ft)
   oem_part_no: ''
-- name: 6 x 5.5 inch (or 139.7 mm) lug pattern wheel
+- name: 33-inch tires
+  oem_part_no: ''
+- name: 33x12.5 tires
+  oem_part_no: ''
+- name: 33x12.50 tires (BFGoodrich Duratrac)
+  oem_part_no: ''
+- name: BFGoodrich All-Terrain T/A KO
+  oem_part_no: ''
+- name: BFGoodrich Mud-Terrain T/A KM2 or Wrangler MT/R w/Kevlar
   oem_part_no: ''
 - name: Blank Hub Caps
   oem_part_no: ''
+- name: Body lift kit
+  oem_part_no: ''
 - name: Bolt-on Wheel Spacers
+  oem_part_no: ''
+- name: Calmini suspension lift
+  oem_part_no: ''
+- name: Cap screws (replacement for axle studs)
+  oem_part_no: ''
+- name: Cooper Discoverer ST Maxx
+  oem_part_no: ''
+- name: Cragar Soft 8
+  oem_part_no: ''
+- name: Dick Cepek DC-2 Wheels
+  oem_part_no: ''
+- name: Front Bilstein Shock
+  oem_part_no: ''
+- name: Frontier wheels (7 inch wide)
   oem_part_no: ''
 - name: General Grabber (not AT2)
   oem_part_no: ''
 - name: Goodyear MT/R w/Kevlar
   oem_part_no: ''
+- name: Goodyear Wrangler AT
+  oem_part_no: ''
+- name: Goodyear Wrangler Dura-Trac
+  oem_part_no: ''
+- name: Granite Alloy GA9 wheels
+  oem_part_no: ''
+- name: Granite Wheels GV6
+  oem_part_no: ''
+- name: LT 265/75R16 Falken AT3W Tires
+  oem_part_no: ''
 - name: Mag Shank Lug Nuts (M12 x 1.25)
   oem_part_no: ''
-- name: Mag Shank Lug Nuts (M12 x 1.5)
+- name: Mickey Thompson ATZ Tires
+  oem_part_no: ''
+- name: Mickey Thompson Classic III Black Wheels
+  oem_part_no: ''
+- name: Mile Marker manual locking hubs
+  oem_part_no: ''
+- name: Nissan 15x7 Desert Runner wheels
+  oem_part_no: ''
+- name: Nitto Trail Grappler Tires
+  oem_part_no: ''
+- name: Plasti-Dip Coating
   oem_part_no: ''
 - name: Pressure gauge with ball valve
   oem_part_no: ''
+- name: ProComp Series 97 Wheels
+  oem_part_no: ''
+- name: Rear Bilstein Shock
+  oem_part_no: ''
+- name: Red locktite
+  oem_part_no: ''
+- name: Rims
+  oem_part_no: ''
+- name: Rims
+  oem_part_no: ''
+- name: Rustoleum Sandable Primer
+  oem_part_no: ''
+- name: Rustoleum Satin Black Paint
+  oem_part_no: ''
+- name: Self tapping screws
+  oem_part_no: Two self tapping screws
+- name: Self-etching primer
+  oem_part_no: ''
+- name: Shackle lift
+  oem_part_no: ''
 - name: Small hose clamps
+  oem_part_no: ''
+- name: Supreme Suspensions Wheel Spacers (without lip)
+  oem_part_no: ''
+- name: Suspension Lift Kit (3-inch)
+  oem_part_no: ''
+- name: Tire
+  oem_part_no: ''
+- name: Tire size
+  oem_part_no: 285/70R17
+- name: Tire size used for testing
   oem_part_no: ''
 - name: Tire valve chuck with clip
   oem_part_no: ''
+- name: Tires
+  oem_part_no: ''
+- name: Tires
+  oem_part_no: ''
+- name: Tires
+  oem_part_no: ''
+- name: Tires
+  oem_part_no: ''
+- name: Tires
+  oem_part_no: ''
+- name: Underbody coating
+  oem_part_no: One can of underbody coating
+- name: Underbody coating
+  oem_part_no: One can of underbody coating
+- name: Warn manual locking hubs
+  oem_part_no: ''
+- name: Warn Premium manual locking hubs
+  oem_part_no: WRN-20990
+- name: Wheel Adapters
+  oem_part_no: ''
+- name: Wheel spacers
+  oem_part_no: ''
+- name: Wheel spacers
+  oem_part_no: ''
+- name: Wheel spacers (optional)
+  oem_part_no: ''
 - name: Wheel with center bore of at least 100mm
+  oem_part_no: ''
+- name: Wheels with reduced backspacing
   oem_part_no: ''
 - name: Yokohama Geolandar I/T
   oem_part_no: ''
 - name: Yokohama Geolandar I/T (Winter Tire)
+  oem_part_no: ''
+- name: Zero rate plate
   oem_part_no: ''
 sources:
 - t1045
 - t1194
 - t1195
 - t1196
+- t1204
+- t1208
 - t1210
+- t1211
+- t1212
+- t1214
+- t1248
+- t1351
+- t1367
+- t1422
+- t1423
 - t1424
+- t1426
+- t1428
+- t1430
+- t1438
+- t1440
+- t1441
+- t1450
+- t1598
+- t1639
+- t1640
 - t1641
+- t1644
+- t1645
+- t1646
+- t1648
 - t1649
+- t1650
+- t1652
+- t1655
+- t1656
+- t1658
 - t1699
+- t1822
+- t1824
+- t1827
+- t1828
+- t1829
+- t1832
 - t1834
+- t1835
+- t1837
+- t1839
+- t1840
+- t1977
+- t1978
+- t1979
+- t1982
+- t1983
+- t1984
+- t1985
 - t1986
+- t1987
+- t1993
+- t2002
+- t2071
+- t2077
+- t2093
+- t2116
+- t2210
 - t2332
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 41
+  reviewed_items: 3
+  partial_items: 361
   partial_fields:
   - applies_to
+  - difficulty
   - shared_platform
-  unconfirmed_safety_values: 0
-  withheld_items: 20
+  unconfirmed_safety_values: 6
+  withheld_items: 257
   pending_safety_values: 0
 ---
 -->
@@ -97,8 +284,6 @@ Adjust the front torsion bar to level a side that rides lower than its counterpa
 [Partial] Mount a carrier on the rear bumper to secure the tire. [t1045]
 
 [Partial] Select a tire size matching desired capability and consider the trade-off between aggressive tread and road noise. [t1195]
-
-[Partial] [Unverified value] Choose Goodyear MT/R w/Kevlar tires with 12-14 psi pressure for excellent grip. [t1195]
 
 [Partial] Select a winter tire with Kevlar reinforcement for all-season capability. [t1195]
 
@@ -150,7 +335,252 @@ Verify bolt pattern and center hole size before selecting a mounting method or s
 
 [Partial] Select a dedicated desert or sand-specific tire and mount it on matching rims. [t1834]
 
+[Partial] Select a versatile all-terrain tire, then mount it on matching rims. [t1834]
+
+[Partial] Notes the expected decrease in fuel efficiency when upgrading to 35-inch tires and heavier gearing, providing a realistic range for miles per gallon. [t1837]
+
+[Partial] Guides the application of spray-on or professional bedliner coatings to wheels for protection and aesthetics, including surface preparation steps. [t1979]
+
+The Cooper Discoverer ST/Maxx features 3-ply ArmorTek sidewall construction and is noted as heavier than some alternatives. [t1640]
+
+[Partial] Goodyear Duratracs are generally quiet with noise primarily noticeable when wet, performing well in mud, snow, and icy road conditions despite potential sidewall failures. [t1640]
+
+[Partial] Trim front wheel wells for 33x12.5x15 tire clearance by removing liners, cutting sheet metal, beating pinch seams, and applying Beliner spray. [t1655]
+
+[Partial] This wide stance configuration uses 18x9 wheels, 33-inch tires, and 5 inches of backspacing, requiring fender trimming and a recommended body lift. [t1828]
+
+[Partial] This 15x10 wheel setup with -38mm offset and 33x12.50 tires requires minor front fender trimming for trail riding. [t1828]
+
+[Partial] Highlights the backspacing measurement needed to avoid rubbing on a first-generation Xterra when installing larger tires. [t2116]
+
+[Partial] Documents the successful use of factory 16x7 rims with 33-inch tires on the first-generation Xterra without bead loss. [t2116]
+
+[Partial] Outlines the structural differences between retread MT tires using AT carcasses versus new MT tires regarding sidewall strength. [t2116]
+
+Explains the necessity of a body lift to accommodate tire sizes exceeding 32 inches when combined with a suspension lift. [t1367]
+
+[Partial] Outlines the backspacing values needed to run 32-inch tires on lifted Xterras without sheet metal trimming. [t1430]
+
+[Partial] Describes the use of spacers or caliper modification to prevent 15x10 rims from contacting brake components. [t1430]
+
+[Partial] Install 1.5 inch rear wheel spacers to reduce backspacing and move tires outward, eliminating inner frame rub on loaded vehicles. [t1440]
+
+[Partial] Hammer the sheet metal section above the frame and bend up the wings from the bumpstop mounts to prevent tire damage. [t1440]
+
+[Partial] Evaluate front wheel backspacing reduction versus spacer installation to assess larger tire fitment and potential binding during off-road articulation. [t1440]
+
+This recommendation specifies ProComp Series 97 Wheels sized 15x8 with 4.5 inch backspacing for BFGoodrich 35-inch tires. [t1646]
+
+While manufacturers recommend 8-inch rims for 33x12.5 tires, many owners successfully use 7-inch wheels with correct alignment and inflation. [t1658]
+
+[Partial] Mount 32x11.50 tires onto 15x7 inch rims, adjust pressure for even tread contact, and rotate every other oil change. [t1822]
+
+[Partial] Mount 33x12.50 tires on stock 15x7 inch rims and trim front plastic components to accommodate tire width. [t1822]
+
+[Partial] This comparison evaluates 32x11.50 versus 33x10.50 tire characteristics, noting snow performance, rolling drag, fitment on non-lifted trucks, and potential re-gearing needs. [t1822]
+
+[Partial] Compares the weight of alloy wheels in two common sizes to help owners decide between fuel efficiency and tire availability. [t1840]
+
+Notes the effect of 6-inch backspacing on wheel positioning relative to the factory setup. [t1840]
+
+[Partial] Provides a cost breakdown comparing factory 16-inch setups against custom 15-inch wheel and tire combinations. [t1840]
+
+[Partial] Summarizes community preferences regarding tire dimensions, specifically comparing 31-inch versus 32-inch options. [t1840]
+
+[Partial] A 2-inch body lift is recommended for 33-inch tires, using 4.75" backspacing to minimize trimming or 5.5" for a wider stance. [t1978]
+
+[Partial] Selecting 8-inch or narrower rims, such as 7-inch options for 33x13.5 tires, improves off-road tire holding and durability. [t1978]
+
+[Partial] GPS serves as an alternative speedometer, while a DIN switch device on the output shaft sensor corrects RPM readings for larger tires. [t1978]
+
+[Partial] Fitment of 33x12.50 tires on stock Desert Runner wheels addresses rubbing and uneven wear via steering stop adjustment or fuel line cover modification. [t1983]
+
+Comparing 15x8 versus 15x10 wheel widths highlights how wider rims affect bead seating, clearance, and rubbing with 33x12.5x15 tires. [t1984]
+
+[Partial] Remove front mud flaps, trim wheel well liners, install 2 inch spacers, and mount 32x11.50 tires on stock 15-inch wheels. [t1214]
+
+The 285/70R17 tire features a 33.7" diameter, 11.5" width, and 62 lbs weight on a 17" rim with 630 revolutions per mile. [t1423]
+
+Fit 33x12.5R15 tires by installing rear bump stop spacers, removing front mud flaps, and trimming plastic from the front bumper area. [t1423]
+
+[Partial] Increasing tire size adds 24-30lbs, negatively impacting fuel economy and power delivery for vehicles used on-road 70% or more. [t1423]
+
+[Partial] Fit 16x8 zero offset wheels with plastic trimming and torsion bar adjustment, hammering pinch welds, and removing fender bracing. [t1438]
+
+[Partial] Advises on selecting wheel backspacing when lowering a first-generation Xterra to prevent components from protruding beyond the fender line. [t1648]
+
+[Partial] Evaluates wheel backspacing values to prevent rubbing on 32-inch tire setups, identifying 5.0 inches as ideal and noting trimming needs for lower values. [t1977]
+
+[Partial] Details specific trimming locations on the front bumper cover and inner wheel well plastic required when using wheels with approximately 4.78 inches of backspacing. [t1977]
+
+Fit 285/70R17 tires on a stock 2004 Xterra by trimming fender plastic moulding and metal edges to resolve rubbing during steering left. [t1987]
+
+[Partial] Trim the front fender plastic moulding with tin snips, a small hammer, or a Dremel tool to clear 33-inch tires. [t1987]
+
+[Partial] Confirms the factory wheel bolt pattern for the first-generation Xterra matches common GM and Toyota configurations, aiding in aftermarket wheel selection. [t1993]
+
+[Partial] Details a specific wheel model with 4.75-inch backspacing that necessitates grinding the brake calipers to prevent interference on an Xterra. [t1993]
+
+[Partial] Cooper STT Pro tires feature stiff sidewalls, specific ice and slush performance, noise characteristics, and center tread depth measurement requirements. [t1426]
+
+[Partial] Fitment of 33x12.50x15 tires on OE 15x7 wheels with spacers involves installing 1½ inch rear and 1¼ inch front spacers, trimming fenders, and checking for zero rubbing. [t1428]
+
+[Partial] 33-inch tire fitment with 5.5-inch backspacing requires no metal trimming, though actual dimensions vary by brand. [t1650]
+
+[Partial] 32-inch tires with 4.75-inch backspacing may not require a body lift or metal trimming, though front 32x11.50 tires with 4.5-inch backspacing might slightly rub at full lock. [t1650]
+
+[Partial] Discusses the necessity of a body lift or extensive trimming to accommodate 33-inch tires while retaining stock bumpers and fender liners. [t1652]
+
+[Partial] Paint rims with Rustoleum Satin Black using sandable primer, 150 grit sand paper, and optional Acetone for cleaning. [t1656]
+
+[Partial] Apply Plasti-Dip coating with sandpaper, acetone, and three coats for removable wheel customization that can be peeled off. [t1656]
+
+[Partial] Fit 265/75R16 tires with PML and minimal trimming by cutting the plastic ledge, snipping 2002-2004 models or extensively trimming 2000-2001 models. [t1829]
+
+[Partial] Install 32x10.50 tires without lift or PML by trimming the front wheel well plastic ledge, with specific snip requirements for 2000-2001 and 2002-2004 models. [t1829]
+
+[Partial] Trim the edge of the plastic fender guard to run 32x11.50 tires on stock wheels, as some vehicles may experience rubbing only after a lift is installed. [t1829]
+
+Fit 265/75R16 BFG KM2 tires on stock suspension without lift or rubbing, verifying front splash guard clearance during turns. [t1829]
+
+[Partial] Replaces factory lugs to push the wheel outward for a wider stance, requiring red locktite on locking nuts to secure the assembly. [t1839]
+
+Evaluates using spacers against reducing wheel backspacing to achieve a wider stance, noting that both methods require trimming. [t1839]
+
+[Partial] Recommends upgrading from 15x7 rims to wider 15x8 or 16-inch options to accommodate wider tires with less rubbing. [t1839]
+
+[Partial] Install a 1.5-inch PML and 2-inch body lift, mount 33/12.5/20 tires, and cut front fenders to eliminate rubbing. [t2002]
+
+Install a two-inch suspension lift and mount 285/75/16 tires to achieve 32.8-inch tire fitment with no rubbing. [t2002]
+
+[Partial] Replaces failed automatic hubs with Warn Premium manual units to improve reliability. Includes upgrading weak axle studs to cap screws and modifying wheel rims for clearance. [t2071]
+
+[Partial] Evaluates Mile Marker hubs as a cost-effective alternative to automatic units. Highlights their role as a sacrificial component to protect the axle and differential. [t2071]
+
+[Partial] Remove factory mud flaps, install a 2-inch body lift for Goodyear Wrangler AT tires, and avoid cutting metal to preserve vehicle condition. [t1208]
+
+[Partial] Cut the body and remove the front fenders entirely with a reciprocating saw to fit 35-inch tires on stock suspension. [t1212]
+
+[Partial] Install a zero rate plate to move the rear axle back one inch and add a shackle lift to compensate for the one-inch drop. [t1212]
+
+[Partial] This page covers the maximum tire size for a first-generation Nissan Xterra with stock suspension and no body cutting. [t1212]
+
+[Partial] Evaluates the relationship between rim offset, backspace, and tire size to determine necessary metal trimming on a stock-height first-generation Xterra. [t1441]
+
+[Partial] Recommends Husky floor mats as the best option for complete interior protection when WeatherTech is unavailable. These rubber liners cover the front, rear, and trunk areas to catch dirt and liquid spills. [t1450]
+
+[Partial] Identifies the factory tire specification on 17-inch wheels and its metric equivalent to assist in selecting replacement tires without requiring a lift. [t1639]
+
+[Partial] Describes the installation of a larger tire size on existing 17-inch wheels, noting that minor trimming to front fender wells is required for clearance. [t1639]
+
+[Partial] Outlines the maximum tire sizes achievable on 15-inch wheels without a lift, highlighting vertical clearance constraints for larger widths. [t1639]
+
+Confirms that 33x12.5 tires can be mounted on 15x7 inch Frontier rims, requiring a body or suspension lift and potential metal trimming to prevent rubbing. [t1644]
+
+[Partial] Premium General Grabber AT2 aggressive all-terrain tires in size 31/10.5-15 suit daily driving, light off-roading, and snow conditions. [t1645]
+
+[Partial] Fitment considerations for 295/70R17 tires on lifted Xterra involve using wheel adapters, trimming front fenders, and addressing rubbing against front sway bar links. [t1824]
+
+A combination of at least a 3-inch suspension lift and a 2-inch body lift is recommended for 33-inch tires when retaining 2-inch wheel spacers. [t1835]
+
+[Partial] Backspacing impacts tire clearance and trimming, where a Performance Modular Lift alone may cause rubbing with 31-inch tires depending on wheel backspacing. [t1835]
+
+Notes that a standard 3-inch suspension lift allows for 32-inch tires, while fitting 33-inch or larger tires requires additional body lift or cutting. [t2077]
+
+[Partial] Defines the required compressed and extended lengths plus valving settings for rear Bilstein shocks on 2000-2004 Xterra models to ensure proper fitment. [t2210]
+
+[Partial] Outlines the specific compressed and extended lengths along with valving requirements for front Bilstein shocks on 2000-2004 Xterra models. [t2210]
+
+Supreme Suspensions Wheel Spacers (without lip) offer 2-inch thickness options with a 6x139.7mm lug pattern, M12 x 1.25 stud size, and 108mm center bore for 2WD and 4WD configurations. [t1204]
+
+[Partial] Mounts LT 265/75R16 Falken AT3W tires (approximately 31.8 inches) on a custom lift setup. This combination provides excellent ride quality and load capacity without issues, suitable for both loaded and empty driving conditions. [t1598]
+
+[Partial] For lifted Xterra steel wheels, an 8-inch rim width is recommended with standard backspacing of -4.75 or an alternative of -5.00. [t1827]
+
+[Partial] Select 15x8 wheels with a 6-lug pattern on a 5.5-inch bolt circle, such as Pro Comp rims at approximately $60 per wheel. [t1827]
+
+[Partial] Install the body lift first, spray nuts and bolts with lubricant one week prior, then perform torsion bar cranking. [t1827]
+
+Determines the extent of fender modification needed to install 33-inch tires on a vehicle with a 2-inch body lift, distinguishing between plastic and metal cutting based on backspacing. [t2093]
+
+Explains the geometric clearance issues when fitting 35-inch tires, noting that increased radius affects both vertical height and fore/aft space within metal wheel wells. [t2093]
+
+## Symptoms / When you need this
+
+- [Partial] Rubbing on lower control arms and fuel line protection plate at full steering lock [t1658]
+- Need to trim rear of front fenders for clearance [t1658]
+- Concerns regarding uneven tire wear on narrower rims [t1658]
+- Tire rubbing on lower control arms and fuel line shield at full lock [t1983]
+- Uneven tread wear with contact only on the inside of the tire [t1983]
+- Rubbing on front bumper cover [t1977]
+- Contact with plastic behind front wheels [t1977]
+- Rubbing on bottom part of front bumper cover [t1977]
+- Contact with lower corner plastic behind front wheels [t1977]
+- Tire rubbing plastic moulding while steering left at normal ride height [t1987]
+- Light contact with metal behind plastic moulding during suspension compression [t1987]
+- Tire rubbing against outer edge of fender well plastic moulding [t1987]
+- Light contact with metal behind plastic moulding when suspension is compressed [t1987]
+- Narrow stock tire appearance [t1652]
+- Desire for wider stance without cutting plastic liner near door [t1652]
+- Concerns about tire fitment and rubbing [t1652]
+- Desire for economical wheel options [t1652]
+- Desire to customize wheel appearance [t1656]
+- Existing wheels require aesthetic improvement [t1656]
+- Desire for a wider vehicle stance without purchasing new rims [t1839]
+- [Partial] Need to push tires out 1.5 to 2 inches on stock wheels [t1839]
+- [Partial] Rubbing issues with wide tires on narrow stock rims [t1839]
+- Broken inner plastic ring in automatic hub [t2071]
+- Automatic hub failure with no OEM repair part available [t2071]
+- Automatic hub failure [t2071]
+- Desire to use larger tires for off-road and summer driving while using stock 16-inch rims with Duratracs for winter. [t1644]
+- [Partial] Tire rubbing against front sway bar links during turns [t1824]
+- [Partial] Need to trim front fenders for larger tire clearance [t1824]
+- [Partial] Need for increased inner wheel clearance [t1204]
+- Limited availability of 2-inch spacer options compared to 1.5-inch [t1204]
+- Desire for improved tire wear and street ride quality [t1598]
+- Desire for specific aesthetic wheel appearance [t1598]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Remove the plastic fender liners completely before installing new tires to prevent damage during transport.
+2. [Partial] Cut approximately 1 inch of sheet metal from the front wheel well area using an angle grinder or Dremel tool.
+3. [Partial] Trim the metal up to the bolt that holds the bumper in place.
+4. [Partial] Cut about 1 inch off the metal on the door side at the bottom of the wheel well.
+5. [Partial] Beat pinch seams with a hammer if they are contacted by the tire during turns.
+6. [Partial] Apply several coats of Beliner spray to treated seams to ensure water tightness and prevent rust.
+7. [Partial] Reinstall the plastic wheel well cover over the trimmed areas, ensuring it screws in without modification.
+
+_Procedure reported by [t1655]._
+
+<details><summary>Alternate procedure [t1982] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Install BFG KM2 tires sized 33x10.5x15 on the vehicle.
+2. Trim metal in the wheel wells to clear tire fitment.
+3. Hammer and grind trimmed areas to ensure a smooth finish.
+4. [Partial] Adjust torsion bars upward to increase front ride height.
+5. [Partial] Perform an alignment check after cranking torsion bars to correct camber.
+6. [Partial] Verify zero rubbing at full turn, half turn, and under suspension compression.
+
+</details>
+
+<details><summary>Alternate procedure [t1438] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Crank the torsion bars to adjust ride height.
+2. Trim the front plastic bumper lip where it meets the fender.
+3. Trim the plastic inside the wheel wells for clearance.
+4. [Partial] Hammer the pinch welds at the bottom of the doors to create space.
+5. Remove the braced up part in the fender if additional clearance is required.
+6. Trim the mud flap lip where it enters the fenderwell, cutting off the entire bottom section.
+
+</details>
+
+<details><summary>Alternate procedure [t1210] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
@@ -159,9 +589,33 @@ Verify bolt pattern and center hole size before selecting a mounting method or s
 3. Select one of four mounting methods: steel wheels with factory hubs, swapped wheel studs, bolt-on spacers, or mag-shank lug nuts.
 4. If using a spacer larger than the front hub material allows (e.g., SpiderTrax), switch to KSP style over-hub spacers.
 
-_Procedure reported by [t1210]._
+</details>
+
+<details><summary>Alternate procedure [t1979] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Scuff the wheel rims to prepare the surface.
+2. [Partial] Clean the wheels thoroughly using Acitone or similar cleaner.
+3. [Partial] Apply a self-etching primer coat to the prepared surfaces.
+4. Paint directly over the primer without additional sanding.
+
+</details>
+
+<details><summary>Alternate procedure [t1214] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Remove the front mud flaps completely.
+2. [Partial] Trim the plastic liner inside the wheel wells to clear tire contact points.
+3. [Partial] Install 2 inch spacers on all four corners of the vehicle.
+4. Mount 32x11.50 tires onto stock 15-inch wheels.
+
+</details>
 
 <details><summary>Alternate procedure [t1424] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Trim the front fenders back to where they meet the cab corners.
 2. Hammer or flatten the pinch seam on the front quarter panels using a ball peen hammer (BFH).
@@ -171,13 +625,47 @@ _Procedure reported by [t1210]._
 
 <details><summary>Alternate procedure [t1424] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Cut back to the cab corner at the bottom of the front fender.
 2. Beat the pinch seam in the fender well flat with a ball peen hammer (BFH).
 3. [Partial] Move the passenger side shield up by a couple inches.
 
 </details>
 
+<details><summary>Alternate procedure [t1430] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Install a 1/4" spacer to move the rim away from the brake caliper.
+2. [Partial] Check for rubbing on sharp turns after installation.
+3. [Partial] Remove spacers by shaving the brake calipers if desired.
+
+</details>
+
+<details><summary>Alternate procedure [t1423] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Install rear bump stop spacers to accommodate larger tire clearance.
+2. Remove front mud flaps to reduce rubbing during suspension flex.
+3. Trim plastic from the front bumper area where necessary.
+
+</details>
+
+<details><summary>Alternate procedure [t2002] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Install a 1.5-inch PML lift and a 2-inch body lift.
+2. [Partial] Mount 33/12.5/20 tires on the vehicle.
+3. [Partial] Cut the back side of the front fenders all the way to the tub to eliminate rubbing.
+
+</details>
+
 <details><summary>Alternate procedure [t1194] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Adjust the front torsion bar to level a side that rides lower than its counterpart.
 2. Mark the plastic trim on both front wheel wells with tape.
@@ -186,12 +674,16 @@ _Procedure reported by [t1210]._
 
 <details><summary>Alternate procedure [t1194] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount the tire on a wheel with 5-inch backspace.
 2. [Partial] Install extended thread (ET) style lug nuts to fit over factory studs.
 
 </details>
 
 <details><summary>Alternate procedure [t1045] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount a carrier on the rear bumper to hold spare tires.
 2. [Partial] Secure the tire in place for off-road recovery.
@@ -200,12 +692,16 @@ _Procedure reported by [t1210]._
 
 <details><summary>Alternate procedure [t1195] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select a tire size that matches your desired off-road capability.
 2. [Partial] Consider the trade-off between aggressive tread for terrain and road noise for daily driving.
 
 </details>
 
 <details><summary>Alternate procedure [t1195] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Evaluate tires with a 33-inch width for serious off-road clearance.
 2. [Partial] Be prepared to drop tire pressure significantly in mud and snow.
@@ -214,12 +710,16 @@ _Procedure reported by [t1210]._
 
 <details><summary>Alternate procedure [t1196] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Identify a wheel with a 6 x 5.5 inch (or 139.7 mm) lug pattern.
 2. [Partial] Ensure the center bore is at least 100mm to fit over the Xterra hub.
 
 </details>
 
 <details><summary>Alternate procedure [t1649] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a tire size based on the wheel width available.
 2. Check for clearance issues at full lock or when using specific lift combinations.
@@ -228,12 +728,16 @@ _Procedure reported by [t1210]._
 
 <details><summary>Alternate procedure [t1649] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Trim metal components to accommodate wider tires.
 2. [Partial] Trim plastic trim pieces if necessary.
 
 </details>
 
 <details><summary>Alternate procedure [t1986] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a tire size based on desired ground clearance versus fuel economy trade-offs.
 2. Consider that larger tires increase the circumference, requiring more energy to turn and potentially reducing engine RPM at highway speeds.
@@ -242,12 +746,16 @@ _Procedure reported by [t1210]._
 
 <details><summary>Alternate procedure [t1424] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Mount the 33-inch tires on the vehicle.
 2. [Partial] Drive around to observe where contact occurs during flex.
 
 </details>
 
 <details><summary>Alternate procedure [t1424] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Cut the front fender flap plastic flush.
 2. Grind down some of the plastic ridges on the fenders.
@@ -256,12 +764,16 @@ _Procedure reported by [t1210]._
 
 <details><summary>Alternate procedure [t1834] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select a dedicated off-road tire set for trail use.
 2. [Partial] Mount the second set on matching rims.
 
 </details>
 
 <details><summary>Alternate procedure [t1834] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a dedicated street tire set for daily driving.
 2. [Partial] Mount the second set on matching rims.
@@ -270,6 +782,8 @@ _Procedure reported by [t1210]._
 
 <details><summary>Alternate procedure [t1834] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select a versatile all-terrain tire for dual-purpose use.
 2. Mount the set on matching rims.
 
@@ -277,12 +791,61 @@ _Procedure reported by [t1210]._
 
 <details><summary>Alternate procedure [t1834] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select a versatile all-terrain tire for general use.
 2. [Partial] Mount the set on matching rims.
 
 </details>
 
+<details><summary>Alternate procedure [t1440] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Assess if reducing front wheel backspacing allows for larger tire fitment without excessive trimming.
+2. Consider that reducing front backspacing may cause tires to bind in the wells during off-road articulation.
+
+</details>
+
+<details><summary>Alternate procedure [t1822] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Mount 32x11.50 tires onto 15x7 inch rims.
+2. [Partial] Adjust tire pressure through experimentation to ensure even tread contact.
+
+</details>
+
+<details><summary>Alternate procedure [t1829] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Trim the plastic ledge where the lower mud flaps mount to the rear of the front wheel wells.
+2. [Partial] Perform a small snip on 2002-2004 models or more extensive trimming on 2000-2001 models.
+
+</details>
+
+<details><summary>Alternate procedure [t2002] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Install a two-inch suspension lift.
+2. [Partial] Mount 285/75/16 tires on the vehicle.
+
+</details>
+
+<details><summary>Alternate procedure [t1208] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Remove the factory mud flaps to improve appearance.
+2. [Partial] Install a 2-inch body lift to fill fender space.
+
+</details>
+
 <details><summary>Alternate procedure [t1641] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Determine current tire size to understand available clearance.
 
@@ -290,11 +853,15 @@ _Procedure reported by [t1210]._
 
 <details><summary>Alternate procedure [t1641] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Consider 255/85R16 'pizza cutter' tires for a narrower footprint.
 
 </details>
 
 <details><summary>Alternate procedure [t1649] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Fit 33x12.50 tires on stock 15-inch wide wheels with a 7-inch width.
 
@@ -302,17 +869,23 @@ _Procedure reported by [t1210]._
 
 <details><summary>Alternate procedure [t1424] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the front sway bars to reduce interference.
 
 </details>
 
 <details><summary>Alternate procedure [t1424] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Cut the rear bumper cap if necessary to clear mud kicked up by 33s.
 
 </details>
 
 <details><summary>Alternate procedure [t1424] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Hammer the body back slightly to make rear flex easier.
 
@@ -324,37 +897,304 @@ _Procedure reported by [t1210]._
 - Lighter [t1699]
 - [Partial] Pipe tape (optional) [t1699]
 - Ball peen hammer (BFH) [t1424]
+- Chalk for contact patch testing [t1983]
+- Tin snips [t1987]
+- Small hammer [t1987]
+- Dremel tool (or hack saw, angle grinder, sawsall, sharp knife) [t1987]
+- File [t1987]
+- Drill [t1987]
+- Tin snips [t1987]
+- Small hammer [t1987]
+- Dremel tool or alternative cutting tools [t1987]
+- Small hammer [t1987]
+- File [t1987]
+- 150 grit sand paper [t1656]
+- Sandpaper [t1656]
+- Acetone for cleaning [t1656]
+- [Partial] Dremel tool [t2071]
+- [Partial] Wheel adapters (if using 295/70R17) [t1824]
+- [Partial] Trimming tools for fender modification [t1824]
 
 ## Parts
 
 - 1/4 inch male to male connector [t1699]
 - [Partial] 106mm to 100mm Hub Rings: Required for aluminum wheels or when using factory Nissan studs; may need centering care on steel wheels. [t1210]
+- 15-inch wheels, Soft 8, Pro Comp [t1652]
+- [Partial] 15x7 inch wheels [t1658]
+- [Partial] 15x8 inch Cragar soft 8s wheels [t1658]
+- [Partial] 2 inch body lift [t1652]
 - 3/8 inch inner diameter hose, approx. 3ft [t1699]
-- 6 x 5.5 inch, or 139.7 mm lug pattern wheel [t1196]
+- 33-inch tires [t1652]
+- 33x12.5 tires [t1658]
+- [Partial] 33x12.50 tires, BFGoodrich Duratrac [t1983]
+- [Partial] BFGoodrich All-Terrain T/A KO [t1979]
+- BFGoodrich Mud-Terrain T/A KM2 or Wrangler MT/R w/Kevlar: 35x12.50R15 size [t1646]
 - [Partial] Blank Hub Caps: Optional plastic caps without brand logos to hide the center of a mismatched wheel. [t1210]
+- Body lift kit [t1979]
 - Bolt-on Wheel Spacers: KSP style recommended for over-hub fitment on front; 1 inch width suggested to manage offset. [t1210]
+- Calmini suspension lift [t1977]
+- Cap screws, replacement for axle studs [t2071]
+- [Partial] Cooper Discoverer ST Maxx [t1979]
+- Cragar Soft 8 [t1652]
+- Dick Cepek DC-2 Wheels [t1985]
+- Front Bilstein Shock [t2210]
+- Frontier wheels, 7 inch wide [t1658]
 - General Grabber, not AT2 [t1195]
 - Goodyear MT/R w/Kevlar [t1195]
+- Goodyear Wrangler AT [t1208]
+- [Partial] Goodyear Wrangler Dura-Trac [t1979]
+- Granite Alloy GA9 wheels [t1977]
+- Granite Wheels GV6 [t1977]
+- LT 265/75R16 Falken AT3W Tires [t1598]
 - Mag Shank Lug Nuts, M12 x 1.25: Designed to fit Nissan studs while centering a Toyota wheel; shank diameter must match the mag nut. [t1210]
-- Mag Shank Lug Nuts, M12 x 1.5: Knurl diameter approx 0.506-.509 inches; under-head length roughly 1.5in to press into rear hub. [t1210]
+- Mickey Thompson ATZ Tires [t1985]
+- [Partial] Mickey Thompson Classic III Black Wheels [t1438]
+- Mile Marker manual locking hubs [t2071]
+- Nissan 15x7 Desert Runner wheels [t1983]
+- Nitto Trail Grappler Tires: Available in 285/70R17 and 295/70R17 sizes [t1824]
+- Plasti-Dip Coating [t1656]
 - Pressure gauge with ball valve [t1699]
+- ProComp Series 97 Wheels: 15x8 size with 4.5 inch backspacing [t1646]
+- [Partial] Rear Bilstein Shock [t2210]
+- [Partial] Red locktite: Applied to locking lug nuts [t1839]
+- Rims: 15x7, stock, 15x8, or 16-inch options [t1839]
+- [Partial] Rims: 15x7 inch size from Frontier with 5.5 inch backspacing. [t1644]
+- Rustoleum Sandable Primer [t1656]
+- Rustoleum Satin Black Paint [t1656]
+- [Partial] Self tapping screws (Two self tapping screws) [t1987]
+- Self-etching primer [t1979]
+- Shackle lift [t1212]
 - Small hose clamps [t1699]
+- [Partial] Supreme Suspensions Wheel Spacers, without lip [t1204]
+- [Partial] Suspension Lift Kit, 3-inch [t2077]
+- Tire [t1979]
+- Tire size (285/70R17) [t1987]
+- [Partial] Tire size used for testing [t1977]
 - Tire valve chuck with clip [t1699]
+- Tires: 35 BFG KM2 [t1248]
+- Tires: 33x12.50, 33x11.5x16 [t1839]
+- Tires [t1212]
+- Tires [t1212]
+- Tires: 33x12.5 size, Mud Terrain, MT recommended for off-road focus. [t1644]
+- Underbody coating (One can of underbody coating) [t1987]
+- Underbody coating (One can of underbody coating) [t1987]
+- [Partial] Warn manual locking hubs: Offered as an alternative to Mile Marker; noted for positive lock. [t1351]
+- [Partial] Warn Premium manual locking hubs (WRN-20990) [t2071]
+- [Partial] Wheel Adapters: Required for 295/70R17 to prevent rubbing with front sway bars [t1824]
+- Wheel spacers: Aluminum construction, replaces factory lugs [t1839]
+- [Partial] Wheel spacers: Available in 1.5 inch and 2 inch sizes [t1839]
+- [Partial] Wheel spacers, optional [t1983]
 - Wheel with center bore of at least 100mm [t1196]
+- Wheels with reduced backspacing: Stock is 5.5; target 4 or 3.5 for equivalent stance [t1839]
 - [Partial] Yokohama Geolandar I/T [t1195]
 - Yokohama Geolandar I/T, Winter Tire [t1195]
+- Zero rate plate [t1212]
 
 ## Specifications
 
+- **Actual Tire Diameter**: 31.57 [t1426] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Alloy wheel weight (15-inch)**: 20lbs [t1840] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Alloy wheel weight (16-inch)**: 22lbs [t1840] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Alternative tire aspect ratio**: 70 [t1641] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Pizza cutter tire aspect ratio**: 85 [t1641] ([Unverified] single report)
+- **Alternative tire size (16-inch wheel)**: 285/75/16 [t1840] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Available Thickness Options**: 1.5" and 2" [t1204] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspace for zero offset**: 4.5" [t1441] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspace with +24mm offset**: ~5.5" [t1441] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspace with -24mm offset**: ~3.5" [t1441] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing**: 4.75" [t1993] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing**: 5.5 inch [t1650] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing**: 4.75 inch [t1650] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing**: 5.5" [t1644] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing**: -4.75 [t1827] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing (Tested)**: 4.5 inch [t1438] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing alternative**: -5.00 [t1827] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing for good fitment with plastic trimming only**: 5 inch BS [t1430] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing for wide stance without trimming (with body lift)**: 5.5" [t1978] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing on 16x10 rim**: 4" [t2116] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing requirement for 10 inch rim with zero offset**: 5.5" [t1984] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Bead loss pressure threshold**: 6PSI [t1984] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Body lift height**: 2 inch [t2093] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Body Lift Height (Optional)**: 2 inch [t1438] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Body lift height for larger tires**: 2" [t1367] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Center Bore**: 108mm [t1204] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Comfortable tire size with 4.90 gearing**: 33s [t1367] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Cost for custom 15-inch wheels with 31x10.5x15 KM2 tires**: $1044 [t1840] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Factory wheel backspacing**: 5.5 inches [t1835] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front Shock Compressed Length**: 9" inches [t2210] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front Shock Extended Length**: 13" inches [t2210] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front Shock Valving**: 360/80 [t2210] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front spacer size**: 1¼" [t1428] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front spacer thickness**: 1¼" [t1430] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Ideal rim width for 12.5 inch tire**: 7-8" [t1984] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Lift Configuration Example**: 5 inch total (3 inch suspension lift and 2 inch body lift) [t1824] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Max Load Capacity**: 3195/2910 lbs [t1423] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Maximum Air Pressure**: 65 psi [t1423] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Maximum recommended rim width**: 8" [t1430] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Maximum recommended rim width for tire**: 9" [t2116] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Maximum Tire Size without Body Lift**: 33 inch [t1650] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Metal edge massage distance**: 1/4" to 1/2" inches [t1987] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Minimum air pressure before bead loss concerns**: 15 psi [t1984] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Minimum Clearance at Full Turn**: 1/8 inch [t1985] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Minimum Recommended Backspacing**: 4.75 [t1438] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Offset conversion**: -24 mm is about an inch [t1441] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Pizza cutter tire aspect ratio**: 85 [t1641] (Claude-reviewed)
   - Comparison: owner-reported value.
 - **Pizza cutter tire width**: 255 mm [t1641] ([Unverified] single report)
   - Comparison: owner-reported value.
+- **Promotional price for four alloy wheels**: $297 [t1840] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Radius increase over 33-inch tire**: 1 inch [t2093] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear Shock Compressed Length**: 16" inches [t2210] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear Shock Extended Length**: 26" inches [t2210] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear Shock Valving**: 255/70 [t2210] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear spacer size**: 1½" [t1428] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear spacer thickness**: 1½" [t1430] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear spacer thickness**: 1.5 inch [t1440] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear wheel spacer size**: 1.5" [t1441] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended backspacing for fitment**: 5.5" [t2116] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended backspacing for minimal trimming**: 4.75" [t1978] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended body lift for 35-inch tires**: 3 inch [t2093] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended rim width for off-road durability**: 8" or below [t1978] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended Rim Width Range**: 7.5-9" [t1423] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended rim width range for 33x12.5 tire**: 8.5-11 [t1984] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Resulting effective backspacing**: 4 3/4" [t1430] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rim backspacing threshold for metal trimming**: 5.5 inch [t2093] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rim Size**: 17" [t1423] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rim Width**: 7" inch [t1983] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rim width**: 8" [t1827] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rim width range for 285/75R16**: 7.5" - 9" [t2116] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rim width recommendation**: 8" [t1652] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spacer Thickness (Proposed)**: 1/2" inch [t1983] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spacer thickness used**: 1/4" [t1430] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock 265/75R16 diameter**: 32 inches [t1641] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Tire Width**: 265/75 r16 load E [t1194] ([Partial] [Unverified] single report)
+- **Stock backspacing with 33-inch tires**: 5.5" [t1978] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Stock Rim Backspacing**: 4.5 inch [t1985] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Stock tire size**: 265/65/17 [t1639] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Diameter**: 33.7" [t1423] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire diameter**: 33-inch [t2093] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire diameter**: 35-inch [t2093] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire height measurement**: 33 1/4" inches [t1987] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire model**: BFG KM2 [t1248] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire pressure during measurement**: 25 psi psi [t1987] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire size**: 35 [t1248] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Size**: 32 inch [t1650] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire size**: 31/10.5-15 [t1645] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Size (Alternative)**: 37/12.50/17 [t1426] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Size (Alternative)**: 37" on 18" wheels [t1426] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Size (Metric)**: 35s [t1426] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Size (Stock)**: 265/70 [t1438] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire size alternative**: 30/9.5 [t1652] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire size requiring metal trimming (3.5" BS)**: 31" [t1441] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Size with Body Lift**: 35 inch [t1650] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Weight (excluding wheel)**: 62 lbs [t1423] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Width**: 11.5" [t1423] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tread Depth**: 18.5/32" [t1423] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tread Depth (New)**: 20/32 [t1426] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Upgraded tire size**: 265/70/17 [t1639] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Warn Premium hub operating rotation**: almost 360 degree full turn [t2071] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Weight Difference Between Sizes**: 24-30lbs [t1423] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Wheel backspacing**: 5 inches [t1828] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Wheel backspacing**: 6" [t1840] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Wheel Dimensions**: 15x7 inch [t1644] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Wheel offset**: -38mm [t1828] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Wheel Size**: Stock 16" aluminum [t1194] ([Unverified] single report)
   - Comparison: owner-reported value.
@@ -394,6 +1234,208 @@ _Procedure reported by [t1210]._
 - Pro Comp Xtreme Mud-Terrains are suggested as having killer performance and good road manners, though availability is limited to 16-inch wheels or larger. [t1834]
 - General Tire Red Label Trep is suggested specifically for sandy conditions. [t1834]
 - [Partial] BFGoodrich All-Terrain tires are frequently mentioned as a reliable standard choice that balances price and performance. [t1834]
+- A 3-inch body lift combined with a suspension lift may allow for minimal fender cutting. [t1837]
+- Without a body lift, significant fender trimming is necessary to accommodate 35-inch tires. [t1837]
+- [Partial] Fitting 35-inch tires without a Solid Axle Swap (SAS) is possible but requires careful planning regarding gear ratios. [t1837]
+- [Partial] Fuel economy is expected to drop significantly with larger tires and lower gear ratios. [t1837]
+- Driving habits play a major role in the final fuel efficiency figures. [t1837]
+- Factory wheels with 4.5 inch backspace can accommodate this size after trimming. [t1979]
+- [Partial] BFGoodrich All-Terrains offer excellent ice traction but may be weaker in mud. [t1979]
+- Goodyear Dura-Tracs provide good all-around performance for 50/50 use, though sidewalls puncture easily. [t1979]
+- Cooper Discoverer ST Maxx features an aggressive tread design with superb traction. [t1979]
+- Rattle-can products are thinner than professional Line-X applications but easier to touch up. [t1979]
+- Professional Line-X coating may introduce wheel balancing issues due to added weight. [t1979]
+- The Cooper Discoverer ST/Maxx features a 3-ply ArmorTek sidewall construction. [t1640]
+- These tires are noted to be heavier than some alternatives due to the armor tech core. [t1640]
+- Cooper Discoverer STT tires are excellent in mud but may not perform as well on-road. [t1640]
+- [Partial] These tires tend to become noisy as they wear down from being quiet when new. [t1640]
+- The Cooper Discoverer STT is available in Load Range E. [t1640]
+- Goodyear Duratracs are reported to be quiet generally, with noise primarily noticeable when wet. [t1640]
+- [Partial] For MTR Kevlar tires, add approximately 3/4 inch to the stated tire size when estimating required clearance. [t1655]
+- Less wheel backspacing requires more extensive trimming of the wheel well. [t1655]
+- [Partial] This configuration requires some fender trimming. [t1828]
+- [Partial] A body lift is recommended for this wide stance setup. [t1828]
+- Wide tires may sling more mud onto the vehicle sides during trail driving. [t1828]
+- This setup requires minor trimming at the front fenders. [t1828]
+- Suitable for trail riding and occasional mud holes rather than aggressive rock crawling. [t1828]
+- Narrower tires reduce the need for extensive metal cutting compared to wider options. [t1982]
+- Consider extending brake lines if ride height increases significantly in future modifications. [t1982]
+- [Partial] Trimming plastic mud guards is easier than cutting metal and prevents tire contact. [t1982]
+- A suspension lift raises the center of gravity more than a body lift because it lifts the engine, transmission, and frame in addition to the body. [t1982]
+- Rear articulation may be reduced with full suspension lifts due to auxiliary air lift springs (AALs). [t1982]
+- [Partial] Wider tires such as 33x12.5 often require both metal cutting and a body lift for proper fitment. [t1982]
+- Wheel backspacing significantly impacts fitment; a 4.47 inch backset may require additional trimming or rolling. [t1982]
+- A 16x10 rim is considered too wide for a 285/75R16 tire, potentially causing fitment trouble. [t2116]
+- Narrower rims are preferred for off-roading as they help keep beads from blowing. [t2116]
+- Rims with only 4 inches of backspacing may require significant metal removal (sawzall) to fit 33-inch tires. [t2116]
+- [Partial] A backspacing of 5.5 inches is recommended for better clearance on the truck. [t2116]
+- OEM 16x7 rims have proven effective for 33-inch tires, showing no bead loss issues. [t2116]
+- [Partial] Even if a tire manufacturer recommends a wider rim (e.g., 9 inches), the narrower OEM 7-inch rim may perform adequately. [t2116]
+- Retread MT tires often use an AT carcass, resulting in weaker sidewalls compared to dedicated MT tires. [t2116]
+- The age of a retread tire's original carcass may be unknown despite a new sidewall date. [t2116]
+- Running 35-inch tires is described as a stretch and requires additional modifications including cutting (sawzall) and re-gearing to 5.13 ratios. [t1367]
+- [Partial] A body lift installation is considered straightforward, requiring only basic tools and components. [t1367]
+- Wider rims require more backspacing to avoid rubbing; if backspacing is insufficient, tires will sit past the fender. [t1430]
+- Front mud flap plastics may need removal even when sheet metal does not require trimming. [t1430]
+- A 4" backspace on a rim with 33x12.5x20 tires caused fitment issues. [t1430]
+- [Partial] Spacers can be removed by modifying the brake calipers, though this may affect tire rotation and balancing logistics. [t1430]
+- Using OE wheels with 5.5" BS and 33-inch tires requires significant metal trimming on front fenders. [t1430]
+- [Partial] Rear frame rubbing at full flex can be mitigated by reducing effective backspacing via spacers. [t1430]
+- [Partial] 15x7 wheels may be too narrow for a 12.50 wide tire, potentially causing odd wear patterns. [t1646]
+- [Partial] Rear fender trimming is typically not required with this setup. [t1658]
+- The fuel line cover can be raised approximately one inch to prevent rubbing without cutting, especially when using a body lift. [t1658]
+- Manufacturer specifications recommend at least an 8-inch wide rim for a 12.5-inch wide tire. [t1658]
+- Many owners successfully run 33-12.5/15 tires on 7-inch rims without wear issues, provided alignment and inflation are correct. [t1658]
+- [Partial] Steel wheels add approximately 10lbs per wheel compared to alternatives, which can reduce power in aging engines. [t1658]
+- [Partial] Rotate and balance tires every other oil change for even wear. [t1822]
+- [Partial] Use chalk on treads to verify even inflation contact. [t1822]
+- [Partial] Expect minor plastic trimming requirements. [t1822]
+- [Partial] Anticipate binding at uptravel turn. [t1822]
+- The 33x10.50 size offers better snow performance and reduced rolling drag. [t1822]
+- [Partial] The 32x11.50 size is suitable for non-lifted trucks with minor frame rail scuffing at full compression. [t1822]
+- Steel wheels with 32-inch tires may result in higher fuel consumption compared to alloy options. [t1840]
+- Off-road tire availability can be more limited for 15-inch wheel sizes depending on location. [t1840]
+- [Partial] Ensure new wheels clear the caliper and rotors before finalizing a purchase. [t1840]
+- Buying both wheels and tires from the same vendor may qualify for additional discounts. [t1840]
+- [Partial] 16-inch versions of KM2 tires often feature a superior load rating compared to smaller sizes. [t1840]
+- Used wheel sets can be found at lower prices through classified listings. [t1840]
+- 31-inch tires are often considered less desirable by experienced owners compared to 32-inch or larger options. [t1840]
+- Some users prefer returning to 32-inch tires after experiencing smaller sizes. [t1840]
+- Matte black finishes without chrome are preferred by some owners to avoid a common appearance. [t1840]
+- Machined finish wheels offer an alternative to matte or chrome styles. [t1840]
+- Lower backspacing numbers create a wider tire stance but may reduce turning clearance. [t1978]
+- Steel rims and larger tires add weight which can negatively impact fuel economy (MPG). [t1978]
+- A 2-inch body lift is recommended to run 33-inch tires; a 3-inch lift is preferred if using 4.75" backspacing with metal trimming. [t1978]
+- Narrower rims (8" or below) hold tires better off-road compared to wider 9" options. [t1978]
+- Stock rims are often the best choice for minimal trimming, maximum MPG, and spare tire availability. [t1978]
+- GPS can be used as an alternative speedometer after tire upgrades. [t1978]
+- A DIN switch type device attached to the output shaft sensor can correct RPM readings for tire changes or gearing. [t1978]
+- A 7-inch wide rim may cause a 33x12.50 tire to cup inward, resulting in inside tread contact only. [t1983]
+- [Partial] Adjusting steering stops can help prevent rubbing on the lower control arms and fuel line shield. [t1983]
+- [Partial] Modifying or removing the fuel line protective cover can provide additional clearance. [t1983]
+- Narrower rims help keep tire beads set for off-road rigs, while wider rims improve sidewall evenness for street driving. [t1984]
+- Wider rims require specific minimum tire widths to seat properly; going over maximum recommended rim width is generally not advised. [t1984]
+- Truck tires with larger sidewalls negate the handling benefits of wider rims seen on car tires. [t1984]
+- [Partial] Adding welded beadlock rings to a 10-inch wheel increases total width by approximately one inch, potentially causing front clearance issues. [t1984]
+- Lower backspacing moves the wheel further out, increasing fender contact during turns. [t1985]
+- Stress on control arm bushings can reduce clearance to zero without metal trimming. [t1985]
+- The 'melt mod' is typically used for 33-inch tires but can assist with fitment issues if encountered. [t1214]
+- Stock 15-inch wheels are approximately 7 inches wide, which accommodates the wider tire profile. [t1214]
+- Contact the tire manufacturer for specific dimensions rather than relying solely on generalized calculators. [t1423]
+- [Partial] Tire aspect ratios vary significantly between brands, affecting fitment predictions. [t1423]
+- Metal cutting may not be required if plastic trimming and bump stop spacers are utilized effectively. [t1423]
+- Rubbing may occur when tires are turned while the suspension is flexing, but can often be managed without major modifications. [t1423]
+- Larger tires increase overall vehicle weight, which can negatively impact fuel economy and power delivery. [t1423]
+- [Partial] For vehicles primarily used on-road (70% or more), the benefits of larger off-road tires may be outweighed by efficiency losses. [t1423]
+- When lowering the vehicle, select wheels with maximum backspacing to prevent components from sticking out. [t1648]
+- [Partial] Stock wheels typically offer the most backspacing compared to aftermarket options designed for lifted trucks. [t1648]
+- The selected tire size includes a 55,000 mile warranty. [t1832]
+- [Partial] Wheel spacers can solve clearance issues if new wheels are not cost-effective. [t1977]
+- Installing slightly larger bump stops limits up-travel and reduces rubbing at full suspension compression. [t1977]
+- Trimming is required on the front bumper cover just short of where the metal brace attaches. [t1977]
+- Cutting the small part behind the wheel where mud flaps were located resolves inner contact. [t1977]
+- Do not assume all factory rims have the same backspacing; verify your specific vehicle. [t1987]
+- A Poor Man's Lift (PML) of up to 1.5" provides minimal clearance benefit due to flat fender walls and suspension flex. [t1987]
+- Rear tires generally have plenty of room even with massive suspension flex, unlike the front driver side. [t1987]
+- Driving home before trimming may cause loose fender liners if steering is performed. [t1987]
+- Trimming is not visible after completion and does not sacrifice looks, functionality, or durability. [t1987]
+- Focus trimming on the wall towards the rear of the vehicle in the front wheel wells. [t1987]
+- Metal contact is often limited to the bottom left corner; extensive work may not be necessary. [t1987]
+- Narrow trailer rims may not support wide tires suitable for automotive use. [t1993]
+- Trailer wheels often have lower speed ratings than required for highway driving. [t1993]
+- Some 15-inch wheels may not work without brake modifications. [t1993]
+- [Partial] Matte finish with a wagon wheel design is recommended for this series. [t1993]
+- Sidewalls are stiff, which may require pressure adjustments or chalk testing. [t1426]
+- Tires perform well on ice and hard-packed dirt but may slide in slush conditions during quick stops. [t1426]
+- [Partial] Noise levels increase as tires wear, though they remain comparable to all-terrain tires with windows up. [t1426]
+- Factory backspacing of 5.5 inches works best for both front and rear ends. [t1428]
+- Trimming metal creates potential rust issues; consider trimming plastic only if complexity allows. [t1428]
+- Visual documentation of trimmed areas is recommended for planning. [t1428]
+- Tires listed as the same size can vary in actual dimensions depending on the brand. [t1650]
+- [Partial] Backspacing less than 5.5 inches, such as 4.5 inches, typically requires plastic trimming and metal hammering. [t1650]
+- Suspension lifts increase ride height but trade suspension travel; tires may hit fenders when the suspension compresses during flexing. [t1650]
+- A suspension lift primarily provides frame clearance and articulation improvements, while a body lift adds working tire clearance. [t1650]
+- [Partial] For on-road use, suspension compression may not be sufficient to cause rubbing unless the vehicle is flexing off-road. [t1650]
+- Front tires with 32x11.50 size and 4.5-inch backspacing may slightly rub at full lock even without metal trimming. [t1650]
+- [Partial] Running 17-inch wheels with stock backspacing is recommended to avoid cutting, but results in narrow tires. [t1652]
+- [Partial] Switching from 5.5 inch backspacing to 4.75 inch typically requires cutting the fender liner closest to the door. [t1652]
+- 15-inch wheels offer more sidewall for off-road use and are generally cheaper than 17-inch options. [t1652]
+- A rim width of 8 inches is key; exceeding this may cause issues. [t1652]
+- [Partial] Running a backspacing of -5.0 is recommended, though -4.75 is also viable with little issue. [t1652]
+- Prep work is critical to prevent chipping and peeling. [t1656]
+- Remove wheel weights from the lip before painting if possible, or request they be placed on the inside of the wheel during balancing. [t1656]
+- Plasti-Dip can be peeled off if the finish is not desired. [t1656]
+- [Partial] Minor paint loss near lug nuts from wrench use is common but easy to fix. [t1656]
+- Tires may rub during turns without additional lift if backspace is insufficient. [t1829]
+- [Partial] A 2-inch body lift can be added to improve clearance further. [t1829]
+- [Partial] This tire size is equivalent to 265/75R16. [t1829]
+- Metal components are similar across years, but plastic wheel well designs differ between 2000-2001 and 2002-2004. [t1829]
+- Some vehicles may experience rubbing only after a lift is installed. [t1829]
+- Stock wheels can accommodate this tire size with minor modifications. [t1829]
+- [Partial] This setup requires no lift and produces no rubbing with stock wheels. [t1829]
+- Clearance is very close but does not touch on a 2004 model. [t1829]
+- [Partial] Ensure spacers are properly torqued to minimize failure risk. [t1839]
+- Some service shops may refuse to work on vehicles with spacers due to perceived risk. [t1839]
+- Reducing backspacing from stock 5.5 to 4 or 3.5 requires trimming. [t1839]
+- A 15x8 rim allows a more square tire profile compared to the narrower stock 15x7. [t1839]
+- Moving to 16-inch rims can reduce rubbing but increases tire costs and locks future tire purchases to that size. [t1839]
+- Backspacing on rims determines fitment; higher backspacing numbers reduce the need for trimming. [t2002]
+- [Partial] This combination results in no rubbing without additional modifications. [t2002]
+- Steel wheels add extra weight to the vehicle setup. [t2002]
+- Warn hubs protrude significantly more than stock automatic hubs. [t2071]
+- Hub flanges may be difficult to rotate when cold. [t2071]
+- [Partial] Non-stock wheels often require reaming with a Dremel tool to seat properly against the hub. [t2071]
+- [Partial] Mile Marker hubs are less robust than Warn or Hardbody units but serve well as a 'fusible link' to protect the half shaft and front differential. [t2071]
+- [Partial] A 2-inch body lift is recommended for 33-inch tires to prevent rubbing. [t1208]
+- Fitment may vary depending on ride height and full lock turning conditions. [t1208]
+- [Partial] In metric sizing, a larger wheel diameter requires more tire sidewall height to maintain the same aspect ratio percentage. [t1211]
+- Backspacing defines the horizontal position of the wheel mounting surface relative to the inner edge. [t1211]
+- [Partial] A 0 backspacing indicates a dead center mount, while negative values place the surface closer to the inside. [t1211]
+- [Partial] Warn hubs provide a slightly better positive lock compared to Mile Marker units. [t1351]
+- Factory auto-locking hubs are considered adequate, though manual options offer improved engagement. [t1351]
+- A narrow rim holds the bead better off-road, making an 8" rim less optimal for that purpose. [t1441]
+- On the Xterra's IFS front suspension, less backspace decreases tire clearance, whereas on a live axle rear it is fine. [t1441]
+- [Partial] WeatherTech does not offer full coverage mats for the first-generation Xterra. [t1450]
+- Husky liners are made of rubber material that is described as not too thin. [t1450]
+- The stock 265/65/17 size is equivalent to a 31x10.50 tire dimension. [t1639]
+- This size offers many options for All-Terrain (AT) tires. [t1639]
+- Recommended tire brands include BFG KO2s and Michelin LTX ATs. [t1639]
+- Moving to 15-inch wheels provides more sidewall height compared to 17-inch wheels. [t1639]
+- Increased sidewall helps absorb impacts from potholes and off-road conditions. [t1639]
+- [Partial] OE 15-inch wheels with a 5.5" backspacing are recommended to avoid rubbing at full lock and during suspension compression. [t1639]
+- Compatible wheels can be sourced from D21 hardbodies, Pathfinders, first-gen Xterra, and Frontiers. [t1639]
+- A body lift is required to run 33-inch tires unless a full suspension lift is installed. [t1644]
+- Metal trimming may be necessary even with a lift to prevent rubbing. [t1644]
+- 7-inch wheel width helps reduce the risk of blown beads during off-road driving. [t1644]
+- Mud Terrain (MT) tires are recommended for maximizing off-road performance on these wheels. [t1644]
+- Premium all-terrain tires cost more initially but tend to last longer than store brands. [t1645]
+- [Partial] Aggressive all-terrain tires are suitable for daily driving, light off-roading, and snow conditions. [t1645]
+- Wheel backspacing is a critical factor in determining the extent of fender trimming required [t1824]
+- A combination of at least a 3-inch suspension lift and a 2-inch body lift is recommended for 33-inch tires when retaining 2-inch wheel spacers. [t1835]
+- Reduced backspacing increases the wheel travel arc during turns, causing tires to extend further forward and rearward. [t1835]
+- Consider using smaller spacers or no spacers to improve clearance for 33-inch tires if metal trimming is undesirable. [t1835]
+- A Performance Modular Lift (PML) alone may result in significant rubbing even with 31-inch tires depending on wheel backspacing. [t1835]
+- [Partial] A body lift (BL) or fender cutting is required to accommodate tires larger than 32 inches. [t2077]
+- Bilstein 4600 or HD shocks with matching dimensions and valving are acceptable alternatives to the 5100 series. [t2210]
+- Front shock dimensions and valving differ from rear shocks; do not use rear specifications for front applications. [t2210]
+- These spacers are designed to increase inner wheel clearance. [t1204]
+- [Partial] Spacers are available for both 2WD and 4WD configurations. [t1204]
+- [Partial] Tires of this size generally do not rub without additional trimming or body hammer work if mudflaps are removed. [t1422]
+- Factory mud flaps can be retained with this tire size and lift configuration [t1598]
+- Body roll may increase when driving empty without a rear sway bar [t1598]
+- Consider keeping tire size under 32 inches when using this specific rim configuration [t1598]
+- [Partial] A rim width of 8 inches is recommended for steel wheels. [t1827]
+- [Partial] Backspacing of -4.75 is standard, though -5.00 may yield better results. [t1827]
+- [Partial] Consider purchasing tires after completing a body lift to avoid rubbing and trimming issues. [t1827]
+- For first-generation models, select 15x8 wheels with a 6-lug pattern on a 5.5-inch bolt circle. [t1827]
+- Pro Comp brand rims are available at approximately $60 per wheel. [t1827]
+- Installing a body lift first makes cranking torsion bars easier and saves effort on hands and knuckles. [t1827]
+- [Partial] Spray all nuts and bolts with lubricant one week before beginning the installation work. [t1827]
+- A suspension lift requires additional camber bolts and bump stops. [t1827]
+- With a 2-inch body lift and 33-inch tires on 5.5-inch backspacing rims, only plastic trimming is required. [t2093]
+- If rim backspacing is less than 5.5 inches, both plastic and metal fender sections must be trimmed. [t2093]
+- A 35-inch tire extends one inch deeper into the rear of the front wheel well compared to a 33-inch tire, often contacting metal areas. [t2093]
+- [Partial] Without aftermarket fender flares like Shrock's, tires may also contact components at the front of the wheel well. [t2093]
 
 ## Common mistakes
 
@@ -405,33 +1447,175 @@ _Procedure reported by [t1210]._
 - Experiencing rough road manners with the Cooper STT if not rotated often. [t1834]
 - Dealing with potential sidewall blowouts on BFGoodrich models if running over rocks frequently. [t1834]
 - [Partial] Finding the specific tire size difficult if not running a standard wheel width. [t1834]
+- [Partial] Attempting to fit 35-inch tires with only a suspension lift and no body lift often results in rubbing requiring extensive cutting. [t1837]
+- [Partial] Running mismatched front and rear gear ratios can cause driveline issues when upgrading tire size. [t1837]
+- [Partial] Attempting to fit 285/75R16 tires without a body lift or metal trimming may result in interference. [t1979]
+- Choosing mud-terrain tires may not be justified if the vehicle sees significant highway driving. [t1979]
+- Avoid selecting Cooper Discoverer STT for daily driver applications if longevity is a priority, as they may wear quickly. [t1640]
+- [Partial] Be aware of potential sidewall failures reported on Goodyear Duratrac models. [t1640]
+- [Partial] Attempting to trim plastic liners while large tires are mounted can lead to destruction of the liner before reaching home. [t1655]
+- [Partial] Cutting directly into pinch seams with a grinder may be less effective than hammering them flat first. [t1655]
+- [Partial] Failing to perform an alignment after adjusting torsion bars can cause premature tire wear due to incorrect camber. [t1982]
+- Installing a suspension lift without planning for body compression may result in rubbing on trails despite driveway clearance. [t1982]
+- Relying solely on a suspension lift for wide tires may result in rubbing during trail compression despite initial driveway clearance. [t1982]
+- [Partial] Mounting a 285/75R16 tire on a 10-inch wide rim may result in poor bead retention and require significant metal trimming due to insufficient backspacing. [t2116]
+- [Partial] Using a rim with insufficient backspacing can lead to rubbing while turning and necessitate cutting the front bumper or fender liners. [t2116]
+- [Partial] Assuming a retread MT tire has the same sidewall strength as a new MT tire can lead to compromised off-road performance. [t2116]
+- Selecting a 10" wide rim results in tires sitting approximately 2" past the fenders even with standard backspacing. [t1430]
+- [Partial] Selecting 15x7 wheels for 35-inch tires can result in insufficient width and potential clearance issues. [t1646]
+- Ignoring manufacturer rim width recommendations may lead to uneven tire wear according to some technicians. [t1658]
+- Keeping factory 16-inch wheels may not be cost-effective when considering bundled discounts for new wheel and tire purchases. [t1840]
+- Using 9-inch wide rims for off-roading may cause bead blowouts under stress. [t1978]
+- Selecting a rim width wider than necessary (e.g., 9") can reduce fuel mileage and require significant wheel well trimming. [t1978]
+- [Partial] Using a 7-inch rim with a wide 12.50 tire without adjusting pressure may lead to uneven wear patterns. [t1983]
+- Using 15x10 wheels can cause significant rubbing up front and in the rear wheel wells due to excessive width. [t1984]
+- Failing to trim plastic liners completely can result in tearing or catching. [t1985]
+- [Partial] Using wheels with less than 4 inch backspacing often requires significant metal cutting. [t1985]
+- Failing to trim plastic liners may cause rubbing during turning where the tire contacts the body. [t1214]
+- Relying exclusively on online tire calculators which may not account for specific brand variations or aspect ratio differences. [t1423]
+- [Partial] Using wheels with insufficient backspacing on a lowered Xterra can cause parts to protrude beyond the wheel well. [t1648]
+- Assuming that moving the rim farther out reduces rubbing; in this case, it increases the turning arc and rubbing potential. [t1987]
+- Over-trimming plastic higher than necessary, though doing so ensures no future flex issues. [t1987]
+- Failing to trim plastic moulding before driving home can result in loose liners during gentle steering. [t1987]
+- Avoid taking tread depth readings from the outer two tread blocks due to their radius; measure from the center two blocks instead. [t1426]
+- Using 15x8 rims with 3.75 inch backspace requires more metal trimming than OE wheels with spacers. [t1428]
+- Tires may contact the inside of rear fender wells during off-road suspension compression even if they do not rub on the road. [t1428]
+- [Partial] Failing to trim the back part of the fender can result in rubbing at full suspension compression while turning. [t1428]
+- [Partial] Attempting to fit 33-inch tires without a body lift often leads to excessive trimming of bumpers and plastic liners. [t1652]
+- [Partial] Selecting wheels wider than 8 inches can lead to fitment problems. [t1652]
+- [Partial] Using spray-on bedliner which chips easily off-road and requires frequent touch-ups. [t1656]
+- Applying paint over existing wheel weights can cause issues when re-balancing tires later. [t1656]
+- [Partial] Using narrow stock rims with very wide tires may result in excessive trimming or rubbing. [t1839]
+- Using 20-inch wheels with only 4 inches of backspace can cause significant rubbing with 33x12.50 tires. [t2002]
+- [Partial] Failing to replace weak axle studs can lead to loosening or failure; upgrade to cap screws is recommended. [t2071]
+- Overlooking the potential for case cracking in Mile Marker hubs despite their lower cost. [t2071]
+- Do not cut metal if avoiding destruction of the vehicle's condition. [t1208]
+- Rubbing during turns can occur due to incorrect wheel backspacing even with adequate tire size. [t1211]
+- [Partial] Manual hubs can be inconvenient in winter conditions requiring frequent 4WD engagement over short distances. [t1351]
+- Using negative offset (-24mm) with stock height may cause wheels to stick out too much and hit bumper trim. [t1441]
+- [Partial] Insufficient backspace (3.5") often requires metal trimming at the lower corner of the front well or cutting plastic mudflap ledges. [t1441]
+- Running a 32x11.50 tire without a lift may cause rubbing due to extra width. [t1639]
+- [Partial] Wheels with a backspace of 3.75 mm or less may not fit properly on the stock vehicle. [t1639]
+- [Partial] Expecting a single tire type to perform equally well in both deep mud and dry road conditions; these are mutually exclusive performance areas requiring compromise. [t1644]
+- [Partial] Omitting wheel adapters when installing 295/70R17 tires can lead to rubbing against front sway bars [t1824]
+- Using large spacers without sufficient lift can cause rubbing on both front and rear fenders. [t1835]
+- [Partial] Insufficient lift combined with reduced backspacing often necessitates fender trimming to prevent tire contact. [t1835]
+- Purchasing tires before completing a body lift can lead to unnecessary expense due to rubbing issues requiring trimming. [t1827]
 
 ## Diagrams (links only)
 
-- [image: http://i39.photobucket.com/albums/e164/Tweek20v/Mobile%20Uploads/20160808_231958.jpg] [t1424]
-- [image: http://i39.photobucket.com/albums/e164/Tweek20v/Mobile%20Uploads/20160808_232054.jpg] [t1424]
-- [image: http://i444.photobucket.com/albums/qq165/munkman1984/Xterra/Ultimate_Tire_Guide_revF.jpg] [t1649]
-- [image: http://i941.photobucket.com/albums/ad252/jaytotheizzar/IMG_2213_zpsqjap96we.jpg] [t1424]
-- [image: https://www.xterranation.org/data/attachments/2/2768-2f97b62f1683b16a4ec5799aed2fa0fe.jpg] [t1424]
-- [image: https://www.xterranation.org/data/attachments/23/23671-538b334bde3fa9c90e42395c1f9d3905.jpg] [t1194]
-- http://www.xterranation.org/showthread.php?1382-HOW-TO-Rear-tire-carrier [t1045]
-- https://lh3.googleusercontent.com/pw/AP1GczMndD6OuX8_i3Z3BQ2gm-NUU-eDCyiPjmJoGY6XwrTj1ffUPDVD9EgqmrEBW1gtmGfUttEUEDpj1SkbUISEO5r9-lbxPjIOn6OmDBxplI7Qq35NFt9WTv1R3gAXFCFBSz701JCNMxkdzx68a1cXefIgIg=w1575-h1181-s-no-gm?authuser=0 [t1194]
-- https://lh3.googleusercontent.com/pw/AP1GczOslFMc6cdCAck1Y6lM-ArNNRnvgGAQx1I8M3nSNSWsozFKrMJXLmQ-JFNXjxzSGFjXt-woSe9iKRuib0PL9w814uoowQvQ4xFJsLZWDrMff2AlWFFZPLm17UHwQ8Vgfknxhp-GJOM8e1aQNAk3akz-Sw=w886-h1181-s-no-gm?authuser=0 [t1194]
+- [Partial] http://farm5.static.flickr.com/4129/5002324307_8298ccbbf8_o.jpg [t1978]
+- [Partial] http://i1057.photobucket.com/albums/t392/Tucker_Chason/Roadwarrior%20Build%20Mobile%20Pictures/1969167_10152705313193986_1858773587_n_zpse62b003a.jpg [t1440]
+- [Partial] http://i1057.photobucket.com/albums/t392/Tucker_Chason/Roadwarrior%20Build%20Mobile%20Pictures/20140824_111751_zpsc03uyeyy.jpg [t1440]
+- [Partial] http://i1057.photobucket.com/albums/t392/Tucker_Chason/Roadwarrior%20Build%20Mobile%20Pictures/20140824_111808_zpseec8w8jf.jpg [t1440]
+- [Partial] http://i1057.photobucket.com/albums/t392/Tucker_Chason/Roadwarrior%20Build%20Mobile%20Pictures/20150105_142250_zpscvgejgoq.jpg [t1440]
+- [Partial] http://i1057.photobucket.com/albums/t392/Tucker_Chason/Roadwarrior%20Build%20Mobile%20Pictures/IMG_20141123_124031_zpssjnxnbsj.jpg [t1440]
+- [Partial] http://i1114.photobucket.com/albums/k526/xterra9171/after%20lift%20pictures/0808131717a_zps206cda91.jpg [t1438]
+- [Partial] http://i1114.photobucket.com/albums/k526/xterra9171/fender_zps71sk5ic5.jpg [t1438]
+- [Partial] http://i1114.photobucket.com/albums/k526/xterra9171/front%20fender_zpsdbkldqmb.jpg [t1438]
+- [Partial] http://i1114.photobucket.com/albums/k526/xterra9171/my%20truck_zpsw9xcze0j.jpg [t1438]
+- [Partial] http://i1342.photobucket.com/albums/o772/jf39350/IMAG0035_zpsbab71a84.jpg [t1655]
+- [Partial] http://i1374.photobucket.com/albums/ag412/codysprayberry/Xterra/PostPMLandBL_zps2162464e.jpg [t1655]
+- [Partial] http://i246.photobucket.com/albums/gg113/predatorhunter22/null_zps58328efb.jpg [t1655]
+- [Partial] http://i39.photobucket.com/albums/e164/Tweek20v/Mobile%20Uploads/20160808_231958.jpg [t1424]
+- http://i444.photobucket.com/albums/qq165/munkman1984/Xterra/Ultimate_Tire_Guide_revF.jpg [t1649]
+- [Partial] http://i57.photobucket.com/albums/g203/csparks13/The%20Xterra%20build/4B6EAB82-7254-463A-84B0-EC2493DB306E.jpg [t1655]
+- [Partial] http://i57.photobucket.com/albums/g203/csparks13/The%20Xterra%20build/4DBF0255-0AE1-4933-B57D-4908E46B4B46.jpg [t1655]
+- [Partial] http://i57.photobucket.com/albums/g203/csparks13/The%20Xterra%20build/6456B55C-AB9A-48AE-AD7A-1E7769AA453F.jpg [t1655]
+- [Partial] http://i57.photobucket.com/albums/g203/csparks13/The%20Xterra%20build/983EBD57-8D29-4788-AE4D-60021DBBEADB.jpg [t1655]
+- [Partial] http://i57.photobucket.com/albums/g203/csparks13/The%20Xterra%20build/photo2-1.jpg [t1655]
+- [Partial] http://i57.photobucket.com/albums/g203/csparks13/The%20Xterra%20build/photo3-1.jpg [t1655]
+- [Partial] http://i57.photobucket.com/albums/g203/csparks13/The%20Xterra%20build/photo3.jpg [t1655]
+- [Partial] http://i57.photobucket.com/albums/g203/csparks13/The%20Xterra%20build/photo4-1.jpg [t1655]
+- [Partial] http://i57.photobucket.com/albums/g203/csparks13/The%20Xterra%20build/photo5-1.jpg [t1655]
+- [Partial] http://i87.photobucket.com/albums/k155/dsmboy1991/CB455074-63D2-42F3-AE68-217F4F1AD887.jpg [t1440]
+- [Partial] http://images.tapatalk-cdn.com/15/05/17/0b94eb0b2f46e414c555ca55f1e756bd.jpg [t1440]
+- [Partial] http://images.tapatalk-cdn.com/15/05/17/9c6cb56bfb4c0feebd146f5e6040b768.jpg [t1440]
+- [Partial] http://sphotos.xx.fbcdn.net/hphotos-prn1/524451_2990577930786_1452257646_2111728_740536041_n.jpg [t1982]
+- [Partial] http://static.summitracing.com/global/images/prod/large/USW-704-5012.jpg [t1993]
+- http://static.summitracing.com/global/images/prod/large/WRN-20990.jpg [t2071]
+- [Partial] https://cdn.shopify.com/s/files/1/2161/0679/products/WS4silSS_139ac191-cbf6-4cda-8c4e-87c12206e1be.jpg?v=1694833363 [t1204]
+- [Partial] https://farm4.staticflickr.com/3810/13116095775_f491fdf9d2_c.jpg [t1655]
+- [Partial] https://fbcdn-sphotos-a.akamaihd.net/hphotos-ak-ash2/37067_436359976595_610981595_5828050_2882064_n.jpg [t1983]
+- [Partial] https://fbcdn-sphotos-a.akamaihd.net/hphotos-ak-ash2/44645_425861001595_610981595_5604600_3384971_n.jpg [t1983]
+- [Partial] https://fbcdn-sphotos-a.akamaihd.net/hphotos-ak-ash2/65942_439745061595_610981595_5889396_6680743_n.jpg [t1983]
+- [Partial] https://fbcdn-sphotos-a.akamaihd.net/hphotos-ak-snc6/44645_425861006595_610981595_5604601_6851354_n.jpg [t1983]
+- [Partial] https://supremesuspensions.com/collections/nissan-wheel-spacers/products/1998-2004-nissan-frontier-1999-2004-xterra-wheel-spacers-w-o-lip-2wd-4wd?variant=21398729031760/ [t1204]
+- [Partial] https://www.4x4parts.com/nissan/product_thumb.php?img=images/drive_train/manual_locking_hubs/060e396d48a88a580b8c4c137322ae38.jpg&w=200&h=131 [t2071]
+- [Partial] https://www.xterranation.org/data/attachments/0/95-ef1f5f8b7ff3d4d54d19237f7ad44c72.jpg [t1987]
+- [Partial] https://www.xterranation.org/data/attachments/2/2525-be51ca304dcf9fb9f3bfa5f02944a95d.jpg [t1440]
+- [Partial] https://www.xterranation.org/data/attachments/2/2526-96b7aca9a9df9e3860c8dd4212aebda6.jpg [t1440]
+- [Partial] https://www.xterranation.org/data/attachments/2/2768-2f97b62f1683b16a4ec5799aed2fa0fe.jpg [t1424]
+- [Partial] https://www.xterranation.org/data/attachments/23/23671-538b334bde3fa9c90e42395c1f9d3905.jpg [t1194]
 - https://www.xterranation.org/data/attachments/6/6332-7cf1778ca48963795f071157a95a9f9c.jpg [t1699]
 - https://www.xterranation.org/data/attachments/6/6333-7a5005e32e3737492b54c7650e7bda43.jpg [t1699]
 
 ## Source attributions
 
 - **t1045**: Hugetanker, "List of DIY's 2000-2004", 2011-11-08. https://www.xterranation.org/index.php?threads/list-of-diys-2000-2004.293/
-- **t1194**: Prime, "Ultimate Tire Fitment Guide (Gen 1)", 2017-01-02. https://www.xterranation.org/index.php?threads/ultimate-tire-fitment-guide-gen-1.7936/
-- **t1195**: drbandkgb, "Rating tires Gen-1", 2011-10-27. https://www.xterranation.org/index.php?threads/rating-tires-gen-1.35/
-- **t1196**: 01XterraPhilly, "Wheel Fitment Guide", 2014-08-28. https://www.xterranation.org/index.php?threads/wheel-fitment-guide.5848/
-- **t1210**: Like2_4Wheel, "Toyota wheels on a Nissan?", 2018-07-04. https://www.xterranation.org/index.php?threads/toyota-wheels-on-a-nissan.8479/
-- **t1424**: ThompsonXterra, "33s no BL", 2015-09-30. https://www.xterranation.org/index.php?threads/33s-no-bl.7230/
-- **t1641**: ChrisS_NC, "Tire size upgrade on stock wheel.", 2015-02-01. https://www.xterranation.org/index.php?threads/tire-size-upgrade-on-stock-wheel.6451/
-- **t1649**: bottobro, "The Ultimate Tire Guide", 2014-07-20. https://www.xterranation.org/index.php?threads/the-ultimate-tire-guide.5688/
+- **t1194**: "Ultimate Tire Fitment Guide (Gen 1)", 2017-01-02. https://www.xterranation.org/index.php?threads/ultimate-tire-fitment-guide-gen-1.7936/
+- **t1195**: "Rating tires Gen-1", 2011-10-27. https://www.xterranation.org/index.php?threads/rating-tires-gen-1.35/
+- **t1196**: "Wheel Fitment Guide", 2014-08-28. https://www.xterranation.org/index.php?threads/wheel-fitment-guide.5848/
+- **t1204**: Jean-Paul Peron, "2" Wheel Spacers", 2021-03-24. https://www.xterranation.org/index.php?threads/2-wheel-spacers.9964/
+- **t1208**: "Bigger tires", 2019-10-13. https://www.xterranation.org/index.php?threads/bigger-tires.9124/
+- **t1210**: "Toyota wheels on a Nissan?", 2018-07-04. https://www.xterranation.org/index.php?threads/toyota-wheels-on-a-nissan.8479/
+- **t1211**: "Pml Vs Bl", 2019-12-27. https://www.xterranation.org/index.php?threads/pml-vs-bl.9290/
+- **t1212**: "35's with no lift?", 2019-08-30. https://www.xterranation.org/index.php?threads/35s-with-no-lift.9040/
+- **t1214**: "Biggest tires on Stock 15’s", 2019-08-04. https://www.xterranation.org/index.php?threads/biggest-tires-on-stock-15%E2%80%99s.8907/
+- **t1248**: "BlueX is finally SASd", 2016-04-27. https://www.xterranation.org/index.php?threads/bluex-is-finally-sasd.7632/
+- **t1351**: "Will they work?", 2019-03-26. https://www.xterranation.org/index.php?threads/will-they-work.8728/
+- **t1367**: "4x4parts lift kits: which one?", 2021-08-04. https://www.xterranation.org/index.php?threads/4x4parts-lift-kits-which-one.10203/
+- **t1422**: "OK Who has?", 2018-11-08. https://www.xterranation.org/index.php?threads/ok-who-has.8601/
+- **t1423**: "From 265 to 285?", 2018-08-30. https://www.xterranation.org/index.php?threads/from-265-to-285.8539/
+- **t1424**: "33s no BL", 2015-09-30. https://www.xterranation.org/index.php?threads/33s-no-bl.7230/
+- **t1426**: "Cooper stt pros", 2016-12-19. https://www.xterranation.org/index.php?threads/cooper-stt-pros.7879/
+- **t1428**: "What size Rims?", 2016-11-12. https://www.xterranation.org/index.php?threads/what-size-rims.7836/
+- **t1430**: "tire size and rim offset for a PML and a 2"BL", 2016-04-27. https://www.xterranation.org/index.php?threads/tire-size-and-rim-offset-for-a-pml-and-a-2-bl.7633/
+- **t1438**: "Tire Fitment?", 2015-07-22. https://www.xterranation.org/index.php?threads/tire-fitment.7058/
+- **t1440**: "Back tires hit frame", 2015-05-17. https://www.xterranation.org/index.php?threads/back-tires-hit-frame.6873/
+- **t1441**: "Will it fit?", 2015-05-03. https://www.xterranation.org/index.php?threads/will-it-fit.6819/
+- **t1450**: "All Weather Floor Mats", 2014-11-28. https://www.xterranation.org/index.php?threads/all-weather-floor-mats.6186/
+- **t1598**: "2002 Xterra xe 2” BL vs 2 1/8” suspension lift", 2018-09-18. https://www.xterranation.org/index.php?threads/2002-xterra-xe-2%E2%80%9D-bl-vs-2-1-8%E2%80%9D-suspension-lift.8555/
+- **t1639**: "Confuzzled - wheels/tires for 2004 SE/SC", 2015-03-26. https://www.xterranation.org/index.php?threads/confuzzled-wheels-tires-for-2004-se-sc.6650/
+- **t1640**: "Goodyear Duratracs vs Cooper discoverer STT vs Cooper discoverer S/T maxx?", 2015-02-09. https://www.xterranation.org/index.php?threads/goodyear-duratracs-vs-cooper-discoverer-stt-vs-cooper-discoverer-s-t-maxx.6478/
+- **t1641**: "Tire size upgrade on stock wheel.", 2015-02-01. https://www.xterranation.org/index.php?threads/tire-size-upgrade-on-stock-wheel.6451/
+- **t1644**: "Quick tire question", 2014-10-07. https://www.xterranation.org/index.php?threads/quick-tire-question.6003/
+- **t1645**: "2000 Stock X tires", 2014-09-22. https://www.xterranation.org/index.php?threads/2000-stock-x-tires.5945/
+- **t1646**: "Liam's 35"-centric Phase II", 2014-08-01. https://www.xterranation.org/index.php?threads/liams-35-centric-phase-ii.5740/
+- **t1648**: "what wheels will fit", 2014-08-11. https://www.xterranation.org/index.php?threads/what-wheels-will-fit.5776/
+- **t1649**: "The Ultimate Tire Guide", 2014-07-20. https://www.xterranation.org/index.php?threads/the-ultimate-tire-guide.5688/
+- **t1650**: "New rims, tires, and 2"BL/3"SL", 2014-06-25. https://www.xterranation.org/index.php?threads/new-rims-tires-and-2-bl-3-sl.5560/
+- **t1652**: "SC 17" or 15"?", 2014-02-18. https://www.xterranation.org/index.php?threads/sc-17-or-15.4844/
+- **t1655**: "Trim to fit", 2014-03-07. https://www.xterranation.org/index.php?threads/trim-to-fit.4919/
+- **t1656**: "Wanting to paint my rims, have some questions!", 2014-02-18. https://www.xterranation.org/index.php?threads/wanting-to-paint-my-rims-have-some-questions.4840/
+- **t1658**: "33x12.5x15 with Frontier wheels on 3" SL/2" BL", 2014-03-05. https://www.xterranation.org/index.php?threads/33x12-5x15-with-frontier-wheels-on-3-sl-2-bl.4913/
 - **t1699**: Gen X, "DIY Tire Deflator", 2018-07-16. https://www.xterranation.org/index.php?threads/diy-tire-deflator.8489/
-- **t1834**: TKDx00, "Tire selection", 2013-02-03. https://www.xterranation.org/index.php?threads/tire-selection.2930/
-- **t1986**: TKDx00, "32's VS. 33's", 2012-03-15. https://www.xterranation.org/index.php?threads/32s-vs-33s.1223/
-- **t2332**: NismoFire, "CBs & Antennas", 2011-11-16. https://www.xterranation.org/index.php?threads/cbs-antennas.368/
+- **t1822**: "32x11.50 on 15x7 rim?", 2014-03-02. https://www.xterranation.org/index.php?threads/32x11-50-on-15x7-rim.4892/
+- **t1824**: "Help me pick a size", 2014-01-28. https://www.xterranation.org/index.php?threads/help-me-pick-a-size.4716/
+- **t1827**: "Steel wheel fitment?", 2013-11-23. https://www.xterranation.org/index.php?threads/steel-wheel-fitment.4418/
+- **t1828**: "Wider over higher.", 2013-04-09. https://www.xterranation.org/index.php?threads/wider-over-higher.3250/
+- **t1829**: "Biggest duratracs with pml and no trimming", 2013-10-20. https://www.xterranation.org/index.php?threads/biggest-duratracs-with-pml-and-no-trimming.4256/
+- **t1832**: "Granite4x2's 2004 build", 2013-04-02. https://www.xterranation.org/index.php?threads/granite4x2s-2004-build.3211/
+- **t1834**: "Tire selection", 2013-02-03. https://www.xterranation.org/index.php?threads/tire-selection.2930/
+- **t1835**: "Bigger tires than factory", 2013-07-05. https://www.xterranation.org/index.php?threads/bigger-tires-than-factory.3723/
+- **t1837**: "35's the big question", 2012-10-04. https://www.xterranation.org/index.php?threads/35s-the-big-question.2303/
+- **t1839**: "Wheel Spacers", 2013-04-14. https://www.xterranation.org/index.php?threads/wheel-spacers.3279/
+- **t1840**: "Wheel Shopping", 2012-03-06. https://www.xterranation.org/index.php?threads/wheel-shopping.1146/
+- **t1977**: "Repetitive question", 2012-12-30. https://www.xterranation.org/index.php?threads/repetitive-question.2711/
+- **t1978**: "Advice on Rim Dimensions", 2011-11-17. https://www.xterranation.org/index.php?threads/advice-on-rim-dimensions.370/
+- **t1979**: "2 QUICK QUESTIONS (bedliner on wheels and which tire to go with)", 2012-07-11. https://www.xterranation.org/index.php?threads/2-quick-questions-bedliner-on-wheels-and-which-tire-to-go-with.1967/
+- **t1982**: "Fitting 33's on a stock 01", 2012-04-25. https://www.xterranation.org/index.php?threads/fitting-33s-on-a-stock-01.1493/
+- **t1983**: "33's on Desert Runners", 2012-03-05. https://www.xterranation.org/index.php?threads/33s-on-desert-runners.1140/
+- **t1984**: "15x8 vs 15x10, Room for Debate", 2012-06-19. https://www.xterranation.org/index.php?threads/15x8-vs-15x10-room-for-debate.1830/
+- **t1985**: "back spacing question", 2012-02-28. https://www.xterranation.org/index.php?threads/back-spacing-question.1089/
+- **t1986**: "32's VS. 33's", 2012-03-15. https://www.xterranation.org/index.php?threads/32s-vs-33s.1223/
+- **t1987**: "33's on stock 04 X - in progress", 2012-03-19. https://www.xterranation.org/index.php?threads/33s-on-stock-04-x-in-progress.1253/
+- **t1993**: "6 lug....?", 2011-12-19. https://www.xterranation.org/index.php?threads/6-lug.595/
+- **t2002**: "1.5" PML and 2" body lift what size tires will fit", 2016-03-14. https://www.xterranation.org/index.php?threads/1-5-pml-and-2-body-lift-what-size-tires-will-fit.7568/
+- **t2071**: "Buying new hubs", 2013-01-06. https://www.xterranation.org/index.php?threads/buying-new-hubs.2761/
+- **t2077**: "Lift Questions", 2016-02-10. https://www.xterranation.org/index.php?threads/lift-questions.7506/
+- **t2093**: "Might be a stupid question", 2015-07-31. https://www.xterranation.org/index.php?threads/might-be-a-stupid-question.7081/
+- **t2116**: "Tire/Rim help.", 2011-11-15. https://www.xterranation.org/index.php?threads/tire-rim-help.356/
+- **t2210**: "Bilstein 5100", 2015-04-06. https://www.xterranation.org/index.php?threads/bilstein-5100.6701/
+- **t2332**: "CBs & Antennas", 2011-11-16. https://www.xterranation.org/index.php?threads/cbs-antennas.368/
 

@@ -19,8 +19,8 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 2
+  reviewed_items: 1
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -49,7 +49,7 @@ _Procedure reported by [t2096]._
 
 ## Diagrams (links only)
 
-- http://i840.photobucket.com/albums/zz329/bottobro/my%20x/20150606_142934_zpshmzehpg1.jpg [t2096]
+- [Partial] http://i840.photobucket.com/albums/zz329/bottobro/my%20x/20150606_142934_zpshmzehpg1.jpg [t2096]
 
 ## Source attributions
 

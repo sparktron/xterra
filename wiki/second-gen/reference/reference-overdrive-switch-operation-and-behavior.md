@@ -52,5 +52,5 @@ _Procedure reported by [t534]._
 
 ## Source attributions
 
-- **t534**: nalley4, "Overdrive Question", 2019-12-14. https://www.xterranation.org/index.php?threads/overdrive-question.9260/
+- **t534**: "Overdrive Question", 2019-12-14. https://www.xterranation.org/index.php?threads/overdrive-question.9260/
 

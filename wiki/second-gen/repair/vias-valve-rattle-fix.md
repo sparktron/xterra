@@ -22,7 +22,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
@@ -58,8 +58,8 @@ _Procedure reported by [t30]. Photos of this job are in the source: <https://www
 
 ## Diagrams (links only)
 
-- [image: https://i.imgur.com/cK32V91.jpg] [t30]
-- [image: https://i.imgur.com/luXu4VA.jpg] [t30]
+- [Partial] https://i.imgur.com/cK32V91.jpg [t30]
+- https://i.imgur.com/luXu4VA.jpg [t30]
 
 ## Source attributions
 

@@ -24,7 +24,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -55,6 +55,8 @@ _Procedure reported by [t1295]._
 
 <details><summary>Alternate procedure [t1295] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Inspect the trailer harness connector, specifically where two 4-pin connectors join.
 
 </details>
@@ -71,9 +73,9 @@ _Procedure reported by [t1295]._
 
 ## Diagrams (links only)
 
-- [image: http://i1354.photobucket.com/albums/q688/janderfu/Cruise_zps5c2536a8.jpg] [t1295]
+- http://i1354.photobucket.com/albums/q688/janderfu/Cruise_zps5c2536a8.jpg [t1295]
 
 ## Source attributions
 
-- **t1295**: Cameron23, "Cruise Control Set light blinking", 2012-12-30. https://www.xterranation.org/index.php?threads/cruise-control-set-light-blinking.2709/
+- **t1295**: "Cruise Control Set light blinking", 2012-12-30. https://www.xterranation.org/index.php?threads/cruise-control-set-light-blinking.2709/
 

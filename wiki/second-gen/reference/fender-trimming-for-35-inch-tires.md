@@ -23,7 +23,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -51,11 +51,7 @@ _Procedure reported by [t217]._
 - **Fender Cut Depth**: ~2" [t217] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
-## Diagrams (links only)
-
-- https://www.xterranation.org/data/attachments/18/18432-d36e5323187a9ab2725746f68edc1e86.jpg [t217]
-
 ## Source attributions
 
-- **t217**: AdventureRider81, "Members running 35" tires", 2019-08-09. https://www.xterranation.org/index.php?threads/members-running-35-tires.8966/
+- **t217**: "Members running 35" tires", 2019-08-09. https://www.xterranation.org/index.php?threads/members-running-35-tires.8966/
 

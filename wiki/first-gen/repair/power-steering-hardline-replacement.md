@@ -15,17 +15,28 @@ est_time: null
 tools:
 - Jack
 - Two sets of hands (optional)
-parts: []
+- Hose clamps
+- Flex hose
+- Hose clamps
+- Flex hose
+parts:
+- name: Flex hose and hose clamps
+  oem_part_no: ''
+- name: Flex hose and hose clamps
+  oem_part_no: ''
+- name: Hard aluminum power steering return line
+  oem_part_no: ''
 sources:
 - t1697
+- t1925
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 12
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -40,6 +51,17 @@ verification:
 
 [Partial] Lift the front end, locate and disconnect two clips under the radiator. [t1697]
 
+[Partial] Inspect hard aluminum power steering return line for fan shroud interference using flex hose and hose clamps. [t1925]
+
+[Partial] Field repair procedure for worn power steering hard lines involves installing flex hose and hose clamps to address a hole in the hard return line. [t1925]
+
+## Symptoms / When you need this
+
+- Hole worn into hard return line from steering gearbox [t1925]
+- Wear marks on replacement lines in the same location [t1925]
+- Hole worn into hard return line from steering gearbox [t1925]
+- Wear marks on replacement lines in the same location [t1925]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -53,6 +75,16 @@ _Procedure reported by [t1697]._
 
 - [Partial] Jack [t1697]
 - [Partial] Two sets of hands (optional) [t1697]
+- [Partial] Hose clamps [t1925]
+- [Partial] Flex hose [t1925]
+- [Partial] Hose clamps [t1925]
+- [Partial] Flex hose [t1925]
+
+## Parts
+
+- [Partial] Flex hose and hose clamps [t1925]
+- Flex hose and hose clamps [t1925]
+- Hard aluminum power steering return line [t1925]
 
 ## Tips & gotchas
 
@@ -61,5 +93,6 @@ _Procedure reported by [t1697]._
 
 ## Source attributions
 
-- **t1697**: FLgator, "Powersteering Hardline Replacement", 2018-07-22. https://www.xterranation.org/index.php?threads/powersteering-hardline-replacement.8501/
+- **t1697**: "Powersteering Hardline Replacement", 2018-07-22. https://www.xterranation.org/index.php?threads/powersteering-hardline-replacement.8501/
+- **t1925**: "Hey you! Check your power steering lines!!!!", 2016-10-18. https://www.xterranation.org/index.php?threads/hey-you-check-your-power-steering-lines.7812/
 

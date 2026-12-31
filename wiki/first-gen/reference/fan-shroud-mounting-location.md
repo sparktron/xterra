@@ -21,7 +21,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -50,5 +50,5 @@ verification:
 
 ## Source attributions
 
-- **t1492**: Cptpackrat, "How to R34 Radiator!", 2016-08-06. https://www.xterranation.org/index.php?threads/how-to-r34-radiator.7741/
+- **t1492**: "How to R34 Radiator!", 2016-08-06. https://www.xterranation.org/index.php?threads/how-to-r34-radiator.7741/
 

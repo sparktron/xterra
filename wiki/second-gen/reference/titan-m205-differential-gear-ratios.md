@@ -50,5 +50,5 @@ _Procedure reported by [t797]._
 
 ## Source attributions
 
-- **t797**: 05x4x4, "Blew up my front end", 2014-02-16. https://www.xterranation.org/index.php?threads/blew-up-my-front-end.4828/
+- **t797**: "Blew up my front end", 2014-02-16. https://www.xterranation.org/index.php?threads/blew-up-my-front-end.4828/
 

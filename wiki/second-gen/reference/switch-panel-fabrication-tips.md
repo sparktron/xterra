@@ -61,5 +61,5 @@ _Procedure reported by [t864]._
 
 ## Source attributions
 
-- **t864**: smplone, "Never too many switches", 2013-09-05. https://www.xterranation.org/index.php?threads/never-too-many-switches.4036/
+- **t864**: "Never too many switches", 2013-09-05. https://www.xterranation.org/index.php?threads/never-too-many-switches.4036/
 

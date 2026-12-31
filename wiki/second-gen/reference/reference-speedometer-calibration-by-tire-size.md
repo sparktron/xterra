@@ -23,7 +23,7 @@ verification:
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -51,6 +51,8 @@ _Procedure reported by [t606]._
 
 <details><summary>Alternate procedure [t606] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Verify the current speedometer calibration is set to match the factory tire size.
 
 </details>
@@ -58,8 +60,6 @@ _Procedure reported by [t606]._
 ## Specifications
 
 - **Max tire circumference**: up to 33" [t606] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Stock tire width**: 265/74R16 [t606] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -69,5 +69,5 @@ _Procedure reported by [t606]._
 
 ## Source attributions
 
-- **t606**: RioDeColumbia, "Adjust speedometer for tire size?", 2015-07-21. https://www.xterranation.org/index.php?threads/adjust-speedometer-for-tire-size.7052/
+- **t606**: "Adjust speedometer for tire size?", 2015-07-21. https://www.xterranation.org/index.php?threads/adjust-speedometer-for-tire-size.7052/
 

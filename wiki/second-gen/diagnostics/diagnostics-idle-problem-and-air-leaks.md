@@ -23,7 +23,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -62,5 +62,5 @@ _Procedure reported by [t103]._
 
 ## Source attributions
 
-- **t103**: Corky, "Idle problem", 2024-06-26. https://www.xterranation.org/index.php?threads/idle-problem.11212/
+- **t103**: "Idle problem", 2024-06-26. https://www.xterranation.org/index.php?threads/idle-problem.11212/
 

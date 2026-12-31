@@ -7,9 +7,9 @@ category: reference
 applies_to:
   years:
   - 2002
-  trims:
+  trims: []
+  engine:
   - SC
-  engine: []
   drivetrain: []
 shared_platform: []
 difficulty: null
@@ -46,5 +46,5 @@ verification:
 
 ## Source attributions
 
-- **t1682**: Brad303, "'02 SC thermostate replacement", 2019-06-02. https://www.xterranation.org/index.php?threads/02-sc-thermostate-replacement.8771/
+- **t1682**: "'02 SC thermostate replacement", 2019-06-02. https://www.xterranation.org/index.php?threads/02-sc-thermostate-replacement.8771/
 

@@ -23,7 +23,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -56,5 +56,5 @@ _Procedure reported by [t663]._
 
 ## Source attributions
 
-- **t663**: metzican, "Timing Advance programmer", 2014-05-01. https://www.xterranation.org/index.php?threads/timing-advance-programmer.5233/
+- **t663**: "Timing Advance programmer", 2014-05-01. https://www.xterranation.org/index.php?threads/timing-advance-programmer.5233/
 

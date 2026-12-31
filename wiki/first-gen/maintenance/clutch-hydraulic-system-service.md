@@ -62,5 +62,5 @@ _Procedure reported by [t1919]._
 
 ## Source attributions
 
-- **t1919**: xbassman, "Having clutch issues on my 2002 X - replacement is in my future but have question?", 2014-03-24. https://www.xterranation.org/index.php?threads/having-clutch-issues-on-my-2002-x-replacement-is-in-my-future-but-have-question.5035/
+- **t1919**: "Having clutch issues on my 2002 X - replacement is in my future but have question?", 2014-03-24. https://www.xterranation.org/index.php?threads/having-clutch-issues-on-my-2002-x-replacement-is-in-my-future-but-have-question.5035/
 

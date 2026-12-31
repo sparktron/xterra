@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -51,8 +51,6 @@ _Procedure reported by [t2035]._
 
 - **Non-fouler drill size**: 1/2 inch [t2035] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **O2 eliminator angle**: 90 degrees [t2035] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -61,5 +59,5 @@ _Procedure reported by [t2035]._
 
 ## Source attributions
 
-- **t2035**: Pancake81, "Replacing cats and possibly o2's - advice", 2016-04-13. https://www.xterranation.org/index.php?threads/replacing-cats-and-possibly-o2s-advice.7616/
+- **t2035**: "Replacing cats and possibly o2's - advice", 2016-04-13. https://www.xterranation.org/index.php?threads/replacing-cats-and-possibly-o2s-advice.7616/
 

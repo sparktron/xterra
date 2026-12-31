@@ -6,8 +6,7 @@ generation: second-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -32,8 +31,6 @@ parts:
   oem_part_no: ''
 - name: Detroit Axle power steering rack
   oem_part_no: ''
-- name: Donor Titan (2005)
-  oem_part_no: ''
 - name: Frontier heater core hose fitting
   oem_part_no: ''
 - name: JBA Long Tube Headers
@@ -56,12 +53,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 35
+  partial_items: 39
   partial_fields:
-  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 4
+  withheld_items: 9
   pending_safety_values: 0
 ---
 -->
@@ -79,6 +75,22 @@ verification:
 [Partial] Source a conversion harness made from the Titan's original wiring and combined with existing Xterra harnesses. [t286]
 
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Lift the vehicle using an engine hoist or similar method to access the underside.
+2. [Partial] Locate the transmission's valve body situated above the main housing.
+3. Identify bolts A, B, and C on the valve body assembly.
+4. [Partial] Loosen bolt C first as it is a critical alignment point.
+5. Place a container underneath the area to catch leaking fluid.
+6. Remove all remaining bolts securing the valve body.
+7. Support the hanging valve body with one hand while removing the final fastener.
+8. Locate and disconnect the green clip near the top of the transmission housing.
+9. Lower the detached valve body completely away from the engine.
+
+_Procedure reported by [t286], guide part 1 of 5. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
+
+<details><summary>Guide part 2 of 5 [t286] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
@@ -135,23 +147,11 @@ verification:
 51. Cap off the unused little nipple under the thermostat on the VK using a rubber bypass cap from a Dorman set with its own hose clamp.
 52. [Partial] Vacuum pull the entire coolant system of the Xterra to remove all air pockets before adding fresh fluid.
 
-_Procedure reported by [t286]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
-
-<details><summary>Alternate procedure [t286] [Partial]</summary>
-
-1. [Partial] Lift the vehicle using an engine hoist or similar method to access the underside.
-2. [Partial] Locate the transmission's valve body situated above the main housing.
-3. Identify bolts A, B, and C on the valve body assembly.
-4. [Partial] Loosen bolt C first as it is a critical alignment point.
-5. Place a container underneath the area to catch leaking fluid.
-6. Remove all remaining bolts securing the valve body.
-7. Support the hanging valve body with one hand while removing the final fastener.
-8. Locate and disconnect the green clip near the top of the transmission housing.
-9. Lower the detached valve body completely away from the engine.
-
 </details>
 
 <details><summary>Alternate procedure [t286] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Source a conversion harness made from the Titan's original wiring and combined with existing Xterra harnesses.
 
@@ -174,7 +174,6 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 - Cajun Catted B-Pipes: Stage 1 kit with Uprev and headers [t286]
 - [Partial] Conversion harness: Made from Titan harness parts [t286]
 - Detroit Axle power steering rack [t286]
-- [Partial] Donor Titan, 2005: 112k miles, 6-speed manual or auto [t286]
 - [Partial] Frontier heater core hose fitting [t286]
 - JBA Long Tube Headers [t286]
 - OEMTOOLS 24444 vacuum kit [t286]
@@ -186,11 +185,7 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 ## Specifications
 
-- **Donor Titan miles**: 112k [t286] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Exhaust inlet size**: 2-2.25" [t286] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Fan shroud part number (Upper)**: #21476-ZS20A [t286] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Muffler part number (Magnaflo)**: 12580 [t286] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
@@ -217,11 +212,11 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 ## Diagrams (links only)
 
-- [image: https://pics.josx2.com/_data/i/galleries/Forum_Pics/VK-Swap/misc_pics/exhaust_gasket1-sm.jpg] [t286]
-- [image: https://pics.josx2.com/_data/i/galleries/Forum_Pics/VK-Swap/misc_pics/exhaust_gasket2-sm.jpg] [t286]
-- [image: https://pics.josx2.com/i.php?/galleries/Forum_Pics/VK-Swap/1_Minion_engine_removal/20190410_205953-xs.jpg] [t286]
 - https://pics.josx2.com/_data/i/galleries/Forum_Pics/VK-Swap/misc_pics/Inkedvalvebodyremoval_LI-me.jpg [t286]
-- https://pics.josx2.com/_data/i/galleries/Forum_Pics/VK-Swap/misc_pics/valvebody-me.jpg [t286]
+- https://pics.josx2.com/_data/i/galleries/Forum_Pics/VK-Swap/misc_pics/exhaust_gasket1-sm.jpg [t286]
+- https://pics.josx2.com/_data/i/galleries/Forum_Pics/VK-Swap/misc_pics/exhaust_gasket2-sm.jpg [t286]
+- [Partial] https://pics.josx2.com/_data/i/galleries/Forum_Pics/VK-Swap/misc_pics/valvebody-me.jpg [t286]
+- https://pics.josx2.com/i.php?/galleries/Forum_Pics/VK-Swap/1_Minion_engine_removal/20190410_205953-xs.jpg [t286]
 
 ## Source attributions
 

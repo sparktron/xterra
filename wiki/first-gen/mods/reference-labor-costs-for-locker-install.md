@@ -23,7 +23,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -42,8 +42,6 @@ verification:
 
 - **Shop install cost (per axle)**: $450 [t1916] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Shop labor rate**: ~$75 per hour [t1916] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -52,5 +50,5 @@ verification:
 
 ## Source attributions
 
-- **t1916**: NMTerras, "Arb locker install cost", 2012-07-04. https://www.xterranation.org/index.php?threads/arb-locker-install-cost.1920/
+- **t1916**: "Arb locker install cost", 2012-07-04. https://www.xterranation.org/index.php?threads/arb-locker-install-cost.1920/
 

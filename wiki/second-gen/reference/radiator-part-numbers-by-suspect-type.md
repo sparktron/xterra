@@ -23,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -48,8 +48,6 @@ _Procedure reported by [t808]._
 
 ## Specifications
 
-- **'Non-suspect' radiator part number**: 21410-ZL31A [t808] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **'Suspect' radiator part number**: 21410-EA205 [t808] ([Unverified] single report)
   - Comparison: owner-reported value.
 
@@ -59,5 +57,5 @@ _Procedure reported by [t808]._
 
 ## Source attributions
 
-- **t808**: ahefner, "SMOD (Strawberry Milkshake Of Death) Warranty Extension", 2012-12-13. https://www.xterranation.org/index.php?threads/smod-strawberry-milkshake-of-death-warranty-extension.2621/
+- **t808**: "SMOD (Strawberry Milkshake Of Death) Warranty Extension", 2012-12-13. https://www.xterranation.org/index.php?threads/smod-strawberry-milkshake-of-death-warranty-extension.2621/
 

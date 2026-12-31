@@ -23,10 +23,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 8
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -53,6 +53,8 @@ Support the rear gate with a rope or strap to relieve weight from the struts. [t
 _Procedure reported by [t1691]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-make-your-rear-hatch-raise-higher-for-free.2627/>_
 
 <details><summary>Alternate procedure [t1691] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the rear strut from its mounting ball.
 2. [Partial] Flip the entire strut assembly upside down.
@@ -81,10 +83,9 @@ _Procedure reported by [t1691]. Photos of this job are in the source: <https://w
 
 ## Diagrams (links only)
 
-- [image: http://i3.photobucket.com/albums/y72/silverdude/2011-10-08_00-16-31_414.jpg] [t1691]
-- [image: https://www.xterranation.org/data/attachments/2/2203-50c963246839bdca56f1cdcc810acf99.jpg] [t1691]
-- http://i3.photobucket.com/albums/y72/silverdude/arrow.jpg [t1691]
-- http://i3.photobucket.com/albums/y72/silverdude/wrote.jpg [t1691]
+- http://i3.photobucket.com/albums/y72/silverdude/2011-10-08_00-16-31_414.jpg [t1691]
+- [Partial] http://i3.photobucket.com/albums/y72/silverdude/arrow.jpg [t1691]
+- [Partial] https://www.xterranation.org/data/attachments/2/2203-50c963246839bdca56f1cdcc810acf99.jpg [t1691]
 
 ## Source attributions
 

@@ -6,8 +6,7 @@ generation: second-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - X
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -24,11 +23,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -60,14 +59,13 @@ _Procedure reported by [t1034]._
 ## Tips & gotchas
 
 - Tap the new LED circuit directly into the existing parking lights so they illuminate simultaneously. [t1034]
-- Consider installing a bumper first to ensure final LED placement is visible. [t1034]
+- Before fitting grille LEDs, make sure their placement will still be visible once a new front bumper is installed. [t1034]
 
 ## Diagrams (links only)
 
 - http://i564.photobucket.com/albums/ss88/bedard7/IMG_20130714_114724_zpsd26449af.jpg [t1034]
-- http://tapatalk.imageshack.com/v2/14/10/17/ca2ecc3dac401d43b07942340dc7d2b4.jpg [t1034]
 
 ## Source attributions
 
-- **t1034**: RioDeColumbia, "Raptor Mod", 2014-10-15. https://www.xterranation.org/index.php?threads/raptor-mod.6032/
+- **t1034**: "Raptor Mod", 2014-10-15. https://www.xterranation.org/index.php?threads/raptor-mod.6032/
 

@@ -27,7 +27,7 @@ verification:
   partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -56,16 +56,11 @@ _Procedure reported by [t199]._
 - [Partial] Destaco latch kit [t199]
 - Pop pin with round red handle [t199]
 
-## Specifications
-
-- **Latch kit price**: $62 CAD [t199] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - [Partial] Relocate the trailer wiring harness plug to avoid interference. [t199]
 
 ## Source attributions
 
-- **t199**: maillet282, "fixing Swing arm", 2018-01-26. https://www.xterranation.org/index.php?threads/fixing-swing-arm.8319/
+- **t199**: "fixing Swing arm", 2018-01-26. https://www.xterranation.org/index.php?threads/fixing-swing-arm.8319/
 

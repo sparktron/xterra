@@ -39,5 +39,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t990**: Deadpilot, "2005-2012 Timing Chain Replacement", 2011-11-05. https://www.xterranation.org/index.php?threads/2005-2012-timing-chain-replacement.252/
+- **t990**: "2005-2012 Timing Chain Replacement", 2011-11-05. https://www.xterranation.org/index.php?threads/2005-2012-timing-chain-replacement.252/
 

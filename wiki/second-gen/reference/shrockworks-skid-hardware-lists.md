@@ -14,21 +14,11 @@ difficulty: null
 est_time: null
 tools: []
 parts:
-- name: Engine Skid Bolts
-  oem_part_no: ''
 - name: Front Bumper Bolts
   oem_part_no: ''
 - name: Front Radiator Skid Bolts
   oem_part_no: ''
-- name: Gas Tank Skid Bolts
-  oem_part_no: ''
-- name: Rear Bumper Bolts
-  oem_part_no: ''
 - name: Sliders Bolts
-  oem_part_no: ''
-- name: T-case Skid Bolts
-  oem_part_no: ''
-- name: Transmission Skid Bolts
   oem_part_no: ''
 sources:
 - t592
@@ -36,10 +26,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 8
+  partial_items: 7
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -65,14 +55,9 @@ _Procedure reported by [t592]._
 
 ## Parts
 
-- Engine Skid Bolts: 2 - 3/8"x1", 4 - M8 1.25 40mm, 2 - 3/8" nuts [t592]
 - [Partial] Front Bumper Bolts: 8 - M12x1.25x35, 6 - Â½" x 1 1/2", 20 - Â½" SAE washers, 14 - Â½" Lock Washes [t592]
 - [Partial] Front Radiator Skid Bolts: 4 - M12x1.25x35, 4 - Â½" Washers/Lock Washers, 2 - Â¼" Flat head bolts [t592]
-- Gas Tank Skid Bolts: 4 - M8 1.25 30mm, 4 - 5/16" Nuts, 8 - 5/16" washers [t592]
-- [Partial] Rear Bumper Bolts: 1 - 1" x 5 7/8", 3 - M12 1.25 Lug Nuts, 9 - Â½" Flat washers [t592]
 - [Partial] Sliders Bolts: 4 1/2" x 1 1/4", 2 1/2" x 4", 2 M10 1.25 x 30mm, 10 1/2" Flat Washers [t592]
-- T-case Skid Bolts: 1 - 3/8"x1 1/2", 3 - M8 1.25 30mm [t592]
-- Transmission Skid Bolts: 2 - 3/8"x2 1/2", 3 - M8 1.25 30mm, 2 - 3/8" nuts [t592]
 
 ## Tips & gotchas
 
@@ -80,5 +65,5 @@ _Procedure reported by [t592]._
 
 ## Source attributions
 
-- **t592**: gorillamel, "Shrockworks Skid hardware", 2013-08-18. https://www.xterranation.org/index.php?threads/shrockworks-skid-hardware.3941/
+- **t592**: "Shrockworks Skid hardware", 2013-08-18. https://www.xterranation.org/index.php?threads/shrockworks-skid-hardware.3941/
 

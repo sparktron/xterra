@@ -13,17 +13,20 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: Valve Assy Power
+  oem_part_no: 14510-EA21A
 sources:
+- t59
 - t291
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -49,16 +52,22 @@ verification:
 
 _Procedure reported by [t291]._
 
+## Parts
+
+- Valve Assy Power (14510-EA21A) [t59]
+
 ## Tips & gotchas
 
 - Document which version of the valve you have before removing it, as there are two versions available. [t291]
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/17/17903-6ad330c9882aba35efb9bde3195a0f51.jpg [t291]
-- https://www.xterranation.org/data/attachments/17/17904-00379cb043b6d972a400859e85075d11.jpg [t291]
+- [Partial] https://www.xterranation.org/data/attachments/17/17903-6ad330c9882aba35efb9bde3195a0f51.jpg [t291]
+- [Partial] https://www.xterranation.org/data/attachments/37/37952-a48e140d4fa8102bd49fc439300001bc.jpg [t59]
+- [Partial] https://www.xterranation.org/data/attachments/37/37953-b475f8bb2219cf5394cf6fd560f5765b.jpg [t59]
 
 ## Source attributions
 
-- **t291**: Ishmillion27, "Poppin them codes", 2021-07-25. https://www.xterranation.org/index.php?threads/poppin-them-codes.10191/
+- **t59**: westslope, "Power valve actuator, part of the VIAS", 2025-11-21. https://www.xterranation.org/index.php?threads/power-valve-actuator-part-of-the-vias.11413/
+- **t291**: "Poppin them codes", 2021-07-25. https://www.xterranation.org/index.php?threads/poppin-them-codes.10191/
 

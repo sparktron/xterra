@@ -39,5 +39,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t359**: KaBoom, "High Pitched Noise With Acceleration", 2020-07-10. https://www.xterranation.org/index.php?threads/high-pitched-noise-with-acceleration.9595/
+- **t359**: "High Pitched Noise With Acceleration", 2020-07-10. https://www.xterranation.org/index.php?threads/high-pitched-noise-with-acceleration.9595/
 

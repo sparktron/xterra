@@ -20,7 +20,7 @@ parts: []
 sources:
 - t1383
 - t1536
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
@@ -33,6 +33,8 @@ verification:
 -->
 
 # Door, window and lock electrical faults
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -68,6 +70,6 @@ _Procedure reported by [t1536]._
 
 ## Source attributions
 
-- **t1383**: cbrianroll, "Slow, sticky windows....", 2021-04-14. https://www.xterranation.org/index.php?threads/slow-sticky-windows.10011/
-- **t1536**: Weippegirl, "How to adjust my rear window sprayers", 2018-10-10. https://www.xterranation.org/index.php?threads/how-to-adjust-my-rear-window-sprayers.8577/
+- **t1383**: "Slow, sticky windows....", 2021-04-14. https://www.xterranation.org/index.php?threads/slow-sticky-windows.10011/
+- **t1536**: "How to adjust my rear window sprayers", 2018-10-10. https://www.xterranation.org/index.php?threads/how-to-adjust-my-rear-window-sprayers.8577/
 

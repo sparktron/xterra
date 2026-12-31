@@ -25,7 +25,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -49,11 +49,7 @@ verification:
 - [Partial] Route a 5' cable from the turn signal/fog light stalk through the grommet into the IPDM. [t8]
 - Solder one end of the wire to the fog light relay and the other to an extension on the stalk. [t8]
 
-## Diagrams (links only)
-
-- http://maps.google.com/maps?ll=42.852875,-85.862313 [t8]
-
 ## Source attributions
 
-- **t8**: skibum315, "How-to: Pictorial Guide for the Fog Light Bypass MOD - PBR", 2011-04-10. https://www.thenewx.org/threads/how-to-pictorial-guide-for-the-fog-light-bypass-mod-pbr.41057/
+- **t8**: "How-to: Pictorial Guide for the Fog Light Bypass MOD - PBR", 2011-04-10. https://www.thenewx.org/threads/how-to-pictorial-guide-for-the-fog-light-bypass-mod-pbr.41057/
 

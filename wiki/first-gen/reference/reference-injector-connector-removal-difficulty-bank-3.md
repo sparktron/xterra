@@ -21,7 +21,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 2
-  partial_items: 1
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
@@ -37,7 +37,9 @@ verification:
 
 ## Summary
 
-Spray WD-40 four times on the Bank 3 injector connector clasp, then use screwdrivers and a 27-inch prybar. [t1303]
+[Partial] Spray WD-40 four times on the Bank 3 injector connector clasp, then use screwdrivers and a 27-inch prybar. [t1303]
+
+Spray WD-40 four times on the Bank 3 injector connector's clasp, then use screwdrivers and a 27-inch prybar. [t1303]
 
 ## Procedure
 
@@ -48,7 +50,16 @@ Spray WD-40 four times on the Bank 3 injector connector clasp, then use screwdri
 
 _Procedure reported by [t1303]._
 
+<details><summary>Alternate procedure [t1303] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Use WD-40 sprayed four times on the clasp mechanism to loosen the connector.
+2. Employ screwdrivers and a 27-inch prybar for careful leverage.
+
+</details>
+
 ## Source attributions
 
-- **t1303**: XGrrl, "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
+- **t1303**: "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
 

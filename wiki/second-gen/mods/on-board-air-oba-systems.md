@@ -24,7 +24,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -62,9 +62,9 @@ _Procedure reported by [t440]._
 
 ## Diagrams (links only)
 
-- http://i1063.photobucket.com/albums/t503/childreth13/IMG_20140725_161845_529_zpshdmoxm3m.jpg [t440]
+- [Partial] http://i1063.photobucket.com/albums/t503/childreth13/IMG_20140725_161845_529_zpshdmoxm3m.jpg [t440]
 
 ## Source attributions
 
-- **t440**: civicjoe, "Got OBA? - On Board Air", 2012-01-27. https://www.xterranation.org/index.php?threads/got-oba-on-board-air.843/
+- **t440**: "Got OBA? - On Board Air", 2012-01-27. https://www.xterranation.org/index.php?threads/got-oba-on-board-air.843/
 

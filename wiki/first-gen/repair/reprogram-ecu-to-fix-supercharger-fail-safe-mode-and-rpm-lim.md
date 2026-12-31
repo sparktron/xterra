@@ -21,7 +21,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 0
   partial_fields:
   - applies_to
@@ -48,5 +48,5 @@ Reprogram ECU to fix supercharger fail-safe mode and RPM limiter. [t1256]
 
 ## Source attributions
 
-- **t1256**: drbandkgb, "Full list of Recalls", 2011-10-27. https://www.xterranation.org/index.php?threads/full-list-of-recalls.6/
+- **t1256**: drbandkgb (2011-10-27) (part), "Full list of Recalls", 2011-10-27. https://www.xterranation.org/index.php?threads/full-list-of-recalls.6/
 

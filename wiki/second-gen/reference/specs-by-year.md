@@ -24,32 +24,55 @@ tools: []
 parts:
 - name: 'Nissan Part # 01125-0047U'
   oem_part_no: ''
+- name: Rockford sound system
+  oem_part_no: ''
+- name: Standard throttle body
+  oem_part_no: ''
 sources:
 - t21
 - t52
+- t111
+- t113
 - t247
+- t386
+- t493
+- t825
 - t945
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 11
   partial_fields:
   - applies_to
   - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 8
+  withheld_items: 13
   pending_safety_values: 0
 ---
 -->
 
 # Specifications by model year
 
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
+
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
 [Partial] Choose 2006 Titan brakes to fit standard 17-inch wheels. [t247]
+
+[Partial] Documents the change in vehicle ride height following the installation of an OME front/rear kit and Deaver AAL. [t493]
+
+[Partial] Defines maximum achievable front wheel travel for stock and Titan swap configurations to prevent component binding. [t825]
+
+[Partial] Establishes the maximum theoretical and practical wheel travel for a Titan axle swap with aftermarket upper control arms. [t825]
+
+Identifies that the VQ40DE engine requires full valve cover replacement to service spark plug tube seals, rather than individual seal replacement. [t113]
+
+## Symptoms / When you need this
+
+- [Partial] Need to understand suspension limits before planning lift height [t825]
 
 ## Procedure
 
@@ -62,27 +85,49 @@ _Procedure reported by [t247]._
 ## Parts
 
 - Nissan Part # 01125-0047U: Bolt with shoulder for bushing alignment [t945]
+- Rockford sound system [t386]
+- Standard throttle body [t111]
 
 ## Specifications
 
+- **Engine variant**: VQ40 [t113] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front ride height (After)**: 32 CM [t493] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front ride height (Before)**: 26.5 CM [t493] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lower strut bolt size/type**: Metric flange bolt (likely M12) [t945] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Optimal Brake Year for 17" Wheels**: 2006 [t247] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear ride height (After)**: 36 CM [t493] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear ride height (Before)**: 30 CM [t493] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - The shoulder on the bolt is critical for the bushing to sit correctly. [t945]
 - [Partial] A flat or channel in the head allows an alignment washer to show offset. [t945]
+- Stock control arms limit front wheel travel to approximately 7 inches near ball joint bind. [t825]
+- Maximum possible front end travel is 10.5 inches from binding droop to binding stuff with shock out of vehicle. [t825]
+- Practical cycling travel is close to 9.5 inches when limited on both ends to avoid ball joint binding. [t825]
+- [Partial] The system distributes 47.5w per channel to tweeters, front door speakers, rear components, and subwoofer voice coils. [t386]
+- [Partial] Both subwoofer voice coils receive the same signal, resulting in a 7-channel configuration. [t386]
 
 ## Diagrams (links only)
 
-- http://i61.tinypic.com/2eov9n8.jpg [t945]
+- [Partial] http://i61.tinypic.com/2eov9n8.jpg [t945]
 
 ## Source attributions
 
-- **t21**: Muzikman, "*** PLEASE READ *** ~ Front Diff Failures", 2006-01-28. https://www.thenewx.org/threads/please-read-front-diff-failures.5479/
+- **t21**: "*** PLEASE READ *** ~ Front Diff Failures", 2006-01-28. https://www.thenewx.org/threads/please-read-front-diff-failures.5479/
 - **t52**: maillet282, "List of How to  and DIY", 2014-12-18. https://www.xterranation.org/index.php?threads/list-of-how-to-and-diy.6263/
+- **t111**: "Throttle body", 2023-04-04. https://www.xterranation.org/index.php?threads/throttle-body.10910/
+- **t113**: "oil on spark plug", 2023-02-10. https://www.xterranation.org/index.php?threads/oil-on-spark-plug.10860/
 - **t247**: Prime, "Complete Front & Rear Titan Swap", 2021-03-01. https://www.xterranation.org/index.php?threads/complete-front-rear-titan-swap.9928/
-- **t945**: Timrich, "Lower Strut Bolt and Nut Size", 2015-08-19. https://www.xterranation.org/index.php?threads/lower-strut-bolt-and-nut-size.7131/
+- **t386**: "Rockford sound system question", 2022-04-17. https://www.xterranation.org/index.php?threads/rockford-sound-system-question.10593/
+- **t493**: "Ome Suspension Kit With Deaver Aal", 2020-11-03. https://www.xterranation.org/index.php?threads/ome-suspension-kit-with-deaver-aal.9763/
+- **t825**: "2011 lift options?", 2019-08-12. https://www.xterranation.org/index.php?threads/2011-lift-options.8977/
+- **t945**: "Lower Strut Bolt and Nut Size", 2015-08-19. https://www.xterranation.org/index.php?threads/lower-strut-bolt-and-nut-size.7131/
 

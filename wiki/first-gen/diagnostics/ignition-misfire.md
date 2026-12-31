@@ -5,12 +5,18 @@ title: Ignition, distributor and misfires
 generation: first-gen
 category: diagnostics
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2000
+  - 2002
+  - 2004
+  trims:
+  - SE
+  - X
   engine: []
   drivetrain: []
-shared_platform: []
-difficulty: null
+shared_platform:
+- Frontier
+difficulty: 2
 est_time: null
 tools:
 - 12mm Socket & Wrench
@@ -19,30 +25,121 @@ tools:
 - Needle-nose Pliers (opt.)
 - 6" Socket extension equivalent (opt.)
 - Universal Socket Joint (opt.)
+- Multimeter for resistance checks
+- Gap gauge
+- 'Extension tool for cylinder #6 access'
+- Snap-on diagnostic machine
+- OBDII scanner for code retrieval
+- Screwdriver for injector click check
+- Multimeter (ohmmeter)
+- Starter fluid spray can
+- Allen key set with ball ends
+- 5 mm lock washer
+- Scan tool for live data
+- Starting fluid spray
 parts:
 - name: Cap and rotor assembly
   oem_part_no: ''
+- name: Cap, rotor, plug wires, and new plug
+  oem_part_no: ''
+- name: Crank Position Sensor
+  oem_part_no: ''
 - name: Distributor
+  oem_part_no: ''
+- name: Distributor
+  oem_part_no: ''
+- name: Distributor
+  oem_part_no: ''
+- name: Distributor Assembly
+  oem_part_no: 84-58600
+- name: Distributor assembly (includes crank position sensor)
+  oem_part_no: ''
+- name: Distributor assembly with cap and rotor
+  oem_part_no: ''
+- name: Distributor cap and rotor
+  oem_part_no: ''
+- name: Distributor cap and rotor
+  oem_part_no: ''
+- name: Fuel filter
+  oem_part_no: ''
+- name: Fuel Injector
+  oem_part_no: ''
+- name: Fuel injector
+  oem_part_no: ''
+- name: Fuel Injectors
+  oem_part_no: ''
+- name: Fuel pressure regulator
+  oem_part_no: ''
+- name: Fuel Pressure Regulator (FPR)
+  oem_part_no: ''
+- name: Ignition wires (new and old)
+  oem_part_no: ''
+- name: Intake Tube (Air Box to Manifold)
+  oem_part_no: ''
+- name: Mass Air Flow (MAF) Sensor
+  oem_part_no: ''
+- name: Mounting Screws
+  oem_part_no: ''
+- name: O2 Sensor (Bank 1, Sensor 1)
+  oem_part_no: ''
+- name: Oxygen sensor wiring harness plugs
   oem_part_no: ''
 - name: Spark plug wires
   oem_part_no: ''
+- name: Spark plug wires
+  oem_part_no: ''
+- name: Spark plugs (NGK Iridium)
+  oem_part_no: ''
+- name: Spark plugs (NGK)
+  oem_part_no: ''
+- name: Spark plugs and wires
+  oem_part_no: ''
+- name: Spark plugs and wires
+  oem_part_no: ''
+- name: Spark plugs and wires
+  oem_part_no: ''
+- name: Timing belt
+  oem_part_no: ''
 sources:
+- t1111
+- t1284
+- t1291
+- t1293
+- t1321
+- t1334
+- t1341
+- t1515
+- t1518
+- t1554
+- t1556
+- t1704
+- t1710
+- t1723
+- t1724
+- t1725
+- t1845
+- t1864
+- t1893
 - t2124
-confidence: '[Unverified]'
+- t2171
+- t2291
+- t2295
+confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 10
-  partial_fields: []
+  reviewed_items: 3
+  partial_items: 100
+  partial_fields:
+  - applies_to
+  - difficulty
+  - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 58
   pending_safety_values: 0
 ---
 -->
 
 # Ignition, distributor and misfires
-
-> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -51,6 +148,106 @@ verification:
 [Partial] Locate, remove, swap, and reinstall the distributor while marking rotor orientation. [t2124]
 
 [Partial] Remove the old distributor and install a new or re-manufactured one with firm torquing. [t2124]
+
+[Partial] Diagnose intermittent stalling caused by a failing distributor through electrical continuity checks, oscilloscope waveform analysis, thermal stress tests, and component replacement. [t1111]
+
+[Partial] Investigates intermittent engine stalling during coasting in wet conditions caused by vacuum leaks or ignition failures. The procedure involves checking for lean conditions and random misfires to identify intake tube cracks or distributor faults. [t1893]
+
+[Partial] Diagnose random misfire P0300 with hesitation symptoms by checking the distributor cap, rotor, spark plugs, wires, and fuel filter. [t1293]
+
+[Partial] Resolve P0174 lean code by correcting O2 sensor plug orientation, ensuring all four plugs are seated in mounting tabs with front left and rear right sensors grouped. [t1293]
+
+[Partial] Use a gap gauge to set NGK spark plugs to 1.1 mm (0.043 in), replacing all plugs and wires one at a time. [t1710]
+
+[Partial] Checks the electrical connection of the Mass Air Flow (MAF) sensor to resolve starting problems. A loose or unplugged connector can prevent engine startup. [t1845]
+
+[Partial] A quick auditory check to verify the fuel system is pressurizing. Absence of the prime sound indicates a potential fuel delivery failure. [t1845]
+
+[Partial] Diagnose intermittent cylinder 2 misfire after tune-up using Snap-on diagnostic machine, spark plugs, wires, cap, rotor, and injector. [t1284]
+
+[Partial] Suggests that a wet or failing distributor may be the root cause of P0430 codes rather than the catalytic converter itself. [t1518]
+
+[Partial] Identifies a cylinder-specific misfire resulting from an open-circuit fuel injector with infinite resistance. The procedure involves verifying injector operation via unplugging and measuring resistance to confirm failure before replacement. [t1725]
+
+[Partial] Addresses a random multi-cylinder misfire (P0300) caused by a failed bearing within the distributor assembly. Replacing the bearing resolves the issue without requiring full distributor replacement. [t1725]
+
+[Partial] Diagnose random misfire P0300 after ignition component replacement by verifying part quality, spark plug gaps, fuel pressure, injectors, vacuum leaks, and internal engine components. [t1291]
+
+[Partial] Diagnose intermittent no-start on VG33E without fault codes by inspecting the distributor assembly for heat breakdown and checking fuel system components. [t1341]
+
+[Partial] Resistors can bypass a faulty knock sensor, which may not trigger the Check Engine Light unless a supercharger is installed. [t1515]
+
+[Partial] Investigates rough idle and power loss above 40 mph in a vehicle with an engine swap, identifying O2 sensor installation errors or failure as the root cause of pending random misfire codes. [t1556]
+
+[Partial] Diagnose MAF sensor faults with P0102 code on VG33E engine by checking intake hoses, boots, and ground connections. [t1724]
+
+[Partial] Diagnose engine stutter and stall with P1336 code by identifying metal fragments inside the distributor indicating total unit failure. [t2291]
+
+[Partial] Diagnose random cylinder misfire P0300 by checking spark plugs, wires, distributor components, and fuel injectors for wear or carbon buildup. [t1554]
+
+[Partial] This checklist diagnoses engine misfires and discolored spark plugs by inspecting the timing belt, Mass Air Flow sensor, and fuel pressure regulator. [t1554]
+
+[Partial] Verifies ignition timing when the vehicle exhibits rough idle and power loss during initial acceleration that resolves at higher engine speeds. [t1723]
+
+Documents a condition where the engine idles roughly but stabilizes once revs exceed 2000 RPM, often accompanied by power loss during acceleration. [t1723]
+
+[Partial] Diagnoses intermittent power loss by inspecting the distributor's internal crank position sensor bearing for lateral movement that disrupts engine timing signals. [t1864]
+
+[Partial] Identifies piston or ring failure in cylinder #2 when a wet compression test confirms the issue after ruling out ignition components. This procedure helps distinguish between valve issues and internal engine wear. [t2171]
+
+[Partial] Verify ignition timing with a light after belt replacement by adjusting from 0° to 15° btdc if the reading is incorrect. [t1321]
+
+## Symptoms / When you need this
+
+- Engine dies randomly while coasting downhill [t1893]
+- [Partial] RPMs fluctuate significantly at idle and drop to around 300 RPM [t1893]
+- Problem worsens in rain or wet conditions [t1893]
+- No issues during initial cold start [t1893]
+- Service light on with code P0300 random misfire [t1293]
+- Misfire most noticeable at idle [t1293]
+- Hesitation under normal acceleration lasting 3-4 seconds [t1293]
+- [Partial] Engine drops approximately 300 revs during hesitation before pulling normally [t1293]
+- Symptoms worse when engine is cold but occur when warm [t1293]
+- Code P0174 Bank 2 system lean [t1293]
+- Engine hesitation and misfire codes [t1293]
+- Check engine light on [t1710]
+- Misfire code on cylinder #3 [t1710]
+- Engine cranks but will not start [t1845]
+- [Partial] No spark detected after replacing plugs, wires, and distributor [t1845]
+- Engine cranks but will not start [t1845]
+- [Partial] Suspected lack of spark across cylinders [t1845]
+- Engine cranks but will not start [t1845]
+- No-start issues recurring after maintenance [t1845]
+- Engine cranks but will not start [t1845]
+- Engine cranks but will not start [t1845]
+- No-start condition following a tune-up [t1845]
+- Engine runs rough for one to two minutes then clears up [t1284]
+- Misfire code appears and disappears intermittently [t1284]
+- Issue occurs after vehicle sits (e.g., returning from a store) [t1284]
+- Problem worsens in warm conditions and improves in cold weather [t1284]
+- Engine stumbling that resolves after a second [t1725]
+- Misfire occurring until speed increases then disappearing [t1725]
+- [Partial] Multi-cylinder misfire registering above 3k RPM [t1725]
+- Intermittent misfiring while driving [t1725]
+- Random multi-cylinder misfire code P0300 [t1725]
+- Engine cranks but fails to catch [t1341]
+- Vehicle shuts off while driving with no preliminary signs [t1341]
+- Misfire and smoke from air cleaner box after warm shutdown [t1341]
+- [Partial] No check engine light or fault codes present [t1341]
+- Engine cutting out and shaking at speeds above 60 mph [t1724]
+- [Partial] Power loss on hills [t1724]
+- Stalling at idle in stop-and-go traffic [t1724]
+- Engine cuts off when MAF plug is wiggled [t1724]
+- Random/multiple cylinder misfire code P0300 [t1554]
+- [Partial] Severe vibration throughout the vehicle during idle [t1554]
+- [Partial] Discolored spark plugs [t1554]
+- Engine sputters under load with no misfiring at idle [t1864]
+- Intermittent loss of power while driving at highway speeds [t1864]
+- Condition resolves after shutting off and restarting the vehicle [t1864]
+- SES light blinking for 10-15 seconds [t2171]
+- Engine missing from startup [t2171]
+- Backfiring when lifting off the gas pedal [t2171]
+- Low compression reading of about 30 in cylinder #2 [t2171]
 
 ## Procedure
 
@@ -75,7 +272,34 @@ verification:
 
 _Procedure reported by [t2124]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-distributor-replacement.5695/>_
 
+<details><summary>Alternate procedure [t1704] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Check for pending trouble code P1320 using a scan tool.
+2. Remove the distributor cap to inspect internal components.
+3. Verify that the rotor is spinning while cranking or running.
+4. Inspect all spark plug wires and their connections.
+5. Check the two electrical connections at the distributor base.
+6. Attempt to restart the engine after inspection.
+
+</details>
+
+<details><summary>Alternate procedure [t1334] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Clear the diagnostic trouble code and drive the vehicle to monitor for recurrence.
+2. [Partial] Observe engine behavior during a hot start after being stationary, noting any stumbling or misfire.
+3. [Partial] Rev the engine slightly and wait approximately 10 seconds to see if the condition clears.
+4. [Partial] Administer a fuel system cleaner such as Techron to address potential injector sticking or dirt.
+5. Verify that spark plugs, wires, and distributor cap are in good condition with no corrosion on wire ends.
+
+</details>
+
 <details><summary>Alternate procedure [t2124] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the old distributor.
 2. [Partial] Install a new or re-manufactured distributor in its place.
@@ -90,31 +314,207 @@ _Procedure reported by [t2124]. Photos of this job are in the source: <https://w
 - Needle-nose Pliers (opt.) [t2124]
 - 6" Socket extension equivalent (opt.) [t2124]
 - Universal Socket Joint (opt.) [t2124]
+- Multimeter for resistance checks [t1293]
+- Gap gauge [t1710]
+- Extension tool for cylinder #6 access [t1845]
+- [Partial] Snap-on diagnostic machine [t1284]
+- [Partial] OBDII scanner for code retrieval [t1725]
+- Screwdriver for injector click check [t1725]
+- Multimeter (ohmmeter) [t1725]
+- Starter fluid spray can [t1725]
+- Allen key set with ball ends [t1725]
+- 5 mm lock washer [t1725]
+- Scan tool for live data [t1341]
+- Starting fluid spray [t1341]
 
 ## Parts
 
 - [Partial] Cap and rotor assembly [t2124]
+- Cap, rotor, plug wires, and new plug [t2171]
+- [Partial] Crank Position Sensor: Replacement required for persistent issues [t1341]
 - Distributor [t2124]
+- Distributor [t1893]
+- Distributor [t2171]
+- Distributor Assembly (84-58600) [t1341]
+- [Partial] Distributor assembly, includes crank position sensor: Replacement requires matching casing number; internal bearing replacement is possible but complex. [t1864]
+- Distributor assembly with cap and rotor [t1845]
+- Distributor cap and rotor [t1293]
+- Distributor cap and rotor [t1554]
+- Fuel filter [t1293]
+- Fuel Injector: Remanufactured unit; original failed due to internal crack causing infinite resistance. [t1725]
+- Fuel injector [t1554]
+- Fuel Injectors: Hitachi pink injectors used as replacement [t1341]
+- [Partial] Fuel pressure regulator [t1554]
+- Fuel Pressure Regulator, FPR: Beck Arnley brand used as replacement [t1341]
+- Ignition wires, new and old [t1845]
+- Intake Tube, Air Box to Manifold [t1893]
+- Mass Air Flow, MAF Sensor [t1724]
+- Mounting Screws: 5mm with .8 pitch thread; replaced during installation. [t1725]
+- O2 Sensor, Bank 1, Sensor 1 [t1893]
+- [Partial] Oxygen sensor wiring harness plugs [t1293]
 - Spark plug wires [t2124]
+- Spark plug wires [t1554]
+- Spark plugs, NGK Iridium [t1554]
+- Spark plugs, NGK: Regular NGK, Platinum, or Iridium recommended; avoid 4-anode platinum [t1710]
+- Spark plugs and wires [t1293]
+- Spark plugs and wires [t1845]
+- Spark plugs and wires [t1845]
+- [Partial] Timing belt [t1554]
 
 ## Specifications
 
+- **Diagnostic Trouble Code**: P0304 [t1334] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Engine timing setting**: 11 degrees [t1556] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Ignition Timing Specification**: 15° btdc [t1321] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Incorrect Timing Reading**: 0° [t1321] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Mechanic labor cost estimate**: $300~ [t2124] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Re-manufactured distributor cost range**: $215-260 [t2124] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recovery Time**: 10 seconds [t1334] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code**: P0300 [t1893, t1554] ([Unverified] not independently corroborated)
+  - Comparison: owner-reported value.
+- **Trouble Code**: P0171 [t1893] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code**: P0430 [t1893] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code**: P1320 [t1704] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble code for random misfire**: P0300 [t1556] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P0102**: P0102 [t1724] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P0300**: P0300 [t1291] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P0328**: P0328 [t1724] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P0455**: P0455 [t1724] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P1336**: P1336 [t2291] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - Marking the spark plug wires is optional but helps avoid swapping them one by one. [t2124]
 - Take time to mark lines on both the distributor housing and a static engine point for alignment reference. [t2124]
+- Temperature swings significantly affect this issue, with problems recurring in cold and wet conditions around 40 F. [t1111]
+- The problem may manifest as a transition failure from open-loop start-up to close-loop running conditions. [t1111]
+- [Partial] A cracked circuit board on the ECM or distributor can cause intermittent connectivity that resolves when warm. [t1111]
+- A nearly plugged catalytic converter can produce similar starting and immediate dying issues as a failing distributor. [t1111]
+- Check the intake tube for cracks between the air box and intake manifold to prevent unmetered air entry. [t1893]
+- [Partial] Inspect the electrical harness to the fuel pump for broken wires if symptoms persist after ignition service. [t1893]
+- [Partial] Spray carb cleaner around the throttle body area while running to detect vacuum leaks. [t1893]
+- [Partial] Check distributor for shaft play even if none is felt externally, as internal metal shavings can cause failure. [t1293]
+- [Partial] Consider clogged catalytic converter if hesitation persists after ignition components are replaced. [t1293]
+- [Partial] Verify that all four O2 sensor plugs are seated in their mounting tabs. [t1293]
+- [Partial] Check if front left and rear right sensors are grouped together, as mixed-up plugs can cause lean codes. [t1293]
+- Replace all plugs and wires rather than just the faulty one to prevent future failures. [t1710]
+- [Partial] Change one plug and wire at a time to maintain correct firing order. [t1710]
+- [Partial] Mark the location of the original rotor on top of the engine before removal. [t1845]
+- [Partial] Pop the cap off the new distributor to align the new rotor with the marked position. [t1845]
+- [Partial] Reinstall original wires to rule out faults in new components. [t1845]
+- [Partial] Verify spark presence at each wire connection point. [t1845]
+- Cylinder #6 may require an extension tool for easier replacement. [t1845]
+- [Partial] Replace components one at a time to isolate issues effectively. [t1845]
+- Verify the specific type of spark plugs used during the tune-up [t1284]
+- Inspect all connections from plug to wire to distributor for looseness [t1284]
+- Consider the distributor as a potential cause if other ignition components are ruled out [t1284]
+- [Partial] Check the black hose between the MAF and throttle body for leaks if MAF is suspected. [t1725]
+- Access passenger side fuel rail without removing the intake manifold. [t1725]
+- [Partial] Consider distributor bearing failure when encountering random misfire codes after other ignition components have been ruled out. [t1725]
+- Consider low fuel pressure, leaky or plugged injectors, and vacuum leaks as potential causes. [t1291]
+- [Partial] Inspect internal engine components such as tight valves, broken valve springs, worn valves, and compression rings. [t1291]
+- [Partial] Verify that replacement ignition parts are of good quality and spark plugs are gapped correctly. [t1291]
+- Distributors on these trucks are finicky and may fail without throwing fault codes. [t1341]
+- [Partial] Heat breakdown of the heat sink gel inside the distributor pickup coil is a common failure mode. [t1341]
+- Check the 90-degree connector on top of the fuel tank for corrosion affecting the sender unit. [t1341]
+- Inspect engine and battery grounds as they are easy to clean and often overlooked. [t1341]
+- The knock sensor may not trigger the Check Engine Light unless a supercharger is installed. [t1515]
+- Resistors can be used to bypass a faulty knock sensor if replacement is deferred. [t1515]
+- O2 sensor plugs are identical, so they can be easily reversed during installation. [t1556]
+- Access to the crank position sensor on the driver's side of the bell housing is improved by a 2-inch body lift. [t1556]
+- [Partial] Ignore P0328 on VG33E engines unless the vehicle is supercharged. [t1724]
+- Check for leaking or cracked hoses in the intake system. [t1724]
+- Verify ground connection on top of the intake and battery voltage at pin 2 (second from left) of the MAF sensor. [t1724]
+- Inspect the intake boot for cracks, as a ripped boot can cause similar issues. [t1724]
+- [Partial] A failing bearing inside the distributor can cause symptoms similar to a vacuum leak or fuel delivery issue. [t2295]
+- Look for red dust inside the distributor indicating wear. [t1554]
+- Check for excessive play of the distributor shaft. [t1554]
+- Inspect rotor and cap contacts for burning or carbon buildup. [t1554]
+- Passenger side injectors are easier to access than driver side. [t1554]
+- Driver side injector access requires removal of the intake plenum. [t1554]
+- Vacuum leaks from cracked intake hoses can throw off Air Fuel Ratio (AFR). [t1554]
+- MAF sensor issues may provide bad air flow information affecting AFR. [t1554]
+- Oxygen sensor codes often accompany vacuum leak and MAF issues on other engines. [t1554]
+- If the engine starts and runs fine after inspection, monitor for recurrence over a 30-minute period. [t1704]
+- Timing errors of up to 20 degrees can occur after a distributor replacement. [t1723]
+- This issue may persist even with new spark plugs, wires, and a distributor installed. [t1723]
+- Inspect the rotor for any side-to-side movement rather than rotational play. [t1864]
+- When replacing the distributor, ensure the casing number matches the original to guarantee compatibility. [t1864]
+- [Partial] Check if the engine is slow to build back up pressure after bleeding off. [t2171]
+- [Partial] Consider the possibility of an injector sticking open and draining fuel into a cylinder after stopping, mimicking a flooded condition. [t1334]
+- [Partial] Ensure only top tier gasoline is used to maintain fuel system cleanliness. [t1334]
+- Even if the distributor bolt is not loosened during a timing belt change, ignition timing can still shift. [t1321]
+
+## Common mistakes
+
+- Do not assume the security system interrupts injector pulse if wiring diagrams show connection only to the starting circuit. [t1111]
+- [Partial] Avoid replacing the ECM immediately without first verifying signal integrity and testing for temperature sensitivity. [t1111]
+- Overlooking cracks on the bottom side of the intake tube near the throttle body without removing the component. [t1893]
+- [Partial] Assuming a lack of external shaft play indicates a healthy distributor; internal wear may still exist. [t1293]
+- Mixing up O2 sensor plug locations during engine replacement or service can trigger P0174 and misfire codes. [t1293]
+- [Partial] Failing to mark the rotor orientation can result in timing being way off (e.g., 180 degrees or a few teeth). [t1845]
+- [Partial] Installing spark plugs and wires without verifying individual wire functionality may lead to no-start issues. [t1845]
+- Using poor quality replacement parts for wires, caps, or rotors can cause persistent issues. [t1291]
+- Incorrectly gapped spark plugs may lead to continued misfire symptoms. [t1291]
+- Replacing injectors, crank position sensors, or other components before verifying the distributor. [t1341]
+- Overlooking loose wires on the distributor plug connector backing out of the socket. [t1341]
+- [Partial] Installing O2 sensors backwards on the passenger side valve cover. [t1556]
+- [Partial] Overlooking the distributor bearing as a potential cause for P0300 codes. [t1556]
+- [Partial] Overlooking cracked intake hoses or boots during initial inspection. [t1724]
+- [Partial] Assuming the issue is solely a sensor when metal fragments inside the distributor indicate total unit failure [t2291]
+- [Partial] Failing to verify timing alignment immediately following a distributor installation. [t1723]
+- [Partial] Overlooking timing issues when no diagnostic trouble codes are present other than the thermostat. [t1723]
+- [Partial] Avoid replacing multiple parts immediately without first attempting fuel cleaning and code clearing. [t1334]
+- [Partial] Assuming timing is correct solely because the distributor bolt was not moved during service. [t1321]
 
 ## Diagrams (links only)
 
-- [image: http://i.imgur.com/XpQcBBl.jpg] [t2124]
-- [image: http://i.imgur.com/dAvLuvE.jpg] [t2124]
+- [Partial] http://i.imgur.com/XpQcBBl.jpg [t2124]
+- [Partial] http://i.imgur.com/dAvLuvE.jpg [t2124]
+- [Partial] http://xterranation.org/showthread.php?5695-How-To-Distributor-Replacement [t2291]
+- [Partial] https://imgur.com/GRsFxUI.jpg [t1893]
+- [Partial] https://imgur.com/T7R850W.jpg [t1893]
+- [Partial] https://imgur.com/drGqfyq.jpg [t1893]
 
 ## Source attributions
 
+- **t1111**: "'02 X Cranks, Starts, Revs, Dies Immediately", 2019-01-31. https://www.xterranation.org/index.php?threads/02-x-cranks-starts-revs-dies-immediately.8677/
+- **t1284**: "2002 intermittent cylinder 2 misfire code", 2021-03-23. https://www.xterranation.org/index.php?threads/2002-intermittent-cylinder-2-misfire-code.9963/
+- **t1291**: "Random Misfire", 2015-07-13. https://www.xterranation.org/index.php?threads/random-misfire.7030/
+- **t1293**: "P0174 & p0300", 2015-04-16. https://www.xterranation.org/index.php?threads/p0174-p0300.6762/
+- **t1321**: Millwoodva, "Power Loss..", 2020-11-09. https://www.xterranation.org/index.php?threads/power-loss.9768/
+- **t1334**: DD196, "Hot Start Miss Then P0304 Code", 2020-12-13. https://www.xterranation.org/index.php?threads/hot-start-miss-then-p0304-code.9822/
+- **t1341**: "Xterra intermittent start problem.", 2019-02-25. https://www.xterranation.org/index.php?threads/xterra-intermittent-start-problem.8702/
+- **t1515**: "Codes", 2012-04-28. https://www.xterranation.org/index.php?threads/codes.1508/
+- **t1518**: "P0430", 2011-11-17. https://www.xterranation.org/index.php?threads/p0430.377/
+- **t1554**: "Random Cylinder misfire", 2018-12-03. https://www.xterranation.org/index.php?threads/random-cylinder-misfire.8624/
+- **t1556**: "In need of help", 2016-11-15. https://www.xterranation.org/index.php?threads/in-need-of-help.7844/
+- **t1704**: "P1320.... but it's a new distributor 10k miles ago.", 2018-04-12. https://www.xterranation.org/index.php?threads/p1320-but-its-a-new-distributor-10k-miles-ago.8398/
+- **t1710**: "CEL - misfire on Cylinder #3", 2014-06-17. https://www.xterranation.org/index.php?threads/cel-misfire-on-cylinder-3.5524/
+- **t1723**: "Rough idle / skippy accelerations", 2015-01-24. https://www.xterranation.org/index.php?threads/rough-idle-skippy-accelerations.6425/
+- **t1724**: "Need help please", 2017-05-18. https://www.xterranation.org/index.php?threads/need-help-please.8125/
+- **t1725**: "Ripping my hair out over a misfire", 2017-01-24. https://www.xterranation.org/index.php?threads/ripping-my-hair-out-over-a-misfire.7985/
+- **t1845**: "2004 xterra won't start.", 2018-02-01. https://www.xterranation.org/index.php?threads/2004-xterra-wont-start.8327/
+- **t1864**: "intermittent power lose, weird", 2016-10-05. https://www.xterranation.org/index.php?threads/intermittent-power-lose-weird.7806/
+- **t1893**: "Randomly Dying", 2015-09-30. https://www.xterranation.org/index.php?threads/randomly-dying.7232/
 - **t2124**: TheFauxFox, "How-To: Distributor Replacement", 2014-07-21. https://www.xterranation.org/index.php?threads/how-to-distributor-replacement.5695/
+- **t2171**: "P0302 to P0300, now low compression in Cyl. #2.... please help", 2015-03-04. https://www.xterranation.org/index.php?threads/p0302-to-p0300-now-low-compression-in-cyl-2-please-help.6570/
+- **t2291**: "Engine Stutterr and Stall", 2014-07-06. https://www.xterranation.org/index.php?threads/engine-stutterr-and-stall.5624/
+- **t2295**: "Idling high/rough", 2014-06-09. https://www.xterranation.org/index.php?threads/idling-high-rough.5477/
 

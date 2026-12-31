@@ -6,61 +6,152 @@ generation: first-gen
 category: mods
 applies_to:
   years:
+  - 2000
+  - 2001
+  - 2002
   - 2003
+  - 2004
   trims:
-  - Cali
+  - SE
   - X
-  engine: []
+  - XE
+  engine:
+  - S/C
   drivetrain: []
-shared_platform: []
-difficulty: null
+shared_platform:
+- Frontier
+difficulty: 5
 est_time: null
 tools:
 - 12mm Allen wrench
+- E10 external torx driver
+- Cutting tools for secondary catalytic converters
+- Welding equipment (if custom pipes required)
+- Lift or jack stands for access
+- Knife
+- 1/4" socket set or small wrenches
+- Hacksaw
+- Pipe clamp
+- Lighter
+- Razor
 parts:
 - name: 18-inch cherrybomb glasspack muffler
   oem_part_no: ''
+- name: 2.5" to 3" Coupler (Spectre)
+  oem_part_no: ''
+- name: 2.5" x 3.5" coupler
+  oem_part_no: ''
+- name: 3" Flexible Intake hose (Spectre)
+  oem_part_no: ''
 - name: 3x Magnaflow universal catalytic converters
   oem_part_no: '53005'
+- name: AC Compressor (repurposed)
+  oem_part_no: ''
+- name: Air lines and back flow preventers
+  oem_part_no: ''
+- name: CEL Eliminators (Angled O2 Simulator)
+  oem_part_no: ''
 - name: Direct fit secondary catalytic converters
   oem_part_no: ''
 - name: DT headers
   oem_part_no: ''
+- name: DT headers
+  oem_part_no: ''
+- name: DT Headers
+  oem_part_no: ''
+- name: Dynomax turbo muffler
+  oem_part_no: ''
+- name: Eastern Catalytic Secondary Cats
+  oem_part_no: 40411 and 40542
+- name: Exhaust Studs and Nuts
+  oem_part_no: ''
+- name: Expandable plumbing plugs
+  oem_part_no: ''
+- name: External transmission fluid filter
+  oem_part_no: ''
+- name: Gibson Performance Exhaust - Cat-Back Single Exhaust System
+  oem_part_no: '#612214'
+- name: Hose clamp
+  oem_part_no: ''
+- name: JB Kwik Weld
+  oem_part_no: ''
 - name: K&N FIPK Cold Air Induction
   oem_part_no: ''
+- name: K&N panel filter
+  oem_part_no: ''
+- name: Long tube headers
+  oem_part_no: ''
 - name: Longer bolts
+  oem_part_no: ''
+- name: LS to Z32 adapter kit
+  oem_part_no: ''
+- name: NGK O2 sensors
+  oem_part_no: ''
+- name: O2 sensor spacer / CEL eliminator
   oem_part_no: ''
 - name: O2 sensors
   oem_part_no: ''
 - name: OE 02 sensors
   oem_part_no: ''
+- name: Schedule 80 PVC pipe
+  oem_part_no: ''
+- name: Silicone couplers
+  oem_part_no: ''
+- name: Test plug
+  oem_part_no: ''
+- name: Titanium heat wrap
+  oem_part_no: ''
 - name: UHMWPE intake spacer
   oem_part_no: ''
+- name: Walker federal down tubes
+  oem_part_no: ''
+- name: Xterra Stainless Steel Cat-Back Exhaust
+  oem_part_no: PPGE612203
 - name: Y-pipe with 2.25-inch ID pipe throughout
   oem_part_no: ''
 sources:
+- t1086
 - t1089
 - t1090
 - t1102
+- t1107
+- t1108
 - t1109
+- t1127
+- t1274
+- t1325
 - t1326
+- t1547
+- t1731
 - t1738
+- t1832
 - t1917
+- t2004
 - t2035
-confidence: community-consensus
+- t2044
+- t2144
+- t2167
+- t2170
+- t2288
+- t2297
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 38
+  partial_items: 127
   partial_fields:
   - applies_to
+  - difficulty
+  - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 13
+  withheld_items: 47
   pending_safety_values: 0
 ---
 -->
 
 # Intake, exhaust and tuning
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -116,16 +207,121 @@ Install a Nismo Catback Exhaust system, pair with AC headers for best results if
 
 [Partial] Install a Flowmaster 50 Series muffler with dual inlet/outlet configuration. [t1089]
 
+Evaluates the use of a Z32 LS adapter kit for swapping an LS engine into a V6 Xterra, noting that stock components can handle increased power. [t1127]
+
+[Partial] Convert the AC compressor to an On-Board Air system by disconnecting it from the refrigerant loop and installing air lines with back flow preventers. [t2288]
+
+Doug Thorley long tube headers eliminate primary catalytic converters, requiring O2 spoofers for proper engine operation. [t1086]
+
+[Partial] Locate and remove two airbox baffles, then install expandable plumbing plugs into the resulting holes to improve airflow. [t1325]
+
+[Partial] Remove the resonator behind the left headlight and seal intake holes with test plugs and a hose clamp. [t1325]
+
+[Partial] Remove screws holding the left fender liner, then pull out the large baffle while allowing time for scraping due to tight access. [t1325]
+
+[Partial] Select a K&N panel filter for a stock airbox upgrade, offering tighter fit and less restriction than standard paper filters. [t1325]
+
+Combine stock box modification with resonator removal by removing one resonator from the stock intake box and the larger resonator in the fender area. [t1325]
+
+[Partial] Install K&N FIPK Cold Air Intake and Magna Flow cat-back exhaust to replace factory components. [t1832]
+
+[Partial] Install DT headers with Eastern Catalytic Secondary Cats 40411 and 40542, using an E10 external torx driver while replacing studs and adding CEL Eliminators. [t2044]
+
+Replaces factory manifolds with long tube headers to eliminate upstream cats, using spacer devices on downstream sensors to simulate clean exhaust readings. [t2144]
+
+[Partial] Replaces stock secondary components with custom-fabricated piping and high-flow cats to improve flow and sound. This modification is suitable for vehicles seeking better performance while maintaining emissions compliance. [t2167]
+
+[Partial] The K&N Cold Air Intake kit 57-6005 requires a different or flexible pipe for vehicles with body lift modifications. [t1108]
+
+This custom high-flow intake modification for the 2.4L engine uses Spectre parts and JB Kwik Weld to address MAF sensor location and throttle body space constraints. [t1274]
+
+[Partial] Installs a CEL eliminator in line with the rear sensor to trick the ECU into detecting a working catalytic converter when headers remove the cats. [t1731]
+
+[Partial] Replaces the four-catalyst system with Walker federal down tubes from a 2001 Nissan Xterra to eliminate the two rear cats while maintaining O2 sensor functionality and preventing check engine lights. [t2170]
+
+[Partial] Clarifies that keeping all four catalytic converters without a muffler will still result in an obnoxiously loud vehicle, as cats primarily clean exhaust rather than reduce noise. [t2170]
+
+[Partial] Port and polish the throttle body and intake manifold surfaces, exercising caution with coolant passages given a 5 to 7 mm size difference. [t2297]
+
+The Gibson Performance stainless cat-back exhaust system option, part number 612214, is a frequently considered choice for the first-generation Nissan Xterra. [t1107]
+
+4x4 Parts stainless cat-back exhaust PPGE612203 is available specifically for 2000 through 2002 Nissan Xterra models. [t1107]
+
+Adds an aftermarket inline filter to the transmission cooling circuit as a preventative measure for vehicles with higher mileage. [t2004]
+
+[Partial] Replaces the factory resonator box with a custom 3-inch PVC intake system wrapped in titanium heat shield to improve airflow. [t1547]
+
+[Partial] Upgrades the exhaust system with a Dynomax turbo muffler and increased pipe diameter for improved highway performance and sound. [t1547]
+
+## Symptoms / When you need this
+
+- Desire for compressed air capability without installing a separate compressor [t2288]
+- Cracked factory exhaust manifolds [t2044]
+- Failed primary catalytic converters [t2044]
+- [Partial] Desire for improved exhaust flow and sound [t2044]
+- P0420 code with functional O2 sensors [t2144]
+- [Partial] Desire for improved exhaust flow and elimination of catalytic converters [t2144]
+- Lack of pre-built cold air intake options due to MAF sensor location [t1274]
+- Throttle body located on passenger side with limited space [t1274]
+- [Partial] High vehicle mileage requiring additional filtration insurance [t2004]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Remove the stock Y-pipe completely from the exhaust system.
+2. [Partial] Fabricate two separate pipes running from the catalytic converters back to the muffler inlets.
+3. [Partial] Install a 2-in-1-out style muffler with dual inlets and a single outlet.
+4. [Partial] Weld the custom pipes directly to the secondary catalytic converters.
+5. [Partial] Route a single outlet pipe under the bumper with a simple turn down.
+
+_Procedure reported by [t2167]._
+
+<details><summary>Alternate procedure [t1547] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Remove the original air filter assembly and plastic resonator box located over the throttle body.
+2. Cut off the existing intake runner by the radiator where it measures 2.5 inches round.
+3. Install a 3-inch Schedule 80 PVC pipe as the new intake tube.
+4. Connect the new pipe using a 2.5-inch to 3.5-inch coupler.
+5. Wrap the installed intake assembly with titanium heat wrap.
+
+</details>
+
+<details><summary>Alternate procedure [t1325] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Remove the resonator located behind the left headlight.
+2. Seal the hole in the bottom of the intake with a 1 1/2" test plug and a hose clamp.
+3. Locate the box coming off the intake hose.
+4. Seal this second opening with another test plug.
+
+</details>
+
+<details><summary>Alternate procedure [t1325] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Remove the screws holding the liner below the left fender.
+2. Reach up into the cavity and pull out the large baffle.
+3. Allow time for removal as the part may require some scraping to fall out.
+
+</details>
+
+<details><summary>Alternate procedure [t2035] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install long tube headers to replace the stock manifolds.
 2. [Partial] Bolt in a test pipe or aftermarket cat-back exhaust section to bypass the secondary catalytic converters.
 
-_Procedure reported by [t2035]._
+</details>
 
 <details><summary>Alternate procedure [t1738] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install long tube headers with CEL eliminators to bypass rear O2 sensor monitoring.
 2. Ensure new manifold gaskets and crush gaskets are in place between the header and secondary catalytic converter.
@@ -134,12 +330,16 @@ _Procedure reported by [t2035]._
 
 <details><summary>Alternate procedure [t1109] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Purchase a Supercharger (SC) radiator from an aftermarket vendor.
 2. [Partial] Install the new SC radiator to replace the stock unit.
 
 </details>
 
 <details><summary>Alternate procedure [t1917] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the existing muffler or cut it out after a crossover section.
 2. [Partial] Weld or clamp a straight piece of pipe to serve as the single outlet.
@@ -148,12 +348,16 @@ _Procedure reported by [t2035]._
 
 <details><summary>Alternate procedure [t1917] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install headers with flanges designed to bolt up to an exhaust crossover.
 2. [Partial] Have a shop cut off the header flange and weld new pipes directly, or use pre-bent pipe.
 
 </details>
 
 <details><summary>Alternate procedure [t1917] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Route the pipe as short as possible with few bends to maximize gas velocity.
 2. [Partial] Ensure the exit dumps gases efficiently, potentially using a simple turn-down near the bumper.
@@ -162,12 +366,16 @@ _Procedure reported by [t2035]._
 
 <details><summary>Alternate procedure [t1917] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the front driveshaft to gain clearance for working on the manifold.
 2. [Partial] Replace sharp 90-degree bends in the exhaust piping with straighter sections or same-size tubing.
 
 </details>
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install DT headers with the included EGR plug using a 12mm Allen wrench.
 2. [Partial] Remove or bypass the factory manifold bolt on the driver's side if present to clear space for direct-fit secondary cats.
@@ -176,12 +384,16 @@ _Procedure reported by [t2035]._
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Replace the restrictive stock muffler with an 18-inch cherrybomb glasspack.
 2. [Partial] Install new O2 sensors, noting that passenger side upstream sensor may need to be moved down the line.
 
 </details>
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Assemble a full pre-bent exhaust kit including DT headers.
 2. Install three universal cats: two in the stock secondary location and one behind the Y-pipe.
@@ -190,12 +402,16 @@ _Procedure reported by [t2035]._
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Replace the factory manifold with a set of long tube headers.
 2. Install a catback system to extend the exhaust run.
 
 </details>
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a catback system that routes the pipes straight out toward the rear.
 2. Push the muffler and tailpipe assembly upward to clear body lift components.
@@ -204,6 +420,8 @@ _Procedure reported by [t2035]._
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Fit high-flow catalytic converters in place of the stock units.
 2. Install a flex pipe to replace or supplement the intermediate piping.
 
@@ -211,12 +429,34 @@ _Procedure reported by [t2035]._
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a Doug Thorley long tube header set.
 2. Ensure the headers are '49 state acceptable' to pass visual inspections outside of California.
 
 </details>
 
+<details><summary>Alternate procedure [t1325] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Remove one resonator from the stock intake box.
+2. Remove the larger resonator located in the fender area.
+
+</details>
+
+<details><summary>Alternate procedure [t1731] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Install a CEL eliminator in line with the rear O2 sensor.
+2. [Partial] Position the sensor out of the exhaust flow to simulate a working catalytic converter.
+
+</details>
+
 <details><summary>Alternate procedure [t1326] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a UHMWPE intake spacer on the NA motor if using an SC setup.
 
@@ -224,11 +464,15 @@ _Procedure reported by [t2035]._
 
 <details><summary>Alternate procedure [t1917] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install an exhaust cutout valve to bypass the muffler while retaining it in place.
 
 </details>
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a Flowmaster Super 44 muffler.
 
@@ -236,11 +480,15 @@ _Procedure reported by [t2035]._
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a Nismo Catback Exhaust system.
 
 </details>
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a Flowmaster 50 Series muffler with dual inlet/outlet configuration.
 
@@ -249,33 +497,72 @@ _Procedure reported by [t2035]._
 ## Tools
 
 - 12mm Allen wrench [t1089]
+- E10 external torx driver [t2044]
+- [Partial] Cutting tools for secondary catalytic converters [t2044]
+- [Partial] Welding equipment (if custom pipes required) [t2144]
+- [Partial] Lift or jack stands for access [t2144]
+- Knife [t1274]
+- 1/4" socket set or small wrenches [t1274]
+- [Partial] Hacksaw [t1274]
+- Pipe clamp [t1274]
+- [Partial] Lighter [t1274]
+- [Partial] Razor [t1274]
 
 ## Parts
 
 - 18-inch cherrybomb glasspack muffler [t1089]
+- 2.5" to 3" Coupler, Spectre [t1274]
+- 2.5" x 3.5" coupler [t1547]
+- 3" Flexible Intake hose, Spectre [t1274]
 - 3x Magnaflow universal catalytic converters (53005) [t1089]
+- [Partial] AC Compressor, repurposed [t2288]
+- [Partial] Air lines and back flow preventers [t2288]
+- CEL Eliminators, Angled O2 Simulator [t2044]
 - Direct fit secondary catalytic converters [t1089]
 - DT headers: Comes with EGR plug [t1089]
+- DT headers [t1089]
+- DT Headers [t2044]
+- Dynomax turbo muffler [t1547]
+- Eastern Catalytic Secondary Cats (40411 and 40542) [t2044]
+- Exhaust Studs and Nuts [t2044]
+- Expandable plumbing plugs [t1325]
+- External transmission fluid filter [t2004]
+- Gibson Performance Exhaust - Cat-Back Single Exhaust System (#612214) [t1107]
+- Hose clamp [t1325]
+- JB Kwik Weld [t1274]
 - K&N FIPK Cold Air Induction [t1090]
+- [Partial] K&N panel filter [t1325]
+- Long tube headers [t2144]
 - [Partial] Longer bolts [t1326]
+- [Partial] LS to Z32 adapter kit [t1127]
+- [Partial] NGK O2 sensors [t2144]
+- O2 sensor spacer / CEL eliminator [t2144]
 - O2 sensors: May require wire extension for passenger side upstream sensor [t1089]
 - OE 02 sensors [t1089]
+- Schedule 80 PVC pipe [t1547]
+- Silicone couplers [t1325]
+- Test plug [t1325]
+- Titanium heat wrap [t1547]
 - UHMWPE intake spacer [t1326]
+- Walker federal down tubes [t2170]
+- Xterra Stainless Steel Cat-Back Exhaust (PPGE612203) [t1107]
 - [Partial] Y-pipe with 2.25-inch ID pipe throughout [t1089]
 
 ## Specifications
 
-- **Catalytic converter cost**: $75 per unit [t1089] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Crossover pipe diameter**: 2" [t1917] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Header pipe diameter**: 2.5 inch [t1089] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
+- **Intake Manifold Size Difference**: 5 to 7 mm [t2297] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Muffler size**: 2.25" inch [t1089] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Pipe diameter**: 2.25" inch (ID) [t1089] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Single outlet pipe diameter**: 2.5" [t1917] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **SR20VE Throttle Body Diameter**: 72mm [t2297] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **VH45DE Throttle Body Diameter**: 90mm [t2297] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -307,11 +594,74 @@ _Procedure reported by [t2035]._
 - [Partial] Provides a deep idle around 1800 rpm without being too loud for daily driving. [t1089]
 - This setup can be paired with two new tailpipes for a custom look. [t1089]
 - [Partial] Costs approximately $300 total including installation and piping work. [t1089]
+- [Partial] Stock transmission and transfer case components can handle the power increase from an LS swap. [t1127]
+- [Partial] Consider installing a new chain in the transfer case to ensure safety during high-power applications. [t1127]
+- The bell housing is identical, allowing for direct transmission swaps rather than tail housing modifications. [t1127]
+- [Partial] This modification requires disconnecting the compressor from the refrigerant system entirely. [t2288]
+- The AC system is a closed loop for Freon, while an air compressor operates as an open system. [t2288]
+- Doug Thorley manufactures long tube headers that eliminate the primary catalytic converters. [t1086]
+- O2 spoofers are required to maintain proper engine operation after removing the primary cats. [t1086]
+- [Partial] This modification is recommended for those seeking better throttle response without a full cold air intake system. [t1325]
+- A 2" size is normally recommended for these tubes, though some users have successfully used 1 1/2" threaded PVC plugs. [t1325]
+- No plug is needed for this specific opening after the baffle is removed. [t1325]
+- [Partial] Aftermarket filters generally provide a tighter fit within the stock airbox compared to standard paper filters. [t1325]
+- K&N filters offer less restriction for greater airflow but may allow dirtier air into the engine. [t1325]
+- Users may utilize a pipe cut with silicone couplers to connect a panel filter with a single resonator on the radiator. [t1325]
+- [Partial] These modifications provide a noticeable increase in power and torque. [t1832]
+- Professional installation is recommended for the exhaust system if self-installation proves difficult. [t1832]
+- Headers alone may not show noticeable gains without a tune, high-flow cats, or Y-pipe delete. [t2044]
+- A body lift significantly eases installation by creating space between the frame and body. [t2044]
+- Avoid Pacesetter secondary catalytic converters due to reported cracking and failure at 7,000 miles. [t2044]
+- If emissions inspections use a sniffer test, headers may fail unless CEL eliminators are installed on downstream O2 sensors. [t2044]
+- [Partial] Replace all exhaust studs and gaskets during installation, especially in rust-prone regions. [t2044]
+- A body lift significantly eases the installation of long tube headers. [t2144]
+- The second set of O2 sensors is only required for California emissions; non-CA vehicles may not need them. [t2144]
+- Use 90-degree CEL eliminators with jamb nuts to prevent loosening compared to straight style units. [t2144]
+- Stock fit aftermarket secondary cats may burn through within one year, causing rattling noises. [t2167]
+- Eliminating two of four catalytic converters is generally acceptable for emissions in most states. [t2167]
+- Removing all four cats is only recommended if the state has no inspections or smog testing. [t2167]
+- The K&N Cold Air Intake kit (57-6005) is not designed for vehicles with a body lift. [t1108]
+- [Partial] A different or flexible pipe may be required to accommodate the changed angle between engine and body mounts. [t1108]
+- Cover the MAF sensor tip with painter's tape to prevent residue during removal. [t1274]
+- Use a pipe clamp to stretch couplers for easier fitting. [t1274]
+- Install components diagonally and twist until they slide over each other due to tight fit. [t1274]
+- O2 simulators may not work effectively if the ECU detects a signal that is too high or too low for an extended period, triggering codes. [t1731]
+- Consider freeing old sensors with manual effort or purchasing new sets costing $160 instead of relying solely on simulators. [t1731]
+- The Walker federal down tubes are designed to bolt up fine and include the necessary bung for the O2 sensor. [t2170]
+- Catalytic converters are designed to clean the exhaust and do not significantly lower noise levels. [t2170]
+- This swap is popular among high-horsepower builds exceeding 500hp. [t2297]
+- [Partial] Consider porting the intake manifold to match the new throttle body size for reduced turbulence. [t2297]
+- The first-generation intake manifold and throttle body contain coolant passages. [t2297]
+- Exercise caution when porting to avoid compromising the coolant channels. [t2297]
+- [Partial] This option is available specifically for the 2000 through 2002 model years. [t1107]
+- Installation takes approximately 5 minutes. [t2004]
+- This modification serves as a cost-effective insurance measure for trucks with accumulated miles. [t2004]
+- The original setup lacked a pre-air filter, relying only on the plastic resonator box. [t1547]
+- The modified exhaust produces a low growl without being loud or farting. [t1547]
+- Improvements allow for speed pickup in fifth gear on highway passes. [t1547]
+
+## Common mistakes
+
+- [Partial] Attempting to use the same pump for both AC and OBA simultaneously without a split valve manifold system. [t2288]
+- [Partial] Expect some difficulty and potential scrapes during removal due to tight access. [t1325]
+- Installing headers without addressing the rest of the exhaust system or tuning. [t2044]
+- [Partial] Using Pacesetter secondary catalytic converters which may crack and leak prematurely. [t2044]
+- Failing to install CEL eliminators on downstream O2 sensors, causing constant Check Engine Lights. [t2044]
+- Failing to account for state inspection requirements regarding visible catalytic converters [t2144]
+- Using stock fit aftermarket secondary cats which may fail prematurely compared to custom fabrication. [t2167]
+- [Partial] Attempting to fabricate bolt-on parts without having the vehicle present at the shop for fitting. [t2167]
+- [Partial] Failing to relocate the parking light cable before removing the fender coupler [t1274]
+- Relying exclusively on simulators without ensuring the ECU receives a varying signal over time can result in trouble codes. [t1731]
+- Porting without polishing the entire intake system yields limited benefits. [t2297]
+- Over-porting may not result in significant power gains if sizes are already similar. [t2297]
 
 ## Diagrams (links only)
 
-- http://i164.photobucket.com/albums/u7/rattfink31/th_VIDEO0024.jpg [t1089]
-- http://i614.photobucket.com/albums/tt228/thanks28/IMG_23981.jpg [t1089]
+- http://i.imgur.com/8I0VZy0h.jpg [t2167]
+- http://i.imgur.com/s5bKTNph.jpg [t2167]
+- [Partial] http://i164.photobucket.com/albums/u7/rattfink31/th_VIDEO0024.jpg [t1089]
+- http://i26.photobucket.com/albums/c131/SVandeBogart/NewPicture4-2.jpg [t2167]
+- [Partial] http://i614.photobucket.com/albums/tt228/thanks28/IMG_23981.jpg [t1089]
 - http://i741.photobucket.com/albums/xx56/KChurch86/BlockToHeaderGasket4x4Parts_zps3f92388b.jpg [t1089]
 - http://i741.photobucket.com/albums/xx56/KChurch86/CELEliminator4x4Parts_zps91a265b7.jpg [t1089]
 - http://i741.photobucket.com/albums/xx56/KChurch86/CrushGaskets4x4Parts_zpsfd28211a.jpg [t1089]
@@ -319,25 +669,46 @@ _Procedure reported by [t2035]._
 - http://i741.photobucket.com/albums/xx56/KChurch86/ExhaustStuds4x4Parts_zps507a59d4.jpg [t1089]
 - http://i741.photobucket.com/albums/xx56/KChurch86/HeaderNuts4x4Parts_zpsc3fc0c5f.jpg [t1089]
 - http://i741.photobucket.com/albums/xx56/KChurch86/UniversalHighFlowCat4x4Parts_zps39d899d1.jpg [t1089]
-- http://imagizer.imageshack.us/v2/640x480q90/690/2duv.jpg [t1917]
-- http://img.tapatalk.com/d/14/04/28/a2yjebab.jpg [t1917]
-- http://img.tapatalk.com/d/14/04/28/adusy3u3.jpg [t1917]
-- http://ruggedrocksoffroad.com/ [t1089]
-- http://www.exhaustvideos.com/faq/how-to-calculate-muffler-size-pipe-diameter/ [t1917]
-- http://www.installuniversity.com/in...haust_cutout_explanation/exhaust_cutout_1.jpg [t1917]
+- [Partial] http://imagizer.imageshack.us/v2/640x480q90/690/2duv.jpg [t1917]
+- [Partial] http://img.tapatalk.com/d/14/04/28/adusy3u3.jpg [t1917]
+- [Partial] http://photos.oradat.com/xmaint/intake/intake%20mod.jpg [t1325]
+- http://photos.oradat.com/xmaint/xterra101/left%20behind%20headlight.jpg [t1325]
+- [Partial] http://ruggedrocksoffroad.com/ [t1089]
+- [Partial] http://www.clubxterra.org/forums/showthread.php?t=67337&page=3 [t2167]
+- [Partial] http://www.installuniversity.com/in...haust_cutout_explanation/exhaust_cutout_1.jpg [t1917]
 - http://www.knfilters.com/images/m/RX-4750.jpg [t1090]
-- http://xterranation.org/images/smilies/biggrin.gif [t1089]
-- https://www.xterranation.org/data/attachments/32/32681-f365c5d1abeee30b8c74fa76cd0f4c47.jpg [t1102]
-- https://www.youtube.com/watch?v=TzJM-z0JGS4 [t1917]
+- [Partial] https://www.4x4parts.com/images/F143857013.jpg [t1107]
+- [Partial] https://www.xterranation.org/data/attachments/16/16024-d03e136f94bb0a4ab98bf3c2c25c870f.jpg [t1274]
+- [Partial] https://www.xterranation.org/data/attachments/16/16025-10b7eedc78ed4bb2a204d91d4e9a34ab.jpg [t1274]
+- [Partial] https://www.xterranation.org/data/attachments/16/16026-c7adfd90579217be58cef9938cef182d.jpg [t1274]
+- [Partial] https://www.xterranation.org/data/attachments/16/16027-bdc56296b8c45c1cd27c9131f560f826.jpg [t1274]
+- [Partial] https://www.xterranation.org/data/attachments/16/16029-e4287c82cf97baea8412a254d6402a7c.jpg [t1274]
+- [Partial] https://www.xterranation.org/data/attachments/16/16030-01dcf958294be1131b08677c92e68e2d.jpg [t1274]
 
 ## Source attributions
 
-- **t1089**: KChurch86, "1st Gen. Exhaust options", 2012-01-15. https://www.xterranation.org/index.php?threads/1st-gen-exhaust-options.755/
-- **t1090**: RATTFINK, "1st Gen. Cold Air Intakes.  Post what you have.", 2012-03-18. https://www.xterranation.org/index.php?threads/1st-gen-cold-air-intakes-post-what-you-have.1243/
-- **t1102**: clowngrl28, "Im new to owning a supercharge.  I just had and engine replacement.  Before it went to the shop the hose in the picture was there. Now its not.", 2024-05-31. https://www.xterranation.org/index.php?threads/im-new-to-owning-a-supercharge-i-just-had-and-engine-replacement-before-it-went-to-the-shop-the-hose-in-the-picture-was-there-now-its-not.11190/
-- **t1109**: XmarksTheSpot, "Radiator leak, time to change", 2022-04-13. https://www.xterranation.org/index.php?threads/radiator-leak-time-to-change.10586/
-- **t1326**: xEndlessfight503x, "Vg33e to Vg33er swap. Who has done it?", 2019-10-12. https://www.xterranation.org/index.php?threads/vg33e-to-vg33er-swap-who-has-done-it.9119/
-- **t1738**: Neogixxer, "Issue's after installing DT headers", 2017-06-27. https://www.xterranation.org/index.php?threads/issues-after-installing-dt-headers.8154/
-- **t1917**: Cameron23, "Straight Pipe... What do people need to know?", 2014-04-05. https://www.xterranation.org/index.php?threads/straight-pipe-what-do-people-need-to-know.5109/
-- **t2035**: Pancake81, "Replacing cats and possibly o2's - advice", 2016-04-13. https://www.xterranation.org/index.php?threads/replacing-cats-and-possibly-o2s-advice.7616/
+- **t1086**: "Obd help needed", 2022-04-14. https://www.xterranation.org/index.php?threads/obd-help-needed.10588/
+- **t1089**: "1st Gen. Exhaust options", 2012-01-15. https://www.xterranation.org/index.php?threads/1st-gen-exhaust-options.755/
+- **t1090**: "1st Gen. Cold Air Intakes.  Post what you have.", 2012-03-18. https://www.xterranation.org/index.php?threads/1st-gen-cold-air-intakes-post-what-you-have.1243/
+- **t1102**: "Im new to owning a supercharge.  I just had and engine replacement.  Before it went to the shop the hose in the picture was there. Now its not.", 2024-05-31. https://www.xterranation.org/index.php?threads/im-new-to-owning-a-supercharge-i-just-had-and-engine-replacement-before-it-went-to-the-shop-the-hose-in-the-picture-was-there-now-its-not.11190/
+- **t1107**: "First Gen Cat Back Stainless Steel options?", 2023-05-05. https://www.xterranation.org/index.php?threads/first-gen-cat-back-stainless-steel-options.10929/
+- **t1108**: "Cold Air Intake with 2" Body Lift?", 2022-06-26. https://www.xterranation.org/index.php?threads/cold-air-intake-with-2-body-lift.10650/
+- **t1109**: "Radiator leak, time to change", 2022-04-13. https://www.xterranation.org/index.php?threads/radiator-leak-time-to-change.10586/
+- **t1127**: "2000 Xterra transmission = Z32?", 2018-04-15. https://www.xterranation.org/index.php?threads/2000-xterra-transmission-z32.8402/
+- **t1274**: "2.4L Intake Mod", 2021-03-21. https://www.xterranation.org/index.php?threads/2-4l-intake-mod.9952/
+- **t1325**: "do cai or ram air really improve performance rather than just better filter", 2017-09-04. https://www.xterranation.org/index.php?threads/do-cai-or-ram-air-really-improve-performance-rather-than-just-better-filter.8216/
+- **t1326**: "Vg33e to Vg33er swap. Who has done it?", 2019-10-12. https://www.xterranation.org/index.php?threads/vg33e-to-vg33er-swap-who-has-done-it.9119/
+- **t1547**: Richard, "Inflow/outflow", 2020-02-19. https://www.xterranation.org/index.php?threads/inflow-outflow.9389/
+- **t1731**: "O2 simulators", 2017-06-23. https://www.xterranation.org/index.php?threads/o2-simulators.8153/
+- **t1738**: "Issue's after installing DT headers", 2017-06-27. https://www.xterranation.org/index.php?threads/issues-after-installing-dt-headers.8154/
+- **t1832**: "Granite4x2's 2004 build", 2013-04-02. https://www.xterranation.org/index.php?threads/granite4x2s-2004-build.3211/
+- **t1917**: "Straight Pipe... What do people need to know?", 2014-04-05. https://www.xterranation.org/index.php?threads/straight-pipe-what-do-people-need-to-know.5109/
+- **t2004**: "Changing tranny pan gasket-what else should I do?", 2016-04-19. https://www.xterranation.org/index.php?threads/changing-tranny-pan-gasket-what-else-should-i-do.7623/
+- **t2035**: "Replacing cats and possibly o2's - advice", 2016-04-13. https://www.xterranation.org/index.php?threads/replacing-cats-and-possibly-o2s-advice.7616/
+- **t2044**: "DT headers", 2015-09-21. https://www.xterranation.org/index.php?threads/dt-headers.7199/
+- **t2144**: "Cat options...", 2014-10-20. https://www.xterranation.org/index.php?threads/cat-options.6044/
+- **t2167**: "Custom Exhaust", 2015-04-17. https://www.xterranation.org/index.php?threads/custom-exhaust.6767/
+- **t2170**: "i want to remove the 2 rear cats", 2015-03-27. https://www.xterranation.org/index.php?threads/i-want-to-remove-the-2-rear-cats.6655/
+- **t2288**: "Electric Fan on Radiator", 2014-09-08. https://www.xterranation.org/index.php?threads/electric-fan-on-radiator.5898/
+- **t2297**: "throttle body", 2014-05-16. https://www.xterranation.org/index.php?threads/throttle-body.5359/
 

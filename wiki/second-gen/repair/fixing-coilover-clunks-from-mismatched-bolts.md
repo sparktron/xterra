@@ -48,5 +48,5 @@ _Procedure reported by [t891]._
 
 ## Source attributions
 
-- **t891**: Prime, "Older Radflo coilovers", 2016-09-02. https://www.xterranation.org/index.php?threads/older-radflo-coilovers.7772/
+- **t891**: "Older Radflo coilovers", 2016-09-02. https://www.xterranation.org/index.php?threads/older-radflo-coilovers.7772/
 

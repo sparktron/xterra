@@ -5,9 +5,9 @@ title: '[mods] Intake, exhaust and tuning'
 generation: first-gen
 category: reference
 applies_to:
-  years: []
-  trims:
-  - Volant
+  years:
+  - 2000
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -23,14 +23,16 @@ parts:
   oem_part_no: '5113'
 sources:
 - t1090
+- t2290
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 6
-  partial_fields: []
+  partial_items: 17
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 7
   pending_safety_values: 0
 ---
 -->
@@ -49,6 +51,24 @@ Install the Volant Pro-5 Filter into an existing air box or as a standalone unit
 
 [Partial] Install the Volant intake system, verifying the K&N connection ID matches the Volant air duct OD. [t1090]
 
+[Partial] Avoid boring Nikasil coated engine blocks to preserve seal integrity, as boring risks damaging this seal. [t2290]
+
+The factory Cold Air Intake system draws fresh air from the wheel well, while aftermarket systems with open element filters may increase intake temperature. [t2290]
+
+K&N oil filters may foul Mass Air Flow sensors, so using them requires considering potential MAF fouling issues. [t2290]
+
+[Partial] Re-gearing differentials offers better towing performance than engine mods for improved hill climbing and towing power. [t2290]
+
+Switching to synthetic lubricants for the engine, transmission, transfer case, differentials, and wheel hubs improves performance and fuel economy. [t2290]
+
+[Partial] ECU reprogramming primarily enriches the air-fuel mixture by tricking the system into running richer. [t2290]
+
+[Partial] For non-off-road driving applications, snorkels offer limited benefit compared to removing intake baffles from the fender to the airbox. [t2290]
+
+[Partial] Exhaust pipes from 2000 Xterra models lacking secondary catalytic converters may bolt directly into later years. [t2290]
+
+[Partial] Schneider Cams offers reground cam profiles comparable to AC at lower cost. [t2290]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -59,11 +79,15 @@ _Procedure reported by [t1090]._
 
 <details><summary>Alternate procedure [t1090] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install the K&N drop-in air intake for a direct fit.
 
 </details>
 
 <details><summary>Alternate procedure [t1090] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install the Volant intake system.
 
@@ -81,13 +105,29 @@ _Procedure reported by [t1090]._
 - Use a two-stage cleaning kit for thorough maintenance. [t1090]
 - Consider enclosing the cone with a paint can mod or adding a hydrophobic cover for water protection. [t1090]
 - [Partial] Verify that the K&N connection ID matches the Volant air duct OD for a hybrid setup. [t1090]
+- The engine bores feature a Nikasil coating; boring them out risks damaging this seal. [t2290]
+- The factory Cold Air Intake (CAI) system pulls fresh air directly from the wheel well. [t2290]
+- Aftermarket CAI systems with open element filters and heat shields may increase intake temperature compared to stock. [t2290]
+- K&N oil filters have been known to foul the MAF sensor. [t2290]
+- For improved hill climbing and towing power, re-gearing the differentials typically yields more noticeable results than combined engine modifications. [t2290]
+- Switching to synthetic lubricants for the engine, transmission, transfer case, differentials, and wheel hubs adds performance and fuel economy. [t2290]
+- ECU programming mainly tricks the system into running richer, offering limited real-world value beyond this adjustment. [t2290]
+- For vehicles not used for off-roading, a snorkel provides similar benefits to simply removing intake baffles from the fender to the airbox. [t2290]
+- [Partial] Exhaust pipes from 2000 Xterra models may bolt directly into later years if secondary cats are removed. [t2290]
+- Schneider Cams provides reground cam profiles similar to AC options at approximately half the price of 4x4parts.com. [t2290]
+
+## Common mistakes
+
+- [Partial] Boring the block without considering the Nikasil coating can ruin the cylinder seal. [t2290]
 
 ## Diagrams (links only)
 
 - http://i164.photobucket.com/albums/u7/rattfink31/Lightbox_1332089938676.jpg [t1090]
-- http://volant.com/3dkls/iddb/Tfile/FILE/Filters/Pro 5/5113.jpg [t1090]
+- [Partial] http://schneidercams.com/naturallyaspirated-4.aspx [t2290]
+- http://volant.com/3dkls/iddb/Tfile/FILE/Filters/Pro%205/5113.jpg [t1090]
 
 ## Source attributions
 
-- **t1090**: RATTFINK, "1st Gen. Cold Air Intakes.  Post what you have.", 2012-03-18. https://www.xterranation.org/index.php?threads/1st-gen-cold-air-intakes-post-what-you-have.1243/
+- **t1090**: "1st Gen. Cold Air Intakes.  Post what you have.", 2012-03-18. https://www.xterranation.org/index.php?threads/1st-gen-cold-air-intakes-post-what-you-have.1243/
+- **t2290**: "Picked up a used 3.3 to build with my son. Any suggestions on what to do?", 2014-07-26. https://www.xterranation.org/index.php?threads/picked-up-a-used-3-3-to-build-with-my-son-any-suggestions-on-what-to-do.5718/
 

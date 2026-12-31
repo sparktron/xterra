@@ -23,7 +23,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 2
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -67,5 +67,5 @@ _Procedure reported by [t582]._
 
 ## Source attributions
 
-- **t582**: Prawn, "Rf Stereo Replacement Woes...", 2020-11-17. https://www.xterranation.org/index.php?threads/rf-stereo-replacement-woes.9780/
+- **t582**: "Rf Stereo Replacement Woes...", 2020-11-17. https://www.xterranation.org/index.php?threads/rf-stereo-replacement-woes.9780/
 

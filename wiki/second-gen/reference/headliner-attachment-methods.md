@@ -53,5 +53,5 @@ _Procedure reported by [t938]._
 
 ## Source attributions
 
-- **t938**: mudchet, "Question: How to remove headliner?", 2013-09-10. https://www.xterranation.org/index.php?threads/question-how-to-remove-headliner.4055/
+- **t938**: "Question: How to remove headliner?", 2013-09-10. https://www.xterranation.org/index.php?threads/question-how-to-remove-headliner.4055/
 

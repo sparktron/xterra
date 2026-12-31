@@ -59,5 +59,5 @@ _Procedure reported by [t808]._
 
 ## Source attributions
 
-- **t808**: ahefner, "SMOD (Strawberry Milkshake Of Death) Warranty Extension", 2012-12-13. https://www.xterranation.org/index.php?threads/smod-strawberry-milkshake-of-death-warranty-extension.2621/
+- **t808**: "SMOD (Strawberry Milkshake Of Death) Warranty Extension", 2012-12-13. https://www.xterranation.org/index.php?threads/smod-strawberry-milkshake-of-death-warranty-extension.2621/
 

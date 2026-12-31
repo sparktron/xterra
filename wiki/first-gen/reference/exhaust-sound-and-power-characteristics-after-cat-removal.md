@@ -40,5 +40,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t2035**: Pancake81, "Replacing cats and possibly o2's - advice", 2016-04-13. https://www.xterranation.org/index.php?threads/replacing-cats-and-possibly-o2s-advice.7616/
+- **t2035**: "Replacing cats and possibly o2's - advice", 2016-04-13. https://www.xterranation.org/index.php?threads/replacing-cats-and-possibly-o2s-advice.7616/
 

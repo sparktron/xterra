@@ -47,5 +47,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t3213**: gorillamel, "Front Sway Bar Endlinks", 2012-11-29. https://www.xterranation.org/index.php?threads/front-sway-bar-endlinks.2544/
+- **t3213**: "Front Sway Bar Endlinks", 2012-11-29. https://www.xterranation.org/index.php?threads/front-sway-bar-endlinks.2544/
 

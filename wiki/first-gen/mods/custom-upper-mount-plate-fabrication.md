@@ -29,11 +29,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 2
-  partial_items: 6
+  partial_items: 4
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -47,24 +47,6 @@ verification:
 ## Summary
 
 [Partial] Fabricate a custom upper mount plate from aluminum to fit an R32/R34 radiator. [t1492]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. [Partial] Measure the bottom pins of the new radiator against the OEM bushings.
-2. Thread the upper mounting pins to a size of 3/8" NF as far down as possible.
-3. Cut an aluminum sheet measuring 26 inches on the rear and 28 inches at the front into a trapezoid shape.
-4. Drill holes in the plate for the upper mounting pins.
-5. Notch out the center of the plate to fit around the filler neck.
-6. Create rubber washers that measure 1.25" with a 3/8" center hole.
-7. Install the new radiator by dropping it into place so the lower pins sit in the bushings.
-8. [Partial] Connect all hoses, ensuring they line up correctly.
-9. Clean and round off the edges of the custom upper mounting plate.
-10. Drill a hole for the hood holder rod clip on the plate.
-11. Smooth out any burrs left from drilling.
-
-_Procedure reported by [t1492]._
 
 ## Parts
 

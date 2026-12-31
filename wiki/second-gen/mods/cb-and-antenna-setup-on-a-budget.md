@@ -25,7 +25,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 9
   pending_safety_values: 0
 ---
 -->
@@ -45,17 +45,7 @@ verification:
 - **Coax cable length**: 18' [t158] ([Unverified] single report)
   - Comparison: owner-reported value.
 
-## Diagrams (links only)
-
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/CB%20Stuff/IMAG1256_zpsac3da97d.jpg] [t158]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/CB%20Stuff/IMAG1257_zps44c69561.jpg] [t158]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/CB%20Stuff/IMAG1258_zps403b4984.jpg] [t158]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/CB%20Stuff/IMAG1259_zps57254842.jpg] [t158]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/CB%20Stuff/IMAG1260_zpsd9021595.jpg] [t158]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/CB%20Stuff/IMAG1261_zpsf22cbfcc.jpg] [t158]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/CB%20Stuff/IMAG1262_zps47e8bc4a.jpg] [t158]
-
 ## Source attributions
 
-- **t158**: Macland, "CB and antenna setup on a budget", 2013-02-10. https://www.xterranation.org/index.php?threads/cb-and-antenna-setup-on-a-budget.2971/
+- **t158**: "CB and antenna setup on a budget", 2013-02-10. https://www.xterranation.org/index.php?threads/cb-and-antenna-setup-on-a-budget.2971/
 

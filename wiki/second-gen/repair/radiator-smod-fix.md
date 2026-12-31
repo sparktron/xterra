@@ -7,6 +7,8 @@ category: repair
 applies_to:
   years:
   - 2005
+  - 2012
+  - 2013
   trims: []
   engine: []
   drivetrain: []
@@ -17,18 +19,34 @@ tools:
 - Container
 - Drain plug wrench (implied)
 - Angled needle nose pliers or hose clamp pliers
-parts: []
+parts:
+- name: Automatic transmission radiator
+  oem_part_no: ''
+- name: Fittings or rubber caps for bungs
+  oem_part_no: ''
+- name: Koyorad A2807
+  oem_part_no: ''
+- name: Radiator
+  oem_part_no: ''
+- name: Radiator
+  oem_part_no: ''
 sources:
+- t72
+- t302
+- t321
+- t324
+- t496
 - t501
-confidence: '[Unverified]'
+- t511
+confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 19
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 11
   pending_safety_values: 0
 ---
 -->
@@ -37,13 +55,41 @@ verification:
 
 > **Guide for this job:** [Radiator replacement and SMOD fix](../vehicle/guides/radiator-smod-fix.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
 
-> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
-
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
 [Partial] Position a container under the radiator drain, then swap mounting brackets on the new unit before installing it. [t501]
+
+[Partial] Swaps an automatic transmission radiator onto a manual vehicle by sealing the unused transmission ports to prevent moisture ingress. [t324]
+
+[Partial] Replaces the stock radiator with a Griffin unit to enhance engine cooling efficiency. [t496]
+
+[Partial] Replaces all four catalytic converters to improve exhaust flow and emissions compliance. [t496]
+
+Installs a new rear exhaust system to replace the previous unit. [t496]
+
+[Partial] Recommends replacing the radiator on Xterra models that are 12 years or older as a cost-effective preventative measure, regardless of known production date issues. [t302]
+
+[Partial] Identifies a strong hot coolant odor caused by unseated crimps on the top tank of a Calsonic-Kansei radiator, requiring inspection of hose attachments to the fan shroud. [t72]
+
+## Symptoms / When you need this
+
+- Need for new radiator with limited availability of manual-specific units [t324]
+- [Partial] Air trapped in heater core or de-gassing lines [t324]
+- [Partial] Vehicle age exceeding 12 years [t302]
+- Strong odor of hot coolant detected near vehicle [t72]
+
+## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Identify current installed radiator model and age if possible.
+2. [Partial] Select a replacement radiator from available manufacturers.
+3. [Partial] Replace the radiator unit.
+4. Reconnect the ATF lines to the new radiator core.
+
+_Procedure reported by [t511]._
 
 ## Tools
 
@@ -51,12 +97,36 @@ verification:
 - [Partial] Drain plug wrench (implied) [t501]
 - [Partial] Angled needle nose pliers or hose clamp pliers [t501]
 
+## Parts
+
+- Automatic transmission radiator [t324]
+- [Partial] Fittings or rubber caps for bungs [t324]
+- Koyorad A2807 [t511]
+- [Partial] Radiator: Replacement recommended for units older than 12 years [t302]
+- Radiator [t72]
+
 ## Tips & gotchas
 
 - [Partial] Perform a full flush of the transmission fluid rather than just draining and filling the pan to prevent recontamination. [t501]
 - Squeeze the upper radiator hose while running to assist in burping air from the system. [t501]
+- Use fittings from home improvement stores or rubber caps to seal transmission line ports. [t324]
+- [Partial] Sealing open ports prevents moisture entry and subsequent corrosion. [t324]
+- The cooling system is pressurized in the overflow bottle, not the radiator cap. [t324]
+- [Partial] The radiator cap serves as an access point for fluid rather than a pressure seal. [t324]
+- The overflow component is technically a 'de-gassing' bottle. [t324]
+- Replacing the radiator is considered a relatively inexpensive and important maintenance task. [t302]
+- Radiator prices range from $70.00 to $500.00 depending on the manufacturer. [t511]
+- Replace the thermostat while the radiator is removed. [t511]
+- Dorman offers a metal version of the longer heater tee as an upgrade option. [t321]
+- Z1 Offroad provides a short heater tee version that includes a bleeder screw. [t321]
 
 ## Source attributions
 
-- **t501**: Just a Hunter, "Radiators,  Antifreeze & Strawberry Milkshake Of Death (SMOD)", 2019-08-24. https://www.xterranation.org/index.php?threads/radiators-antifreeze-strawberry-milkshake-of-death-smod.9018/
+- **t72**: swampdodo, "Some add ons after 6 months", 2023-07-12. https://www.xterranation.org/index.php?threads/some-add-ons-after-6-months.10990/
+- **t302**: "strawberry milkshake", 2023-02-28. https://www.xterranation.org/index.php?threads/strawberry-milkshake.10879/
+- **t321**: "Strange heating issues", 2022-12-26. https://www.xterranation.org/index.php?threads/strange-heating-issues.10808/
+- **t324**: "Radiator replacement, manual vs auto trans?", 2022-07-05. https://www.xterranation.org/index.php?threads/radiator-replacement-manual-vs-auto-trans.10661/
+- **t496**: XterraPA, "Evolution Of The Beast", 2020-05-04. https://www.xterranation.org/index.php?threads/evolution-of-the-beast.9504/
+- **t501**: "Radiators,  Antifreeze & Strawberry Milkshake Of Death (SMOD)", 2019-08-24. https://www.xterranation.org/index.php?threads/radiators-antifreeze-strawberry-milkshake-of-death-smod.9018/
+- **t511**: "Atf Cooling", 2020-06-04. https://www.xterranation.org/index.php?threads/atf-cooling.9552/
 

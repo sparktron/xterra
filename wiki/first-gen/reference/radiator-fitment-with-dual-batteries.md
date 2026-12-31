@@ -50,5 +50,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1492**: Cptpackrat, "How to R34 Radiator!", 2016-08-06. https://www.xterranation.org/index.php?threads/how-to-r34-radiator.7741/
+- **t1492**: "How to R34 Radiator!", 2016-08-06. https://www.xterranation.org/index.php?threads/how-to-r34-radiator.7741/
 

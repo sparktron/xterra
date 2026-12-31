@@ -48,5 +48,5 @@ _Procedure reported by [t354]._
 
 ## Source attributions
 
-- **t354**: Piston_24, "Diff lock sensor", 2013-12-04. https://www.xterranation.org/index.php?threads/diff-lock-sensor.4470/
+- **t354**: "Diff lock sensor", 2013-12-04. https://www.xterranation.org/index.php?threads/diff-lock-sensor.4470/
 

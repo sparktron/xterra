@@ -28,11 +28,11 @@ parts:
 sources:
 - t70
 - t117
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 13
+  partial_items: 15
   partial_fields:
   - applies_to
   - difficulty
@@ -43,6 +43,8 @@ verification:
 -->
 
 # Rear differential locker bypass and switch install
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -86,12 +88,12 @@ _Procedure reported by [t70]._
 
 ## Diagrams (links only)
 
-- https://i.ibb.co/Q6WbvtV/Screenshot-20210130-135432-Blue-Driver.jpg [t70]
-- https://i.ibb.co/tbkbqVW/Screenshot-20210130-133246-Blue-Driver.jpg [t70]
+- [Partial] https://i.ibb.co/Q6WbvtV/Screenshot-20210130-135432-Blue-Driver.jpg [t70]
+- [Partial] https://i.ibb.co/tbkbqVW/Screenshot-20210130-133246-Blue-Driver.jpg [t70]
 - https://www.xterranation.org/data/attachments/13/13676-c9fe7df7ff47c33047da13e060276a58.jpg [t117]
 
 ## Source attributions
 
-- **t70**: Prime, "How-To: OEM Locker Bypass and install custom OTRATTW Switch", 2017-02-06. https://www.xterranation.org/index.php?threads/how-to-oem-locker-bypass-and-install-custom-otrattw-switch.8000/
-- **t117**: RM975, "M226 Factory E-locker Plug N Play Mod", 2020-05-09. https://www.xterranation.org/index.php?threads/m226-factory-e-locker-plug-n-play-mod.9513/
+- **t70**: "How-To: OEM Locker Bypass and install custom OTRATTW Switch", 2017-02-06. https://www.xterranation.org/index.php?threads/how-to-oem-locker-bypass-and-install-custom-otrattw-switch.8000/
+- **t117**: "M226 Factory E-locker Plug N Play Mod", 2020-05-09. https://www.xterranation.org/index.php?threads/m226-factory-e-locker-plug-n-play-mod.9513/
 

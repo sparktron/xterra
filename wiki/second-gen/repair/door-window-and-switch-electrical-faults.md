@@ -16,25 +16,35 @@ est_time: null
 tools:
 - Hands or fingers
 parts:
+- name: Dielectric grease
+  oem_part_no: ''
 - name: Driver side power window switch
+  oem_part_no: ''
+- name: Epoxy
+  oem_part_no: ''
+- name: Pluggable LED Wire Connectors
   oem_part_no: ''
 sources:
 - t58
+- t564
 - t708
-confidence: community-consensus
+- t715
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 3
+  reviewed_items: 1
+  partial_items: 9
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
 
 # Door window and switch electrical faults
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -43,6 +53,16 @@ verification:
 [Partial] Order and install a new driver side power window switch by prying open its housing. [t58]
 
 Turn the bulb socket a quarter turn counter-clockwise and pull it out. [t708]
+
+[Partial] Protects the electrical connection at the door motor by applying dielectric grease. This step helps prevent corrosion and ensures a tight fit in the connector. [t715]
+
+[Partial] Identify active wires, solder them to a pluggable LED wire connector or aftermarket replacement using epoxy, reconnect the lamp assembly, reset the SRS system, and verify passenger air bag light function. [t564]
+
+## Symptoms / When you need this
+
+- [Partial] Window sticks randomly and requires repeated attempts to operate [t715]
+- Gold contact lines appear worn or eroded [t715]
+- Potential for corrosion due to water exposure near the window motor area [t715]
 
 ## Procedure
 
@@ -53,27 +73,29 @@ Turn the bulb socket a quarter turn counter-clockwise and pull it out. [t708]
 
 _Procedure reported by [t58]._
 
-<details><summary>Alternate procedure [t708] [Partial]</summary>
-
-1. Turn the bulb socket a quarter turn counter-clockwise from inside behind the lens.
-2. [Partial] Pull the socket out to remove it.
-
-</details>
-
 ## Tools
 
 - [Partial] Hands or fingers [t708]
 
 ## Parts
 
+- Dielectric grease [t715]
 - Driver side power window switch: $17 [t58]
+- Epoxy [t564]
+- Pluggable LED Wire Connectors [t564]
 
 ## Tips & gotchas
 
 - Perform this repair if the driver's window fails to operate. [t58]
+- Use light erasing to clean the gold contacts on the up/down signal lines. [t715]
+- [Partial] Inspect the switch internals for wear if the window operates quickly but sticks intermittently. [t715]
+- [Partial] Apply dielectric grease to the connector where the motor plugs into the harness. [t715]
+- [Partial] Inspect the area for corrosion, especially if water has previously entered the window motor zone. [t715]
 
 ## Source attributions
 
-- **t58**: General_Tarfun, "How-to: Repair Master Power Window Switch", 2019-08-05. https://www.xterranation.org/index.php?threads/how-to-repair-master-power-window-switch.8919/
-- **t708**: Maxxpags, "Marker/parking Light Replacement Question", 2020-05-09. https://www.xterranation.org/index.php?threads/marker-parking-light-replacement-question.9509/
+- **t58**: CHUG, "How-to: Repair Master Power Window Switch", 2019-08-05. https://www.xterranation.org/index.php?threads/how-to-repair-master-power-window-switch.8919/
+- **t564**: "Need help with connector for 2nd Gen Passenger Air Bag light", 2021-09-13. https://www.xterranation.org/index.php?threads/need-help-with-connector-for-2nd-gen-passenger-air-bag-light.10262/
+- **t708**: "Marker/parking Light Replacement Question", 2020-05-09. https://www.xterranation.org/index.php?threads/marker-parking-light-replacement-question.9509/
+- **t715**: "Drivers Side Power Window Randomly Stuck Down", 2020-01-04. https://www.xterranation.org/index.php?threads/drivers-side-power-window-randomly-stuck-down.9306/
 

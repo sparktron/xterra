@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -48,5 +48,5 @@ _Procedure reported by [t905]._
 
 ## Source attributions
 
-- **t905**: emtmark, "The big light up", 2015-09-15. https://www.xterranation.org/index.php?threads/the-big-light-up.7187/
+- **t905**: "The big light up", 2015-09-15. https://www.xterranation.org/index.php?threads/the-big-light-up.7187/
 

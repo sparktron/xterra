@@ -59,5 +59,5 @@ _Procedure reported by [t498]._
 
 ## Source attributions
 
-- **t498**: westslope, "Disc Rotor Shopping", 2020-03-30. https://www.xterranation.org/index.php?threads/disc-rotor-shopping.9436/
+- **t498**: "Disc Rotor Shopping", 2020-03-30. https://www.xterranation.org/index.php?threads/disc-rotor-shopping.9436/
 

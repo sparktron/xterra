@@ -42,5 +42,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1222**: Ddog346, "2nd Gen seat swap to Gen 1", 2014-04-17. https://www.xterranation.org/index.php?threads/2nd-gen-seat-swap-to-gen-1.5171/
+- **t1222**: "2nd Gen seat swap to Gen 1", 2014-04-17. https://www.xterranation.org/index.php?threads/2nd-gen-seat-swap-to-gen-1.5171/
 

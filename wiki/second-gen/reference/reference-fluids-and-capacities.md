@@ -5,13 +5,14 @@ title: '[reference] Fluids and capacities'
 generation: second-gen
 category: reference
 applies_to:
-  years: []
+  years:
+  - 2005
   trims:
-  - 2WD
   - Pro-4X
   - X
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 2WD
 shared_platform:
 - Frontier
 difficulty: null
@@ -48,21 +49,23 @@ sources:
 - t788
 - t3086
 - t3218
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 7
-  partial_items: 33
+  reviewed_items: 12
+  partial_items: 44
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 2
-  withheld_items: 28
+  withheld_items: 38
   pending_safety_values: 0
 ---
 -->
 
 # [reference] Fluids and capacities
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
@@ -81,8 +84,6 @@ Run an 8-gauge wire from the breaker box to individual lights or loads. [t11]
 [Partial] Reference transfer case fluid as Matic D and transmission fluid as J. [t20]
 
 Checking the oil level in each camshaft sensor housing. [t395]
-
-[Unverified value] Set tire pressure to 35 psi, increase it to 38 psi for long distances, or reduce it to 18 psi for off-road. [t431]
 
 [Partial] Mix the coolant in a 50/50 ratio. [t788]
 
@@ -124,11 +125,15 @@ _Procedure reported by [t11]._
 
 <details><summary>Alternate procedure [t11] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Run 8-gauge wire from the breaker box to individual lights or loads.
 
 </details>
 
 <details><summary>Alternate procedure [t395] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Checking the oil level in each camshaft sensor housing.
 
@@ -136,11 +141,15 @@ _Procedure reported by [t11]._
 
 <details><summary>Alternate procedure [t431] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] [Unverified value] Set tire pressure to 35 psi for mixed/around-town driving.
 
 </details>
 
 <details><summary>Alternate procedure [t507] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Compare the CCA, Cranking Amps, RC rating, and Ah to determine which group size offers better performance.
 
@@ -148,11 +157,15 @@ _Procedure reported by [t11]._
 
 <details><summary>Alternate procedure [t507] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Choose a deep-cycle AGM designed for long service life if the stock alternator is adequate.
 
 </details>
 
 <details><summary>Alternate procedure [t507] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Verify the manufacturer's recommended size for your specific model year to ensure warranty coverage.
 
@@ -160,11 +173,15 @@ _Procedure reported by [t11]._
 
 <details><summary>Alternate procedure [t507] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Consider the weight difference, as AGM batteries can weigh significantly more than standard flooded lead-acid units.
 
 </details>
 
 <details><summary>Alternate procedure [t507] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Check for specific group sizes like the 34R if standard options are unavailable.
 
@@ -172,11 +189,15 @@ _Procedure reported by [t11]._
 
 <details><summary>Alternate procedure [t507] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Look for batteries manufactured by Johnson Controls or Interstate, as they are common OEM sources.
 
 </details>
 
 <details><summary>Alternate procedure [t559] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Check ball joints, end links, and steering rack bushings for play while the suspension is apart.
 
@@ -184,11 +205,15 @@ _Procedure reported by [t11]._
 
 <details><summary>Alternate procedure [t3218] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Fill the tank until it clicks off.
 
 </details>
 
 <details><summary>Alternate procedure [t3218] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Drive until the fuel light illuminates.
 
@@ -196,17 +221,23 @@ _Procedure reported by [t11]._
 
 <details><summary>Alternate procedure [t3218] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Fill the tank when the light comes on.
 
 </details>
 
 <details><summary>Alternate procedure [t3218] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Drive on long highway trips.
 
 </details>
 
 <details><summary>Alternate procedure [t3218] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Drive strictly in the city.
 
@@ -232,31 +263,25 @@ _Procedure reported by [t11]._
   - Comparison: owner-reported value.
 - **Air density percentage at high altitude**: about 70% [t25] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Alternative Group Size**: 34R [t507] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Altitude for high ATF temp incidents**: over 12,000 feet [t25] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Ambient temperature range for specific data logs**: 50 - 60F [t25] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Amp Hours @ 10 Hr (Group 24F)**: 70 [t507] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Amp Hours @ 10 Hr (Group 35 AGM)**: 55 [t507] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **City MPG (Pro-4X)**: 15-16 mpg [t3218] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Cold Cranking Amps (Duralast Platinum 24F)**: 710 [t507] ([Unverified] single report)
+- **Cold Cranking Amps (Duralast Platinum 24F)**: 710 [t507] (Claude-reviewed)
   - Comparison: owner-reported value.
 - **Cold Cranking Amps (Group 24F)**: 710 [t507] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Cold Cranking Amps (Group 35 AGM)**: 650 [t507] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Cold Cranking Amps (X2 Power 24F)**: 840 [t507] ([Unverified] single report)
+- **Cold Cranking Amps (X2 Power 24F)**: 840 [t507] (Claude-reviewed)
   - Comparison: owner-reported value.
 - **Coolant mixture ratio**: 50/50 [t788] (Claude-reviewed)
   - Comparison: owner-reported value.
 - **Cranking Amps (Duralast Platinum 24F)**: 885 [t507] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Cranking Amps (Group 24F)**: 885 [t507] ([Unverified] single report)
+- **Cranking Amps (Group 24F)**: 885 [t507] (Claude-reviewed)
   - Comparison: owner-reported value.
 - **Cranking Amps (Group 35 AGM)**: 800 [t507] ([Unverified] single report)
   - Comparison: owner-reported value.
@@ -270,7 +295,7 @@ _Procedure reported by [t11]._
   - Comparison: owner-reported value.
 - **Length (Group 24F AGM)**: 10 15/16 [t507] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Length (Group 35 AGM)**: 9 1/16 [t507] ([Unverified] single report)
+- **Length (Group 35 AGM)**: 9 1/16 [t507] (Claude-reviewed)
   - Comparison: owner-reported value.
 - **Light circuit gauge**: 8-gauge [t11] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
@@ -286,17 +311,9 @@ _Procedure reported by [t11]._
   - Comparison: owner-reported value.
 - **Speed limit for added fan effectiveness on OEM cooler**: 50 mph [t25] (Claude-reviewed)
   - Comparison: owner-reported value.
-- **Tank range (2WD high)**: 350-400 miles [t3218] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tank range (2WD stock)**: 300-400 miles [t3218] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Tank range (Pro-4X)**: 255-270 miles [t3218] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Warranty Duration (X2 Power 24F)**: 5 year full replacement [t507] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Weight (Group 24F AGM)**: 45.2 [t507] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Weight Increase (AGM vs OEM)**: ~2x [t507] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Width (Group 24F AGM)**: 6 3/4 [t507] ([Unverified] single report)
   - Comparison: owner-reported value.
@@ -322,22 +339,20 @@ _Procedure reported by [t11]._
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/18/18920-dee10aa58994f9013c2e52362e2b8282.jpg] [t395]
-- http://www.peakauto.com/pdf/specs-peak_long_life.pdf [t788]
-- http://www.thenewx.org/forum/showpost.php?p=474945&postcount=35 [t25]
-- https://www.interstatebatteries.com/blog/what-is-an-agm-battery-and-whats-the-big-deal [t507]
+- [Partial] https://www.interstatebatteries.com/blog/what-is-an-agm-battery-and-whats-the-big-deal [t507]
+- https://www.xterranation.org/data/attachments/18/18920-dee10aa58994f9013c2e52362e2b8282.jpg [t395]
 
 ## Source attributions
 
-- **t11**: alkeli, "Wiring Explained: Relays, Fuses, Breakers and Lights (PIC HEAVY)", 2009-07-22. https://www.thenewx.org/threads/wiring-explained-relays-fuses-breakers-and-lights-pic-heavy.28282/
-- **t16**: XterraPA, "Air Conditoning Information", 2007-03-02. https://www.thenewx.org/threads/air-conditoning-information.65352/
-- **t20**: Raymond06, "Recommended Fluids and Capacity", 2007-06-22. https://www.thenewx.org/threads/recommended-fluids-and-capacity.3912/
-- **t25**: jeff_redx, "Thoughts and Observations on Engine and Auto Trans Cooling", 2008-12-28. https://www.thenewx.org/threads/thoughts-and-observations-on-engine-and-auto-trans-cooling.65980/
-- **t395**: Gen X, "Replace Battery Terminals, Battery & Alternator", 2021-10-08. https://www.xterranation.org/index.php?threads/replace-battery-terminals-battery-alternator.10299/
-- **t431**: Levi_Xterra, "Experience with Cooper Tires??", 2014-03-16. https://www.xterranation.org/index.php?threads/experience-with-cooper-tires.4977/
-- **t507**: xyoverland, "Agm Battery Shortages", 2020-10-30. https://www.xterranation.org/index.php?threads/agm-battery-shortages.9760/
-- **t559**: TerryD, "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
-- **t788**: gorillamel, "Coolant leak", 2011-11-03. https://www.xterranation.org/index.php?threads/coolant-leak.222/
-- **t3086**: JayAre, "Battery shopping for my 2nd gen (ahem...Frontier)", 2014-11-15. https://www.xterranation.org/index.php?threads/battery-shopping-for-my-2nd-gen-ahem-frontier.6139/
-- **t3218**: Matt2558, "Fuel Mielage on the Pro-4X vs. 2nd Gen 2WD", 2011-12-16. https://www.xterranation.org/index.php?threads/fuel-mielage-on-the-pro-4x-vs-2nd-gen-2wd.566/
+- **t11**: "Wiring Explained: Relays, Fuses, Breakers and Lights (PIC HEAVY)", 2009-07-22. https://www.thenewx.org/threads/wiring-explained-relays-fuses-breakers-and-lights-pic-heavy.28282/
+- **t16**: "Air Conditoning Information", 2007-03-02. https://www.thenewx.org/threads/air-conditoning-information.65352/
+- **t20**: "Recommended Fluids and Capacity", 2007-06-22. https://www.thenewx.org/threads/recommended-fluids-and-capacity.3912/
+- **t25**: "Thoughts and Observations on Engine and Auto Trans Cooling", 2008-12-28. https://www.thenewx.org/threads/thoughts-and-observations-on-engine-and-auto-trans-cooling.65980/
+- **t395**: "Replace Battery Terminals, Battery & Alternator", 2021-10-08. https://www.xterranation.org/index.php?threads/replace-battery-terminals-battery-alternator.10299/
+- **t431**: "Experience with Cooper Tires??", 2014-03-16. https://www.xterranation.org/index.php?threads/experience-with-cooper-tires.4977/
+- **t507**: "Agm Battery Shortages", 2020-10-30. https://www.xterranation.org/index.php?threads/agm-battery-shortages.9760/
+- **t559**: "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t788**: "Coolant leak", 2011-11-03. https://www.xterranation.org/index.php?threads/coolant-leak.222/
+- **t3086**: "Battery shopping for my 2nd gen (ahem...Frontier)", 2014-11-15. https://www.xterranation.org/index.php?threads/battery-shopping-for-my-2nd-gen-ahem-frontier.6139/
+- **t3218**: "Fuel Mielage on the Pro-4X vs. 2nd Gen 2WD", 2011-12-16. https://www.xterranation.org/index.php?threads/fuel-mielage-on-the-pro-4x-vs-2nd-gen-2wd.566/
 

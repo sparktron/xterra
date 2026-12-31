@@ -8,6 +8,7 @@ applies_to:
   years:
   - 2000
   - 2001
+  - 2004
   trims:
   - X
   - XE
@@ -20,21 +21,24 @@ tools: []
 parts: []
 sources:
 - t1424
+- t2062
 - t2183
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 14
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
 
 # Reference Gear ratios by tire size (General)
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -43,6 +47,22 @@ verification:
 [Partial] Check the door jamb sticker to identify if you have 4.90 gears or 4.63 gears. [t2183]
 
 Note that 31-inch tires were previously run before upgrading to 33s. [t1424]
+
+[Partial] Identifies the original factory gear ratios for V6 engines paired with approximately 29-inch tires, serving as a baseline for re-gearing calculations. [t2062]
+
+Calculates the necessary reduction in RPM when upgrading to 35-inch tires, suggesting a target gear ratio of approximately 5.6 for vehicles starting with 4.63 diffs. [t2062]
+
+[Partial] Defines the maximum gear ratio capability of the R200 rear axle, distinguishing it from other options like the H233B. [t2062]
+
+[Partial] Establishes the higher gear ratio limit for the H233B axle, indicating its suitability for larger tires compared to the R200. [t2062]
+
+Provides a comparison showing that 5.13 gears with 35-inch tires offer similar performance characteristics to 4.90 gears with 32.5-inch tires. [t2062]
+
+Highlights a specific Toyota rear axle configuration that allows for an electronic locker without requiring front differential re-gearing, assuming a 4.9 starting point. [t2062]
+
+Describes a modification path for converting a heavy-duty Dana axle from an Isuzu Rodeo to standard Dana specifications using specific bearings and seals. [t2062]
+
+Identifies available locker types, including ARB selectable lockers and Eaton E-Lockers, compatible with popular aftermarket axle swaps. [t2062]
 
 ## Procedure
 
@@ -56,12 +76,26 @@ _Procedure reported by [t2183]._
 
 <details><summary>Alternate procedure [t1424] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Note that 31-inch tires were previously run before upgrading to 33s.
 
 </details>
 
 ## Specifications
 
+- **Equivalent setup A**: 5.13s with 35s [t2062] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Equivalent setup B**: 4.90s with 32.5s [t2062] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **H233B maximum gear ratio**: 5.88 [t2062] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **OEM tire size setup**: ~ 29" tires [t2062] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **R200 maximum gear ratio**: 5.13 [t2062] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Required reduction percentage**: ~ 21% reduction [t2062] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Stock gear ratio for XE I4 engine**: 4.875 [t2183] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Stock gear ratio for XE V6 with Limited Slip/Off-Road package**: 4.90 [t2183] ([Partial] [Unverified] single report)
@@ -73,14 +107,24 @@ _Procedure reported by [t2183]._
 
 - A sticker on the door panel or under the hood indicates the ratio. [t2183]
 - The transfer case gears are independent and do not need to match the diffs. [t2183]
+- [Partial] Stock gearing is optimized for approximately 29-inch tires on 2000-2001 models. [t2062]
+- A 4.63 starting differential should be regeared to approximately 5.6 for 35-inch tires. [t2062]
+- [Partial] The R200 axle has a maximum gear ratio limit of 5.13, which may constrain upgrades to larger tires compared to other axles. [t2062]
+- [Partial] The H233B axle supports a maximum gear ratio of 5.88, offering more flexibility for large tire applications than the R200. [t2062]
+- Running 5.13 gears on 35-inch tires provides a similar RPM sweet spot as running 4.90 gears on 32.5-inch tires. [t2062]
+- A Toyota rear axle with 4.88 gears can be used with an electronic locker while matching a front differential with 4.9 gears. [t2062]
+- The Rodeo Dana 44 comes with a Dana 60 pinion in a 44 housing. [t2062]
+- [Partial] Conversion to standard 44 gears requires specific bearings and seals available from Independent4x.com. [t2062]
+- ARB is noted as the primary option for selectable lockers across various axle makes. [t2062]
 
 ## Diagrams (links only)
 
-- http://i155.photobucket.com/albums/s298/rokdaddy_bucket/IMG_0262_zpsf253a694.jpg [t2183]
+- [Partial] http://i155.photobucket.com/albums/s298/rokdaddy_bucket/IMG_0262_zpsf253a694.jpg [t2183]
 - http://i155.photobucket.com/albums/s298/rokdaddy_bucket/IMG_0263_zps93ca15d6.jpg [t2183]
 
 ## Source attributions
 
-- **t1424**: ThompsonXterra, "33s no BL", 2015-09-30. https://www.xterranation.org/index.php?threads/33s-no-bl.7230/
-- **t2183**: ChiXterra, "Re-gear?", 2012-02-15. https://www.xterranation.org/index.php?threads/re-gear.1009/
+- **t1424**: "33s no BL", 2015-09-30. https://www.xterranation.org/index.php?threads/33s-no-bl.7230/
+- **t2062**: "Other rear Axle options?", 2013-10-19. https://www.xterranation.org/index.php?threads/other-rear-axle-options.4247/
+- **t2183**: "Re-gear?", 2012-02-15. https://www.xterranation.org/index.php?threads/re-gear.1009/
 

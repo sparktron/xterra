@@ -22,8 +22,8 @@ verification:
   reviewed_items: 0
   partial_items: 1
   partial_fields: []
-  unconfirmed_safety_values: 2
-  withheld_items: 2
+  unconfirmed_safety_values: 0
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -32,27 +32,18 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
-
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
-[Partial] [Unverified value] Determine if the oil filter is being changed to use either 5 and 1/8 quarts or 5 3/8 quarts. [t3095]
-
-## Specifications
-
-- **Oil capacity with filter**: 5 3/8 qt [t3095] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Oil capacity without filter**: 5 1/8 qt [t3095] ([Unverified] single report)
-  - Comparison: owner-reported value.
+_No verified summary yet._
 
 ## Diagrams (links only)
 
 - https://lh5.googleusercontent.com/-WpNu5JWLcbE/Ub6KTctlPbI/AAAAAAAABgc/xtv7Ir8Auaw/s720/bsoilrep.png [t3095]
-- https://lh6.googleusercontent.com/-vkdLK2cWsG4/UQyGvuffQWI/AAAAAAAABOg/rERJUu9mznY/s720/blackstone.png [t3095]
+- [Partial] https://lh6.googleusercontent.com/-vkdLK2cWsG4/UQyGvuffQWI/AAAAAAAABOg/rERJUu9mznY/s720/blackstone.png [t3095]
 
 ## Source attributions
 
-- **t3095**: xterror04, "What oil do you use?", 2013-03-26. https://www.xterranation.org/index.php?threads/what-oil-do-you-use.3177/
+- **t3095**: "What oil do you use?", 2013-03-26. https://www.xterranation.org/index.php?threads/what-oil-do-you-use.3177/
 

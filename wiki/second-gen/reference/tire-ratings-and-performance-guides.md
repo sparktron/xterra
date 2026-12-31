@@ -23,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -49,21 +49,14 @@ _Procedure reported by [t203]._
 
 ## Specifications
 
-- **Tire size format**: 265/75R16 or 33" 15R 12.50 [t203] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tire size format (alternative)**: 33" 15R 12.50 [t203] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tire size format (Load Range E)**: (32x12.50R16) Load Range E [t203] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Tire weight per unit**: 53lbs [t203] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 
-- http://i155.photobucket.com/albums/s296/tomtom63/April%20Fools%20Run/100_3043.jpg [t203]
-- http://t2.gstatic.com/images?q=tbn:ANd9GcTEChesLQdaHUT6FRijmgx0osCI-sDtbfruaRZ7NBqES4uyUHqd [t203]
+- [Partial] http://i155.photobucket.com/albums/s296/tomtom63/April%20Fools%20Run/100_3043.jpg [t203]
 
 ## Source attributions
 
-- **t203**: drbandkgb, "Rating tires - Gen 2", 2011-10-27. https://www.xterranation.org/index.php?threads/rating-tires-gen-2.36/
+- **t203**: "Rating tires - Gen 2", 2011-10-27. https://www.xterranation.org/index.php?threads/rating-tires-gen-2.36/
 

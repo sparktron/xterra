@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -37,15 +37,6 @@ verification:
 ## Summary
 
 [Partial] Install the SPC upper control arm bushings to match OE width specifications. [t268]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Install the SPC upper control arm (UCA) bushings in place of stock units.
-2. Ensure the tubular design matches OE width specifications.
-
-_Procedure reported by [t268]._
 
 ## Source attributions
 

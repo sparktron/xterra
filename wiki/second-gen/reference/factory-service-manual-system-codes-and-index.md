@@ -58,5 +58,5 @@ _Procedure reported by [t293]._
 
 ## Source attributions
 
-- **t293**: drbandkgb, "Factory service manuals", 2011-10-28. https://www.xterranation.org/index.php?threads/factory-service-manuals.49/
+- **t293**: "Factory service manuals", 2011-10-28. https://www.xterranation.org/index.php?threads/factory-service-manuals.49/
 

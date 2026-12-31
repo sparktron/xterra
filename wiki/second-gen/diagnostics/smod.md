@@ -12,16 +12,17 @@ applies_to:
   - 2008
   - 2009
   trims:
-  - 4x4
   - S
   - SE
   - X
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform: []
 difficulty: null
 est_time: ~10 days downtime or less with independent mechanic
-tools: []
+tools:
+- ScanGauge for monitoring transmission temperatures
 parts:
 - name: Aftermarket radiator
   oem_part_no: ''
@@ -29,28 +30,36 @@ parts:
   oem_part_no: ''
 - name: Radiator (check part number to avoid 'old' versions)
   oem_part_no: ''
+- name: SMOD radiator
+  oem_part_no: ''
 sources:
 - t23
 - t24
 - t27
 - t63
 - t124
+- t302
 - t335
 - t501
+- t511
+- t530
+- t668
+- t679
 - t682
 - t787
 - t804
 - t883
-confidence: community-consensus
+- t3094
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 2
-  partial_items: 21
+  reviewed_items: 4
+  partial_items: 41
   partial_fields:
   - applies_to
   - est_time
   unconfirmed_safety_values: 0
-  withheld_items: 14
+  withheld_items: 25
   pending_safety_values: 0
 ---
 -->
@@ -58,6 +67,8 @@ verification:
 # SMOD radiator transmission cooler failure
 
 > **Guide for this job:** [SMOD radiator transmission cooler failure](../vehicle/guides/smod.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -75,13 +86,30 @@ Replace the radiator if the vehicle has experienced an SMOD event. [t682]
 
 Check the fender's spring cap while verifying the lever-style radiator cap. [t335]
 
-Check transmission fluid level and inspect radiator for contamination or mixed fluids. [t804]
+Look at the transmission fluid, then open the radiator and coolant reservoir to see whether the fluids have mixed into a pink milkshake. [t804]
 
 [Partial] Listen for shuddering or jarring shifts that feel like Rumble strips on the road. [t804]
 
 [Partial] Replace the radiator to prevent overheating and potential damage from the SMOD system. [t63]
 
 [Partial] Check the color of the fluid in the radiator to diagnose a transmission cooler failure. [t124]
+
+[Partial] Identifies the 'strawberry milkshake' condition where failed solder joints in the internal transmission cooler allow coolant to mix with ATF, causing slip-like symptoms. [t679]
+
+[Partial] Identifies that the problematic SMOD radiator design was still in use during the 2010 model year, while 2011 models generally feature an improved version. [t302]
+
+[Partial] Evaluates the common failure of integrated transmission coolers within the radiator, recommending replacement over bypassing for sustained reliability during towing or mountain driving. [t511]
+
+[Partial] Documents symptoms of occasional slipping or bucking during shifts in vehicles equipped with SMOD coolers, noting that failure is eventual despite variable timelines. [t530]
+
+## Symptoms / When you need this
+
+- Rumbling noise under acceleration at highway speeds [t668]
+- Transmission feels like it is slipping for a second [t679]
+- Vehicle feels like it falls on itself momentarily [t679]
+- Issue occurs intermittently during driving [t679]
+- [Partial] Coolant mixed with transmission fluid in the SMOD cooler [t3094]
+- [Partial] Concerns regarding transmission cooler failure known as the 'strawberry milkshake' problem [t302]
 
 ## Procedure
 
@@ -94,12 +122,16 @@ _Procedure reported by [t23]._
 
 <details><summary>Alternate procedure [t682] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Replace the radiator if the vehicle has experienced an SMOD event.
 2. [Partial] Install an aftermarket unit after performing a cooling line bypass.
 
 </details>
 
 <details><summary>Alternate procedure [t501] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Check the Nissan part number stamped on top of the radiator to confirm if it is a known affected unit.
 2. Inspect the overflow tank, radiator, and transmission fluid for signs of frothy contamination resembling strawberry milkshake.
@@ -108,12 +140,16 @@ _Procedure reported by [t23]._
 
 <details><summary>Alternate procedure [t787] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Inspect the radiator for signs of corrosion.
 2. Check if coolant is leaking into the transmission.
 
 </details>
 
 <details><summary>Alternate procedure [t335] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Check the coolant tank on the fender to ensure it has a cap with a spring.
 2. Verify that the radiator itself uses a lever-style cap without a spring.
@@ -122,12 +158,16 @@ _Procedure reported by [t23]._
 
 <details><summary>Alternate procedure [t804] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Check the transmission fluid level to see if it is low.
 2. Inspect the radiator for signs of contamination or mixed fluids.
 
 </details>
 
 <details><summary>Alternate procedure [t124] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Check the color of the fluid in the radiator.
 2. If the fluid is pinkish, diagnose a SMOD issue where the transmission cooler has failed.
@@ -136,21 +176,35 @@ _Procedure reported by [t23]._
 
 <details><summary>Alternate procedure [t804] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Listen for shuddering or jarring shifts while driving.
 
 </details>
 
 <details><summary>Alternate procedure [t63] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Replace the radiator to prevent overheating and potential damage from the SMOD system.
 
 </details>
+
+## Tools
+
+- ScanGauge for monitoring transmission temperatures [t511]
 
 ## Parts
 
 - [Partial] Aftermarket radiator [t682]
 - [Partial] Cooling lines, bypass [t682]
 - Radiator, check part number to avoid 'old' versions: Ensure it is not an older design version if replacing after initial repair [t24]
+- SMOD radiator: Associated with the strawberry milkshake issue in 2010 models [t302]
+
+## Specifications
+
+- **Extended warranty mileage limit**: 80,000 miles [t679] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -171,6 +225,16 @@ _Procedure reported by [t23]._
 - Consider doing it before warranty expires or when mileage is low, as waiting too long might risk the transmission failing after coverage ends. [t883]
 - Note that water intrusion in the transmission may have occurred either before or after this preventative measure. [t63]
 - [Partial] Use this check to determine if the transmission itself is toast or just overheated by bad coolant flow. [t124]
+- [Partial] Check the radiator for strawberry-colored fluid to confirm SMOD presence. [t668]
+- Check transmission fluid color; milky appearance indicates coolant contamination. [t679]
+- Normal fluid should appear red or brownish oil. [t679]
+- [Partial] Consider a bypass modification and new radiator replacement for high-mileage vehicles to prevent recurrence. [t679]
+- This condition generally appears at the 100k mile mark and can be bypassed easily. [t3094]
+- Some very early 2011 production vehicles may still contain the older problematic radiators before the switch occurred. [t302]
+- Bypassing the radiator cooler is a temporary fix; replacing the radiator is the best long-term solution. [t511]
+- Liquid-to-liquid cooling is more efficient than liquid-to-air designs. [t511]
+- Transmission issues may last from 4 days to over 4 years before eventual failure occurs. [t530]
+- [Partial] A transmission swap is estimated to be one-third the cost of a rebuild. [t530]
 
 ## Common mistakes
 
@@ -179,29 +243,33 @@ _Procedure reported by [t23]._
 - [Partial] Installing a new transmission without addressing potential SMOD-related overheating issues first. [t63]
 - [Partial] Assuming a pinkish fluid means only one problem exists when it signals SMOD failure. [t124]
 - [Partial] Ignoring radiator fluid color entirely before blaming other components for heat-related issues. [t124]
+- [Partial] Avoid taking vehicles with these symptoms on distant off-road events until reliability is confirmed. [t530]
 
 ## Diagrams (links only)
 
-- [image: http://i1034.photobucket.com/albums/a424/dutch169/Xtrerra/IMG_20130708_211725_zpscaed073b.jpg] [t804]
-- [image: http://i1034.photobucket.com/albums/a424/dutch169/Xtrerra/IMG_20130708_211743_zps37eab9c7.jpg] [t804]
-- [image: https://www.xterranation.org/data/attachments/17/17790-89d8d962c24ccd98e30a8709dbd2707b.jpg] [t335]
-- [image: https://www.xterranation.org/data/attachments/17/17791-9446834584471bb234442e8c2a0dbdf8.jpg] [t335]
-- http://wot.motortrend.com/2005-10-nissan-truck-suv-owners-plagued-by-transmission-failures-111579.html [t787]
-- http://www.carcomplaints.com/Nissan/Xterra/2005/transmission/radiator_causes_transmission_failure.shtml [t787]
-- https://trade.mechanic.com.au/wsimages/icons/apple-icon-57x57.png [t27]
+- [Partial] http://i1034.photobucket.com/albums/a424/dutch169/Xtrerra/IMG_20130708_211725_zpscaed073b.jpg [t804]
+- [Partial] http://i1034.photobucket.com/albums/a424/dutch169/Xtrerra/IMG_20130708_211743_zps37eab9c7.jpg [t804]
 - https://www.mechanic.com.au/images/dmImage/StandardImage/Nissan-trans-11.jpg [t27]
+- https://www.xterranation.org/data/attachments/17/17790-89d8d962c24ccd98e30a8709dbd2707b.jpg [t335]
+- https://www.xterranation.org/data/attachments/17/17791-9446834584471bb234442e8c2a0dbdf8.jpg [t335]
 
 ## Source attributions
 
-- **t23**: xmedicG, "Radiator/Trans Issues ... Collection of Salient Threads", 2010-11-08. https://www.thenewx.org/threads/radiator-trans-issues-collection-of-salient-threads.36132/
-- **t24**: Killswitch, "SMOD Hit List - Year, Mileage, User and Outcome", 2013-03-14. https://www.thenewx.org/threads/smod-hit-list-year-mileage-user-and-outcome.62655/
-- **t27**: GringoRubio, "List of Calsonic Radiator Part Numbers Associated with SMOD", 2021-03-06. https://www.thenewx.org/threads/list-of-calsonic-radiator-part-numbers-associated-with-smod.220778/
-- **t63**: huntxterra, "Advice on repladcing SMOD  transmission with Used Junkyard Tranny", 2023-03-08. https://www.xterranation.org/index.php?threads/advice-on-repladcing-smod-transmission-with-used-junkyard-tranny.10885/
-- **t124**: The1Kraken, "Loss of Gears…", 2024-06-28. https://www.xterranation.org/index.php?threads/loss-of-gears%E2%80%A6.11216/
-- **t335**: Ishmillion27, "Overheating", 2021-07-18. https://www.xterranation.org/index.php?threads/overheating.10179/
-- **t501**: Just a Hunter, "Radiators,  Antifreeze & Strawberry Milkshake Of Death (SMOD)", 2019-08-24. https://www.xterranation.org/index.php?threads/radiators-antifreeze-strawberry-milkshake-of-death-smod.9018/
-- **t682**: Off Trail, "2006 SE - Replace Auto or Convert to Manual?", 2014-10-15. https://www.xterranation.org/index.php?threads/2006-se-replace-auto-or-convert-to-manual.6031/
-- **t787**: kat_black181, "goodbye forever nissan. royally po'ed...", 2012-08-10. https://www.xterranation.org/index.php?threads/goodbye-forever-nissan-royally-poed.2101/
-- **t804**: Dutch169, "Latest Victim", 2013-07-08. https://www.xterranation.org/index.php?threads/latest-victim.3751/
-- **t883**: Xterradude05, "Possible Transmission problems...", 2011-10-30. https://www.xterranation.org/index.php?threads/possible-transmission-problems.104/
+- **t23**: "Radiator/Trans Issues ... Collection of Salient Threads", 2010-11-08. https://www.thenewx.org/threads/radiator-trans-issues-collection-of-salient-threads.36132/
+- **t24**: "SMOD Hit List - Year, Mileage, User and Outcome", 2013-03-14. https://www.thenewx.org/threads/smod-hit-list-year-mileage-user-and-outcome.62655/
+- **t27**: "List of Calsonic Radiator Part Numbers Associated with SMOD", 2021-03-06. https://www.thenewx.org/threads/list-of-calsonic-radiator-part-numbers-associated-with-smod.220778/
+- **t63**: "Advice on repladcing SMOD  transmission with Used Junkyard Tranny", 2023-03-08. https://www.xterranation.org/index.php?threads/advice-on-repladcing-smod-transmission-with-used-junkyard-tranny.10885/
+- **t124**: "Loss of Gears…", 2024-06-28. https://www.xterranation.org/index.php?threads/loss-of-gears%E2%80%A6.11216/
+- **t302**: "strawberry milkshake", 2023-02-28. https://www.xterranation.org/index.php?threads/strawberry-milkshake.10879/
+- **t335**: "Overheating", 2021-07-18. https://www.xterranation.org/index.php?threads/overheating.10179/
+- **t501**: "Radiators,  Antifreeze & Strawberry Milkshake Of Death (SMOD)", 2019-08-24. https://www.xterranation.org/index.php?threads/radiators-antifreeze-strawberry-milkshake-of-death-smod.9018/
+- **t511**: "Atf Cooling", 2020-06-04. https://www.xterranation.org/index.php?threads/atf-cooling.9552/
+- **t530**: "Transmission Fitment", 2020-02-29. https://www.xterranation.org/index.php?threads/transmission-fitment.9409/
+- **t668**: "2005 X-Terra SE - rumbling when pressing gas pedal", 2015-12-09. https://www.xterranation.org/index.php?threads/2005-x-terra-se-rumbling-when-pressing-gas-pedal.7378/
+- **t679**: "Something fishy going on", 2014-11-17. https://www.xterranation.org/index.php?threads/something-fishy-going-on.6146/
+- **t682**: "2006 SE - Replace Auto or Convert to Manual?", 2014-10-15. https://www.xterranation.org/index.php?threads/2006-se-replace-auto-or-convert-to-manual.6031/
+- **t787**: "goodbye forever nissan. royally po'ed...", 2012-08-10. https://www.xterranation.org/index.php?threads/goodbye-forever-nissan-royally-poed.2101/
+- **t804**: "Latest Victim", 2013-07-08. https://www.xterranation.org/index.php?threads/latest-victim.3751/
+- **t883**: "Possible Transmission problems...", 2011-10-30. https://www.xterranation.org/index.php?threads/possible-transmission-problems.104/
+- **t3094**: "Buying Help!!!", 2014-03-16. https://www.xterranation.org/index.php?threads/buying-help.4978/
 

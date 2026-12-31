@@ -55,5 +55,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1146**: triangles, "Steering wheel interchange for a first gen Xterra?", 2023-06-15. https://www.xterranation.org/index.php?threads/steering-wheel-interchange-for-a-first-gen-xterra.10962/
+- **t1146**: "Steering wheel interchange for a first gen Xterra?", 2023-06-15. https://www.xterranation.org/index.php?threads/steering-wheel-interchange-for-a-first-gen-xterra.10962/
 

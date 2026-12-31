@@ -16,18 +16,16 @@ tools: []
 parts:
 - name: Cat5 cable
   oem_part_no: ''
-- name: Speaker wire
-  oem_part_no: ''
 sources:
 - t905
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -45,9 +43,8 @@ verification:
 ## Parts
 
 - Cat5 cable: 24ga [t905]
-- [Partial] Speaker wire: Approx .5" diameter, ~9-10 strands [t905]
 
 ## Source attributions
 
-- **t905**: emtmark, "The big light up", 2015-09-15. https://www.xterranation.org/index.php?threads/the-big-light-up.7187/
+- **t905**: "The big light up", 2015-09-15. https://www.xterranation.org/index.php?threads/the-big-light-up.7187/
 

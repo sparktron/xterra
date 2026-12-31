@@ -6,8 +6,7 @@ generation: second-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - CoverKing
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -20,10 +19,9 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -38,7 +36,7 @@ verification:
 
 ## Summary
 
-Mount the rear hatch or window panel, then secure the mount bolts with wing nuts. [t231]
+The owner fitted wing nuts to the MOLLE panel's mounting bolts so the panel comes off easily to reach things stored between it and the window. [t231]
 
 ## Procedure
 
@@ -51,5 +49,5 @@ _Procedure reported by [t231]._
 
 ## Source attributions
 
-- **t231**: emtmark, "Molle mania", 2015-09-15. https://www.xterranation.org/index.php?threads/molle-mania.7188/
+- **t231**: "Molle mania", 2015-09-15. https://www.xterranation.org/index.php?threads/molle-mania.7188/
 

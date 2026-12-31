@@ -19,11 +19,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 2
-  partial_items: 2
+  reviewed_items: 0
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -32,13 +32,11 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
-
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
-[Partial] [Unverified value] Torque the front swaybar mounting brackets to 96 ft-lbs, then remove and torque the connecting rod to 62 ft-lbs. [t73]
+_No verified summary yet._
 
 ## Tips & gotchas
 
@@ -46,5 +44,5 @@ verification:
 
 ## Source attributions
 
-- **t73**: Just a Hunter, "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
+- **t73**: "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
 

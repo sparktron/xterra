@@ -61,5 +61,5 @@ _Procedure reported by [t499]._
 
 ## Source attributions
 
-- **t499**: Gen X, "Brake Upgrade", 2020-03-29. https://www.xterranation.org/index.php?threads/brake-upgrade.9435/
+- **t499**: "Brake Upgrade", 2020-03-29. https://www.xterranation.org/index.php?threads/brake-upgrade.9435/
 

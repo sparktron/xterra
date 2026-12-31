@@ -56,5 +56,5 @@ _Procedure reported by [t490]._
 
 ## Source attributions
 
-- **t490**: CocoLoco74, "Radiator replacement, is it wise to add additive water wetter?", 2020-12-31. https://www.xterranation.org/index.php?threads/radiator-replacement-is-it-wise-to-add-additive-water-wetter.9848/
+- **t490**: "Radiator replacement, is it wise to add additive water wetter?", 2020-12-31. https://www.xterranation.org/index.php?threads/radiator-replacement-is-it-wise-to-add-additive-water-wetter.9848/
 

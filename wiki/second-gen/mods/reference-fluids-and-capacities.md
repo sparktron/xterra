@@ -39,5 +39,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t185**: xyoverland, "Nismo releasing front and rear bumpers for the Xterra", 2021-09-25. https://www.xterranation.org/index.php?threads/nismo-releasing-front-and-rear-bumpers-for-the-xterra.10278/
+- **t185**: "Nismo releasing front and rear bumpers for the Xterra", 2021-09-25. https://www.xterranation.org/index.php?threads/nismo-releasing-front-and-rear-bumpers-for-the-xterra.10278/
 

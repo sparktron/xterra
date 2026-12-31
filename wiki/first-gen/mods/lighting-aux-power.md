@@ -8,12 +8,17 @@ applies_to:
   years:
   - 2000
   - 2001
+  - 2002
+  - 2003
   - 2004
-  trims: []
+  trims:
+  - SE
+  - X
   engine: []
   drivetrain: []
-shared_platform: []
-difficulty: null
+shared_platform:
+- Frontier
+difficulty: 2
 est_time: 35 hours total, 8-9 on day one, ~10 each for days two/three, ~6 on day four
 tools:
 - Phillips head screwdriver
@@ -22,6 +27,8 @@ tools:
 - Aluminum foil
 - Razor knife
 - Gloves
+- Phillips head screwdriver
+- Flat head screwdriver
 - Sandpaper/Pads (120, 200 grits)
 - Lint free cloth
 - Mineral spirits
@@ -33,9 +40,8 @@ tools:
 - Zip tie
 - Nylon spacer
 - 8mm ratcheting wrench
-- Step drill (up to 1-3/8 inch capacity)
+- Phillips head screw driver
 - Drill (step drill recommended)
-- 18 gauge wire
 - Soldering iron & solder
 - Multimeter or continuity tester
 - Heat shrink tube
@@ -43,22 +49,98 @@ tools:
 - Smartphone
 - Diagonal cutters or industrial toenail clippers
 - Waterproof plug
+- T-taps or wire tap connectors
+- Screw driver
+- Wire strippers
+- Electrical tape
+- Wire cutters
+- Electrical tape
+- Volt meter
+- Screwdriver
+- Small drill bit (larger than zip ties)
+- Heat shrink tubing
+- T-connectors
+- Wire loom
+- Zip ties
+- Double sided foam tape
+- Volt meter
+- Drill
+- Plastic sheeting (for headliner protection)
+- Silicone sealant
+- FSM wiring schematics
+- Wire splicing tools
+- Drill
+- Test light or multimeter
+- Pick or awl
+- Pull string
+- Coat hanger (optional)
+- Drill
+- Cutting tool for foam and metal
+- Heat shrink or electrical tape
+- Black silicone sealant
+- Drill
+- Cutting tool for foam insulation
+- Drill
+- Cutting tool for foam insulation
+- Heat shrink or electrical tape
+- Black silicone sealant
+- Continuity tester
+- Tools required to open dash and mount components (specific tools not listed)
+- Drill
+- Thor hammer
+- Crimper
+- Wire cutter
+- Wire stripper
+- Soldering iron
+- Fuse tap
 parts:
-- name: 18 ga wire
+- name: 11 inch LED light bar
   oem_part_no: ''
 - name: 18' Coax cable
   oem_part_no: ''
 - name: 2-inch main screen
   oem_part_no: ''
-- name: 4 Zip ties (approx 4mm)
+- name: 20 in light bar
+  oem_part_no: ''
+- name: 32" 180W LED Light Bar (Dual Row)
+  oem_part_no: ''
+- name: 360° LED bulbs
+  oem_part_no: ''
+- name: 4-pin trailer harness wires
   oem_part_no: ''
 - name: 4ft Firestik antenna
   oem_part_no: ''
+- name: 5 1/4 inch circular speakers
+  oem_part_no: ''
+- name: 5000K bulbs
+  oem_part_no: ''
 - name: 6-way switching panel
+  oem_part_no: ''
+- name: 6x9 inch speaker
+  oem_part_no: ''
+- name: 6x9 inch speakers
+  oem_part_no: ''
+- name: 7 Circuit Weather Proof Box (Painless)
+  oem_part_no: ''
+- name: Aftermarket third brake light
   oem_part_no: ''
 - name: AWL's Venom Interior Light Bar
   oem_part_no: ''
+- name: Beam Pattern
+  oem_part_no: ''
+- name: BI-Xenon projectors with shrouds
+  oem_part_no: ''
+- name: Blade connectors
+  oem_part_no: ''
+- name: Blue Sea Blade Fuse Block
+  oem_part_no: ''
+- name: Blue-Red wire (Parking lamp circuit)
+  oem_part_no: ''
 - name: Butyl glue
+  oem_part_no: ''
+- name: Cabin toggle switch
+  oem_part_no: ''
+- name: Clear lens headlights (Euro style)
   oem_part_no: ''
 - name: COB LED Bar
   oem_part_no: ''
@@ -80,15 +162,65 @@ parts:
   oem_part_no: ''
 - name: Firestik Door Jam Mount
   oem_part_no: ''
+- name: Flex-a-lite 295 fan setup
+  oem_part_no: ''
+- name: Fog lights
+  oem_part_no: ''
+- name: Frontier Fenders and Hood
+  oem_part_no: ''
+- name: Frontier Headlight Assemblies
+  oem_part_no: ''
+- name: Fuse tap
+  oem_part_no: ''
+- name: Fused 12V power source
+  oem_part_no: ''
+- name: Heat shrink butt connectors
+  oem_part_no: ''
 - name: Heat shrink tube
+  oem_part_no: ''
+- name: Hella 500 lights
+  oem_part_no: ''
+- name: Hollow wall anchors
+  oem_part_no: ''
+- name: Hood switch (existing or pressure type)
+  oem_part_no: ''
+- name: LASFIT LED Headlight Kit
+  oem_part_no: LA9004HB1
+- name: LED Bar
+  oem_part_no: ''
+- name: LED Bar
+  oem_part_no: ''
+- name: LED Bar
+  oem_part_no: ''
+- name: LED lights (white, low draw high lumen)
+  oem_part_no: ''
+- name: License plate light with integrated 3rd brake light
+  oem_part_no: ''
+- name: Light up rocker switch
   oem_part_no: ''
 - name: Metal retaining plate
   oem_part_no: ''
 - name: Mic mount and radio mounting screws
   oem_part_no: ''
+- name: Morimoto Mini Stage III H1 kit
+  oem_part_no: ''
+- name: Mount Bar (4' by 1.5" angled)
+  oem_part_no: ''
 - name: Multimeter or continuity tester
   oem_part_no: ''
+- name: Nissan Mirror Kit with Compass & Temperature Display
+  oem_part_no: ''
+- name: Optional override switch
+  oem_part_no: ''
 - name: Orbit shrouds
+  oem_part_no: ''
+- name: Otrattw switches
+  oem_part_no: ''
+- name: OTRATTW switches
+  oem_part_no: ''
+- name: Overhead light circuit connection
+  oem_part_no: ''
+- name: Piggy-back fuse holder
   oem_part_no: ''
 - name: Power cord with fuse
   oem_part_no: ''
@@ -96,13 +228,21 @@ parts:
   oem_part_no: ''
 - name: Red rubber grommets
   oem_part_no: ''
+- name: Red wire with black stripe
+  oem_part_no: ''
+- name: Relay
+  oem_part_no: ''
+- name: Relay (if needed)
+  oem_part_no: ''
 - name: Relay harness
+  oem_part_no: ''
+- name: Rockford Fosgate subwoofer enclosure
+  oem_part_no: ''
+- name: Roof Rack Mounting Hardware
   oem_part_no: ''
 - name: Rustoleum High-Temp Flat Black
   oem_part_no: ''
 - name: Rustoleum PRO Flat Black
-  oem_part_no: ''
-- name: Rustoleum Professional Primer
   oem_part_no: ''
 - name: Sharpie marker
   oem_part_no: ''
@@ -110,41 +250,109 @@ parts:
   oem_part_no: ''
 - name: Soldering iron & solder
   oem_part_no: ''
+- name: Stainless steel Socket head cap screws
+  oem_part_no: ''
+- name: Switch
+  oem_part_no: ''
+- name: Switch/fused relay kit
+  oem_part_no: ''
+- name: T5 bulbs
+  oem_part_no: ''
+- name: Tap connector example
+  oem_part_no: '#64-3052'
+- name: Terminal block
+  oem_part_no: ''
 - name: Touch up paint
+  oem_part_no: ''
+- name: TranzIt Blue HF
+  oem_part_no: B00FRU5UNA
+- name: Turn signal indicator switch with extra ring dial switch
   oem_part_no: ''
 - name: Two-part epoxy
   oem_part_no: ''
 - name: Used headliner
   oem_part_no: ''
+- name: Waterproof horizontal connector
+  oem_part_no: 80100-7
+- name: Waterproof LED strip roll
+  oem_part_no: ''
+- name: Weather-Resistant Fuse Block w/ Relay (Black Rhino)
+  oem_part_no: ELE200022
+- name: Wire loom (plastic covering)
+  oem_part_no: ''
+- name: Wiring Harness
+  oem_part_no: ''
 sources:
 - t1045
+- t1158
+- t1161
+- t1163
+- t1170
 - t1220
+- t1396
+- t1398
+- t1399
 - t1400
+- t1401
+- t1496
 - t1497
+- t1601
+- t1602
 - t1607
 - t1609
+- t1670
+- t1781
+- t1785
+- t1789
+- t1790
+- t1794
+- t1832
+- t1847
 - t1851
+- t1949
+- t1956
+- t1959
 - t2097
+- t2102
+- t2108
+- t2110
+- t2112
 - t2114
+- t2132
+- t2134
+- t2225
 - t2226
 - t2227
+- t2232
+- t2237
+- t2288
+- t2323
+- t2324
 - t2327
+- t2328
+- t2330
+- t2331
 - t2332
 - t2333
+- t2338
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 77
+  reviewed_items: 12
+  partial_items: 316
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 0
-  withheld_items: 26
+  - difficulty
+  - shared_platform
+  unconfirmed_safety_values: 1
+  withheld_items: 196
   pending_safety_values: 0
 ---
 -->
 
 # Lighting and auxiliary wiring
+
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -159,8 +367,6 @@ verification:
 [Partial] Remove the main reflector, then take out its single holding screw before bending the tabs to free the metal hood. [t1851]
 
 [Partial] Sand the reflector with 120 grit sandpaper and follow up with 200 grit pads to smooth out the surface. [t1851]
-
-Apply a light coat of primer then spray on Rustoleum High-Temp Flat Black. [t1851]
 
 [Partial] Sand headlight bezels with 120 grit then prime, sand with 200 grit, and apply Rustoleum PRO flat black. [t1851]
 
@@ -208,7 +414,7 @@ Connect the antenna mount's dedicated negative terminal to a solid ground. [t222
 
 [Partial] Tap into a spare cigarette lighter outlet for power. [t2226]
 
-Tap into the factory RF amplifier and connect an 8-inch subwoofer with dual voice coils. [t1607]
+A local shop proposed tapping the factory Rockford Fosgate amplifier so the owner could keep the stock speakers and 8-inch subwoofer, though another member called that advice inaccurate. [t1607]
 
 [Partial] Swap the supplied Sylvania halogen bulbs for GE NHP burners and clean the headlight lenses. [t2227]
 
@@ -236,7 +442,7 @@ Install a Cobra dash cam system featuring two cameras. [t1400]
 
 [Partial] Select the desired view mode then choose between front, rear, or dual camera views. [t1400]
 
-Turn the main screen off to verify footage capture. [t1400]
+The main screen can be switched off while the dash cam keeps recording. [t1400]
 
 Drive the vehicle to check that speed camera alerts appear on the display. [t1400]
 
@@ -276,35 +482,144 @@ Mount a 3-foot FireStik antenna on an HD spring held in place by a Xoskel stainl
 
 Mount the CB radio in a storage box located between the front seats. [t2332]
 
+Enable fog lights to operate independently of headlights using T-taps or wire tap connectors, a screw driver, wire strippers, and electrical tape. [t1847]
+
+[Partial] Modify fog light wiring using wire cutters and electrical tape, verifying colors and using short HID bulbs to prevent housing melting. [t1847]
+
+[Partial] Locate, cut, and tape the red/black stripe wire, then tap it into the blue/red stripe wire from the 4-wire connector. [t1847]
+
+Modifies a rigid mount to fit a curved light bar by cutting the unit in half and lengthening slots, then installs it under the base of roof rack rails adjacent to the windshield. [t1789]
+
+Fabricates a custom bracket for a light bar and installs a centralized fuse panel and relay system within the headliner to minimize wire lengths and maintain a clean, dry environment. [t1789]
+
+[Partial] Mounts alley lights to the vehicle structure using hollow wall anchors with cut slots for tabs, secured by stainless steel socket head cap screws to prevent spinning during tightening. [t1789]
+
+[Partial] Install underhood LED lighting with interior rocker switch using T-connectors, wire loom, and heat shrink tubing to avoid electrical tape. [t2134]
+
+[Partial] The factory Fosgate 8" dual voice coil subwoofer replaces a rear speaker, using a capacitor on the hot line to act as a crossover for the 3" tweeter at 1 ohm. [t2328]
+
+Speakon connectors, non-shorting twist lock designs with four-pole or eight-pole versions, are recommended for quick subwoofer disconnects. [t2328]
+
+A shallow 6-inch deep truck box configuration houses a Kenwood 10-inch subwoofer, providing performance comparable to a larger Alpine 12-inch unit. [t2328]
+
+[Partial] A 6-inch subwoofer with a 3-inch thick magnet can be louder than a standard 12-inch subwoofer because magnet size is more critical to output. [t2328]
+
+[Partial] Retrofit Morimoto Mini Stage III H1 BI-Xenon projectors with 5000K bulbs into clear lens headlights for 2000-2004 Xterra models. [t1785]
+
+[Partial] Removes the factory Rockford Fosgate subwoofer enclosure to install a standard 6x9 inch speaker, utilizing existing body mounting points. [t1790]
+
+Recommends using 6x9 inch speakers for the rear doors to achieve superior low-end response compared to smaller circular units. [t1790]
+
+[Partial] Mount a curved light bar near the air dam by trimming, drilling, counter boring, and milling modified brackets with shortened bolts. [t1949]
+
+[Partial] Cut rusted metal behind the air dam above the driver's door, fabricate a sealing plate with a grommet hole, and route power lines through the cabin. [t1949]
+
+[Partial] Install removable roof light bar with waterproof connector using Hella 500 lights, a switch, and Waterproof horizontal connector 80100-7. [t1496]
+
+Override fog lights to stay on with high beams active by modifying the Red wire with black stripe and Blue-Red wire using a Fused 12V power source. [t2232]
+
+[Partial] Splice into the existing line to wire the electric fan for manual operation with a cabin toggle switch. [t2288]
+
+Swaps factory halogen bulbs for a direct-replacement LED kit to improve brightness and beam pattern without requiring vehicle modifications. [t1170]
+
+[Partial] Replaces stock Xterra headlight assemblies with Frontier units, requiring specific fender and hood modifications for proper fitment. [t1170]
+
+[Partial] Replace map, dome, brake, and reverse lights with LEDs, install LED bulbs in turn signal housings, and add load resistors to prevent hyper-flashing. [t1832]
+
+[Partial] Install the factory OEM fog light assembly and wire the fog lights to remain illuminated whenever the high beam switch is engaged. [t1832]
+
+[Partial] Adds a high-mounted third brake light by tapping the driver-side brake wire and grounding to an existing bolt behind the taillight assembly. [t1956]
+
+Mount the LED bar forward on the roof rack after the bend to avoid lighting up the cab interior. [t2102]
+
+[Partial] Mount the LED bar on the bumper between headlights or in the wetbox area further back than the airdam to minimize glare. [t2102]
+
+[Partial] Use a 40-inch single row bar with a 10° spot pattern for high-speed driving, considering a hood blackout and front bumper floods. [t2102]
+
+Describes a method to pass new wiring from the engine bay into the cabin by pulling a guide string through an existing or modified firewall grommet. [t2108]
+
+[Partial] Outlines common installation locations for aftermarket fuse boxes, such as the glove compartment or rear sub-trunk, to manage accessories like winches and light bars. [t2108]
+
+[Partial] Mounts a dual-row LED light bar between roof rails using an angled bar, routes power from the battery through the firewall to the cabin, and seals penetrations for weather protection. [t2330]
+
+[Partial] Guides the installation of power lines from the battery through the firewall into the A-pillar, detailing connection points for relays, switches, and final light bar integration. [t2330]
+
+Provides a sequential procedure for connecting the battery, routing wires through the firewall and A-pillar, installing quick disconnects, and sealing roof penetrations. [t2330]
+
+[Partial] Remove the front grille, apply multiple grades of polishing compounds, and spray a clear coat to restore clarity on faded headlight lenses. [t1399]
+
+Avoid installing HID bulbs directly into standard halogen housings without projectors, as this bad practice creates illegal configurations with safety hazards. [t1399]
+
+[Partial] Connects a CB radio to the vehicle electrical system using either the blower motor fuse as a source or a dedicated run directly to the battery for optimal audio quality. [t1781]
+
+[Partial] Guides the installation of a CB antenna by routing an 18-foot cable from the rear passenger tail light area into the dashboard, utilizing the rear hatch seal. [t1781]
+
+[Partial] Adds factory-style fog lights to vehicles equipped with unused two-wire plugs by installing a compatible turn signal stalk and relay. This modification enables fog light operation when the headlights are active. [t1158]
+
+[Partial] Add switched power under dash using piggy-back fuse holders to install auxiliary devices without running new wires from the battery. [t1794]
+
+[Partial] Select low-resistance speakers for head unit upgrades, using external amplifiers to maximize output and prevent damage from high current. [t1959]
+
+[Partial] Install the TranzIt Blue HF B00FRU5UNA with a 2A fuse rating by mounting the microphone first and positioning the main unit on top of the head unit. [t2112]
+
+[Partial] Install Flex-a-lite 295 electric fan with controller and override switch using marine grade heat shrink, ensuring support beyond the radiator core. [t2132]
+
+[Partial] Replace light switches using blade connectors without soldering by utilizing a crimper, wire cutter, wire stripper, OTRATTW switches, and the included wiring diagram. [t2225]
+
+[Partial] Wire a combined license plate and third brake light to the 4-pin trailer harness using green, brown, yellow, and white wires. [t2237]
+
+Install a waterproof LED strip roll in the rear hatch powered by the overhead light circuit connection using soldering. [t2324]
+
+[Partial] Remove the factory Rockford Fosgate amp, install an aftermarket speaker-level unit, connect the head unit harness, route output wires, and verify 2-ohm stability. [t2331]
+
+[Partial] Install Raptor-style grill lights using Frontier parts or custom mounts, considering drilling holes for flush LED lights since no direct fit snap-in kit exists. [t1163]
+
+[Partial] Disassemble the instrument cluster, sand the blue tint off the plastic gauge face, and install quality 360° LED bulbs for red backlighting. [t1398]
+
+[Partial] Custom modification required for climate control lights involves installing T5 bulbs that are approximately 1" tall. [t1398]
+
+Adds a dual-function gauge to monitor ambient temperature for freezing conditions and system voltage, improving situational awareness during operation. [t1601]
+
+Mounts a sealed clear lens LED light bar in the engine bay to provide illumination for maintenance or emergency breakdown scenarios. [t1601]
+
+Do not purchase BEAMTECH LED conversion headlight bulbs as they are not plug-and-play and the factory lock nut does not fit. [t1602]
+
+[Partial] Identifies the contents of a fog light starter kit including lights, brackets, harness, and an illuminated LED switch for installation on first-generation Xterra. [t2338]
+
+[Partial] Adds an 11-inch LED bar to the front bumper and a 20-inch bar to the roof rack, improving visibility with custom switch placement. [t1161]
+
+## Symptoms / When you need this
+
+- [Partial] Fog lights turn off when switching to high beams [t1847]
+- Lack of engine bay lighting makes late-night work difficult [t2134]
+- Desire for lights to activate automatically when the hood is opened [t2134]
+- [Partial] Need to eliminate glare for oncoming traffic [t1785]
+- Desire for improved low-end response in rear audio system [t1790]
+- [Partial] Stock speaker dimensions are 6x9 inches [t1790]
+- [Partial] Desire to protect wiring from moisture [t1496]
+- Fog lights automatically shut off when high beams are activated [t2232]
+- Inability to use fog lights and high beams simultaneously [t2232]
+- Need for increased airflow during trail driving or water crossings [t2288]
+- Desire for alternative headlight styling [t1170]
+- Need for cost-effective replacement options [t1170]
+- Spare tire obstructs the original equipment third brake light [t1956]
+- Original light is illegal or dangerous due to obstruction [t1956]
+- Difficulty routing wires through the passenger side firewall grommet [t2108]
+- Need to consolidate wiring for multiple accessories like CB radios, light bars, and winches [t2108]
+- Requirement to route auxiliary power through the vehicle firewall [t2330]
+- Vehicle lacks factory bumper lights despite having block-outs in the bumper [t1158]
+- Unused two-wire plugs found on the factory harness behind the bumper [t1158]
+- Desire for hands-free calling and music streaming without replacing the factory head unit [t2112]
+- Factory fan cracking around mounting points to the clutch [t2132]
+- Switches located in inconvenient positions [t2225]
+- Desire to upgrade switch style (ignition-like or large design) [t2225]
+- Third brake light flashes with only one turn signal when wired to a single signal wire [t2237]
+- Both signals cause the third brake light to flash simultaneously if both are tapped [t2237]
+- [Partial] Insufficient lighting in the rear cargo area when the hatch is open [t2324]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Mark two holes on each end of the light bar underside and a central hole for wires using a Sharpie.
-2. [Partial] Drill out those marked holes to match the size of four zip ties.
-3. [Partial] Clean the drilled areas on the hood to prevent rust buildup.
-4. [Partial] Apply touch-up paint over the cleaned spots.
-5. [Partial] Insert the four zip ties through the newly painted and dried holes in the hood structure.
-6. Feed the light wires into the outer holes where the zip ties are positioned.
-7. Secure the lights with included 3M tape and tighten the zip ties to lock them in place.
-8. Route the positive wire down along the passenger side of the hood structure.
-9. Run the ground wire down along the driver's side of the hood structure.
-10. Extend one power lead across the front of the hood from its respective side.
-11. Connect a corresponding ground wire across the front of the hood to meet the other side.
-12. Solder all connections together, tying hots and grounds into bundles.
-13. Unplug the hood sensor connector to isolate it for testing.
-14. Use a multimeter or continuity tester to identify which wire in the plug goes directly to ground by probing against an engine bay ground point.
-15. Identify the remaining wire as the active signal needed to complete the circuit when the hood opens.
-16. Tie that identified sensor wire to the main light ground using a tap splice.
-17. Connect the hot power lead from the lights directly to the battery, skipping a fuse for simplicity.
-18. Plug the previously removed hood sensor back into its connector securely.
-19. Test all electrical connections to ensure proper function.
-20. [Partial] Shrink heat wrap over every soldered and spliced connection point.
-21. [Partial] Tuck any excess wire length up inside the hood structure.
-
-_Procedure reported by [t1497]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-under-hood-lights-done-easy-and-cheap.7292/>_
-
-<details><summary>Alternate procedure [t1220] [Partial]</summary>
 
 1. Purchase two 450-strand fiber optic units (approx. 13 feet long) to cover the roof area.
 2. Acquire a used headliner from a junkyard as a backup in case of failure.
@@ -322,9 +637,11 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 14. [Partial] Hide all wiring connections behind interior trim panels so they are invisible when off.
 15. Mount the main fiber optic units behind the wheel wells, positioned near the rear cubbies.
 
-</details>
+_Procedure reported by [t1220]._
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Set the oven to 215 degrees Fahrenheit.
 2. [Partial] Place the headlight inside for exactly 15 minutes to soften the glue holding the lens.
@@ -334,7 +651,66 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 </details>
 
+<details><summary>Alternate procedure [t1847] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Locate the red/black stripe wire leading to the 2-wire connector.
+2. Cut the red/black stripe wire that goes into the wiring harness.
+3. Tape the end of the cut wire that connects to the wiring harness.
+4. Tap the end of the red/black stripe wire going to the connector into the blue/red stripe wire from the 4-wire connector.
+5. [Partial] Verify that fog lights can be turned on or off using the factory switch whenever parking or running lights are active.
+
+</details>
+
+<details><summary>Alternate procedure [t2331] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Remove the factory outboard amplifier from the audio system.
+2. Install an aftermarket amplifier capable of accepting speaker-level input.
+3. Connect the head unit harness to the speaker-level input terminals on the new amplifier.
+4. Route the speaker output wires from the amplifier to the vehicle speakers.
+5. Verify that the installed amplifier is 2-ohm stable if retaining factory speakers.
+
+</details>
+
+<details><summary>Alternate procedure [t1789] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Cut the rigid light bar mount in half.
+2. Lengthen the slots on the cut mount to allow spreading it wide enough for the curved bar.
+3. Tweak the holes repeatedly until they align with the light bar.
+4. Mount the modified assembly under the base of the roof rack rails by the windshield.
+
+</details>
+
+<details><summary>Alternate procedure [t1789] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Fabricate a custom bracket for the light bar and powder coat it in Textured black.
+2. Install the fuse panel and relays on the ceiling of the headliner.
+3. [Partial] Wire up the alley lights, rock lights, reverse lights, and bumper lights from the centralized panel.
+4. Fabricate the headliner to accommodate the fuse/relay panel and Otrattw switches.
+
+</details>
+
+<details><summary>Alternate procedure [t1161] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Mount an 11-inch LED light bar to the front of the vehicle.
+2. [Partial] Install a 20-inch LED light bar on the top front section of the roof rack.
+3. [Partial] Position the control button adjacent to the dimmer switch.
+4. [Partial] Crimp slip plugs by hand if they are prone to falling apart during installation.
+
+</details>
+
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the main reflector by unscrewing its aiming screw until loose, then gently pull it out.
 2. [Partial] Take a Phillips head to remove the single screw holding the metal hood over the old bulb on the back of the reflector.
@@ -344,6 +720,8 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Sand the reflector with 120 grit sandpaper to remove shine.
 2. [Partial] Follow up with 200 grit sanding pads to smooth out the surface for paint adhesion.
 3. Wipe down the sanded area with a lint-free cloth and mineral spirits to remove dust.
@@ -352,13 +730,27 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Use a Dremel with a spiral cutoff blade to remove the outer ring of the reflector housing.
 2. [Partial] Enlarge the hole for the projector stem until it is just over half an inch wide.
 3. [Partial] Ensure the surface inside the cutout is flat so the projector sits straight and level.
 
 </details>
 
+<details><summary>Alternate procedure [t2110] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Sand the mounting area on both the inside and outside of the truck body down to bare metal.
+2. Attach the antenna mount directly to the prepared body surface.
+3. Seal the exposed metal or apply paint to prevent corrosion.
+
+</details>
+
 <details><summary>Alternate procedure [t1045] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Run wiring from the battery to illuminate engine bay components.
 2. [Partial] Connect lights securely within the open engine compartment.
@@ -367,12 +759,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Sand the headlight bezels with 120 grit to remove shine.
 2. Prime, sand again with 200 grit, and apply Rustoleum PRO flat black paint.
 
 </details>
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Feed the projector's two wires through the hole left by removing the chrome cap during disassembly.
 2. Install the metal retaining plate provided with the kit to transfer pressure from the nut to the back of the reflector.
@@ -381,12 +777,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Align the projector perfectly level within the reflector housing.
 2. Position the solenoid and cutoff blade at the bottom of the projector bowl for correct light output direction.
 
 </details>
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Tighten the retaining nut to secure the projector in place.
 2. Install a plug on the end of the wires by shoving them through supplied red rubber grommets.
@@ -395,12 +795,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Insert the wires into the supplied plug until they click into place.
 2. Shove rubber pieces into the back of the plug to seal them up against elements.
 
 </details>
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Apply a small amount of two-part epoxy around the rim of an Orbit shroud.
 2. [Partial] Gently slide the shroud into place over the lens to ensure it never comes loose.
@@ -409,12 +813,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the front grill by inserting a long flat-head screwdriver into each of nine plastic clips.
 2. [Partial] Quarter-turn and pull out each clip to release the grill sections, then reinsert them into the gills if not immediately reinstalling.
 
 </details>
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the two 10mm bolts holding the headlight: one on top of the fender, the other in the upper inside corner.
 2. Pull the lower outside corner straight out to free the assembly.
@@ -423,12 +831,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the parking light and turn signal wiring stuck to the back of each headlight.
 2. [Partial] Relocate this relocated wiring to connect with the new HID assembly.
 
 </details>
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount the relay box to fire the ballasts, taking hot power from the battery.
 2. Remove the battery and airbox completely to access the best mounting surfaces behind them.
@@ -437,12 +849,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Locate the blue plug on the relay harness.
 2. Reverse the brown and blue wires within that connection to correct Nissan's wiring logic.
 
 </details>
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Reinstall the 10mm bolts to secure the headlight assembly.
 2. Use an 8mm ratcheting wrench or flat-head screwdriver for fine alignment.
@@ -451,12 +867,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1851] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the factory headlight reflector assembly.
 2. [Partial] Drill out or enlarge the hole in the back of the reflector to 1.5 inches using a step drill bit.
 
 </details>
 
 <details><summary>Alternate procedure [t1607] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Tap into the factory RF amplifier to power additional speakers.
 2. [Partial] Connect a new 8-inch subwoofer with dual voice coils (1-ohm total) to utilize both voice coil sections.
@@ -465,12 +885,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2227] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Swap the supplied Sylvania halogen bulbs for GE NHP (Night Hawk Performance) burners.
 2. [Partial] Clean the headlight lenses to maximize light output from the new bulbs.
 
 </details>
 
 <details><summary>Alternate procedure [t2327] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the radio in a location that allows for free antenna movement without obstructions like walls or light posts.
 2. [Partial] Connect the power cord with fuse to provide electricity.
@@ -479,12 +903,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1400] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a Cobra dash cam system featuring two cameras.
 2. [Partial] Mount one camera facing forward on the windshield.
 
 </details>
 
 <details><summary>Alternate procedure [t1400] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount a second camera facing the rear of the vehicle.
 2. [Partial] Connect both cameras to the main unit.
@@ -493,6 +921,8 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1400] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select the desired view mode on the unit.
 2. Choose between front, rear, or dual camera views.
 
@@ -500,19 +930,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1400] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Turn the main screen off to enable silent recording.
 2. Verify that footage is still being captured without visual feedback.
 
 </details>
 
-<details><summary>Alternate procedure [t1400] [Partial]</summary>
-
-1. Drive the vehicle to test system functionality.
-2. Check that speed camera alerts appear on the display.
-
-</details>
-
 <details><summary>Alternate procedure [t2332] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the antenna on the center of the roof for optimal transmission.
 2. [Partial] Ensure as much of the antenna extends above major structural elements as possible.
@@ -521,12 +948,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2332] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Tap into the vehicle's map lights or dome light power source.
 2. [Partial] Cut off the existing connector to access individual wires.
 
 </details>
 
 <details><summary>Alternate procedure [t2114] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install an LED-compatible electronic flasher relay to replace the factory load-based unit.
 2. [Partial] Ensure the new bulbs have built-in resistors or regulation if they are not plug-and-play.
@@ -535,12 +966,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2333] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Mount the bar from passengers A-pillar to drivers A-pillar.
 2. Arrange lights in a specific sequence: Red, Red, White, Red, White.
 
 </details>
 
 <details><summary>Alternate procedure [t1609] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Run power from the battery to a 30-amp relay.
 2. Connect the lights directly to the output of that relay.
@@ -549,12 +984,16 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1609] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Route a single harness through the firewall to reach higher up in the engine bay.
 2. Connect this harness into a waterproof plug to seal the entry point.
 
 </details>
 
 <details><summary>Alternate procedure [t2332] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the CB radio in a storage box located between the front seats.
 2. Run the antenna wire through the grommet behind the brake light to enter the cabin area.
@@ -563,12 +1002,34 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2332] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a 3-foot FireStik antenna on an HD spring.
 2. [Partial] Secure the assembly with a Xoskel stainless mount onto the factory roof rack.
 
 </details>
 
+<details><summary>Alternate procedure [t2323] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Install VLEDS.com 3157 Red LED bulbs in the tail lamp sockets.
+2. Verify that the brake lights illuminate and are brighter than stock incandescent bulbs.
+
+</details>
+
+<details><summary>Alternate procedure [t2102] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Mount the LED bar on the bumper between the headlights or in the wetbox area.
+2. Ensure the bar is positioned further back than the airdam to prevent glare on the windshield.
+
+</details>
+
 <details><summary>Alternate procedure [t2226] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Run a wire directly from the battery to power the radio.
 
@@ -576,11 +1037,15 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2226] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Tap into a fuse block located in the glove box for ignition power.
 
 </details>
 
 <details><summary>Alternate procedure [t2226] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Run a wire from the battery through the firewall behind the passenger side wheel well.
 
@@ -588,11 +1053,15 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2226] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Connect the antenna mount's dedicated negative terminal to a solid ground.
 
 </details>
 
 <details><summary>Alternate procedure [t2226] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Use a female-to-female bulkhead connector to allow easy removal of the antenna unit.
 
@@ -600,11 +1069,15 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2226] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Tap into a spare cigarette lighter outlet for power.
 
 </details>
 
 <details><summary>Alternate procedure [t2097] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the CB radio unit in a convenient location.
 
@@ -612,11 +1085,15 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2097] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the driver's side tail light assembly.
 
 </details>
 
 <details><summary>Alternate procedure [t2097] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Pull up some carpet to hide the coax cable run.
 
@@ -624,11 +1101,15 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2097] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Route the cable through the back area near the hatch.
 
 </details>
 
 <details><summary>Alternate procedure [t2097] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Run the cable through the rear driver's side door jam.
 
@@ -636,11 +1117,15 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2097] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Thread the cable behind the gas and brake pedals.
 
 </details>
 
 <details><summary>Alternate procedure [t2097] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Pass the cable through the center console.
 
@@ -648,11 +1133,15 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2097] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Connect the antenna to complete the installation.
 
 </details>
 
 <details><summary>Alternate procedure [t2332] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Drill pilot holes at least 1/32 inch smaller than the screw diameter (or use 1/16 inch).
 
@@ -660,11 +1149,15 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2332] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Use slightly larger stainless sheet metal screws to reuse existing stripped holes.
 
 </details>
 
 <details><summary>Alternate procedure [t2332] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the CB radio on a stock bracket located below the stereo.
 
@@ -672,17 +1165,23 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t2332] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Run the antenna wire through a grommet located behind the tail light.
 
 </details>
 
 <details><summary>Alternate procedure [t2332] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Split the CB antenna signal to feed an FM radio using a FireStik AR-1A splitter.
 
 </details>
 
 <details><summary>Alternate procedure [t2332] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount the CB radio in a storage box located between the front seats.
 
@@ -696,6 +1195,8 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 - Aluminum foil [t1851]
 - Razor knife [t1851]
 - Gloves [t1851]
+- [Partial] Phillips head screwdriver [t1851]
+- [Partial] Flat head screwdriver [t1851]
 - Sandpaper/Pads (120, 200 grits) [t1851]
 - Lint free cloth [t1851]
 - [Partial] Mineral spirits [t1851]
@@ -707,9 +1208,8 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 - Zip tie [t1851]
 - Nylon spacer [t1851]
 - 8mm ratcheting wrench [t1851]
-- Step drill (up to 1-3/8 inch capacity) [t1851]
+- Phillips head screw driver [t1851]
 - Drill (step drill recommended) [t1497]
-- 18 gauge wire [t1497]
 - Soldering iron & solder [t1497]
 - Multimeter or continuity tester [t1497]
 - Heat shrink tube [t1497]
@@ -717,17 +1217,77 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 - Smartphone [t1400]
 - [Partial] Diagonal cutters or industrial toenail clippers [t1220]
 - Waterproof plug [t1609]
+- T-taps or wire tap connectors [t1847]
+- Screw driver [t1847]
+- Wire strippers [t1847]
+- Electrical tape [t1847]
+- [Partial] Wire cutters [t1847]
+- Electrical tape [t1847]
+- Volt meter [t2134]
+- Screwdriver [t2134]
+- Small drill bit (larger than zip ties) [t2134]
+- [Partial] Heat shrink tubing [t2134]
+- [Partial] T-connectors [t2134]
+- [Partial] Wire loom [t2134]
+- [Partial] Zip ties [t2134]
+- [Partial] Double sided foam tape [t2134]
+- Volt meter [t2134]
+- [Partial] Drill [t1496]
+- [Partial] Plastic sheeting (for headliner protection) [t1496]
+- [Partial] Silicone sealant [t1496]
+- FSM wiring schematics [t2232]
+- [Partial] Wire splicing tools [t1956]
+- [Partial] Drill [t1956]
+- [Partial] Test light or multimeter [t1956]
+- Pick or awl [t2108]
+- Pull string [t2108]
+- [Partial] Coat hanger (optional) [t2108]
+- Drill [t2330]
+- [Partial] Cutting tool for foam and metal [t2330]
+- Heat shrink or electrical tape [t2330]
+- Black silicone sealant [t2330]
+- [Partial] Drill [t2330]
+- [Partial] Cutting tool for foam insulation [t2330]
+- [Partial] Drill [t2330]
+- [Partial] Cutting tool for foam insulation [t2330]
+- [Partial] Heat shrink or electrical tape [t2330]
+- [Partial] Black silicone sealant [t2330]
+- Continuity tester [t1794]
+- [Partial] Tools required to open dash and mount components (specific tools not listed) [t2112]
+- [Partial] Drill [t2132]
+- Thor hammer [t2132]
+- Crimper [t2225]
+- Wire cutter [t2225]
+- Wire stripper [t2225]
+- [Partial] Soldering iron [t2324]
+- [Partial] Fuse tap [t1396]
 
 ## Parts
 
-- 18 ga wire [t1497]
+- 11 inch LED light bar [t1161]
 - 18' Coax cable [t2097]
 - 2-inch main screen [t1400]
-- [Partial] 4 Zip ties, approx 4mm [t1497]
+- 20 in light bar [t1161]
+- 32" 180W LED Light Bar, Dual Row [t2330]
+- 360° LED bulbs [t1398]
+- 4-pin trailer harness wires [t2237]
 - 4ft Firestik antenna [t2097]
+- [Partial] 5 1/4 inch circular speakers [t1790]
+- 5000K bulbs [t1785]
 - 6-way switching panel [t1609]
+- 6x9 inch speaker [t1790]
+- [Partial] 6x9 inch speakers [t1790]
+- 7 Circuit Weather Proof Box, Painless [t2108]
+- Aftermarket third brake light [t1956]
 - AWL's Venom Interior Light Bar [t2333]
+- [Partial] Beam Pattern [t2102]
+- BI-Xenon projectors with shrouds [t1785]
+- Blade connectors [t2225]
+- Blue Sea Blade Fuse Block [t2108]
+- Blue-Red wire, Parking lamp circuit [t2232]
 - Butyl glue [t1851]
+- Cabin toggle switch [t2288]
+- [Partial] Clear lens headlights, Euro style [t1785]
 - COB LED Bar [t1497]
 - Cobra 18WSTII: CB Radio [t2097]
 - Cobra 25 LTD Classic Radio [t2327]
@@ -738,36 +1298,110 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 - [Partial] Female 12-volt outlets, x2: Purchased separately to distribute power at the rear of the cabin. [t1220]
 - Fiber optic units, 450 strand, 13' length: Two units providing 900 total strands; capable of cycling through 7 colors and twinkling. [t1220]
 - Firestik Door Jam Mount [t2097]
+- Flex-a-lite 295 fan setup [t2132]
+- [Partial] Fog lights: OE style bumper lights compatible with factory block-outs. [t1158]
+- [Partial] Frontier Fenders and Hood [t1170]
+- Frontier Headlight Assemblies [t1170]
+- Fuse tap [t1396]
+- Fused 12V power source [t2232]
+- Heat shrink butt connectors [t2134]
 - Heat shrink tube [t1497]
+- Hella 500 lights [t1496]
+- Hollow wall anchors [t1789]
+- [Partial] Hood switch, existing or pressure type [t2134]
+- LASFIT LED Headlight Kit (LA9004HB1) [t1170]
+- LED Bar [t2102]
+- LED Bar [t2102]
+- [Partial] LED Bar [t2102]
+- [Partial] LED lights, white, low draw high lumen [t2134]
+- License plate light with integrated 3rd brake light [t2237]
+- Light up rocker switch [t2134]
 - Metal retaining plate [t1851]
 - Mic mount and radio mounting screws [t2327]
+- Morimoto Mini Stage III H1 kit [t1785]
+- Mount Bar, 4' by 1.5" angled [t2330]
 - Multimeter or continuity tester [t1497]
+- Nissan Mirror Kit with Compass & Temperature Display [t1670]
+- Optional override switch [t2132]
 - [Partial] Orbit shrouds [t1851]
+- Otrattw switches [t1789]
+- OTRATTW switches [t2225]
+- [Partial] Overhead light circuit connection [t2324]
+- Piggy-back fuse holder [t1794]
 - Power cord with fuse [t2327]
 - [Partial] Rear-facing camera [t1400]
 - [Partial] Red rubber grommets [t1851]
+- Red wire with black stripe [t2232]
+- Relay: Installed in the fog light position within the under-hood fuse box. [t1158]
+- Relay, if needed [t2288]
 - Relay harness: From TRS [t1851]
+- Rockford Fosgate subwoofer enclosure [t1790]
+- [Partial] Roof Rack Mounting Hardware [t2102]
 - Rustoleum High-Temp Flat Black [t1851]
 - [Partial] Rustoleum PRO Flat Black [t1851]
-- Rustoleum Professional Primer [t1851]
 - Sharpie marker [t1497]
 - Shrouds [t1851]
 - Soldering iron & solder [t1497]
+- Stainless steel Socket head cap screws [t1789]
+- Switch [t1496]
+- Switch/fused relay kit [t1396]
+- [Partial] T5 bulbs [t1398]
+- Tap connector example (#64-3052) [t1847]
+- Terminal block [t1794]
 - Touch up paint [t1497]
+- [Partial] TranzIt Blue HF (B00FRU5UNA) [t2112]
+- [Partial] Turn signal indicator switch with extra ring dial switch: Must include fog light switch functionality; available from salvage yards for 2000-2004 models. [t1158]
 - Two-part epoxy [t1851]
 - Used headliner: Sourced from a junkyard as a backup replacement. [t1220]
+- [Partial] Waterproof horizontal connector (80100-7) [t1496]
+- Waterproof LED strip roll [t2324]
+- Weather-Resistant Fuse Block w/ Relay, Black Rhino (ELE200022) [t2108]
+- Wire loom, plastic covering [t2134]
+- Wiring Harness [t2330]
 
 ## Specifications
 
+- **Aftermarket subwoofer size for stock enclosure modification**: slim 10" [t2328] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Antenna length**: 4' [t2332] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Antenna length**: 3' [t2332] ([Unverified] single report)
   - Comparison: owner-reported value.
+- **Bolt extension beyond nut**: 1/16" [t1949] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Bulb Type**: HB1 (9004) [t1170] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Example Rockford Fosgate subwoofer driver size**: 6" [t2328] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Factory Fosgate subwoofer driver size**: 8" [t2328] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Fuses driven by accessory relay**: fuse 18, 20, and 23 [t1396] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Hella 500 light draw**: 4 amps amps [t1496] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **LED bulb part number (polarized)**: 3157-x45-T [t2323] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Magnet diameter for example unit**: 6" [t2328] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Magnet thickness for example unit**: 3" thick [t2328] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Pilot hole size**: 1/32"-1/16" [t2332] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Reflector hole size (target)**: 1.5 inches [t1851] ([Unverified] single report)
+- **Recommended subwoofer model**: Sundown Audio SA-8 [t2328] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Screw size increase**: 1/32"-1/16" [t2332] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Switch part number**: PL-SW3 [t2338] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Switch rating per pin**: 16 amps amps [t1496] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Truck box depth for Kenwood subwoofer**: 6 inches deep [t2328] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tweeter driver size in RF system**: 3" [t2328] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Voltage Range**: 9-16V [t1170] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Waterproof Rating**: IP67 [t1170] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -819,6 +1453,126 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 - [Partial] Use an 8-gauge wire for power and ground running from the battery block to the body/frame, then use smaller gauge wiring (e.g., 12-14) for distribution. [t1609]
 - Use a contained unit to simplify multiple relays and fuses. [t1609]
 - [Partial] Install the 6-way switch on top of the dashboard or center console. [t1609]
+- Use a current tester to identify the correct wires before splicing. [t1847]
+- [Partial] Install 3000K HID bulbs in the fog light housings for optimal performance. [t1847]
+- [Partial] Use short HID bulbs if retrofitting to prevent melting of stock housings. [t1847]
+- Verify wire colors as they may vary between vehicles, though the principle remains the same. [t1847]
+- The red/black stripe wire serves as power input for the fog light switch. [t1847]
+- The blue/red stripe wire from the 4-wire connector supplies parking and running lights. [t1847]
+- Consider purchasing a 40-inch bar and fabricating a custom mount if the free curved bar modification proves too complex. [t1789]
+- A 24-inch replacement may arrive as a 32-inch unit from the seller. [t1789]
+- Centralizing the electrical components minimizes wire lengths to each item. [t1789]
+- Fabricating the headliner can make the installation appear factory-original. [t1789]
+- Cutting slots for tabs ensures anchors do not spin during the tightening process. [t1789]
+- An alternative method involves running a self-tapping sheet metal screw into the rail, removing it, and replacing it with a stainless sheet metal screw. [t1789]
+- Avoid using electrical tape for connections as it breaks down and loses stickiness over time. [t2134]
+- Drill holes slightly larger than zip ties to secure wire loom where no attachment points exist. [t2134]
+- Coat drilled holes with silicone to prevent rust before inserting zip ties. [t2134]
+- Use T-connectors to tap into existing power sources without cutting wires. [t2134]
+- [Partial] Consider mounting the switch in the engine bay to avoid running wires into the cabin. [t2134]
+- The existing hood switch used for the alarm horn can be utilized for light wiring. [t2134]
+- The factory RF system replaces one of the rear 6x9 speakers. [t2328]
+- A capacitor is placed on the hot line to the smaller driver to act as a crossover. [t2328]
+- Speakon connectors are non-shorting twist lock designs. [t2328]
+- Four-pole versions are available at music stores while eight-pole versions are found online. [t2328]
+- [Partial] Modifying the stock enclosure allows for a larger driver without using bulky external boxes. [t2328]
+- The Kicker Hideaway subwoofer takes up very little room in the back. [t2328]
+- This specific unit does not fit under either of the front seats. [t2328]
+- [Partial] A shallow truck box barely takes up room while providing performance comparable to a larger Alpine 12-inch subwoofer. [t2328]
+- Pair the Sundown Audio SA-8 with a custom ported box built to specifications. [t2328]
+- [Partial] This setup is noted as being cost-effective compared to other options. [t2328]
+- The size or thickness of the magnet is more critical to output than the width of the speaker. [t2328]
+- A 6-inch subwoofer with a 3-inch thick magnet can be louder than a standard 12-inch subwoofer. [t2328]
+- 2002-2004 models can use stock round headlights as they already have a clear lens, saving approximately $100. [t1785]
+- 2000-2001 models require purchasing separate clear headlights to accommodate the retrofit. [t1785]
+- [Partial] Morimoto Mini projectors are preferred for their small design which allows bolting in without cutting the back of the housing on some units. [t1785]
+- For 2000-2001 models, a ring may need to be cut from the back of the headlight housing where the bulb inserts so the projector bolts flush. [t1785]
+- Crutchfield may provide an adapter bracket for installation. [t1790]
+- The body work remains unchanged, allowing the new speaker to bolt directly into place. [t1790]
+- Wiring changes are likely unnecessary as the sub is driven by the left and right rear outputs. [t1790]
+- [Partial] If using 5 1/4 inch speakers, a custom bracket must be fabricated. [t1790]
+- Crutchfield often includes necessary adapter brackets with their speaker listings. [t1790]
+- Use double stick trim tape along the lip of the air dam to eliminate wind vibration and slapping sounds. [t1949]
+- The middle part of the air dam at the front edge may lift slightly without additional sealing. [t1949]
+- Consider drilling a small hole under the front rack post as an alternative to cutting a large roof section. [t1949]
+- The custom plate may block some water flow off the roof, requiring future attention. [t1949]
+- [Partial] Place plastic sheeting between the headliner and roof before drilling to prevent debris issues. [t1496]
+- Use silicone and a rubber gasket at the wire entry point for the plug to ensure a water-tight seal. [t1496]
+- For DOT compliance in strict inspection areas, install a DPST relay to cut fog power when high beams are active while maintaining parking light operation. [t2232]
+- [Partial] Splicing into the existing line allows for manual control independent of AC operation. [t2288]
+- Wiring as an aftermarket auxiliary fan is recommended over relying solely on OEM specs. [t2288]
+- LED sets under $25 may perform like floodlights with poor beam patterns. [t1170]
+- [Partial] Disconnect the battery for one light during installation. [t1170]
+- No light adjustment required after installation. [t1170]
+- [Partial] Side marker cutouts differ between Xterra and Frontier, necessitating full body panel swaps. [t1170]
+- Using only the headlights without matching body parts may leave a gap on the hood where the assembly bulges. [t1170]
+- The 4-flat trailer wiring has no dedicated brake signal; green and yellow wires combine brakes and turn signals, causing flashing during turns. [t1956]
+- Ground location is inside the cargo area behind lower trim panels. [t1956]
+- Mounting high on the roof can produce significant glare if dust or particles are in the air. [t2102]
+- [Partial] Positioning the bar too far back may cause light to enter the cab through a pop-up window, creating whistling noise. [t2102]
+- Mounting in front of the airdam can cause glare on the windshield. [t2102]
+- [Partial] A simple shade under the lights can shadow the hood and reduce close-up flooding. [t2102]
+- A 10° spot pattern is best suited for high-speed driving and provides forward visibility three times greater than standard high-beams. [t2102]
+- Consider adding a hood blackout and front bumper floods for lower-speed maneuvering. [t2102]
+- The driver's side grommet offers more open space and easier access to the backside compared to the passenger side. [t2108]
+- Proceed slowly when pulling wires to prevent other components from getting caught. [t2108]
+- [Partial] Consider using pre-wired fuse blocks for easier installation. [t2108]
+- Relays can be easily added to certain fuse block designs. [t2108]
+- [Partial] Use a heavy rubber shell on wires to protect against vibration if grommets are not used. [t2330]
+- The blue wire in the switch harness may be for additional accessories and can be discarded if unused. [t2330]
+- Ensure connectors do not touch each other after taping or heat shrinking. [t2330]
+- The blue wire in the switch harness is optional and can be removed if not needed. [t2330]
+- Use black silicone to seal drilled holes for rain protection. [t2330]
+- The restoration process may need repeating every few months depending on environmental exposure. [t1399]
+- A clear coat spray can extend the life of the polish, though it dries quickly in hot conditions. [t1399]
+- [Partial] Results typically last about 2 years before yellowing returns. [t1399]
+- Upgrading to LED provides a significant visual improvement over standard halogen bulbs. [t1399]
+- [Partial] Consider upgrading fog lights and other front-end lighting simultaneously for a cohesive look. [t1399]
+- Installing HID bulbs in halogen housings without projectors is considered bad practice. [t1399]
+- [Partial] This configuration may be illegal and can create safety hazards due to improper light distribution. [t1399]
+- Avoid pulling power from motor circuits like the blower if possible, as motors induce voltage hum into audio equipment. [t1781]
+- [Partial] CB radios are prone to picking up engine noise; grounding directly to the battery reduces this interference. [t1781]
+- Truck stops often carry SWR meters and other necessary CB accessories. [t1781]
+- [Partial] An SWR meter is recommended to check power efficiency and prevent radio damage from poor antenna performance. [t1781]
+- A temporary magnet antenna can be used while planning for a permanent installation with a firestik flex cable and fire ring. [t1781]
+- The fog lights will only turn on or off if the headlights are already on; they cannot be operated independently. [t1158]
+- [Partial] Unused two-wire plugs located behind the bumper at each light location indicate factory readiness for optional OE lights. [t1158]
+- Avoid pressing too hard on the bulb, as excessive force can pop the reflector loose inside the housing. [t1401]
+- The LED assembly allows for easy beam pattern adjustment by reaching behind and twisting the unit. [t1401]
+- Select speakers with the lowest resistance that the amplifier can handle to maximize output without damaging the unit. [t1959]
+- Lower resistance increases current and power but requires an amplifier stable at that threshold. [t1959]
+- High resistance generates more heat and reduces system efficiency. [t1959]
+- External amplifiers are recommended for high-end speakers to utilize increased power handling capabilities. [t1959]
+- [Partial] Use an ohm meter to test resistance from the antenna mount bracket to the battery negative terminal; a reading near 1 ohm indicates a good connection. [t2110]
+- Consider installing an added ground strap if electrical grounding is the primary concern. [t2110]
+- Mount the microphone first before opening the dash. [t2112]
+- [Partial] Locate a switched power source within the dash for easy connection. [t2112]
+- Ground the unit to one of the existing radio mounting screws. [t2112]
+- Position the main unit on top of the head unit, below the climate switches. [t2112]
+- The fan is heavy; do not mount it solely to the radiator core. [t2132]
+- [Partial] Use marine grade heat shrink on all electrical connections. [t2132]
+- [Partial] Temporary clamping may suffice until permanent mounts are fabricated during bumper removal. [t2132]
+- Save the wiring diagram included with new switches for reference. [t2225]
+- [Partial] A good crimper can handle cutting, stripping, and crimping tasks. [t2225]
+- [Partial] Tapping both signal wires to the brake light causes it to flash with either turn signal but remain solid on braking. [t2237]
+- Use caution when tapping both wires as it may back feed to the opposite light. [t2237]
+- Soldering connections is required for this installation. [t2324]
+- The project may require assistance as it involves working with limited hands while managing wiring. [t2324]
+- If replacing only the head unit and not the speakers, consider keeping the factory amp as it is ohm-matched to the stock speakers. [t2331]
+- The remote wire from the head unit connects to the trigger on the aftermarket amplifier to control power cycling. [t2331]
+- [Partial] No direct fit snap-in LED kit exists for the first-generation Xterra grill. [t1163]
+- Consider drilling a hole in the grill to mount flush LED lights as an alternative. [t1163]
+- Raptor grill light setups designed for newer Frontier models can be adapted with custom mounting modifications. [t1163]
+- Consider using red lighting to match a red interior theme. [t1398]
+- Red backlighting can be easier on the eyes. [t1398]
+- Climate control lights require a custom installation approach. [t1398]
+- Factory climate control bulbs are approximately 1" tall to extend from the plastic holder. [t1398]
+- [Partial] Install under-hood lights to assist with breakdowns or inspections in low-light conditions. [t1601]
+- [Partial] Do not purchase BEAMTECH LED conversion headlight bulbs as they are not plug-and-play. [t1602]
+- The factory lock nut does not fit these bulbs and no compatible replacement is provided. [t1602]
+- The kit includes a pre-assembled wiring harness with a relay for easy installation. [t2338]
+- Mounting brackets are included in the complete kit. [t2338]
+- The main switch panel requires the ACC connection to function. [t1396]
 
 ## Common mistakes
 
@@ -832,15 +1586,36 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 - [Partial] Terrible flashback on the dashboard because all lights illuminate too fast in constant patterns. [t2333]
 - [Partial] Overheating or potential electrical fires if switches are not rated correctly for voltage/amp load. [t1609]
 - [Partial] Having too many individual power leads running to the battery, making future mods difficult. [t1609]
+- Connecting to the wrong side of the cut wire can cause the right headlight to activate with parking lights while fog lights remain off. [t1847]
+- Using long HID bulbs instead of short ones in stock housings may cause melting. [t1847]
+- Ensure you connect to the correct side of the cut wire to avoid activating only the right headlight with parking lights. [t1847]
+- [Partial] Using projectors that require cutting the back of the headlight housing when a bolt-in option is available for specific housings. [t1785]
+- [Partial] Cutting the wire too short before connecting; extend the wire length before making final connections. [t2232]
+- [Partial] Confusing the two ends of the cut connector; verify which end connects to the Blue-Red wire. [t2232]
+- Installing Frontier headlights without corresponding fenders and hoods results in fitment gaps. [t1170]
+- Using trailer wiring for a third brake light causes the light to flash when turn signals are activated. [t1956]
+- Failing to locate the ground bolt under the interior trim in the trunk area. [t1956]
+- Placing the bar too far back on the rack can illuminate the cab interior and cause wind whistle when windows are open. [t2102]
+- Mounting high without considering dust conditions may result in reduced effectiveness due to glare. [t2102]
+- Installing the bar directly in front of the airdam may result in excessive glare on the windshield. [t2102]
+- [Partial] Forcing wires through without a guide can cause them to snag on surrounding components. [t2108]
+- Connecting red and yellow wires incorrectly on the switch; only the black wire position is critical. [t2330]
+- [Partial] Failing to remove the grille limits access and may result in incomplete polishing. [t1399]
+- Using a cigarette lighter adapter that is no longer usable after modification may require unplugging the radio to restore the lighter function. [t1781]
+- [Partial] Running power from a motor circuit without isolation can result in audible voltage hum during operation. [t1781]
+- Forcing a thick lock ring onto the bulb can break new headlight housings or dislodge internal reflectors. [t1401]
+- Using speakers with too little resistance can cause the amplifier to burn up if it is not stable at that level. [t1959]
+- Running expensive speakers off stock wiring without an external amplifier may yield minimal gains. [t1959]
+- [Partial] Failing to adjust lower radiator hose clearance can cause fan blade contact. [t2132]
+- Mounting the heavy fan directly to the core without additional support is not recommended by the manufacturer. [t2132]
+- [Partial] Wiring the third brake light to only one signal wire results in flashing for that specific side only. [t2237]
+- Connecting the brake function to a single turn signal wire causes unintended flashing during turns. [t2237]
+- Do not connect a single-pair RCA output head unit directly to the factory amp expecting line-level input, as this will burn up the amp. [t2331]
+- Avoid using speaker-level input from the head unit without an intermediate amplifier if the new head unit lacks front and rear line-level outputs. [t2331]
 
 ## Diagrams (links only)
 
-- [image: http://i1354.photobucket.com/albums/q688/janderfu/20151009_142918_zpskpexmtnq.jpg] [t1497]
-- [image: http://i1354.photobucket.com/albums/q688/janderfu/20151009_144445_zpsspkjdiyu.jpg] [t1497]
-- [image: http://img.tapatalk.com/d/14/05/12/aqy4u7av.jpg] [t2327]
-- [image: http://img.tapatalk.com/d/14/05/12/ypumavav.jpg] [t2327]
-- [image: https://www.xterranation.org/data/attachments/1/1826-63b13ca237f84a0b8a8cfdd6f5765e4c.jpg] [t2227]
-- [image: https://www.xterranation.org/data/attachments/1/1827-e3e52f05bc0e2fa4cd44ea68ef666096.jpg] [t2227]
+- [Partial] http://content.westmarine.com/images/catalog/large/9361205.jpg [t2134]
 - http://farm7.staticflickr.com/6240/6363184787_105c666b12_o.jpg [t2332]
 - http://i.imgur.com/Ai9f0Qt.jpg [t2097]
 - http://i.imgur.com/Edz0TBh.jpg [t2097]
@@ -848,28 +1623,135 @@ _Procedure reported by [t1497]. Photos of this job are in the source: <https://w
 - http://i.imgur.com/Hu706TL.jpg [t2097]
 - http://i.imgur.com/Mffdqn0.jpg [t2097]
 - http://i.imgur.com/lz4zL3O.jpg [t2097]
-- http://i1082.photobucket.com/albums/j362/TKDX00/IMGA0983_zps1916ab09.jpg [t2332]
-- http://i1082.photobucket.com/albums/j362/TKDX00/IMGA0987_zpsb0fc34f5.jpg [t2332]
+- [Partial] http://i1082.photobucket.com/albums/j362/TKDX00/IMGA0983_zps1916ab09.jpg [t2332]
+- [Partial] http://i1082.photobucket.com/albums/j362/TKDX00/IMGA0987_zpsb0fc34f5.jpg [t2332]
+- http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/Lights/IMG_1356.jpg [t1496]
+- http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/Lights/IMG_1465.jpg [t1496]
+- http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/Lights/IMG_1469.jpg [t1496]
+- http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/Lights/IMG_1474.jpg [t1496]
+- http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/Lights/IMG_1482.jpg [t1496]
+- http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/Lights/IMG_1483.jpg [t1496]
+- http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/Lights/IMG_1510.jpg [t1496]
+- http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/Lights/IMG_1513.jpg [t1496]
+- http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/Lights/IMG_1516.jpg [t1496]
+- http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/Lights/photo.jpg [t1496]
+- [Partial] http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/electronics/engine%20bay%20lighting/283f76af.jpg [t2134]
+- [Partial] http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/electronics/engine%20bay%20lighting/45ad0f09.jpg [t2134]
+- [Partial] http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/electronics/engine%20bay%20lighting/53a490b9.jpg [t2134]
+- [Partial] http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/electronics/engine%20bay%20lighting/6c1bc335.jpg [t2134]
+- [Partial] http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/electronics/engine%20bay%20lighting/91926b58.jpg [t2134]
+- [Partial] http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/electronics/engine%20bay%20lighting/9ccf95df.jpg [t2134]
+- [Partial] http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/electronics/engine%20bay%20lighting/a8d0e876.jpg [t2134]
+- [Partial] http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/electronics/engine%20bay%20lighting/b1682f4b.jpg [t2134]
+- [Partial] http://i1220.photobucket.com/albums/dd460/cnsellon/xterra/electronics/engine%20bay%20lighting/cf865135.jpg [t2134]
+- http://i1269.photobucket.com/albums/jj593/michaelrice14/2E0AA64B-6FEF-489C-B3E1-8A45EA52D482_zpszbchxltz.jpg [t2330]
+- http://i1269.photobucket.com/albums/jj593/michaelrice14/391A8E54-6D12-48C7-9DF7-8475D699AECE_zpspqzukej3.jpg [t2330]
+- [Partial] http://i1269.photobucket.com/albums/jj593/michaelrice14/391A8E54-6D12-48C7-9DF7-8475D699AECE_zpspqzukej3.jpg [t2330]
+- http://i1269.photobucket.com/albums/jj593/michaelrice14/69D4F2AD-26F8-4EF2-A1AB-D030C70E1513_zps52a5klai.jpg [t2330]
+- http://i1269.photobucket.com/albums/jj593/michaelrice14/A04C8B8F-0874-42A5-8E40-BC82628F2EF5_zpsyfpwa3of.jpg [t2330]
+- [Partial] http://i1269.photobucket.com/albums/jj593/michaelrice14/A04C8B8F-0874-42A5-8E40-BC82628F2EF5_zpsyfpwa3of.jpg [t2330]
+- http://i1354.photobucket.com/albums/q688/janderfu/20151009_142918_zpskpexmtnq.jpg [t1497]
+- http://i1354.photobucket.com/albums/q688/janderfu/20151009_144445_zpsspkjdiyu.jpg [t1497]
+- http://i1383.photobucket.com/albums/ah288/shizane2003/IMAG1327_zpsu0tbmrbn.jpg [t2102]
+- http://i1383.photobucket.com/albums/ah288/shizane2003/IMAG1377_1_zpsftqn0xzm.jpg [t2102]
+- http://i689.photobucket.com/albums/vv252/woofersetc/ebay6/SA8V2_04.jpg [t2328]
+- http://imageshack.us/a/img138/9610/img1688bu.jpg [t2328]
+- http://imageshack.us/a/img194/1819/img1699nx.jpg [t2328]
+- http://imageshack.us/a/img29/6162/img1689sc.jpg [t2328]
+- http://imageshack.us/a/img402/990/img1693o.jpg [t2328]
+- http://imageshack.us/a/img827/1211/img1697a.jpg [t2328]
+- http://imageshack.us/a/img836/3329/img1700ep.jpg [t2328]
+- http://imageshack.us/a/img856/561/img1691n.jpg [t2328]
+- http://imageshack.us/a/img96/1600/img1701xp.jpg [t2328]
+- [Partial] http://imagizer.imageshack.us/v2/800x600q90/34/jq6f.jpg [t2232]
+- [Partial] http://imagizer.imageshack.us/v2/800x600q90/594/1skr.jpg [t2232]
+- [Partial] http://imagizer.imageshack.us/v2/800x600q90/833/d9uy.jpg [t2232]
+- http://img.tapatalk.com/d/14/05/12/aqy4u7av.jpg [t2327]
+- http://img.tapatalk.com/d/14/05/12/ypumavav.jpg [t2327]
+- [Partial] http://img.tapatalk.com/d/14/08/05/a9asa4en.jpg [t2232]
+- [Partial] http://img844.imageshack.us/img844/8628/30496110151162466530944.jpg [t2328]
+- [Partial] http://tapatalk.imageshack.com/v2/15/03/20/f6e962682d32704ced8f3e5226802376.jpg [t2110]
+- [Partial] http://uploads.tapatalk-cdn.com/20161025/ae9ba5e2decbec3b6dcbe5fbc9c68b3c.jpg [t1794]
+- [Partial] http://uploads.tapatalk-cdn.com/20161025/d838c05eb041bde024b7ce6c0bfa1b36.jpg [t1794]
+- [Partial] http://www.courtesyparts.com/nissan...isplay-2001-2004-xterra-p-306.html?cPath=532& [t1670]
+- http://www.listatrailer.com/help/4wire.jpg [t2237]
 - http://www.superbrightleds.com/more...f13jl-02-led-bulb-electronic-flasher/783/837/ [t2114]
-- http://www.xterranation.org/showthread.php?194-Engine-bay-lighting [t1045]
-- https://sphotos-a.xx.fbcdn.net/hphotos-ash4/296983_10150981776406596_621050094_n.jpg [t2332]
+- http://www.vleds.com/bulb/3157-red.html [t2323]
+- [Partial] http://www.xterranation.org/showthread.php?194-Engine-bay-lighting [t1045]
+- [Partial] https://farm9.staticflickr.com/8579/16730346065_d3738c1b80_z.jpg [t2132]
+- [Partial] https://farm9.staticflickr.com/8595/16704439786_0954b9d2ef_z.jpg [t2132]
+- [Partial] https://farm9.staticflickr.com/8598/16108023884_631531dc19_z.jpg [t2132]
+- [Partial] https://farm9.staticflickr.com/8607/16729131741_fdeb491243_z.jpg [t2132]
+- [Partial] https://farm9.staticflickr.com/8620/16729273772_281a08eecf_z.jpg [t2132]
+- [Partial] https://farm9.staticflickr.com/8657/16523064747_ee3fa0763a_z.jpg [t2132]
+- [Partial] https://farm9.staticflickr.com/8676/16523061747_0859ab6df8_z.jpg [t2132]
+- [Partial] https://i.imgur.com/dAzeQQ1.jpg [t1847]
+- [Partial] https://imgur.com/RZuJSPq.jpg [t1785]
+- [Partial] https://imgur.com/fohkNzH.jpg [t1785]
 - https://www.bestbuy.com/site/cobra-...cam-with-iradar-black/6298090.p?skuId=6298090 [t1400]
-- https://www.xterranation.org/data/attachments/8/8269-8020d4fc4cd7571ae710836466a5f040.jpg [t1609]
+- https://www.xterranation.org/data/attachments/1/1826-63b13ca237f84a0b8a8cfdd6f5765e4c.jpg [t2227]
+- https://www.xterranation.org/data/attachments/1/1827-e3e52f05bc0e2fa4cd44ea68ef666096.jpg [t2227]
+- [Partial] https://www.xterranation.org/data/attachments/10/10391-ca8b97f9740633965c94f1bd9d107ac5.jpg [t1601]
+- [Partial] https://www.xterranation.org/data/attachments/10/10392-4fbd2badedf68ec12de3a3a48f3160fe.jpg [t1601]
+- [Partial] https://www.xterranation.org/data/attachments/3/3522-591c7017f94acccdbfda24d211da1dce.jpg [t1789]
+- [Partial] https://www.xterranation.org/data/attachments/3/3525-e5829b632546799c2204f4b4884e1661.jpg [t1789]
+- [Partial] https://www.xterranation.org/data/attachments/3/3592-e1aba2d1bdb2b2f6a582566602e2158f.jpg [t1789]
+- [Partial] https://www.xterranation.org/data/attachments/3/3593-a8a975e6e03d86134cbc9dbfb4bf75ca.jpg [t1789]
+- https://www.xterranation.org/data/attachments/34/34135-a7de6958ea172775a5c35f6835424e29.jpg [t1161]
+- [Partial] https://www.xterranation.org/data/attachments/34/34136-34abd6629cf96a8e22e5cb6d22366ab6.jpg [t1161]
 
 ## Source attributions
 
 - **t1045**: Hugetanker, "List of DIY's 2000-2004", 2011-11-08. https://www.xterranation.org/index.php?threads/list-of-diys-2000-2004.293/
-- **t1220**: crazikyle, "Custom Starlight Headliner", 2023-01-14. https://www.xterranation.org/index.php?threads/custom-starlight-headliner.10829/
-- **t1400**: Richard, "Upgraded Dash Cam", 2020-01-14. https://www.xterranation.org/index.php?threads/upgraded-dash-cam.9325/
+- **t1158**: "ADDING BUMPER LIGHTS TO 1st GEN", 2022-12-07. https://www.xterranation.org/index.php?threads/adding-bumper-lights-to-1st-gen.10791/
+- **t1161**: jd black, "Added two nilight light bars", 2024-09-02. https://www.xterranation.org/index.php?threads/added-two-nilight-light-bars.11254/
+- **t1163**: "1st Gen (2003) Xterra 'Raptor' style grill lights", 2024-08-02. https://www.xterranation.org/index.php?threads/1st-gen-2003-xterra-raptor-style-grill-lights.11238/
+- **t1170**: "Headlight options?", 2019-02-13. https://www.xterranation.org/index.php?threads/headlight-options.8686/
+- **t1220**: "Custom Starlight Headliner", 2023-01-14. https://www.xterranation.org/index.php?threads/custom-starlight-headliner.10829/
+- **t1396**: "Acc Connection Suggestions", 2020-11-13. https://www.xterranation.org/index.php?threads/acc-connection-suggestions.9775/
+- **t1398**: "Red Gauge Lights", 2020-08-18. https://www.xterranation.org/index.php?threads/red-gauge-lights.9645/
+- **t1399**: "Need new headlights bad for my 2001", 2016-10-02. https://www.xterranation.org/index.php?threads/need-new-headlights-bad-for-my-2001.7804/
+- **t1400**: "Upgraded Dash Cam", 2020-01-14. https://www.xterranation.org/index.php?threads/upgraded-dash-cam.9325/
+- **t1401**: "Led Headlights And Fogs", 2019-12-20. https://www.xterranation.org/index.php?threads/led-headlights-and-fogs.9272/
+- **t1496**: "Removable Roof Light Wiring", 2011-11-02. https://www.xterranation.org/index.php?threads/removable-roof-light-wiring.193/
 - **t1497**: Prime, "How To: Under Hood Lights Done Easy (and cheap)", 2015-10-26. https://www.xterranation.org/index.php?threads/how-to-under-hood-lights-done-easy-and-cheap.7292/
-- **t1607**: tedh1979, "03 Xterra RF 8" Subwoofer. Will any 8" sub work as a replacement?", 2019-05-18. https://www.xterranation.org/index.php?threads/03-xterra-rf-8-subwoofer-will-any-8-sub-work-as-a-replacement.8759/
-- **t1609**: AaronsX, "Wiring Roof Top Lights", 2012-02-03. https://www.xterranation.org/index.php?threads/wiring-roof-top-lights.905/
+- **t1601**: "Outside Temp and Volt Indicator", 2019-10-18. https://www.xterranation.org/index.php?threads/outside-temp-and-volt-indicator.9139/
+- **t1602**: "Aftermarket taillights and headlights", 2019-08-29. https://www.xterranation.org/index.php?threads/aftermarket-taillights-and-headlights.9037/
+- **t1607**: "03 Xterra RF 8" Subwoofer. Will any 8" sub work as a replacement?", 2019-05-18. https://www.xterranation.org/index.php?threads/03-xterra-rf-8-subwoofer-will-any-8-sub-work-as-a-replacement.8759/
+- **t1609**: "Wiring Roof Top Lights", 2012-02-03. https://www.xterranation.org/index.php?threads/wiring-roof-top-lights.905/
+- **t1670**: "Nissan Mirror Kit (Compass & Temperature Display)", 2012-10-01. https://www.xterranation.org/index.php?threads/nissan-mirror-kit-compass-temperature-display.2290/
+- **t1781**: "CB Power Wiring", 2018-07-24. https://www.xterranation.org/index.php?threads/cb-power-wiring.8503/
+- **t1785**: "2000-2004 Projector Retrofit Info", 2012-02-21. https://www.xterranation.org/index.php?threads/2000-2004-projector-retrofit-info.1054/
+- **t1789**: "Show your pics (light bar)", 2015-08-02. https://www.xterranation.org/index.php?threads/show-your-pics-light-bar.7085/
+- **t1790**: "New Speakers", 2017-06-04. https://www.xterranation.org/index.php?threads/new-speakers.8140/
+- **t1794**: "Adding fuses under dash", 2016-10-24. https://www.xterranation.org/index.php?threads/adding-fuses-under-dash.7816/
+- **t1832**: "Granite4x2's 2004 build", 2013-04-02. https://www.xterranation.org/index.php?threads/granite4x2s-2004-build.3211/
+- **t1847**: Clayboy, "Fog lights w/ running lights Write Up", 2012-07-24. https://www.xterranation.org/index.php?threads/fog-lights-w-running-lights-write-up.2046/
 - **t1851**: Prime, "Gen 1.5 DIY: Bake, Open, Paint, Install HID Projectors, Profit?", 2013-11-09. https://www.xterranation.org/index.php?threads/gen-1-5-diy-bake-open-paint-install-hid-projectors-profit.4348/
-- **t2097**: schmidt1894, "Cobra 18 WSTII Installation", 2015-05-27. https://www.xterranation.org/index.php?threads/cobra-18-wstii-installation.6903/
-- **t2114**: Prime, "LEDs. Lots of LEDs.", 2013-02-22. https://www.xterranation.org/index.php?threads/leds-lots-of-leds.3017/
-- **t2226**: Cruecible, "CB Installation Questions", 2014-07-07. https://www.xterranation.org/index.php?threads/cb-installation-questions.5632/
-- **t2227**: McGoats, "Replaced Halogen headlight bulbs!", 2014-09-10. https://www.xterranation.org/index.php?threads/replaced-halogen-headlight-bulbs.5909/
-- **t2327**: Cameron23, "Cameron's Cobra 25 LTD Classic Install", 2014-05-11. https://www.xterranation.org/index.php?threads/camerons-cobra-25-ltd-classic-install.5309/
-- **t2332**: NismoFire, "CBs & Antennas", 2011-11-16. https://www.xterranation.org/index.php?threads/cbs-antennas.368/
-- **t2333**: AaronsX, "Aaron's POV Emergency Lighting Thread", 2013-05-04. https://www.xterranation.org/index.php?threads/aarons-pov-emergency-lighting-thread.3361/
+- **t1949**: "42" Curved Light Bar on Gen 1 Xterra? Yup!", 2015-10-20. https://www.xterranation.org/index.php?threads/42-curved-light-bar-on-gen-1-xterra-yup.7282/
+- **t1956**: "Aftermarket third brake light", 2015-10-06. https://www.xterranation.org/index.php?threads/aftermarket-third-brake-light.7250/
+- **t1959**: "OHM's?", 2015-07-20. https://www.xterranation.org/index.php?threads/ohms.7050/
+- **t2097**: "Cobra 18 WSTII Installation", 2015-05-27. https://www.xterranation.org/index.php?threads/cobra-18-wstii-installation.6903/
+- **t2102**: "LED Bar High or Low?", 2014-03-30. https://www.xterranation.org/index.php?threads/led-bar-high-or-low.5077/
+- **t2108**: "Addition Fuse Box", 2013-03-16. https://www.xterranation.org/index.php?threads/addition-fuse-box.3126/
+- **t2110**: "Grounding cb antenna", 2015-03-20. https://www.xterranation.org/index.php?threads/grounding-cb-antenna.6630/
+- **t2112**: "Bluetooth calling and music streaming", 2015-02-25. https://www.xterranation.org/index.php?threads/bluetooth-calling-and-music-streaming.6545/
+- **t2114**: "LEDs. Lots of LEDs.", 2013-02-22. https://www.xterranation.org/index.php?threads/leds-lots-of-leds.3017/
+- **t2132**: ellisfamilyokc, "Efan", 2015-02-25. https://www.xterranation.org/index.php?threads/efan.6544/
+- **t2134**: "Engine bay lighting", 2011-11-02. https://www.xterranation.org/index.php?threads/engine-bay-lighting.194/
+- **t2225**: "Changing light switches as well as a quick connect for winch", 2014-10-30. https://www.xterranation.org/index.php?threads/changing-light-switches-as-well-as-a-quick-connect-for-winch.6075/
+- **t2226**: "CB Installation Questions", 2014-07-07. https://www.xterranation.org/index.php?threads/cb-installation-questions.5632/
+- **t2227**: "Replaced Halogen headlight bulbs!", 2014-09-10. https://www.xterranation.org/index.php?threads/replaced-halogen-headlight-bulbs.5909/
+- **t2232**: "Fog Light overide?", 2014-08-02. https://www.xterranation.org/index.php?threads/fog-light-overide.5744/
+- **t2237**: "Need some wiring help :)", 2014-06-27. https://www.xterranation.org/index.php?threads/need-some-wiring-help.5576/
+- **t2288**: "Electric Fan on Radiator", 2014-09-08. https://www.xterranation.org/index.php?threads/electric-fan-on-radiator.5898/
+- **t2323**: "LED Brake Lights", 2013-03-08. https://www.xterranation.org/index.php?threads/led-brake-lights.3094/
+- **t2324**: "hatch leds", 2014-06-16. https://www.xterranation.org/index.php?threads/hatch-leds.5522/
+- **t2327**: "Cameron's Cobra 25 LTD Classic Install", 2014-05-11. https://www.xterranation.org/index.php?threads/camerons-cobra-25-ltd-classic-install.5309/
+- **t2328**: "adding a subwoofer?", 2013-07-18. https://www.xterranation.org/index.php?threads/adding-a-subwoofer.3802/
+- **t2330**: "32" 180W Led Light Bar by Apocalyptic Lighting by Undead Offroad", 2014-05-06. https://www.xterranation.org/index.php?threads/32-180w-led-light-bar-by-apocalyptic-lighting-by-undead-offroad.5278/
+- **t2331**: "new headunit help--RF system with amp-- 04 sc/se", 2014-04-21. https://www.xterranation.org/index.php?threads/new-headunit-help-rf-system-with-amp-04-sc-se.5188/
+- **t2332**: "CBs & Antennas", 2011-11-16. https://www.xterranation.org/index.php?threads/cbs-antennas.368/
+- **t2333**: "Aaron's POV Emergency Lighting Thread", 2013-05-04. https://www.xterranation.org/index.php?threads/aarons-pov-emergency-lighting-thread.3361/
+- **t2338**: "What do I need to set up fog lights", 2014-02-04. https://www.xterranation.org/index.php?threads/what-do-i-need-to-set-up-fog-lights.4755/
 

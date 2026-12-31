@@ -7,8 +7,7 @@ category: repair
 applies_to:
   years:
   - 2002
-  trims:
-  - Project Beast
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []

@@ -23,7 +23,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -51,11 +51,7 @@ _Procedure reported by [t891]._
 - **Stock shock arm hole size**: 14mm [t891] (Claude-reviewed)
   - Comparison: owner-reported value.
 
-## Diagrams (links only)
-
-- http://www.thenewx.org/forum/14-suspension-steering/128073-radflo-clunk-how-i-fixed.html [t891]
-
 ## Source attributions
 
-- **t891**: Prime, "Older Radflo coilovers", 2016-09-02. https://www.xterranation.org/index.php?threads/older-radflo-coilovers.7772/
+- **t891**: "Older Radflo coilovers", 2016-09-02. https://www.xterranation.org/index.php?threads/older-radflo-coilovers.7772/
 

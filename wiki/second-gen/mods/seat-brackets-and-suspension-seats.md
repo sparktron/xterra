@@ -23,7 +23,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -40,5 +40,5 @@ verification:
 
 ## Source attributions
 
-- **t442**: 05x4x4, "2nd Gen seat brackets", 2014-05-09. https://www.xterranation.org/index.php?threads/2nd-gen-seat-brackets.5299/
+- **t442**: "2nd Gen seat brackets", 2014-05-09. https://www.xterranation.org/index.php?threads/2nd-gen-seat-brackets.5299/
 

@@ -21,12 +21,12 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -39,7 +39,7 @@ verification:
 
 ## Summary
 
-Take samples of the transmission, differential, and other fluids using sample bottles. [t874]
+The dealer sampled the transmission, differential and other fluids and found no problem with them. [t874]
 
 ## Procedure
 
@@ -55,10 +55,9 @@ _Procedure reported by [t874]._
 
 ## Tips & gotchas
 
-- Also sample differential and other fluids to rule out widespread issues. [t874]
 - [Partial] Ensure no contamination is present before ruling out internal problems. [t874]
 
 ## Source attributions
 
-- **t874**: Xybergeek, "Unknown Rumble", 2012-04-30. https://www.xterranation.org/index.php?threads/unknown-rumble.1520/
+- **t874**: "Unknown Rumble", 2012-04-30. https://www.xterranation.org/index.php?threads/unknown-rumble.1520/
 

@@ -5,7 +5,8 @@ title: Engine noise diagnosis
 generation: second-gen
 category: diagnostics
 applies_to:
-  years: []
+  years:
+  - 2007
   trims:
   - OR
   engine: []
@@ -16,28 +17,39 @@ difficulty: null
 est_time: null
 tools: []
 parts:
+- name: Belt tensioner
+  oem_part_no: ''
+- name: Cylinder head
+  oem_part_no: ''
+- name: Engine mount
+  oem_part_no: ''
+- name: Idler pulley
+  oem_part_no: ''
 - name: OEM Oil Filter
   oem_part_no: ''
 sources:
+- t114
 - t317
 - t327
 - t359
+- t512
 - t514
 - t772
 - t773
+- t780
 - t790
 - t3214
 - t3215
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 8
+  partial_items: 24
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 22
   pending_safety_values: 0
 ---
 -->
@@ -45,6 +57,8 @@ verification:
 # Engine noise diagnosis
 
 > **Guide for this job:** [Engine noise diagnosis](../vehicle/guides/engine-noises.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -66,6 +80,22 @@ Locate the hose running from the transmission and inspect its connection method.
 
 [Partial] Check if blue smoke appears only during cold starts and verify the exhaust emits a fog-like cloud. [t3215]
 
+[Partial] Confirms if a squealing sound originates from belt-driven accessories by removing the belt and operating the engine for a short duration. This step isolates the issue to components like the fan clutch or pulleys. [t512]
+
+## Symptoms / When you need this
+
+- Squealing metal-on-metal sound [t512]
+- Noise present at 2750-3000 rpm when revving [t512]
+- [Partial] Noise present at approximately 4000 rpm when slowly increasing throttle [t512]
+- Squealing sound persists after replacing idler pulley and tensioner [t512]
+- Engine revs to approximately 2200 rpm upon starting in cold weather [t114]
+- Lifter rattle noise present during cold start [t114]
+- Loud rumble inside the cabin at approximately 650 RPM idle [t780]
+- Noise is especially prominent when in reverse gear [t780]
+- [Partial] Rumble disappears when idle speed drops to 550-575 RPM or rises above 650-675 RPM [t780]
+- Condition worsens in colder outside temperatures [t780]
+- No external noise, shaking, rough idle, or fluid odors detected [t780]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -79,12 +109,16 @@ _Procedure reported by [t772]._
 
 <details><summary>Alternate procedure [t327] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Spray carburetor cleaner or starter fluid around the #1 intake runner while cold.
 2. Watch for a smoothing out of idle speed to confirm vacuum leaks.
 
 </details>
 
 <details><summary>Alternate procedure [t359] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Listen for a high-pitched whine coming from the front left when depressing the accelerator at slower speeds.
 2. [Partial] Verify that the noise disappears completely when laying off the accelerator pedal.
@@ -93,6 +127,8 @@ _Procedure reported by [t772]._
 
 <details><summary>Alternate procedure [t514] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Turn the A/C on and off to isolate a clicking sound from the compressor clutch.
 2. [Partial] Listen closely near the engine bay while idling in gear to identify if the rattle coincides with the AC engagement.
 
@@ -100,19 +136,16 @@ _Procedure reported by [t772]._
 
 <details><summary>Alternate procedure [t773] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Start the engine and listen for a loud knocking sound.
 2. [Partial] Drive for several miles to allow the oil to circulate fully through the motor.
 
 </details>
 
-<details><summary>Alternate procedure [t790] [Partial]</summary>
-
-1. Locate the hose running from the transmission up toward the air box area.
-2. Inspect if the hose connects to a specific port or simply clips onto the side of the air box.
-
-</details>
-
 <details><summary>Alternate procedure [t3214] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Listen for a loud tick or high rev when first cranking the engine in the morning.
 2. [Partial] Check if the noise persists until oil pressure builds up.
@@ -121,6 +154,8 @@ _Procedure reported by [t772]._
 
 <details><summary>Alternate procedure [t3215] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Check if blue smoke appears only during cold starts after the engine has sat for a day or more.
 2. Verify that the exhaust emits a fog-like cloud rather than dripping water.
 
@@ -128,6 +163,10 @@ _Procedure reported by [t772]._
 
 ## Parts
 
+- Belt tensioner [t512]
+- [Partial] Cylinder head: Cracked head suggested as a possible underlying issue [t780]
+- [Partial] Engine mount: Suspected as a potential cause for the rumble [t780]
+- Idler pulley [t512]
 - OEM Oil Filter: Must have an anti-drain back feature to prevent reverse flow [t3214]
 
 ## Tips & gotchas
@@ -139,30 +178,31 @@ _Procedure reported by [t772]._
 - Check for loose engine mounts that may amplify vibration at stop lights. [t514]
 - Look for filters that do not allow oil to drain off when the engine is cold. [t3214]
 - Note that some aftermarket brands like Fram and Purolator may lack this feature, while MANN filters sold by Amsoil also have it. [t3214]
+- [Partial] Spray lubricant on components to temporarily silence noise for identification. [t512]
+- If replacing the fan clutch or mount, replace both simultaneously as vibration from one can damage the other. [t512]
+- The fan mount functions similarly to an idler pulley and should be considered in diagnosis. [t512]
+- The water pump is driven by the timing chain, allowing safe operation without the belt for cooling purposes. [t512]
+- [Partial] Monitor engine temperature closely as the fan will not spin to assist cooling. [t512]
+- [Partial] Consider that aftermarket filters may be more restrictive than OEM units, potentially affecting oil flow. [t114]
+- [Partial] Recent maintenance including spark plugs, wires, radiator, and sensors may be related to the onset of the noise. [t780]
 
 ## Common mistakes
 
 - [Partial] Assuming the AC compressor bearings are bad without checking them first, leading to unnecessary part swaps. [t514]
-
-## Diagrams (links only)
-
-- http://imgur.com/gallery/nUrLtrz [t514]
-- http://www.courtesyparts.com/images/n50/n50_330-2.gif [t790]
-- http://www.xterranation.org/showthread.php?1260-Bittersweet-goodbye..... [t3215]
-- http://www.youtube.com/watch?v=8yGcN4n3Pwc [t773]
-- https://fbcdn-sphotos-a.akamaihd.net/hphotos-ak-ash4/417050_3415161056572_1196430024_3493845_1655141167_n.jpg [t790]
-- https://fbcdn-sphotos-a.akamaihd.net/hphotos-ak-ash4/420221_3415161976595_1196430024_3493846_1704289023_n.jpg [t790]
-- https://www.mann-hummel.com/mfus/index.html?iKeys=30.1.755.2.1 [t3214]
+- Running the engine too long without the belt, risking overheating due to lack of fan assistance. [t512]
 
 ## Source attributions
 
-- **t317**: ScaryFatKidGT, "Clutch fan clutch replacement?", 2021-10-31. https://www.xterranation.org/index.php?threads/clutch-fan-clutch-replacement.10346/
-- **t327**: outback97, "P0301 came back, could use some advice please", 2022-03-21. https://www.xterranation.org/index.php?threads/p0301-came-back-could-use-some-advice-please.10556/
-- **t359**: KaBoom, "High Pitched Noise With Acceleration", 2020-07-10. https://www.xterranation.org/index.php?threads/high-pitched-noise-with-acceleration.9595/
-- **t514**: Taylor Spaulding, "Need Help Diagnosing At Rattle/clank", 2020-01-23. https://www.xterranation.org/index.php?threads/need-help-diagnosing-at-rattle-clank.9340/
-- **t772**: Razzmaniac, "Lifter replacemement", 2014-03-22. https://www.xterranation.org/index.php?threads/lifter-replacemement.5021/
-- **t773**: Xterradude05, "Engine Knock", 2012-02-12. https://www.xterranation.org/index.php?threads/engine-knock.984/
-- **t790**: Xterradude05, "Help! (Hose issue)", 2012-02-22. https://www.xterranation.org/index.php?threads/help-hose-issue.1065/
-- **t3214**: ISBoost300, "Cold start knock? OEM oil filters the fix", 2012-05-18. https://www.xterranation.org/index.php?threads/cold-start-knock-oem-oil-filters-the-fix.1612/
-- **t3215**: Matt2558, "Blue smoke at a cold start????", 2012-02-13. https://www.xterranation.org/index.php?threads/blue-smoke-at-a-cold-start.988/
+- **t114**: "Lifter noise and oilfilter leak when cold out", 2023-02-04. https://www.xterranation.org/index.php?threads/lifter-noise-and-oilfilter-leak-when-cold-out.10853/
+- **t317**: "Clutch fan clutch replacement?", 2021-10-31. https://www.xterranation.org/index.php?threads/clutch-fan-clutch-replacement.10346/
+- **t327**: "P0301 came back, could use some advice please", 2022-03-21. https://www.xterranation.org/index.php?threads/p0301-came-back-could-use-some-advice-please.10556/
+- **t359**: "High Pitched Noise With Acceleration", 2020-07-10. https://www.xterranation.org/index.php?threads/high-pitched-noise-with-acceleration.9595/
+- **t512**: "Pulley Noise? Fan Clutch Noise?", 2020-06-03. https://www.xterranation.org/index.php?threads/pulley-noise-fan-clutch-noise.9551/
+- **t514**: "Need Help Diagnosing At Rattle/clank", 2020-01-23. https://www.xterranation.org/index.php?threads/need-help-diagnosing-at-rattle-clank.9340/
+- **t772**: "Lifter replacemement", 2014-03-22. https://www.xterranation.org/index.php?threads/lifter-replacemement.5021/
+- **t773**: "Engine Knock", 2012-02-12. https://www.xterranation.org/index.php?threads/engine-knock.984/
+- **t780**: "Engine rumbles inside the cabin", 2013-12-14. https://www.xterranation.org/index.php?threads/engine-rumbles-inside-the-cabin.4508/
+- **t790**: "Help! (Hose issue)", 2012-02-22. https://www.xterranation.org/index.php?threads/help-hose-issue.1065/
+- **t3214**: "Cold start knock? OEM oil filters the fix", 2012-05-18. https://www.xterranation.org/index.php?threads/cold-start-knock-oem-oil-filters-the-fix.1612/
+- **t3215**: "Blue smoke at a cold start????", 2012-02-13. https://www.xterranation.org/index.php?threads/blue-smoke-at-a-cold-start.988/
 

@@ -74,5 +74,5 @@ _Procedure reported by [t2016]._
 
 ## Source attributions
 
-- **t2016**: Cameron23, "Low/rough idle needle doesn't jump truck doesn't die", 2015-05-03. https://www.xterranation.org/index.php?threads/low-rough-idle-needle-doesnt-jump-truck-doesnt-die.6822/
+- **t2016**: "Low/rough idle needle doesn't jump truck doesn't die", 2015-05-03. https://www.xterranation.org/index.php?threads/low-rough-idle-needle-doesnt-jump-truck-doesnt-die.6822/
 

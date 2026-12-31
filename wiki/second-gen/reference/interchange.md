@@ -6,10 +6,19 @@ generation: second-gen
 category: reference
 applies_to:
   years:
+  - 2005
+  - 2007
+  - 2009
+  - 2010
+  - 2011
   - 2014
+  - 2015
   trims:
   - NISMO
   - PRO-4X
+  - S
+  - SE
+  - X
   engine: []
   drivetrain: []
 shared_platform:
@@ -19,29 +28,64 @@ difficulty: null
 est_time: null
 tools: []
 parts:
+- name: CJD Racing shackles
+  oem_part_no: ''
+- name: IPDM Unit (Black)
+  oem_part_no: ''
+- name: Lower Control Arms
+  oem_part_no: ''
+- name: OE adjustable bolts, nuts, and eccentric washers
+  oem_part_no: ''
+- name: Original 2nd gen shackles
+  oem_part_no: ''
+- name: PRG Xterra/Frontier UCA
+  oem_part_no: ''
+- name: PRO-4X wheels
+  oem_part_no: ''
+- name: Rough Country cam bolts
+  oem_part_no: ''
+- name: Titan Upper Control Arms
+  oem_part_no: ''
 - name: Upper half divider net
   oem_part_no: ''
 sources:
+- t94
+- t149
 - t180
 - t181
 - t245
 - t263
+- t356
+- t377
+- t390
 - t411
+- t435
+- t529
+- t530
+- t531
+- t561
+- t695
+- t696
+- t795
 - t829
-confidence: community-consensus
+- t6797
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 7
+  partial_items: 42
   partial_fields:
   - applies_to
+  - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 4
+  withheld_items: 26
   pending_safety_values: 0
 ---
 -->
 
 # Xterra, Frontier and Titan parts interchange
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -59,6 +103,37 @@ Identify the upper half divider net as a cargo area separator. [t245]
 
 [Partial] Identify specific axle type to ensure cover compatibility. [t411]
 
+Identifies the specific rear differential models, gear ratios, and locker availability for second-generation Xterra trims based on automatic or manual transmission. [t356]
+
+[Partial] This reference note details the transition from white to black IPDM units around 2009-2010 and clarifies that unlike the ECM and BCM, the IPDM does not require VIN programming for anti-theft functionality. [t390]
+
+Confirms that second-generation Xterra and Frontier vehicles utilize identical wheel backspacing and lug patterns, allowing direct interchangeability of rims between the two models. [t435]
+
+Confirms that a 4x2 rear differential can replace a 4x4 unit if the gear ratio matches, though pinion flange bolt patterns may differ between drive configurations. [t531]
+
+[Partial] Outlines the availability of 4.10 front gears for the Xterra's R180 differential compared to the Titan's M205, noting potential installation challenges. [t795]
+
+[Partial] Distinguishes between 7/8-inch and 1-inch bore configurations in PRG upper control arms to ensure correct bearing selection. [t561]
+
+[Partial] Identifies CJD Racing shackles as a viable option for the Xterra, noting their primary listing under the Nissan Frontier platform. This suggests potential part interchangeability between models. [t695]
+
+[Partial] Notes that original second-generation shackles may require cutting when installed using the lowest mounting hole or the two lowest holes. This is relevant for owners utilizing specific lift configurations. [t695]
+
+[Partial] Identifies Nissan Titan lower control arms as a direct replacement option for the 2011 Xterra Pro-4X, offering an alternative to standard Xterra units. [t149]
+
+Identify recommended sources for purchasing original equipment adjustable bolts, nuts, and washers to ensure compatibility. [t94]
+
+Identifies the rear axle on a 2011 Pro-4X model as an M226 unit, specifically a Dana 44 variant often called Super 44. [t529]
+
+[Partial] Identifies specific Ironman front coil spring part numbers available for the Xterra trim levels, distinguishing between medium and heavy load options. [t377]
+
+[Partial] Compares the lift heights provided by Ironman springs for Xterra versus Navara/Frontier platforms to highlight potential compatibility variations. [t377]
+
+## Symptoms / When you need this
+
+- [Partial] Search for high-quality aftermarket rear shackle options [t695]
+- [Partial] Shackles appearing too long during installation on lower lift holes [t695]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -69,11 +144,15 @@ _Procedure reported by [t180]._
 
 <details><summary>Alternate procedure [t245] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Identify the upper half divider net as a cargo area separator.
 
 </details>
 
 <details><summary>Alternate procedure [t245] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the net to the side roof tied downs.
 
@@ -81,19 +160,46 @@ _Procedure reported by [t180]._
 
 <details><summary>Alternate procedure [t829] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Bolt the drop bracket kit directly into a 2006+ Frontier front suspension.
 
 </details>
 
 ## Parts
 
+- [Partial] CJD Racing shackles [t695]
+- [Partial] IPDM Unit, Black [t390]
+- [Partial] Lower Control Arms [t149]
+- OE adjustable bolts, nuts, and eccentric washers: Available from local dealerships or Z1. [t94]
+- Original 2nd gen shackles [t695]
+- [Partial] PRG Xterra/Frontier UCA [t561]
+- [Partial] PRO-4X wheels [t435]
+- [Partial] Rough Country cam bolts: Cost approximately $30-40 per set; proven for 60k miles of abusive use. [t94]
+- [Partial] Titan Upper Control Arms: Cannot be used in isolation; requires matching lower components. [t696]
 - Upper half divider net [t245]
 
 ## Specifications
 
-- **C200k Bolt Count**: 8 bolts [t411] ([Unverified] single report)
+- **Automatic Off-Road and PRO-4X gear ratio**: 3.36 [t356] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **M226 Bolt Count**: 12 bolts [t411] ([Unverified] single report)
+- **Automatic X, S, SE gear ratio**: 3.13 [t356] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front differential model**: R180 [t795] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Gear ratio**: 3.54 [t531] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Ironman spring lift height (Navara/Frontier)**: 20mm [t377] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Ironman spring lift height (Xterra)**: 35mm [t377] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Manual Off-Road and PRO-4X gear ratio**: 3.69 [t356] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Manual X, S, SE gear ratio**: 3.54 [t356] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear differential model**: M226 [t531] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Titan front differential model**: M205 [t795] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -103,17 +209,61 @@ _Procedure reported by [t180]._
 - [Partial] Modifications made to the Xterra's crossmember may be required for installation on the Frontier. [t829]
 - The SLR kit is designed to bolt right in without major fabrication issues. [t829]
 - Note that the M226 cover has 12 bolts while the C200k variant typically has 8. [t411]
+- Factory e-lockers are standard on Off-Road and PRO-4X trims; air lockers are aftermarket options from ARB. [t356]
+- [Partial] Sourcing gear ratios via salvage yards is common, with Pro4X differentials often costing around $1k. [t356]
+- Junkyard IPDM units are viable replacements without requiring dealer programming for VIN. [t390]
+- White IPDM units may fail spontaneously, while black units became standard around 2009/2010. [t390]
+- [Partial] Wheels from a 2016 Frontier PRO-4X will fit correctly on a 2005 Xterra. [t435]
+- Ensure the gear ratio matches between the donor and recipient vehicles for a direct fit. [t531]
+- Verify if the pinion flange bolt pattern differs, as 4x2 models may use a 4-bolt configuration while 4x4 models use a 6-bolt setup. [t531]
+- Using Titan UCAs without the full suite of supporting parts is not feasible. [t696]
+- [Partial] A complete swap prevents the need for repeated part replacements when upgrading lift height later. [t696]
+- Rugged Rocks carries 4.10 gears for the Titan M205 but not the Xterra R180. [t795]
+- American Axle (AC) offers 4.10 gears for the R180, though installation may require an adapter and some shops avoid it due to failure risks. [t795]
+- Contacting Steevo at Rugged Rocks is recommended to resolve specific part availability. [t795]
+- [Partial] PRG upper control arms for Xterra and Frontier often utilize a 7/8-inch bore setup. [t561]
+- Titan style setups typically require a 1-inch inner diameter bearing configuration. [t561]
+- [Partial] Check CJD Racing product listings specifically under the Nissan Frontier category for Xterra compatible parts. [t695]
+- Titan lower control arms are available as an OEM option for Xterra applications. [t149]
+- [Partial] Only buy OE parts for these components to avoid issues associated with aftermarket alternatives. [t94]
+- A new set of control arms is available around $200 on Rock Auto. [t94]
+- [Partial] The axle tube vent is likely clogged, which can cause seal leaks. [t529]
+- Ironman heavy load springs are orange in most regions but neon green in the US. [t377]
+- Part number NISS040A is listed for Navara and Frontier NP 300 but not currently offered for Xterra. [t377]
+- [Partial] The same part number may yield different lift heights depending on the vehicle platform due to weight differences. [t377]
+- Navara/Frontier model B provides 20mm lift while Xterra model B provides 35mm lift. [t377]
+
+## Common mistakes
+
+- [Partial] Assuming all rear ends are identical without checking the pinion flange bolt count (4 vs 6). [t531]
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/10/10999-d9bf6aefad80494eacc116adf20628b9.jpg [t263]
+- [Partial] https://www.xterranation.org/data/attachments/22/22298-568c976dd2ba9ae01d8f49ce432e2828.jpg [t377]
+- [Partial] https://www.xterranation.org/data/attachments/22/22299-e40b70027244e47e1d6e9d64d628e4ea.jpg [t377]
+- [Partial] https://www.xterranation.org/data/attachments/22/22300-e46e4bcda35804c08afc6907e81d214a.jpg [t377]
+- [Partial] https://www.xterranation.org/data/attachments/22/22301-5a6dc5d8b17f695feb6c2f4800ad3529.jpg [t377]
 
 ## Source attributions
 
-- **t180**: gorillamel, "Aftermarket Rear Bumpers for 2nd Gens", 2011-11-02. https://www.xterranation.org/index.php?threads/aftermarket-rear-bumpers-for-2nd-gens.187/
-- **t181**: civicjoe, "Sliders Styles for 2nd Gens", 2011-11-03. https://www.xterranation.org/index.php?threads/sliders-styles-for-2nd-gens.229/
-- **t245**: maillet282, "raingler upper half devider install options", 2014-10-09. https://www.xterranation.org/index.php?threads/raingler-upper-half-devider-install-options.6014/
-- **t263**: obi_krash, "M205 Sourcing", 2016-06-10. https://www.xterranation.org/index.php?threads/m205-sourcing.7672/
-- **t411**: Macland, "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
-- **t829**: 9heavens, "SLR drop bracket installtion.", 2019-06-15. https://www.xterranation.org/index.php?threads/slr-drop-bracket-installtion.8781/
+- **t94**: "Alignment question", 2023-06-27. https://www.xterranation.org/index.php?threads/alignment-question.10981/
+- **t149**: "Camber bolts 2011 P4X", 2023-09-13. https://www.xterranation.org/index.php?threads/camber-bolts-2011-p4x.11025/
+- **t180**: "Aftermarket Rear Bumpers for 2nd Gens", 2011-11-02. https://www.xterranation.org/index.php?threads/aftermarket-rear-bumpers-for-2nd-gens.187/
+- **t181**: "Sliders Styles for 2nd Gens", 2011-11-03. https://www.xterranation.org/index.php?threads/sliders-styles-for-2nd-gens.229/
+- **t245**: "raingler upper half devider install options", 2014-10-09. https://www.xterranation.org/index.php?threads/raingler-upper-half-devider-install-options.6014/
+- **t263**: "M205 Sourcing", 2016-06-10. https://www.xterranation.org/index.php?threads/m205-sourcing.7672/
+- **t356**: "OffRoad/P4X Axle into Automatic X/S/SE", 2019-11-03. https://www.xterranation.org/index.php?threads/offroad-p4x-axle-into-automatic-x-s-se.9187/
+- **t377**: "Ironman Front Coil Springs", 2022-05-08. https://www.xterranation.org/index.php?threads/ironman-front-coil-springs.10615/
+- **t390**: "Did I kill my IPDM?", 2022-01-31. https://www.xterranation.org/index.php?threads/did-i-kill-my-ipdm.10498/
+- **t411**: "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
+- **t435**: "Pro4x wheel help!", 2016-08-24. https://www.xterranation.org/index.php?threads/pro4x-wheel-help.7763/
+- **t529**: "What Kind Of Rear", 2020-03-02. https://www.xterranation.org/index.php?threads/what-kind-of-rear.9413/
+- **t530**: "Transmission Fitment", 2020-02-29. https://www.xterranation.org/index.php?threads/transmission-fitment.9409/
+- **t531**: "Using A 4x2 Rear End In A 4x4...?", 2020-02-10. https://www.xterranation.org/index.php?threads/using-a-4x2-rear-end-in-a-4x4.9373/
+- **t561**: "PRG UCA Spherical Bearing Bolt & Spacers", 2021-05-11. https://www.xterranation.org/index.php?threads/prg-uca-spherical-bearing-bolt-spacers.10045/
+- **t695**: "Rear Shackles", 2020-09-01. https://www.xterranation.org/index.php?threads/rear-shackles.9670/
+- **t696**: "2" Front Spacer, Now What?", 2020-05-23. https://www.xterranation.org/index.php?threads/2-front-spacer-now-what.9534/
+- **t795**: "Gears & CVs", 2014-03-26. https://www.xterranation.org/index.php?threads/gears-cvs.5053/
+- **t829**: "SLR drop bracket installtion.", 2019-06-15. https://www.xterranation.org/index.php?threads/slr-drop-bracket-installtion.8781/
+- **t6797**: "N50 Xterra Transfer Case Service - Nissan Frontier Forum". https://www.nissanfrontierforum.com/forums/thread-transfer-case-fluid-service-n50/
 

@@ -59,5 +59,5 @@ _Procedure reported by [t419]._
 
 ## Source attributions
 
-- **t419**: Kyle, "Black Powder Coating?", 2014-06-01. https://www.xterranation.org/index.php?threads/black-powder-coating.5434/
+- **t419**: "Black Powder Coating?", 2014-06-01. https://www.xterranation.org/index.php?threads/black-powder-coating.5434/
 

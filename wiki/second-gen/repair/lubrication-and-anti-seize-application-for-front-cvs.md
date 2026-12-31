@@ -45,5 +45,5 @@ verification:
 
 ## Source attributions
 
-- **t535**: westslope, "Re-installing the front CV-axle", 2019-09-11. https://www.xterranation.org/index.php?threads/re-installing-the-front-cv-axle.9077/
+- **t535**: "Re-installing the front CV-axle", 2019-09-11. https://www.xterranation.org/index.php?threads/re-installing-the-front-cv-axle.9077/
 

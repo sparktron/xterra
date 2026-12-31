@@ -21,7 +21,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields:
   - applies_to
@@ -48,6 +48,6 @@ verification:
 
 ## Source attributions
 
-- **t27**: GringoRubio, "List of Calsonic Radiator Part Numbers Associated with SMOD", 2021-03-06. https://www.thenewx.org/threads/list-of-calsonic-radiator-part-numbers-associated-with-smod.220778/
-- **t501**: Just a Hunter, "Radiators,  Antifreeze & Strawberry Milkshake Of Death (SMOD)", 2019-08-24. https://www.xterranation.org/index.php?threads/radiators-antifreeze-strawberry-milkshake-of-death-smod.9018/
+- **t27**: "List of Calsonic Radiator Part Numbers Associated with SMOD", 2021-03-06. https://www.thenewx.org/threads/list-of-calsonic-radiator-part-numbers-associated-with-smod.220778/
+- **t501**: "Radiators,  Antifreeze & Strawberry Milkshake Of Death (SMOD)", 2019-08-24. https://www.xterranation.org/index.php?threads/radiators-antifreeze-strawberry-milkshake-of-death-smod.9018/
 

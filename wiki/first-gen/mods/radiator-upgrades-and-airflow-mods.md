@@ -30,7 +30,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -55,11 +55,7 @@ verification:
 - Consider a custom shroud if using an electric fan setup for better airflow and clearance. [t1492]
 - [Partial] Ensure the new core fits within existing space or plan to fabricate a template-based shroud. [t1492]
 
-## Diagrams (links only)
-
-- https://www.ebay.com/itm/4ROW-Alu-R...998/274110068142?_trksid=p2485497.m4902.l9144 [t1492]
-
 ## Source attributions
 
-- **t1492**: Cptpackrat, "How to R34 Radiator!", 2016-08-06. https://www.xterranation.org/index.php?threads/how-to-r34-radiator.7741/
+- **t1492**: "How to R34 Radiator!", 2016-08-06. https://www.xterranation.org/index.php?threads/how-to-r34-radiator.7741/
 

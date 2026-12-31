@@ -24,7 +24,7 @@ parts:
 sources:
 - t1477
 - t2183
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
@@ -38,6 +38,8 @@ verification:
 -->
 
 # Reference Axle types and gear compatibility
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -75,6 +77,6 @@ _Procedure reported by [t2183]._
 
 ## Source attributions
 
-- **t1477**: CrazySteve911, "Sas or locker?", 2013-06-02. https://www.xterranation.org/index.php?threads/sas-or-locker.3502/
-- **t2183**: ChiXterra, "Re-gear?", 2012-02-15. https://www.xterranation.org/index.php?threads/re-gear.1009/
+- **t1477**: "Sas or locker?", 2013-06-02. https://www.xterranation.org/index.php?threads/sas-or-locker.3502/
+- **t2183**: "Re-gear?", 2012-02-15. https://www.xterranation.org/index.php?threads/re-gear.1009/
 

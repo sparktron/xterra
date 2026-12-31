@@ -14,14 +14,19 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: Fittings
+  oem_part_no: ''
+- name: Tubing airline
+  oem_part_no: ''
 sources:
 - t2061
+- t2181
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 5
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -42,6 +47,8 @@ Installing a front locker to equalize power distribution between both wheels. [t
 
 [Partial] Installing a lunch box style locker known to pop and snap like a Detroit Locker in the rear. [t2061]
 
+[Partial] Identifies the specific threading standards for locker air systems, noting that conversion fittings are required to interface with other systems. [t2181]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -52,9 +59,16 @@ _Procedure reported by [t2061]._
 
 <details><summary>Alternate procedure [t2061] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Installing a lunch box style locker for aggressive off-roading.
 
 </details>
+
+## Parts
+
+- Fittings [t2181]
+- Tubing airline [t2181]
 
 ## Tips & gotchas
 
@@ -63,6 +77,8 @@ _Procedure reported by [t2061]._
 - Lunch box lockers are known to pop and snap like a Detroit Locker in the rear. [t2061]
 - They can waste idler arms and center links on regular independent front suspension rigs during the first wheeling trip. [t2061]
 - Replacement pins with tiny springs behind them should be kept on hand as they are small parts prone to failure. [t2061]
+- Conversion fittings for these systems can be difficult and expensive to locate. [t2181]
+- Cost of conversion fittings may approach half the cost of a separate compressor unit. [t2181]
 
 ## Common mistakes
 
@@ -70,5 +86,6 @@ _Procedure reported by [t2061]._
 
 ## Source attributions
 
-- **t2061**: yellowx16, "front limited slip locker", 2013-11-11. https://www.xterranation.org/index.php?threads/front-limited-slip-locker.4361/
+- **t2061**: "front limited slip locker", 2013-11-11. https://www.xterranation.org/index.php?threads/front-limited-slip-locker.4361/
+- **t2181**: "Locker plumbing", 2013-01-06. https://www.xterranation.org/index.php?threads/locker-plumbing.2760/
 

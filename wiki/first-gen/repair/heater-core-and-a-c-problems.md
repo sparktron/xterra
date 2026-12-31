@@ -7,10 +7,10 @@ category: repair
 applies_to:
   years:
   - 2003
-  trims:
-  - 2WD
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 2WD
 shared_platform: []
 difficulty: null
 est_time: null
@@ -27,20 +27,23 @@ parts:
 sources:
 - t1485
 - t1521
-confidence: community-consensus
+- t1617
+- t2152
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 8
-  partial_fields:
-  - applies_to
+  reviewed_items: 1
+  partial_items: 10
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
 
 # Heater core and A/C problems
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -50,24 +53,23 @@ verification:
 
 [Partial] Recover refrigerant and remove the front grill to access the condenser area. [t1521]
 
+Replace the blower resistor, located under the glove box, to restore low fan speeds. [t1617]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
-1. Remove the glove box.
-2. Take off the center console, steering column plastic trim, radio heater controls, and the radio itself.
-3. Detach two metal brackets located behind the removed plastic trim pieces.
-4. Loosen the radiator antifreeze cap to prevent spills when unattaching the A/C hoses from the engine side of the firewall.
-5. Unattach the A/C hoses from the engine side of the firewall.
-6. Remove the black box containing the AC unit.
-7. [Partial] Take out the center black heater core assembly.
-
-_Procedure reported by [t1485]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/diy-replace-heater-core.731/>_
-
-<details><summary>Alternate procedure [t1521] [Partial]</summary>
-
 1. [Partial] Recover the refrigerant from the system using a shop or rental pump.
 2. Remove the front grill to access the receiver/dryer and condenser area.
+
+_Procedure reported by [t1521]._
+
+<details><summary>Alternate procedure [t2152] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Remove the existing A/C Evaporator Temperature Sensor.
+2. [Partial] Install a new A/C Evaporator Temperature Sensor in its place.
 
 </details>
 
@@ -87,14 +89,17 @@ _Procedure reported by [t1485]. Photos of this job are in the source: <https://w
 - [Partial] Ensure a heater core bypass is installed before starting. [t1485]
 - [Partial] Loosen the radiator antifreeze cap slightly before disconnecting A/C hoses. [t1485]
 - [Partial] Replace the receiver/dryer anytime the system is opened. [t1521]
+- The blower resistor is located under the glove box. [t1617]
 
 ## Diagrams (links only)
 
-- [image: http://i1012.photobucket.com/albums/af241/SnickerDoodleDani/IMAG1115.jpg] [t1485]
-- [image: http://i1012.photobucket.com/albums/af241/SnickerDoodleDani/IMAG1116.jpg] [t1485]
+- http://i1012.photobucket.com/albums/af241/SnickerDoodleDani/IMAG1115.jpg [t1485]
+- http://i1012.photobucket.com/albums/af241/SnickerDoodleDani/IMAG1116.jpg [t1485]
 
 ## Source attributions
 
 - **t1485**: SnickerDoodle, "DIY- Replace heater core", 2012-01-10. https://www.xterranation.org/index.php?threads/diy-replace-heater-core.731/
-- **t1521**: todd, "2003 air conditioner aluminum tube replacement", 2018-08-19. https://www.xterranation.org/index.php?threads/2003-air-conditioner-aluminum-tube-replacement.8526/
+- **t1521**: "2003 air conditioner aluminum tube replacement", 2018-08-19. https://www.xterranation.org/index.php?threads/2003-air-conditioner-aluminum-tube-replacement.8526/
+- **t1617**: "Things that make you go hmmmmmm?", 2018-11-03. https://www.xterranation.org/index.php?threads/things-that-make-you-go-hmmmmmm.8594/
+- **t2152**: "A/C Dual Pressure Switch?", 2014-07-16. https://www.xterranation.org/index.php?threads/a-c-dual-pressure-switch.5671/
 

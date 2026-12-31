@@ -54,5 +54,5 @@ _Procedure reported by [t793]._
 
 ## Source attributions
 
-- **t793**: Trexterra, "Feels Like Limp Mode... No Codes... Pending SMOD?", 2014-04-20. https://www.xterranation.org/index.php?threads/feels-like-limp-mode-no-codes-pending-smod.5182/
+- **t793**: "Feels Like Limp Mode... No Codes... Pending SMOD?", 2014-04-20. https://www.xterranation.org/index.php?threads/feels-like-limp-mode-no-codes-pending-smod.5182/
 

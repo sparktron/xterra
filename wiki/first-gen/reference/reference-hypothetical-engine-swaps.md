@@ -18,6 +18,18 @@ parts:
   oem_part_no: ''
 - name: Engine
   oem_part_no: ''
+- name: Engine
+  oem_part_no: ''
+- name: Engine
+  oem_part_no: ''
+- name: Engine
+  oem_part_no: ''
+- name: Engine
+  oem_part_no: ''
+- name: Engine
+  oem_part_no: ''
+- name: Transmission
+  oem_part_no: ''
 - name: Transmission
   oem_part_no: ''
 sources:
@@ -26,10 +38,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 10
+  partial_items: 21
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 6
   pending_safety_values: 0
 ---
 -->
@@ -45,8 +57,6 @@ verification:
 [Partial] Consider a 350 Small Block Chevy or Cummins Repower 2.8 engine swap using adapter plates. [t1730]
 
 Consider an LS engine swap. [t1730]
-
-Swap a 4.3 Vortec engine into the vehicle. [t1730]
 
 [Partial] Explore diesel engine options. [t1730]
 
@@ -71,11 +81,15 @@ _Procedure reported by [t1730]._
 
 <details><summary>Alternate procedure [t1730] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Consider an LS swap for serious power and reliability.
 
 </details>
 
 <details><summary>Alternate procedure [t1730] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Swap a 4.3 Vortec engine into the vehicle.
 
@@ -83,11 +97,15 @@ _Procedure reported by [t1730]._
 
 <details><summary>Alternate procedure [t1730] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Plan a Solid Axle Swap (SAS) regardless of the engine choice.
 
 </details>
 
 <details><summary>Alternate procedure [t1730] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Dream about installing a Cummins Repower 2.8 engine.
 
@@ -95,11 +113,15 @@ _Procedure reported by [t1730]._
 
 <details><summary>Alternate procedure [t1730] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Look into an LS swap for serious power and reliability.
 
 </details>
 
 <details><summary>Alternate procedure [t1730] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Lean toward a 350 Small Block Chevy if you have the transmission and transfer case available for free.
 
@@ -108,8 +130,14 @@ _Procedure reported by [t1730]._
 ## Parts
 
 - [Partial] Axles: Solid axle components [t1730]
-- Engine: 350 SBC or Cummins Repower 2.8; LS series; 4.3L Vortec; Diesel variant [t1730]
+- [Partial] Engine: 350 SBC or Cummins Repower 2.8 [t1730]
+- Engine: LS series [t1730]
+- [Partial] Engine: Diesel variant [t1730]
+- Engine [t1730]
+- [Partial] Engine [t1730]
+- [Partial] Engine [t1730]
 - [Partial] Transmission: Must match engine choice, e.g., for 350 SBC [t1730]
+- [Partial] Transmission [t1730]
 
 ## Specifications
 
@@ -123,5 +151,5 @@ _Procedure reported by [t1730]._
 
 ## Source attributions
 
-- **t1730**: XterraJunkie, ""Hypothetical" engine swap ideas", 2016-05-30. https://www.xterranation.org/index.php?threads/hypothetical-engine-swap-ideas.7664/
+- **t1730**: ""Hypothetical" engine swap ideas", 2016-05-30. https://www.xterranation.org/index.php?threads/hypothetical-engine-swap-ideas.7664/
 

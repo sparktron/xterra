@@ -19,6 +19,8 @@ tools:
 - Husky picks
 - AC vacuum pump
 - Refrigerant hoses
+- Vehicle stands
+- Plastic soda bottle
 parts:
 - name: Drier/Desiccant Can
   oem_part_no: ''
@@ -28,16 +30,17 @@ sources:
 - t99
 - t301
 - t784
+- t2945
 - t3098
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 11
+  reviewed_items: 2
+  partial_items: 17
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 5
+  withheld_items: 6
   pending_safety_values: 0
 ---
 -->
@@ -45,6 +48,8 @@ verification:
 # Coolant drain and refill
 
 > **Guide for this job:** [Coolant drain and refill](../vehicle/guides/coolant-flush.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -58,6 +63,8 @@ Fill the radiator and overflow reservoir with 50/50 long life blue coolant. [t99
 
 [Partial] Mix 100% antifreeze with water in a separate container inside the house at a 50/50 ratio. [t3098]
 
+[Partial] Removes air pockets from the radiator by propping the vehicle, opening the cap, and using a cut soda bottle as an adapter to prevent coolant spills during the process. [t2945]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -70,12 +77,16 @@ _Procedure reported by [t99]._
 
 <details><summary>Alternate procedure [t301] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Fill the expansion (degassing) bottle nearly full.
 2. Drive for several days and monitor how much coolant level drops.
 
 </details>
 
 <details><summary>Alternate procedure [t3098] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mix 100% antifreeze with water in a separate container inside the house.
 2. Use old milk jugs or similar containers for mixing.
@@ -87,6 +98,8 @@ _Procedure reported by [t99]._
 - [Partial] Husky picks [t99]
 - [Partial] AC vacuum pump [t784]
 - [Partial] Refrigerant hoses [t784]
+- [Partial] Vehicle stands [t2945]
+- Plastic soda bottle [t2945]
 
 ## Parts
 
@@ -111,15 +124,19 @@ _Procedure reported by [t99]._
 - Hold off opening up the drier until you are ready to pull a vacuum. [t784]
 - Mark the mixed container to avoid accidental use by others. [t3098]
 - Keep the mixture away from food storage areas. [t3098]
+- This method prevents coolant from spraying everywhere while squeezing hoses. [t2945]
+- [Partial] The process may need to be repeated 10-15 times to ensure all air is removed. [t2945]
 
 ## Common mistakes
 
 - Overfilling the degassing bottle before the system is fully bled, causing air bubbles in the front half of the reservoir due to pressure from the radiator. [t99]
+- [Partial] Failing to seal the radiator opening properly can result in coolant leaks during the burping process. [t2945]
 
 ## Source attributions
 
-- **t99**: KC!, "Radiator Drain & Fill", 2026-02-10. https://www.xterranation.org/index.php?threads/radiator-drain-fill.11494/
-- **t301**: MisterH, "Overheating long drive on highway not in town", 2022-12-23. https://www.xterranation.org/index.php?threads/overheating-long-drive-on-highway-not-in-town.10806/
-- **t784**: Trexx, "Changing my Ac Condensor", 2013-01-23. https://www.xterranation.org/index.php?threads/changing-my-ac-condensor.2874/
-- **t3098**: maillet282, "anti freeze", 2014-02-24. https://www.xterranation.org/index.php?threads/anti-freeze.4866/
+- **t99**: "Radiator Drain & Fill", 2026-02-10. https://www.xterranation.org/index.php?threads/radiator-drain-fill.11494/
+- **t301**: "Overheating long drive on highway not in town", 2022-12-23. https://www.xterranation.org/index.php?threads/overheating-long-drive-on-highway-not-in-town.10806/
+- **t784**: "Changing my Ac Condensor", 2013-01-23. https://www.xterranation.org/index.php?threads/changing-my-ac-condensor.2874/
+- **t2945**: "Overheating with AC on", 2016-06-28. https://www.xterranation.org/index.php?threads/overheating-with-ac-on.7695/
+- **t3098**: "anti freeze", 2014-02-24. https://www.xterranation.org/index.php?threads/anti-freeze.4866/
 

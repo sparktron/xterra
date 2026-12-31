@@ -28,10 +28,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -59,6 +59,8 @@ _Procedure reported by [t276]._
 
 <details><summary>Alternate procedure [t276] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Cut the front sway bar between its two bushing mounts to create a disconnected section.
 2. [Partial] Install a central dowel and rubber washer between the two stub sections of the cut bar.
 
@@ -77,11 +79,7 @@ _Procedure reported by [t276]._
 
 ## Specifications
 
-- **Axle Shaft Spline Count (GM)**: 26 splines [t276] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Axle Shaft Spline OD (GM)**: ~1.125" [t276] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Side Gear Spline Count (GM)**: 26 splines [t276] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas

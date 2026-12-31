@@ -8,9 +8,9 @@ applies_to:
   years: []
   trims: []
   engine: []
-  drivetrain: []
-shared_platform:
-- Frontier
+  drivetrain:
+  - 4WD
+shared_platform: []
 difficulty: null
 est_time: null
 tools: []
@@ -41,5 +41,5 @@ verification:
 
 ## Source attributions
 
-- **t1904**: xterraminator, "Transfer Case replacement", 2014-12-31. https://www.xterranation.org/index.php?threads/transfer-case-replacement.6323/
+- **t1904**: "Transfer Case replacement", 2014-12-31. https://www.xterranation.org/index.php?threads/transfer-case-replacement.6323/
 

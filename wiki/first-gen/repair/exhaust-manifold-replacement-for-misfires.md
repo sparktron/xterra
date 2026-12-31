@@ -12,20 +12,24 @@ applies_to:
 shared_platform: []
 difficulty: null
 est_time: null
-tools: []
+tools:
+- Air tools (recommended for rusty bolts)
 parts:
+- name: Doorman replacement manifold
+  oem_part_no: ''
 - name: Exhaust Manifold
   oem_part_no: ''
 sources:
 - t2016
+- t2027
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -40,6 +44,12 @@ verification:
 
 [Partial] Remove the cracked exhaust manifold to address cylinder misfires. [t2016]
 
+[Partial] Replace cracked passenger exhaust manifold with Doorman unit using air tools, jack, stands, and a body lift while removing upstream components first. [t2027]
+
+## Symptoms / When you need this
+
+- Visible crack in passenger exhaust manifold [t2027]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -48,15 +58,27 @@ verification:
 
 _Procedure reported by [t2016]._
 
+## Tools
+
+- [Partial] Air tools (recommended for rusty bolts) [t2027]
+
 ## Parts
 
+- Doorman replacement manifold: Lifetime warranty, $70 cost [t2027]
 - Exhaust Manifold: Often cracks and causes multiple cylinder issues [t2016]
 
 ## Tips & gotchas
 
 - Look for fluctuating O2 sensor readings on a diagnostic scanner to pinpoint the issue quickly. [t2016]
+- A body lift significantly improves access to the center bottom bolt. [t2027]
+- [Partial] Rusty exhaust bolts are common and may require air tools for removal. [t2027]
+
+## Common mistakes
+
+- [Partial] Attempting removal without removing upstream components first can lead to incomplete access. [t2027]
 
 ## Source attributions
 
-- **t2016**: Cameron23, "Low/rough idle needle doesn't jump truck doesn't die", 2015-05-03. https://www.xterranation.org/index.php?threads/low-rough-idle-needle-doesnt-jump-truck-doesnt-die.6822/
+- **t2016**: "Low/rough idle needle doesn't jump truck doesn't die", 2015-05-03. https://www.xterranation.org/index.php?threads/low-rough-idle-needle-doesnt-jump-truck-doesnt-die.6822/
+- **t2027**: "New noise", 2015-02-13. https://www.xterranation.org/index.php?threads/new-noise.6493/
 

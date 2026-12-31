@@ -50,5 +50,5 @@ Note that rear Bilstein 5100 shocks are advertised for a 0" to 1" lift. [t686]
 
 ## Source attributions
 
-- **t686**: Xterrian13, "Rear suspension", 2017-05-08. https://www.xterranation.org/index.php?threads/rear-suspension.8111/
+- **t686**: "Rear suspension", 2017-05-08. https://www.xterranation.org/index.php?threads/rear-suspension.8111/
 

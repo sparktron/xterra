@@ -1,1 +1,398 @@
-[]
+[
+  {
+    "topic": "Engine noise diagnosis",
+    "item": "PCV valve opening pressure",
+    "value": "5 or 10 psi psi",
+    "url": "https://www.xterranation.org/index.php?threads/ready-to-give-up-please-help.6219/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Tires, wheels and fitment",
+    "item": "Tire maximum cold pressure",
+    "value": "35 psi",
+    "url": "https://www.xterranation.org/index.php?threads/shaking-wheel-steering.5036/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Maintenance schedule (normal and severe use)",
+    "item": "Alternative vacuum reading during testing",
+    "value": "23 PSI",
+    "url": "https://www.xterranation.org/index.php?threads/02-x-cranks-starts-revs-dies-immediately.8677/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Maintenance schedule (normal and severe use)",
+    "item": "Vacuum holding capacity at brake booster",
+    "value": "25 PSI",
+    "url": "https://www.xterranation.org/index.php?threads/02-x-cranks-starts-revs-dies-immediately.8677/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Tire pressure and wear verification",
+    "item": "Pressure adjustment increment",
+    "value": "2psi psi",
+    "url": "https://www.xterranation.org/index.php?threads/another-bump-stop-question-but-different.8388/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Tires, wheels and fitment",
+    "item": "Target Tire Pressure",
+    "value": "39-40 PSI",
+    "url": "https://www.xterranation.org/index.php?threads/adventures-of-wrenching-on-an-04xe.11493/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Bump stops and ride quality",
+    "item": "Tire pressure recommendation",
+    "value": "35psi psi",
+    "url": "https://www.xterranation.org/index.php?threads/another-bump-stop-question-but-different.8388/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Bumpers, sliders and skid plates",
+    "item": "Frame Cutting Requirement",
+    "value": "3\" inches",
+    "url": "https://www.xterranation.org/index.php?threads/ebay-bumper.4745/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Front differential locking and drop bushings",
+    "item": "All Bushings",
+    "value": "50-64 foot pounds",
+    "url": "https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Front differential locking and drop bushings",
+    "item": "Bearing Caps",
+    "value": "65-72 foot pounds",
+    "url": "https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Front differential locking and drop bushings",
+    "item": "Bracket to Frame",
+    "value": "50-64 foot pounds",
+    "url": "https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Front differential locking and drop bushings",
+    "item": "Cross Member to Differential",
+    "value": "50-64 foot pounds",
+    "url": "https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Front differential locking and drop bushings",
+    "item": "CV Axles",
+    "value": "33 foot pounds with thread lock",
+    "url": "https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Front differential locking and drop bushings",
+    "item": "Differential Cover Bolts",
+    "value": "29-36 foot pounds",
+    "url": "https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Front differential locking and drop bushings",
+    "item": "Drive Shaft",
+    "value": "64 foot pounds",
+    "url": "https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Front differential locking and drop bushings",
+    "item": "Long Axle Flange",
+    "value": "23-31 foot pounds",
+    "url": "https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Lift kits, torsion bar cranks and body lifts",
+    "item": "Front lift capacity with UCAs",
+    "value": "3 inches",
+    "url": "https://www.xterranation.org/index.php?threads/3-leaf-aal-question.6804/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Lift kits, torsion bar cranks and body lifts",
+    "item": "Ground clearance reduction",
+    "value": "2\" less ground clearance",
+    "url": "https://www.xterranation.org/index.php?threads/front-axle-drop-options.9226/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Lighting and auxiliary wiring",
+    "item": "Switch rating per pin",
+    "value": "16 amps amps",
+    "url": "https://www.xterranation.org/index.php?threads/removable-roof-light-wiring.193/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Lockers and traction aids",
+    "item": "Required operating pressure",
+    "value": "80psi",
+    "url": "https://www.xterranation.org/index.php?threads/arb-locker-air-supply-location.5485/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Lockers and traction aids",
+    "item": "Unregulated tank pressure",
+    "value": "800 psi",
+    "url": "https://www.xterranation.org/index.php?threads/arb-locker-air-supply-location.5485/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Tires, wheels and fitment",
+    "item": "Bead loss pressure threshold",
+    "value": "6PSI",
+    "url": "https://www.xterranation.org/index.php?threads/15x8-vs-15x10-room-for-debate.1830/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Tires, wheels and fitment",
+    "item": "Max Load Capacity",
+    "value": "3195/2910 lbs",
+    "url": "https://www.xterranation.org/index.php?threads/from-265-to-285.8539/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Tires, wheels and fitment",
+    "item": "Maximum Air Pressure",
+    "value": "65 psi",
+    "url": "https://www.xterranation.org/index.php?threads/from-265-to-285.8539/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Tires, wheels and fitment",
+    "item": "Minimum air pressure before bead loss concerns",
+    "value": "15 psi",
+    "url": "https://www.xterranation.org/index.php?threads/15x8-vs-15x10-room-for-debate.1830/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Tires, wheels and fitment",
+    "item": "Minimum Clearance at Full Turn",
+    "value": "1/8 inch",
+    "url": "https://www.xterranation.org/index.php?threads/back-spacing-question.1089/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Tires, wheels and fitment",
+    "item": "Tire pressure during measurement",
+    "value": "25 psi psi",
+    "url": "https://www.xterranation.org/index.php?threads/33s-on-stock-04-x-in-progress.1253/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Torsion bars and front ride height",
+    "item": "Standard torsion bar lift capacity",
+    "value": "1.5 inches inches",
+    "url": "https://www.xterranation.org/index.php?threads/t-bars-worn-out.7598/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Under-floor cargo storage modification",
+    "item": "Auxiliary fuel capacity suggestion",
+    "value": "10 gallons reserve",
+    "url": "https://www.xterranation.org/index.php?threads/rear-cargo-under-cargo-area.2665/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Fluids and capacities",
+    "item": "Manual transmission capacity (4 cyl)",
+    "value": "4 pints pints",
+    "url": "https://www.xterranation.org/index.php?threads/2003-manual-transmission-capacity.7492/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Lifted Alignment Specifications",
+    "item": "Camber",
+    "value": "0.0 L ... 0.0 R degrees",
+    "url": "https://www.xterranation.org/index.php?threads/alignment-trouble.2054/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Lifted Alignment Specifications",
+    "item": "Caster",
+    "value": "0.9L ... 1.2 R degrees",
+    "url": "https://www.xterranation.org/index.php?threads/alignment-trouble.2054/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "[mods] Tires, wheels and fitment",
+    "item": "Max Pressure",
+    "value": "35 PSI",
+    "url": "https://www.xterranation.org/index.php?threads/33x12-50-r15-on-15-x-7-stock-rim-tire-pressure-question.9529/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "[mods] Tires, wheels and fitment",
+    "item": "Recommended inflation pressure for Load Range E",
+    "value": "35psi",
+    "url": "https://www.xterranation.org/index.php?threads/load-range-e.1028/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "[mods] Tires, wheels and fitment",
+    "item": "Recommended Street Pressure (Duratracs)",
+    "value": "32 lbs",
+    "url": "https://www.xterranation.org/index.php?threads/33x12-50-r15-on-15-x-7-stock-rim-tire-pressure-question.9529/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "[mods] Tires, wheels and fitment",
+    "item": "Recommended Street Pressure (MTR MK2)",
+    "value": "30 lbs",
+    "url": "https://www.xterranation.org/index.php?threads/33x12-50-r15-on-15-x-7-stock-rim-tire-pressure-question.9529/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "[mods] Tires, wheels and fitment",
+    "item": "Tire Load Capacity per Tire",
+    "value": "2205 pounds @ 35 PSI",
+    "url": "https://www.xterranation.org/index.php?threads/33x12-50-r15-on-15-x-7-stock-rim-tire-pressure-question.9529/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Parts diagrams",
+    "item": "Fill plug thread outer diameter",
+    "value": "about 26mm",
+    "url": "https://www.xterranation.org/index.php?threads/manual-transmission-drain-plug-where-to-buy.11004/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Torque specifications",
+    "item": "Bearing cap bolts",
+    "value": "69 to 76 ft lb",
+    "url": "https://www.xterranation.org/index.php?threads/torque-specs.7138/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Differential rebuild and re-gearing",
+    "item": "Ring gear bolt torque specification",
+    "value": "37ftlbs",
+    "url": "https://www.xterranation.org/index.php?threads/d60-issue.1962/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Fuel pump and sending unit",
+    "item": "Retainer Ring Screw Torque",
+    "value": "17.4-22.6 INCH-pounds",
+    "url": "https://www.xterranation.org/index.php?threads/fuel-sending-unit-removal.6399/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "mods | Lift kits, torsion bar cranks and body lifts",
+    "item": "Bump stop clearance",
+    "value": ".5 inch",
+    "url": "https://www.xterranation.org/index.php?threads/very-quick-pml-question.6132/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Sway bar bushing brackets repair",
+    "item": "Front sway bar bracket bolt torque",
+    "value": "96ft lbs ft lbs",
+    "url": "https://www.xterranation.org/index.php?threads/sway-bar-bushing-brackets-issue.11528/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Wheel bearings and hubs",
+    "item": "Wheel bearing lock nut torque",
+    "value": "1 foot pound",
+    "url": "https://www.xterranation.org/index.php?threads/what-holds-the-rotor-hub-in-place-on-the-front-end.6046/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  }
+]

@@ -55,5 +55,5 @@ _Procedure reported by [t3097]._
 
 ## Source attributions
 
-- **t3097**: coatimundi01, "Suggestions for new rear brake lines", 2014-03-10. https://www.xterranation.org/index.php?threads/suggestions-for-new-rear-brake-lines.4936/
+- **t3097**: "Suggestions for new rear brake lines", 2014-03-10. https://www.xterranation.org/index.php?threads/suggestions-for-new-rear-brake-lines.4936/
 

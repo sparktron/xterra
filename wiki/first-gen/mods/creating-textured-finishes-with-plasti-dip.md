@@ -53,5 +53,5 @@ _Procedure reported by [t1811]._
 
 ## Source attributions
 
-- **t1811**: xterror04, "Plasti Dip", 2012-06-26. https://www.xterranation.org/index.php?threads/plasti-dip.1866/
+- **t1811**: "Plasti Dip", 2012-06-26. https://www.xterranation.org/index.php?threads/plasti-dip.1866/
 

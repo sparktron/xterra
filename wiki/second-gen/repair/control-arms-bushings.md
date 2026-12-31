@@ -9,7 +9,6 @@ applies_to:
   - 2005
   - 2010
   trims:
-  - AT/S
   - S
   engine: []
   drivetrain: []
@@ -19,10 +18,62 @@ difficulty: null
 est_time: null
 tools:
 - Hydraulic rams
+- Carbide Diablo sawzall blades (6 inch)
+- Sawzall
+- 6 inch carbide Diablo sawzall blades
+- Ball joint removal kit
+- Vice
+- Hacksaw
+- Barrel of oil
+- 3/4 ton truck
+- Torches (3)
+- Plasma cutter
+- Sawzall (reciprocating saw)
+- Steel brush
+- Rubber mallet
+- Hydraulic jack
+- Hammer
+- Rubber mallet
+- Hydraulic jack
+- PB Blaster penetrating oil
+- Cutting tool (for frozen bolts)
+- Good bladed
 parts:
+- name: Adjustable cam bolts, nuts, and eccentric washers
+  oem_part_no: ''
+- name: Adjustable camber bolts
+  oem_part_no: ''
 - name: Anti-seize compound
   oem_part_no: ''
+- name: Anti-seize compound
+  oem_part_no: ''
+- name: Anti-seize compound
+  oem_part_no: ''
+- name: Bolts
+  oem_part_no: ''
+- name: Control Arms
+  oem_part_no: ''
+- name: Hub assembly
+  oem_part_no: ''
 - name: Lower Control Arm
+  oem_part_no: ''
+- name: Lower control arm
+  oem_part_no: ''
+- name: Lower Control Arm (LCA)
+  oem_part_no: ''
+- name: Lower Control Arm (LCA)
+  oem_part_no: ''
+- name: Lower control arm assembly
+  oem_part_no: ''
+- name: Lower control arm bushings
+  oem_part_no: ''
+- name: Lower control arms (LCA)
+  oem_part_no: ''
+- name: Lower Control Arms (LCAs)
+  oem_part_no: ''
+- name: Lucas Red 'n Tacky grease
+  oem_part_no: ''
+- name: Lucas Red 'n Tacky grease
   oem_part_no: ''
 - name: New LCA bushings
   oem_part_no: ''
@@ -32,23 +83,39 @@ parts:
   oem_part_no: ''
 - name: SPC UCA
   oem_part_no: ''
+- name: Stock lower control arms
+  oem_part_no: ''
+- name: Upper Control Arms (UCAs)
+  oem_part_no: ''
 sources:
+- t94
+- t145
+- t149
+- t150
+- t254
+- t366
 - t373
+- t496
 - t550
 - t553
 - t559
+- t641
+- t694
+- t696
+- t697
 - t698
 - t731
 - t893
+- t1010
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 16
+  reviewed_items: 2
+  partial_items: 66
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 6
+  withheld_items: 34
   pending_safety_values: 0
 ---
 -->
@@ -75,16 +142,77 @@ Install SPC Upper Control Arms (UCA) to fix touchy steering caused by camber/toe
 
 [Partial] Replace the stock control arm with a plated and beefed-up version. [t731]
 
+[Partial] Recommends replacing the entire lower control arm and sealed hub assembly instead of just the ball joint or wheel bearing to simplify installation and reduce cost. [t145]
+
+[Partial] Addresses the common issue of lower control arm bolts rusting weld in place by cutting them out with specific 6-inch carbide blades. [t145]
+
+[Partial] Recommends replacing the steering rack or lower control arm bushings to resolve worn-out components causing popping noises, even in the absence of fluid leaks. [t366]
+
+[Partial] Replaces the steering system with a new rack and pinion unit to improve handling. [t496]
+
+Discusses the steering rack as a known weak point that may cause popping noises at slow speeds. Differentiates between rack failure, loss of steering feel, and general joint play. [t694]
+
+[Partial] Replaces seized cam bolts on front lower control arms to restore alignment capability, often necessitating full arm replacement when bolts cannot be freed. [t696]
+
+[Partial] Replaces worn stock lower control arms to resolve front-end clunking, typically performed around 190,000 miles. [t1010]
+
+[Partial] Evaluates the complexity of servicing control arm components, noting that bushing replacement is significantly more labor-intensive than ball joint service. [t1010]
+
+[Partial] Describes a repair method for control arms involving the removal of two upper bolts and cutting lower fasteners with a reciprocating saw before installing new hardware. [t150]
+
+[Partial] Adjusts front and rear lower control arm toe and camber settings by rotating eccentric bolts to achieve optimal tire wear and handling characteristics without a professional rack. [t254]
+
+[Partial] Outlines the essential components to disconnect when removing a lower control arm ball joint, including the shock bolt, tie rod end, and axle hub. [t697]
+
+[Partial] Advises replacing the complete lower control arm rather than pressing out ball joints, noting that original equipment parts are often preferred over aftermarket options. [t697]
+
+[Partial] Removes seized original equipment lower control arm camber bolts by cutting them off, then installs new adjustable bolts or complete lower control arms to restore alignment capability. [t149]
+
+Use a Sawzall with a good blade to cut the bushings off inside the brackets when replacing lower control arms. [t94]
+
+## Symptoms / When you need this
+
+- Dealer inspection warning indicating need for replacement [t145]
+- [Partial] Bolts rusted and welded in place, preventing standard removal [t145]
+- Popping noise over bumps and during steering [t366]
+- Popping at slow speeds while turning or backing out [t694]
+- [Partial] Potential loss of steering feel [t694]
+- Seized or frozen cam bolts preventing alignment adjustments [t696]
+- Upper control arm contact with coil bucket after lift installation [t696]
+- Pitting on the driver side knuckle where the lower control arm ball joint fits [t641]
+- Absence of similar pitting on the passenger side knuckle [t641]
+- Frozen stock camber bolts that resist removal [t149]
+- [Partial] Need for adjustable camber settings after lift installation [t149]
+- [Partial] Frozen cam bolts requiring replacement [t94]
+- [Partial] Need for serious alignment after lifting [t94]
+- Frozen cam bolts preventing alignment adjustment [t94]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Set rear lower control arm eccentric bolts to the maximum outward position.
+2. [Partial] Set front lower control arm eccentric bolts to the dead center or middle position.
+3. Lower the vehicle so the suspension rests on the ground and allow it to roll slightly before inspecting alignment.
+4. Adjust caster settings until the vehicle drives without pulling, balancing self-centering force against twitchiness.
+5. Eyeball toe settings by observing tire wear patterns and listening for reduced tire noise.
+6. Make coarse adjustments using half-turn increments on the eccentric bolts.
+7. Fine-tune the alignment using quarter-turn adjustments once close to the target setting.
+
+_Procedure reported by [t254]._
+
+<details><summary>Alternate procedure [t550] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Select a lower control arm brand, noting that OEM parts are often preferred over aftermarket options for durability.
 2. Consider enhanced bushings if the original setup suffered from wear or clunking noises.
 
-_Procedure reported by [t550]._
+</details>
 
 <details><summary>Alternate procedure [t698] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Drop the control arm from the vehicle.
 2. Heat the UCA or LCA mounting tabs to soften the metal.
@@ -93,12 +221,16 @@ _Procedure reported by [t550]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Replace upper control arm (UCA) bushings with SPC units to handle increased static ride height and prevent inner fender rubbing.
 2. Grease the new bushings during every oil change for extended life.
 
 </details>
 
 <details><summary>Alternate procedure [t893] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the existing uniballs from the UCA assembly.
 2. [Partial] Install new, higher-quality uniball joints.
@@ -107,6 +239,8 @@ _Procedure reported by [t550]._
 
 <details><summary>Alternate procedure [t373] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Inspect the driver's rear cam bolt for seizure.
 
 </details>
@@ -114,40 +248,129 @@ _Procedure reported by [t550]._
 ## Tools
 
 - [Partial] Hydraulic rams [t698]
+- [Partial] Carbide Diablo sawzall blades (6 inch) [t145]
+- Sawzall [t145]
+- [Partial] 6 inch carbide Diablo sawzall blades [t145]
+- Ball joint removal kit [t1010]
+- Vice [t1010]
+- Hacksaw [t1010]
+- Barrel of oil [t1010]
+- 3/4 ton truck [t1010]
+- Torches (3) [t1010]
+- Plasma cutter [t1010]
+- Sawzall (reciprocating saw) [t150]
+- Steel brush [t641]
+- Rubber mallet [t641]
+- Hydraulic jack [t641]
+- [Partial] Hammer [t641]
+- Rubber mallet [t641]
+- Hydraulic jack [t641]
+- [Partial] PB Blaster penetrating oil [t149]
+- [Partial] Cutting tool (for frozen bolts) [t149]
+- [Partial] Good bladed [t94]
 
 ## Parts
 
+- Adjustable cam bolts, nuts, and eccentric washers: OE parts recommended over aftermarket options like Moog. [t94]
+- Adjustable camber bolts [t149]
 - [Partial] Anti-seize compound [t373]
+- Anti-seize compound [t641]
+- Anti-seize compound [t641]
+- Bolts [t150]
+- [Partial] Control Arms [t150]
+- Hub assembly: Sealed unit replacing the wheel bearing [t145]
 - Lower Control Arm: OEM, Moog, AC Delco, Mevotech, Dorman, ADO Enhanced [t550]
+- [Partial] Lower control arm: Replacement may be required if bushings are frozen or ball joints are worn. [t94]
+- [Partial] Lower Control Arm, LCA: Consider replacing entire assembly if bushings are also worn [t697]
+- [Partial] Lower Control Arm, LCA: Original Equipment, OE parts are often preferred by some users over aftermarket options [t697]
+- [Partial] Lower control arm assembly: Includes ball joint and bushings; preferred over individual ball joint replacement [t145]
+- Lower control arm bushings: Potential source of popping noise if worn. [t366]
+- Lower control arms, LCA [t149]
+- Lower Control Arms, LCAs: Required when cam bolts are seized; Rough Country brand mentioned as a source for replacement bolts. [t696]
+- Lucas Red 'n Tacky grease [t641]
+- Lucas Red 'n Tacky grease [t641]
 - [Partial] New LCA bushings [t373]
 - Plated, beefed-up control arms: Alternative to full custom fabrication [t731]
 - [Partial] Replacement Uniballs: Recommended to prevent premature failure [t893]
 - [Partial] SPC UCA: Features a built-in degree for alignment [t559]
+- Stock lower control arms: Can be sourced new or used from vehicles with Titan swaps. [t1010]
+- Upper Control Arms, UCAs: Mevotech arms with SPC ball joints or PRG arms recommended; Titan UCAs require full suspension swap. [t696]
 
 ## Tips & gotchas
 
 - [Partial] Use a generous amount of anti-seize on the cam bolt. [t373]
 - [Partial] If cutting out a seized OEM eccentric bolt, replace with new ones. [t373]
-- Check if the ball joints are still in good condition before replacing just the bushings. [t550]
 - [Partial] Look for arms with weld washers to ensure proper seating. [t550]
 - Use heat instead of hydraulic pressure if cost is a concern. [t698]
 - Accept that this method suits older, less critical trail rigs. [t698]
 - [Partial] Expect the rear end to sit about 1.5 inches higher than the front with a full tank of fuel. [t559]
 - Replace these early as they tend to blow out in less than a month without offloading. [t893]
 - Stock control arms are generally strong enough for normal use. [t731]
+- Cross-reference dealer part numbers with online OE suppliers like nissanpartsdeal.com for cost savings. [t145]
+- [Partial] Removing the knuckle and hub assembly completely can improve access to control arms. [t145]
+- Use 6-inch carbide Diablo sawzall blades for cutting out the lower control arms. [t145]
+- Steering rack replacement may be necessary even if the unit is not leaking fluid. [t366]
+- Check for play in joints to determine if the issue is noise-only or affects steering feel. [t694]
+- [Partial] Consider that leaking may accompany popping noises in the steering rack. [t694]
+- [Partial] Consider a second opinion before replacing relatively new parts like LCAs. [t696]
+- Titan UCA installation requires matching lower control arms, tie rods, coilovers, and axle/shaft upgrades. [t696]
+- [Partial] Buying complete new control arms is often easier than replacing individual bushings. [t1010]
+- Used parts from a Titan swap may have significantly lower mileage, such as 30,000 miles. [t1010]
+- Ball joints can be removed using a removal kit and vice. [t1010]
+- [Partial] Bushing replacement requires extensive equipment including heavy lifting, cutting tools, and heat sources. [t1010]
+- [Partial] Control arms are not expensive and offer good value for a major refresh. [t150]
+- Too much caster results in a twitchy steering feel, while too little causes the vehicle to wander. [t254]
+- Unequal caster settings between sides can cause the vehicle to pull toward the side with higher caster. [t254]
+- Tire noise typically decreases as the alignment approaches the correct setting. [t254]
+- [Partial] Apply steel brush to remove dirt and rust before reassembly. [t641]
+- Avoid applying lubricant inside the cone of the knuckle; the connection should be solid with no movement between the shaft and knuckle. [t641]
+- The lower control arm ball joint is stationary regarding rotation, while the spindle turns on its axis during vehicle steering. [t641]
+- The ball joint boot prevents grease from escaping or traveling up the shaft. [t641]
+- Covering all bolts and nuts with anti-seize facilitates easier removal and replacement in future service. [t641]
+- The driver side spindle reassembly may take less time than the passenger side once the procedure is understood. [t641]
+- Replacing the entire lower control arm is often preferred over pressing out individual ball joints due to time and cost efficiency. [t697]
+- If the ball joint has failed, the bushings on the same assembly likely have similar wear. [t697]
+- Some users prefer Original Equipment (OE) lower control arms over aftermarket alternatives. [t697]
+- [Partial] Apply penetrating oil like PB Blaster before attempting removal. [t149]
+- Aftermarket camber bolts often use a flat side instead of a groove, which may reduce strength and lead to deformation or breaking. [t149]
+- If the bolt head is centered in the opening, it is a standard bolt. [t94]
+- If there is more washer visible on one side than others, the vehicle has adjustable bolts. [t94]
+- For lifted vehicles or serious alignment needs, stock bolts often require cutting out and replacement of bushings or entire arms. [t94]
+- [Partial] Cut the bushings off inside the brackets for the arms. [t94]
 
 ## Common mistakes
 
 - [Partial] Choosing Dorman parts which may wear out quickly under heavy abuse. [t550]
 - [Partial] Ignoring low-pressure zirconium fittings that might not clear CV joints on premium Mevotech units. [t550]
+- [Partial] Using incorrect cam bolts (e.g., Rough Country) that may not fit or function correctly for alignment. [t696]
+- [Partial] Installing UCAs alone without addressing the full suspension geometry when planning lifts over 2 inches. [t696]
+- [Partial] Underestimating the difficulty of bushing replacement compared to ball joint service. [t1010]
+- [Partial] Assuming a single inspection failure without verifying against official manuals or seeking a second opinion. [t697]
+
+## Diagrams (links only)
+
+- [Partial] https://www.xterranation.org/data/attachments/10/10349-33d30bea34d5e79402c52b4ae5058b20.jpg [t641]
+- [Partial] https://www.xterranation.org/data/attachments/10/10350-ef30d806ba40638ea9446d71deb976e2.jpg [t641]
 
 ## Source attributions
 
-- **t373**: Maxxpags, "Installed Ironman lift yesterday, got a vibration now", 2022-06-10. https://www.xterranation.org/index.php?threads/installed-ironman-lift-yesterday-got-a-vibration-now.10642/
-- **t550**: kryter, "LCA replacement for 14 x", 2021-12-18. https://www.xterranation.org/index.php?threads/lca-replacement-for-14-x.10422/
-- **t553**: scoyoc, "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
-- **t559**: TerryD, "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t94**: "Alignment question", 2023-06-27. https://www.xterranation.org/index.php?threads/alignment-question.10981/
+- **t145**: "2nd gen lower control arm and wheel bearing", 2024-09-03. https://www.xterranation.org/index.php?threads/2nd-gen-lower-control-arm-and-wheel-bearing.11255/
+- **t149**: "Camber bolts 2011 P4X", 2023-09-13. https://www.xterranation.org/index.php?threads/camber-bolts-2011-p4x.11025/
+- **t150**: "Upper and Lower Ball Joints and...", 2023-11-07. https://www.xterranation.org/index.php?threads/upper-and-lower-ball-joints-and.11063/
+- **t254**: "Show me your LCA bolts!", 2021-08-28. https://www.xterranation.org/index.php?threads/show-me-your-lca-bolts.10231/
+- **t366**: "Pop over bumps and when steering", 2022-07-26. https://www.xterranation.org/index.php?threads/pop-over-bumps-and-when-steering.10681/
+- **t373**: "Installed Ironman lift yesterday, got a vibration now", 2022-06-10. https://www.xterranation.org/index.php?threads/installed-ironman-lift-yesterday-got-a-vibration-now.10642/
+- **t496**: XterraPA, "Evolution Of The Beast", 2020-05-04. https://www.xterranation.org/index.php?threads/evolution-of-the-beast.9504/
+- **t550**: "LCA replacement for 14 x", 2021-12-18. https://www.xterranation.org/index.php?threads/lca-replacement-for-14-x.10422/
+- **t553**: "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t559**: "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t641**: "Knuckle pitted", 2019-10-15. https://www.xterranation.org/index.php?threads/knuckle-pitted.9133/
+- **t694**: "Help Identifying Possible Suspension/steering Noises? (video)", 2020-08-31. https://www.xterranation.org/index.php?threads/help-identifying-possible-suspension-steering-noises-video.9669/
+- **t696**: "2" Front Spacer, Now What?", 2020-05-23. https://www.xterranation.org/index.php?threads/2-front-spacer-now-what.9534/
+- **t697**: "Lca Ball Joint Removal", 2020-07-25. https://www.xterranation.org/index.php?threads/lca-ball-joint-removal.9612/
 - **t698**: Howard F, "Hot Or Cold? How To Bend Metal Without Too Much Distress", 2020-06-12. https://www.xterranation.org/index.php?threads/hot-or-cold-how-to-bend-metal-without-too-much-distress.9560/
-- **t731**: BigMeanTam, "Control Arm Skids - are they Unobtanium for the X?", 2012-03-19. https://www.xterranation.org/index.php?threads/control-arm-skids-are-they-unobtanium-for-the-x.1249/
-- **t893**: X4Life, "ebay uca lift kit", 2016-02-10. https://www.xterranation.org/index.php?threads/ebay-uca-lift-kit.7505/
+- **t731**: "Control Arm Skids - are they Unobtanium for the X?", 2012-03-19. https://www.xterranation.org/index.php?threads/control-arm-skids-are-they-unobtanium-for-the-x.1249/
+- **t893**: "ebay uca lift kit", 2016-02-10. https://www.xterranation.org/index.php?threads/ebay-uca-lift-kit.7505/
+- **t1010**: "LCA bushings along with uppers", 2014-12-09. https://www.xterranation.org/index.php?threads/lca-bushings-along-with-uppers.6232/
 

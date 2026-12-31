@@ -59,5 +59,5 @@ _Procedure reported by [t239]._
 
 ## Source attributions
 
-- **t239**: Deltaphi216, "finally got around to my super secret mod", 2013-08-16. https://www.xterranation.org/index.php?threads/finally-got-around-to-my-super-secret-mod.3931/
+- **t239**: "finally got around to my super secret mod", 2013-08-16. https://www.xterranation.org/index.php?threads/finally-got-around-to-my-super-secret-mod.3931/
 

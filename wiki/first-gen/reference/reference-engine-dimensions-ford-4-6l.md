@@ -6,8 +6,7 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - F-150
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -48,5 +47,5 @@ Measure the Ford 4.6L engine's deck height and bore stroke. [t2278]
 
 ## Source attributions
 
-- **t2278**: Dirthouse, "V8 swap?", 2015-01-18. https://www.xterranation.org/index.php?threads/v8-swap.6403/
+- **t2278**: "V8 swap?", 2015-01-18. https://www.xterranation.org/index.php?threads/v8-swap.6403/
 

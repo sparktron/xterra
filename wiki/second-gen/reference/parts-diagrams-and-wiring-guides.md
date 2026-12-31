@@ -48,5 +48,5 @@ verification:
 
 ## Source attributions
 
-- **t269**: oceanshrks, "7Pin towing install woes", 2023-05-25. https://www.xterranation.org/index.php?threads/7pin-towing-install-woes.10944/
+- **t269**: "7Pin towing install woes", 2023-05-25. https://www.xterranation.org/index.php?threads/7pin-towing-install-woes.10944/
 

@@ -54,5 +54,5 @@ _Procedure reported by [t1048]._
 
 ## Source attributions
 
-- **t1048**: NismoFire, "Write-up requests", 2011-12-17. https://www.xterranation.org/index.php?threads/write-up-requests.570/
+- **t1048**: "Write-up requests", 2011-12-17. https://www.xterranation.org/index.php?threads/write-up-requests.570/
 

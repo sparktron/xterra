@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - M226
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -47,5 +46,5 @@ verification:
 
 ## Source attributions
 
-- **t411**: Macland, "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
+- **t411**: "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
 

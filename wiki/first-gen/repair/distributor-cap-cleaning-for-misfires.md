@@ -59,5 +59,5 @@ _Procedure reported by [t1503]._
 
 ## Source attributions
 
-- **t1503**: KChurch86, "Multiple codes pulled tonight", 2013-08-07. https://www.xterranation.org/index.php?threads/multiple-codes-pulled-tonight.3897/
+- **t1503**: "Multiple codes pulled tonight", 2013-08-07. https://www.xterranation.org/index.php?threads/multiple-codes-pulled-tonight.3897/
 

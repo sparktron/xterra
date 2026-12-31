@@ -50,5 +50,5 @@ verification:
 
 ## Source attributions
 
-- **t686**: Xterrian13, "Rear suspension", 2017-05-08. https://www.xterranation.org/index.php?threads/rear-suspension.8111/
+- **t686**: "Rear suspension", 2017-05-08. https://www.xterranation.org/index.php?threads/rear-suspension.8111/
 

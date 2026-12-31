@@ -14,8 +14,6 @@ difficulty: null
 est_time: null
 tools: []
 parts:
-- name: 2.5 Gallon Air Tank
-  oem_part_no: ''
 - name: Viair Compressor
   oem_part_no: ''
 sources:
@@ -24,10 +22,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -42,7 +40,7 @@ verification:
 
 ## Summary
 
-[Partial] [Unverified value] Install a 140 PSI regulator with a water separator and consider adding a second 5-gallon tank. [t440]
+_No verified summary yet._
 
 ## Procedure
 
@@ -54,7 +52,6 @@ _Procedure reported by [t440]._
 
 ## Parts
 
-- [Unverified value] 2.5 Gallon Air Tank [t440]
 - Viair Compressor [t440]
 
 ## Tips & gotchas
@@ -63,5 +60,5 @@ _Procedure reported by [t440]._
 
 ## Source attributions
 
-- **t440**: civicjoe, "Got OBA? - On Board Air", 2012-01-27. https://www.xterranation.org/index.php?threads/got-oba-on-board-air.843/
+- **t440**: "Got OBA? - On Board Air", 2012-01-27. https://www.xterranation.org/index.php?threads/got-oba-on-board-air.843/
 

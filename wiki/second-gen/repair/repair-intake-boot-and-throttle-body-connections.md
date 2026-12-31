@@ -60,5 +60,5 @@ _Procedure reported by [t330]._
 
 ## Source attributions
 
-- **t330**: Brunnie, "P0101 Code", 2020-02-04. https://www.xterranation.org/index.php?threads/p0101-code.9367/
+- **t330**: "P0101 Code", 2020-02-04. https://www.xterranation.org/index.php?threads/p0101-code.9367/
 

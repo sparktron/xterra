@@ -47,5 +47,5 @@ verification:
 
 ## Source attributions
 
-- **t32**: Muzikman, "How-to: 2005 Xterra Alternator Rebuild (Work In Progress)", 2006-01-28. https://www.thenewx.org/threads/how-to-2005-xterra-alternator-rebuild-work-in-progress.3527/
+- **t32**: "How-to: 2005 Xterra Alternator Rebuild (Work In Progress)", 2006-01-28. https://www.thenewx.org/threads/how-to-2005-xterra-alternator-rebuild-work-in-progress.3527/
 

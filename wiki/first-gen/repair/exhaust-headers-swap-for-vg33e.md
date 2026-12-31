@@ -7,8 +7,7 @@ category: repair
 applies_to:
   years:
   - 2002
-  trims:
-  - Project Beast
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -23,8 +22,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 1
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
   pending_safety_values: 0

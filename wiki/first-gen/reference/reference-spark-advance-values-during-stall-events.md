@@ -38,6 +38,8 @@ verification:
 
 Observe spark advance spiking from 20 degrees up to 40, 60, or 80 degrees. [t1303]
 
+Observe spark advance spiking from 20 degrees up to 40, 60, or even 80 degrees. [t1303]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -49,5 +51,5 @@ _Procedure reported by [t1303]._
 
 ## Source attributions
 
-- **t1303**: XGrrl, "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
+- **t1303**: "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
 

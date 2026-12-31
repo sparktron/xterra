@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 3
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -36,7 +36,7 @@ verification:
 
 ## Summary
 
-[Partial] Fuel tank manual capacity is 19 gallons with a typical full-to-full fill-up of 16.5 or 17 gallons and stock gear ratio of 4.9. [t1320]
+_No verified summary yet._
 
 ## Specifications
 
@@ -49,11 +49,7 @@ verification:
 - **Typical full-to-full fill-up volume (empty start)**: 17 gallons [t1320] (Claude-reviewed)
   - Comparison: owner-reported value.
 
-## Diagrams (links only)
-
-- [image: http://uploads.tapatalk-cdn.com/20161110/9654fb3f142b57eaead3a29324053e92.png] [t1320]
-
 ## Source attributions
 
-- **t1320**: AaronsX, "00-04 mpg", 2011-11-18. https://www.xterranation.org/index.php?threads/00-04-mpg.385/
+- **t1320**: "00-04 mpg", 2011-11-18. https://www.xterranation.org/index.php?threads/00-04-mpg.385/
 

@@ -1,6 +1,6 @@
 # Project status
 
-**Updated** 2026-12-30 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 merged to `master` in PR 26, the Task 17 applicability follow-ups (factory trims only, years filed as trims) in PR 27; the production database is migrated and fully verified; `wiki/` has not been regenerated
+**Updated** 2026-12-31 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 merged to `master` in PR 26, the Task 17 applicability follow-ups (factory trims only, years filed as trims) in PR 27; the production database is migrated and fully verified; `wiki/` was regenerated from it on 2026-12-31
 
 Phase 2 is implemented: closed-list job identity (08), one collection policy (09), source revisions and normalized
 posts (10), post-boundary chunks that keep evidence (11), one evidence selector with real attribution (12), review
@@ -38,9 +38,10 @@ with whole-set validation and a withheld-text leak check (19). Details, tests an
   failed back in the queue; `xw harvest` then read all 46 (49 pages, 48 new pending chunks), each with as many posts as the
   forum listing gave. No thread is in error now. No fact or verdict changed. Tests: `tests/test_retry_errors.py`; the suite
   passed 387.
-- `xw status` still shows `xterranation` as `failed` ("thread or chunk error"), set by the first trial harvest while other
-  threads were still in error, and `xterranation-gen1` as `queued`, though neither has chunks left to do. A harvest that ends clean
-  does not clear an earlier status; the next `xw run` sets it again.
+- `xterranation` stayed `failed` ("thread or chunk error") after its threads were fixed, because a harvest that ends clean does not
+  clear an earlier status. That made a plain `xw export` refuse. On 2026-12-31 `stages.inspect_source` found nothing left to do, and its
+  answer (`done`) was stored with `db.set_source_status`, as `xw run` does. `xterranation-gen1` still shows `queued`, which
+  export accepts.
 - **All pending chunks are extracted and verified** (2026-12-25 sample of 24, the other 1,544 on 2026-12-29/30), on v1 settings with
   `huihui-qwen3.5-27b-abliterated`, after a backup (`data/xw.sqlite.bak-pre-extract-1568-2026-12-25`). No chunk or fact
   failed. 2,223 new facts (5,333 in all). `xw census`: 41,943 claims expected and judged, none missing, stale or failed. Every
@@ -62,7 +63,17 @@ with whole-set validation and a withheld-text leak check (19). Details, tests an
   holds such a list (252 of 5,333) changes one claim, that tool, from withheld to published; none is lost and no safety value changes.
   On a disposable copy of the full database, preview export and QA pass in both layouts: legacy 1,877 pages, jobs 114 pages, each from
   5,315 facts. Against the previews made without fact 5342, only its page and the indexes and source lists that count it differ.
-  The suite passed 392. No real export ran.
+  The suite passed 392.
+- **The wiki is regenerated** (2026-12-31, `legacy` layout, code at `972eea9`), after backups of the database and the page models
+  (`data/xw.sqlite.bak-pre-export-2026-12-31`, `data/model.bak-pre-export-2026-12-31`). `xw export`: 1,877 pages from 5,315
+  facts (first-gen 731 from 2,552, second-gen 1,146 from 2,763), 6,503 items withheld, 12,199 marked `[Partial]`, 80 safety values
+  marked unconfirmed, 18 facts in no generation. `xw qa` passed. The pages are byte-identical to the last preview. 336 pages are
+  new and one is gone (first-gen `mods/mods.md`). The reports no longer print withheld text.
+- 65 thread procedures left the page they were on. 43 of those threads still show a procedure on another page; the other 22 are withheld or gone.
+  40 facts are withheld because a reviewer reworded a step and no reviewer has judged the new list complete. Export gives
+  their reason as "local verifier: not run", which is misleading: the local verdict exists but does not count for a corrected list.
+- Known fault on a published page: second-gen `repair/brake-pads-and-rotors.md` gives part of a web address (`BK_...`) as a
+  part number for a lubricant. It is in the source, so grounding accepts it.
 - **Trouble codes are still never extracted**: no stored fact has a `dtcs` value, and all 97 targeted retries recovered nothing.
   The site review of 2026-11-04 found the same gap; `prompts/extract.md` has no rule for codes or engines.
 - Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.
@@ -70,13 +81,12 @@ with whole-set validation and a withheld-text leak check (19). Details, tests an
   newly publishes or is withheld.
 - Task 14 changes only the torque-reference report, which now shows store and drawing comparisons in separate columns.
 
-**Not run:** nothing was published or exported to `wiki/`. There was no live crawl beyond those 46 threads, no conditional refresh against a real
+**Not run:** there was no live crawl beyond those 46 threads, no conditional refresh against a real
 forum, no re-extraction of threads whose newly kept posts came after their extraction, no `wiki-reviewer` round on a new batch, and no interactive
-`xw triage`. No non-preview export ran. Tasks 18, 20 and 21 need approval because they involve GPU work, rollout or crawling.
+`xw triage`. Tasks 18, 20 and 21 need approval because they involve GPU work, rollout or crawling.
 
 See the [Phase 1 engineering record](PHASE-1-IMPLEMENTATION.md) for measurements, per-task tests,
-migration and host commands. Keep production on v1. The checked-in reports still contain rejected
-excerpts. Do not publish or index those files. Use a new isolated preview for inspection.
+migration and host commands. Keep production on v1. Use a new isolated preview for inspection.
 The 1,328 diagram classifications, six missing judgments and six decoy retries the main DB needed were done on 2026-12-22.
 The 1,568 pending chunks were done by 2026-12-30. No working wiki pages were regenerated.
 The host finished the guarded arm independently. Resume returned complete for all 825 expected claims.

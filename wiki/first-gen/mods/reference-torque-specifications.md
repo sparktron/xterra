@@ -25,7 +25,7 @@ sources:
 - t1132
 - t1916
 - t2061
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
@@ -33,12 +33,14 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 6
+  withheld_items: 8
   pending_safety_values: 0
 ---
 -->
 
 # [reference] Torque specifications
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -57,6 +59,8 @@ _Procedure reported by [t1916]._
 
 <details><summary>Alternate procedure [t2061] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Torquing the nut located behind the wheel.
 2. [Partial] Ensuring the fastener is tightened to specification.
 
@@ -72,13 +76,6 @@ _Procedure reported by [t1916]._
 - Bearings: $20-$30 each, Toyota V6 bearings fit rear carrier [t1916]
 - [Partial] Diff fluid: ~$70 worth total for both axles [t1916]
 
-## Specifications
-
-- **Bearing cost (rear)**: $20-$30 per piece [t1916] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Total bearing/diff fluid estimate**: ~$70 worth total [t1916] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - Use a spanner tool to adjust preload on the rear axle because of the strange British standard pipe thread. [t1916]
@@ -91,7 +88,7 @@ _Procedure reported by [t1916]._
 
 ## Source attributions
 
-- **t1132**: Prime, "1st Gen Brake Upgrade Megathread", 2015-10-14. https://www.xterranation.org/index.php?threads/1st-gen-brake-upgrade-megathread.7270/
-- **t1916**: NMTerras, "Arb locker install cost", 2012-07-04. https://www.xterranation.org/index.php?threads/arb-locker-install-cost.1920/
-- **t2061**: yellowx16, "front limited slip locker", 2013-11-11. https://www.xterranation.org/index.php?threads/front-limited-slip-locker.4361/
+- **t1132**: "1st Gen Brake Upgrade Megathread", 2015-10-14. https://www.xterranation.org/index.php?threads/1st-gen-brake-upgrade-megathread.7270/
+- **t1916**: "Arb locker install cost", 2012-07-04. https://www.xterranation.org/index.php?threads/arb-locker-install-cost.1920/
+- **t2061**: "front limited slip locker", 2013-11-11. https://www.xterranation.org/index.php?threads/front-limited-slip-locker.4361/
 

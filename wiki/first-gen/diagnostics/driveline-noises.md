@@ -5,27 +5,97 @@ title: Driveline and wheel bearing noises
 generation: first-gen
 category: diagnostics
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2000
+  - 2002
+  - 2004
+  trims:
+  - X
+  - XE
   engine: []
   drivetrain: []
-shared_platform: []
+shared_platform:
+- Frontier
 difficulty: null
 est_time: null
 tools:
 - Wheel blocks
-parts: []
+- Jack and jackstands
+- Tape measure
+- String
+- Jack stands (for idling test)
+- Visual inspection tools for wheel weights and lug nuts
+- Gauge object (1/2" thick)
+- Camera
+- Door tag inspection for axle codes
+- Wrench for accessing tight spaces
+- Grease for temporary damping
+- Drill and self-tapping screws (recommended)
+- Fender washers (recommended)
+- Jack
+- Jackstands
+- Shop lift or jack to raise rear of truck
+- Visual inspection tools for runout detection
+- Jack for lifting vehicle to inspect components
+- Vehicle lift or stands
+- Tools to remove hubs
+parts:
+- name: 5/8" fuel line section
+  oem_part_no: ''
+- name: Auto-lock free-running hub assembly
+  oem_part_no: ''
+- name: Brake pads
+  oem_part_no: ''
+- name: Brake rotor shield
+  oem_part_no: ''
+- name: Catalytic converter heat shield hardware
+  oem_part_no: ''
+- name: Gap guards (heavy rubber mat)
+  oem_part_no: ''
+- name: Rotors
+  oem_part_no: ''
 sources:
+- t1151
+- t1360
+- t1565
+- t1567
+- t1570
+- t1574
+- t1584
 - t1702
+- t1751
+- t1865
+- t1903
+- t1908
+- t1909
+- t1930
+- t2007
+- t2022
+- t2063
 - t2070
+- t2073
+- t2079
+- t2177
+- t2184
+- t2190
+- t2196
+- t2255
+- t2259
+- t2276
+- t2298
+- t2299
+- t2310
+- t2320
 confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
-  partial_fields: []
+  partial_items: 92
+  partial_fields:
+  - applies_to
+  - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 45
   pending_safety_values: 0
 ---
 -->
@@ -40,16 +110,222 @@ verification:
 
 Block front wheels, put transmission in neutral, then turn driveshaft by hand. [t2070]
 
+[Partial] Identifies a high-to-low frequency squeaking noise occurring exclusively in reverse gear on the ground, which disappears when wheels are lifted or brakes are not applied. [t2022]
+
+[Partial] Diagnose steering binding from seized calipers or bad hubs by cleaning components, checking manual hubs, and lifting the front end. [t2320]
+
+[Partial] Diagnose low-speed rear vibration from U-joint or tire imbalance by checking missing balance weights, cross-threaded lug nuts, and mud or snow buildup. [t1567]
+
+[Partial] Auto hubs engage via CV torque in 4WD, disengage in reverse via a spring, but rocking the vehicle or running manual hubs locked can cause failure and wear. [t1574]
+
+Select a 1/2" thick gauge object, pass it through the upper bump stop gap, and take photographs from multiple angles. [t2255]
+
+[Partial] Identifies a highway-speed hum that appears only under acceleration as a sign of failing U-joints or pinion bearings, recommending a physical play check before vibration sets in. [t2073]
+
+[Partial] Diagnose mismatched front and rear differential gear ratios by checking door tag codes HG46 (4.60) or HG49 (4.90) using axle rotation counting. [t1360]
+
+Isolate front differential noise from CV axles in 4WD by unbolted axles, securing them with zip ties, and driving to test for persistent internal issues. [t2177]
+
+[Partial] Drain front differential gear oil to inspect for metal chunks indicating ring gear or spider gear damage. [t2177]
+
+Drive slowly, rev the engine to approximately 1500 rpm with the parking brake engaged, crawl under the truck, and inspect the exhaust system for a loose metal ring or heat shield. [t2276]
+
+[Partial] Diagnose floor board pulsing caused by loose heat shield or gap guards using wrench, grease, drill, self-tapping screws, and fender washers. [t1865]
+
+[Partial] Identifies a clicking sound originating from the transfer case or front driveshaft U-joints when engaged in 4WD, which disappears during coasting or in 2Hi mode. [t1903]
+
+[Partial] Diagnose loud ratcheting noise from front differential or hubs during straight-line driving with power applied or while stationary under power. [t1908]
+
+[Partial] Lift the rear axle, detach the driveshaft, and rotate U-joints, tires, and the differential locker to isolate noise from brakes. [t1909]
+
+Identifies the source of highway clicking by isolating the front hubs from the drivetrain to distinguish between a failing CV joint or a bad wheel hub. [t2299]
+
+[Partial] Diagnose rapid alignment loss by inspecting tie rod ends, center link ball joints, upper control arm bushings, and adjustment cams for wear or movement. [t2310]
+
+[Partial] Diagnose speed-sensitive vibration via rear wheel runout inspection by spinning wheels faster than expected and considering a bent rear axle shaft. [t1565]
+
+[Partial] Diagnose auto-locking hub failure via rotation test for clicking noise akin to a baseball card in bicycle spokes at speeds above 15-20 mph. [t1584]
+
+Suggests verifying that front hubs are not locked, as a single or double locked hub can cause steering pull and driveline drag. [t1930]
+
+[Partial] Diagnose 4x4 clicking noise using hub swap and driveshaft rotation to address driveline and wheel bearing issues. [t2063]
+
+Removes both front locking hubs to determine if a stuck hub is causing steering bind and bang noises, isolating the issue from the front differential. [t2079]
+
+[Partial] Diagnose front end shaking in 4WD by checking hubs and CV axles, looking for torn boots, popped shafts, or binding. [t2184]
+
+[Partial] Ensure 2H mode and turn the front driveshaft by hand to identify blown hubs or CV shafts based on whether both axles lock up. [t2184]
+
+[Partial] Stand next to front wheels, grab and push-pull tires while listening for significant clunking sounds to check for wheel bearing play. [t2184]
+
+[Partial] This procedure identifies the source of ticking or popping sounds during 4WD engagement by inspecting CV boots and removing front hubs to isolate the issue. [t2190]
+
+[Partial] Diagnoses a rotational squeaking noise that disappears under braking or when turning left, identifying the brake rotor shield as a likely cause rather than the wheel bearing. [t2196]
+
+Outlines a method to verify wheel bearing condition by lifting the tire and checking for lateral movement unrelated to steering components. [t2196]
+
+## Symptoms / When you need this
+
+- Steering feels hard then easy during turns [t2320]
+- Wheels do not return to center when released [t2320]
+- Vehicle pulls to one side under braking [t2320]
+- Whining noise from rear end [t2320]
+- Strong vibration felt in the seat during acceleration from a stop [t1567]
+- Vibration occurs between take-off and approximately 30 mph [t1567]
+- Vibration disappears completely once speed exceeds 30 mph [t1567]
+- [Partial] Vibration intensity remains constant regardless of duration [t1567]
+- Violent shaking and vibration in 4hi or 4lo on pavement at speeds of 0-5 mph [t1360]
+- Feeling as if the system is bound and forcing movement forward [t1360]
+- Front wheel spins slightly more than rear when axles are locked and vehicle is lifted [t1360]
+- Intermittent random pulsing or popping noise/vibration in the floor board under the left foot (e-brake area) [t1865]
+- Noise resembles faint popcorn popping with 4-5 clicks/pops followed by a pause [t1865]
+- Issue is not influenced by wheel speed, transmission gear, or engine RPM [t1865]
+- Noise does not occur when driving at speeds of 25 MPH or less [t1865]
+- Vibration is more noticeable as a feeling than an audible noise from the passenger seat [t1865]
+- Clicking sound from transfer case area in 4Hi and 4Lo [t1903]
+- Sound increases with speed and load, disappears when coasting or in 2Hi [t1903]
+- Difficulty disengaging from 4WD to 2Hi [t1903]
+- Large clicking noise on highway [t2299]
+- Noise persists when coasting but stops under power in 4H [t2299]
+- Intense vibration and rumbling starting at speeds over 60 MPH [t1565]
+- Vibration intensity increases with speed rather than fading [t1565]
+- Shaking felt in seats and dashboard while steering wheel remains stable [t1565]
+- Clicking noise akin to a baseball card in bicycle spokes at speeds above 15-20 mph [t1584]
+- [Partial] Noise increases with speed and volume [t1584]
+- A distinct THUNK sound followed by silence after reaching higher speeds [t1584]
+- Grumbling noise occurring specifically when making right turns [t1751]
+- Loud clicking noise when in 4x4 mode [t2063]
+- Noise persists after CV axle replacement [t2063]
+- Steering binds when turning past a specific point [t2079]
+- [Partial] Bang noise occurs during turns or while driving on the freeway [t2079]
+- [Partial] Severe shaking in 4WD mode above 20 mph [t2184]
+- Shaking worsens when turning right and improves when turning left [t2184]
+- [Partial] Shaking persists until wheels are turned fully left then right [t2184]
+- Loud rotational squeaking noise (SQUEEK SQUEAK) from front passenger wheel after sitting for an hour or more [t2196]
+- Noise disappears when brakes are applied [t2196]
+- Noise disappears when turning left but becomes prominent when turning right [t2196]
+- Suspicion of wheel bearing failure [t2196]
+- Roaring noise from front when turning left [t2007]
+- No noise when turning right or driving straight [t2007]
+- Equal ease of steering in both directions [t2007]
+- No vibration or fluid leaks [t2007]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Jack up the vehicle and place it on stands.
+2. Shift into reverse gear while the wheels are off the ground.
+3. Listen for the squeaking noise without applying the brakes.
+4. Apply the brake pedal to check if the squeak appears.
+5. Inspect the driveshaft and U-joints for wetness or lack of grease.
+6. Lower the vehicle back onto the ground.
+7. Drive in reverse on the ground while coasting and accelerating.
+8. Observe if the noise frequency changes with wheel speed.
+
+_Procedure reported by [t2022]._
+
+<details><summary>Alternate procedure [t2177] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Unbolt the CV axles from the output flange of the front differential.
+2. Secure the unbolted axles out of the way using zip ties to prevent interference with the diff flange.
+3. Engage 4WD and drive a short distance, such as down a driveway and back.
+4. Listen for noise while driving; if noise persists, the issue is internal to the differential.
+5. If noise disappears, alternate testing left and right sides individually to identify the specific faulty CV axle.
+
+</details>
+
+<details><summary>Alternate procedure [t2184] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Ensure the vehicle is in 2H mode.
+2. Crawl under the truck and turn the front driveshaft by hand.
+3. Observe if both CV axles turn and lock the hubs up.
+4. If both hubs lock up, verify that you cannot continue turning the front driveshaft due to locked wheels.
+5. If you can continue turning the driveshaft, identify the side where the CV keeps turning as the one with a blown hub.
+
+</details>
+
+<details><summary>Alternate procedure [t2184] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Stand next to the front wheels of the truck.
+2. Grab the top of one tire at a time.
+3. Push and pull the tire towards and away from you (towards and away from the engine).
+4. Listen for significant clunking sounds during the movement.
+5. If clunking is present, jack up that front end to locate the source of play.
+
+</details>
+
+<details><summary>Alternate procedure [t2177] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Drain the gear oil from the front differential.
+2. Inspect the drained fluid for color and presence of metal chunks or debris.
+3. If fluid contains chunks, inspect the ring gear for missing teeth or damage.
+4. [Partial] Check spider gears for floating pieces if the issue is not attributed to the ring gear.
+
+</details>
+
+<details><summary>Alternate procedure [t2276] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Drive the vehicle at a slow speed or crawl to listen for a tin rubbing sound.
+2. Have an assistant rev the engine to approximately 1500 rpm while the parking brake is engaged.
+3. Crawl under the truck to locate the source of the noise.
+4. Inspect the exhaust system for a loose metal ring or heat shield.
+
+</details>
+
+<details><summary>Alternate procedure [t2299] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Remove the ends of the front hubs to disconnect them from the CV shafts.
+2. Drive the vehicle for a short distance with the hubs disconnected.
+3. [Partial] Listen for the clicking noise; if it is absent, the hub is faulty.
+4. [Partial] If the noise persists while driving, identify the issue as a bad CV joint.
+
+</details>
+
+<details><summary>Alternate procedure [t2255] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Select a gauge object that is exactly 1/2" thick, such as a short dowel or sausage.
+2. Pass the gauge through the upper bump stop gap to measure available room.
+3. Take photographs of the upper bump stop gap from multiple angles for documentation.
+
+</details>
+
+<details><summary>Alternate procedure [t2196] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Lift the tire off the ground.
+2. Wiggle the wheel to check for play.
+3. Verify that any detected play is unrelated to steering components such as inner axle bearings.
+
+</details>
+
+<details><summary>Alternate procedure [t1702] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Perform a bounce test on the vehicle to check shock damping performance.
 2. [Partial] Compare rebound characteristics against known good shocks or adjustable units.
 
-_Procedure reported by [t1702]._
+</details>
 
 <details><summary>Alternate procedure [t2070] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Block the front wheels to take load off the drivetrain.
 2. [Partial] Put the transmission in neutral.
@@ -59,14 +335,165 @@ _Procedure reported by [t1702]._
 ## Tools
 
 - [Partial] Wheel blocks [t2070]
+- [Partial] Jack and jackstands [t2320]
+- [Partial] Tape measure [t2320]
+- [Partial] String [t2320]
+- [Partial] Jack stands (for idling test) [t1567]
+- [Partial] Visual inspection tools for wheel weights and lug nuts [t1567]
+- Gauge object (1/2" thick) [t2255]
+- Camera [t2255]
+- [Partial] Door tag inspection for axle codes [t1360]
+- [Partial] Wrench for accessing tight spaces [t1865]
+- [Partial] Grease for temporary damping [t1865]
+- [Partial] Drill and self-tapping screws (recommended) [t1865]
+- [Partial] Fender washers (recommended) [t1865]
+- [Partial] Jack [t1909]
+- [Partial] Jackstands [t1909]
+- [Partial] Shop lift or jack to raise rear of truck [t1565]
+- [Partial] Visual inspection tools for runout detection [t1565]
+- [Partial] Jack for lifting vehicle to inspect components [t1751]
+- [Partial] Vehicle lift or stands [t2063]
+- [Partial] Tools to remove hubs [t2063]
+
+## Parts
+
+- 5/8" fuel line section [t1865]
+- Auto-lock free-running hub assembly: OEM auto locking hubs [t1584]
+- Brake pads: New pads may still grumble if rotors are worn [t1751]
+- [Partial] Brake rotor shield [t2196]
+- Catalytic converter heat shield hardware [t1865]
+- Gap guards, heavy rubber mat [t1865]
+- Rotors: Badly worn rotors can cause grumbling against brake pads [t1751]
 
 ## Tips & gotchas
 
 - Note that adjustable rear shocks can help manage body roll when running without a sway bar. [t1702]
 - Turn the driveshaft back and forth by hand to check for play in the joints (clunk-clunk sound). [t2070]
+- [Partial] The noise may only manifest when weight is applied to the wheels, distinguishing it from driveline issues present off-ground. [t2022]
+- Clean calipers, rotors, and brake pads to remove debris causing binding. [t2320]
+- [Partial] Check if manual hubs disengage properly; failure can cause differential binding. [t2320]
+- Lift the front end completely to isolate steering components from suspension movement. [t2320]
+- If vibration speed matches vehicle acceleration, suspect U-joint or unbalanced tires. [t1567]
+- [Partial] If vibration frequency remains constant regardless of speed, rule out propeller shaft and wheels; consider engine mounts or differential bearings. [t1567]
+- [Partial] Check for missing balance weights on wheels as a primary cause. [t1567]
+- A spring inside the hub keeps engagement teeth separated to allow freewheeling when not powered by the differential. [t1574]
+- The fixed cam assembly is anchored to the knuckle spindle and does not turn with the wheel or half-shaft. [t1574]
+- Rotational power from the transfer case in 4WD overpowers the spring, pushing the locking teeth into engagement. [t1574]
+- Shifting from forward to reverse releases the spring, allowing it to push the teeth back to an unlocked position. [t1574]
+- Rocking the vehicle back and forth while receiving rotational power can cause hub failure due to repeated disengagement and re-engagement. [t1574]
+- Bump stop gaps are notoriously difficult to gauge by eye due to viewing angle. [t2255]
+- Avoid sitting directly on the bump stops when adjusting ride height. [t2255]
+- A bad pinion bearing is often accompanied by a failing pinion seal that leaks grease onto the front of the housing. [t2073]
+- [Partial] Early detection prevents the progression from noise to vibration. [t2073]
+- [Partial] Check the door tag for axle codes HG46 (4.60) or HG49 (4.90) to identify swapped axles. [t1360]
+- Driving in loose dirt or with tires off the ground may mask gear ratio mismatches. [t1360]
+- Replacing auto hubs with manual locking hubs can help rule out hub failure as the primary cause. [t2177]
+- A shock load from a lifted spinning tire dropping back down can cause internal driveline damage. [t2177]
+- Wheel bearing issues are typically felt in the steering wheel rather than the feet due to rubber bushings absorbing rotational feedback. [t1865]
+- A loose fender liner can cause flapping noises at higher speeds. [t1865]
+- [Partial] Epoxy on heat shield studs can prevent future loosening. [t1865]
+- Check front driveshaft U-joints and bolt tightness before removing transfer case. [t1903]
+- Verify if clicking intervals change with vehicle speed (faster clicks at higher speeds). [t1903]
+- Ensure transfer case is not under load when shifting between modes. [t1903]
+- Ratcheting noise during straight-line driving with power applied may indicate a failing hub rather than the locker itself. [t1908]
+- Noise occurring while stationary but under power suggests internal grinding within the hub assembly. [t1908]
+- U-joints may appear tight externally but be dry internally. [t1909]
+- Parking brake levers can freeze due to rust in the crevice, causing dragging. [t1909]
+- [Partial] Wheel bearings typically produce a humming noise that persists during driving, whereas brake issues often manifest specifically under braking. [t2259]
+- Over-tightening wheel lugs can cause warping and contribute to abnormal noises. [t2259]
+- [Partial] On Gen 1 Xterra, the CV shafts stop turning once 4WD is disengaged. [t2299]
+- Clicking that stops when power is applied in 4H and returns upon coasting indicates a specific driveline condition. [t2299]
+- [Partial] Rough roads and gravel can cause toe angles to shift even if parts appear solid. [t2310]
+- Static alignment measurements may differ from dynamic geometry when driving forces act on slop in the system. [t2310]
+- Lifted vehicles place tie rods at a steeper angle, causing the center link to flex under load. [t2310]
+- Spin wheels faster than expected to accurately detect runout. [t1565]
+- [Partial] Consider a bent rear axle shaft if vibration persists after tire and driveshaft checks. [t1565]
+- Check transfer case output seal for ATF leaks on the driveshaft, though this usually indicates severe internal damage. [t1565]
+- Repeated over-torquing can weaken studs, making them brittle and prone to shearing. [t1570]
+- [Partial] A cut ABS line typically causes a dashboard warning light but does not generate audible noise. [t1584]
+- Brake pad slide brackets usually produce screeching or grinding sounds rather than clicking. [t1584]
+- Consider rotor condition even when brake pads are relatively new (approximately 6 months old) [t1751]
+- Wheel bearings remain a potential cause despite initial inspection results [t1751]
+- [Partial] Ensure hubs are not locked if steering pulls at higher speeds. [t1930]
+- Sound location can be difficult to determine as inner CV failures often produce middle-based noise. [t2063]
+- [Partial] Inspect the exhaust shield for rust and contact with the front driveshaft before replacing major components. [t2063]
+- A failed hub stuck in the locked position can force the opposite good hub to attempt locking, causing noise on the functional side. [t2079]
+- Check for torn CV boots or shafts that have popped out. [t2184]
+- Look for binding or anything out of the ordinary on the CV shaft. [t2184]
+- For vehicles with manual hubs, ensure they are locked in before performing the test. [t2184]
+- Hubs may appear to be turning to lock but fail to actually engage. [t2184]
+- [Partial] This test helps isolate issues with wheel bearings or suspension components causing play. [t2184]
+- [Partial] Consider that low fluid levels in the transfer case can cause popping sounds under load. [t2190]
+- [Partial] Mile Markers hubs are a recommended replacement option if original parts are unavailable. [t2190]
+- If the noise stops immediately upon applying brakes, it is likely related to the brake system rather than the wheel bearing. [t2196]
+- A wheel bearing issue typically persists until the wheel stops turning completely. [t2196]
+- [Partial] Inspect brake pads for wear or missing chunks if the noise persists after checking the shield and bearings. [t2196]
+- Identify a bouncy front end over bumps as a symptom of stock shock performance. [t1151]
+- [Partial] Check wheel bearings and CV joints if power steering pump is ruled out. [t2007]
+- [Partial] Verify power steering fluid level before inspecting mechanical components. [t2007]
+
+## Common mistakes
+
+- Do not assume the issue originates from the driveshaft or U-joints if they appear dry and free of grease residue. [t2022]
+- [Partial] Overlooking cross-threaded lug nuts which can loosen over time. [t1567]
+- [Partial] Ignoring mud or snow buildup on rims which mimics imbalance issues. [t1567]
+- Running manual hubs locked without using them causes premature wear on internal gearing. [t1574]
+- Installing a front differential with incorrect gear ratios relative to the rear axle. [t1360]
+- [Partial] Assuming spider gear failure without first ruling out more fragile components like CV axles or auto hubs. [t2177]
+- [Partial] Overlooking ring gear tooth loss when diagnosing slow rotational clunking noises in 4WD. [t2177]
+- Assuming the noise is mechanical (bearing/hub) when it may be superficial (heat shield/gap guard). [t1865]
+- Failing to secure gap guards to the frame, allowing them to hang and interfere with the pitman arm or tire. [t1865]
+- Overlooking the catalytic converter heat shield as a source of vibration due to access difficulties. [t1865]
+- [Partial] Assuming ratcheting is solely caused by the Lokka locker when turning, as it can also occur in straight lines with loose traction. [t1908]
+- Failing to check for worn components before performing an alignment can result in immediate misalignment once driving resumes. [t2310]
+- Relying solely on colored printouts without verifying specific camber and toe values may miss critical deviations. [t2310]
+- [Partial] Overlooking a bent axle shaft due to its rarity compared to tire issues. [t1565]
+- [Partial] Failing to pay close attention to torque specifications on lug nuts. [t1570]
+- Over-greasing the hub mechanism can cause it to become gunked up and fail to unlock properly. [t1584]
+- Improper re-installation of hubs after service can lead to premature failure. [t1584]
+- Swapping only outer hub housings without exchanging internal thrust washers and hardware may yield inconclusive results. [t2063]
+- [Partial] Assuming the noise source is on the same side as the sound perception, as left/right identification can be misleading. [t2063]
+- [Partial] Do not assume all noises are caused by a known bad wheel bearing without isolating other components first. [t2190]
+
+## Diagrams (links only)
+
+- [Partial] http://img.tapatalk.com/d/14/09/11/e4eqaheh.jpg [t2320]
+- https://www.nexterra.org/gallery/d/12027-2/AX-8.jpg [t1584]
+- [Partial] https://www.xterranation.org/data/attachments/1/1126-fa5dcd5d489fb4d18ea125aa42142fd8.jpg [t2276]
+- [Partial] https://www.xterranation.org/data/attachments/1/1127-958ac1fa13620623344415f35d0197ad.jpg [t2276]
+- https://www.xterranation.org/data/attachments/1/1128-911174f3b0acd67ed993166135dfa8af.jpg [t2276]
 
 ## Source attributions
 
-- **t1702**: Edwin562, "Side to side sway after shock replacement", 2018-07-22. https://www.xterranation.org/index.php?threads/side-to-side-sway-after-shock-replacement.8502/
-- **t2070**: Cameron23, "Possible Motor Mount Issue", 2013-07-08. https://www.xterranation.org/index.php?threads/possible-motor-mount-issue.3752/
+- **t1151**: UncleA, "Rancho 9000 vs Bilstein 5100", 2021-12-02. https://www.xterranation.org/index.php?threads/rancho-9000-vs-bilstein-5100.10405/
+- **t1360**: "Bought Xterra with mismatched gearing?", 2017-11-08. https://www.xterranation.org/index.php?threads/bought-xterra-with-mismatched-gearing.8256/
+- **t1565**: "Truck Vibrating at 60+ MPH", 2016-11-12. https://www.xterranation.org/index.php?threads/truck-vibrating-at-60-mph.7837/
+- **t1567**: "Vibration in seat...", 2011-11-04. https://www.xterranation.org/index.php?threads/vibration-in-seat.237/
+- **t1570**: "Strange Rotational Noise", 2016-10-30. https://www.xterranation.org/index.php?threads/strange-rotational-noise.7824/
+- **t1574**: "Auto hubs?", 2014-11-13. https://www.xterranation.org/index.php?threads/auto-hubs.6130/
+- **t1584**: "ABS Self Test Issue?", 2019-10-23. https://www.xterranation.org/index.php?threads/abs-self-test-issue.9153/
+- **t1702**: "Side to side sway after shock replacement", 2018-07-22. https://www.xterranation.org/index.php?threads/side-to-side-sway-after-shock-replacement.8502/
+- **t1751**: "Unkown grumbling", 2015-05-24. https://www.xterranation.org/index.php?threads/unkown-grumbling.6895/
+- **t1865**: "What could cause this noise/pulsing in the floor boards?!", 2016-08-28. https://www.xterranation.org/index.php?threads/what-could-cause-this-noise-pulsing-in-the-floor-boards.7769/
+- **t1903**: "Clicking sound on drive train", 2014-12-07. https://www.xterranation.org/index.php?threads/clicking-sound-on-drive-train.6225/
+- **t1908**: "Crazy Noise from Lokked Front?", 2014-08-18. https://www.xterranation.org/index.php?threads/crazy-noise-from-lokked-front.5809/
+- **t1909**: "Rear end noise?", 2014-07-05. https://www.xterranation.org/index.php?threads/rear-end-noise.5620/
+- **t1930**: "steering feels like it pulls at higher speeds", 2016-11-22. https://www.xterranation.org/index.php?threads/steering-feels-like-it-pulls-at-higher-speeds.7850/
+- **t2007**: "2002 X noise when turning left?????", 2016-03-18. https://www.xterranation.org/index.php?threads/2002-x-noise-when-turning-left.7578/
+- **t2022**: 01XterraPhilly, "Squeaking noise backing up...please help!!", 2015-04-15. https://www.xterranation.org/index.php?threads/squeaking-noise-backing-up-please-help.6761/
+- **t2063**: "4x4 Click", 2013-10-09. https://www.xterranation.org/index.php?threads/4x4-click.4195/
+- **t2070**: "Possible Motor Mount Issue", 2013-07-08. https://www.xterranation.org/index.php?threads/possible-motor-mount-issue.3752/
+- **t2073**: "Precision U-joint", 2012-08-13. https://www.xterranation.org/index.php?threads/precision-u-joint.2114/
+- **t2079**: "Steering is binding", 2015-12-14. https://www.xterranation.org/index.php?threads/steering-is-binding.7386/
+- **t2177**: "Who knows the most about differentials?", 2015-01-26. https://www.xterranation.org/index.php?threads/who-knows-the-most-about-differentials.6434/
+- **t2184**: "4wd problem need help asap", 2012-12-09. https://www.xterranation.org/index.php?threads/4wd-problem-need-help-asap.2601/
+- **t2190**: "Ticking/popping sound engaging/disengaging 4wd", 2012-08-14. https://www.xterranation.org/index.php?threads/ticking-popping-sound-engaging-disengaging-4wd.2117/
+- **t2196**: "Possible Wheel Bearing Need Confirmation", 2012-06-08. https://www.xterranation.org/index.php?threads/possible-wheel-bearing-need-confirmation.1757/
+- **t2255**: "PML - Alignment", 2014-06-09. https://www.xterranation.org/index.php?threads/pml-alignment.5473/
+- **t2259**: "Grinding sound drivers rear", 2014-05-15. https://www.xterranation.org/index.php?threads/grinding-sound-drivers-rear.5351/
+- **t2276**: "Sounds like tin rattling?", 2014-01-16. https://www.xterranation.org/index.php?threads/sounds-like-tin-rattling.4645/
+- **t2298**: "Locked or unlocked?", 2012-05-19. https://www.xterranation.org/index.php?threads/locked-or-unlocked.1625/
+- **t2299**: "Possible CV issue", 2011-12-04. https://www.xterranation.org/index.php?threads/possible-cv-issue.483/
+- **t2310**: "How do you lose an alignment so quickly?", 2014-04-28. https://www.xterranation.org/index.php?threads/how-do-you-lose-an-alignment-so-quickly.5219/
+- **t2320**: "Funky Steering", 2014-09-08. https://www.xterranation.org/index.php?threads/funky-steering.5896/
 

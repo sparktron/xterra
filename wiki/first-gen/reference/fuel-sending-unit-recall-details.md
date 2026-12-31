@@ -26,7 +26,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -50,11 +50,6 @@ verification:
 
 _Procedure reported by [t1303]._
 
-## Specifications
-
-- **NHTSA Campaign Number**: 04V230000 [t1303] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - [Partial] If corrosion is found on the terminal strip, replace the fuel sending unit entirely. [t1303]
@@ -62,5 +57,5 @@ _Procedure reported by [t1303]._
 
 ## Source attributions
 
-- **t1303**: XGrrl, "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
+- **t1303**: "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
 

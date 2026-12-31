@@ -21,11 +21,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 1
-  withheld_items: 1
+  unconfirmed_safety_values: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -33,8 +33,6 @@ verification:
 # Rear axle strength comparison with other models
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
-
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -50,12 +48,7 @@ Evaluate the M226 against the C200K rear axle. [t669]
 
 _Procedure reported by [t669]._
 
-## Specifications
-
-- **Alternative rear axle part number**: C200K [t669] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Source attributions
 
-- **t669**: jhill15, "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
+- **t669**: "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
 

@@ -28,8 +28,8 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 1
+  reviewed_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 2
@@ -54,9 +54,9 @@ verification:
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/23/23481-9da65ac485091f2b55911946f8bb6416.jpg [t281]
+- [Partial] https://www.xterranation.org/data/attachments/23/23481-9da65ac485091f2b55911946f8bb6416.jpg [t281]
 
 ## Source attributions
 
-- **t281**: xyoverland, "Exterior Door Trim/Moulding/Bumper Removal - Did You Have a Hole?", 2022-07-19. https://www.xterranation.org/index.php?threads/exterior-door-trim-moulding-bumper-removal-did-you-have-a-hole.10674/
+- **t281**: "Exterior Door Trim/Moulding/Bumper Removal - Did You Have a Hole?", 2022-07-19. https://www.xterranation.org/index.php?threads/exterior-door-trim-moulding-bumper-removal-did-you-have-a-hole.10674/
 

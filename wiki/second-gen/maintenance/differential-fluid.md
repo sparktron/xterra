@@ -13,20 +13,20 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools:
-- 1/2 to 3/8 inch socket adapter
 - Breaker bar
 parts: []
 sources:
 - t345
 - t528
-confidence: community-consensus
+- t792
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 1
-  partial_items: 3
+  reviewed_items: 2
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 8
   pending_safety_values: 0
 ---
 -->
@@ -35,11 +35,13 @@ verification:
 
 > **Guide for this job:** [Front and rear differential fluid change](../vehicle/guides/differential-fluid.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
 
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
+
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
+
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
-
-[Partial] Drain the front differential and refill with exactly 1.6L of specified fluid. [t345]
 
 Remove the rear differential fill plug to drain fluid completely. [t528]
 
@@ -47,21 +49,13 @@ Remove the rear differential fill plug to drain fluid completely. [t528]
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
-1. Drain the front differential until it is empty.
-2. [Partial] Refill with exactly 1.6L of specified fluid.
-
-_Procedure reported by [t345]._
-
-<details><summary>Alternate procedure [t528] [Partial]</summary>
-
 1. [Partial] Remove the fill plug first using a 3/8 inch socket adapter and breaker bar.
 2. [Partial] Drain the fluid completely.
 
-</details>
+_Procedure reported by [t528]._
 
 ## Tools
 
-- 1/2 to 3/8 inch socket adapter [t528]
 - Breaker bar [t528]
 
 ## Specifications
@@ -73,6 +67,7 @@ _Procedure reported by [t345]._
 
 - [Partial] Use a short extension if possible to reduce slop in the adapter connection. [t528]
 - Consider replacing old plugs with new ones that have magnetic bottoms before reinstalling. [t528]
+- [Partial] This procedure is recommended even if the front differential is not currently powered during normal driving. [t792]
 
 ## Common mistakes
 
@@ -80,6 +75,7 @@ _Procedure reported by [t345]._
 
 ## Source attributions
 
-- **t345**: AlbatrossCafe, "Whining Front Diff - Next Steps?", 2020-10-26. https://www.xterranation.org/index.php?threads/whining-front-diff-next-steps.9752/
-- **t528**: westslope, "Rear Differential Drain And Fill Plugs Removal", 2019-12-09. https://www.xterranation.org/index.php?threads/rear-differential-drain-and-fill-plugs-removal.9253/
+- **t345**: "Whining Front Diff - Next Steps?", 2020-10-26. https://www.xterranation.org/index.php?threads/whining-front-diff-next-steps.9752/
+- **t528**: "Rear Differential Drain And Fill Plugs Removal", 2019-12-09. https://www.xterranation.org/index.php?threads/rear-differential-drain-and-fill-plugs-removal.9253/
+- **t792**: "Gear break in procedure!", 2014-05-15. https://www.xterranation.org/index.php?threads/gear-break-in-procedure.5353/
 

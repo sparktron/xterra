@@ -10,21 +10,23 @@ applies_to:
   engine: []
   drivetrain: []
 shared_platform: []
-difficulty: null
+difficulty: 1
 est_time: null
 tools:
 - Torx bit (specific size required)
+- 10mm socket or wrench
 parts: []
 sources:
 - t1457
+- t1672
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 7
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 8
   pending_safety_values: 0
 ---
 -->
@@ -39,16 +41,27 @@ verification:
 
 [Partial] Peel interior trim, remove dome lights and shimmy headliner through rear hatch. [t1457]
 
+[Partial] Remove all interior trim panels and retaining clips, then detach the headliner from 10mm roof mounts to maneuver it out. [t1672]
+
 ## Tools
 
 - [Partial] Torx bit (specific size required) [t1457]
+- [Partial] 10mm socket or wrench [t1672]
+
+## Specifications
+
+- **Fastener size for roof mounts**: 10mm [t1672] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - [Partial] Shimmy the headliner out through the rear hatch opening to avoid creasing it. [t1457]
 - Remove front seat belt bolts if necessary to clear the path. [t1457]
+- [Partial] Removing the headliner does not significantly change interior temperature or road noise. [t1672]
+- Closing doors may sound louder when the headliner is removed. [t1672]
 
 ## Source attributions
 
 - **t1457**: robcarync, "How to physically get the headliner out of the truck...", 2014-05-17. https://www.xterranation.org/index.php?threads/how-to-physically-get-the-headliner-out-of-the-truck.5364/
+- **t1672**: "Pic of headliner removed", 2012-11-12. https://www.xterranation.org/index.php?threads/pic-of-headliner-removed.2452/
 

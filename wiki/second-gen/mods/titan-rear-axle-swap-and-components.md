@@ -36,12 +36,12 @@ confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 13
+  partial_items: 16
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -71,12 +71,16 @@ _Procedure reported by [t247]._
 
 <details><summary>Alternate procedure [t257] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Swap the entire Titan rear axle assembly into the Xterra.
 2. [Partial] Install Titan front spindles to match the new width.
 
 </details>
 
 <details><summary>Alternate procedure [t353] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Select a PRO-4X M226 axle assembly for the best balance of price and features.
 2. [Partial] Verify that the rear differential gear ratio matches your current front diff or plan to regear both.
@@ -105,7 +109,6 @@ _Procedure reported by [t247]._
 
 ## Tips & gotchas
 
-- Consider swapping Titan brakes into the front to match the axle width. [t257]
 - Consider 3.69 gearing from a manual transmission version for lower stock ratios. [t353]
 - Note that M226 axles have an outer diameter of 1.366 inches compared to the 8.8's 1.32 inches. [t353]
 - [Partial] Note that stock Xterra spring perches and shock mounts are often in the wrong location for a Titan axle, requiring cutting off old brackets and welding new ones. [t247]
@@ -120,6 +123,6 @@ _Procedure reported by [t247]._
 ## Source attributions
 
 - **t247**: Prime, "Complete Front & Rear Titan Swap", 2021-03-01. https://www.xterranation.org/index.php?threads/complete-front-rear-titan-swap.9928/
-- **t257**: Prawn, "Almost Swapped...", 2020-12-15. https://www.xterranation.org/index.php?threads/almost-swapped.9826/
-- **t353**: Stingingfork, "Need Advice on Next Mod - Switching Out a C200K with a M226 Axle Assy.", 2021-02-26. https://www.xterranation.org/index.php?threads/need-advice-on-next-mod-switching-out-a-c200k-with-a-m226-axle-assy.9925/
+- **t257**: "Almost Swapped...", 2020-12-15. https://www.xterranation.org/index.php?threads/almost-swapped.9826/
+- **t353**: TerryD, "Need Advice on Next Mod - Switching Out a C200K with a M226 Axle Assy.", 2021-02-26. https://www.xterranation.org/index.php?threads/need-advice-on-next-mod-switching-out-a-c200k-with-a-m226-axle-assy.9925/
 

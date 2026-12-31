@@ -27,7 +27,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 2
@@ -71,9 +71,10 @@ _Procedure reported by [t170]._
 
 ## Diagrams (links only)
 
-- [image: https://farm6.staticflickr.com/5177/5398359121_d503a6b6ee_b.jpg] [t170]
+- [Partial] http://www.waytekwire.com/item/46347/RTMR-RELAY-RELAY-FUSE-PANEL/ [t170]
+- [Partial] https://farm6.staticflickr.com/5177/5398359121_d503a6b6ee_b.jpg [t170]
 
 ## Source attributions
 
-- **t170**: RioDeColumbia, "Auxiliary Fuse Box?", 2015-05-15. https://www.xterranation.org/index.php?threads/auxiliary-fuse-box.6865/
+- **t170**: "Auxiliary Fuse Box?", 2015-05-15. https://www.xterranation.org/index.php?threads/auxiliary-fuse-box.6865/
 

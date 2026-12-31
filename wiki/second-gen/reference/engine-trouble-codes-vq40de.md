@@ -61,5 +61,5 @@ _Procedure reported by [t132]._
 
 ## Source attributions
 
-- **t132**: smokey_the_xterra, "Pinging Under load after Cold Air Intake install.", 2022-08-24. https://www.xterranation.org/index.php?threads/pinging-under-load-after-cold-air-intake-install.10707/
+- **t132**: "Pinging Under load after Cold Air Intake install.", 2022-08-24. https://www.xterranation.org/index.php?threads/pinging-under-load-after-cold-air-intake-install.10707/
 

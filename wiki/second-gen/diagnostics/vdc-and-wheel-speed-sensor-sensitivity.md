@@ -57,5 +57,5 @@ _Procedure reported by [t678]._
 
 ## Source attributions
 
-- **t678**: Diadaga, "Front Diff Slip Issue", 2015-01-24. https://www.xterranation.org/index.php?threads/front-diff-slip-issue.6426/
+- **t678**: "Front Diff Slip Issue", 2015-01-24. https://www.xterranation.org/index.php?threads/front-diff-slip-issue.6426/
 

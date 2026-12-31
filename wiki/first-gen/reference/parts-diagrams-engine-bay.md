@@ -67,13 +67,13 @@ _Procedure reported by [t1091]. Photos of this job are in the source: <https://w
 
 - http://img.tapatalk.com/d/13/05/30/4u6utady.jpg [t1091]
 - http://photos.oradat.com/XMaint/Xterra101/AC-Evap.jpg [t1091]
-- http://photos.oradat.com/XMaint/Xterra101/B1 Spark Plugs.jpg [t1091]
+- http://photos.oradat.com/XMaint/Xterra101/B1%20Spark%20Plugs.jpg [t1091]
 - http://photos.oradat.com/XMaint/Xterra101/Dizzy.jpg [t1091]
-- http://photos.oradat.com/XMaint/Xterra101/Intake 1.jpg [t1091]
-- http://photos.oradat.com/XMaint/Xterra101/Left Behind Headlight.jpg [t1091]
+- http://photos.oradat.com/XMaint/Xterra101/Intake%201.jpg [t1091]
+- http://photos.oradat.com/XMaint/Xterra101/Left%20Behind%20Headlight.jpg [t1091]
 - http://photos.oradat.com/XMaint/Xterra101/Overview.jpg [t1091]
 - http://photos.oradat.com/XMaint/Xterra101/Throttle.jpg [t1091]
-- http://photos.oradat.com/XMaint/Xterra101/bank 2.jpg [t1091]
+- http://photos.oradat.com/XMaint/Xterra101/bank%202.jpg [t1091]
 - http://photos.oradat.com/XMaint/Xterra101/brakes.jpg [t1091]
 
 ## Source attributions

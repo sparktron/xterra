@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -38,16 +38,7 @@ verification:
 
 [Partial] Check the back side of the cover for hidden bolts and lift up on square edges. [t122]
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. [Partial] Check the back side of the cover for hidden bolts.
-2. Lift up on square edges if they overhang to prevent marring surfaces.
-
-_Procedure reported by [t122]._
-
 ## Source attributions
 
-- **t122**: AlbatrossCafe, "Anyone set up an ARB air locker themselves? I think I broke mine..", 2021-10-21. https://www.xterranation.org/index.php?threads/anyone-set-up-an-arb-air-locker-themselves-i-think-i-broke-mine.10328/
+- **t122**: "Anyone set up an ARB air locker themselves? I think I broke mine..", 2021-10-21. https://www.xterranation.org/index.php?threads/anyone-set-up-an-arb-air-locker-themselves-i-think-i-broke-mine.10328/
 

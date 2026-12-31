@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 2
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -49,9 +49,9 @@ _Procedure reported by [t338]._
 
 ## Tips & gotchas
 
-- Cracks on the underside of the intake tube are common and hard to see without removing it completely. [t338]
+- The rubber boot where the intake joins the throttle body often cracks on its underside, which is hard to see unless it is removed entirely. [t338]
 
 ## Source attributions
 
-- **t338**: MARSHBUSTER, "Sensors", 2021-05-15. https://www.xterranation.org/index.php?threads/sensors.10051/
+- **t338**: "Sensors", 2021-05-15. https://www.xterranation.org/index.php?threads/sensors.10051/
 

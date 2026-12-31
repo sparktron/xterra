@@ -27,7 +27,7 @@ verification:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -41,11 +41,6 @@ verification:
 ## Summary
 
 Secure the front differential housing using diff bolt part number 54726-7S000. [t247]
-
-## Specifications
-
-- **Diff Bolt Part Number**: 54726-7S000 [t247] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -21,24 +21,20 @@ tools:
 parts:
 - name: Barbed nipple
   oem_part_no: ''
-- name: Fuel line hose
-  oem_part_no: ''
 - name: Hose clamp
   oem_part_no: ''
 - name: Nipple fitting
-  oem_part_no: ''
-- name: Rubber hose
   oem_part_no: ''
 sources:
 - t1271
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 12
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -78,6 +74,8 @@ _Procedure reported by [t1271]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1271] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the existing rear differential vent hose.
 2. [Partial] Thread a barbed nipple fitting directly into the axle housing.
 
@@ -94,17 +92,8 @@ _Procedure reported by [t1271]. Photos of this job are in the source: <https://w
 ## Parts
 
 - Barbed nipple: Nissan part number 38323-C601A or similar [t1271]
-- [Partial] Fuel line hose: Approximately 7 to 8 feet long with 3/16 inch inner diameter [t1271]
 - [Partial] Hose clamp: Small size for securing hose [t1271]
 - Nipple fitting: Brass or steel, 1/8 NPT female thread [t1271]
-- [Partial] Rubber hose: 1/4 inch ID, 3/8 OD fuel line or similar [t1271]
-
-## Specifications
-
-- **New flange hole diameter**: 3/8 inch [t1271] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Stock breather nipple thread pitch**: 1/8 NPT [t1271] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

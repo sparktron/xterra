@@ -45,5 +45,5 @@ verification:
 
 ## Source attributions
 
-- **t488**: Maxxpags, "Info help with ATF change", 2021-04-16. https://www.xterranation.org/index.php?threads/info-help-with-atf-change.10016/
+- **t488**: "Info help with ATF change", 2021-04-16. https://www.xterranation.org/index.php?threads/info-help-with-atf-change.10016/
 

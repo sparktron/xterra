@@ -58,5 +58,5 @@ _Procedure reported by [t3083]._
 
 ## Source attributions
 
-- **t3083**: Xterradude05, "Brakes", 2011-10-31. https://www.xterranation.org/index.php?threads/brakes.131/
+- **t3083**: "Brakes", 2011-10-31. https://www.xterranation.org/index.php?threads/brakes.131/
 

@@ -23,7 +23,7 @@ verification:
   partial_items: 0
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -34,7 +34,7 @@ verification:
 
 ## Summary
 
-B8 5100s and B6 4600s are recommended based on lift height. [t553]
+_No verified summary yet._
 
 ## Tips & gotchas
 
@@ -42,5 +42,5 @@ B8 5100s and B6 4600s are recommended based on lift height. [t553]
 
 ## Source attributions
 
-- **t553**: scoyoc, "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t553**: "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
 

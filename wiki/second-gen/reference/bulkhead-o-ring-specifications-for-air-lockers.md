@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -42,15 +42,12 @@ verification:
 
 - **O-Ring Dash Size**: #104 [t122] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **O-Ring Size**: 1/8 3/32 5/16 Nitrile (Buna-n Durometer 70) [t122] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 
-- https://images1.mcmaster.com/init/gfx/mcmlogo_1200x630.png?ver=1783591692 [t122]
-- https://www.mcmaster.com/9452K318/ [t122]
+- [Partial] https://www.mcmaster.com/9452K318/ [t122]
 
 ## Source attributions
 
-- **t122**: AlbatrossCafe, "Anyone set up an ARB air locker themselves? I think I broke mine..", 2021-10-21. https://www.xterranation.org/index.php?threads/anyone-set-up-an-arb-air-locker-themselves-i-think-i-broke-mine.10328/
+- **t122**: "Anyone set up an ARB air locker themselves? I think I broke mine..", 2021-10-21. https://www.xterranation.org/index.php?threads/anyone-set-up-an-arb-air-locker-themselves-i-think-i-broke-mine.10328/
 

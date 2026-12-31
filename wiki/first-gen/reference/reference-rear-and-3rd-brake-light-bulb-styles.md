@@ -38,5 +38,5 @@ Determine if the rear lights use a standard pair or a single unit for the 3rd br
 
 ## Source attributions
 
-- **t2114**: Prime, "LEDs. Lots of LEDs.", 2013-02-22. https://www.xterranation.org/index.php?threads/leds-lots-of-leds.3017/
+- **t2114**: "LEDs. Lots of LEDs.", 2013-02-22. https://www.xterranation.org/index.php?threads/leds-lots-of-leds.3017/
 

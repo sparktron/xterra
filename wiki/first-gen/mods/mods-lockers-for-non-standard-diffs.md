@@ -23,10 +23,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -61,10 +61,10 @@ _Procedure reported by [t1115]._
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/34/34983-b28755b9b8cb3d8c11ab70a6288325f1.jpg [t1115]
+- [Partial] https://www.xterranation.org/data/attachments/34/34983-b28755b9b8cb3d8c11ab70a6288325f1.jpg [t1115]
 - https://www.xterranation.org/data/attachments/34/34985-8f2e96cd099a6540369e5e8f9cb07f8b.jpg [t1115]
 
 ## Source attributions
 
-- **t1115**: relentless044, "New Locker Options for 1st Gen X", 2022-10-02. https://www.xterranation.org/index.php?threads/new-locker-options-for-1st-gen-x.10740/
+- **t1115**: "New Locker Options for 1st Gen X", 2022-10-02. https://www.xterranation.org/index.php?threads/new-locker-options-for-1st-gen-x.10740/
 

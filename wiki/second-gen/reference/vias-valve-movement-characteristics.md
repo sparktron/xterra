@@ -42,5 +42,5 @@ verification:
 
 ## Source attributions
 
-- **t30**: Fresh Prince, "How-to: VIAS Rattle Fix", 2015-02-15. https://www.thenewx.org/threads/how-to-vias-rattle-fix.181130/
+- **t30**: "How-to: VIAS Rattle Fix", 2015-02-15. https://www.thenewx.org/threads/how-to-vias-rattle-fix.181130/
 

@@ -23,8 +23,8 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 3
+  reviewed_items: 2
+  partial_items: 4
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -64,9 +64,9 @@ _Procedure reported by [t293]._
 
 ## Diagrams (links only)
 
-- http://www.nicoclub.com/FSM/Xterra/ [t293]
+- [Partial] http://www.nicoclub.com/FSM/Xterra/ [t293]
 
 ## Source attributions
 
-- **t293**: drbandkgb, "Factory service manuals", 2011-10-28. https://www.xterranation.org/index.php?threads/factory-service-manuals.49/
+- **t293**: "Factory service manuals", 2011-10-28. https://www.xterranation.org/index.php?threads/factory-service-manuals.49/
 

@@ -57,5 +57,5 @@ _Procedure reported by [t592]._
 
 ## Source attributions
 
-- **t592**: gorillamel, "Shrockworks Skid hardware", 2013-08-18. https://www.xterranation.org/index.php?threads/shrockworks-skid-hardware.3941/
+- **t592**: "Shrockworks Skid hardware", 2013-08-18. https://www.xterranation.org/index.php?threads/shrockworks-skid-hardware.3941/
 

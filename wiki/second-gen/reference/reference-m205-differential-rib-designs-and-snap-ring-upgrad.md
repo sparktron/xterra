@@ -21,11 +21,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 1
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -40,18 +40,11 @@ verification:
 
 [Partial] Determine if the transfer case has a 3-rib or 2-rib design. [t248]
 
-## Specifications
-
-- **(9) optional M205 flange seals**: #38542N [t248] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Snap rings for axles (larger on 3-rib)**: $3-$5 each [t248] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - The 3-rib design is an upgrade to prevent differential failures common in Titans. [t248]
 
 ## Source attributions
 
-- **t248**: metzican, "M205 Rebuild and Install", 2013-10-10. https://www.xterranation.org/index.php?threads/m205-rebuild-and-install.4197/
+- **t248**: "M205 Rebuild and Install", 2013-10-10. https://www.xterranation.org/index.php?threads/m205-rebuild-and-install.4197/
 

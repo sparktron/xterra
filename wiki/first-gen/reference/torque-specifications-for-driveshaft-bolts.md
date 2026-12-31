@@ -6,8 +6,7 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - Frontier
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -21,10 +20,9 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 0
   partial_fields:
-  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
   withheld_items: 2
@@ -45,9 +43,9 @@ _No verified summary yet._
 ## Tips & gotchas
 
 - Apply red Loctite to threads before tightening [t1844]
-- Reassemble fully first, then remove one bolt at a time for application [t1844]
+- Put the driveshaft back together fully first, then remove the bolts one at a time to apply red thread locker to each. [t1844]
 
 ## Source attributions
 
-- **t1844**: granitex, "u-joint replacement", 2012-01-20. https://www.xterranation.org/index.php?threads/u-joint-replacement.792/
+- **t1844**: "u-joint replacement", 2012-01-20. https://www.xterranation.org/index.php?threads/u-joint-replacement.792/
 

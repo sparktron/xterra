@@ -41,5 +41,5 @@ verification:
 
 ## Source attributions
 
-- **t294**: maillet282, "C1187 : diff Lock sensor and abs/VDC/diff lock lights on", 2016-05-02. https://www.xterranation.org/index.php?threads/c1187-diff-lock-sensor-and-abs-vdc-diff-lock-lights-on.7638/
+- **t294**: "C1187 : diff Lock sensor and abs/VDC/diff lock lights on", 2016-05-02. https://www.xterranation.org/index.php?threads/c1187-diff-lock-sensor-and-abs-vdc-diff-lock-lights-on.7638/
 

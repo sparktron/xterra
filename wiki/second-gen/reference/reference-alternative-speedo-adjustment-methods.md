@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -48,9 +48,9 @@ _Procedure reported by [t606]._
 
 ## Tips & gotchas
 
-- Note that this method adjusts the digital readout but may not physically move the gauge needle. [t606]
+- A Bully Dog unit can have its own speed percentage raised, but this does not change the speedometer gauge in the cluster. [t606]
 
 ## Source attributions
 
-- **t606**: RioDeColumbia, "Adjust speedometer for tire size?", 2015-07-21. https://www.xterranation.org/index.php?threads/adjust-speedometer-for-tire-size.7052/
+- **t606**: "Adjust speedometer for tire size?", 2015-07-21. https://www.xterranation.org/index.php?threads/adjust-speedometer-for-tire-size.7052/
 

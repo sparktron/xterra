@@ -23,7 +23,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 10
+  partial_items: 16
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
@@ -70,11 +70,15 @@ _Procedure reported by [t755]._
 
 <details><summary>Alternate procedure [t755] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the brake line bracket in the driver wheel well (2 bolts).
 
 </details>
 
 <details><summary>Alternate procedure [t755] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Disconnect the ABS lines in both wheel wells.
 
@@ -82,11 +86,15 @@ _Procedure reported by [t755]._
 
 <details><summary>Alternate procedure [t755] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the rear bumper, noting that it may be time-consuming if equipped with a heavy tire carrier.
 
 </details>
 
 <details><summary>Alternate procedure [t755] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Drill holes or make notches in the rear bumper to accommodate the body height.
 
@@ -94,11 +102,15 @@ _Procedure reported by [t755]._
 
 <details><summary>Alternate procedure [t755] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Disconnect the power steering bracket if extra clearance is needed.
 
 </details>
 
 <details><summary>Alternate procedure [t755] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the gas filler neck bracket if additional clearance is required.
 
@@ -125,5 +137,5 @@ _Procedure reported by [t755]._
 
 ## Source attributions
 
-- **t755**: Rook, "How-To: 2nd Gen AC 2" Body Lift!", 2012-03-14. https://www.xterranation.org/index.php?threads/how-to-2nd-gen-ac-2-body-lift.1212/
+- **t755**: "How-To: 2nd Gen AC 2" Body Lift!", 2012-03-14. https://www.xterranation.org/index.php?threads/how-to-2nd-gen-ac-2-body-lift.1212/
 

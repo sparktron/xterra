@@ -25,10 +25,9 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 4
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -71,9 +70,9 @@ _Procedure reported by [t1029]._
 
 ## Common mistakes
 
-- Mounting a 40-inch bar too low where it interferes with factory roof lights, [t1029]
+- Mounting the 40-inch bar directly above the windshield may block the factory roof lights, and putting it lower causes glare on the windshield. [t1029]
 
 ## Source attributions
 
-- **t1029**: RioDeColumbia, "LED 40" Light bar mounted on roof?", 2014-11-27. https://www.xterranation.org/index.php?threads/led-40-light-bar-mounted-on-roof.6185/
+- **t1029**: "LED 40" Light bar mounted on roof?", 2014-11-27. https://www.xterranation.org/index.php?threads/led-40-light-bar-mounted-on-roof.6185/
 

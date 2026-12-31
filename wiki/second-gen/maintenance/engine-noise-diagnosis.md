@@ -19,11 +19,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 9
+  reviewed_items: 1
+  partial_items: 11
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -55,12 +55,16 @@ _Procedure reported by [t659]._
 
 <details><summary>Alternate procedure [t659] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Pour Sea Foam into the oil crankcase.
 2. [Partial] Spray Sea Foam through the vacuum line.
 
 </details>
 
 <details><summary>Alternate procedure [t659] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Pour Sea Foam into the first gas tank.
 2. [Partial] Add more Sea Foam to a second gas tank.
@@ -69,18 +73,11 @@ _Procedure reported by [t659]._
 
 <details><summary>Alternate procedure [t659] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Spray Sea Foam through the throttle body with the engine running.
 
 </details>
-
-## Specifications
-
-- **Sea Foam distribution ratio**: 1/3 for gas, 1/3 for oil, 1/3 for vacuum line [t659] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Sea Foam distribution ratio**: 1/2 in crankcase, 1/2 in vacuum line [t659] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Sea Foam distribution ratio**: 1/2 in each of two tanks [t659] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -94,5 +91,5 @@ _Procedure reported by [t659]._
 
 ## Source attributions
 
-- **t659**: Razzmaniac, "Sea Foam", 2014-09-27. https://www.xterranation.org/index.php?threads/sea-foam.5963/
+- **t659**: "Sea Foam", 2014-09-27. https://www.xterranation.org/index.php?threads/sea-foam.5963/
 

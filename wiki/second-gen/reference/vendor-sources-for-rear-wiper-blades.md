@@ -53,5 +53,5 @@ _Procedure reported by [t33]._
 
 ## Source attributions
 
-- **t33**: BORNGEARHEAD, "How-to: Upgrade Your Rear Wiper to 14" or 16" - PBR", 2009-10-08. https://www.thenewx.org/threads/how-to-upgrade-your-rear-wiper-to-14-or-16-pbr.24339/
+- **t33**: "How-to: Upgrade Your Rear Wiper to 14" or 16" - PBR", 2009-10-08. https://www.thenewx.org/threads/how-to-upgrade-your-rear-wiper-to-14-or-16-pbr.24339/
 

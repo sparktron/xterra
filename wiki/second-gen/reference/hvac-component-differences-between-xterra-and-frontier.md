@@ -59,5 +59,5 @@ The Xterra may require additional dash components to accommodate new ductwork. [
 
 ## Source attributions
 
-- **t848**: Rhaas, "Swap a Frontier climate controls into Xterra's?", 2017-02-07. https://www.xterranation.org/index.php?threads/swap-a-frontier-climate-controls-into-xterras.8001/
+- **t848**: "Swap a Frontier climate controls into Xterra's?", 2017-02-07. https://www.xterranation.org/index.php?threads/swap-a-frontier-climate-controls-into-xterras.8001/
 

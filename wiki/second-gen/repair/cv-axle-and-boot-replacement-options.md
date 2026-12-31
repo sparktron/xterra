@@ -21,7 +21,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 4
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
@@ -51,10 +51,10 @@ _Procedure reported by [t347]._
 
 ## Diagrams (links only)
 
-- https://i.imgur.com/FoIKKpv.jpg?1 [t347]
-- https://i.imgur.com/vgaeWS5.jpg [t347]
+- [Partial] https://i.imgur.com/FoIKKpv.jpg?1 [t347]
+- [Partial] https://i.imgur.com/vgaeWS5.jpg [t347]
 
 ## Source attributions
 
-- **t347**: AlbatrossCafe, "Would you guys replace this CV, the boot, or let it die?", 2021-10-14. https://www.xterranation.org/index.php?threads/would-you-guys-replace-this-cv-the-boot-or-let-it-die.10313/
+- **t347**: "Would you guys replace this CV, the boot, or let it die?", 2021-10-14. https://www.xterranation.org/index.php?threads/would-you-guys-replace-this-cv-the-boot-or-let-it-die.10313/
 

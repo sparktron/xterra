@@ -45,13 +45,13 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 3
   partial_items: 5
   partial_fields:
   - applies_to
   - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -89,11 +89,6 @@ verification:
 
 - Refurbish salvaged parts with a wire brush or sandblaster to remove rust before installation. [t1044]
 - [Partial] Spread all components out on the ground for organization before starting assembly. [t1044]
-
-## Diagrams (links only)
-
-- https://dl-web.dropbox.com/get/Frontier photos/DSC01043.JPG [t1044]
-- https://dl-web.dropbox.com/get/Frontier photos/DSC01072.JPG [t1044]
 
 ## Source attributions
 

@@ -63,5 +63,5 @@ _Procedure reported by [t337]._
 
 ## Source attributions
 
-- **t337**: Drew, "Oil Catch Can Install!!", 2020-08-10. https://www.xterranation.org/index.php?threads/oil-catch-can-install.9640/
+- **t337**: "Oil Catch Can Install!!", 2020-08-10. https://www.xterranation.org/index.php?threads/oil-catch-can-install.9640/
 

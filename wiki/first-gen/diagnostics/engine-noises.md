@@ -5,35 +5,83 @@ title: Engine noise diagnosis
 generation: first-gen
 category: diagnostics
 applies_to:
-  years: []
+  years:
+  - 2000
+  - 2001
+  - 2002
+  - 2004
   trims:
   - PRO-4X
   engine: []
   drivetrain: []
 shared_platform: []
-difficulty: null
+difficulty: 2
 est_time: null
 tools:
 - Assistant
-parts: []
+- Assistant
+- Pressure gauge for crankcase pressurization
+- Compression test equipment
+- Leak down test equipment
+- Crank case vacuum test equipment
+- Hose clamps (large)
+- Welding equipment (optional)
+- Spark plug removal tool
+parts:
+- name: Breather tube
+  oem_part_no: ''
+- name: Breather valve (PCV)
+  oem_part_no: ''
+- name: CEL eliminators
+  oem_part_no: ''
+- name: Distributor bearing
+  oem_part_no: ''
+- name: Exhaust headers
+  oem_part_no: ''
+- name: Exhaust heat shields
+  oem_part_no: ''
+- name: Flex coupler
+  oem_part_no: ''
+- name: Rotor button
+  oem_part_no: ''
+- name: Tensioner
+  oem_part_no: ''
+- name: Timing belt
+  oem_part_no: ''
+- name: Water pump
+  oem_part_no: ''
 sources:
+- t1292
 - t1320
+- t1335
+- t1716
+- t1756
+- t2032
 - t2042
+- t2046
+- t2051
 - t2070
-confidence: community-consensus
+- t2126
+- t2282
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 16
+  reviewed_items: 2
+  partial_items: 71
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 0
-  withheld_items: 2
+  - difficulty
+  unconfirmed_safety_values: 1
+  withheld_items: 23
   pending_safety_values: 0
 ---
 -->
 
 # Engine noise diagnosis
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
+
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -65,16 +113,88 @@ Rotate the engine manually to check for rotational play and listen for a clickin
 
 [Partial] Inspect the U-joint boot end cap for shiny metal around the shaft. [t2070]
 
+[Partial] On non-Supercharged Xterra models, a knock sensor fault stores a diagnostic code but may not illuminate the Check Engine Light. This helps distinguish between active engine faults and stored historical data. [t1292]
+
+[Partial] Diagnose rear main seal failure caused by PCV clogging or wear using pressure, compression, leak down, and vacuum tests on the breather tube and valve. [t1335]
+
+[Partial] Diagnose engine whining by inspecting the timing belt near 100K miles or spinning bearings during front-end disassembly. [t2046]
+
+[Partial] Diagnose exhaust heat shield and converter rattles by checking flex couplers, using large hose clamps or optional welding equipment. [t1756]
+
+[Partial] Identify distributor bearing or gear mesh issues causing tapping by inspecting the distributor cap for contact marks and checking gear mesh alignment. [t2051]
+
+Diagnose bucking under heavy load caused by intake leak and motor mount, then replace the worn motor mount and install a new intake hose. [t2126]
+
+[Partial] Inspect the distributor bearing for wear and check if the rotor button contacts the cap to diagnose plasticy tapping sounds. [t2282]
+
+[Partial] Diagnose rapid chirping from the passenger side engine front by checking the idler pulley, water pump pulley, and alternator while considering belt age. [t1716]
+
+## Symptoms / When you need this
+
+- White smoke immediately appearing from the passenger side near a sensor on the header [t2032]
+- [Partial] Check Engine Light (CEL) illumination with only a knock sensor code present [t1292]
+- [Partial] No immediate drivability issues despite CEL [t1292]
+- Rear main seal blowing out repeatedly [t1335]
+- Burning oil and smoking engine [t1335]
+- Engine rattling [t1335]
+- Metal hitting hollow thick aluminum noise heard best while idling or in 2nd gear [t1756]
+- Noise louder when accelerating or starting from a stop [t1756]
+- Ticking noise under valve cover that increases over time [t2051]
+- Noise persists after timing belt replacement and tensioner adjustment [t2051]
+- Grinding tapping sound resembling valve train noise [t2051]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Observe vehicle behavior during heavy acceleration from a dead stop or low speeds around 5 mph.
+2. Check for bucking symptoms that occur specifically above 70% throttle input.
+3. Verify belt tension on the supercharger and power steering belts to rule out slippage.
+4. [Partial] Inspect motor mounts for wear, noting if engine twisting under acceleration contributes to the issue.
+5. [Partial] Examine the intake boot from the air box to the engine for tears or leaks caused by engine movement.
+6. [Partial] Replace the worn motor mount to stabilize engine position during load changes.
+7. Install a new intake hose to seal any vacuum leaks developed from previous flexing.
+
+_Procedure reported by [t2126]._
+
+<details><summary>Alternate procedure [t1716] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Listen for a rapid chirping sound originating from the front passenger side of the engine.
+2. Loosen the drive belt to check for wiggle in the idler pulley.
+3. [Partial] Replace the idler pulley if any movement or play is detected.
+4. [Partial] Start the engine and listen immediately for squeaking sounds.
+5. Run the engine for approximately five minutes to see if a lower tone noise returns.
+6. [Partial] Inspect the water pump pulley for solidity if the noise persists after idler replacement.
+7. Evaluate the alternator as the next suspect, even though it is located on the driver's side.
+
+</details>
+
+<details><summary>Alternate procedure [t2282] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Remove the passenger side valve cover to access internal components.
+2. Remove rocker arm assemblies and lifters from the cylinder head.
+3. Compress the plunger on top of each lifter to check for movement.
+4. Identify lifters that cannot be compressed versus those that move freely.
+5. Replace lifters that show free movement as they likely contain trapped air.
+
+</details>
+
+<details><summary>Alternate procedure [t2042] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove all accessory belts from the engine.
 2. Start and run the engine for a few seconds.
 
-_Procedure reported by [t2042]._
+</details>
 
 <details><summary>Alternate procedure [t1320] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Check the timing.
 2. Clean the Mass Air Flow (MAF) sensor.
@@ -83,6 +203,8 @@ _Procedure reported by [t2042]._
 
 <details><summary>Alternate procedure [t1320] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Inspect the fuel cap and rotor.
 2. [Partial] Check spark plugs.
 
@@ -90,11 +212,15 @@ _Procedure reported by [t2042]._
 
 <details><summary>Alternate procedure [t1320] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Swap to ethanol-free fuel.
 
 </details>
 
 <details><summary>Alternate procedure [t1320] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Inspect the exhaust manifold for cracks.
 
@@ -102,11 +228,15 @@ _Procedure reported by [t2042]._
 
 <details><summary>Alternate procedure [t1320] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Check for coolant in the oil.
 
 </details>
 
 <details><summary>Alternate procedure [t1320] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Monitor fuel gauge accuracy when filling up.
 
@@ -114,11 +244,15 @@ _Procedure reported by [t2042]._
 
 <details><summary>Alternate procedure [t2070] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Crawl under the vehicle to get a direct view of the engine.
 
 </details>
 
 <details><summary>Alternate procedure [t2070] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Push the little lever on the throttle body to rev the engine from an idle.
 
@@ -126,11 +260,15 @@ _Procedure reported by [t2042]._
 
 <details><summary>Alternate procedure [t2070] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Inspect the metal plates of the mount to see if they separate completely from each other.
 
 </details>
 
 <details><summary>Alternate procedure [t2070] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Check the driver's side wheel well to see if you can spot a broken mount through it.
 
@@ -138,11 +276,15 @@ _Procedure reported by [t2042]._
 
 <details><summary>Alternate procedure [t2070] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Rotate the engine manually to check for rotational play.
 
 </details>
 
 <details><summary>Alternate procedure [t2070] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Inspect the U-joint boot end cap for shiny metal around the shaft.
 
@@ -151,11 +293,38 @@ _Procedure reported by [t2042]._
 ## Tools
 
 - Assistant [t2070]
+- [Partial] Assistant [t2070]
+- Pressure gauge for crankcase pressurization [t1335]
+- Compression test equipment [t1335]
+- Leak down test equipment [t1335]
+- Crank case vacuum test equipment [t1335]
+- [Partial] Hose clamps (large) [t1756]
+- [Partial] Welding equipment (optional) [t1756]
+- [Partial] Spark plug removal tool [t2051]
+
+## Parts
+
+- Breather tube [t1335]
+- [Partial] Breather valve, PCV [t1335]
+- [Partial] CEL eliminators: Recommended pair to address potential check engine lights after header installation. [t2032]
+- Distributor bearing [t2051]
+- [Partial] Exhaust headers: Replacement option for cracked manifolds or performance upgrade. [t2032]
+- [Partial] Exhaust heat shields: Often loose or busted on catalytic converters [t1756]
+- Flex coupler: Located on the exhaust system, prone to similar issues at same mileage [t1756]
+- Rotor button [t2051]
+- Tensioner [t2051]
+- Timing belt [t2051]
+- Water pump [t2051]
+
+## Specifications
+
+- **PCV valve opening pressure**: 5 or 10 psi psi [t1335] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - [Partial] Use this method to determine if the noise persists without belt load or is isolated to an idler pulley bearing. [t2042]
-- Run the engine for just a few seconds to isolate the noise without belt load. [t2042]
+- Take off all the accessory belts, then start the engine briefly to see whether the noise is still present. [t2042]
 - [Partial] Replace spark plugs and ignition cap/rotor if needed. [t1320]
 - Keep the A/C off to improve efficiency, noting that even defrost mode engages it. [t1320]
 - Avoid aggressive 'jack rabbit' starts from a stop. [t1320]
@@ -177,18 +346,54 @@ _Procedure reported by [t2042]._
 - Note that in Park, some rotational play is normal due to the transmission load. [t2070]
 - Shiny metal indicates play in the cap which translates to bad needle bearings. [t2070]
 - [Partial] Lift the rear of the car high in the air if you want a more thorough check than just jacking it up. [t2070]
+- 2000 and some 2001 models have one catalytic converter per side, while 2002-2004 models have two per side. [t2032]
+- [Partial] Early model headers may remove primary cats entirely, potentially affecting inspection compliance in areas with tail pipe testing. [t2032]
+- Later models retain secondary cats when installing headers, usually passing most inspections. [t2032]
+- [Partial] Verify if the vehicle is an SC model before prioritizing knock sensor replacement. [t1292]
+- [Partial] Check if the engine was previously overfilled with fluid. [t1335]
+- Inspect for abrasives in oil that may have worn down bearing surfaces at the crank shaft. [t1335]
+- Verify if re-used components like intake manifolds or breather systems were transferred between engines. [t1335]
+- A timing belt kit replacement includes all drive belts and may resolve whining sounds. [t2046]
+- Whining can also originate from bearings rather than the belt itself. [t2046]
+- Belt noise is typically not audible before failure due to other engine racket. [t1756]
+- Check manifolds for cracks as a potential source of similar noise. [t1756]
+- [Partial] Check for loose EGR plug on DT headers if timing marks are correct. [t2051]
+- [Partial] Consider distributor bearing failure or rotor button scraping as alternative causes. [t2051]
+- [Partial] Inspect distributor cap for contact marks indicating rotor scraping. [t2051]
+- Consider that new belts may deliver more power than worn parts, potentially making traction control engagement more noticeable. [t2126]
+- [Partial] Check RPM readings while the bucking occurs to correlate engine speed with the symptom. [t2126]
+- If replacing the motor mount is difficult, unbolt the front differential and drop it a couple of inches to improve access to top bolts. [t2126]
+- [Partial] Replacing all lifters on both cylinder heads may resolve persistent ticking sounds. [t2282]
+- [Partial] A failing distributor bearing can produce a ticking noise that mimics lifter issues but has a distinct plasticy quality. [t2282]
+- [Partial] Consider that belts less than two years old and a power steering pump replaced within three months are likely not the source of new noise. [t1716]
+- [Partial] Be prepared to remove all drive belts during the diagnostic process if initial suspects do not resolve the issue. [t1716]
 
 ## Common mistakes
 
 - [Partial] Failing to look directly at the mounts when crawling under. [t2070]
+- [Partial] Installing headers on early models without considering the loss of catalytic converters required for local emissions inspections. [t2032]
+- [Partial] Replacing seals without addressing underlying high crankcase pressure. [t1335]
+- [Partial] Overfilling engine fluid leading to seal failure. [t1335]
+- Incorrect cam gear alignment (one tooth off) despite visual TDC confirmation [t2051]
+- [Partial] Assuming belt tension was sufficient without checking deflection against FSM recommendations. [t2126]
 
 ## Diagrams (links only)
 
-- https://youtu.be/BuTURtPgTpQ [t2042]
+- [Partial] http://i942.photobucket.com/albums/ad262/slanty_shanty/Xterra%20stuff/IMAG0135_zps8ead8pgt.jpg [t1756]
+- [Partial] http://i942.photobucket.com/albums/ad262/slanty_shanty/Xterra%20stuff/IMAG0136_zpsrp7tayxe.jpg [t1756]
 
 ## Source attributions
 
-- **t1320**: AaronsX, "00-04 mpg", 2011-11-18. https://www.xterranation.org/index.php?threads/00-04-mpg.385/
-- **t2042**: Nissan3161, "need advice on possible engine rebuild", 2015-10-28. https://www.xterranation.org/index.php?threads/need-advice-on-possible-engine-rebuild.7301/
-- **t2070**: Cameron23, "Possible Motor Mount Issue", 2013-07-08. https://www.xterranation.org/index.php?threads/possible-motor-mount-issue.3752/
+- **t1292**: "Weird vibration and CEL?", 2015-07-06. https://www.xterranation.org/index.php?threads/weird-vibration-and-cel.7016/
+- **t1320**: "00-04 mpg", 2011-11-18. https://www.xterranation.org/index.php?threads/00-04-mpg.385/
+- **t1335**: "Ready to give up!! Please help!", 2014-12-05. https://www.xterranation.org/index.php?threads/ready-to-give-up-please-help.6219/
+- **t1716**: "Pulley/bearings noise", 2017-02-12. https://www.xterranation.org/index.php?threads/pulley-bearings-noise.8010/
+- **t1756**: "Timing chain noise?", 2015-04-16. https://www.xterranation.org/index.php?threads/timing-chain-noise.6763/
+- **t2032**: "Smoke coming from engine", 2015-01-14. https://www.xterranation.org/index.php?threads/smoke-coming-from-engine.6391/
+- **t2042**: "need advice on possible engine rebuild", 2015-10-28. https://www.xterranation.org/index.php?threads/need-advice-on-possible-engine-rebuild.7301/
+- **t2046**: "Timing belt kit", 2015-08-30. https://www.xterranation.org/index.php?threads/timing-belt-kit.7153/
+- **t2051**: "Ticking under valve cover", 2014-05-30. https://www.xterranation.org/index.php?threads/ticking-under-valve-cover.5427/
+- **t2070**: "Possible Motor Mount Issue", 2013-07-08. https://www.xterranation.org/index.php?threads/possible-motor-mount-issue.3752/
+- **t2126**: "Bucking Under Heavy Load?", 2015-07-14. https://www.xterranation.org/index.php?threads/bucking-under-heavy-load.7035/
+- **t2282**: "Lifter inspection?", 2014-11-02. https://www.xterranation.org/index.php?threads/lifter-inspection.6087/
 

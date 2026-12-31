@@ -26,7 +26,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -48,11 +48,6 @@ Mount the upper control arms using specific long bolts with part number 40178-7S
 1. Mount the upper control arms using specific long bolts.
 
 _Procedure reported by [t247]._
-
-## Specifications
-
-- **Upper Arm Bolt Part Number**: 40178-7S010 [t247] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -7,8 +7,7 @@ category: repair
 applies_to:
   years:
   - 2005
-  trims:
-  - R180
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -63,10 +62,10 @@ verification:
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/14/14835-bc6bee24774f7f5c0063481a93f718c7.jpg] [t357]
-- [image: https://www.xterranation.org/data/attachments/14/14881-fde316bc5132b825dac95804341c7517.jpg] [t357]
+- https://www.xterranation.org/data/attachments/14/14835-bc6bee24774f7f5c0063481a93f718c7.jpg [t357]
+- https://www.xterranation.org/data/attachments/14/14881-fde316bc5132b825dac95804341c7517.jpg [t357]
 
 ## Source attributions
 
-- **t357**: outback97, "Cv Axle Repair / Replacement Options", 2020-10-26. https://www.xterranation.org/index.php?threads/cv-axle-repair-replacement-options.9753/
+- **t357**: "Cv Axle Repair / Replacement Options", 2020-10-26. https://www.xterranation.org/index.php?threads/cv-axle-repair-replacement-options.9753/
 

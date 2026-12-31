@@ -50,5 +50,5 @@ _Procedure reported by [t1606]._
 
 ## Source attributions
 
-- **t1606**: Hetzer, "OEM fog light install on 2002 Xterra (need some help)", 2019-07-29. https://www.xterranation.org/index.php?threads/oem-fog-light-install-on-2002-xterra-need-some-help.8816/
+- **t1606**: "OEM fog light install on 2002 Xterra (need some help)", 2019-07-29. https://www.xterranation.org/index.php?threads/oem-fog-light-install-on-2002-xterra-need-some-help.8816/
 

@@ -65,5 +65,5 @@ _Procedure reported by [t1922]._
 
 ## Source attributions
 
-- **t1922**: ShockBlue_Scott, "4X4parts.com 3" lift articulation package", 2014-02-09. https://www.xterranation.org/index.php?threads/4x4parts-com-3-lift-articulation-package.4786/
+- **t1922**: "4X4parts.com 3" lift articulation package", 2014-02-09. https://www.xterranation.org/index.php?threads/4x4parts-com-3-lift-articulation-package.4786/
 

@@ -54,5 +54,5 @@ _Procedure reported by [t217]._
 
 ## Source attributions
 
-- **t217**: AdventureRider81, "Members running 35" tires", 2019-08-09. https://www.xterranation.org/index.php?threads/members-running-35-tires.8966/
+- **t217**: "Members running 35" tires", 2019-08-09. https://www.xterranation.org/index.php?threads/members-running-35-tires.8966/
 

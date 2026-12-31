@@ -6,8 +6,7 @@ generation: first-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - std
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -22,8 +21,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 1
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 2
   pending_safety_values: 0
@@ -51,5 +49,5 @@ Install LED backup lights flush into the bumper face. [t1638]
 
 ## Source attributions
 
-- **t1638**: Lucky_lefty, "Rear Bumpers", 2011-11-30. https://www.xterranation.org/index.php?threads/rear-bumpers.458/
+- **t1638**: "Rear Bumpers", 2011-11-30. https://www.xterranation.org/index.php?threads/rear-bumpers.458/
 

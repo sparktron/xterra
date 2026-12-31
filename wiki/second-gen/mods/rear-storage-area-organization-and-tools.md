@@ -17,18 +17,16 @@ tools:
 parts:
 - name: Hitch Basket Rack
   oem_part_no: ''
-- name: Power Tank
-  oem_part_no: ''
 sources:
 - t225
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -36,8 +34,6 @@ verification:
 # Rear storage area organization and tools
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
-
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -61,7 +57,6 @@ _Procedure reported by [t225]._
 ## Parts
 
 - [Partial] Hitch Basket Rack: Modified for depth [t225]
-- [Partial] [Unverified value] Power Tank: 8 Gallon Action Packer, fits in rear corner [t225]
 
 ## Tips & gotchas
 
@@ -69,5 +64,5 @@ _Procedure reported by [t225]._
 
 ## Source attributions
 
-- **t225**: JeffPro4x, "Rear Storage Area, Tools and Spares", 2021-07-21. https://www.xterranation.org/index.php?threads/rear-storage-area-tools-and-spares.10180/
+- **t225**: "Rear Storage Area, Tools and Spares", 2021-07-21. https://www.xterranation.org/index.php?threads/rear-storage-area-tools-and-spares.10180/
 

@@ -49,5 +49,5 @@ _Procedure reported by [t1024]._
 
 ## Source attributions
 
-- **t1024**: TN4x4Xterra, "Rear View Camera Suggestions?", 2012-11-05. https://www.xterranation.org/index.php?threads/rear-view-camera-suggestions.2425/
+- **t1024**: "Rear View Camera Suggestions?", 2012-11-05. https://www.xterranation.org/index.php?threads/rear-view-camera-suggestions.2425/
 

@@ -8,17 +8,27 @@ applies_to:
   years:
   - 2005
   - 2008
+  - 2014
+  - 2015
   trims:
   - Off-Road
+  - PRO-4X
   - S
   - X
   engine: []
   drivetrain: []
-shared_platform: []
+shared_platform:
+- Frontier
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: Mobil 1 75w-140w GL-5
+  oem_part_no: ''
+- name: Mobil 1 75W-90 gear oil
+  oem_part_no: ''
+- name: Valvoline Maxlife ATF
+  oem_part_no: ''
 sources:
 - t25
 - t43
@@ -26,24 +36,29 @@ sources:
 - t98
 - t289
 - t345
+- t487
+- t536
 - t553
 - t559
 - t959
 - t3098
-confidence: community-consensus
+- t6797
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 11
-  partial_items: 24
+  reviewed_items: 0
+  partial_items: 34
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 0
-  withheld_items: 20
+  unconfirmed_safety_values: 1
+  withheld_items: 43
   pending_safety_values: 0
 ---
 -->
 
 # Fluids and capacities
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
@@ -53,15 +68,11 @@ verification:
 
 [Partial] Identify the transfer case location, considering a heat shield for exhaust warmth. [t43]
 
-[Partial] Engine oil, automatic and manual transmissions use specific fluids with capacities of 5 3/8qt to 10 7/8qt. [t75]
-
 [Partial] Fill the transmission with fluid to account for the increased capacity of the stacked plate cooler. [t98]
 
 [Partial] Ride with a half tank for level height, noting that three-quarters raises the rear. [t559]
 
 Aim for the 3-4 inch shock range with shackles and an AAL. [t959]
-
-[Unverified value] Fill the front differential until fluid runs freely to reach a capacity of approximately 1.6 liters. [t345]
 
 [Partial] Weigh the vehicle loaded with all regular gear, then perform simultaneous front and rear axle weigh-ins. [t553]
 
@@ -77,6 +88,8 @@ Switch coolant color from green to blue. [t3098]
 
 [Partial] Use a pre-mixed all-purpose green coolant with the brand preference of Prestone. [t3098]
 
+[Partial] Switch coolant color from green to blue. [t3098]
+
 [Partial] Note that 50/50 is often better for achieving the lowest freezing point. [t3098]
 
 [Partial] Test the freezing point with a hydrometer to check recommended blue Nissan antifreeze. [t3098]
@@ -84,6 +97,14 @@ Switch coolant color from green to blue. [t3098]
 [Partial] Mix 100% antifreeze with water at an antifreeze to water ratio of 50/50. [t3098]
 
 [Partial] Use a concentrated antifreeze option of 70 percent antifreeze mixed with 30 percent water. [t3098]
+
+[Partial] [Unverified value] The Valvoline Maxlife ATF drain and refill capacity is 4 - 4 1/2 quarts, measured accurately using a clear pitcher with marked quart lines. [t487]
+
+[Partial] Distinguish C200 and M226 axles by bolt count to select Mobil 1 75W-90 or 75w-140w GL-5 gear oil, avoiding 75w-140 for the C200. [t487]
+
+Automatic X and S trims are equipped with the C200 rear differential. [t487]
+
+All PRO-4X trims and manual transmission models utilize the M226 rear differential. [t487]
 
 ## Procedure
 
@@ -96,6 +117,8 @@ _Procedure reported by [t553]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Compare the loaded weight against stock weights listed in the Factory Service Manual (FSM).
 2. [Partial] Calculate and add tongue weight from any trailer to determine total 'over-stock' load.
 
@@ -103,11 +126,15 @@ _Procedure reported by [t553]._
 
 <details><summary>Alternate procedure [t43] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Identify the transfer case location.
 
 </details>
 
 <details><summary>Alternate procedure [t289] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Check the transmission fluid level with the engine warm.
 
@@ -115,11 +142,15 @@ _Procedure reported by [t553]._
 
 <details><summary>Alternate procedure [t345] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Fill the differential until fluid runs freely from the fill port.
 
 </details>
 
 <details><summary>Alternate procedure [t3098] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Run 100% undiluted antifreeze if desired.
 
@@ -127,57 +158,37 @@ _Procedure reported by [t553]._
 
 <details><summary>Alternate procedure [t3098] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Use a pre-mixed all-purpose green coolant.
 
 </details>
 
 <details><summary>Alternate procedure [t3098] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Mix 100% antifreeze with water in a separate container inside the house.
 
 </details>
+
+## Parts
+
+- [Partial] Mobil 1 75w-140w GL-5: Recommended for M226 rear differential [t487]
+- [Partial] Mobil 1 75W-90 gear oil: Recommended for C200 rear differential [t487]
+- Valvoline Maxlife ATF: Rated for Nissan J or S specifications [t487]
 
 ## Specifications
 
 - **Antifreeze to water ratio**: 50/50 [t3098] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Automatic transmission capacity**: 10 7/8qt [t75] (Claude-reviewed)
-  - Comparison: owner-reported value.
 - **Concentrated antifreeze option**: 70% antifreeze / 30% water [t3098] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Cooling system capacity**: 10 3/4qt [t75] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Engine oil capacity with filter**: 5 3/8qt [t75] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Engine oil capacity without filter**: 5 1/8qt [t75] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Front differential capacity (Xterra R180)**: 1 3/4pt [t75] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Front differential type (Xterra R180) fluid spec**: API GL-5 SAE 80W-90 Gear Oil or Equivalent [t75] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Manual transmission capacity (2WD)**: 4 1/4 qt [t75] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Manual transmission capacity (4WD)**: 4 3/8qt [t75] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Manual transmission fluid type (2WD)**: Genuine Nissan Manual Transmission Fluid HQ Multi 75W-85 or API GL-4 [t75] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Manual transmission fluid type (4WD)**: Genuine Nissan Manual Transmission Fluid HQ Multi 75W-85 or API GL-4 [t75] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Power steering capacity**: 2 1/8pt [t75] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Rear differential C200 capacity**: 3 3/8pt [t75] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Rear differential C200 fluid spec**: API GL-5 Synthetic 75W-90 Gear Oil or Equivalent [t75] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Rear differential M226 capacity**: 4 1/4pt [t75] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Rear differential M226 fluid spec**: API GL-5 Synthetic 75W-140 Gear Oil or Equivalent [t75] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Rear Shock Lift Range**: 0 to 1.5 inches [t959] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Rear Shock Travel Range**: 2 to 2.5 inches [t959] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Transfer case capacity**: 2 1/8qt [t75] (Claude-reviewed)
+- **Transfer case | capacity | NL4, approximate total capacity**: 1.4 quarts (1.3 liters) [t6797] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Undiluted coolant option**: 100% pure antifreeze [t3098] ([Unverified] single report)
   - Comparison: owner-reported value.
@@ -193,17 +204,28 @@ _Procedure reported by [t553]._
 - Note that 50/50 is often better for achieving the lowest freezing point. [t3098]
 - [Partial] The switch was made for peace of mind and potential performance gains. [t3098]
 - Check levels frequently as this engine tends to lose heat. [t3098]
+- [Partial] Use a clear pitcher with marked quart lines to measure fluid accurately during the refill process. [t487]
+- Distinguish between C200 and M226 axles by counting the number of bolts on the cover: C200 has 8 bolts, while M226 has 12. [t487]
+- Automatic X and S trims are equipped with the C200 rear differential. [t487]
+- All PRO-4X trims and manual transmission models utilize the M226 rear differential. [t487]
+
+## Common mistakes
+
+- Do not use 75w-140 gear oil for the C200 rear differential; it is specified only for the M226. [t487]
 
 ## Source attributions
 
-- **t25**: jeff_redx, "Thoughts and Observations on Engine and Auto Trans Cooling", 2008-12-28. https://www.thenewx.org/threads/thoughts-and-observations-on-engine-and-auto-trans-cooling.65980/
-- **t43**: Old Army, "How-to: Exhaust without the Drone", 2006-07-10. https://www.thenewx.org/threads/how-to-exhaust-without-the-drone.285733/
-- **t75**: JeffPro4x, "Fluids and Capacities", 2017-01-08. https://www.xterranation.org/index.php?threads/fluids-and-capacities.7952/
+- **t25**: Bliss_X, "Thoughts and Observations on Engine and Auto Trans Cooling", 2008-12-28. https://www.thenewx.org/threads/thoughts-and-observations-on-engine-and-auto-trans-cooling.65980/
+- **t43**: "How-to: Exhaust without the Drone", 2006-07-10. https://www.thenewx.org/threads/how-to-exhaust-without-the-drone.285733/
+- **t75**: "Fluids and Capacities", 2017-01-08. https://www.xterranation.org/index.php?threads/fluids-and-capacities.7952/
 - **t98**: Brunnie, "Z1 Transmission Cooler Upgrade", 2026-05-04. https://www.xterranation.org/index.php?threads/z1-transmission-cooler-upgrade.11535/
-- **t289**: Dylans33, "HELP!! Im completely lost with these issues.", 2024-06-09. https://www.xterranation.org/index.php?threads/help-im-completely-lost-with-these-issues.11192/
-- **t345**: AlbatrossCafe, "Whining Front Diff - Next Steps?", 2020-10-26. https://www.xterranation.org/index.php?threads/whining-front-diff-next-steps.9752/
-- **t553**: scoyoc, "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
-- **t559**: TerryD, "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
-- **t959**: on_that_rayray, "Lifting Question!", 2015-05-07. https://www.xterranation.org/index.php?threads/lifting-question.6836/
-- **t3098**: maillet282, "anti freeze", 2014-02-24. https://www.xterranation.org/index.php?threads/anti-freeze.4866/
+- **t289**: "HELP!! Im completely lost with these issues.", 2024-06-09. https://www.xterranation.org/index.php?threads/help-im-completely-lost-with-these-issues.11192/
+- **t345**: "Whining Front Diff - Next Steps?", 2020-10-26. https://www.xterranation.org/index.php?threads/whining-front-diff-next-steps.9752/
+- **t487**: "What ATF is everyone using?", 2021-01-15. https://www.xterranation.org/index.php?threads/what-atf-is-everyone-using.9877/
+- **t536**: "Name that leak....", 2019-10-06. https://www.xterranation.org/index.php?threads/name-that-leak.9111/
+- **t553**: "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t559**: "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t959**: "Lifting Question!", 2015-05-07. https://www.xterranation.org/index.php?threads/lifting-question.6836/
+- **t3098**: "anti freeze", 2014-02-24. https://www.xterranation.org/index.php?threads/anti-freeze.4866/
+- **t6797**: "N50 Xterra Transfer Case Service - Nissan Frontier Forum". https://www.nissanfrontierforum.com/forums/thread-transfer-case-fluid-service-n50/
 

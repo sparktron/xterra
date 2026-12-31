@@ -19,20 +19,22 @@ parts: []
 sources:
 - t294
 - t354
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 6
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
 
 # Diagnostics: Diff lock sensor and ABS/VDC lights
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -53,6 +55,8 @@ _Procedure reported by [t294]._
 
 <details><summary>Alternate procedure [t354] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Scan the vehicle to check for codes related to slip, ABS, and VDC.
 2. [Partial] Locate the diff lock position switch connector on top of the rear differential.
 
@@ -60,18 +64,16 @@ _Procedure reported by [t294]._
 
 ## Specifications
 
-- **Position switch part number**: 38481-8S160 [t354] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Voltage at position sensor connector (approximate)**: 4 volts [t354] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 
 - http://www.nicoclub.com/FSM/Xterra/2007_Xterra/ [t354]
-- http://www.nicoclub.com/FSM/Xterra/2012_xterra/ [t294]
+- [Partial] http://www.nicoclub.com/FSM/Xterra/2012_xterra/ [t294]
 
 ## Source attributions
 
-- **t294**: maillet282, "C1187 : diff Lock sensor and abs/VDC/diff lock lights on", 2016-05-02. https://www.xterranation.org/index.php?threads/c1187-diff-lock-sensor-and-abs-vdc-diff-lock-lights-on.7638/
-- **t354**: Piston_24, "Diff lock sensor", 2013-12-04. https://www.xterranation.org/index.php?threads/diff-lock-sensor.4470/
+- **t294**: "C1187 : diff Lock sensor and abs/VDC/diff lock lights on", 2016-05-02. https://www.xterranation.org/index.php?threads/c1187-diff-lock-sensor-and-abs-vdc-diff-lock-lights-on.7638/
+- **t354**: "Diff lock sensor", 2013-12-04. https://www.xterranation.org/index.php?threads/diff-lock-sensor.4470/
 

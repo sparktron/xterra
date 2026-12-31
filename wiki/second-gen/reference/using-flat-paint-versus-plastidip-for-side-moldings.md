@@ -66,5 +66,5 @@ _Procedure reported by [t596]._
 
 ## Source attributions
 
-- **t596**: Kyle, "Side plastic pieces", 2013-06-20. https://www.xterranation.org/index.php?threads/side-plastic-pieces.3617/
+- **t596**: "Side plastic pieces", 2013-06-20. https://www.xterranation.org/index.php?threads/side-plastic-pieces.3617/
 

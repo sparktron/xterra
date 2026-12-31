@@ -21,7 +21,14 @@ tools:
 - Drill
 - Bolts
 - Grade 8 bolt
+- Drill
+- Unistrut material
+- Threaded rods
+- Cutting tools
+- Gluing materials
 parts:
+- name: 1/2" ID 7/8" OD silicone tubing
+  oem_part_no: ''
 - name: 1x4 wooden board (8 ft)
   oem_part_no: ''
 - name: 2-inch nylon webbing straps
@@ -30,17 +37,27 @@ parts:
   oem_part_no: ''
 - name: Bike rack from REI ($20)
   oem_part_no: ''
+- name: Black plastic sheathing
+  oem_part_no: ''
 - name: Bungee cords
   oem_part_no: ''
 - name: Canvas Painter's Drop Cloth
+  oem_part_no: ''
+- name: Corrugated plastic tubes for protection
   oem_part_no: ''
 - name: EMT pipe
   oem_part_no: ''
 - name: Finishing washers
   oem_part_no: ''
+- name: Flow control valve
+  oem_part_no: ''
+- name: Flushmount deck washdown port
+  oem_part_no: ''
 - name: Footman loops
   oem_part_no: ''
 - name: Fork mounts
+  oem_part_no: ''
+- name: Heat exchanger mounted near large fusebox
   oem_part_no: ''
 - name: Heavy Duty Tarp
   oem_part_no: ''
@@ -50,48 +67,82 @@ parts:
   oem_part_no: ''
 - name: Long screw
   oem_part_no: ''
+- name: Mounting Bolt
+  oem_part_no: ''
 - name: Nylon spacer
   oem_part_no: ''
 - name: Pan head screws (large rounded top)
   oem_part_no: ''
 - name: PVC pipe
   oem_part_no: ''
+- name: Rago Fab pillar mounts
+  oem_part_no: ''
 - name: Retractable folding attic ladder
+  oem_part_no: ''
+- name: Retrofitted dishwasher drain hose
+  oem_part_no: ''
+- name: Rocker switch
+  oem_part_no: ''
+- name: Sealing Washer
   oem_part_no: ''
 - name: Sheet metal screws
   oem_part_no: ''
+- name: Shurflo 4008 pump with strainer/filter
+  oem_part_no: ''
+- name: Snorkel Snow Head
+  oem_part_no: SNPSNOWHEAD
 - name: Stakes
+  oem_part_no: ''
+- name: Steel tubing
+  oem_part_no: ''
+- name: Thermostatic mixing valve with straight threads
   oem_part_no: ''
 - name: Tie-down channel bolts
   oem_part_no: ''
 - name: Two-by-two wooden beams
+  oem_part_no: ''
+- name: U-bolts
+  oem_part_no: ''
+- name: Unistrut and threaded rods frame cage
+  oem_part_no: ''
+- name: Valterra 12 Gallon Freshwater tank
+  oem_part_no: ''
+- name: Valterra fill port (black)
   oem_part_no: ''
 - name: Wing nuts
   oem_part_no: ''
 sources:
 - t231
 - t245
+- t394
 - t474
+- t519
 - t600
 - t612
+- t628
 - t635
+- t640
+- t714
 - t869
 - t941
 - t987
+- t1041
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 39
+  reviewed_items: 4
+  partial_items: 89
   partial_fields:
   - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 7
+  withheld_items: 40
   pending_safety_values: 0
 ---
 -->
 
 # Roof racks, snorkels and storage
+
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -127,31 +178,45 @@ Mount the retractable folding attic ladder rack against the side of the vehicle'
 
 [Partial] Install 3/8 inch spring nuts for the uni-strut using grade 8 bolts to secure them into the tie-down channel. [t941]
 
+[Partial] Installs Rago Fab pillar mounts on the vehicle roof. Note that these mounts will not accommodate a snorkel without additional custom fabrication work. [t394]
+
+[Partial] Replaces the standard snorkel intake with a specialized snow head or reorients the existing unit to stop snow buildup that causes water intrusion into the air box. [t519]
+
+Mount 40-inch LED bars to the factory roof rack using M6x1.0 bolts, flipping mounts inward and verifying lengths of 35mm or 30mm. [t1041]
+
+[Partial] Fabricate a custom low-profile steel roof rack by cutting, welding, grinding, painting, and installing 1" square tubing with 2" insulated U-bolts. [t628]
+
+Replaces the spare tire with a mounted freshwater tank to maximize interior cargo space while providing hot and cold water capabilities. [t640]
+
+Installs a fill port on the metal bumper connected to the tank via a retrofitted dishwasher drain hose. [t640]
+
+Positions the water pump in a compact area under the liftgate trim to manage space constraints while ensuring heat resistance. [t640]
+
+[Partial] Runs high-temperature silicone tubing from the pump to a heat exchanger in the engine bay, protected by corrugated plastic tubes. [t640]
+
+Mounts a heat exchanger in the engine bay next to the fusebox, utilizing custom shaped tubes for engine connections. [t640]
+
+Combines hot return and cold supply lines at the passenger corner fender using a thermostatic mixing valve and flushmount deck washdown port. [t640]
+
+[Partial] Fine-tunes the water system by adjusting a flow control valve to ensure adequate heating time within the heat exchanger. [t640]
+
+[Partial] Routes power wires externally along the roof rails and hatch seal to avoid compromising the rear hatch weather seal or existing wiring boot. This setup connects a roof-mounted light to an interior rocker switch. [t714]
+
+## Symptoms / When you need this
+
+- [Partial] Snow accumulating in the stock snorkel head [t519]
+- [Partial] Water entering the air box due to ice formation [t519]
+- Need for increased interior gear space [t640]
+- Desire for temperature-controlled water beyond ambient limits [t640]
+- [Partial] Need for external water filling access [t640]
+- [Partial] Limited side-tank mounting space [t640]
+- Need for hot water supply via engine cooling system [t640]
+- [Partial] Need for adjustable temperature water output [t640]
+- Water flowing too quickly through the heat exchanger resulting in insufficient warming [t640]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Cut the ABS pipe to 8' 2" length.
-2. Cut the front cross bar (EMT) to 8' 1.25" length.
-3. Cut the legs (EMT) to 8' length each.
-4. Drill four 1/4" holes in the front crossbar, two at each end on either side.
-5. Ensure drilled holes are parallel by using a vice or drill press if possible.
-6. [Partial] Drill one set of 1/4" holes near the top of both legs for bolt passage.
-7. Screw the heavy duty tarp into the front crossbar at ten points using sheet metal screws and finishing washers.
-8. Align screw lines approximately 90 degrees from the leg hole positions to allow wrapping around the bar.
-9. Start attaching by making a pilot hole with a tiny bit, then inserting the washer and screw through it.
-10. Attach one leg on each side of the crossbar so the assembly folds flat without interference.
-11. [Partial] Secure the rolled-up awning to the roof rails using at least four hose clamps cranked down tight.
-12. Drill two 1/4" holes in the top of the ABS pipe, measuring from the back end (2.5" and 94").
-13. Thread a 5/16" bolt through the drilled holes from the inside to create a water-resistant attachment.
-14. Glue an ABS cap onto the front of the pipe once the bolts are threaded in place.
-15. [Partial] Fit a cleanout fitting on the back end, cutting a notch for the hex head if necessary.
-16. Slide the awning into the ABS pipe and fit grommets over the 5/16" bolts to secure it with wing nuts.
-17. Unroll the tarp fully and unfold the legs to adjust height by positioning them closer or further from the truck.
-
-_Procedure reported by [t635]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/diy-hybrid-folding-and-rollout-awning.9383/>_
-
-<details><summary>Alternate procedure [t869] [Partial]</summary>
 
 1. [Partial] Determine the span from which to fasten the belt.
 2. [Partial] Leave an inch extra on that measurement to wrap under the end of the strap.
@@ -160,9 +225,24 @@ _Procedure reported by [t635]. Photos of this job are in the source: <https://ww
 5. Screw down the second pan head screw at the wrapped end.
 6. Add extra screws in the middle to support the strapping as necessary depending on its length.
 
+_Procedure reported by [t869]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-molle-system-for-almost-anywhere.6466/>_
+
+<details><summary>Alternate procedure [t714] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Run the wire from the LED light along the crossbar to the roof rail.
+2. [Partial] Route the wire down the outside edge of the rear hatch rubber seal.
+3. Pass the wire behind the brake light housing and under the truck.
+4. Enter the vehicle through a hole located under the cargo area.
+5. Run the wire from the entry point up to the front of the cabin where the switch is located.
+6. Terminate the ground connection at the mounting bolts for the hatch.
+
 </details>
 
 <details><summary>Alternate procedure [t941] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Measure the side-to-side length of the cargo bay door.
 2. [Partial] Cut an 8-foot long 1x4 board to fit the measured width.
@@ -174,12 +254,16 @@ _Procedure reported by [t635]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t245] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the C-pillar plastic trim.
 2. Ensure there is nothing behind the removed plastic.
 
 </details>
 
 <details><summary>Alternate procedure [t245] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Insert a piece of PVC pipe between the C-pillar plastic and the metal frame.
 2. Drive a long screw through the pipe into the metal.
@@ -188,12 +272,16 @@ _Procedure reported by [t635]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t635] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Roll up a 10-foot by 12-foot canvas painter's drop cloth.
 2. [Partial] Mount the rolled fabric onto two-by-two wooden beams using bungees to secure it for roof rail transport.
 
 </details>
 
 <details><summary>Alternate procedure [t635] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Wrap the middle foot of the roof rack with bungee cord.
 2. [Partial] Stretch the bungee from one grommet to another on the center post.
@@ -202,12 +290,16 @@ _Procedure reported by [t635]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t635] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Anchor the outer legs of the awning to prevent gusts from blowing them into windows.
 2. Attach stakes using hose clamps for a temporary solution.
 
 </details>
 
 <details><summary>Alternate procedure [t474] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the fork mounts to secure the rack.
 2. [Partial] Trim any excess material from the mount as needed.
@@ -216,12 +308,16 @@ _Procedure reported by [t635]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t231] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install CoverKing seat covers with integrated Molle webbing on the front seats.
 2. [Partial] Mount a rear hatch or window panel featuring vertical and horizontal Molle strips.
 
 </details>
 
 <details><summary>Alternate procedure [t941] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install 3/8 inch spring nuts for the uni-strut.
 2. Use grade 8 bolts to secure them into the tie-down channel.
@@ -230,11 +326,15 @@ _Procedure reported by [t635]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t600] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Identify the specific roof rack brand or custom build you want to replace your factory unit.
 
 </details>
 
 <details><summary>Alternate procedure [t635] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a loop at the base of the awning to make it bombproof.
 
@@ -250,40 +350,62 @@ _Procedure reported by [t635]. Photos of this job are in the source: <https://ww
 - [Partial] Drill [t941]
 - [Partial] Bolts [t941]
 - [Partial] Grade 8 bolt [t941]
+- [Partial] Drill [t640]
+- Unistrut material [t640]
+- Threaded rods [t640]
+- [Partial] Cutting tools [t640]
+- [Partial] Gluing materials [t640]
 
 ## Parts
 
+- 1/2" ID 7/8" OD silicone tubing [t640]
 - 1x4 wooden board, 8 ft [t941]
 - [Partial] 2-inch nylon webbing straps [t869]
 - [Partial] ABS Pipe: 4" diameter, 10' long stock [t635]
 - Bike rack from REI, $20 [t941]
+- Black plastic sheathing [t714]
 - Bungee cords [t635]
 - Canvas Painter's Drop Cloth [t635]
+- Corrugated plastic tubes for protection [t640]
 - EMT pipe: 1/2" x 10' [t635]
 - Finishing washers: #6 size [t635]
+- [Partial] Flow control valve [t640]
+- Flushmount deck washdown port [t640]
 - [Partial] Footman loops [t245]
 - Fork mounts [t474]
+- Heat exchanger mounted near large fusebox [t640]
 - Heavy Duty Tarp: 8' x 10'}, [t635]
 - [Partial] Hex bolts: 2 1/4" length [t635]
 - [Partial] Hose clamps: Size 5 to 7" [t635]
 - Long screw [t245]
+- Mounting Bolt: M6x1.0 thread pattern, minimum 35mm length recommended for standard bars; Xoskel recommends 30mm Stainless Steel Button Head bolts with neoprene backed washers. [t1041]
 - Nylon spacer: 2 1/4" ID, 1/2" OD, 1/4" height [t635]
 - Pan head screws, large rounded top [t869]
 - PVC pipe [t245]
+- Rago Fab pillar mounts [t394]
 - Retractable folding attic ladder: Folds up compactly for storage [t987]
+- Retrofitted dishwasher drain hose [t640]
+- Rocker switch [t714]
+- Sealing Washer: Neoprene backed washers to seal the mounting points [t1041]
 - [Partial] Sheet metal screws: #6 oval headed, 5-7 inches long [t635]
+- Shurflo 4008 pump with strainer/filter [t640]
+- Snorkel Snow Head (SNPSNOWHEAD) [t519]
 - Stakes [t635]
+- Steel tubing [t628]
+- Thermostatic mixing valve with straight threads [t640]
 - [Partial] Tie-down channel bolts [t941]
 - Two-by-two wooden beams [t635]
+- U-bolts [t628]
+- Unistrut and threaded rods frame cage [t640]
+- [Unverified value] Valterra 12 Gallon Freshwater tank [t640]
+- Valterra fill port, black [t640]
 - Wing nuts: For 5/16" bolts [t635]
 
 ## Specifications
 
-- **Board length**: 8 ft [t941] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Bolt grade**: Grade 8 [t941] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Screw length**: 1/2 inch [t869] ([Partial] [Unverified] single report)
+- **Mounting Bolt Length (Xoskel Bar)**: 30mm [t1041] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Spring nut size**: 3/8 [t941] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
@@ -307,6 +429,33 @@ _Procedure reported by [t635]. Photos of this job are in the source: <https://ww
 - Use a top rung at the end of the ladder rails to hold sliders in place. [t987]
 - Ensure bolts are long enough to pass through both the cargo door and the wooden board mount. [t941]
 - Consider using washers or track mounts for easier removal without permanent holes in the deck lid. [t941]
+- [Partial] Verify fabrication skills are available before purchasing if a snorkel is present on the vehicle. [t394]
+- [Partial] Turn the standard head around or sideways to prevent ice-up in forward-facing positions. [t519]
+- Cover the snorkel head during very heavy snowfall and gusts while parked for added safety. [t519]
+- Use a filter bag slid over the snorkel to block snow and heavy rain entry. [t519]
+- Flip the mounts inward on standard 40-inch bars to align with existing roof rack holes. [t1041]
+- [Partial] Bring an existing screw to a hardware store like Lowe's or Ace Hardware to match thread patterns and head sizes. [t1041]
+- Contact Xoskel directly for specific bolt length recommendations if using their low profile bar. [t1041]
+- [Partial] Map dimensions under the rig before building the steel frame. [t640]
+- [Partial] Use thin skin drilling for added support, relying on a crossbar through the frame crossmember for true structural support. [t640]
+- The entire tank assembly can be dropped by unbolting six rods. [t640]
+- [Partial] Use a 1" diameter hole in the metal bumper for the fill hose. [t640]
+- The fill port includes an attachment point for the relief hose. [t640]
+- Position the pump close to the exhaust pipe; air temperature around the pipe remains suitable even on 110 degree days. [t640]
+- Use reinforced vinyl tubing for connections from tank to pump. [t640]
+- Wrap electrical tape around hose ends where clamps are applied to prevent cutting into the stretchy silicone. [t640]
+- Tighten clamps significantly to ensure a solid seal on silicone tubing. [t640]
+- Route tubing along the top/inside of the framerail and above heat shields for exhaust components. [t640]
+- [Partial] Upgrade from zipties to 1" metal cable clamps for long-term durability. [t640]
+- [Partial] Consider using 1/2" connectors on the heat exchanger to allow for elbow fittings and reduce hose bending. [t640]
+- The heater inlet requires a 90-degree elbow fitting to fit properly. [t640]
+- Use a 45-degree elbow for the thermostatic mixer to hang vertically while positioning the washdown port at 45 degrees. [t640]
+- Install a deck hatch to allow easy access for adjusting the temperature dial on the mixing valve. [t640]
+- The system handles radiator water temperatures over 200F. [t640]
+- [Partial] Shut the flow control valve halfway during initial testing if water is not reaching desired temperature. [t640]
+- [Partial] Plan for seasonal cleaning of the system components. [t640]
+- Keep the wiring external for most of the route to avoid compromising the rear hatch seal or existing wiring boot. [t714]
+- Use a rocker switch located in the front cabin area to control the lights. [t714]
 
 ## Common mistakes
 
@@ -314,27 +463,43 @@ _Procedure reported by [t635]. Photos of this job are in the source: <https://ww
 - Leaving the C-pillar plastic deformed after installation. [t245]
 - [Partial] Drilling ABS pipe holes too small, which requires threading in afterward, [t635]
 - [Partial] Resting weight directly on sheetmetal fenders without support, potentially crushing them under 200lbs of body weight. [t987]
+- [Partial] Leaving the standard head facing forward in snowy conditions can lead to ice accumulation. [t519]
+- Connecting the heat exchanger to the large, thick inlet tube instead of the thinner outlet tube caused installation difficulty and required custom shaped tubing. [t640]
+- A slight kink remains in the bottom portion connecting to the engine due to connector size limitations. [t640]
 
 ## Diagrams (links only)
 
-- [image: http://images.tapatalk-cdn.com/15/09/15/c81bd07a8a42cfef20eba5d3d0692932.jpg] [t231]
-- [image: http://images.tapatalk-cdn.com/15/09/15/ebeec29373b054666293088b3b9f3bf5.jpg] [t231]
-- [image: http://images.tapatalk-cdn.com/15/09/15/f883f290496e0e8dcba09a2d6fa95c4c.jpg] [t231]
-- http://img.archiexpo.com/images_ae/photo-mg/retractable-folding-attic-ladder-55867-1816211.jpg [t987]
-- https://i.imgur.com/CQ4Yc0B.jpg [t474]
-- https://i.imgur.com/E657kGy.jpg [t474]
-- https://i.imgur.com/IKNtTyD.jpg [t869]
-- https://i.imgur.com/ONF282X.jpg [t474]
+- http://images.tapatalk-cdn.com/15/09/15/c81bd07a8a42cfef20eba5d3d0692932.jpg [t231]
+- [Partial] http://images.tapatalk-cdn.com/15/09/15/ebeec29373b054666293088b3b9f3bf5.jpg [t231]
+- [Partial] http://images.tapatalk-cdn.com/15/09/15/f883f290496e0e8dcba09a2d6fa95c4c.jpg [t231]
+- [Partial] https://i.imgur.com/4T2BFmym.jpg [t519]
+- [Partial] https://i.imgur.com/CQ4Yc0B.jpg [t474]
+- [Partial] https://i.imgur.com/E657kGy.jpg [t474]
+- [Partial] https://i.imgur.com/IKNtTyD.jpg [t869]
+- [Partial] https://i.imgur.com/LJtMuxom.jpg [t519]
+- [Partial] https://i.imgur.com/ONF282X.jpg [t474]
+- [Partial] https://i.imgur.com/tlfXY5Rm.jpg [t519]
+- https://www.xterranation.org/data/attachments/10/10654-17b1f6efd2655d7f768df8574d782605.jpg [t640]
+- https://www.xterranation.org/data/attachments/10/10655-a1a6f261d1c3d82f4586838dbe666d9a.jpg [t640]
+- [Partial] https://www.xterranation.org/data/attachments/10/10656-3dbc53f7d982eeb293569d526545415e.jpg [t640]
+- [Partial] https://www.xterranation.org/data/attachments/10/10657-36d9935d1cac0397a2d0705fd637c051.jpg [t640]
+- [Partial] https://www.xterranation.org/data/attachments/13/13416-c2b31637235c81ae108415dc9b4579af.jpg [t394]
 
 ## Source attributions
 
-- **t231**: emtmark, "Molle mania", 2015-09-15. https://www.xterranation.org/index.php?threads/molle-mania.7188/
-- **t245**: maillet282, "raingler upper half devider install options", 2014-10-09. https://www.xterranation.org/index.php?threads/raingler-upper-half-devider-install-options.6014/
-- **t474**: AlbatrossCafe, "How to: Extra simple & CHEAP interior bike rack", 2021-05-14. https://www.xterranation.org/index.php?threads/how-to-extra-simple-cheap-interior-bike-rack.10048/
-- **t600**: mudchet, "Replacement racks", 2012-06-26. https://www.xterranation.org/index.php?threads/replacement-racks.1864/
-- **t612**: NoahSki, "Firestone Destination MT", 2014-08-18. https://www.xterranation.org/index.php?threads/firestone-destination-mt.5807/
+- **t231**: "Molle mania", 2015-09-15. https://www.xterranation.org/index.php?threads/molle-mania.7188/
+- **t245**: "raingler upper half devider install options", 2014-10-09. https://www.xterranation.org/index.php?threads/raingler-upper-half-devider-install-options.6014/
+- **t394**: "Rago Fab Mounts", 2020-05-13. https://www.xterranation.org/index.php?threads/rago-fab-mounts.9516/
+- **t474**: "How to: Extra simple & CHEAP interior bike rack", 2021-05-14. https://www.xterranation.org/index.php?threads/how-to-extra-simple-cheap-interior-bike-rack.10048/
+- **t519**: "Snow head for snorkel.", 2019-09-09. https://www.xterranation.org/index.php?threads/snow-head-for-snorkel.9072/
+- **t600**: "Replacement racks", 2012-06-26. https://www.xterranation.org/index.php?threads/replacement-racks.1864/
+- **t612**: "Firestone Destination MT", 2014-08-18. https://www.xterranation.org/index.php?threads/firestone-destination-mt.5807/
+- **t628**: jrshaf, "Custom Roof Rack", 2020-12-08. https://www.xterranation.org/index.php?threads/custom-roof-rack.9818/
 - **t635**: Taylor Spaulding, "Diy Hybrid Folding And Rollout Awning", 2020-02-16. https://www.xterranation.org/index.php?threads/diy-hybrid-folding-and-rollout-awning.9383/
+- **t640**: Taylor Spaulding, "Finally Finished: On-Board Hot and Cold Water", 2019-11-03. https://www.xterranation.org/index.php?threads/finally-finished-on-board-hot-and-cold-water.9188/
+- **t714**: "Roof Mounted Rear Leds", 2020-02-07. https://www.xterranation.org/index.php?threads/roof-mounted-rear-leds.9369/
 - **t869**: Singularity, "HOW TO: Molle system for almost anywhere.", 2015-02-06. https://www.xterranation.org/index.php?threads/how-to-molle-system-for-almost-anywhere.6466/
-- **t941**: jdavis92, "Custom Mountain bike rack", 2013-07-30. https://www.xterranation.org/index.php?threads/custom-mountain-bike-rack.3861/
-- **t987**: Steeze, "New Ladder Concept", 2012-12-07. https://www.xterranation.org/index.php?threads/new-ladder-concept.2594/
+- **t941**: "Custom Mountain bike rack", 2013-07-30. https://www.xterranation.org/index.php?threads/custom-mountain-bike-rack.3861/
+- **t987**: "New Ladder Concept", 2012-12-07. https://www.xterranation.org/index.php?threads/new-ladder-concept.2594/
+- **t1041**: "40" LED bar mounts", 2014-07-27. https://www.xterranation.org/index.php?threads/40-led-bar-mounts.5721/
 

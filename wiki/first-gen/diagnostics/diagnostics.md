@@ -9,10 +9,10 @@ applies_to:
   - 2000
   - 2002
   trims:
-  - 2WD
   - SE
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 2WD
 shared_platform: []
 difficulty: null
 est_time: null
@@ -36,12 +36,12 @@ sources:
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 19
+  reviewed_items: 4
+  partial_items: 32
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 4
+  withheld_items: 7
   pending_safety_values: 0
 ---
 -->
@@ -53,6 +53,8 @@ verification:
 ## Summary
 
 Reflash the transmission computer and verify the car recognizes the transfer case connection. [t1044]
+
+[Partial] Locate the OBD connector and connect a code reader to it. [t1278]
 
 [Partial] Locate the OBD connector and connect a code reader to it. [t1278]
 
@@ -91,6 +93,8 @@ _Procedure reported by [t2142]._
 
 <details><summary>Alternate procedure [t1295] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Check the cruise control module connector located on the passenger side inner fender near the firewall.
 2. [Partial] Unplug the connector from the module.
 3. Blow air into both the plug and socket to remove any moisture or debris.
@@ -99,12 +103,16 @@ _Procedure reported by [t2142]._
 
 <details><summary>Alternate procedure [t1044] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Reflash the transmission computer (TCM or PCM) to prevent limp mode in four-wheel low.
 2. Verify that the car recognizes the transfer case is connected to the driveline.
 
 </details>
 
 <details><summary>Alternate procedure [t1278] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Locate the OBD connector on the vehicle.
 2. Connect a code reader to the OBD port.
@@ -113,12 +121,16 @@ _Procedure reported by [t2142]._
 
 <details><summary>Alternate procedure [t1131] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Inspect the rear differential housing for existing holes intended to mount outer ABS sensors.
 2. [Partial] If sensor mounting points are missing, evaluate if drilling new holes is worth the effort.
 
 </details>
 
 <details><summary>Alternate procedure [t1495] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Lift the front of the vehicle to remove weight from the suspension.
 2. Loosen and remove both pinch bolts securing the steering shaft lower joint.
@@ -127,12 +139,16 @@ _Procedure reported by [t2142]._
 
 <details><summary>Alternate procedure [t1611] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the new LED headlight bulbs into the existing OEM wire harness.
 2. Verify that the turn signal fuse is intact and functioning.
 
 </details>
 
 <details><summary>Alternate procedure [t2114] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Locate the electronic flasher unit under the dash.
 2. Remove the existing load-based or inline fuse holder if present.
@@ -160,6 +176,7 @@ _Procedure reported by [t2142]._
 - The key must stay inserted and removed quickly (over 6 times) within a 10-second window. [t2142]
 - Note that the input shaft has a flat notch where the mounting bolt faces. [t1495]
 - Observe that the other end of the steering shaft also features spines with a matching notch. [t1495]
+- [Partial] Observe that the other end of the steering shaft also features spines with a matching notch. [t1495]
 - Distinguish between a connector that looks tight and one that is actually loose. [t1295]
 - Note: The module location differs from the throttle cable actuator, which sits under the hood near the wiper motor. [t1295]
 
@@ -169,22 +186,21 @@ _Procedure reported by [t2142]._
 
 ## Diagrams (links only)
 
-- [image: http://photos.oradat.com/xmaint/Computer%20modules.jpg] [t1295]
-- [image: http://photos.oradat.com/xmaint/engine-right.jpg] [t1295]
 - http://photos.oradat.com/abs_reader.png [t1278]
+- http://photos.oradat.com/xmaint/Computer%20modules.jpg [t1295]
 - http://photos.oradat.com/xmaint/abscoder.jpg [t1278]
-- http://weblink.carquest.com/acl/?MIPARM=0N005E184291SS&mfgName=FSH&partNumber=7058 [t2114]
-- https://www.facebook.com/groups/firstgenden [t1044]
-- https://www.xterranation.org/data/attachments/16/16167-457ef7c0deb0cea22debcec9e9fdb70f.jpg [t1131]
+- http://photos.oradat.com/xmaint/engine-right.jpg [t1295]
+- [Partial] http://weblink.carquest.com/acl/?MIPARM=0N005E184291SS&mfgName=FSH&partNumber=7058 [t2114]
+- [Partial] https://www.xterranation.org/data/attachments/16/16167-457ef7c0deb0cea22debcec9e9fdb70f.jpg [t1131]
 
 ## Source attributions
 
-- **t1044**: Nesty, "Diy- 2wd to 4wd conversion (Pic Heavy)", 2013-10-04. https://www.xterranation.org/index.php?threads/diy-2wd-to-4wd-conversion-pic-heavy.4176/
-- **t1131**: Halogen_03, "2002 swapping the open differential for a limited slip one.", 2021-03-29. https://www.xterranation.org/index.php?threads/2002-swapping-the-open-differential-for-a-limited-slip-one.9979/
-- **t1278**: Cyclemut, "ABS codes and how to pull 'em", 2012-05-21. https://www.xterranation.org/index.php?threads/abs-codes-and-how-to-pull-em.1644/
-- **t1295**: Cameron23, "Cruise Control Set light blinking", 2012-12-30. https://www.xterranation.org/index.php?threads/cruise-control-set-light-blinking.2709/
+- **t1044**: "Diy- 2wd to 4wd conversion (Pic Heavy)", 2013-10-04. https://www.xterranation.org/index.php?threads/diy-2wd-to-4wd-conversion-pic-heavy.4176/
+- **t1131**: "2002 swapping the open differential for a limited slip one.", 2021-03-29. https://www.xterranation.org/index.php?threads/2002-swapping-the-open-differential-for-a-limited-slip-one.9979/
+- **t1278**: "ABS codes and how to pull 'em", 2012-05-21. https://www.xterranation.org/index.php?threads/abs-codes-and-how-to-pull-em.1644/
+- **t1295**: "Cruise Control Set light blinking", 2012-12-30. https://www.xterranation.org/index.php?threads/cruise-control-set-light-blinking.2709/
 - **t1495**: wild.coast, "Replaced Power Steering Gear Box - Steering Wheel Not Straight??", 2020-05-01. https://www.xterranation.org/index.php?threads/replaced-power-steering-gear-box-steering-wheel-not-straight.9490/
 - **t1611**: Neogixxer, "Installed LED headlight bulbs an not blinkers don’t work", 2019-03-31. https://www.xterranation.org/index.php?threads/installed-led-headlight-bulbs-an-not-blinkers-don%E2%80%99t-work.8732/
-- **t2114**: Prime, "LEDs. Lots of LEDs.", 2013-02-22. https://www.xterranation.org/index.php?threads/leds-lots-of-leds.3017/
-- **t2142**: bottobro, "Key Fob Replacement", 2014-10-28. https://www.xterranation.org/index.php?threads/key-fob-replacement.6068/
+- **t2114**: "LEDs. Lots of LEDs.", 2013-02-22. https://www.xterranation.org/index.php?threads/leds-lots-of-leds.3017/
+- **t2142**: "Key Fob Replacement", 2014-10-28. https://www.xterranation.org/index.php?threads/key-fob-replacement.6068/
 

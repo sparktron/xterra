@@ -48,5 +48,5 @@ Note that factory options allowed for different gears than standard, so a sticke
 
 ## Source attributions
 
-- **t1915**: El Robot, "Swapping Rear Ends", 2014-03-14. https://www.xterranation.org/index.php?threads/swapping-rear-ends.4962/
+- **t1915**: "Swapping Rear Ends", 2014-03-14. https://www.xterranation.org/index.php?threads/swapping-rear-ends.4962/
 

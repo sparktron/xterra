@@ -20,11 +20,11 @@ parts:
 sources:
 - t265
 - t829
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 7
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
@@ -34,6 +34,8 @@ verification:
 -->
 
 # Titan axle and differential swaps - Fluid capacities
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -55,11 +57,15 @@ _Procedure reported by [t265]._
 
 <details><summary>Alternate procedure [t265] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install new brake lines to support the heavier Titan rear end.
 
 </details>
 
 <details><summary>Alternate procedure [t829] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Swap the front differential to a beefier unit from a 2006+ Titan.
 
@@ -76,6 +82,6 @@ _Procedure reported by [t265]._
 
 ## Source attributions
 
-- **t265**: eddieb, "Another titan swap", 2014-08-02. https://www.xterranation.org/index.php?threads/another-titan-swap.5743/
-- **t829**: 9heavens, "SLR drop bracket installtion.", 2019-06-15. https://www.xterranation.org/index.php?threads/slr-drop-bracket-installtion.8781/
+- **t265**: "Another titan swap", 2014-08-02. https://www.xterranation.org/index.php?threads/another-titan-swap.5743/
+- **t829**: "SLR drop bracket installtion.", 2019-06-15. https://www.xterranation.org/index.php?threads/slr-drop-bracket-installtion.8781/
 

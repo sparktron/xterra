@@ -74,5 +74,5 @@ _Procedure reported by [t146]._
 
 ## Source attributions
 
-- **t146**: ElGuevara, "Nemesis' Titan Swap Project", 2024-01-18. https://www.xterranation.org/index.php?threads/nemesis-titan-swap-project.11117/
+- **t146**: "Nemesis' Titan Swap Project", 2024-01-18. https://www.xterranation.org/index.php?threads/nemesis-titan-swap-project.11117/
 

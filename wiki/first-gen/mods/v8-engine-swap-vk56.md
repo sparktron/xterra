@@ -23,7 +23,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -48,5 +48,5 @@ _Procedure reported by [t2165]._
 
 ## Source attributions
 
-- **t2165**: diablo3662, "motor swaps ?", 2015-04-27. https://www.xterranation.org/index.php?threads/motor-swaps.6794/
+- **t2165**: "motor swaps ?", 2015-04-27. https://www.xterranation.org/index.php?threads/motor-swaps.6794/
 

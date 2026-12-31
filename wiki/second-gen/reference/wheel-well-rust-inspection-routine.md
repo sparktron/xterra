@@ -57,5 +57,5 @@ _Procedure reported by [t275]._
 
 ## Source attributions
 
-- **t275**: TheCrabby1, "What's Hiding Under The Rubber Trim ?", 2020-02-03. https://www.xterranation.org/index.php?threads/whats-hiding-under-the-rubber-trim.9363/
+- **t275**: "What's Hiding Under The Rubber Trim ?", 2020-02-03. https://www.xterranation.org/index.php?threads/whats-hiding-under-the-rubber-trim.9363/
 

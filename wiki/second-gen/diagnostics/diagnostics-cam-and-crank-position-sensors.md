@@ -90,5 +90,5 @@ _Procedure reported by [t96]._
 
 ## Source attributions
 
-- **t96**: TerryD, "Cam And Crank Position Sensors", 2020-09-09. https://www.xterranation.org/index.php?threads/cam-and-crank-position-sensors.9684/
+- **t96**: "Cam And Crank Position Sensors", 2020-09-09. https://www.xterranation.org/index.php?threads/cam-and-crank-position-sensors.9684/
 

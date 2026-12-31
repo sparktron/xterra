@@ -40,8 +40,11 @@ verification:
 
 Bleed valve uses inch-pounds while the torque member bolt holds the highest value. [t28]
 
+Bleed valve uses inch-pounds while the torque member bolt holds the highest value. [t28]
+
 ## Tips & gotchas
 
+- Bleed valve uses inch-pounds; torque member bolt is the highest value. [t28]
 - Bleed valve uses inch-pounds; torque member bolt is the highest value. [t28]
 
 ## Source attributions

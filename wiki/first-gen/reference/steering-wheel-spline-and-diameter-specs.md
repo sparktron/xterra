@@ -39,5 +39,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1454**: Prime, "Steering Wheel Swap?", 2013-11-24. https://www.xterranation.org/index.php?threads/steering-wheel-swap.4419/
+- **t1454**: "Steering Wheel Swap?", 2013-11-24. https://www.xterranation.org/index.php?threads/steering-wheel-swap.4419/
 

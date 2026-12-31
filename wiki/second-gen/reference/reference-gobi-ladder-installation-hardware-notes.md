@@ -56,5 +56,5 @@ verification:
 
 ## Source attributions
 
-- **t415**: Jay Arr Ell, "Gobi Ladder or No Gobi Ladder", 2014-12-10. https://www.xterranation.org/index.php?threads/gobi-ladder-or-no-gobi-ladder.6236/
+- **t415**: "Gobi Ladder or No Gobi Ladder", 2014-12-10. https://www.xterranation.org/index.php?threads/gobi-ladder-or-no-gobi-ladder.6236/
 

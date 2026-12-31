@@ -59,5 +59,5 @@ Use a single air compressor with switches and solenoid valves to control multipl
 
 ## Source attributions
 
-- **t1477**: CrazySteve911, "Sas or locker?", 2013-06-02. https://www.xterranation.org/index.php?threads/sas-or-locker.3502/
+- **t1477**: "Sas or locker?", 2013-06-02. https://www.xterranation.org/index.php?threads/sas-or-locker.3502/
 

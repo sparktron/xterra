@@ -6,8 +6,7 @@ generation: second-gen
 category: repair
 applies_to:
   years: []
-  trims:
-  - M226
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -18,18 +17,16 @@ tools: []
 parts:
 - name: Rear backing plate
   oem_part_no: ''
-- name: Torque member (axle shaft bearing cage)
-  oem_part_no: ''
 sources:
 - t633
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -47,7 +44,6 @@ verification:
 ## Parts
 
 - Rear backing plate [t633]
-- Torque member, axle shaft bearing cage [t633]
 
 ## Tips & gotchas
 
@@ -60,5 +56,5 @@ verification:
 
 ## Source attributions
 
-- **t633**: westslope, "Backing Plate -- Parking Brakes", 2020-02-16. https://www.xterranation.org/index.php?threads/backing-plate-parking-brakes.9382/
+- **t633**: "Backing Plate -- Parking Brakes", 2020-02-16. https://www.xterranation.org/index.php?threads/backing-plate-parking-brakes.9382/
 

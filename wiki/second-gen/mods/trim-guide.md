@@ -8,7 +8,6 @@ applies_to:
   years: []
   trims:
   - SE
-  - Sport
   - X
   engine: []
   drivetrain: []
@@ -22,9 +21,15 @@ tools:
 parts:
 - name: Frontier switch panel
   oem_part_no: 68245-ZL45C
+- name: Hood strut kit
+  oem_part_no: ''
+- name: Paint spray cans
+  oem_part_no: ''
 - name: Paint spray cans
   oem_part_no: ''
 - name: Plasti-Dip
+  oem_part_no: ''
+- name: Silver trim
   oem_part_no: ''
 - name: Silver trim
   oem_part_no: ''
@@ -38,26 +43,29 @@ parts:
   oem_part_no: ''
 sources:
 - t31
+- t72
 - t229
 - t443
 - t455
 - t596
 - t855
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 17
+  reviewed_items: 2
+  partial_items: 30
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 4
+  withheld_items: 6
   pending_safety_values: 0
 ---
 -->
 
 # Trim guide (X, S, SE, Off-Road, PRO-4X)
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -73,7 +81,13 @@ Install Wet Okole Seat Covers and verify passenger side snugness. [t455]
 
 Apply a high heat engine paint to the wheels after ensuring a good primer is used. [t855]
 
+[Partial] Remove existing silver trim from high traffic areas and apply two coats of dark paint. [t443]
+
+[Partial] Remove existing silver trim from high traffic areas and apply two coats of dark paint. [t443]
+
 Remove existing silver trim from high traffic areas and apply two coats of dark paint. [t443]
+
+[Partial] Eliminates the stock hood prop rod by installing a Z1 brand hood strut kit for improved operation. [t72]
 
 ## Procedure
 
@@ -86,12 +100,16 @@ _Procedure reported by [t31]._
 
 <details><summary>Alternate procedure [t455] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the seat covers on both front seats.
 2. Check if the passenger side fits snugly; it may be loose depending on the specific seat back style.
 
 </details>
 
 <details><summary>Alternate procedure [t596] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Clean the plastic pieces thoroughly with Dawn soap to remove road oils.
 2. Rough up the surface using a fine grit sandpaper, sanding block, or red sanding pad.
@@ -100,12 +118,16 @@ _Procedure reported by [t31]._
 
 <details><summary>Alternate procedure [t855] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Apply a high heat engine paint to the wheels.
 2. Ensure a good primer is used before painting.
 
 </details>
 
 <details><summary>Alternate procedure [t443] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the existing silver trim pieces from high traffic interior areas.
 2. [Partial] Apply two coats of dark paint to the removed pieces.
@@ -114,12 +136,16 @@ _Procedure reported by [t31]._
 
 <details><summary>Alternate procedure [t443] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the existing silver trim pieces from high traffic interior areas.
 2. Apply two coats of dark paint to the removed pieces.
 
 </details>
 
 <details><summary>Alternate procedure [t443] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the existing silver trim pieces from high traffic interior areas.
 2. Apply two coats of dark paint to the removed pieces.
@@ -134,22 +160,21 @@ _Procedure reported by [t31]._
 ## Parts
 
 - Frontier switch panel (68245-ZL45C) [t229]
+- Hood strut kit [t72]
+- [Partial] Paint spray cans: Two cans of dark color paint [t443]
 - [Partial] Paint spray cans: Two cans of dark color paint [t443]
 - [Partial] Plasti-Dip [t443]
-- [Partial] Silver trim: Specifically for SE trim package; Specifically for PRO-4X package [t443]
+- [Partial] Silver trim: Specifically for SE trim package [t443]
+- [Partial] Silver trim: Specifically for PRO-4X package [t443]
 - Switch carrier (25412-ZL45A) [t229]
 - [Partial] Westin Automotive License Plate Light (416320) [t31]
 - Westin Automotive License Plate Light Housing (00007153) [t31]
 - [Partial] Wet Okole Seat Covers: Front set, potentially requiring a separate replacement back for proper fit if the passenger side has a non-folding or unique shape. [t455]
 
-## Specifications
-
-- **Standard screw part number (sourced locally)**: 01451-0018U [t229] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - This kit includes bulbs, hardware, electrical connectors, mounting screws, and an insert. [t31]
+- Note that the kit includes bulbs, hardware, electrical connectors, mounting screws, and an insert. [t31]
 - [Partial] Note that the standard Xterra dash only has 3 switches; this panel adds two more slots. [t229]
 - [Partial] Verify with customer service whether your specific seats have plastic trays before ordering, as this can affect fitment. [t455]
 - [Partial] Use adhesion promoter before applying the topcoat. [t596]
@@ -164,17 +189,17 @@ _Procedure reported by [t31]._
 
 ## Diagrams (links only)
 
-- [image: http://i97.photobucket.com/albums/l202/wiseguy3501/2007%20Nissan%20Xterra/IMG_1967_zps7b27514c.jpg] [t596]
-- [image: https://i.imgur.com/V3fvqIv.png] [t31]
-- [image: https://uploads.tapatalk-cdn.com/20190401/07887206f22faf9a2adcb49afd1df8fb.jpg] [t31]
+- [Partial] http://i97.photobucket.com/albums/l202/wiseguy3501/2007%20Nissan%20Xterra/IMG_1967_zps7b27514c.jpg [t596]
 - https://i.imgur.com/V3fvqIv.png [t31]
+- [Partial] https://uploads.tapatalk-cdn.com/20190401/07887206f22faf9a2adcb49afd1df8fb.jpg [t31]
 
 ## Source attributions
 
-- **t31**: General_Tarfun, "How-to: Replace your 05-08 License Plate Light Housings With OEM Parts", 2013-09-24. https://www.thenewx.org/threads/how-to-replace-your-05-08-license-plate-light-housings-with-oem-parts.274716/
-- **t229**: Prawn, "Switch Panel (lower)", 2023-02-20. https://www.xterranation.org/index.php?threads/switch-panel-lower.10871/
-- **t443**: Mikeincalgary, "Scratched silver on dash", 2014-04-06. https://www.xterranation.org/index.php?threads/scratched-silver-on-dash.5117/
-- **t455**: JtaoJ, "Wet Okoles", 2012-02-11. https://www.xterranation.org/index.php?threads/wet-okoles.972/
-- **t596**: Kyle, "Side plastic pieces", 2013-06-20. https://www.xterranation.org/index.php?threads/side-plastic-pieces.3617/
-- **t855**: Kevin Roberts, "Best Rim paint...", 2012-09-15. https://www.xterranation.org/index.php?threads/best-rim-paint.2237/
+- **t31**: "How-to: Replace your 05-08 License Plate Light Housings With OEM Parts", 2013-09-24. https://www.thenewx.org/threads/how-to-replace-your-05-08-license-plate-light-housings-with-oem-parts.274716/
+- **t72**: swampdodo, "Some add ons after 6 months", 2023-07-12. https://www.xterranation.org/index.php?threads/some-add-ons-after-6-months.10990/
+- **t229**: "Switch Panel (lower)", 2023-02-20. https://www.xterranation.org/index.php?threads/switch-panel-lower.10871/
+- **t443**: "Scratched silver on dash", 2014-04-06. https://www.xterranation.org/index.php?threads/scratched-silver-on-dash.5117/
+- **t455**: "Wet Okoles", 2012-02-11. https://www.xterranation.org/index.php?threads/wet-okoles.972/
+- **t596**: "Side plastic pieces", 2013-06-20. https://www.xterranation.org/index.php?threads/side-plastic-pieces.3617/
+- **t855**: "Best Rim paint...", 2012-09-15. https://www.xterranation.org/index.php?threads/best-rim-paint.2237/
 

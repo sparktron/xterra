@@ -28,7 +28,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -52,5 +52,5 @@ verification:
 
 ## Source attributions
 
-- **t1256**: drbandkgb, "Full list of Recalls", 2011-10-27. https://www.xterranation.org/index.php?threads/full-list-of-recalls.6/
+- **t1256**: drbandkgb (2011-10-27) (part), "Full list of Recalls", 2011-10-27. https://www.xterranation.org/index.php?threads/full-list-of-recalls.6/
 

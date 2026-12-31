@@ -5,9 +5,9 @@ title: CV axles and U-joints
 generation: first-gen
 category: repair
 applies_to:
-  years: []
-  trims:
-  - Frontier
+  years:
+  - 2004
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -15,18 +15,48 @@ shared_platform:
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: CV Boot
+  oem_part_no: ''
+- name: CV Joint and Axle Assembly
+  oem_part_no: ''
+- name: Drive slugs
+  oem_part_no: ''
+- name: Duralast U-joint (Alternative)
+  oem_part_no: 1-0153DG
+- name: Front Axle/CV Joint
+  oem_part_no: ''
+- name: Front driveshaft with Cardan U-joints
+  oem_part_no: ''
+- name: Spicer 1310 U-joint
+  oem_part_no: Spicer 1310
+- name: Transfer case output seal
+  oem_part_no: ''
+- name: U-Joint
+  oem_part_no: ''
 sources:
+- t1203
+- t1292
+- t1565
+- t1567
+- t1755
+- t1837
 - t1844
+- t1903
+- t2067
+- t2073
+- t2270
+- t2299
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 0
+  partial_items: 22
   partial_fields:
   - applies_to
+  - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 21
   pending_safety_values: 0
 ---
 -->
@@ -39,7 +69,107 @@ verification:
 
 ## Summary
 
-_No verified summary yet._
+[Partial] Highlights the need to upgrade stock CV axles when installing larger tires like 35-inch models to handle increased load and stress. [t1837]
+
+[Partial] Replace rear drive shaft U-joints with Spicer 1310 parts to resolve vibration in the rear seat area during low-speed acceleration. [t1567]
+
+Recommends replacing standard U-joints with Dana Spicer 1310 or Precision parts for superior quality, noting that factory Xterra models may use larger 1410 joints. [t2073]
+
+Guides the installation of greasable U-joints by emphasizing proper orientation to ensure grease fittings are accessible and do not interfere with the yoke. [t2073]
+
+[Partial] A broken U-joint can cause a distinct vibration lasting half a second while cruising around 2,000 RPM. Immediate inspection is critical to prevent further damage. [t1292]
+
+[Partial] Outlines a procedure to replace the front CV axle by disassembling only the outer hub section, allowing the shaft to slide out from the back of the brake rotor. [t2067]
+
+Describes a modification to eliminate large front automatic hubs by installing drive slugs sourced from a 2004 Pathfinder, noting the trade-off of reduced fuel economy. [t1203]
+
+[Partial] Clean manual hubs with brake cleaner and apply fresh grease to the cam assembly and hub prongs to address ratcheting, shudder, and driveline drag. [t2270]
+
+Replaces damaged CV boots and repacks hubs with grease to eliminate noise caused by mud and gunk contamination, restoring the assembly. [t2299]
+
+[Partial] Verify driveshaft phasing during U-joint replacement by match-marking shaft and yokes, then inspect for balance weights. [t1565]
+
+[Partial] Inspect the transfer case output seal for Automatic Transmission Fluid leaks by dropping the drive shaft. [t1565]
+
+[Partial] Selects greasable universal joints and ensures proper installation orientation to allow grease fitting access without interference. [t1755]
+
+## Symptoms / When you need this
+
+- [Partial] Vibration in the rear seat area during low-speed acceleration [t1567]
+- [Partial] Confirmed U-joint failure after replacement resolved vibration [t1567]
+- Vibration occurring at approximately 2,000 RPM in cruise [t1292]
+- Sensation similar to driving over reflectors or cat eyes [t1292]
+- Large front auto hubs prevent wheel fitment or require specific center bore sizes. [t1203]
+- Rapid ratcheting and shudder in curves at 50 mph [t2270]
+- Hubs failing to unlock fully causing driveline drag [t2270]
+- Torn CV boot filled with gunk and mud [t2299]
+- [Partial] Clicking noise indicating joint failure [t2299]
+- Persistent vibration at highway speeds despite new suspension components [t1565]
+- [Partial] Automatic Transmission Fluid (ATF) covering the underside of the truck and driveshaft [t1565]
+
+## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Select greasable U-joints for installation.
+2. Install the joints ensuring they are oriented correctly to prevent grease fitting interference.
+
+_Procedure reported by [t1755]._
+
+## Parts
+
+- CV Boot [t2299]
+- CV Joint and Axle Assembly [t2299]
+- [Partial] Drive slugs: Sourced from a 2004 Pathfinder to replace auto hubs. [t1203]
+- Duralast U-joint, Alternative (1-0153DG) [t1567]
+- Front Axle/CV Joint [t2067]
+- [Partial] Front driveshaft with Cardan U-joints [t1903]
+- Spicer 1310 U-joint (Spicer 1310) [t1567]
+- [Partial] Transfer case output seal [t1565]
+- U-Joint [t1292]
+
+## Specifications
+
+- **U-joint model**: Spicer 1310 [t2073] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **U-joint model**: Spicer 1410 [t2073] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+
+## Tips & gotchas
+
+- Stock CV axles may require upgrading to stronger units when moving from 33-inch to 35-inch tires. [t1837]
+- Auto hubs on stock systems have been known to fail under heavy use. [t1837]
+- Note that Spicer 1315 joints are not interchangeable with this application. [t1567]
+- Chevrolet vehicles also utilize these joints in front shafts, aiding availability. [t1567]
+- Dana Spicer joints are significantly higher quality than NAPA brand or generic $10 to $15 options. [t2073]
+- Moog U-joints may feature grease needle holes in the caps for extended life, though some users report rubber/poly components cracking shortly after installation. [t2073]
+- Using a grease needle is required for needle-type fittings to prevent the driveshaft from being thrown out of balance. [t2073]
+- Moog joints with zerks in the caps offer better accessibility and potentially increased strength. [t2073]
+- If the U-joint is found to be broken, do not drive the vehicle until repaired. [t1292]
+- Vibration may occur while maintaining the same gear rather than during shifts. [t1292]
+- This job is considered easy but dirty and can be performed in a driveway. [t2067]
+- Consider repacking wheel bearings while the hub assembly is disassembled. [t2067]
+- Eliminating auto hubs causes the front axle to rotate continuously, which will reduce fuel mileage. [t1203]
+- Removing the transfer case is easier after a Solid Axle Swap (SAS) as torsion bars do not need removal. [t1903]
+- Clean hubs periodically as water can mix with old grease even in o-ringed units. [t2270]
+- [Partial] Apply fresh grease to the cam assembly and hub prongs during reassembly. [t2270]
+- If a torn boot is caught early, the assembly can be rebuilt rather than fully replaced. [t2299]
+- Once clicking starts due to contamination, the joint may be considered failed and require replacement. [t2299]
+- CV joints are robust and last indefinitely as long as boots remain intact. [t2299]
+- Inspect driveshaft for balance weights that may have broken off or rusted over. [t1565]
+- Seals are easy to change and inexpensive, but require dropping the drive shaft for access. [t1565]
+- Presence of ATF on the driveshaft indicates a bad output seal; absence suggests other causes. [t1565]
+- [Partial] Verify orientation before final assembly to ensure grease can reach the fittings without obstruction. [t1755]
+
+## Common mistakes
+
+- Purchasing equivalent brands instead of actual Dana Spicer branded parts can result in lower quality and shorter lifespan. [t2073]
+- Moog upper ball joints have been reported to break apart within a week, though their U-joints are greasable. [t2073]
+- Installing greasable U-joints backwards can cause the fitting to hit the yoke or become inaccessible for maintenance. [t2073]
+- Over-tightening bolts on the differential, which may cause them to break [t2067]
+- [Partial] Neglecting to clean out solid particles of gunk from dirty water mixing with old grease [t2270]
+- [Partial] Allowing a torn boot to go unrepaired leads to gunk accumulation and eventual joint failure. [t2299]
+- Incorrect orientation of U-joints prevents grease from entering the fittings during service. [t1755]
 
 ## Diagrams (links only)
 
@@ -47,5 +177,16 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1844**: granitex, "u-joint replacement", 2012-01-20. https://www.xterranation.org/index.php?threads/u-joint-replacement.792/
+- **t1203**: "Will these fit on my 04 xterra ?", 2021-06-21. https://www.xterranation.org/index.php?threads/will-these-fit-on-my-04-xterra.10119/
+- **t1292**: "Weird vibration and CEL?", 2015-07-06. https://www.xterranation.org/index.php?threads/weird-vibration-and-cel.7016/
+- **t1565**: "Truck Vibrating at 60+ MPH", 2016-11-12. https://www.xterranation.org/index.php?threads/truck-vibrating-at-60-mph.7837/
+- **t1567**: "Vibration in seat...", 2011-11-04. https://www.xterranation.org/index.php?threads/vibration-in-seat.237/
+- **t1755**: "U-joints.", 2015-04-28. https://www.xterranation.org/index.php?threads/u-joints.6803/
+- **t1837**: "35's the big question", 2012-10-04. https://www.xterranation.org/index.php?threads/35s-the-big-question.2303/
+- **t1844**: "u-joint replacement", 2012-01-20. https://www.xterranation.org/index.php?threads/u-joint-replacement.792/
+- **t1903**: "Clicking sound on drive train", 2014-12-07. https://www.xterranation.org/index.php?threads/clicking-sound-on-drive-train.6225/
+- **t2067**: "CV Joint Problem.", 2013-09-04. https://www.xterranation.org/index.php?threads/cv-joint-problem.4031/
+- **t2073**: "Precision U-joint", 2012-08-13. https://www.xterranation.org/index.php?threads/precision-u-joint.2114/
+- **t2270**: "Shimmy in the front wheels...wheel bearing?", 2014-02-07. https://www.xterranation.org/index.php?threads/shimmy-in-the-front-wheels-wheel-bearing.4774/
+- **t2299**: "Possible CV issue", 2011-12-04. https://www.xterranation.org/index.php?threads/possible-cv-issue.483/
 

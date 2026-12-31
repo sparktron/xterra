@@ -19,11 +19,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -47,12 +47,7 @@ Remove the factory 'Y' pipe and install custom exhaust tubing. [t657]
 
 _Procedure reported by [t657]._
 
-## Diagrams (links only)
-
-- http://www.thenewx.org/forum/showpost.php?p=875310&postcount=2 [t657]
-- https://www.youtube.com/watch?v=TzJM-z0JGS4 [t657]
-
 ## Source attributions
 
-- **t657**: RioDeColumbia, "Good aftermarket muffler?", 2015-02-10. https://www.xterranation.org/index.php?threads/good-aftermarket-muffler.6481/
+- **t657**: "Good aftermarket muffler?", 2015-02-10. https://www.xterranation.org/index.php?threads/good-aftermarket-muffler.6481/
 

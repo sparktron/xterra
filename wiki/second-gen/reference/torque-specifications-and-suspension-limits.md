@@ -53,5 +53,5 @@ _Procedure reported by [t951]._
 
 ## Source attributions
 
-- **t951**: BjFife, "another suspension lift question", 2015-05-20. https://www.xterranation.org/index.php?threads/another-suspension-lift-question.6882/
+- **t951**: "another suspension lift question", 2015-05-20. https://www.xterranation.org/index.php?threads/another-suspension-lift-question.6882/
 

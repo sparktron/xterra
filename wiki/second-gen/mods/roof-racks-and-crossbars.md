@@ -21,19 +21,21 @@ parts:
 sources:
 - t40
 - t271
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
 
 # Roof racks and crossbars
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -54,6 +56,8 @@ _Procedure reported by [t40]._
 
 <details><summary>Alternate procedure [t271] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Cut 40 to 48 inch lengths of strut channel (or a 6'8" length cut in half) to span the roof width.
 2. Drill holes through the solid strut channel using a bit slightly larger than 3/8 inch for direct mounting.
 
@@ -70,8 +74,6 @@ _Procedure reported by [t40]._
   - Comparison: owner-reported value.
 - **Strut channel ID**: 2 3/8" [t271] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **U-Bolt part number**: 3176T36 [t271] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -82,6 +84,6 @@ _Procedure reported by [t40]._
 
 ## Source attributions
 
-- **t40**: CDL, "DIY: Drop in Cargo Roof Rack - “The Golf Cart Roof Rack Hack”", 2021-03-01. https://www.thenewx.org/threads/diy-drop-in-cargo-roof-rack-%E2%80%9Cthe-golf-cart-roof-rack-hack%E2%80%9D.282013/
+- **t40**: "DIY: Drop in Cargo Roof Rack - “The Golf Cart Roof Rack Hack”", 2021-03-01. https://www.thenewx.org/threads/diy-drop-in-cargo-roof-rack-%E2%80%9Cthe-golf-cart-roof-rack-hack%E2%80%9D.282013/
 - **t271**: outback97, "How To - Strut Channel Cross Bars / Roof Rack", 2019-09-25. https://www.xterranation.org/index.php?threads/how-to-strut-channel-cross-bars-roof-rack.9099/
 

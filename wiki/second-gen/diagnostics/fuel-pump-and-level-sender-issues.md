@@ -24,7 +24,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 7
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -64,10 +64,10 @@ _Procedure reported by [t80]._
 
 ## Diagrams (links only)
 
-- https://www.nissanpartsdeal.com/parts-list/2007-nissan-xterra/fuel_engine_control/fuel_tank.html?filter=(3=SE;4=5AT;6=4WD)/ [t80]
-- https://www.xterranation.org/data/attachments/35/35607-4f84ece9c93d58de80092f431069a3a5.jpg [t80]
+- [Partial] https://www.nissanpartsdeal.com/parts-list/2007-nissan-xterra/fuel_engine_control/fuel_tank.html?filter=(3=SE;4=5AT;6=4WD)/ [t80]
+- [Partial] https://www.xterranation.org/data/attachments/35/35607-4f84ece9c93d58de80092f431069a3a5.jpg [t80]
 
 ## Source attributions
 
-- **t80**: k12pilot, "07 X Fuel pump relay location.", 2025-01-31. https://www.xterranation.org/index.php?threads/07-x-fuel-pump-relay-location.11300/
+- **t80**: "07 X Fuel pump relay location.", 2025-01-31. https://www.xterranation.org/index.php?threads/07-x-fuel-pump-relay-location.11300/
 

@@ -23,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -47,11 +47,7 @@ verification:
 
 _Procedure reported by [t470]._
 
-## Diagrams (links only)
-
-- http://www.youtube.com/watch?v=KR9R3-zPwOc&feature=player_detailpage [t470]
-
 ## Source attributions
 
-- **t470**: rolling rock, "gauge test", 2014-11-01. https://www.xterranation.org/index.php?threads/gauge-test.6079/
+- **t470**: "gauge test", 2014-11-01. https://www.xterranation.org/index.php?threads/gauge-test.6079/
 

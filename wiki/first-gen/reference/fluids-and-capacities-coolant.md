@@ -42,5 +42,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1316**: RoninSwanson, "P0304 after head gasket and DT header install", 2019-03-11. https://www.xterranation.org/index.php?threads/p0304-after-head-gasket-and-dt-header-install.8714/
+- **t1316**: "P0304 after head gasket and DT header install", 2019-03-11. https://www.xterranation.org/index.php?threads/p0304-after-head-gasket-and-dt-header-install.8714/
 

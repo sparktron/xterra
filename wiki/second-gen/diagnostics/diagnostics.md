@@ -6,8 +6,7 @@ generation: second-gen
 category: diagnostics
 applies_to:
   years: []
-  trims:
-  - SLIP
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -22,8 +21,6 @@ parts:
   oem_part_no: ''
 - name: Bluesea Fusebox
   oem_part_no: ''
-- name: Donor Vehicle ECU
-  oem_part_no: ''
 - name: Steering Angle Sensor
   oem_part_no: ''
 - name: Volant Airbox
@@ -32,20 +29,21 @@ sources:
 - t286
 - t492
 - t672
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 20
-  partial_fields:
-  - applies_to
+  partial_items: 22
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
 
 # Diagnostics
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -79,9 +77,11 @@ Identify the code as P0420, which indicates a Bank 1 issue. [t492]
 16. [Partial] Allow the system to run and suck in remaining trapped air pockets.
 17. Monitor engine temperature during off-roading while the AC is cranking.
 
-_Procedure reported by [t286]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
+_Procedure reported by [t286], guide part 5 of 5. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
 
 <details><summary>Alternate procedure [t672] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Inspect all three transfer case switches located inside the transmission housing.
 2. Disconnect each switch individually to isolate potential faults.
@@ -98,7 +98,6 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 - AC Refrigerant Pressure Sensor: Sourced from a local junkyard as a replacement part. [t286]
 - [Partial] Bluesea Fusebox: Located inside the cabin, powered by a specific engine bay breaker. [t286]
-- [Partial] Donor Vehicle ECU: Specifically mentioned sourcing one from an 2004 Nissan Armada. [t286]
 - Steering Angle Sensor: Likely affected by a slightly tweaked steering wheel angle post-replacement. [t286]
 - Volant Airbox: Noted as a potential source of excessive heat due to its large surface area. [t286]
 
@@ -132,13 +131,13 @@ _Procedure reported by [t286]. Photos of this job are in the source: <https://ww
 
 ## Diagrams (links only)
 
-- http://shop.advanceautoparts.com/p/crc-lectra-motive-electric-parts-cleaner-19-oz.-05018/7040069-P [t672]
-- https://pics.josx2.com/_data/i/galleries/Forum_Pics/VK-Swap/misc_pics/ECU-AC-me.jpg [t286]
+- [Partial] http://shop.advanceautoparts.com/p/crc-lectra-motive-electric-parts-cleaner-19-oz.-05018/7040069-P [t672]
+- [Partial] https://pics.josx2.com/_data/i/galleries/Forum_Pics/VK-Swap/misc_pics/ECU-AC-me.jpg [t286]
 - https://www.xterranation.org/data/attachments/15/15000-97950a33c66e9f006513e69e7646ba0d.jpg [t492]
 
 ## Source attributions
 
 - **t286**: josx2, "How-to: VK-swap with Auto Trans", 2019-08-04. https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/
-- **t492**: AlbatrossCafe, "Replacement Catalytic Converter Questions", 2020-11-15. https://www.xterranation.org/index.php?threads/replacement-catalytic-converter-questions.9778/
-- **t672**: TheFauxFox, "4LO Light Blinking", 2015-04-20. https://www.xterranation.org/index.php?threads/4lo-light-blinking.6776/
+- **t492**: "Replacement Catalytic Converter Questions", 2020-11-15. https://www.xterranation.org/index.php?threads/replacement-catalytic-converter-questions.9778/
+- **t672**: "4LO Light Blinking", 2015-04-20. https://www.xterranation.org/index.php?threads/4lo-light-blinking.6776/
 

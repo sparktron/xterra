@@ -21,11 +21,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 1
-  partial_items: 2
+  reviewed_items: 0
+  partial_items: 0
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -34,23 +34,9 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
-
-> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
-
 ## Summary
 
 Different models have different driveshaft flange nut specs. [t28]
-
-[Partial] [Unverified value] Torque the front driveshaft flange nut to 44 ft-lbs and replace it. [t73]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. [Unverified value] Torque the front driveshaft flange nut to 44 ft-lbs.
-
-_Procedure reported by [t73]._
 
 ## Tips & gotchas
 
@@ -59,5 +45,5 @@ _Procedure reported by [t73]._
 ## Source attributions
 
 - **t28**: "Torque Specs | Second Generation Nissan Xterra Forums". https://www.thenewx.org/threads/torque-specs.1407/
-- **t73**: Just a Hunter, "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
+- **t73**: "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
 

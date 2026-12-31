@@ -5,7 +5,9 @@ title: Transmission and transfer case problems
 generation: second-gen
 category: diagnostics
 applies_to:
-  years: []
+  years:
+  - 2006
+  - 2011
   trims:
   - X
   engine: []
@@ -14,17 +16,28 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: LC brake solenoid
+  oem_part_no: ''
+- name: Spring / bushing assembly in shift mechanism
+  oem_part_no: ''
 sources:
+- t89
+- t349
+- t350
+- t664
 - t666
+- t676
+- t807
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
-  partial_fields: []
+  partial_items: 20
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 21
   pending_safety_values: 0
 ---
 -->
@@ -41,21 +54,89 @@ verification:
 
 [Partial] Put the truck in 3rd gear to count RPM drops indicating smooth torque converter lockup. [t666]
 
+[Partial] Diagnose burnt fluid and drive train error codes by inspecting automatic transmission fluid, scanning for codes, and evaluating rebuild options or remanufactured units. [t664]
+
+[Partial] Diagnose front axle power loss by jacking up the vehicle, setting transfer case mode, manually rotating wheels, and checking half shafts for bad hubs or drive shafts for bad differentials. [t676]
+
+[Partial] Ensures the transfer case shifts into low range by requiring the vehicle to be completely stopped in neutral before engaging, preventing failure to shift. [t807]
+
+[Partial] Resets the vehicle's electronic control modules to potentially resolve 4LO engagement issues, noting that a slip light may appear briefly after reconnection. [t807]
+
+[Partial] Identifies transmission solenoid faults causing the vehicle to act as if in neutral during driving or reverse engagement, requiring code scanning and potential valve body service. [t349]
+
+[Partial] Identifies a shift mechanism spring or bushing assembly failure that causes reverse engagement issues and lateral shifter play when the vehicle reaches operating temperature. [t89]
+
+## Symptoms / When you need this
+
+- Transfer case switches internally but does not push front tires [t676]
+- [Partial] Front drive shaft spins but CV axles or tires do not turn [t676]
+- 4LO light flashes but does not engage [t807]
+- Vehicle fails to enter 4LO while driving [t807]
+- MIL is on [t807]
+- [Partial] 4LO fails to engage despite correct shifting procedure [t807]
+- Gear feels empty like neutral while driving at highway speeds (120KM/hr) [t349]
+- Engine revs without power transfer when shifting into reverse [t349]
+- Issue resolves temporarily after turning the vehicle off and back on [t349]
+- Inability to push shifter down into reverse when hot [t89]
+- Shifter becomes loose on the right side and travels past 5th/6th gear stops [t89]
+- Difficulty engaging 1st and 2nd gears when cold [t89]
+- Issue resolves after vehicle cools overnight (summer) or several hours (winter) [t89]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Jack up the front end of the vehicle.
+2. [Partial] Place the transfer case in 2WD or neutral mode if available.
+3. Turn the wheels by hand and observe the movement of half shafts and drive shaft.
+4. [Partial] Check that the half shaft turns; if it does not turn, identify a bad hub.
+5. [Partial] Check that the drive shaft turns; if it does not turn, identify a bad differential.
+
+_Procedure reported by [t676]._
+
+<details><summary>Alternate procedure [t666] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Put the truck in 3rd gear.
 2. [Partial] Count the number of RPM drops to see if they total three, indicating smooth torque converter lockup.
 
-_Procedure reported by [t666]._
+</details>
+
+## Parts
+
+- LC brake solenoid [t349]
+- Spring / bushing assembly in shift mechanism [t89]
 
 ## Tips & gotchas
 
 - [Partial] Compare shifts with Overdrive engaged versus disengaged; OD should add a 5th gear shift and potentially engage the torque converter later. [t666]
 - If three RPM drops occur in 3rd without slap, the lockup is functioning correctly. [t666]
+- [Partial] A new radiator may have been installed previously to mask underlying issues. [t664]
+- Blown hubs that do not lock can prevent tires from receiving power while CV axles and drive shafts remain driven. [t676]
+- A blown differential allows the front drive shaft to spin but prevents rotation of CV axles or tires. [t676]
+- The factory locker can be turned on while moving, though it may only lock once the vehicle starts moving and components align. [t807]
+- The slip light is expected to remain on for the first 100 yards of driving after reconnection before turning off. [t807]
+- [Partial] Prompt diagnosis and replacement of solenoids is critical to prevent total transmission failure. [t349]
+- Repair involves dropping the valve body, which may be a DIY task if limited to solenoid replacement. [t349]
+- AMSoil transmission fluid has been used successfully in this application since the first change. [t350]
+- The issue may be resolved by replacing the shifter through the center console without removing the transmission. [t89]
+- Problem onset time varies with ambient temperature: 20-30 minutes in summer (70s-80s F) versus 3 hours in winter (-20 to 30 degrees). [t89]
+
+## Common mistakes
+
+- Assuming the transmission is shot without first checking fluid condition and scanning for codes. [t664]
+- Delaying repair can lead to the need for a complete new transmission. [t349]
+- [Partial] Overfilling the transmission can cause harsh engagement and shaking during acceleration. [t350]
+- [Partial] Removing the entire transmission for inspection may be unnecessary if the issue is isolated to the shift mechanism. [t89]
 
 ## Source attributions
 
-- **t666**: Razzmaniac, "OVER DRIVE vs 4 Speed auto", 2014-06-12. https://www.xterranation.org/index.php?threads/over-drive-vs-4-speed-auto.5498/
+- **t89**: "2011 manual X with shifter that gets loose and loses reverse when car gets hot (but not overheats) and then "heals" itself after it cools off.", 2024-05-23. https://www.xterranation.org/index.php?threads/2011-manual-x-with-shifter-that-gets-loose-and-loses-reverse-when-car-gets-hot-but-not-overheats-and-then-heals-itself-after-it-cools-off.11185/
+- **t349**: "Gear disengages while driving or going reverse.", 2021-06-20. https://www.xterranation.org/index.php?threads/gear-disengages-while-driving-or-going-reverse.10117/
+- **t350**: hooman_to_george, "Automatic Transmission acting up", 2021-09-03. https://www.xterranation.org/index.php?threads/automatic-transmission-acting-up.10239/
+- **t664**: "Emergency Help Needed", 2018-06-16. https://www.xterranation.org/index.php?threads/emergency-help-needed.8460/
+- **t666**: "OVER DRIVE vs 4 Speed auto", 2014-06-12. https://www.xterranation.org/index.php?threads/over-drive-vs-4-speed-auto.5498/
+- **t676**: "Not transferring power to the front axle", 2015-03-05. https://www.xterranation.org/index.php?threads/not-transferring-power-to-the-front-axle.6574/
+- **t807**: "Won't go in to 4LO.... MIL on...", 2013-05-31. https://www.xterranation.org/index.php?threads/wont-go-in-to-4lo-mil-on.3492/
 

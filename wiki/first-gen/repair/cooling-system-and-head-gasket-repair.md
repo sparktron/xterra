@@ -21,7 +21,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -59,5 +59,5 @@ _Procedure reported by [t1890]._
 
 ## Source attributions
 
-- **t1890**: KBC, "Anyone rebuild their engine?", 2017-02-01. https://www.xterranation.org/index.php?threads/anyone-rebuild-their-engine.7994/
+- **t1890**: "Anyone rebuild their engine?", 2017-02-01. https://www.xterranation.org/index.php?threads/anyone-rebuild-their-engine.7994/
 

@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - M226
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -54,5 +53,5 @@ _Procedure reported by [t633]._
 
 ## Source attributions
 
-- **t633**: westslope, "Backing Plate -- Parking Brakes", 2020-02-16. https://www.xterranation.org/index.php?threads/backing-plate-parking-brakes.9382/
+- **t633**: "Backing Plate -- Parking Brakes", 2020-02-16. https://www.xterranation.org/index.php?threads/backing-plate-parking-brakes.9382/
 

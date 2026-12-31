@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -38,12 +38,7 @@ verification:
 
 [Partial] Calculate the 15% capacity loss when removing longer leaves. [t140]
 
-## Specifications
-
-- **Resulting load range (2 leaves)**: 0 to 440 lbs [t140] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Source attributions
 
-- **t140**: xyoverland, "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
+- **t140**: "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
 

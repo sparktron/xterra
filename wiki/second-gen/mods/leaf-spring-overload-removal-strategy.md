@@ -23,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -49,16 +49,14 @@ _Procedure reported by [t140]._
 
 ## Specifications
 
-- **Full pack GVM**: 2760 lbs (approx) [t140] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Stock capacity**: 2100 lbs [t140] (Claude-reviewed)
   - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 
-- [image: https://www.thenewx.org/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://www.thenewx.org/attachments/1662273321923-jpeg.146807/] [t140]
+- https://www.thenewx.org/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://www.thenewx.org/attachments/1662273321923-jpeg.146807/ [t140]
 
 ## Source attributions
 
-- **t140**: xyoverland, "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
+- **t140**: "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
 

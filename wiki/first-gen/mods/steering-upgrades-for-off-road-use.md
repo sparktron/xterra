@@ -23,7 +23,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -48,5 +48,5 @@ _Procedure reported by [t1588]._
 
 ## Source attributions
 
-- **t1588**: Fatdrew, "Steering upgrade discussion", 2019-08-16. https://www.xterranation.org/index.php?threads/steering-upgrade-discussion.8993/
+- **t1588**: "Steering upgrade discussion", 2019-08-16. https://www.xterranation.org/index.php?threads/steering-upgrade-discussion.8993/
 

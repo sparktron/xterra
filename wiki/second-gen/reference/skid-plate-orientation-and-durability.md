@@ -38,5 +38,5 @@ Orient skid plate slots longitudinally to minimize snagging during forward or re
 
 ## Source attributions
 
-- **t183**: TerryD, "Shrockworks Skids and Cooling", 2023-06-20. https://www.xterranation.org/index.php?threads/shrockworks-skids-and-cooling.10970/
+- **t183**: "Shrockworks Skids and Cooling", 2023-06-20. https://www.xterranation.org/index.php?threads/shrockworks-skids-and-cooling.10970/
 

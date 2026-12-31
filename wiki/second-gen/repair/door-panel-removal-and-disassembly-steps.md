@@ -24,7 +24,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -55,12 +55,12 @@ verification:
 ## Tips & gotchas
 
 - [Partial] Remove the little square pad behind the pull handle; it pops off vertically. [t852]
-- Pop all clips at the bottom of the door panel before lifting up. [t852]
+- With the door panel tool, release every clip along the lower edge of the door panel. [t852]
 
 ## Diagrams (links only)
 
-- [image: https://i.imgur.com/HNnDdla.jpg] [t852]
-- [image: https://i.imgur.com/RmpjRJl.jpg] [t852]
+- https://i.imgur.com/HNnDdla.jpg [t852]
+- https://i.imgur.com/RmpjRJl.jpg [t852]
 
 ## Source attributions
 

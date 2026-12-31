@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -50,11 +50,11 @@ _Procedure reported by [t228]._
 
 ## Diagrams (links only)
 
-- https://lh3.googleusercontent.com/2zKMp_2JgtRBs8lnrM-5gX52stntv6gkl9lubCgRH1RZ404SBAmiYadohpDKSjB35fFgJ7lBEozWJwMgfSr0NXRdmu0KyJgo8Zka6kuje0VGiPzSLWwUbgZ4RicGIJPUUXSq5bgaQS4=w2400 [t228]
-- https://lh3.googleusercontent.com/A8WRmfTV9xp_b7whfh1S5YjJse-7U4OOB1nAc6rreH4BWdMTLvL8N3X0JWIugm0Lv_KDOJNVimivjQ4yVj6stfoM7kL-akKwKtQz94gWWAilvGkr3fNQhRjTZ2MJa6UjalM0DpgQFjk=w2400 [t228]
-- https://lh3.googleusercontent.com/WtJX-snDSQKKYKJivjmayly7ne4rizmKe05upFdy2R4YtRQZju1DwSYG9DYZoWIOSdfenxqSELacK4RigJML8UHeb8PyW0xMpEab0h44OFRA987xeYCv_xPgRrUUl5OgGEeHmHsVHxI=w2400 [t228]
+- [Partial] https://lh3.googleusercontent.com/2zKMp_2JgtRBs8lnrM-5gX52stntv6gkl9lubCgRH1RZ404SBAmiYadohpDKSjB35fFgJ7lBEozWJwMgfSr0NXRdmu0KyJgo8Zka6kuje0VGiPzSLWwUbgZ4RicGIJPUUXSq5bgaQS4=w2400 [t228]
+- [Partial] https://lh3.googleusercontent.com/A8WRmfTV9xp_b7whfh1S5YjJse-7U4OOB1nAc6rreH4BWdMTLvL8N3X0JWIugm0Lv_KDOJNVimivjQ4yVj6stfoM7kL-akKwKtQz94gWWAilvGkr3fNQhRjTZ2MJa6UjalM0DpgQFjk=w2400 [t228]
+- [Partial] https://lh3.googleusercontent.com/WtJX-snDSQKKYKJivjmayly7ne4rizmKe05upFdy2R4YtRQZju1DwSYG9DYZoWIOSdfenxqSELacK4RigJML8UHeb8PyW0xMpEab0h44OFRA987xeYCv_xPgRrUUl5OgGEeHmHsVHxI=w2400 [t228]
 
 ## Source attributions
 
-- **t228**: outback97, "Sleeping in the Xterra (2nd Gen) interior dimensions", 2023-03-24. https://www.xterranation.org/index.php?threads/sleeping-in-the-xterra-2nd-gen-interior-dimensions.10901/
+- **t228**: "Sleeping in the Xterra (2nd Gen) interior dimensions", 2023-03-24. https://www.xterranation.org/index.php?threads/sleeping-in-the-xterra-2nd-gen-interior-dimensions.10901/
 

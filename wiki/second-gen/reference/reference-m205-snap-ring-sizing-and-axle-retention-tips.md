@@ -21,11 +21,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 2
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -48,16 +48,11 @@ verification:
 
 _Procedure reported by [t248]._
 
-## Specifications
-
-- **(2) Cotter Pins**: #40073-0L700 [t248] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - Buy larger snap rings to ensure the driver-side axle stays seated and doesn't pop out due to ground splines. [t248]
 
 ## Source attributions
 
-- **t248**: metzican, "M205 Rebuild and Install", 2013-10-10. https://www.xterranation.org/index.php?threads/m205-rebuild-and-install.4197/
+- **t248**: "M205 Rebuild and Install", 2013-10-10. https://www.xterranation.org/index.php?threads/m205-rebuild-and-install.4197/
 

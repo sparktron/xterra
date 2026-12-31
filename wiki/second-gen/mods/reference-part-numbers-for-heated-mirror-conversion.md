@@ -26,10 +26,6 @@ tools:
 parts:
 - name: Driver side mirror
   oem_part_no: 96366-EA16A
-- name: Female spade terminals
-  oem_part_no: ''
-- name: Ground ring terminal
-  oem_part_no: ''
 - name: IPDM Connector (White)
   oem_part_no: ''
 - name: Mirror tilt actuator screws
@@ -42,8 +38,6 @@ parts:
   oem_part_no: ''
 - name: Splice connector (End terminal)
   oem_part_no: ''
-- name: Split loom (1/4 inch)
-  oem_part_no: ''
 - name: Underside mirror housing screw
   oem_part_no: ''
 sources:
@@ -52,10 +46,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 30
+  partial_items: 29
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -146,15 +140,12 @@ _Procedure reported by [t477]. Photos of this job are in the source: <https://ww
 ## Parts
 
 - Driver side mirror (96366-EA16A) [t477]
-- [Partial] Female spade terminals: 3/16 inch size for mirror connection [t477]
-- Ground ring terminal: 5/16 inch size. [t477]
 - IPDM Connector, White: Located in rear of engine bay, passenger side. [t477]
 - Mirror tilt actuator screws: T25 Torx size. [t477]
 - Passenger side mirror (96365-EA16A) [t477]
 - [Partial] Primary power wire, 18 gauge: Black and red colors, 40 ft rolls suggested. [t477]
 - Rubber accordion boot: Located on the door and cab opening. [t477]
 - [Partial] Splice connector, End terminal: Used to join the main feed with individual mirror feeds. [t477]
-- Split loom, 1/4 inch: Approximately 15 feet for protection. [t477]
 - Underside mirror housing screw: Short length, located after removing main mount. [t477]
 
 ## Tips & gotchas

@@ -15,15 +15,16 @@ est_time: null
 tools: []
 parts: []
 sources:
+- t1064
 - t1890
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 2
+  reviewed_items: 1
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -38,6 +39,8 @@ verification:
 
 [Partial] Pull the front differential to access and replace the oil pan gasket. [t1890]
 
+[Partial] Replace oil pan rubber seals and apply RTV silicone, using both rubber seals and RTV silicone to avoid using only one method. [t1064]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -48,9 +51,11 @@ _Procedure reported by [t1890]._
 
 ## Tips & gotchas
 
-- Note that pulling the engine makes this job easier than doing it in place. [t1890]
+- If you are doing the heads and the oil pan gasket together, the poster felt it is easier with the engine out than pulling the front differential to reach the pan in place. [t1890]
+- Use both rubber seals and RTV silicone for the oil pan reseal. [t1064]
 
 ## Source attributions
 
-- **t1890**: KBC, "Anyone rebuild their engine?", 2017-02-01. https://www.xterranation.org/index.php?threads/anyone-rebuild-their-engine.7994/
+- **t1064**: "Oil Pan Reseal", 2023-09-20. https://www.xterranation.org/index.php?threads/oil-pan-reseal.11032/
+- **t1890**: "Anyone rebuild their engine?", 2017-02-01. https://www.xterranation.org/index.php?threads/anyone-rebuild-their-engine.7994/
 

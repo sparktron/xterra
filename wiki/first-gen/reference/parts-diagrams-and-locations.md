@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 0
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -32,6 +32,8 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
+> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
+
 ## Summary
 
 _No verified summary yet._
@@ -39,9 +41,9 @@ _No verified summary yet._
 ## Diagrams (links only)
 
 - http://i741.photobucket.com/albums/xx56/KChurch86/UnknownSensor1.jpg [t1091]
-- http://img.tapatalk.com/d/13/05/30/4u6utady.jpg [t1091]
+- [Partial] http://img.tapatalk.com/d/13/05/30/4u6utady.jpg [t1091]
 
 ## Source attributions
 
-- **t1091**: Muadeeb, "Xterra 101 - Engine Bay (pictorial)", 2013-05-14. https://www.xterranation.org/index.php?threads/xterra-101-engine-bay-pictorial.3417/
+- **t1091**: "Xterra 101 - Engine Bay (pictorial)", 2013-05-14. https://www.xterranation.org/index.php?threads/xterra-101-engine-bay-pictorial.3417/
 

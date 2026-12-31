@@ -23,7 +23,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -40,10 +40,9 @@ verification:
 
 ## Tips & gotchas
 
-- Understand that the center link connects to the arms, while tie rod ends connect to the center link in stock setups. [t2303]
 - Recognize that lifted trucks angle tie rods upward, causing cantilever action on the steering components. [t2303]
 
 ## Source attributions
 
-- **t2303**: 01XterraPhilly, "Steering upgrades to turn and handle 33s", 2015-02-13. https://www.xterranation.org/index.php?threads/steering-upgrades-to-turn-and-handle-33s.6496/
+- **t2303**: "Steering upgrades to turn and handle 33s", 2015-02-13. https://www.xterranation.org/index.php?threads/steering-upgrades-to-turn-and-handle-33s.6496/
 

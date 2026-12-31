@@ -55,7 +55,7 @@ Run a new bead of silicone and press foam down to seal it. [t852]
 
 ## Diagrams (links only)
 
-- [image: https://i.imgur.com/VANDhz7.jpg] [t852]
+- https://i.imgur.com/VANDhz7.jpg [t852]
 
 ## Source attributions
 
