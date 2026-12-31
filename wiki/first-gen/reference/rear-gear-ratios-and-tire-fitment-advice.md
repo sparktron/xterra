@@ -47,5 +47,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1907**: Dirthouse, "Auto to manual swap?", 2014-08-16. https://www.xterranation.org/index.php?threads/auto-to-manual-swap.5800/
+- **t1907**: "Auto to manual swap?", 2014-08-16. https://www.xterranation.org/index.php?threads/auto-to-manual-swap.5800/
 

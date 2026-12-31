@@ -67,5 +67,5 @@ _Procedure reported by [t227]._
 
 ## Source attributions
 
-- **t227**: outback97, "How To: RAM dash mount for phone or small tablet", 2022-06-21. https://www.xterranation.org/index.php?threads/how-to-ram-dash-mount-for-phone-or-small-tablet.10648/
+- **t227**: "How To: RAM dash mount for phone or small tablet", 2022-06-21. https://www.xterranation.org/index.php?threads/how-to-ram-dash-mount-for-phone-or-small-tablet.10648/
 

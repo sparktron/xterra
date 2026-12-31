@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -53,10 +53,10 @@ _Procedure reported by [t544]._
   - Comparison: owner-reported value.
 - **Stock drive axle weight**: 2120 [t544] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Stock steer axle weight**: 2340 [t544] ([Unverified] single report)
+- **Stock steer axle weight**: 2340 [t544] (Claude-reviewed)
   - Comparison: owner-reported value.
 
 ## Source attributions
 
-- **t544**: XTERRA2FISH, "Rear end sag", 2021-09-04. https://www.xterranation.org/index.php?threads/rear-end-sag.10241/
+- **t544**: "Rear end sag", 2021-09-04. https://www.xterranation.org/index.php?threads/rear-end-sag.10241/
 

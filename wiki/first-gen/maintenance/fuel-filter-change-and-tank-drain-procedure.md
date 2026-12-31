@@ -25,7 +25,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -53,11 +53,7 @@ Drain the fuel tank before replacing the in-tank or inline filter. [t2016]
 
 - [Partial] Changing the filter without draining the tank first, leading to excessive dripping and mess. [t2016]
 
-## Diagrams (links only)
-
-- http://xterrafirma.com/content/replacing-fuel-filter [t2016]
-
 ## Source attributions
 
-- **t2016**: Cameron23, "Low/rough idle needle doesn't jump truck doesn't die", 2015-05-03. https://www.xterranation.org/index.php?threads/low-rough-idle-needle-doesnt-jump-truck-doesnt-die.6822/
+- **t2016**: "Low/rough idle needle doesn't jump truck doesn't die", 2015-05-03. https://www.xterranation.org/index.php?threads/low-rough-idle-needle-doesnt-jump-truck-doesnt-die.6822/
 

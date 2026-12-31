@@ -21,7 +21,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields:
   - applies_to
@@ -48,5 +48,5 @@ verification:
 
 ## Source attributions
 
-- **t301**: MisterH, "Overheating long drive on highway not in town", 2022-12-23. https://www.xterranation.org/index.php?threads/overheating-long-drive-on-highway-not-in-town.10806/
+- **t301**: "Overheating long drive on highway not in town", 2022-12-23. https://www.xterranation.org/index.php?threads/overheating-long-drive-on-highway-not-in-town.10806/
 

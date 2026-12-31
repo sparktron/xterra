@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -51,15 +51,12 @@ _Procedure reported by [t1183]._
 
 - **Frame cutback length**: 3 inches [t1183] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Square tube size**: 2x2 [t1183] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 
-- [image: http://i256.photobucket.com/albums/hh162/mr_treetop/20161218_124120.jpg] [t1183]
-- [image: http://i256.photobucket.com/albums/hh162/mr_treetop/Mobile%20Uploads/20161218_124132.jpg] [t1183]
+- [Partial] http://i256.photobucket.com/albums/hh162/mr_treetop/Mobile%20Uploads/20161218_124132.jpg [t1183]
 
 ## Source attributions
 
-- **t1183**: mantree, "Front frame horn renforcment", 2016-12-10. https://www.xterranation.org/index.php?threads/front-frame-horn-renforcment.7870/
+- **t1183**: "Front frame horn renforcment", 2016-12-10. https://www.xterranation.org/index.php?threads/front-frame-horn-renforcment.7870/
 

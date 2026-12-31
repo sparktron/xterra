@@ -51,5 +51,5 @@ _Procedure reported by [t701]._
 
 ## Source attributions
 
-- **t701**: Just a Hunter, "Power Steering Maintenance", 2019-09-14. https://www.xterranation.org/index.php?threads/power-steering-maintenance.9080/
+- **t701**: "Power Steering Maintenance", 2019-09-14. https://www.xterranation.org/index.php?threads/power-steering-maintenance.9080/
 

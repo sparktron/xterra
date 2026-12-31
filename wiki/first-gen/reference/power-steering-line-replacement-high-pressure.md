@@ -6,8 +6,7 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - SE/SC
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -24,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->

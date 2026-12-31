@@ -25,7 +25,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -57,11 +57,6 @@ _Procedure reported by [t1482]. Photos of this job are in the source: <https://w
 
 - Perform extensive sanding on the lens surface. [t1482]
 - [Partial] Remove trim to achieve a cleaner finish compared to doing it in place. [t1482]
-
-## Diagrams (links only)
-
-- [image: https://www.xterranation.org/index.php?attachments/upload_2020-11-14_18-30-52-png.16010/] [t1482]
-- [image: https://www.xterranation.org/index.php?attachments/upload_2020-11-14_18-31-44-png.16012/] [t1482]
 
 ## Source attributions
 

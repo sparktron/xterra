@@ -24,7 +24,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -62,9 +62,9 @@ _Procedure reported by [t876]._
 
 ## Diagrams (links only)
 
-- [image: http://i166.photobucket.com/albums/u114/redtop07/285063_144711328946662_4839642_n.jpg] [t876]
+- [Partial] http://i166.photobucket.com/albums/u114/redtop07/285063_144711328946662_4839642_n.jpg [t876]
 
 ## Source attributions
 
-- **t876**: xterradad, "Clucthes", 2012-08-13. https://www.xterranation.org/index.php?threads/clucthes.2113/
+- **t876**: "Clucthes", 2012-08-13. https://www.xterranation.org/index.php?threads/clucthes.2113/
 

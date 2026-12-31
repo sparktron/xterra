@@ -49,5 +49,5 @@ _Procedure reported by [t1688]._
 
 ## Source attributions
 
-- **t1688**: xgorillamasterx, "5.0 or 5.6 titan swap", 2019-01-17. https://www.xterranation.org/index.php?threads/5-0-or-5-6-titan-swap.8664/
+- **t1688**: "5.0 or 5.6 titan swap", 2019-01-17. https://www.xterranation.org/index.php?threads/5-0-or-5-6-titan-swap.8664/
 

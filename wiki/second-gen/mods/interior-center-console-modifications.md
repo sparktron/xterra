@@ -49,14 +49,14 @@ _Procedure reported by [t456]._
 
 ## Diagrams (links only)
 
-- [image: http://www.seeksolitude.com/images/xterra/console1.jpg] [t456]
-- [image: http://www.seeksolitude.com/images/xterra/console2.jpg] [t456]
-- [image: http://www.seeksolitude.com/images/xterra/console3.jpg] [t456]
-- [image: http://www.seeksolitude.com/images/xterra/console4.jpg] [t456]
-- [image: http://www.seeksolitude.com/images/xterra/console5.jpg] [t456]
-- [image: http://www.seeksolitude.com/images/xterra/console6.jpg] [t456]
+- http://www.seeksolitude.com/images/xterra/console1.jpg [t456]
+- http://www.seeksolitude.com/images/xterra/console2.jpg [t456]
+- http://www.seeksolitude.com/images/xterra/console3.jpg [t456]
+- http://www.seeksolitude.com/images/xterra/console4.jpg [t456]
+- http://www.seeksolitude.com/images/xterra/console5.jpg [t456]
+- http://www.seeksolitude.com/images/xterra/console6.jpg [t456]
 
 ## Source attributions
 
-- **t456**: Diadaga, "New Center Console", 2012-01-18. https://www.xterranation.org/index.php?threads/new-center-console.777/
+- **t456**: "New Center Console", 2012-01-18. https://www.xterranation.org/index.php?threads/new-center-console.777/
 

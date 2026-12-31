@@ -23,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -49,10 +49,9 @@ _Procedure reported by [t1887]._
 
 ## Diagrams (links only)
 
-- http://cdn.shopify.com/s/files/1/0354/7405/products/big_shoe_horn_1024x1024.png?v=1406830131 [t1887]
 - http://uploads.tapatalk-cdn.com/20170223/1559d2318777b1e0019cd5ca3dc53562.jpg [t1887]
 
 ## Source attributions
 
-- **t1887**: BEEFY, "very slow 6.0L engine swap attemp", 2017-01-25. https://www.xterranation.org/index.php?threads/very-slow-6-0l-engine-swap-attemp.7987/
+- **t1887**: "very slow 6.0L engine swap attemp", 2017-01-25. https://www.xterranation.org/index.php?threads/very-slow-6-0l-engine-swap-attemp.7987/
 

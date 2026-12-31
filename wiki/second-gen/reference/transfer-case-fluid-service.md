@@ -23,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -46,12 +46,7 @@ verification:
 
 _Procedure reported by [t3206]._
 
-## Specifications
-
-- **Fluid Type**: Mobil 1 Synthetic ATF [t3206] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Source attributions
 
-- **t3206**: Pro-2X, "Gear Oil", 2013-07-15. https://www.xterranation.org/index.php?threads/gear-oil.3785/
+- **t3206**: "Gear Oil", 2013-07-15. https://www.xterranation.org/index.php?threads/gear-oil.3785/
 

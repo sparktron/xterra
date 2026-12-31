@@ -6,10 +6,10 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - 4x4
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform: []
 difficulty: null
 est_time: null
@@ -22,8 +22,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -54,5 +53,5 @@ _Procedure reported by [t1138]._
 
 ## Source attributions
 
-- **t1138**: Huskerguy84, "Leaning body question", 2025-03-26. https://www.xterranation.org/index.php?threads/leaning-body-question.11329/
+- **t1138**: "Leaning body question", 2025-03-26. https://www.xterranation.org/index.php?threads/leaning-body-question.11329/
 

@@ -11,13 +11,13 @@ applies_to:
   - 2004
   trims:
   - SE
-  - Supercharged
   - X
-  engine: []
+  engine:
+  - Supercharged
   drivetrain: []
 shared_platform:
 - Frontier
-difficulty: null
+difficulty: 4
 est_time: null
 tools:
 - Assistant
@@ -34,20 +34,53 @@ tools:
 - Cutting wheel or angle grinder
 - Welder
 - Hitch pin
+- Welder
+- Painting equipment (primer, white, hot pink)
+- Bedliner coating materials
+- Sanding and acetone supplies
+- Welder (optional for custom additions)
+- Welding equipment (for crossmember installation)
+- Cutting tools for frame modification
+- Socket set
+- Cheater bar (extension for socket)
+- PB Blast penetrating oil
+- Air tools (optional)
+- Socket set
+- PB Blast penetrating oil
+- Air tools
+- Heavy duty bender (e.g., JD model 32 manual bender)
+- Notcher or mill for cutting round tube
+- Hi-lift jack with adapter
 parts:
 - name: 2-inch Ball Hitch receiver
   oem_part_no: ''
 - name: 2-inch Billet Lift (BL)
   oem_part_no: ''
+- name: Addicted Offroad Tube Bumper
+  oem_part_no: ''
 - name: Angle Iron
+  oem_part_no: ''
+- name: ARB Bumper Skid Plate
+  oem_part_no: ''
+- name: ARB Front Bumper
+  oem_part_no: ''
+- name: Bedliner coating material
   oem_part_no: ''
 - name: Bumper Cover
   oem_part_no: ''
+- name: Bumper plate material
+  oem_part_no: ''
+- name: Button Cap Bolts (Stainless)
+  oem_part_no: ''
 - name: C8x11.25 Channel Steel
+  oem_part_no: ''
+- name: Crossmember
   oem_part_no: ''
 - name: Diamond plate
   oem_part_no: ''
 - name: DOM Tubing
+  oem_part_no: ''
+- name: Flat bottomed U-Bolts
   oem_part_no: ''
 - name: Fog inserts
   oem_part_no: ''
@@ -57,7 +90,21 @@ parts:
   oem_part_no: ''
 - name: Front Bumper
   oem_part_no: ''
+- name: Front bumper assembly
+  oem_part_no: ''
+- name: Grade 8 bolts
+  oem_part_no: ''
+- name: Hardcore Off Road Rear Bumper with Tire Carrier
+  oem_part_no: ''
+- name: High strength bolts
+  oem_part_no: ''
+- name: Load bearing plate
+  oem_part_no: ''
 - name: Lokka winch mount
+  oem_part_no: ''
+- name: Mounting hardware
+  oem_part_no: ''
+- name: Mounting plate
   oem_part_no: ''
 - name: Nissan Navara snorkel kit
   oem_part_no: ''
@@ -69,19 +116,39 @@ parts:
   oem_part_no: ''
 - name: Rebar
   oem_part_no: ''
+- name: Rock Washers
+  oem_part_no: ''
+- name: Round DOM tubing
+  oem_part_no: ''
+- name: Rugged Rock Sliders with straight weld-on gussets
+  oem_part_no: ''
+- name: Shrockworks front bumper
+  oem_part_no: ''
+- name: Shrockworks Skid Plates
+  oem_part_no: ''
 - name: Shrockworks Skids (Alternative)
   oem_part_no: ''
 - name: Side markers
   oem_part_no: ''
 - name: Skid Row Armor Skid Plates
   oem_part_no: ''
+- name: Skid-Row Skid Plates (Front, Engine, Transfer Case, Gas Tank)
+  oem_part_no: ''
+- name: 'Slider lengths: 58 inches, 67 inches, 78 inches'
+  oem_part_no: ''
 - name: Spectre 3-inch black air ducting (or equivalent with rubber ends)
   oem_part_no: ''
 - name: Square Tubing
   oem_part_no: ''
+- name: Square/Rectangular tubing
+  oem_part_no: ''
+- name: Support tubing
+  oem_part_no: ''
 - name: Three 1-inch self-tapping Phillips pan head screws
   oem_part_no: ''
 - name: Three 1/4-inch washers (or 3/16-inch)
+  oem_part_no: ''
+- name: Three-leg slider design with blind nuts
   oem_part_no: ''
 - name: Tire Carrier (Optional)
   oem_part_no: ''
@@ -91,34 +158,57 @@ sources:
 - t1045
 - t1063
 - t1176
+- t1187
+- t1189
+- t1402
 - t1411
 - t1412
 - t1416
 - t1419
+- t1461
 - t1487
 - t1488
 - t1619
+- t1623
+- t1628
+- t1631
 - t1632
+- t1633
+- t1635
 - t1638
 - t1757
+- t1801
 - t1802
 - t1803
+- t1805
+- t1815
+- t1816
+- t1819
+- t1820
+- t1832
+- t1964
+- t1965
+- t1970
+- t1971
 - t2131
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 5
-  partial_items: 63
+  reviewed_items: 6
+  partial_items: 240
   partial_fields:
   - applies_to
+  - difficulty
   - shared_platform
-  unconfirmed_safety_values: 0
-  withheld_items: 34
+  unconfirmed_safety_values: 1
+  withheld_items: 123
   pending_safety_values: 0
 ---
 -->
 
 # Bumpers, sliders and skid plates
+
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -202,6 +292,98 @@ Cut and weld angled channel steel to form a squared-off U shape bumper structure
 
 Select DOM tubing, cut an angle iron hole for the spindle hinge tube, and mount it on the bumper face. [t1638]
 
+[Partial] Adds structural strength to custom tube bumper mounting points by applying additional welding on both sides of the plate-to-frame connection to prevent tearing under load. [t1631]
+
+[Partial] Pricing details for Rocky Road rock sliders, including costs for the base model and the version with an additional support rail. [t1965]
+
+[Partial] Cost information for Shrockworks sliders configured for a 2-inch body lift with one tube support. [t1965]
+
+Pricing and configuration details for custom-made DAR Inc. sliders designed specifically for a 2-inch body lift. [t1965]
+
+[Partial] Guidance on selecting tube wall thickness and the number of supports to ensure durability under load. [t1965]
+
+[Partial] Cost breakdown for a custom-fabricated slider set featuring two supports and full coverage. [t1965]
+
+[Partial] Updated pricing for Rocky Road base and extra rail models, noting their fast production schedule. [t1965]
+
+[Partial] Installs Rugged Rock rock sliders using a weld-on method with straight gussets to secure the unit to the frame. This approach eliminates the need for separate bolts and allows for custom finishing like bedliner coating. [t1970]
+
+[Partial] Evaluates slider lengths of 58 inches, 67 inches, and 78 inches against the Xterra's wheel well spacing. It highlights that factory running board holes often dictate a three-leg design for bolt-on or weld-on applications. [t1970]
+
+[Partial] Removes the factory bumper cover and brush guard to install a Shrockworks steel bumper by bolting directly into existing holes on the frame horns. This modification replaces plastic components with a heavier steel unit. [t1801]
+
+[Partial] Describes the fabrication of a custom wrap-around rear bumper using specific steel plate thicknesses and mounting hardware to improve durability and departure angle. [t1402]
+
+[Partial] Discusses the trade-off between using two or three mounting brackets to attach side steps to the frame rail. Recommends three brackets for increased strength and reduced flexing under load. [t1815]
+
+[Partial] Explains how to adapt slider designs for vehicles with or without a body lift by adjusting the weld position of the legs on the mounting plate. This ensures proper height clearance regardless of lift status. [t1815]
+
+[Partial] Evaluates the structural strength, cost, and fabrication challenges of using round DOM tubing compared to square tubing for custom rock sliders. This analysis helps builders choose materials based on jacking needs, step integration, and welding warpage risks. [t1964]
+
+[Partial] Outlines material specifications and estimated costs for fabricating custom skid plates using square tubing and sheet metal. [t1635]
+
+[Partial] Evaluates the importance of aftermarket skids versus stock protection depending on off-road conditions like rock gardens. [t1635]
+
+[Partial] Evaluates two aftermarket skid plate options for the first-generation Xterra, highlighting differences in torsion bar coverage and repair accessibility. [t1819]
+
+[Partial] Recommends specific hardware changes for skid plate installation to avoid bolt heads being sheared off by rock contact. [t1819]
+
+[Partial] Select 3/16 inch steel sheet for custom skid fabrication by measuring, cutting, drilling 5/16 inch holes, and bolting to the frame. [t1820]
+
+[Partial] Disconnect and remove the rear sway bar assembly to modify suspension characteristics. [t1832]
+
+[Partial] Mount an upgraded steel rear tire carrier bumper to frame rails using existing points, additional brackets with vertical bolts, square pieces, and large washers. [t1623]
+
+[Partial] Fabricate frame stiffeners using 2x3 angle iron cut to 12-inch pieces with a 5-degree upward bend. [t1623]
+
+[Partial] Weld the bumper to mounting tabs and tube interior using gussets for strength against frame flexing and rock ledge drops. [t1623]
+
+[Partial] Uses KBS rust proofing as the foundational layer to prevent corrosion on bumpers before applying additional protective coatings. [t1633]
+
+[Partial] Describes the specific preparation method required to ensure new coats adhere properly when touching up or completely respraying a bumper. [t1633]
+
+Outlines the constraints of powder coating, including the need for raw metal surfaces and challenges with future modifications. [t1633]
+
+[Partial] Evaluates UHMW plastic as a lightweight, flexible alternative to steel for oil pan protection, noting its susceptibility to heat warping and impact flexing. [t1816]
+
+Documents a specific purchase of steel sheet used to fabricate transmission and radiator skid plates, providing a baseline for material costs. [t1816]
+
+[Partial] This manual bending technique for steel sheet fabrication uses come alongs to pull ends together after grinding a line, though the method is described as incredibly sketchy. [t1816]
+
+[Partial] Replaces the factory front bumper with an ARB unit designed for animal strikes, requiring torsion bar adjustments to restore ride height due to added weight. [t1971]
+
+[Partial] Installs an RLC front bumper suitable for stock height or a 2-inch body lift, offering custom fabrication options at a competitive price point. [t1971]
+
+[Partial] Utilizes a Shrockworks front bumper known for withstanding multiple deer strikes and minor impacts like garage wall collisions. [t1971]
+
+[Partial] Adds a protective skid plate to the lower open area of an ARB bumper on lifted vehicles. This modification shields the radiator while maintaining cooling performance without requiring ventilation holes. [t1805]
+
+[Partial] Removes the factory plastic rear corner panels to allow a wider bumper extension that wraps around the vehicle sides. [t1187]
+
+## Symptoms / When you need this
+
+- Bumper mounts tearing away from the frame during winch recovery or heavy use [t1631]
+- Desire for a clean interior [t1461]
+- Need for weather protection [t1461]
+- Desire for custom paint finishes under protective coatings [t1970]
+- Uncertainty regarding correct slider length for stock vs. lifted vehicles [t1970]
+- [Partial] Need to align mounting points with existing frame holes [t1970]
+- [Partial] Need for rear protection and spare tire storage [t1628]
+- [Partial] Desire to improve approach angle or aesthetics [t1628]
+- Need for improved approach angle [t1628]
+- Desire for tube-style bumper with winch plate and stinger [t1628]
+- Need for lower pinch seam protection [t1964]
+- Desire for integrated steps or bump-outs [t1964]
+- [Partial] Need to protect transfer case and engine from rock impacts [t1819]
+- Concern about fatigue failures on scored torsion bars [t1819]
+- Bolt heads dragging over rocks and becoming difficult to remove [t1819]
+- Risk of bolt heads being shaved off during trail driving [t1819]
+- [Partial] Need for increased protection against deer collisions [t1971]
+- [Partial] Desire for a cost-effective, durable bumper with winch mounting capabilities [t1971]
+- [Partial] History of vehicle damage from animal strikes or stationary obstacles [t1971]
+- Desire to protect radiator on vehicles with open lower bumper areas [t1805]
+- Concerns about airflow restriction after adding a skid plate [t1805]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -216,7 +398,33 @@ Select DOM tubing, cut an angle iron hole for the spindle hinge tube, and mount 
 
 _Procedure reported by [t1063]._
 
+<details><summary>Alternate procedure [t1801] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Remove the factory bumper cover and brush guard assembly.
+2. Apply PB Blast to rusted bolts if necessary before removal.
+3. Position the Shrockworks bumper against the front of the vehicle.
+4. Align the bumper with the existing holes on the frame horns at both ends.
+5. Insert grade 8 bolts through the bumper and into the frame horn holes.
+6. Tighten the bolts to secure the bumper in place.
+
+</details>
+
+<details><summary>Alternate procedure [t1623] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Mount the upgraded steel bumper to the rear frame rails using the same attachment points as the stock bumper.
+2. [Partial] Install additional mounting brackets that utilize two vertical bolts passing through pre-existing holes in the frame.
+3. Position a square mounting piece inside the frame rail so bolts pass through it.
+4. Place a large washer on the top bolt to accommodate the two large pre-cut holes in the frame.
+
+</details>
+
 <details><summary>Alternate procedure [t1419] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the old front bumper.
 2. [Partial] Mount a winch to the new RLC Bumper using a tool stool for support if needed.
@@ -226,12 +434,16 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1045] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Flip the existing stock bumper to face upward for a hitch receiver.
 2. Secure the flipped bumper in its new orientation.
 
 </details>
 
 <details><summary>Alternate procedure [t2131] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Connect the 3-inch PVC end cap to where a resonator used to sit on the snorkel intake.
 2. [Partial] Secure the other side of the end cap over the IAT (idle air temp) sensor location, either drilling through the rubber or leaving it open for airflow.
@@ -240,12 +452,16 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t2131] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Route the 3-inch air ducting through the stock hole in the fender.
 2. Curve and extend the tubing to reach the snorkel intake, ensuring it isn't pinched.
 
 </details>
 
 <details><summary>Alternate procedure [t2131] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Reattach the rubber weather stripping around the door jamb.
 2. [Partial] Cut slits in the rubber seal if necessary to accommodate the mounting bracket.
@@ -254,6 +470,8 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1487] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Cut a 3/16-inch sheet metal piece to the desired shape.
 2. [Partial] Bend the cut piece on a brake press to achieve smooth lines and specific specs.
 
@@ -261,19 +479,16 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1176] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install the new tow hitch to the frame.
 2. [Partial] Cut a line down through the center of a small piece of piping.
 
 </details>
 
-<details><summary>Alternate procedure [t1488] [Partial]</summary>
-
-1. [Partial] Cut a 4x8 sheet of metal to size.
-2. Use material with a thickness of 3/16 inch.
-
-</details>
-
 <details><summary>Alternate procedure [t1757] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Orient the Lokka spacer so its flat side faces inward toward the cross shaft.
 2. [Partial] Ensure the raised lip on the spacer aligns with and fits into a corresponding feature on the cross shaft.
@@ -282,12 +497,16 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1411] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install front engine/transmission skid plate.
 2. [Partial] Ensure the t-bar area is covered to protect torsion bars from direct rock hits.
 
 </details>
 
 <details><summary>Alternate procedure [t1632] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a standard tow hitch receiver.
 2. Drill two holes for reverse lights (optional).
@@ -296,12 +515,16 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1419] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Unbolt the original stock bumper from the frame.
 2. [Partial] Remove two bolts located at the very end of the frame where it goes perpendicular to the main rails.
 
 </details>
 
 <details><summary>Alternate procedure [t1419] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount the new RLC bumper using 8 bolts total.
 2. [Partial] Ensure clevis mounts are positioned forward near the winch throat for centered recovery pulls.
@@ -310,12 +533,16 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1419] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Weld the top tube onto the bumper frame.
 2. Apply primer to the welded areas.
 
 </details>
 
 <details><summary>Alternate procedure [t1802] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Select a producer such as DAR Inc., 4xInnovations, Shrockworks, or B-17 Fab.
 2. [Partial] Choose between full coverage styles that protect the front clip and grill.
@@ -324,12 +551,16 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1803] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Select a full-plated design bumper from manufacturers like Shrockworks, ARB, Calmini, or RLC.
 2. [Partial] Consider the Pre-runner style for added character if available.
 
 </details>
 
 <details><summary>Alternate procedure [t1416] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the carrier directly to a rear hitch receiver.
 2. [Partial] Secure the assembly using only a single hitch pin.
@@ -338,6 +569,8 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1638] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Select a base rear bumper design that fits the specific generation of Xterra.
 2. Decide between buying a pre-fab unit or having one custom fabricated by a local shop.
 
@@ -345,12 +578,25 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1638] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Cut a 5-foot piece of C8x11.25 channel steel at 45 degrees on both ends.
 2. [Partial] Weld the angled pieces into place to form a squared-off 'U' shape for the main bumper structure.
 
 </details>
 
+<details><summary>Alternate procedure [t1635] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Map out the skid layout using cardboard to create a template.
+2. Source metal materials locally for cost efficiency.
+
+</details>
+
 <details><summary>Alternate procedure [t1487] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Replace the factory plastic end bumpettes with metal C-channel for durability.
 
@@ -358,11 +604,15 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1487] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Measure the angles on profile drawings carefully before bending metal.
 
 </details>
 
 <details><summary>Alternate procedure [t1632] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Add two clevis recovery points to the bumper.
 
@@ -370,11 +620,15 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1632] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Fit a swing-arm tire carrier to allow the spare to drop low for mounting.
 
 </details>
 
 <details><summary>Alternate procedure [t1632] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount a ladder over the rear passenger window or on the hatch.
 
@@ -382,11 +636,15 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1632] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Wrap the bumper around the rear corners to replace stock plastic.
 
 </details>
 
 <details><summary>Alternate procedure [t1632] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Attach tube brackets to the stock roof rack for support.
 
@@ -394,11 +652,15 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1632] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Use a tool box that resembles a jerry can for storage.
 
 </details>
 
 <details><summary>Alternate procedure [t1632] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install frame stiffeners to add rigidity.
 
@@ -406,11 +668,15 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1632] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Add a hitch mount with slots or holes for tow hooks.
 
 </details>
 
 <details><summary>Alternate procedure [t1419] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install fog lights into the pre-drilled holes in the bumper.
 
@@ -418,11 +684,15 @@ _Procedure reported by [t1063]._
 
 <details><summary>Alternate procedure [t1419] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Measure the winch throat opening on the bumper.
 
 </details>
 
 <details><summary>Alternate procedure [t1419] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Wire the new bumper lights to the original factory harness.
 
@@ -444,33 +714,75 @@ _Procedure reported by [t1063]._
 - Cutting wheel or angle grinder [t1063]
 - [Partial] Welder [t1419]
 - [Partial] Hitch pin [t1416]
+- Welder [t1970]
+- Painting equipment (primer, white, hot pink) [t1970]
+- [Partial] Bedliner coating materials [t1970]
+- [Partial] Sanding and acetone supplies [t1970]
+- [Partial] Welder (optional for custom additions) [t1628]
+- [Partial] Welding equipment (for crossmember installation) [t1628]
+- [Partial] Cutting tools for frame modification [t1628]
+- [Partial] Socket set [t1801]
+- Cheater bar (extension for socket) [t1801]
+- PB Blast penetrating oil [t1801]
+- Air tools (optional) [t1801]
+- [Partial] Socket set [t1801]
+- [Partial] PB Blast penetrating oil [t1801]
+- [Partial] Air tools [t1801]
+- [Partial] Heavy duty bender (e.g., JD model 32 manual bender) [t1964]
+- [Partial] Notcher or mill for cutting round tube [t1964]
+- [Partial] Hi-lift jack with adapter [t1964]
 
 ## Parts
 
 - [Partial] 2-inch Ball Hitch receiver [t1063]
 - [Partial] 2-inch Billet Lift, BL: Often required for custom fits [t1802]
+- Addicted Offroad Tube Bumper [t1628]
 - Angle Iron [t1638]
+- [Partial] ARB Bumper Skid Plate [t1805]
+- [Partial] ARB Front Bumper [t1971]
+- Bedliner coating material [t1970]
 - Bumper Cover [t1412]
+- [Partial] Bumper plate material [t1402]
+- [Partial] Button Cap Bolts, Stainless [t1819]
 - C8x11.25 Channel Steel [t1638]
+- [Partial] Crossmember [t1628]
 - [Partial] Diamond plate: Optional cut-to-size pieces to add texture or fill gaps [t1802]
 - [Partial] DOM Tubing [t1638]
+- Flat bottomed U-Bolts [t1819]
 - Fog inserts [t1412]
 - [Partial] Frame stiffener bar [t1063]
 - [Partial] Frame Stiffeners [t1638]
 - Front Bumper: Options include full-plated designs from Shrockworks, ARB, Calmini, and RLC. [t1803]
+- Front bumper assembly [t1189]
+- Grade 8 bolts [t1801]
+- Hardcore Off Road Rear Bumper with Tire Carrier [t1628]
+- [Partial] High strength bolts [t1631]
+- [Partial] Load bearing plate [t1631]
 - [Partial] Lokka winch mount: Includes spacers [t1757]
+- [Partial] Mounting hardware [t1402]
+- [Partial] Mounting plate [t1631]
 - Nissan Navara snorkel kit [t2131]
 - One 3-inch PVC DWV flexible cap PQC-103 [t2131]
 - [Partial] Pre-runner Bumper: A specific style offering a tube setup with character. [t1803]
 - [Partial] Rear Bumper: Often 1/4" steel face with stiffeners; may include swing-away feature. [t1638]
 - Rebar [t1412]
+- Rock Washers [t1819]
+- Round DOM tubing: Stronger shape, harder to bend and notch [t1964]
+- Rugged Rock Sliders with straight weld-on gussets [t1970]
+- Shrockworks front bumper [t1801]
+- Shrockworks Skid Plates [t1819]
 - Shrockworks Skids, Alternative: Better t-bar coverage than Skid-Row [t1411]
 - Side markers [t1412]
 - [Partial] Skid Row Armor Skid Plates: Front and engine/tranny combo, powder coated [t1411]
+- Skid-Row Skid Plates, Front, Engine, Transfer Case, Gas Tank [t1819]
+- [Partial] Slider lengths: 58 inches, 67 inches, 78 inches [t1970]
 - Spectre 3-inch black air ducting, or equivalent with rubber ends [t2131]
 - [Partial] Square Tubing [t1638]
+- Square/Rectangular tubing: Cost-effective, stable jacking surface, easier step integration [t1964]
+- [Partial] Support tubing [t1402]
 - [Partial] Three 1-inch self-tapping Phillips pan head screws [t2131]
 - [Partial] Three 1/4-inch washers, or 3/16-inch [t2131]
+- [Partial] Three-leg slider design with blind nuts [t1970]
 - [Partial] Tire Carrier, Optional: Hand-matched to bumper for alignment; adds depth but reduces departure angle. [t1638]
 - Tuff LED Fog Lights: ~$50 per pair [t1419]
 
@@ -478,33 +790,59 @@ _Procedure reported by [t1063]._
 
 - **Angle Iron Size Options**: 3"x3" or 3.5"x3.5" [t1638] (Claude-reviewed)
   - Comparison: owner-reported value.
-- **Channel Steel Size**: C8x11.25 [t1638] ([Unverified] single report)
+- **Body Lift Accommodation**: 3" inches [t1628] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Body Lift Compatibility**: 2" inches [t1628] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Cost of steel plate**: $80 [t1816] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Custom Fabrication Cost**: $75 [t1965] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Cut Angle**: 45* [t1638] (Claude-reviewed)
   - Comparison: owner-reported value.
+- **DAR Inc. Slider Cost**: $200 [t1965] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Engine/tranny skid price (Rocky Road)**: $356 [t1411] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Frame Cutting Requirement**: 3" inches [t1628] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Front skid price (Rocky Road)**: $139 [t1411] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Material thickness**: 3/16" [t1488] ([Unverified] single report)
+- **Minimum thickness for reduced flexing**: over 3/4" [t1816] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Plate material thickness**: 3/16" [t1411] (Claude-reviewed)
   - Comparison: owner-reported value.
+- **Price for unpainted RLC bumper (excluding shipping)**: 625 [t1971] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Primary bend angle**: 90° [t1487] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Secondary bend angle (suspected)**: 60° [t1487] ([Unverified] single report)
+- **Recommended Custom Tube Wall Thickness**: 0.134" or more [t1965] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Sheet dimensions**: 4x8 [t1488] ([Unverified] single report)
+- **Recommended steel thickness for comparison**: 3/16 [t1816] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Sheet metal thickness**: 3/16" [t1487] ([Unverified] single report)
+- **Sheet metal thickness**: 3/16" [t1487, t1635] ([Unverified] not independently corroborated)
   - Comparison: owner-reported value.
 - **Sheet metal weight per foot**: 11.5 lbs. [t1487] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
+- **Square tube material size**: 3/16" 2" square tubes [t1635] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Square Tubing Dimensions**: 2"x2" [t1638] (Claude-reviewed)
   - Comparison: owner-reported value.
-- **Stock mounting bolt count per side**: 3 bolts on each side and one up front on each side (total 8) [t1419] ([Unverified] single report)
+- **Standard Tube Wall Thickness**: 0.120" thick walled tube [t1965] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Winch capacity fitment**: 8-10k pounds standard, up to 12k possible [t1419] (Claude-reviewed)
+- **Steel plate dimensions**: 2'x4' [t1816] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Steel plate thickness**: 3/16 [t1816] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Stiffener length per side**: 12" [t1623] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Size Tested**: 33/1250/15 [t1628] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Upward angle bend**: 5 degree [t1623] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Weight difference between factory and ARB bumper**: 90 lbs [t1971] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Weight of RLC bumper**: 95lbs [t1971] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -516,9 +854,8 @@ _Procedure reported by [t1063]._
 - Move or push the ducting deeper into the fender if needed so the panel fits back on cleanly. [t2131]
 - Reattach the stock airbox to its location before final assembly for easier access later. [t2131]
 - [Partial] Ensure cuts are precise so the rubber looks clean and fits snugly like it was factory installed. [t2131]
-- Use a toilet paper roll as a form to trace and cut tubing contours. [t1487]
 - Grind the traced tube sections until they match the desired shape. [t1487]
-- Round tubing is easier to work with than square or rectangular sections. [t1487]
+- One builder said he personally finds round tubing easier to work with and was thinking of using round tube instead of his rectangular arm tubing. [t1487]
 - [Partial] Full width C-channel provides a robust alternative to notched DOM tubing. [t1487]
 - [Partial] Ensure the secondary angle measurement is taken correctly from the top piece to avoid acute angles. [t1487]
 - Consider leaving the valance piece off to prevent it from breaking soon. [t1412]
@@ -549,6 +886,96 @@ _Procedure reported by [t1063]._
 - [Partial] Add side pieces of C8 cut at 45 degrees on one end for tire carrier support. [t1638]
 - [Partial] Mount the spindle on the face of the bumper rather than the top to prevent leverage issues when rear-ended. [t1638]
 - [Partial] Face mounting braces the swing arm better against impacts and keeps the center of gravity lower. [t1638]
+- Apply an extra bead of weld on both the inside and outside of the mounting plate where it attaches to the frame. [t1631]
+- [Partial] Drill holes completely through the frame rather than relying solely on stock mounting holes. [t1631]
+- Main load-bearing parts should utilize 1/4 inch (.25) thickness material. [t1631]
+- Some non-critical pieces may be slightly thinner than the main structural components. [t1631]
+- [Partial] A reinforced bumper is recommended to support a rear-mounted tire carrier. [t1461]
+- Used armor bumpers can be found for less than $1000 total. [t1461]
+- [Partial] Lead time is approximately 7 days for manufacturing and one week for shipping from Colorado. [t1965]
+- Sliders can be ordered bare and primed/painted with Rustoleum Bedliner. [t1965]
+- [Partial] These sliders are compatible with a 2-inch body lift. [t1965]
+- These sliders are custom made for a 2-inch body lift and offer full coverage. [t1965]
+- Double tube support allows for a more structured step tube compared to single support. [t1965]
+- Round tubes are stronger than box tubes of the same wall thickness; round tubes can be 1/3 thinner walled and still be stronger. [t1965]
+- Shorter tube runs provide greater strength, while longer lever arms require more gusseting or bracing. [t1965]
+- Flat bar styles offer ease of fabrication but have lower ground clearance compared to styles that curve up to protect rocker panels. [t1965]
+- [Partial] Local fabrication shops may build these sliders at a lower cost than major producers. [t1965]
+- Rocky Road offers a speedy turnaround time for orders. [t1965]
+- [Partial] Adding a step is beneficial but using thinner material like 3/16 inch can reduce weight compared to 1/4 inch. [t1965]
+- [Partial] Simpler designs are less likely to leave slush marks on pants in winter conditions. [t1965]
+- Apply primer before white, hot pink, and bedliner to protect metal from rust. [t1970]
+- Ensure plenty of gussets are used to add triangulation and surface area for stronger welds. [t1970]
+- [Partial] Consider the 'L' shaped bracket design which cups the frame; it may require modification for lifted vehicles. [t1970]
+- Measure from inner front wheel well to inner rear wheel well to determine required length. [t1970]
+- A three-leg design offers better strength and utilizes factory holes with blind nuts. [t1970]
+- For lifted vehicles, verify the vertical bracket height allows for a 2-inch body lift before ordering. [t1970]
+- Bumper arrives heavily wrapped in plastic to prevent damage. [t1628]
+- Single-shear style mount places all weight on a single point; verify for sag under load. [t1628]
+- Tire carrier can be added later if budget is constrained initially. [t1628]
+- [Partial] Custom jerry can holders can be fabricated and welded by the owner. [t1628]
+- Frame cutting of 3 inches may complicate future bumper swaps or resale if not disclosed. [t1628]
+- [Partial] Bumper boxes the frame for extra support during installation. [t1628]
+- [Partial] Tube style offers better approach angle compared to full armor bumpers that protrude significantly. [t1628]
+- Use an engine hoist with a tree strap or a floor jack with wood supports to lift and hold the bumper during installation. [t1801]
+- Enlist extra hands to hold the bumper while sliding bolts into place, as the unit is heavy. [t1801]
+- Install the body lift before mounting the RLC bumper to simplify the process and avoid later modifications. [t1801]
+- The Shrockworks bumper may partially bolt into the same holes used by the removed front frame piece. [t1801]
+- [Partial] Eliminating rear plastic corners improves the departure angle and prevents snagging on ledges. [t1402]
+- [Partial] The wrap-around design provides sufficient strength against rock impacts if built with extra support. [t1402]
+- Three brackets provide greater strength than two. [t1815]
+- Frame rails flex significantly when dropped onto sliders; three attachment points mitigate this. [t1815]
+- [Partial] Height differences between standard and lifted setups are managed by changing where legs weld to the mounting plates. [t1815]
+- [Partial] For a 2" body lift, horizontal legs should be mounted higher on the plate compared to stock height. [t1815]
+- The angle of the round tube attaching to the rectangular tube remains constant regardless of lift height. [t1815]
+- Some designs allow flipping the slider upside down to work with or without a body lift. [t1815]
+- [Partial] Use a hi-lift adapter when jacking from round tube sliders to ensure safety. [t1964]
+- Consider a hybrid design with square top tubes and DOM bottom tubes to balance strength and aesthetics. [t1964]
+- [Partial] Control wind during welding to prevent warpage of the slider assembly. [t1964]
+- Welding bends or lips onto the plate adds necessary strength and rigidity to prevent bending. [t1635]
+- Flat steel pieces without lips serve a purpose but may require replacement if subjected to heavy impacts. [t1635]
+- The front skid is considered a high-value investment compared to other underbody protection. [t1635]
+- Stock underbody protection is often adequate for common trail runs and good driving conditions. [t1635]
+- Skids are highly beneficial in rock gardens where shifting rocks can slam into the vehicle underside. [t1635]
+- Good spotters can reduce the immediate need for aftermarket skid plates. [t1635]
+- Shrockworks plates offer superior protection for torsion bar (t-bar) areas compared to Skid-Row. [t1819]
+- Skid-Row allows easier access for repairs without removing the plate, whereas Shrockworks may require plate removal. [t1819]
+- Full coverage skids add weight and can block cooling airflow; consider usage frequency before investing. [t1819]
+- Install nuts over the skid plate when using U-bolts to protect bolt heads. [t1819]
+- Use thicker washers with a surrounding berm (rock washers) to shield bolt heads from direct impact. [t1819]
+- Consider removing removable plates when not off-roading to reduce daily weight and improve fuel economy. [t1820]
+- Heavy bumpers and carriers may require frame stiffeners for added support. [t1623]
+- [Partial] Consider using 2x3 angle iron cut to 12 inches per side, potentially with a 5-degree upward angle bend further back. [t1623]
+- Bolting allows for future upgrades and modifications, whereas welding creates a permanent solution. [t1623]
+- [Partial] Ensure the angle iron is bent correctly to close the 5-degree notch. [t1623]
+- Use proper gussets when welding to ensure strength against frame flexing and recovery forces. [t1623]
+- KBS serves effectively as a primer or base coat but requires significant surface preparation. [t1633]
+- KBS is not UV stable and may discolor or dry out under direct sun exposure without a top coat. [t1633]
+- Herculine is effective at covering imperfections from welding jobs. [t1633]
+- Bedliners are easier to touch up and respray compared to powder coating. [t1633]
+- Coarser bedliners tend to chunk upon impact rather than scratch like finer varieties. [t1633]
+- [Partial] A black top coat is recommended to address UV instability issues in Herculine. [t1633]
+- Painting offers the easiest method for touch-ups and applying second coats compared to other methods. [t1633]
+- Colored coatings may weaken slightly if too much pigment is added, showing light marks upon impact. [t1633]
+- [Partial] Proper surface preparation is critical for the adhesion of touch-up coats or complete resprays. [t1633]
+- Powder coating requires a raw metal surface and uses electricity to draw powder to the metal. [t1633]
+- Modifying a powder-coated bumper later is difficult as the entire coating must be redone rather than spot-repaired. [t1633]
+- [Partial] Powder coating is considered the most expensive option but offers superior protection. [t1633]
+- UHMW plastic is flexible, easy to cut, and easy to drill. [t1816]
+- Heat from the motor or exhaust tends to warp the plastic. [t1816]
+- Plastic skids may offer no traction when dropping off a ledge compared to steel or aluminum. [t1816]
+- [Partial] Steel is often cheaper in the long run compared to plastic skids. [t1816]
+- A combination of thinner steel and UHMW plastic can provide an effective solution. [t1816]
+- ARB stands for Anti-Roo Bar, originally designed in Australia to protect against kangaroo strikes. [t1971]
+- Consider replacing worn torsion bars if ride height adjustment is needed after installation. [t1971]
+- [Partial] RLC offers custom bar fabrication and a turnaround time of approximately 3 weeks. [t1971]
+- The RLC bumper is compatible with stock suspension or a 2-inch body lift. [t1971]
+- [Partial] Shrockworks bumpers have demonstrated resilience against both animal collisions and structural impacts. [t1971]
+- Lead times for Shrockworks may be longer compared to other manufacturers. [t1971]
+- A solid skid plate without holes provides greater strength than one with holes, unless the holes are dimpled. [t1805]
+- [Partial] Missing the lower radiator shroud can contribute to higher temperatures, particularly when idling in traffic. [t1805]
+- Ensure the wrap-around bumper is constructed with sufficient strength to support the vehicle weight during off-road landings. [t1187]
+- Consider that these trucks have limited departure angles, making rear corners prone to impact damage. [t1187]
 
 ## Common mistakes
 
@@ -558,45 +985,119 @@ _Procedure reported by [t1063]._
 - [Partial] Using standard hex bolts which can tear out or wallow holes in the frame over time. [t1411]
 - [Partial] Waiting too long for factory-style bumpers and missing off-road opportunities due to delivery delays. [t1638]
 - [Partial] Buying a bumper with an offset tire carrier mount without considering how it affects departure angles in deep sand or rock crawling. [t1638]
+- Failing to reinforce the mount-to-frame connection can result in the bumper ripping off during recovery operations. [t1631]
+- [Partial] Installing a tire carrier on a standard bumper without reinforcement may lead to structural issues. [t1461]
+- Using a body lift version slider without a body lift may cause the rockers to be too low, potentially hitting lower door edges. [t1965]
+- Single support sliders may bend upward after impacting rocks; double supports provide better structure. [t1965]
+- [Partial] Skipping primer application can reduce rust protection longevity. [t1970]
+- Selecting a 58-inch slider may be too short if it does not adequately span between wheel wells. [t1970]
+- Cutting sliders to fit can affect structural strength unless extensions are added. [t1970]
+- Ensure swing-arm does not bend excessively under tire weight when opened past closed position. [t1628]
+- Failing to account for permanent frame alteration when planning future modifications or resale value. [t1628]
+- Failing to use large washers or plates on frame horns can cause crushing of the crumple zone if over-tightened. [t1801]
+- Cross-threading bolts during installation can prevent proper seating; ensure threads align before tightening. [t1801]
+- Mounting without adequate support can lead to bolt shear under hard impact, as seen when 1 driver side and 2 passenger side bolts sheared off during a ledge drop. [t1402]
+- Failing to trim sheet metal corners may result in the bumper hanging too low. [t1402]
+- [Partial] Jacking directly on round tubing without an adapter can cause the truck to slip off. [t1964]
+- Welding without protection from wind gusts can lead to significant warpage in the final product. [t1964]
+- Fabricating skids without equipment to bend or shear metal can be time-consuming due to the need for cutting angles and creating lip pieces separately. [t1635]
+- Installing heavy skids (100+ lbs) may be unnecessary if the stock underbody provides sufficient protection for current driving habits. [t1635]
+- [Partial] Failing to protect torsion bars can lead to scoring on rocks and subsequent fatigue failures. [t1819]
+- Using 1/4 inch steel may result in excessive weight that is difficult to lift during installation. [t1820]
+- Omitting a gas tank skid if daily driving fuel economy and power are primary concerns over heavy rock protection. [t1820]
+- Avoid relying on a simple butt weld on the back of angle iron as it is not sufficient for heavy loads. [t1623]
+- Do not weld the bumper directly to the frame without proper gussets, as this may fail under frame flexing and recovery forces. [t1623]
+- Avoid attaching the bumper with only a simple butt weld on the back of angle iron, as it lacks sufficient strength. [t1623]
+- [Partial] Failing to prepare the surface adequately before applying KBS can compromise adhesion. [t1633]
+- In the Midwest, textured coatings may hold road salt like a sponge, making cleaning difficult without pressure washing. [t1633]
+- [Partial] Omitting a UV-stable top coat can cause the underlying KBS or bedliner to discolor and dry out over time. [t1633]
+- [Partial] Attempting to apply powder coating over KBS without removing it may prevent proper adhesion. [t1633]
+- [Partial] Using thin plastic near the exhaust can result in warping. [t1816]
+- [Partial] Relying solely on plastic for heavy impact protection without sufficient thickness may lead to flexing over rocks. [t1816]
+- The manual bending method using come alongs is described as incredibly sketchy. [t1816]
+- [Partial] Removing the lower radiator shroud during a body lift installation may lead to elevated engine temperatures in stop-and-go conditions. [t1805]
 
 ## Diagrams (links only)
 
-- [image: http://classifieds.trailvoy.com/data/6/large/127.JPG] [t1416]
-- [image: http://i277.photobucket.com/albums/kk78/pancake811955/1-1.jpeg] [t1419]
-- [image: http://i277.photobucket.com/albums/kk78/pancake811955/2-1.jpeg] [t1419]
-- [image: http://i71.photobucket.com/albums/i152/racerxxl/Xterra/Armor/35af42d5.jpg] [t1802]
-- [image: http://www.clubxterra.org/forums/picture.php?albumid=1193&pictureid=5062] [t1802]
-- http://farm9.staticflickr.com/8062/8239045946_f41888830d_c.jpg [t1412]
-- http://i1217.photobucket.com/albums/dd388/Xterraforce/2011-10-30_18-20-19_123.jpg [t1619]
-- http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/STH71675.jpg [t1619]
-- http://project-jk.com/gallery2/main.php?g2_view=core.DownloadItem&g2_itemId=261902 [t1632]
-- http://www.jk-forum.com/jk-show-tell-33/2011-off-road-expo-199517/ [t1632]
-- http://www.xterranation.org/showthread.php?192-Gen-1-Hitch-Flip-with-Stock-Bumper [t1045]
-- http://www.xterranation.org/showthread.php?4139-How-to-DIY-rear-bumper-and-tire-carrier [t1045]
-- https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/10355370_10152530020070944_3945017756593295023_n.jpg [t1412]
+- http://classifieds.trailvoy.com/data/6/large/127.JPG [t1416]
+- [Partial] http://farm4.static.flickr.com/3333/4559588770_1769534632_o.jpg [t1819]
+- [Partial] http://farm4.static.flickr.com/3500/4559568748_014d9d825c_o.jpg [t1819]
+- [Partial] http://farm5.static.flickr.com/4070/4559568882_0d442b27b2_o.jpg [t1819]
+- [Partial] http://farm6.staticflickr.com/5035/7235869282_1048f11b13_b.jpg [t1819]
+- [Partial] http://i1003.photobucket.com/albums/af154/caseycamby2/IMG_20110103_170841.jpg [t1801]
+- [Partial] http://i1064.photobucket.com/albums/u365/Sean_McAfee/e9a307cc.jpg [t1819]
+- [Partial] http://i1082.photobucket.com/albums/j362/TKDX00/IMGA0709.jpg [t1965]
+- [Partial] http://i1082.photobucket.com/albums/j362/TKDX00/IMGA0714.jpg [t1965]
+- [Partial] http://i1217.photobucket.com/albums/dd388/Xterraforce/2011-10-30_18-20-19_123.jpg [t1619]
+- [Partial] http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/STH71675.jpg [t1619]
+- http://i164.photobucket.com/albums/u7/rattfink31/GREEN%20MONSTER/DSC_0012.jpg [t1965]
+- http://i164.photobucket.com/albums/u7/rattfink31/GREEN%20MONSTER/DSC_0801.jpg [t1965]
+- [Partial] http://i164.photobucket.com/albums/u7/rattfink31/GREEN%20MONSTER/DSC_0806.jpg [t1965]
+- [Partial] http://i2.photobucket.com/albums/y25/TheDorkKnight1/Xterra/Bumper%20-%20Shrock/ShrockFactoryOff_zps78e8652d.jpg [t1801]
+- [Partial] http://i2.photobucket.com/albums/y25/TheDorkKnight1/Xterra/Bumper%20-%20Shrock/ShrockHome1_zps37732e1e.jpg [t1801]
+- [Partial] http://i2.photobucket.com/albums/y25/TheDorkKnight1/Xterra/Bumper%20-%20Shrock/ShrockHome2_zps983f338a.jpg [t1801]
+- [Partial] http://i2.photobucket.com/albums/y25/TheDorkKnight1/Xterra/Bumper%20-%20Shrock/ShrockInstalled1_zps5d5ac25c.jpg [t1801]
+- [Partial] http://i2.photobucket.com/albums/y25/TheDorkKnight1/Xterra/Bumper%20-%20Shrock/ShrockInstalled2_zps1676220e.jpg [t1801]
+- [Partial] http://i246.photobucket.com/albums/gg113/predatorhunter22/Mobile%20Uploads/06EC72AB-FE59-4BB6-A7B7-034EF92DC02A_zps2ucyezjp.jpg [t1628]
+- [Partial] http://i246.photobucket.com/albums/gg113/predatorhunter22/Mobile%20Uploads/1da8fd7f-e2fb-4125-85a3-9f1df75aaf52_zps14a7ffeb.jpg [t1628]
+- [Partial] http://i246.photobucket.com/albums/gg113/predatorhunter22/Mobile%20Uploads/68EAA2F7-039E-4B04-BB03-553392E502D8_zpsjhwf6w8q.jpg [t1628]
+- [Partial] http://i277.photobucket.com/albums/kk78/pancake811955/1-1.jpeg [t1419]
+- [Partial] http://i277.photobucket.com/albums/kk78/pancake811955/2-1.jpeg [t1419]
+- http://i71.photobucket.com/albums/i152/racerxxl/Xterra/Armor/35af42d5.jpg [t1802]
+- http://i71.photobucket.com/albums/i152/racerxxl/Xterra/Armor/Sliders2.jpg [t1965]
+- http://i71.photobucket.com/albums/i152/racerxxl/Xterra/Armor/Sliders4.jpg [t1965]
+- http://i71.photobucket.com/albums/i152/racerxxl/Xterra/Armor/Sliders5.jpg [t1965]
+- [Partial] http://i71.photobucket.com/albums/i152/racerxxl/Xterra/Trailpics/CC%20OCT12011/SE29.jpg [t1965]
+- [Partial] http://i773.photobucket.com/albums/yy13/xblsean/Xterra/25985_379861981490_643181490_436604.jpg [t1965]
+- [Partial] http://i773.photobucket.com/albums/yy13/xblsean/Xterra/XOTM.jpg [t1965]
+- http://i87.photobucket.com/albums/k142/granitex/oct07001.jpg [t1801]
+- http://i892.photobucket.com/albums/ac125/xterrafauss1/image_zpse40e1e88.jpg [t1801]
+- [Partial] http://img.photobucket.com/albums/v243/gorillamel/Hooker%20Canyon/IMG_4336_zps62c4dc82.jpg [t1631]
+- [Partial] http://img.tapatalk.com/d/13/08/01/e3edaseh.jpg [t1631]
+- [Partial] http://img.tapatalk.com/d/13/08/01/qese4ase.jpg [t1631]
+- [Partial] http://www.clubxterra.org/forums/picture.php?albumid=1193&pictureid=5062 [t1802]
+- [Partial] http://www.xterranation.org/showthread.php?192-Gen-1-Hitch-Flip-with-Stock-Bumper [t1045]
 - https://imgur.com/CYrKu7l.jpg [t2131]
 - https://imgur.com/vNe3PJg.jpg [t2131]
-- https://www.xterranation.org/data/attachments/2/2396-681c869d481e21efda49bc887fd09b86.jpg [t1757]
-- https://www.xterranation.org/data/attachments/2/2397-cc703a520f3bece997a2d2ea44b4bd8e.jpg [t1757]
-- https://www.xterranation.org/data/attachments/33/33542-e215667fc40422df159870b5c2e32350.jpg [t1176]
-- https://www.xterranation.org/data/attachments/33/33543-a215729f0d17c0a2a47004c3e94d4b85.jpg [t1176]
+- [Partial] https://www.xterranation.org/data/attachments/2/2396-681c869d481e21efda49bc887fd09b86.jpg [t1757]
+- [Partial] https://www.xterranation.org/data/attachments/2/2397-cc703a520f3bece997a2d2ea44b4bd8e.jpg [t1757]
 
 ## Source attributions
 
 - **t1045**: Hugetanker, "List of DIY's 2000-2004", 2011-11-08. https://www.xterranation.org/index.php?threads/list-of-diys-2000-2004.293/
-- **t1063**: Ricel, "Gen 1 Hitch-Flip with Stock Bumper", 2011-11-02. https://www.xterranation.org/index.php?threads/gen-1-hitch-flip-with-stock-bumper.192/
-- **t1176**: jd black, "Just installed my tow hitch", 2024-07-23. https://www.xterranation.org/index.php?threads/just-installed-my-tow-hitch.11232/
-- **t1411**: Nooriago, "Recommend me a decent skid plate", 2015-04-29. https://www.xterranation.org/index.php?threads/recommend-me-a-decent-skid-plate.6809/
-- **t1412**: Xrunner299, "03 Bumper Install questions", 2015-03-26. https://www.xterranation.org/index.php?threads/03-bumper-install-questions.6649/
-- **t1416**: Ddog346, "Rear Tire Carrier?", 2014-03-23. https://www.xterranation.org/index.php?threads/rear-tire-carrier.5031/
-- **t1419**: Pancake81, "RLC Bumper Questions", 2014-06-10. https://www.xterranation.org/index.php?threads/rlc-bumper-questions.5481/
-- **t1487**: yellowx16, "How to: DIY rear bumper and tire carrier", 2013-09-28. https://www.xterranation.org/index.php?threads/how-to-diy-rear-bumper-and-tire-carrier.4139/
+- **t1063**: "Gen 1 Hitch-Flip with Stock Bumper", 2011-11-02. https://www.xterranation.org/index.php?threads/gen-1-hitch-flip-with-stock-bumper.192/
+- **t1176**: "Just installed my tow hitch", 2024-07-23. https://www.xterranation.org/index.php?threads/just-installed-my-tow-hitch.11232/
+- **t1187**: "Rear Corner Trimming.", 2019-03-09. https://www.xterranation.org/index.php?threads/rear-corner-trimming.8712/
+- **t1189**: "Another New Front Bumper!", 2016-11-02. https://www.xterranation.org/index.php?threads/another-new-front-bumper.7828/
+- **t1402**: "Custom Rear Bumper Ideas", 2016-01-16. https://www.xterranation.org/index.php?threads/custom-rear-bumper-ideas.7449/
+- **t1411**: "Recommend me a decent skid plate", 2015-04-29. https://www.xterranation.org/index.php?threads/recommend-me-a-decent-skid-plate.6809/
+- **t1412**: "03 Bumper Install questions", 2015-03-26. https://www.xterranation.org/index.php?threads/03-bumper-install-questions.6649/
+- **t1416**: "Rear Tire Carrier?", 2014-03-23. https://www.xterranation.org/index.php?threads/rear-tire-carrier.5031/
+- **t1419**: "RLC Bumper Questions", 2014-06-10. https://www.xterranation.org/index.php?threads/rlc-bumper-questions.5481/
+- **t1461**: "Hi-lift jack roof rack mount", 2014-02-07. https://www.xterranation.org/index.php?threads/hi-lift-jack-roof-rack-mount.4775/
+- **t1487**: "How to: DIY rear bumper and tire carrier", 2013-09-28. https://www.xterranation.org/index.php?threads/how-to-diy-rear-bumper-and-tire-carrier.4139/
 - **t1488**: JONATHAN MURPHREE, "Diy Skid Plates", 2020-08-26. https://www.xterranation.org/index.php?threads/diy-skid-plates.9660/
-- **t1619**: Xterraforce, "RLC Welding and Fabrication", 2011-10-31. https://www.xterranation.org/index.php?threads/rlc-welding-and-fabrication.140/
-- **t1632**: Clayboy, "rear bumper idea for RLC", 2012-10-28. https://www.xterranation.org/index.php?threads/rear-bumper-idea-for-rlc.2394/
-- **t1638**: Lucky_lefty, "Rear Bumpers", 2011-11-30. https://www.xterranation.org/index.php?threads/rear-bumpers.458/
-- **t1757**: OVRLNDR, "Lokka install help", 2015-03-31. https://www.xterranation.org/index.php?threads/lokka-install-help.6682/
-- **t1802**: RATTFINK, "Aftermarket Bumpers for 1st Gens", 2011-11-12. https://www.xterranation.org/index.php?threads/aftermarket-bumpers-for-1st-gens.332/
-- **t1803**: Vanguard, "Front bumper madness!", 2013-09-02. https://www.xterranation.org/index.php?threads/front-bumper-madness.4026/
-- **t2131**: Boogieman, "Installing a Nissan Navara snorkel onto a first gen Xterra", 2014-11-23. https://www.xterranation.org/index.php?threads/installing-a-nissan-navara-snorkel-onto-a-first-gen-xterra.6169/
+- **t1619**: "RLC Welding and Fabrication", 2011-10-31. https://www.xterranation.org/index.php?threads/rlc-welding-and-fabrication.140/
+- **t1623**: "Tire Carrier Bumper Mounting?", 2014-05-07. https://www.xterranation.org/index.php?threads/tire-carrier-bumper-mounting.5282/
+- **t1628**: "Ebay Bumper.", 2014-02-02. https://www.xterranation.org/index.php?threads/ebay-bumper.4745/
+- **t1631**: "Custom Tube Bumper", 2014-02-01. https://www.xterranation.org/index.php?threads/custom-tube-bumper.4738/
+- **t1632**: "rear bumper idea for RLC", 2012-10-28. https://www.xterranation.org/index.php?threads/rear-bumper-idea-for-rlc.2394/
+- **t1633**: "Powder Coating vs. Bedlining vs. Por-15/KBS and Painting", 2014-02-02. https://www.xterranation.org/index.php?threads/powder-coating-vs-bedlining-vs-por-15-kbs-and-painting.4740/
+- **t1635**: "If you had the choice...", 2014-01-14. https://www.xterranation.org/index.php?threads/if-you-had-the-choice.4636/
+- **t1638**: "Rear Bumpers", 2011-11-30. https://www.xterranation.org/index.php?threads/rear-bumpers.458/
+- **t1757**: "Lokka install help", 2015-03-31. https://www.xterranation.org/index.php?threads/lokka-install-help.6682/
+- **t1801**: "Front bumper questions", 2013-11-14. https://www.xterranation.org/index.php?threads/front-bumper-questions.4376/
+- **t1802**: "Aftermarket Bumpers for 1st Gens", 2011-11-12. https://www.xterranation.org/index.php?threads/aftermarket-bumpers-for-1st-gens.332/
+- **t1803**: "Front bumper madness!", 2013-09-02. https://www.xterranation.org/index.php?threads/front-bumper-madness.4026/
+- **t1805**: "ARB bumper skid plate", 2013-08-15. https://www.xterranation.org/index.php?threads/arb-bumper-skid-plate.3926/
+- **t1815**: "Slider Mounting Brackets?", 2012-05-10. https://www.xterranation.org/index.php?threads/slider-mounting-brackets.1560/
+- **t1816**: "Cutting Boards anyone?", 2013-01-07. https://www.xterranation.org/index.php?threads/cutting-boards-anyone.2773/
+- **t1819**: "Aftermarket Skid Plates for 1st Gens", 2011-11-12. https://www.xterranation.org/index.php?threads/aftermarket-skid-plates-for-1st-gens.333/
+- **t1820**: "GEN1 Skids", 2012-06-24. https://www.xterranation.org/index.php?threads/gen1-skids.1857/
+- **t1832**: "Granite4x2's 2004 build", 2013-04-02. https://www.xterranation.org/index.php?threads/granite4x2s-2004-build.3211/
+- **t1964**: "Round Sliders", 2012-05-29. https://www.xterranation.org/index.php?threads/round-sliders.1693/
+- **t1965**: "Slider Syles for 1st Gens", 2011-11-03. https://www.xterranation.org/index.php?threads/slider-syles-for-1st-gens.230/
+- **t1970**: "Rugged Rock Sliders....", 2012-02-22. https://www.xterranation.org/index.php?threads/rugged-rock-sliders.1062/
+- **t1971**: "Death By Deer (or Why I Need a New Bumper)", 2011-12-29. https://www.xterranation.org/index.php?threads/death-by-deer-or-why-i-need-a-new-bumper.653/
+- **t2131**: "Installing a Nissan Navara snorkel onto a first gen Xterra", 2014-11-23. https://www.xterranation.org/index.php?threads/installing-a-nissan-navara-snorkel-onto-a-first-gen-xterra.6169/
 

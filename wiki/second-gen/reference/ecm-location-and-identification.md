@@ -44,5 +44,5 @@ verification:
 
 ## Source attributions
 
-- **t14**: Muzikman, "ECM Location", 2010-11-08. https://www.thenewx.org/threads/ecm-location.36129/
+- **t14**: "ECM Location", 2010-11-08. https://www.thenewx.org/threads/ecm-location.36129/
 

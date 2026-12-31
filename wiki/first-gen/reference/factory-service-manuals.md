@@ -6,9 +6,9 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
+  trims: []
+  engine:
   - SC
-  engine: []
   drivetrain: []
 shared_platform: []
 difficulty: null
@@ -21,11 +21,11 @@ sources:
 - t1068
 - t1279
 - t1682
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 5
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -35,6 +35,8 @@ verification:
 -->
 
 # Factory Service Manuals
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -55,6 +57,8 @@ _Procedure reported by [t1279]._
 
 <details><summary>Alternate procedure [t1068] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Obtain the Factory Service Manual (FSM) for reference.
 
 </details>
@@ -74,11 +78,11 @@ _Procedure reported by [t1279]._
 
 ## Diagrams (links only)
 
-- http://www.nicoclub.com/FSM/Xterra/ [t1279]
+- [Partial] http://www.nicoclub.com/FSM/Xterra/ [t1279]
 
 ## Source attributions
 
 - **t1068**: JeffPro4x, "Factory Service Manuals", 2020-01-04. https://www.xterranation.org/index.php?threads/factory-service-manuals.9307/
-- **t1279**: drbandkgb, "Factory service manuals", 2011-10-28. https://www.xterranation.org/index.php?threads/factory-service-manuals.48/
-- **t1682**: Brad303, "'02 SC thermostate replacement", 2019-06-02. https://www.xterranation.org/index.php?threads/02-sc-thermostate-replacement.8771/
+- **t1279**: "Factory service manuals", 2011-10-28. https://www.xterranation.org/index.php?threads/factory-service-manuals.48/
+- **t1682**: "'02 SC thermostate replacement", 2019-06-02. https://www.xterranation.org/index.php?threads/02-sc-thermostate-replacement.8771/
 

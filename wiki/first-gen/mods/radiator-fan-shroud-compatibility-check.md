@@ -23,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 0
   pending_safety_values: 0
 ---
 -->
@@ -53,5 +53,5 @@ _Procedure reported by [t1720]._
 
 ## Source attributions
 
-- **t1720**: xterror04, "Replacement Radiator", 2016-05-30. https://www.xterranation.org/index.php?threads/replacement-radiator.7666/
+- **t1720**: "Replacement Radiator", 2016-05-30. https://www.xterranation.org/index.php?threads/replacement-radiator.7666/
 

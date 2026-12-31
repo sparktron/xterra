@@ -68,5 +68,5 @@ _Procedure reported by [t452]._
 
 ## Source attributions
 
-- **t452**: gorillamel, "Truck Bed Air mattresses", 2012-11-19. https://www.xterranation.org/index.php?threads/truck-bed-air-mattresses.2492/
+- **t452**: "Truck Bed Air mattresses", 2012-11-19. https://www.xterranation.org/index.php?threads/truck-bed-air-mattresses.2492/
 

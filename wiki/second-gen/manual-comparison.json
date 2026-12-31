@@ -1,15 +1,6 @@
 [
   {
     "topic": "Rear differential failure patterns",
-    "item": "Axle family classification",
-    "value": "D60 variant",
-    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
-    "status": "insufficient evidence",
-    "detail": "The same forum author later retracted the D60 identification. No factory classification is available in the store.",
-    "manual": []
-  },
-  {
-    "topic": "Rear differential failure patterns",
     "item": "Axle part number",
     "value": "M226",
     "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
@@ -45,34 +36,58 @@
     "manual": []
   },
   {
-    "topic": "[reference] Fluids and capacities",
-    "item": "Oil capacity with filter",
-    "value": "5 3/8 qt",
-    "url": "https://www.xterranation.org/index.php?threads/what-oil-do-you-use.3177/",
+    "topic": "Transfer case fluid change",
+    "item": "Transfer case drain plug | torque | NL4 transfer case",
+    "value": "30 ft-lb (41 Nm)",
+    "url": "https://www.nissanfrontierforum.com/forums/thread-transfer-case-fluid-service-n50/",
     "status": "insufficient evidence",
-    "detail": "The number agrees with the listed manual value. The post does not establish the applicable model year and engine.",
-    "manual": [
-      {
-        "citation": "2013 FSM MA-13",
-        "variant": "VQ40DE, drain and refill with filter change",
-        "value": "5-3/8 US qt"
-      }
-    ]
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
   },
   {
-    "topic": "[reference] Fluids and capacities",
-    "item": "Oil capacity without filter",
-    "value": "5 1/8 qt",
-    "url": "https://www.xterranation.org/index.php?threads/what-oil-do-you-use.3177/",
+    "topic": "Transfer case fluid change",
+    "item": "Transfer case fill plug | torque | NL4 transfer case",
+    "value": "30 ft-lb (41 Nm)",
+    "url": "https://www.nissanfrontierforum.com/forums/thread-transfer-case-fluid-service-n50/",
     "status": "insufficient evidence",
-    "detail": "The number agrees with the listed manual value. The post does not establish the applicable model year and engine.",
-    "manual": [
-      {
-        "citation": "2013 FSM MA-13",
-        "variant": "VQ40DE, drain and refill without filter change",
-        "value": "5-1/8 US qt"
-      }
-    ]
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Transfer case fluid change",
+    "item": "Transfer case | capacity | NL4, approximate total capacity",
+    "value": "1.4 quarts (1.3 liters)",
+    "url": "https://www.nissanfrontierforum.com/forums/thread-transfer-case-fluid-service-n50/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Lift kits and suspension lifts",
+    "item": "Resulting frame clearance gain from tire radius",
+    "value": "2\"",
+    "url": "https://www.xterranation.org/index.php?threads/is-a-2-bl-worth-getting.7072/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Lift kits and suspension lifts",
+    "item": "Tire diameter increase capacity",
+    "value": "4\"",
+    "url": "https://www.xterranation.org/index.php?threads/is-a-2-bl-worth-getting.7072/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Fluids and capacities",
+    "item": "Transfer case | capacity | NL4, approximate total capacity",
+    "value": "1.4 quarts (1.3 liters)",
+    "url": "https://www.nissanfrontierforum.com/forums/thread-transfer-case-fluid-service-n50/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
   },
   {
     "topic": "Front vs Rear differential reliability comparison",
@@ -84,12 +99,57 @@
     "manual": []
   },
   {
-    "topic": "Rear axle strength comparison with other models",
-    "item": "Alternative rear axle part number",
-    "value": "C200K",
-    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
+    "topic": "[mods] Tires, wheels and fitment",
+    "item": "24F Reserve Capacity",
+    "value": "120",
+    "url": "https://www.xterranation.org/index.php?threads/agm-battery-size-fitment.10544/",
     "status": "insufficient evidence",
-    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "[mods] Tires, wheels and fitment",
+    "item": "34R Reserve Capacity",
+    "value": "125",
+    "url": "https://www.xterranation.org/index.php?threads/agm-battery-size-fitment.10544/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "[mods] Tires, wheels and fitment",
+    "item": "Max Pressure",
+    "value": "80psi",
+    "url": "https://www.xterranation.org/index.php?threads/procomp-at-sport-opinions-experience.8012/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "[mods] Tires, wheels and fitment",
+    "item": "Tire size for clearance analysis",
+    "value": "33s",
+    "url": "https://www.xterranation.org/index.php?threads/offset-for-aftermarket-wheels-on-2011-pro-4x.11712/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "[mods] Tires, wheels and fitment",
+    "item": "Weight capacity",
+    "value": "2,000lbs lbs",
+    "url": "https://www.xterranation.org/index.php?threads/ordered-air-lift-59562-ridecontrol-ride-control-not-firestone-sport-rite.7211/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "[mods] Tires, wheels and fitment",
+    "item": "Weight capacity",
+    "value": "3,000lbs lbs",
+    "url": "https://www.xterranation.org/index.php?threads/ordered-air-lift-59562-ridecontrol-ride-control-not-firestone-sport-rite.7211/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
     "manual": []
   },
   {
@@ -129,54 +189,9 @@
     "manual": []
   },
   {
-    "topic": "Rear differential strength classification details",
-    "item": "Axle family classification",
-    "value": "D44 variant",
-    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
-    "status": "insufficient evidence",
-    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
-    "manual": []
-  },
-  {
-    "topic": "Rear differential strength classification details",
-    "item": "Family classification",
-    "value": "D44 variant",
-    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
-    "status": "insufficient evidence",
-    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
-    "manual": []
-  },
-  {
-    "topic": "Rear differential strength hierarchy context (M226)",
-    "item": "Strength comparison",
-    "value": "Stronger than C200K",
-    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
-    "status": "insufficient evidence",
-    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
-    "manual": []
-  },
-  {
-    "topic": "Rear differential strength hierarchy overview",
-    "item": "Strength comparison",
-    "value": "Stronger than C200K",
-    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
-    "status": "insufficient evidence",
-    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
-    "manual": []
-  },
-  {
     "topic": "Rear differential strength hierarchy overview",
     "item": "Strongest link description",
     "value": "M226 (Manual/Off-Road)",
-    "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
-    "status": "insufficient evidence",
-    "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
-    "manual": []
-  },
-  {
-    "topic": "Rear differential strength hierarchy overview",
-    "item": "Weakest link description",
-    "value": "C200K (Auto)",
     "url": "https://www.xterranation.org/index.php?threads/rear-diff-question.7116/",
     "status": "insufficient evidence",
     "detail": "The source discusses relative strength or failures. The store has no applicable factory comparison.",
@@ -210,6 +225,15 @@
     "manual": []
   },
   {
+    "topic": "[reference] Parts diagrams",
+    "item": "Oil Capacity",
+    "value": "10oz ounces",
+    "url": "https://www.xterranation.org/index.php?threads/radflo-rear-shock-thread.10170/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
     "topic": "Titan Front Brake Assembly Details",
     "item": "Pressure Sensor Count on M/C",
     "value": "2 (with one sensor from junk yard)",
@@ -234,6 +258,69 @@
     "url": "https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/",
     "status": "insufficient evidence",
     "detail": "The source gives an uncertain socket size for an aftermarket cover. The stock manual does not establish its size.",
+    "manual": []
+  },
+  {
+    "topic": "Torque specifications",
+    "item": "Nisstec U-bolt torque specification",
+    "value": "87 pound",
+    "url": "https://www.xterranation.org/index.php?threads/ome-suspension-kit-with-deaver-aal.9763/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Torque specifications",
+    "item": "Steering column fasteners",
+    "value": "44 ft-lbs",
+    "url": "https://www.xterranation.org/index.php?threads/2-inch-body-lift-question.10701/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Torque specifications",
+    "item": "User applied torque value",
+    "value": "100 pounds",
+    "url": "https://www.xterranation.org/index.php?threads/ome-suspension-kit-with-deaver-aal.9763/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Starter and alternator",
+    "item": "Mounting Bolt Torque - M10",
+    "value": "25 ft-lb (34 Nm)",
+    "url": "https://www.thenewx.org/forums/thread-alternator-replacement-guide-2005-2015/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Starter and alternator",
+    "item": "Mounting Bolt Torque - M8",
+    "value": "18 ft-lb (24 Nm)",
+    "url": "https://www.thenewx.org/forums/thread-alternator-replacement-guide-2005-2015/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Sway bar links and bushings",
+    "item": "Rear shock top nut",
+    "value": "40 ft-lb",
+    "url": "https://www.xterranation.org/index.php?threads/odd-chunk-going-around-corners-new-shocks.8724/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
+    "manual": []
+  },
+  {
+    "topic": "Sway bar links and bushings",
+    "item": "Wheel lug nuts",
+    "value": "100 ft-lb",
+    "url": "https://www.xterranation.org/index.php?threads/odd-chunk-going-around-corners-new-shocks.8724/",
+    "status": "insufficient evidence",
+    "detail": "No applicable factory specification has been mapped.",
     "manual": []
   }
 ]

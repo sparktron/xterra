@@ -21,11 +21,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 2
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -40,19 +40,8 @@ verification:
 
 [Partial] Acquire a 1980-1995 Toyota pickup transfer case model RF1A with gear reduction of 2.28 and rear splines of 23. [t803]
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Acquire a 1980-1995 Toyota pickup transfer case model RF1A.
-2. [Partial] Prepare to fabricate splined and case adaptors for the Nissan.
-
-_Procedure reported by [t803]._
-
 ## Specifications
 
-- **Case Model**: RF1A [t803] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Gear Reduction**: 2.28 [t803] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Rear Splines (Standard)**: 23 [t803] ([Partial] [Unverified] single report)
@@ -65,5 +54,5 @@ _Procedure reported by [t803]._
 
 ## Source attributions
 
-- **t803**: gorillamel, "Gen I t-case vs. Gen II t-case", 2013-09-13. https://www.xterranation.org/index.php?threads/gen-i-t-case-vs-gen-ii-t-case.4074/
+- **t803**: "Gen I t-case vs. Gen II t-case", 2013-09-13. https://www.xterranation.org/index.php?threads/gen-i-t-case-vs-gen-ii-t-case.4074/
 

@@ -48,5 +48,5 @@ _Procedure reported by [t2124]._
 
 ## Source attributions
 
-- **t2124**: TheFauxFox, "How-To: Distributor Replacement", 2014-07-21. https://www.xterranation.org/index.php?threads/how-to-distributor-replacement.5695/
+- **t2124**: "How-To: Distributor Replacement", 2014-07-21. https://www.xterranation.org/index.php?threads/how-to-distributor-replacement.5695/
 

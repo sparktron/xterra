@@ -6,10 +6,10 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - 4x4
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform: []
 difficulty: null
 est_time: null
@@ -21,11 +21,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
-  partial_fields:
-  - applies_to
+  partial_items: 0
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -34,18 +33,11 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
-
 ## Summary
 
 _No verified summary yet._
 
-## Specifications
-
-- **Original clutch mileage (BEEFY)**: 215,00 km [t1997] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Source attributions
 
-- **t1997**: mantree, "Clutch change", 2016-07-02. https://www.xterranation.org/index.php?threads/clutch-change.7702/
+- **t1997**: "Clutch change", 2016-07-02. https://www.xterranation.org/index.php?threads/clutch-change.7702/
 

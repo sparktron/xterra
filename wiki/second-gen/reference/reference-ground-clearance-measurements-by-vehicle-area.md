@@ -25,7 +25,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 7
   pending_safety_values: 0
 ---
 -->
@@ -40,24 +40,11 @@ verification:
 
 Measurements assume tires of similar size to the stock 32s. [t829]
 
-## Specifications
-
-- **Center-rear skidplate section (Frontier)**: 12 inch [t829] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Frame below doors (exposed, Xterra)**: 16 inch [t829] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Frame below doors with sliders (Frontier)**: 14.5 inch [t829] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Skidplate under factory crossmember (Frontier)**: 11 inch [t829] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Transfer case height (Xterra)**: 12 inch [t829] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - Measurements assume tires of similar size to the stock 32s. [t829]
 
 ## Source attributions
 
-- **t829**: 9heavens, "SLR drop bracket installtion.", 2019-06-15. https://www.xterranation.org/index.php?threads/slr-drop-bracket-installtion.8781/
+- **t829**: "SLR drop bracket installtion.", 2019-06-15. https://www.xterranation.org/index.php?threads/slr-drop-bracket-installtion.8781/
 

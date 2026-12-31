@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -49,5 +49,5 @@ verification:
 
 ## Source attributions
 
-- **t1774**: Neogixxer, "My lifted xterra rides like a lowered car, How to adjust suspension", 2017-09-28. https://www.xterranation.org/index.php?threads/my-lifted-xterra-rides-like-a-lowered-car-how-to-adjust-suspension.8232/
+- **t1774**: "My lifted xterra rides like a lowered car, How to adjust suspension", 2017-09-28. https://www.xterranation.org/index.php?threads/my-lifted-xterra-rides-like-a-lowered-car-how-to-adjust-suspension.8232/
 

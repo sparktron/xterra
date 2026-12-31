@@ -14,19 +14,17 @@ difficulty: null
 est_time: null
 tools:
 - Thermostat
-parts:
-- name: Nismo Thermostat
-  oem_part_no: ''
+parts: []
 sources:
 - t1492
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -45,10 +43,6 @@ verification:
 
 - [Partial] Thermostat [t1492]
 
-## Parts
-
-- [Partial] Nismo Thermostat: 80°C / 176°F rating [t1492]
-
 ## Tips & gotchas
 
 - Use an 80°C thermostat for race engines where early flow is desired. [t1492]
@@ -56,10 +50,10 @@ verification:
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/5/5390-c69b4489c3103c90d64c13a95c76d19b.jpg] [t1492]
-- [image: https://www.xterranation.org/data/attachments/5/5391-e6d2c603e975629e25ce1052eb7c9c4c.jpg] [t1492]
+- [Partial] https://www.xterranation.org/data/attachments/5/5390-c69b4489c3103c90d64c13a95c76d19b.jpg [t1492]
+- [Partial] https://www.xterranation.org/data/attachments/5/5391-e6d2c603e975629e25ce1052eb7c9c4c.jpg [t1492]
 
 ## Source attributions
 
-- **t1492**: Cptpackrat, "How to R34 Radiator!", 2016-08-06. https://www.xterranation.org/index.php?threads/how-to-r34-radiator.7741/
+- **t1492**: "How to R34 Radiator!", 2016-08-06. https://www.xterranation.org/index.php?threads/how-to-r34-radiator.7741/
 

@@ -5,9 +5,9 @@ title: Lockers and traction control
 generation: second-gen
 category: mods
 applies_to:
-  years: []
+  years:
+  - 2012
   trims:
-  - Titan
   - X
   engine: []
   drivetrain: []
@@ -16,7 +16,7 @@ difficulty: null
 est_time: null
 tools: []
 parts:
-- name: Air Solenoid Valve
+- name: Air locker or locked rear axle from PRO-4X model
   oem_part_no: ''
 - name: ARB M205 Air Locker
   oem_part_no: RD224
@@ -26,21 +26,25 @@ parts:
   oem_part_no: ''
 - name: Lunchbox Locker
   oem_part_no: ''
+- name: Lunchbox Locker
+  oem_part_no: ''
 - name: M205 Locker
   oem_part_no: ''
 sources:
 - t457
+- t496
 - t881
 - t882
-confidence: community-consensus
+- t954
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 14
+  partial_items: 31
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -48,6 +52,8 @@ verification:
 # Lockers and traction control
 
 > **Guide for this job:** [Lockers and traction control](../vehicle/guides/lockers-traction.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -69,6 +75,13 @@ Fit a drop-in lunchbox locker into the front differential housing. [t882]
 
 [Partial] Install an M205 locker into the R180 front differential. [t882]
 
+[Partial] Addresses rear wheel traction loss on unbeaten paths by installing an air locker or swapping the rear axle with a locked unit from a PRO-4X model. [t954]
+
+## Symptoms / When you need this
+
+- [Partial] Rear wheels losing traction on off-road terrain [t954]
+- [Partial] 2WD limitations in challenging conditions [t954]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -80,12 +93,16 @@ _Procedure reported by [t457]._
 
 <details><summary>Alternate procedure [t881] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the entire front differential assembly from the vehicle.
 2. [Partial] Transfer the old ring gear onto the new locker unit.
 
 </details>
 
 <details><summary>Alternate procedure [t882] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a drop-in locker mechanism into the stock differential carrier.
 2. [Partial] Replace the spider gear set and sometimes the side gears with new components.
@@ -94,6 +111,8 @@ _Procedure reported by [t457]._
 
 <details><summary>Alternate procedure [t882] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Allow the automatic locker to engage when forward or reverse torque is applied.
 2. Let both wheels receive 100% power during engagement for solid axle connection.
 
@@ -101,11 +120,15 @@ _Procedure reported by [t457]._
 
 <details><summary>Alternate procedure [t882] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the drop-in locker to revert the carrier back to an open or limited slip state.
 
 </details>
 
 <details><summary>Alternate procedure [t882] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install an M205 locker into the R180 front differential.
 
@@ -113,11 +136,12 @@ _Procedure reported by [t457]._
 
 ## Parts
 
-- Air Solenoid Valve [t457]
+- [Partial] Air locker or locked rear axle from PRO-4X model [t954]
 - ARB M205 Air Locker (RD224) [t457]
 - ARB RD180 Front Locker: Available in 3.54 and lower gearing; low-speed version, RD180 available for 3.69 gears. [t881]
 - Front Locker: ARB or similar automatic locking differential [t882]
-- Lunchbox Locker: Drop-in style replacing spider gear set; For use in weaker aluminum housings [t882]
+- Lunchbox Locker: Drop-in style replacing spider gear set [t882]
+- [Partial] Lunchbox Locker: For use in weaker aluminum housings [t882]
 - M205 Locker: Features larger gears than standard setup [t882]
 
 ## Specifications
@@ -140,16 +164,22 @@ _Procedure reported by [t457]._
 - [Partial] Best used on the front end where hubs can be locked and unlocked. [t882]
 - [Partial] Run the locker unlocked all the time to improve strength and prevent grenading. [t882]
 - Larger gears reduce the chance of shearing and sending chunks through the aluminum case. [t882]
+- [Partial] Consider a rear axle swap with a locked unit from a PRO-4X to improve traction on unbeaten paths. [t954]
 
 ## Diagrams (links only)
 
-- [image: http://i1292.photobucket.com/albums/b562/chrishaynesusa/MISC_VI/Misc%20VII/RD224_partsList_zpse036bfd1.jpg] [t457]
-- [image: http://www.offroaders.com/tech/images/Aussie-Locker-s.jpg] [t882]
-- [image: http://www.offroaders.com/tech/images/diff/No-Slip1.jpg] [t882]
+- [Partial] http://arb.com.au/media/products/air-lockers/2-RD224.pdf [t457]
+- http://i1292.photobucket.com/albums/b562/chrishaynesusa/MISC_VI/Misc%20VII/RD224_partsList_zpse036bfd1.jpg [t457]
+- [Partial] http://i616.photobucket.com/albums/tt242/SeXterraPA/Xterra/Modifications/ARB%20Air%20Locker/ARBCompressor1.jpg [t496]
+- [Partial] http://i616.photobucket.com/albums/tt242/SeXterraPA/Xterra/Modifications/ARB%20Air%20Locker/ARBLocker.jpg [t496]
+- [Partial] http://www.offroaders.com/tech/images/Aussie-Locker-s.jpg [t882]
+- [Partial] http://www.offroaders.com/tech/images/diff/No-Slip1.jpg [t882]
 
 ## Source attributions
 
-- **t457**: metzican, "M205 Locker Pre-order", 2013-05-02. https://www.xterranation.org/index.php?threads/m205-locker-pre-order.3351/
-- **t881**: Ron ap Rhys, "ARB Locker for the R180", 2012-02-01. https://www.xterranation.org/index.php?threads/arb-locker-for-the-r180.882/
-- **t882**: gorillamel, "Lunchbox Locker", 2012-02-05. https://www.xterranation.org/index.php?threads/lunchbox-locker.925/
+- **t457**: "M205 Locker Pre-order", 2013-05-02. https://www.xterranation.org/index.php?threads/m205-locker-pre-order.3351/
+- **t496**: XterraPA, "Evolution Of The Beast", 2020-05-04. https://www.xterranation.org/index.php?threads/evolution-of-the-beast.9504/
+- **t881**: "ARB Locker for the R180", 2012-02-01. https://www.xterranation.org/index.php?threads/arb-locker-for-the-r180.882/
+- **t882**: "Lunchbox Locker", 2012-02-05. https://www.xterranation.org/index.php?threads/lunchbox-locker.925/
+- **t954**: "Building a pre-runner!!", 2015-05-31. https://www.xterranation.org/index.php?threads/building-a-pre-runner.6910/
 

@@ -62,5 +62,5 @@ _Procedure reported by [t900]._
 
 ## Source attributions
 
-- **t900**: Beefyneck, "Titan Swap?", 2015-10-17. https://www.xterranation.org/index.php?threads/titan-swap.7277/
+- **t900**: "Titan Swap?", 2015-10-17. https://www.xterranation.org/index.php?threads/titan-swap.7277/
 

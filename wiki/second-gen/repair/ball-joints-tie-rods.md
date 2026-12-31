@@ -6,8 +6,7 @@ generation: second-gen
 category: repair
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -17,19 +16,40 @@ difficulty: null
 est_time: null
 tools:
 - Tape measure
-parts: []
+- Jack
+- Pipe wrench
+- Jack stands
+- Grinder (for adapter modification)
+parts:
+- name: Inner tie rod ends
+  oem_part_no: ''
+- name: Lower control arm bolts
+  oem_part_no: ''
+- name: Outer tie rod ends
+  oem_part_no: ''
+- name: SPC upper control arm ball joints
+  oem_part_no: ''
+- name: Tie Rods
+  oem_part_no: TRI0004
+- name: Tie Rods
+  oem_part_no: TRE0006
+- name: Tie Rods
+  oem_part_no: TRE0005
 sources:
+- t150
+- t371
+- t694
 - t812
+- t824
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 3
+  reviewed_items: 1
+  partial_items: 11
   partial_fields:
-  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 14
   pending_safety_values: 0
 ---
 -->
@@ -46,30 +66,63 @@ verification:
 
 [Partial] Measure inner tie rod length and check for date codes to verify parts match specifications. [t812]
 
-## Procedure
+[Partial] Guides the inspection of lower control arms, upper control arm ball joints, and tie rod ends to detect looseness or failure. Replacing worn parts resolves popping and clunking noises. [t694]
 
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+[Partial] Recommends replacing worn upper and lower ball joints using Hitachi components while inspecting pivot bushings for a comprehensive front suspension refresh. [t150]
 
-1. Measure the length of the inner tie rod to verify it matches specifications.
-2. Check if the received part is stamped with a specific date code (e.g., Q25 or Q26) compared to your original equipment.
+[Partial] Replaces worn inner tie rod ends to resolve clicking noises during driving, utilizing a pipe wrench as an alternative to specialized tools that may not fit. [t824]
 
-_Procedure reported by [t812]._
+## Symptoms / When you need this
+
+- Popping at slow speeds during turning or backing [t694]
+- Creaky sounds over small dips [t694]
+- [Partial] Excessive movement in suspension joints [t694]
+- Clicking noise while driving [t824]
+- Toe completely off after component replacement [t824]
 
 ## Tools
 
 - [Partial] Tape measure [t812]
+- Jack [t694]
+- Pipe wrench [t824]
+- Jack stands [t824]
+- [Partial] Grinder (for adapter modification) [t824]
+
+## Parts
+
+- Inner tie rod ends [t824]
+- Lower control arm bolts: Tighten if movable by hand to reduce noise. [t694]
+- [Partial] Outer tie rod ends [t824]
+- SPC upper control arm ball joints: Replace if up and down movement is detected. [t694]
+- Tie Rods (TRI0004) [t150]
+- Tie Rods (TRE0006) [t150]
+- Tie Rods (TRE0005) [t150]
 
 ## Tips & gotchas
 
-- Be aware that Rock Auto may send longer 'Titan' inners instead of the standard length Xterra/Frontier inners. [t812]
+- Rock Auto shipped longer Titan inner tie rods instead of the Xterra inners that were ordered, so measure what arrives. [t812]
 - Verify if the box labeling matches the actual part inside, as inventory mix-ups are common. [t812]
+- Check lower coilover bolt tightness as a potential source of clunking. [t694]
+- [Partial] Consider installing limit straps in the front to protect shocks. [t694]
+- Use quality parts such as Hitachi tie rods. [t150]
+- Check pivot bushings if ball joints require replacement. [t150]
+- Consider replacing all four tie rods (inner and outer) rather than just the damaged one. [t824]
+- [Partial] A pipe wrench often works better than specialized Harbor Freight tools which may require grinding to fit radiused corners. [t824]
+
+## Common mistakes
+
+- [Partial] Failing to align the vehicle after replacing tie rods can result in incorrect toe settings. [t824]
 
 ## Diagrams (links only)
 
-- [image: https://i.imgur.com/Cy0qoCY.jpg] [t812]
-- [image: https://imgur.com/a/0cqgUOo] [t812]
+- https://i.imgur.com/Cy0qoCY.jpg [t812]
+- https://imgur.com/a/0cqgUOo [t812]
 
 ## Source attributions
 
-- **t812**: General_Tarfun, "Did Rock Auto send me the wrong inner tie rods twice?", 2019-09-21. https://www.xterranation.org/index.php?threads/did-rock-auto-send-me-the-wrong-inner-tie-rods-twice.9093/
+- **t150**: "Upper and Lower Ball Joints and...", 2023-11-07. https://www.xterranation.org/index.php?threads/upper-and-lower-ball-joints-and.11063/
+- **t371**: "“Pop!” Over bumps and when I turn wheel.", 2022-07-14. https://www.xterranation.org/index.php?threads/%E2%80%9Cpop-%E2%80%9D-over-bumps-and-when-i-turn-wheel.10671/
+- **t694**: "Help Identifying Possible Suspension/steering Noises? (video)", 2020-08-31. https://www.xterranation.org/index.php?threads/help-identifying-possible-suspension-steering-noises-video.9669/
+- **t812**: "Did Rock Auto send me the wrong inner tie rods twice?", 2019-09-21. https://www.xterranation.org/index.php?threads/did-rock-auto-send-me-the-wrong-inner-tie-rods-twice.9093/
+- **t824**: "Tie Rods", 2019-08-10. https://www.xterranation.org/index.php?threads/tie-rods.8969/
 

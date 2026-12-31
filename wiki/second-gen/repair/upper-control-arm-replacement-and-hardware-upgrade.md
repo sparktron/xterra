@@ -52,5 +52,5 @@ verification:
 
 ## Source attributions
 
-- **t893**: X4Life, "ebay uca lift kit", 2016-02-10. https://www.xterranation.org/index.php?threads/ebay-uca-lift-kit.7505/
+- **t893**: "ebay uca lift kit", 2016-02-10. https://www.xterranation.org/index.php?threads/ebay-uca-lift-kit.7505/
 

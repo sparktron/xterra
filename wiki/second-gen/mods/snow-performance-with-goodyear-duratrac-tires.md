@@ -6,8 +6,7 @@ generation: second-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - X
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -22,10 +21,9 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 0
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -34,13 +32,11 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
-
 ## Summary
 
 _No verified summary yet._
 
 ## Source attributions
 
-- **t618**: jconway23, "Need Tires Soon", 2014-02-06. https://www.xterranation.org/index.php?threads/need-tires-soon.4767/
+- **t618**: "Need Tires Soon", 2014-02-06. https://www.xterranation.org/index.php?threads/need-tires-soon.4767/
 

@@ -58,5 +58,5 @@ _Procedure reported by [t179]._
 
 ## Source attributions
 
-- **t179**: GPD605X, "2nd Gen Skid Plans", 2013-09-04. https://www.xterranation.org/index.php?threads/2nd-gen-skid-plans.4029/
+- **t179**: "2nd Gen Skid Plans", 2013-09-04. https://www.xterranation.org/index.php?threads/2nd-gen-skid-plans.4029/
 

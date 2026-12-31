@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -38,16 +38,11 @@ verification:
 
 [Partial] Verify mileage to determine if the owner qualifies for full reimbursement. [t804]
 
-## Specifications
-
-- **Time clause**: 8 years / 70,000 miles [t804] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - Nissan often covers partial reimbursement up to around 100K miles if no class action applies. [t804]
 
 ## Source attributions
 
-- **t804**: Dutch169, "Latest Victim", 2013-07-08. https://www.xterranation.org/index.php?threads/latest-victim.3751/
+- **t804**: "Latest Victim", 2013-07-08. https://www.xterranation.org/index.php?threads/latest-victim.3751/
 

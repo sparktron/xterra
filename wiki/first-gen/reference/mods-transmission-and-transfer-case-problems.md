@@ -5,9 +5,12 @@ title: '[mods] Transmission and transfer case problems'
 generation: first-gen
 category: reference
 applies_to:
-  years: []
+  years:
+  - 2002
+  - 2004
   trims: []
-  engine: []
+  engine:
+  - S/C
   drivetrain: []
 shared_platform:
 - Frontier
@@ -16,22 +19,27 @@ est_time: null
 tools: []
 parts: []
 sources:
+- t1125
 - t1747
 - t2127
-confidence: community-consensus
+- t2185
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 4
+  reviewed_items: 1
+  partial_items: 18
   partial_fields:
+  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
 
 # [mods] Transmission and transfer case problems
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -41,7 +49,11 @@ verification:
 
 [Partial] Swap the 6-speed transmission into place then remove everything bolted behind it. [t1747]
 
-Identify if the transmission is a supercharged or naturally aspirated unit and note that input shafts differ. [t2127]
+The automatic transmissions from supercharged and non-supercharged trucks differ only in input shaft material, and either one works. [t2127]
+
+[Partial] Specifies that the transmission fluid return line connects to the radiator cooler on the passenger side of the vehicle. [t1125]
+
+[Partial] Clarifies that replacing the valve body or entire automatic transmission on 4-speed models (RE4R01A) generally does not necessitate reprogramming of the Transmission Control Module. [t1125]
 
 ## Procedure
 
@@ -52,24 +64,69 @@ Identify if the transmission is a supercharged or naturally aspirated unit and n
 
 _Procedure reported by [t1747]._
 
+<details><summary>Alternate procedure [t1747] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Swap the 6-speed transmission into place.
+2. [Partial] Remove everything bolted behind it, including the transfer case.
+
+</details>
+
+<details><summary>Alternate procedure [t1747] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Swap the 6-speed transmission into place.
+2. [Partial] Remove everything bolted behind it, including the transfer case.
+
+</details>
+
+<details><summary>Alternate procedure [t1747] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Swap the 6-speed transmission into place.
+2. [Partial] Remove everything bolted behind it, including the transfer case.
+
+</details>
+
+<details><summary>Alternate procedure [t1747] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Swap the 6-speed transmission into place.
+2. [Partial] Remove everything bolted behind it, including the transfer case.
+
+</details>
+
 <details><summary>Alternate procedure [t2127] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Identify if the transmission is a supercharged (S/C) or naturally aspirated unit.
 2. Note that while input shafts differ in material, both function correctly.
 
 </details>
 
+## Tips & gotchas
+
+- [Partial] The TCM is located under the dash. [t1125]
+- The return line is on the passenger side. [t1125]
+- [Partial] Reprogramming is typically required only for 2005 and up 5-speed automatic models. [t1125]
+
 ## Diagrams (links only)
 
-- http://i1354.photobucket.com/albums/q688/janderfu/5mt_zps1qzbnavd.jpg [t1747]
+- [Partial] http://i1354.photobucket.com/albums/q688/janderfu/5mt_zps1qzbnavd.jpg [t1747]
 - http://i1354.photobucket.com/albums/q688/janderfu/6mt_zpsi3utxkn8.jpg [t1747]
 - http://i1354.photobucket.com/albums/q688/janderfu/geartrain_zps9wenbndq.jpg [t1747]
 - http://i279.photobucket.com/albums/kk160/jdmser/pathfindertrans004.jpg [t1747]
-- http://www.thenewx.org/forum/showthread.php?t=160042 [t1747]
-- http://www.twinturbo.net/net/viewmsg.aspx?forum=technical&msg_id=1000850 [t1747]
+- [Partial] http://photos.oradat.com/xmaint/RE4R01A%20Test%20Ports.png [t2185]
 
 ## Source attributions
 
-- **t1747**: Prime, "6 speed swap AKA Project Pipedream", 2015-06-14. https://www.xterranation.org/index.php?threads/6-speed-swap-aka-project-pipedream.6959/
-- **t2127**: nail_it_95, "Automatic transmission interchange", 2015-05-28. https://www.xterranation.org/index.php?threads/automatic-transmission-interchange.6906/
+- **t1125**: "Auto transmission questions.", 2023-06-29. https://www.xterranation.org/index.php?threads/auto-transmission-questions.10985/
+- **t1747**: "6 speed swap AKA Project Pipedream", 2015-06-14. https://www.xterranation.org/index.php?threads/6-speed-swap-aka-project-pipedream.6959/
+- **t2127**: "Automatic transmission interchange", 2015-05-28. https://www.xterranation.org/index.php?threads/automatic-transmission-interchange.6906/
+- **t2185**: "Transmission test port", 2013-01-07. https://www.xterranation.org/index.php?threads/transmission-test-port.2768/
 

@@ -46,5 +46,5 @@ verification:
 
 ## Source attributions
 
-- **t3091**: hutchings216, "Threw a code, fuel guage slow?", 2014-07-04. https://www.xterranation.org/index.php?threads/threw-a-code-fuel-guage-slow.5612/
+- **t3091**: "Threw a code, fuel guage slow?", 2014-07-04. https://www.xterranation.org/index.php?threads/threw-a-code-fuel-guage-slow.5612/
 

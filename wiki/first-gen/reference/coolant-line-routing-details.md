@@ -46,5 +46,5 @@ verification:
 
 ## Source attributions
 
-- **t1061**: @Andretti14, "Replacing valve cover gasket", 2024-05-23. https://www.xterranation.org/index.php?threads/replacing-valve-cover-gasket.11184/
+- **t1061**: "Replacing valve cover gasket", 2024-05-23. https://www.xterranation.org/index.php?threads/replacing-valve-cover-gasket.11184/
 

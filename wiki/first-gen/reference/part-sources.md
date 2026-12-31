@@ -5,8 +5,12 @@ title: Part sources and vendors
 generation: first-gen
 category: reference
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2000
+  - 2002
+  - 2004
+  trims:
+  - X
   engine: []
   drivetrain: []
 shared_platform: []
@@ -20,17 +24,28 @@ parts:
   oem_part_no: ''
 - name: NissanPartsDeal.com
   oem_part_no: ''
+- name: Oxygen Sensor
+  oem_part_no: ''
 sources:
 - t1091
+- t1142
+- t1175
+- t1189
+- t1405
 - t1494
+- t1898
+- t2033
+- t2156
+- t2297
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
-  partial_fields: []
+  partial_items: 25
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 6
   pending_safety_values: 0
 ---
 -->
@@ -45,19 +60,88 @@ verification:
 
 Part sources include NissanPartsDeal.com, Courtesy Nissan Parts, Boulder Nissan, auto part sites, and local dealership departments. [t1494]
 
+Identifies specific online retailers and salvage yards as sources for purchasing replacement radiators. [t2033]
+
+[Partial] The custom front bumper cost is estimated at $300.00 US for part sources and vendors. [t1189]
+
+[Partial] Identifies RockAuto as a vendor for all four oxygen sensors and notes Bosch as the original equipment manufacturer. [t2156]
+
+[Partial] RockAuto, Deaver, Alcan, and General Spring KC are recommended vendors for Xterra leaf spring replacement parts. [t1142]
+
+PPE and White Knuckle sponsor the forum, while AC sliders come from Shrockworks and TrailGear requires tedious fabrication of bolt-on mounts. [t1405]
+
+[Partial] Rocky Road Outfitters offers beefy sliders with a good fit and a super slider option featuring a kickout step, backed by a no-questions-asked dent replacement warranty. [t1405]
+
+[Partial] Calmini offers a plain single tube design providing core slider function, while additional features like bends, tubes, kickouts, and plating are primarily aesthetic. [t1405]
+
+[Partial] Submit an oil sample to Blackstone Labs for a $25 test to review results and identify coolant entering the oil system. [t1898]
+
+[Partial] Visit www.maxbore.com to consider having Maxbore bore out the throttle body and install a larger butterfly. [t2297]
+
+[Partial] Access NWP Engineering's website to evaluate and view phenolic spacers as a potential intake modification component. [t2297]
+
 ## Parts
 
 - [Partial] Boulder Nissan Nissan Parts & Accessories Online [t1494]
 - [Partial] Courtesy Nissan Parts [t1494]
 - [Partial] NissanPartsDeal.com [t1494]
+- Oxygen Sensor [t2156]
+
+## Specifications
+
+- **Oil Sample Test Cost**: $25 [t1898] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - Check auto part sites like RockAuto.com or PartSouq, though availability is not guaranteed. [t1494]
 - [Partial] Contact the parts department at local dealerships for advice on fittings and better pricing. [t1494]
+- Rock Auto and Courtesy Parts are recommended for new units. [t2033]
+- PullAPart or similar junkyards offer options for used radiators. [t2033]
+- [Partial] Bosch is identified as the original equipment manufacturer for these sensors. [t2156]
+- RockAuto is a recommended source for replacement leaf springs. [t1142]
+- Deaver and Alcan are manufacturers offering replacement packs or direct contact options. [t1142]
+- General Spring KC provides stock replacements with responsive customer service. [t1142]
+- PPE and White Knuckle are forum sponsors. [t1405]
+- Some users reported issues with PPE during a rear corner group buy event. [t1405]
+- AC sliders are manufactured by Shrockworks. [t1405]
+- TrailGear sliders require fabricating bolt-on mounts, which can be tedious to align perfectly. [t1405]
+- Rocky Road Outfitters sliders are described as beefy with a good fit. [t1405]
+- The super slider option includes a kickout step feature. [t1405]
+- [Partial] Delivery time is approximately 2.5 to 3 weeks after ordering. [t1405]
+- [Partial] Warranty includes replacement of the set if dented, no questions asked. [t1405]
+- Calmini offers a plain single tube design that provides core slider function. [t1405]
+- Additional features like bends, tubes, kickouts, and plating are primarily aesthetic. [t1405]
+- Testing can identify if coolant is entering the oil system. [t1898]
+- [Partial] Maxbore offers professional boring and butterfly upgrades for throttle bodies. [t2297]
+- [Partial] Phenolic spacers are available for enhancing intake performance. [t2297]
+
+## Common mistakes
+
+- The kickout step on the super slider may not extend far enough for some users. [t1405]
+
+## Diagrams (links only)
+
+- [Partial] http://white-knuckleoffroad.com/nissanxterra.htm [t1405]
+- [Partial] http://www.4crawler.com/4x4/ForSale/RockSliderZ.shtml [t1405]
+- [Partial] http://www.4x4parts.com/c-1056965-armor-rock-sliders-xterra.html [t1405]
+- [Partial] http://www.engineeringpp.com/nissan_sliders.html [t1405]
+- [Partial] http://www.shrockworks.com/2000-2004-Xterra-Rock-Sliders-pr-16144.html [t1405]
+- https://www.calmini.com/detail.php?b=1&m=1&t=6&p=430&n= [t1405]
+- [Partial] https://www.calmini.com/detail.php?b=1&m=1&t=6&p=430&n= [t1405]
+- [Partial] https://www.roxfinder.com/storage/gen1skid-first-front.jpg [t1175]
+- [Partial] https://www.roxfinder.com/storage/roxterra-logo.png [t1175]
 
 ## Source attributions
 
-- **t1091**: Muadeeb, "Xterra 101 - Engine Bay (pictorial)", 2013-05-14. https://www.xterranation.org/index.php?threads/xterra-101-engine-bay-pictorial.3417/
+- **t1091**: "Xterra 101 - Engine Bay (pictorial)", 2013-05-14. https://www.xterranation.org/index.php?threads/xterra-101-engine-bay-pictorial.3417/
+- **t1142**: "Broke the Main Leaf spring LR.", 2024-04-14. https://www.xterranation.org/index.php?threads/broke-the-main-leaf-spring-lr.11164/
+- **t1175**: "I Need to find a Skid plate but don’t know where to look!", 2024-07-28. https://www.xterranation.org/index.php?threads/i-need-to-find-a-skid-plate-but-don%E2%80%99t-know-where-to-look.11236/
+- **t1189**: "Another New Front Bumper!", 2016-11-02. https://www.xterranation.org/index.php?threads/another-new-front-bumper.7828/
+- **t1405**: "Sliders", 2016-01-28. https://www.xterranation.org/index.php?threads/sliders.7478/
 - **t1494**: westslope, "How To Find Original Equipment Part Numbers", 2020-05-03. https://www.xterranation.org/index.php?threads/how-to-find-original-equipment-part-numbers.9501/
+- **t1898**: "Oil problem", 2016-07-14. https://www.xterranation.org/index.php?threads/oil-problem.7717/
+- **t2033**: "Where to purchase a new radiator", 2015-01-01. https://www.xterranation.org/index.php?threads/where-to-purchase-a-new-radiator.6327/
+- **t2156**: "Oxygen Sensor Part Numbers and Locations?", 2014-06-11. https://www.xterranation.org/index.php?threads/oxygen-sensor-part-numbers-and-locations.5497/
+- **t2297**: "throttle body", 2014-05-16. https://www.xterranation.org/index.php?threads/throttle-body.5359/
 

@@ -54,5 +54,5 @@ _Procedure reported by [t874]._
 
 ## Source attributions
 
-- **t874**: Xybergeek, "Unknown Rumble", 2012-04-30. https://www.xterranation.org/index.php?threads/unknown-rumble.1520/
+- **t874**: "Unknown Rumble", 2012-04-30. https://www.xterranation.org/index.php?threads/unknown-rumble.1520/
 

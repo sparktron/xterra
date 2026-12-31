@@ -8,7 +8,8 @@ applies_to:
   years: []
   trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform: []
 difficulty: null
 est_time: null
@@ -23,7 +24,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 3
@@ -56,11 +57,6 @@ _Procedure reported by [t1442]._
 - Vice grips (optional) [t1442]
 - Channel lock pliers [t1442]
 
-## Specifications
-
-- **Knob thread size**: M10 x 1.25 [t1442] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - [Partial] Wrap the outer knob in a shop towel or dish rag to prevent scratching. [t1442]
@@ -72,9 +68,9 @@ _Procedure reported by [t1442]._
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/3/3033-acea08c0ed103b59270a7bc080cdfedc.jpg [t1442]
+- [Partial] https://www.xterranation.org/data/attachments/3/3033-acea08c0ed103b59270a7bc080cdfedc.jpg [t1442]
 
 ## Source attributions
 
-- **t1442**: cfvfd12, "4x4 shifter knob", 2012-09-05. https://www.xterranation.org/index.php?threads/4x4-shifter-knob.2194/
+- **t1442**: "4x4 shifter knob", 2012-09-05. https://www.xterranation.org/index.php?threads/4x4-shifter-knob.2194/
 

@@ -21,7 +21,7 @@ sources:
 - t374
 - t423
 - t544
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
@@ -30,12 +30,14 @@ verification:
   - applies_to
   - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
 
 # Tire sizes and fitment limits
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -58,6 +60,8 @@ _Procedure reported by [t544]._
 
 <details><summary>Alternate procedure [t423] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Determine if 305/70R16 is the maximum tire size for stock rims.
 
 </details>
@@ -65,10 +69,6 @@ _Procedure reported by [t544]._
 ## Specifications
 
 - **Max rear tire width**: 285 [t544] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Max tire size (stock height to ~6" lift)**: 285/75 16" [t374] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Max tire size (with ~1" lift)**: ~30" [t374] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Rim diameter size**: 16 inch [t544] ([Unverified] single report)
   - Comparison: owner-reported value.
@@ -81,7 +81,7 @@ _Procedure reported by [t544]._
 
 ## Source attributions
 
-- **t374**: Maxxpags, "Nisstec lift kit", 2022-05-15. https://www.xterranation.org/index.php?threads/nisstec-lift-kit.10622/
-- **t423**: Southpaw, "Very early take on my new setup", 2017-09-28. https://www.xterranation.org/index.php?threads/very-early-take-on-my-new-setup.8231/
-- **t544**: XTERRA2FISH, "Rear end sag", 2021-09-04. https://www.xterranation.org/index.php?threads/rear-end-sag.10241/
+- **t374**: "Nisstec lift kit", 2022-05-15. https://www.xterranation.org/index.php?threads/nisstec-lift-kit.10622/
+- **t423**: "Very early take on my new setup", 2017-09-28. https://www.xterranation.org/index.php?threads/very-early-take-on-my-new-setup.8231/
+- **t544**: "Rear end sag", 2021-09-04. https://www.xterranation.org/index.php?threads/rear-end-sag.10241/
 

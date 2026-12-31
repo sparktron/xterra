@@ -21,7 +21,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 4
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -53,6 +53,8 @@ _Procedure reported by [t1303]._
 
 <details><summary>Alternate procedure [t1303] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Measure the three injectors on Bank 1 with a multimeter.
 2. [Partial] Verify readings are approximately 11.4 and 11.5 ohms.
 
@@ -60,5 +62,5 @@ _Procedure reported by [t1303]._
 
 ## Source attributions
 
-- **t1303**: XGrrl, "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
+- **t1303**: "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
 

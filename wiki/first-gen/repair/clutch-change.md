@@ -6,10 +6,10 @@ generation: first-gen
 category: repair
 applies_to:
   years: []
-  trims:
-  - 4x4
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform: []
 difficulty: null
 est_time: null
@@ -21,11 +21,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 3
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -49,21 +49,11 @@ verification:
 
 _Procedure reported by [t1997]._
 
-## Specifications
-
-- **Stock clutch life**: 70k miles [t1997] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - [Partial] Consider upgrading to a heavy-duty kit if installing a brake controller. [t1997]
 
-## Diagrams (links only)
-
-- http://uploads.tapatalk-cdn.com/20160704/726c0e19debf28a41dc76407e5f7208d.jpg [t1997]
-- http://uploads.tapatalk-cdn.com/20160704/da88af7d18ea1a6cbf18e89e52ed2c02.jpg [t1997]
-
 ## Source attributions
 
-- **t1997**: mantree, "Clutch change", 2016-07-02. https://www.xterranation.org/index.php?threads/clutch-change.7702/
+- **t1997**: "Clutch change", 2016-07-02. https://www.xterranation.org/index.php?threads/clutch-change.7702/
 

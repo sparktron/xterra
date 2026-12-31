@@ -23,7 +23,7 @@ verification:
   partial_items: 0
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -35,11 +35,6 @@ verification:
 ## Summary
 
 Located at the back of the cabin, this four-wire brown ground plug sits near the center console. [t38]
-
-## Specifications
-
-- **ABS plug wire count**: 4 wires [t38] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

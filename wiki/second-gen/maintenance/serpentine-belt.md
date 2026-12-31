@@ -5,7 +5,8 @@ title: Serpentine belt and tensioner
 generation: second-gen
 category: maintenance
 applies_to:
-  years: []
+  years:
+  - 2010
   trims:
   - OR
   engine: []
@@ -26,14 +27,15 @@ sources:
 - t22
 - t303
 - t359
-confidence: community-consensus
+- t3087
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 7
+  partial_items: 9
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 4
+  withheld_items: 6
   pending_safety_values: 0
 ---
 -->
@@ -42,6 +44,8 @@ verification:
 
 > **Guide for this job:** [Serpentine belt and tensioner](../vehicle/guides/serpentine-belt.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
 
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
+
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
@@ -49,6 +53,8 @@ verification:
 Consider Continental kits for value and note potential differences between aftermarket and OEM tensioner pulleys. [t303]
 
 [Partial] Remove the drive belt from the engine pulleys, then inspect each pulley for side-to-side play. [t359]
+
+[Partial] Determine the appropriate method for cleaning the throttle body assembly, including whether to remove it or clean in place, and verify if an idle relearn is required. [t3087]
 
 ## Procedure
 
@@ -73,12 +79,14 @@ _Procedure reported by [t359]._
 
 - Listen for the operating sound of the throttle valve moving during the 10-second window after turning ignition OFF. [t22]
 - [Partial] Perform this procedure each time the harness connector of the electric throttle control actuator or ECM is disconnected. [t22]
-- Consider Continental kits for value at around $80. [t303]
 - Note that some aftermarket tensioners use a plastic pulley compared to the painted metal OEM version. [t303]
+- Consider performing an idle relearn procedure after completing any throttle body cleaning. [t3087]
+- [Partial] Compare using Seafoam versus standard throttle body cleaner for this service. [t3087]
 
 ## Source attributions
 
-- **t22**: Shiny, "Throttle Bottle Idle Air Re-learn", 2009-01-01. https://www.thenewx.org/threads/throttle-bottle-idle-air-re-learn.14334/
-- **t303**: elcid79, "Tensioner and belt replacement parts?", 2021-01-13. https://www.xterranation.org/index.php?threads/tensioner-and-belt-replacement-parts.9872/
-- **t359**: KaBoom, "High Pitched Noise With Acceleration", 2020-07-10. https://www.xterranation.org/index.php?threads/high-pitched-noise-with-acceleration.9595/
+- **t22**: "Throttle Bottle Idle Air Re-learn", 2009-01-01. https://www.thenewx.org/threads/throttle-bottle-idle-air-re-learn.14334/
+- **t303**: "Tensioner and belt replacement parts?", 2021-01-13. https://www.xterranation.org/index.php?threads/tensioner-and-belt-replacement-parts.9872/
+- **t359**: "High Pitched Noise With Acceleration", 2020-07-10. https://www.xterranation.org/index.php?threads/high-pitched-noise-with-acceleration.9595/
+- **t3087**: "Power loss", 2014-11-13. https://www.xterranation.org/index.php?threads/power-loss.6131/
 

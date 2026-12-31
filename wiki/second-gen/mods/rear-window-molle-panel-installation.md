@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -49,10 +49,9 @@ _Procedure reported by [t243]._
 
 ## Diagrams (links only)
 
-- http://www.xterraperformance.com/2005-2014-Xterra-Rear-Window-Metal-Molle-cover_p_151.html [t243]
-- https://www.xterranation.org/data/attachments/1/1456-5584e2d023bedb9663dbc9b024156c95.jpg [t243]
+- [Partial] http://www.xterraperformance.com/2005-2014-Xterra-Rear-Window-Metal-Molle-cover_p_151.html [t243]
 
 ## Source attributions
 
-- **t243**: Dephep, "MOLLE PANEL, inteior.", 2014-03-08. https://www.xterranation.org/index.php?threads/molle-panel-inteior.4927/
+- **t243**: "MOLLE PANEL, inteior.", 2014-03-08. https://www.xterranation.org/index.php?threads/molle-panel-inteior.4927/
 

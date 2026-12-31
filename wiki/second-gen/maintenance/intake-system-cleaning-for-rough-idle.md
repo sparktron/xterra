@@ -25,11 +25,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 4
+  reviewed_items: 1
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -43,15 +43,6 @@ verification:
 ## Summary
 
 Completely clean and degrease the intake piping, then clean or replace the throttle body. [t514]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Completely clean and degrease the intake piping.
-2. Clean or replace the throttle body to remove carbon buildup.
-
-_Procedure reported by [t514]._
 
 ## Tools
 
@@ -70,5 +61,5 @@ _Procedure reported by [t514]._
 
 ## Source attributions
 
-- **t514**: Taylor Spaulding, "Need Help Diagnosing At Rattle/clank", 2020-01-23. https://www.xterranation.org/index.php?threads/need-help-diagnosing-at-rattle-clank.9340/
+- **t514**: "Need Help Diagnosing At Rattle/clank", 2020-01-23. https://www.xterranation.org/index.php?threads/need-help-diagnosing-at-rattle-clank.9340/
 

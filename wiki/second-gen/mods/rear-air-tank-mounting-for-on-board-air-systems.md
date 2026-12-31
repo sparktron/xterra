@@ -15,7 +15,6 @@ est_time: null
 tools:
 - Drill
 - File
-- Long bolts (~6" length)
 - Lock nuts
 parts:
 - name: CO2 or compressed air tank
@@ -31,7 +30,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -65,7 +64,6 @@ _Procedure reported by [t440]._
 
 - Drill [t440]
 - File [t440]
-- Long bolts (~6" length) [t440]
 - Lock nuts [t440]
 
 ## Parts
@@ -75,5 +73,5 @@ _Procedure reported by [t440]._
 
 ## Source attributions
 
-- **t440**: civicjoe, "Got OBA? - On Board Air", 2012-01-27. https://www.xterranation.org/index.php?threads/got-oba-on-board-air.843/
+- **t440**: "Got OBA? - On Board Air", 2012-01-27. https://www.xterranation.org/index.php?threads/got-oba-on-board-air.843/
 

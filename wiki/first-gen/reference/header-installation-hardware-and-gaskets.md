@@ -23,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -47,11 +47,6 @@ Inspect, flip unused stock manifold studs, replace them with new ones using an E
 
 _Procedure reported by [t2035]._
 
-## Specifications
-
-- **Stud removal socket type**: E10 external torx [t2035] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - Replace every stud removed during installation with a new one. [t2035]
@@ -59,5 +54,5 @@ _Procedure reported by [t2035]._
 
 ## Source attributions
 
-- **t2035**: Pancake81, "Replacing cats and possibly o2's - advice", 2016-04-13. https://www.xterranation.org/index.php?threads/replacing-cats-and-possibly-o2s-advice.7616/
+- **t2035**: "Replacing cats and possibly o2's - advice", 2016-04-13. https://www.xterranation.org/index.php?threads/replacing-cats-and-possibly-o2s-advice.7616/
 

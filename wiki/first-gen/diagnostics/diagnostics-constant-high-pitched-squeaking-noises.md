@@ -77,5 +77,5 @@ _Procedure reported by [t1877]._
 
 ## Source attributions
 
-- **t1877**: robcarync, "Constant High Pitched Squeaking...does yours do that?", 2015-05-09. https://www.xterranation.org/index.php?threads/constant-high-pitched-squeaking-does-yours-do-that.6847/
+- **t1877**: "Constant High Pitched Squeaking...does yours do that?", 2015-05-09. https://www.xterranation.org/index.php?threads/constant-high-pitched-squeaking-does-yours-do-that.6847/
 

@@ -28,10 +28,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -55,20 +55,14 @@ verification:
 
 ## Specifications
 
-- **Brake pad thickness range**: 4 and 5 mm [t498] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Front rotor thickness (minimum)**: 26 mm [t498] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Minimum rotor thickness (general)**: 2 mm [t498] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Price difference (Uncoated vs Coated)**: 58% more [t498] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Raybestos Element3 runout tolerance**: 0.004 or less [t498] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Uncoated Raybestos front rotor runout**: 0.002 or less [t498] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 
-- **t498**: westslope, "Disc Rotor Shopping", 2020-03-30. https://www.xterranation.org/index.php?threads/disc-rotor-shopping.9436/
+- **t498**: "Disc Rotor Shopping", 2020-03-30. https://www.xterranation.org/index.php?threads/disc-rotor-shopping.9436/
 

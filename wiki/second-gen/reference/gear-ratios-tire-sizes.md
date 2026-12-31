@@ -10,17 +10,12 @@ applies_to:
   - 2009
   - 2015
   trims:
-  - Gen 2
-  - LE KC
-  - NISMO KC
+  - OR
   - Offroad
   - Pro4X
   - S
   - SE
-  - SE CC
-  - SE KC
   - X
-  - XE KC
   engine: []
   drivetrain: []
 shared_platform:
@@ -44,6 +39,7 @@ sources:
 - t742
 - t744
 - t748
+- t795
 - t879
 - t881
 - t932
@@ -51,13 +47,13 @@ sources:
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 7
-  partial_items: 40
+  reviewed_items: 8
+  partial_items: 52
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 19
+  withheld_items: 31
   pending_safety_values: 0
 ---
 -->
@@ -98,6 +94,8 @@ The biggest difference between tire sizes is often due to tread depth rather tha
 
 [Partial] Widen the vehicle's stance by 2 to 4 inches total (using a combination of body lift and spacers) [t214]
 
+[Partial] Identify the current front differential gear ratio to determine ARB RD180 low-speed version or standard version compatibility. [t881]
+
 Verify the specific stock size dimensions, noting that tire tread depth is similar to a KO2 and sidewall thickness implications are mostly in the sidewall. [t220]
 
 [Partial] Choose 4.10 gears for 33-inch tires or 4.56 gears for 35-inch tires. [t261]
@@ -112,6 +110,8 @@ Consider tire diameter clearance, gear ratio differences between trims and sizes
 
 [Partial] Check elevation differences, verify accuracy, and apply a 3.6% factor to correct mileage. [t2941]
 
+Identifies the appropriate rear differential gear ratio to maintain performance when upgrading to larger 35-inch tires. [t795]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -122,11 +122,15 @@ _Procedure reported by [t461]._
 
 <details><summary>Alternate procedure [t461] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Locate the gear ratio code (5A, 6M) to determine if you need a C200 or M226 set.
 
 </details>
 
 <details><summary>Alternate procedure [t461] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Match the 4x2 or 4x4 designation to find the specific ratio, noting that C200 gears range from 3.133 to 3.692.
 
@@ -134,11 +138,15 @@ _Procedure reported by [t461]._
 
 <details><summary>Alternate procedure [t461] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Determine the ratio based on whether you have a 4x2 or 4x4 setup, as NISMO uses both C200 and M226 codes.
 
 </details>
 
 <details><summary>Alternate procedure [t932] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount a set of 285/75R16 tires on the suspension with adjustable shocks providing 1.5 inches of lift.
 
@@ -146,11 +154,15 @@ _Procedure reported by [t461]._
 
 <details><summary>Alternate procedure [t932] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount a set of 285/75R16 tires on the suspension with adjustable shocks providing up to 2 inches of lift.
 
 </details>
 
 <details><summary>Alternate procedure [t431] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select the LT265/75R16 size for a 32.1-inch diameter.
 
@@ -158,11 +170,15 @@ _Procedure reported by [t461]._
 
 <details><summary>Alternate procedure [t214] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Widen the vehicle's stance by 2 to 4 inches total (using a combination of body lift and spacers) to compensate for added height.
 
 </details>
 
 <details><summary>Alternate procedure [t220] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Verify the specific stock size dimensions for your vehicle.
 
@@ -170,17 +186,23 @@ _Procedure reported by [t461]._
 
 <details><summary>Alternate procedure [t744] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Note that increasing tire diameter causes the speedometer to read slower than actual ground speed.
 
 </details>
 
 <details><summary>Alternate procedure [t247] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select a 4.56 gear ratio to accommodate larger tires while maintaining performance.
 
 </details>
 
 <details><summary>Alternate procedure [t217] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a minimum 4.10 gear ratio for the front axle when running 35-inch tires.
 
@@ -218,15 +240,9 @@ _Procedure reported by [t461]._
   - Comparison: owner-reported value.
 - **6 Speed Manual Transmission Ratios (Reverse)**: 3.966 [t116] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Actual speed at 65 mph with larger tires**: ~70mph [t744] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Automatic transmission stock gear ratio**: 3.36 [t261] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Current rear tire size (Factory S wheels)**: 265/75/R16 [t748] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Factory gear ratio for 3.13 setup**: 3.13 (ratio) [t222] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Factory gear ratio for standard Off-Road automatic**: 3.36 (ratio) [t222] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Front Differential R180A Axle Shaft Spline Count**: 27 [t116] (Claude-reviewed)
   - Comparison: owner-reported value.
@@ -264,6 +280,8 @@ _Procedure reported by [t461]._
   - Comparison: owner-reported value.
 - **Rear differential gear ratio**: 3.13 [t879] ([Unverified] single report)
   - Comparison: owner-reported value.
+- **Rear differential gear ratio**: 4.10 [t795] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear Gear Ratio (Titan)**: 4:10 [t217] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Rear tire size (Titan wheels)**: 285/65/R18 [t748] ([Unverified] single report)
@@ -274,31 +292,15 @@ _Procedure reported by [t461]._
   - Comparison: owner-reported value.
 - **Rear wheel width with Titan tires (Lifted)**: 39" [t748] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Rear wheel width with Titan tires (Unlifted)**: 37" [t748] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Recommended Gear Ratio for Large Tires**: 4.56 [t247] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Speedo error at 60 mph with larger tires**: ~5mph slow [t744] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Tire Size**: 285 75 16 [t932] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tire size: Alternative narrow option for same diameter**: 33" (diameter) [t222] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tire size: Common current setup on S trim**: 265/75R16 [t222] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tire size: Heavier Mudstar M/T alternative**: 285/65R16 [t222] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tire size: Narrower alternative to 285**: 255/85r16 [t222] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tire size: Previous Geolander setup**: 265/70r16 [t222] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Tire tread depth**: similar to KO2 [t220] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Transfercase TX15B High Range Ratio**: 1:1 [t116] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Transfercase TX15B Low Range Ratio**: 2.625:1 [t116] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Typical winter gas MPG drop**: 2-3 mpg [t2941] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -320,11 +322,15 @@ _Procedure reported by [t461]._
 - [Partial] Consider this a baseline if you plan to upgrade the rear axle with an M205 from an Off-Road model. [t879]
 - A wider stance may help stabilize the vehicle in extreme off-camber situations. [t214]
 - The rear live axle gains tire clearance when using a spacer, whereas the front independent suspension loses bump steer and swings through a wider arc. [t214]
+- The ARB RD180 low-speed version is specifically designed for 3.69 gearing and up. [t881]
+- [Partial] Standard versions are available in 3.54 gearing and down, which may require checking compatibility with 6-speed models. [t881]
 - Keep 3.36 gears if staying with stock tire size and not adding significant weight. [t261]
 - Consider that a 1-inch increase in tire diameter provides only about half an inch of additional clearance. [t222]
 - Note the difference between starting with a 265/70R16 versus a 265/75R16 when upgrading to a wider size. [t222]
 - Check elevation differences when comparing fuel economy. [t2941]
 - Verify if the display reading is accurate or calculate actual mileage. [t2941]
+- Rugged Rocks is a recommended source for ordering these gear sets. [t795]
+- Carrying a spare set of front CV axles is advised as insurance when running large tires. [t795]
 
 ## Common mistakes
 
@@ -333,21 +339,22 @@ _Procedure reported by [t461]._
 
 ## Source attributions
 
-- **t116**: TerryD, "Driveline Tech Info", 2019-08-12. https://www.xterranation.org/index.php?threads/driveline-tech-info.8974/
-- **t214**: snoborderphx, "Wheel Spacers Overview: Hub/Lug/Wheel-Centric", 2015-04-07. https://www.xterranation.org/index.php?threads/wheel-spacers-overview-hub-lug-wheel-centric.6706/
-- **t217**: AdventureRider81, "Members running 35" tires", 2019-08-09. https://www.xterranation.org/index.php?threads/members-running-35-tires.8966/
-- **t220**: gta6198, "BFG KO2 T/A or Toyo Open Country AT3?", 2021-01-20. https://www.xterranation.org/index.php?threads/bfg-ko2-t-a-or-toyo-open-country-at3.9885/
-- **t222**: 5am, "3.13 Gear Ratio And 33" Tire", 2020-03-02. https://www.xterranation.org/index.php?threads/3-13-gear-ratio-and-33-tire.9412/
+- **t116**: "Driveline Tech Info", 2019-08-12. https://www.xterranation.org/index.php?threads/driveline-tech-info.8974/
+- **t214**: "Wheel Spacers Overview: Hub/Lug/Wheel-Centric", 2015-04-07. https://www.xterranation.org/index.php?threads/wheel-spacers-overview-hub-lug-wheel-centric.6706/
+- **t217**: "Members running 35" tires", 2019-08-09. https://www.xterranation.org/index.php?threads/members-running-35-tires.8966/
+- **t220**: "BFG KO2 T/A or Toyo Open Country AT3?", 2021-01-20. https://www.xterranation.org/index.php?threads/bfg-ko2-t-a-or-toyo-open-country-at3.9885/
+- **t222**: "3.13 Gear Ratio And 33" Tire", 2020-03-02. https://www.xterranation.org/index.php?threads/3-13-gear-ratio-and-33-tire.9412/
 - **t247**: Prime, "Complete Front & Rear Titan Swap", 2021-03-01. https://www.xterranation.org/index.php?threads/complete-front-rear-titan-swap.9928/
-- **t261**: Brunnie, "Can It Really Be This Simple?", 2020-01-30. https://www.xterranation.org/index.php?threads/can-it-really-be-this-simple.9359/
-- **t431**: Levi_Xterra, "Experience with Cooper Tires??", 2014-03-16. https://www.xterranation.org/index.php?threads/experience-with-cooper-tires.4977/
+- **t261**: "Can It Really Be This Simple?", 2020-01-30. https://www.xterranation.org/index.php?threads/can-it-really-be-this-simple.9359/
+- **t431**: "Experience with Cooper Tires??", 2014-03-16. https://www.xterranation.org/index.php?threads/experience-with-cooper-tires.4977/
 - **t461**: Trexx, "C200 Gear Info For Titan Swap", 2012-05-23. https://www.xterranation.org/index.php?threads/c200-gear-info-for-titan-swap.1657/
-- **t623**: sleeper00, "35's are a Go!", 2012-03-25. https://www.xterranation.org/index.php?threads/35s-are-a-go.1295/
-- **t742**: Airmapper, "Tire Time", 2013-01-05. https://www.xterranation.org/index.php?threads/tire-time.2742/
-- **t744**: gunna15, "Ordering new tires today.....", 2012-11-28. https://www.xterranation.org/index.php?threads/ordering-new-tires-today.2539/
-- **t748**: Deltaphi216, "titan 6 spoke 18" wheels on a 2nd gen Xterra", 2011-12-12. https://www.xterranation.org/index.php?threads/titan-6-spoke-18-wheels-on-a-2nd-gen-xterra.531/
-- **t879**: gorillamel, "Posi-traction", 2012-06-14. https://www.xterranation.org/index.php?threads/posi-traction.1798/
-- **t881**: Ron ap Rhys, "ARB Locker for the R180", 2012-02-01. https://www.xterranation.org/index.php?threads/arb-locker-for-the-r180.882/
-- **t932**: tommyboy, "2" Lift, (Spacers and AAL)", 2011-10-27. https://www.xterranation.org/index.php?threads/2-lift-spacers-and-aal.29/
-- **t2941**: njnewb, "Mpg dropped dramatically", 2017-02-07. https://www.xterranation.org/index.php?threads/mpg-dropped-dramatically.8002/
+- **t623**: "35's are a Go!", 2012-03-25. https://www.xterranation.org/index.php?threads/35s-are-a-go.1295/
+- **t742**: "Tire Time", 2013-01-05. https://www.xterranation.org/index.php?threads/tire-time.2742/
+- **t744**: "Ordering new tires today.....", 2012-11-28. https://www.xterranation.org/index.php?threads/ordering-new-tires-today.2539/
+- **t748**: "titan 6 spoke 18" wheels on a 2nd gen Xterra", 2011-12-12. https://www.xterranation.org/index.php?threads/titan-6-spoke-18-wheels-on-a-2nd-gen-xterra.531/
+- **t795**: "Gears & CVs", 2014-03-26. https://www.xterranation.org/index.php?threads/gears-cvs.5053/
+- **t879**: "Posi-traction", 2012-06-14. https://www.xterranation.org/index.php?threads/posi-traction.1798/
+- **t881**: "ARB Locker for the R180", 2012-02-01. https://www.xterranation.org/index.php?threads/arb-locker-for-the-r180.882/
+- **t932**: "2" Lift, (Spacers and AAL)", 2011-10-27. https://www.xterranation.org/index.php?threads/2-lift-spacers-and-aal.29/
+- **t2941**: "Mpg dropped dramatically", 2017-02-07. https://www.xterranation.org/index.php?threads/mpg-dropped-dramatically.8002/
 

@@ -40,5 +40,5 @@ verification:
 
 ## Source attributions
 
-- **t265**: eddieb, "Another titan swap", 2014-08-02. https://www.xterranation.org/index.php?threads/another-titan-swap.5743/
+- **t265**: "Another titan swap", 2014-08-02. https://www.xterranation.org/index.php?threads/another-titan-swap.5743/
 

@@ -26,10 +26,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -43,17 +43,6 @@ verification:
 ## Summary
 
 [Partial] Replace the stock air filter with a K&N performance filter, swap out the factory intake tube for a mandrel-bent one, remove the original inlet to install a larger diameter version, then construct and mount an aftermarket or custom snorkel assembly. [t997]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Replace the stock air filter with a K&N performance filter.
-2. Swap out the factory intake tube connecting the air box to the engine for a mandrel-bent tube of similar interior diameter.
-3. Remove the original air inlet on the air box and install a larger interior diameter inlet tube in its place.
-4. Construct and mount an aftermarket or custom snorkel assembly.
-
-_Procedure reported by [t997]._
 
 ## Parts
 

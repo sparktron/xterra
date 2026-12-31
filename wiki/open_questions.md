@@ -3,9 +3,24 @@
 
 These facts need a confirmed generation or a matching job from the closed topic list.
 
-- t442 "2nd Gen seat brackets": First-gen Xterra Corbeau bracket fitment notes. Reason: it would go to the Second generation (N50), 2005-2015 but its title names the First generation (WD22), 2000-2004. (https://www.xterranation.org/index.php?threads/2nd-gen-seat-brackets.5299/)
-- t1278 "ABS codes and how to pull 'em": Reference. Reason: its source is First generation (WD22), 2000-2004 but its model years are only Second generation (N50), 2005-2015. (https://www.xterranation.org/index.php?threads/abs-codes-and-how-to-pull-em.1644/)
-- t1222 "2nd Gen seat swap to Gen 1": Swapping 2nd gen seats onto 1st gen frames. Reason: it would go to the First generation (WD22), 2000-2004 but its title names the Second generation (N50), 2005-2015. (https://www.xterranation.org/index.php?threads/2nd-gen-seat-swap-to-gen-1.5171/)
+- t383 f1818. Reason: its source is Second generation (N50), 2005-2015 but its model years are only First generation (WD22), 2000-2004.
+- t383 f1819. Reason: its source is Second generation (N50), 2005-2015 but its model years are only First generation (WD22), 2000-2004.
+- t383 f1820. Reason: its source is Second generation (N50), 2005-2015 but its model years are only First generation (WD22), 2000-2004.
+- t383 f1821. Reason: its source is Second generation (N50), 2005-2015 but its model years are only First generation (WD22), 2000-2004.
+- t383 f1822. Reason: its source is Second generation (N50), 2005-2015 but its model years are only First generation (WD22), 2000-2004.
+- t442 f1827. Reason: it would go to the Second generation (N50), 2005-2015 but its title names the First generation (WD22), 2000-2004.
+- t1278 f2191. Reason: its source is First generation (WD22), 2000-2004 but its model years are only Second generation (N50), 2005-2015.
+- t1222 f2360. Reason: it would go to the First generation (WD22), 2000-2004 but its title names the Second generation (N50), 2005-2015.
+- t1178 f2533. Reason: its source is First generation (WD22), 2000-2004 but its model years are only Second generation (N50), 2005-2015.
+- t949 f3564. Reason: it would go to the Second generation (N50), 2005-2015 but its title names the First generation (WD22), 2000-2004.
+- t1577 f3814. Reason: it would go to the First generation (WD22), 2000-2004 but its title names the Second generation (N50), 2005-2015.
+- t2214 f3968. Reason: it would go to the First generation (WD22), 2000-2004 but its title names the Second generation (N50), 2005-2015.
+- t2102 f4162. Reason: it would go to the First generation (WD22), 2000-2004 but its title names the Second generation (N50), 2005-2015.
+- t2261 f4193. Reason: it would go to the First generation (WD22), 2000-2004 but its title names the Second generation (N50), 2005-2015.
+- t2135 f4397. Reason: its source is First generation (WD22), 2000-2004 but its model years are only Second generation (N50), 2005-2015.
+- t1216 f4829. Reason: it would go to the First generation (WD22), 2000-2004 but its title names the Second generation (N50), 2005-2015.
+- t2204 f5116. Reason: it would go to the First generation (WD22), 2000-2004 but its title names the Second generation (N50), 2005-2015.
+- t2198 f5549. Reason: it would go to the First generation (WD22), 2000-2004 but its title names the Second generation (N50), 2005-2015.
 
 ## Blocked sources (all generations)
 

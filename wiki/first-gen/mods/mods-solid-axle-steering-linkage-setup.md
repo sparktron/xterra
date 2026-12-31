@@ -26,10 +26,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 6
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -59,11 +59,6 @@ _Procedure reported by [t1476]._
 - [Partial] Heavy Duty Rod Ends [t1476]
 - Toyota Arm, Aftermarket [t1476]
 
-## Specifications
-
-- **Joint Size**: 1/2 ton [t1476] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - [Partial] Make a custom tie rod bar and drag link if standard parts do not fit. [t1476]
@@ -71,5 +66,5 @@ _Procedure reported by [t1476]._
 
 ## Source attributions
 
-- **t1476**: ChiXterra, "SAS'ing", 2012-03-26. https://www.xterranation.org/index.php?threads/sasing.1307/
+- **t1476**: "SAS'ing", 2012-03-26. https://www.xterranation.org/index.php?threads/sasing.1307/
 

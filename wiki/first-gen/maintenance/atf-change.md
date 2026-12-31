@@ -5,8 +5,10 @@ title: Automatic transmission fluid change
 generation: first-gen
 category: maintenance
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2000
+  trims:
+  - SE
   engine: []
   drivetrain: []
 shared_platform: []
@@ -16,16 +18,24 @@ tools: []
 parts:
 - name: In-line transmission filter
   oem_part_no: ''
+- name: Self-sealing pan bolts
+  oem_part_no: ''
+- name: Synthetic transmission fluid
+  oem_part_no: ''
+- name: Transmission pan gasket
+  oem_part_no: ''
 sources:
 - t2001
+- t2004
+- t2176
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 4
+  reviewed_items: 2
+  partial_items: 10
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -42,6 +52,14 @@ Drain old fluid, drive briefly, then repeat drain and fill two more times. [t200
 
 [Partial] Install an in-line transmission filter into the fluid line, then fill with new fluid. [t2001]
 
+[Partial] Drains the automatic transmission to clean the internal filter screen and replaces the original pan bolts with new self-sealing ones to prevent leaks. [t2004]
+
+## Symptoms / When you need this
+
+- Transmission fluid leaking from the underside due to loosened pan bolts [t2004]
+- [Partial] Delay in shifting into correct gears [t2176]
+- [Partial] Power loss under load [t2176]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -54,6 +72,8 @@ _Procedure reported by [t2001]._
 
 <details><summary>Alternate procedure [t2001] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install an in-line filter into the fluid line.
 2. [Partial] Fill with new fluid and run the vehicle to check for leaks.
 
@@ -62,6 +82,9 @@ _Procedure reported by [t2001]._
 ## Parts
 
 - In-line transmission filter: Approximately $30.00 [t2001]
+- Self-sealing pan bolts [t2004]
+- Synthetic transmission fluid [t2176]
+- Transmission pan gasket [t2004]
 
 ## Tips & gotchas
 
@@ -69,8 +92,12 @@ _Procedure reported by [t2001]._
 - Perform multiple cycles rather than one large flush to gently replace fluid without causing issues in older transmissions. [t2001]
 - The stock unit is described as more of a screen than a true filter. [t2001]
 - An in-line filter provides peace of mind and is easy to add for long-term ownership. [t2001]
+- The internal component is a screen rather than a replaceable filter element. [t2004]
+- [Partial] Distinguish between a drain and fill versus a full flush when evaluating recent service history. [t2176]
 
 ## Source attributions
 
-- **t2001**: Rhaas, "Automatic Transmission fluid flush and change.", 2016-05-09. https://www.xterranation.org/index.php?threads/automatic-transmission-fluid-flush-and-change.7644/
+- **t2001**: "Automatic Transmission fluid flush and change.", 2016-05-09. https://www.xterranation.org/index.php?threads/automatic-transmission-fluid-flush-and-change.7644/
+- **t2004**: "Changing tranny pan gasket-what else should I do?", 2016-04-19. https://www.xterranation.org/index.php?threads/changing-tranny-pan-gasket-what-else-should-i-do.7623/
+- **t2176**: "Power loss", 2015-02-05. https://www.xterranation.org/index.php?threads/power-loss.6461/
 

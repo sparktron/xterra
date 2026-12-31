@@ -24,7 +24,7 @@ verification:
   partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -60,5 +60,5 @@ _Procedure reported by [t218]._
 
 ## Source attributions
 
-- **t218**: xyoverland, "How many miles on a set of tires before replacing one becomes needing to replace two due to wear?", 2021-07-12. https://www.xterranation.org/index.php?threads/how-many-miles-on-a-set-of-tires-before-replacing-one-becomes-needing-to-replace-two-due-to-wear.10161/
+- **t218**: "How many miles on a set of tires before replacing one becomes needing to replace two due to wear?", 2021-07-12. https://www.xterranation.org/index.php?threads/how-many-miles-on-a-set-of-tires-before-replacing-one-becomes-needing-to-replace-two-due-to-wear.10161/
 

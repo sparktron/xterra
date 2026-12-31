@@ -5,25 +5,38 @@ title: Solid axle swap (SAS)
 generation: first-gen
 category: mods
 applies_to:
-  years: []
+  years:
+  - 2000
+  - 2002
+  - 2004
   trims:
-  - D30
-  - Diamond
   - SE
   - X
   engine: []
   drivetrain: []
 shared_platform:
 - Frontier
-difficulty: null
+difficulty: 5
 est_time: null
-tools: []
+tools:
+- Welding equipment for link and coil mounts
+- Cutting tools for tubing modification
 parts:
 - name: '''88 Grand Wagoneer D44 axle'
   oem_part_no: ''
 - name: 3-Link Suspension
   oem_part_no: ''
+- name: 4x4parts T-case gears
+  oem_part_no: ''
+- name: Alcan springs
+  oem_part_no: ''
+- name: ARB rear locker
+  oem_part_no: ''
+- name: Atom 9 H233b spool
+  oem_part_no: ''
 - name: Axle
+  oem_part_no: ''
+- name: Axle Assembly
   oem_part_no: ''
 - name: Balanced Tires
   oem_part_no: ''
@@ -33,23 +46,53 @@ parts:
   oem_part_no: ''
 - name: Body Lift
   oem_part_no: ''
+- name: Bonnet Motorsports Hanger Kit
+  oem_part_no: ''
 - name: Bonney motor sports spring kit
+  oem_part_no: ''
+- name: Brake Calipers (Grand Wagoneer)
   oem_part_no: ''
 - name: Brake Line Adapters
   oem_part_no: ''
+- name: Carrier with gears
+  oem_part_no: 4.88s
+- name: Chevy 14-Bolt Corporate Axle
+  oem_part_no: ''
 - name: Chevy Knuckles (optional)
+  oem_part_no: ''
+- name: Chromoly Axles
   oem_part_no: ''
 - name: Coilover Shocks
   oem_part_no: ''
 - name: Coilovers
   oem_part_no: ''
+- name: Coilovers
+  oem_part_no: ''
 - name: Custom Gearing
+  oem_part_no: ''
+- name: Dana 44 Axle
+  oem_part_no: ''
+- name: Dana 44 Axle (Vacuum disconnect)
+  oem_part_no: ''
+- name: Dana 44 Front Axle
+  oem_part_no: ''
+- name: Dana 44 Gear Ratio
+  oem_part_no: ''
+- name: Dana 44 rear axle
   oem_part_no: ''
 - name: Dodge Ram 1500 Master Cylinder
   oem_part_no: ''
 - name: Donor Axle Parts
   oem_part_no: ''
+- name: Double cardon joint
+  oem_part_no: 1310 spicer
 - name: Fish plate
+  oem_part_no: ''
+- name: Ford 8.8 rear axle
+  oem_part_no: ''
+- name: Ford 9-Inch Rear Axle
+  oem_part_no: ''
+- name: Ford 9-inch rear axle
   oem_part_no: ''
 - name: Ford High Pinion D44 Axle
   oem_part_no: ''
@@ -59,17 +102,29 @@ parts:
   oem_part_no: ''
 - name: Front Driveshaft Adapter Plate
   oem_part_no: ''
+- name: GM 14Bolt spindles
+  oem_part_no: ''
+- name: High Pinion Dana 30 (HP D30)
+  oem_part_no: ''
+- name: Isuzu Rodeo rear axle
+  oem_part_no: ''
 - name: Jeep XJ front double cardan driveshaft (optional)
   oem_part_no: ''
 - name: Larger Tires (35+ inches)
   oem_part_no: ''
 - name: Leaf Springs
   oem_part_no: ''
+- name: Leaf Springs
+  oem_part_no: RS44044
 - name: Leaf Springs (optional rear or front)
   oem_part_no: ''
 - name: Leaf Springs (Optional)
   oem_part_no: ''
 - name: Longer Control Arms
+  oem_part_no: ''
+- name: Master Cylinder
+  oem_part_no: ''
+- name: Master cylinder
   oem_part_no: ''
 - name: Non-ABS yoke
   oem_part_no: ''
@@ -81,6 +136,8 @@ parts:
   oem_part_no: ''
 - name: Rancho RS44044 leaf springs
   oem_part_no: ''
+- name: Rancho RS44044 Springs
+  oem_part_no: RS44044
 - name: Rear Axle
   oem_part_no: ''
 - name: Rear Differential Housing
@@ -93,51 +150,93 @@ parts:
   oem_part_no: ''
 - name: Retubed rear driveshaft
   oem_part_no: ''
+- name: Ring and Pinion Set
+  oem_part_no: ''
+- name: Ruffstuff Specialties hubs
+  oem_part_no: ''
 - name: Shock hoop
   oem_part_no: ''
+- name: Shock Towers
+  oem_part_no: ''
+- name: Shocks
+  oem_part_no: '5125'
 - name: Solid Axle (e.g., Dana 44, H233b)
   oem_part_no: ''
 - name: Solid Axle (Ford D44 common)
   oem_part_no: ''
 - name: Solid Front Axle
   oem_part_no: ''
+- name: Solid Front Axle
+  oem_part_no: ''
+- name: Solid Front Axle
+  oem_part_no: ''
+- name: Source vehicle for joint
+  oem_part_no: ''
 - name: Stabilizer Bar
+  oem_part_no: ''
+- name: Steering box with forward-facing pitman arm
   oem_part_no: ''
 - name: Steering knuckle
   oem_part_no: ''
-- name: Suspension Mounts
+- name: Stock pitman arm
   oem_part_no: ''
-- name: Torsion Bars
+- name: Suspension Mounts
   oem_part_no: ''
 - name: Track bar bracket
   oem_part_no: ''
 - name: Transfer Case
   oem_part_no: ''
+- name: Vacuum Disconnect Avoidance
+  oem_part_no: ''
+- name: Waggy Dana 44
+  oem_part_no: ''
+- name: Yota Rear Axle
+  oem_part_no: ''
+- name: Yukon Gear and Axle shaft
+  oem_part_no: ''
 - name: Yukon manual locking hubs
   oem_part_no: ''
 sources:
+- t1062
 - t1237
 - t1238
 - t1242
+- t1248
+- t1249
+- t1251
 - t1277
+- t1462
+- t1465
+- t1466
+- t1467
+- t1468
+- t1470
 - t1471
 - t1472
 - t1474
+- t1475
 - t1476
 - t1477
 - t1481
+- t1679
+- t1837
+- t2093
 - t2165
+- t2180
+- t2188
+- t2189
 - t2278
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 88
+  partial_items: 241
   partial_fields:
   - applies_to
+  - difficulty
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 52
+  withheld_items: 122
   pending_safety_values: 0
 ---
 -->
@@ -145,6 +244,8 @@ verification:
 # Solid axle swap (SAS)
 
 > **Guide for this job:** [Solid axle swap (SAS)](../vehicle/guides/solid-axle-swap.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -260,7 +361,113 @@ Consider a Boonymotorsports hanger kit for the front leaf spring application. [t
 
 [Partial] Link the rear suspension instead of using radius arms for a different setup. [t1238]
 
+[Partial] Install the stock pitman arm on the steering system and ream it out to accommodate a larger tie rod. [t1462]
+
+Retain the stock front axle and shaft, then add a double cardon joint 1310 spicer to the transfer case side of the driveshaft. [t1462]
+
+[Partial] Install 4x4 lift shackles and an AAL kit to achieve a total 4" rear lift, keeping the setup stock for 33-inch tires. [t1462]
+
+[Partial] Source a Dana 44 rear axle without an existing carrier and install a carrier pre-equipped with the desired gear ratio. [t1462]
+
+[Partial] Compares Wagoneer D44 axle widths to stock Xterra dimensions, noting that the narrower Wagoneer often requires wheel spacers while wider custom axles may not. [t1679]
+
+[Partial] Describes a strategy for performing a Solid Axle Swap where the stock rear axle is retained and upgraded, allowing for a progressive build that maintains daily drivability before full conversion. [t1837]
+
+Recommends using a Dana 44 axle from an 80-85 Wagoneer while specifically excluding units with vacuum disconnects found in the '83-'85 range. [t2188]
+
+Advises matching ring and pinion gears between the new D44 front and stock H233b rear, noting that small differences are acceptable but large gaps should be avoided. [t2188]
+
+[Partial] Suggests replacing the stock H233b rear axle with a Ford 9-inch, Yota, or Chevy 14-bolt when running 37-inch tires to improve strength and cost-effectiveness. [t2188]
+
+[Partial] Warns that narrowing a Dana 44 axle increases costs and complicates future repairs, as broken shafts require custom cutting and resplining rather than simple replacement. [t2188]
+
+Highlights the newer Jeep JK D44 axle as a wider alternative to standard D30 or D44 units, offering ready-to-install options with minor modifications. [t2188]
+
+[Partial] A Solid Axle Swap requires two 2-inch spacers to align the approximately 59-inch Toyota axle with a 63-inch rear track width. [t1465]
+
+[Partial] Cut, flip, and weld passenger side drop axles to reposition the third member for driver side drive while rotating knuckles. [t1465]
+
+[Partial] Selects a high pinion Dana 44 front axle from a 1979 Ford F-250 and a semi-float Ford 9-inch rear axle from a 1979 Bronco for a solid axle swap. This configuration provides robust options for ring and pinions, lockers, and larger drum brakes compared to stock Nissan components. [t1466]
+
+[Partial] Outlines options for front and rear locking differentials, including electronic, air, and lunchbox styles. Recommends Warn lockouts and specific locker brands like Detroit, Yukon, ARB, Eaton, and USA Standard. [t1466]
+
+Specifies the use of Rubicon Express 2.5-inch lift YJ leaf springs to accommodate a stiffer setup balanced by an engine swap. [t1466]
+
+[Partial] Describes salvaging single-cylinder front calipers from the donor vehicle, rebuilding seized units, and using 11-inch rotors with Carquest pads for adequate stopping power. [t1466]
+
+Compares rear disc brake conversion using 1980s Chevy calipers against rebuilding the large stock drums. Notes that disc conversion requires a new master cylinder and proportioning valve. [t1466]
+
+Details a steering configuration using Complete Offroad tie-rod kits for Dana 44 axles, including DOM tubing and TRE components. Includes a high steer bracket with a 10-degree incline on the passenger side. [t1466]
+
+Recommends selecting a differential cover compatible with the reverse rotation of the Ford D44, specifically noting Solid Nodular Iron covers as an option. [t1466]
+
+[Partial] Identifies the need for universal shock hoops and master overhaul kits to replace seals, races, and bearings on aged axles. Includes budgeting for front driveshafts. [t1466]
+
+[Partial] Outlines a modification strategy to upgrade the H233b rear end with a 35-spline chromoly spool, Dana60 shafts, and GM 14Bolt hubs for increased strength. [t1062]
+
+[Partial] This job swaps a Dana 44 solid axle using Grand Wagoneer parts, including RS44044 springs and 1.5" drag link tubes for 37" tires. [t1251]
+
+This solid axle swap details a build using specific brake calipers, shocks, and leaf springs that accommodates 33-inch tires with smooth highway cruising. [t1468]
+
+[Partial] This steering modification reduces bump steer by aligning steering links at the same angle in a solid axle swap. [t1468]
+
+Recommends specific front axle choices based on intended tire size, noting that a D30 High Pinion suits 35-inch tires while larger tires require a Dana 44 or bigger for durability. [t1467]
+
+Converts the front end to a solid axle configuration using Alcan springs mounted over the axle, while retaining a spring-under rear setup. [t1248]
+
+[Partial] Upgrades the transfer case using 4x4parts gears to achieve a specific gear reduction for off-road performance. [t1248]
+
+[Partial] Replaces the standard steering box with one featuring a forward-facing pitman arm to optimize drag link angles and clearances during solid axle swaps. [t1249]
+
+[Partial] Mount the axle, measure flange distances and suspension travel, record U-joint sizes, then provide specifications for custom driveshaft fabrication. [t1470]
+
+Discusses swapping the stock H233B rear axle with Ford 9-inch or 8.8 units to gain access to cheaper lockers, gears, and disc brake options. [t2180]
+
+Identifies the Isuzu Rodeo rear axle as a viable, easy-to-install replacement that includes disc brakes. [t2180]
+
+Highlights the undermatched nature of the stock independent front suspension steering system when paired with 35-inch tires, recommending a solid axle swap for this tire size. [t2093]
+
+## Symptoms / When you need this
+
+- Planning a solid axle swap requiring specific axle selection [t2188]
+- [Partial] Need to select compatible gear ratios for a mixed axle setup [t2188]
+- [Partial] Planning to run large 37-inch tires requiring stronger rear axle support [t2188]
+- [Partial] Seeking a wider axle option with readily available parts for a SAS build [t2188]
+- Jammed tie rods [t1251]
+- Alignment issues [t1251]
+- [Partial] Frequent wheel bearing failures requiring annual repacking [t1251]
+- [Partial] Desire for improved off-road capability and ride quality over independent front suspension [t1468]
+- Need for increased axle strength over stock IFS [t1467]
+- [Partial] Requirement to run larger off-road tires (35-inch or greater) [t1467]
+- Drag link angled backwards after moving axle forward [t1249]
+- Close clearance between drag link and tie rod bar [t1249]
+- [Partial] Desire for stronger axle components than stock H233B [t2180]
+- [Partial] Need for more affordable aftermarket parts like lockers and disc brakes [t2180]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Mount the new axle assembly in its final position.
+2. Measure the distance from the pinion flange to the transfer case output flange.
+3. Articulate the suspension fully in both directions to determine maximum length requirements.
+4. Record U-joint sizes along with the measured lengths.
+5. Provide all measurements and specifications to a professional driveline shop for custom fabrication.
+
+_Procedure reported by [t1470]._
+
+<details><summary>Alternate procedure [t1465] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Cut the axle housing to separate the long and short sides.
+2. Flip the housing sections to reposition the third member from passenger side to driver side.
+3. [Partial] Weld the housing back together ensuring correct alignment.
+4. Rotate the knuckles to match the new orientation.
+
+</details>
+
+<details><summary>Alternate procedure [t1474] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
@@ -268,9 +475,11 @@ Consider a Boonymotorsports hanger kit for the front leaf spring application. [t
 2. Fit Reid Racing steering knuckles to the new setup.
 3. Mount chromoly axle shafts with 5.57 or 5.85 gear ratios and 35-spline stub shafts.
 
-_Procedure reported by [t1474]._
+</details>
 
 <details><summary>Alternate procedure [t1242] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the ABS box to eliminate air trapping and free up engine bay space.
 2. [Partial] Hard tube directly from the master cylinder to the front brakes using 3/16-inch lines.
@@ -279,12 +488,16 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t2278] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Swap the front suspension to a solid axle setup.
 2. [Partial] Select an engine that fits within the vehicle's size constraints.
 
 </details>
 
 <details><summary>Alternate procedure [t2165] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a Cummins 4BT engine into the vehicle.
 2. Add a solid axle swap (SAS) to handle increased power.
@@ -293,12 +506,16 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1277] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Identify an 80s Wagoneer front or rear axle as the common replacement part.
 2. Visit a dedicated website for first-generation Xterra SAS information.
 
 </details>
 
 <details><summary>Alternate procedure [t1476] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Swap the front and rear axles with Ford units to match gearing.
 2. [Partial] Install a 3-link or 4-link suspension system at the rear, optionally adding a panhard bar from a Wagoneer, Bronco, or F250.
@@ -307,12 +524,16 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1476] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select a Ford high pinion D44 front axle as the base component.
 2. Mix and match additional parts to suit specific customer requirements.
 
 </details>
 
 <details><summary>Alternate procedure [t1481] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the existing independent front suspension components.
 2. [Partial] Install a solid front axle assembly in place of the IFS.
@@ -321,12 +542,16 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1471] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Swap the front independent suspension for a solid rear-style axle.
 2. Customize ride height by adjusting coilovers, leaf springs, or spacers to desired levels.
 
 </details>
 
 <details><summary>Alternate procedure [t1477] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Invert the rear differential housing to use on the front.
 2. Replace the front axle with parts from a donor vehicle.
@@ -335,12 +560,16 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install J E Reel custom driveshafts to connect the front and rear.
 2. [Partial] Fit 37-inch tires on both axles.
 
 </details>
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Convert the rear suspension to a spring-over configuration.
 2. [Partial] Install 3-link front suspension for better articulation.
@@ -349,12 +578,16 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount 14-inch travel remote reservoir coilovers.
 2. [Partial] Attach ARB Air Locker to the rear axle for traction.
 
 </details>
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Replace the stock pitman arm with a fabricated double sheer design to accommodate steering linkage.
 2. Drill out and plate-reinforce the original mounting points for extra strength.
@@ -363,12 +596,16 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a new TX-10 front output yoke to accept 1310 and 1350 series CV driveshafts.
 2. [Partial] Ensure the yoke fits securely without needing cross-drilling due to limited flange material.
 
 </details>
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install fish plates, shock hoops, and a track bar bracket.
 2. Notch the rear crossmember with a plasma cutter to clear the driveshaft.
@@ -377,12 +614,16 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install the front 3rd member with a non-ABS yoke.
 2. [Partial] Fit rear H233B 3rd members equipped with ARBs and gears.
 
 </details>
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install retubed rear driveshafts.
 2. [Partial] Mount steering knuckles, hubs, and spindles together.
@@ -391,12 +632,16 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the front driveshaft.
 2. Connect and bleed brake lines.
 
 </details>
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a solid front or rear axle in place of the independent suspension.
 2. Relocate shock mounts from the frame to the new axle if using stock shocks.
@@ -405,6 +650,8 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1472] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a solid rear end assembly in place of the original independent suspension.
 2. [Partial] Ensure the motor and transmission remain Nissan components.
 
@@ -412,12 +659,25 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1238] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a front leaf spring setup instead of coil springs for simplicity.
 2. Weld a new perch to the frame if necessary, as the center section already has holes.
 
 </details>
 
+<details><summary>Alternate procedure [t1462] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Retain the stock front axle and shaft.
+2. Add a double cardon joint to the transfer case side of the driveshaft.
+
+</details>
+
 <details><summary>Alternate procedure [t1477] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a coilover or spring setup for the front suspension.
 
@@ -425,11 +685,15 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1477] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install longer control arms for increased clearance and flex.
 
 </details>
 
 <details><summary>Alternate procedure [t1477] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a rear leaf spring setup instead of coils.
 
@@ -437,11 +701,15 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1477] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Add a stabilizer bar to reduce body roll.
 
 </details>
 
 <details><summary>Alternate procedure [t1477] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install balanced tires to handle the weight difference.
 
@@ -449,11 +717,15 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1477] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Upgrade the front end steering linkage.
 
 </details>
 
 <details><summary>Alternate procedure [t1477] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a rear 3-link or radius arm suspension.
 
@@ -461,11 +733,15 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1477] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Add a rear sway bar to balance the suspension.
 
 </details>
 
 <details><summary>Alternate procedure [t1477] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a rear leaf spring setup.
 
@@ -473,11 +749,15 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Fabricate and weld frame side link brackets to support the new suspension geometry.
 
 </details>
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Fit headers and verify clearances to ensure they do not interfere with the SAS components.
 
@@ -485,11 +765,15 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1474] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Select 5.57 or 5.85 gear ratios to maximize power delivery with the larger tires.
 
 </details>
 
 <details><summary>Alternate procedure [t1472] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Fit a 75hp nitrous express wet kit to the engine.
 
@@ -497,11 +781,15 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1472] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Tune the suspension system alongside three Ultra4 buggies.
 
 </details>
 
 <details><summary>Alternate procedure [t1472] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Add carpet and a center console with cupholders to the interior.
 
@@ -509,11 +797,15 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1472] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Achieve a top speed of 50 mph on whoops and rough dirt without excessive vibration.
 
 </details>
 
 <details><summary>Alternate procedure [t1472] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Select a rear end that allows the wheels to turn independently.
 
@@ -521,11 +813,15 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1472] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Source a frame that extends from behind the seats to the front of the vehicle.
 
 </details>
 
 <details><summary>Alternate procedure [t1238] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Decide whether to keep the original Nissan differential or replace it with a Wagoneer rear end.
 
@@ -533,11 +829,15 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1238] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a radius arm setup for easier alignment and minimal frame welding.
 
 </details>
 
 <details><summary>Alternate procedure [t1238] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Use a Nisstec kit to mount leaf springs up front on the Xterra frame.
 
@@ -545,11 +845,15 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1238] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Add a sleeve and bushing kit to the frame for proper leaf spring mounting.
 
 </details>
 
 <details><summary>Alternate procedure [t1238] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount shocks using F-250 shock towers or custom-made hoops for clearance.
 
@@ -557,92 +861,210 @@ _Procedure reported by [t1474]._
 
 <details><summary>Alternate procedure [t1238] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a track bar mount and crossmember to complete the suspension geometry.
 
 </details>
 
 <details><summary>Alternate procedure [t1238] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Consider a Boonymotorsports hanger kit for the front leaf spring application.
 
 </details>
+
+## Tools
+
+- Welding equipment for link and coil mounts [t1251]
+- [Partial] Cutting tools for tubing modification [t1468]
 
 ## Parts
 
 - [Partial] '88 Grand Wagoneer D44 axle [t1237]
 - [Partial] 3-Link Suspension [t1477]
+- 4x4parts T-case gears: Transfer case internal gearing. [t1248]
+- Alcan springs: Front configuration is spring-over; rear configuration is spring-under. [t1248]
+- [Partial] ARB rear locker: Electronic locking differential. [t1248]
+- Atom 9 H233b spool: Full chromoly 35-spline spool accepting standard H233b gears. [t1062]
 - [Partial] Axle: Commonly an 80s Wagoneer unit [t1277]
+- [Partial] Axle Assembly [t1468]
 - Balanced Tires [t1477]
 - [Partial] Beefed Up Steering [t1477]
 - [Partial] Bilstein 33-185552 shocks with 10" travel [t1237]
 - [Partial] Body Lift [t1477]
+- Bonnet Motorsports Hanger Kit [t1251]
 - [Partial] Bonney motor sports spring kit [t1237]
+- Brake Calipers, Grand Wagoneer [t1251]
 - [Partial] Brake Line Adapters: M12 male to M10 female bubble flare adapters if keeping ABS or using stock lines, e.g., Dorman 788-522. [t1242]
+- Carrier with gears (4.88s) [t1462]
+- [Partial] Chevy 14-Bolt Corporate Axle [t2188]
 - Chevy Knuckles, optional [t1476]
+- Chromoly Axles [t1467]
 - Coilover Shocks [t1476]
-- Coilovers: Preferred over springs for less work and cost [t1471, t1477]
+- Coilovers [t1471]
+- Coilovers: Preferred over springs for less work and cost [t1477]
 - [Partial] Custom Gearing [t1477]
+- [Partial] Dana 44 Axle [t2188]
+- Dana 44 Axle, Vacuum disconnect [t1251]
+- Dana 44 Front Axle [t1467]
+- [Partial] Dana 44 Gear Ratio [t2188]
+- Dana 44 rear axle [t1462]
 - [Partial] Dodge Ram 1500 Master Cylinder: Mid-90s preferred, e.g., '98 for correct port side and larger size; AutoZone part #348202. [t1242]
 - [Partial] Donor Axle Parts [t1477]
+- Double cardon joint (1310 spicer) [t1462]
 - Fish plate [t1474]
+- Ford 8.8 rear axle: Good alternative, though width varies by donor vehicle, e.g., F150 vs. Ranger/Mustang. [t2180]
+- [Partial] Ford 9-Inch Rear Axle [t2188]
+- [Partial] Ford 9-inch rear axle: Preferred option due to extensive parts availability and strength; suitable for off-road and drag applications. [t2180]
 - [Partial] Ford High Pinion D44 Axle [t1476]
 - Front 3rd member [t1474]
 - Front Axle: e.g., Ford Dana 44 with Warn hub kit [t1476]
 - Front Driveshaft Adapter Plate: Adapts Nissan bolt pattern to standard Spicer [t1476]
+- GM 14Bolt spindles: Inner bore 1.59", outer diameter 2.95". [t1062]
+- High Pinion Dana 30, HP D30 [t1467]
+- Isuzu Rodeo rear axle: Offers a straightforward installation path with integrated disc brakes. [t2180]
 - Jeep XJ front double cardan driveshaft, optional [t1237]
 - Larger Tires, 35+ inches: For optimal rock crawling clearance [t1477]
 - Leaf Springs [t1477]
+- [Partial] Leaf Springs (RS44044) [t1468]
 - Leaf Springs, optional rear or front [t1471]
 - [Partial] Leaf Springs, Optional: Recommended for simpler installation over coilovers. [t1481]
 - Longer Control Arms [t1477]
+- [Partial] Master Cylinder [t1468]
+- Master cylinder: Sourced from a 98 Dodge Ram 1500. [t1248]
 - [Partial] Non-ABS yoke [t1474]
 - Precision 627 flange [t1237]
 - [Partial] Radius Arm [t1477]
 - Radius Arms [t1471]
 - [Partial] Rancho RS44044 leaf springs [t1237]
+- Rancho RS44044 Springs (RS44044) [t1251]
 - [Partial] Rear Axle: e.g., Ford 9-inch or Wagoneer D44 [t1476]
 - [Partial] Rear Differential Housing: Used inverted as a cost-saving measure [t1477]
 - Rear H233B 3rd member [t1474]
 - [Partial] Rear Leaf Springs: e.g., 63-inch Chevy packs with 4-leaf setup or custom Alcan set [t1476]
 - Rear Sway Bar [t1477]
 - Retubed rear driveshaft [t1474]
+- [Partial] Ring and Pinion Set [t2188]
+- Ruffstuff Specialties hubs: 6x5.5 hubs made by Solid Axle Industries. [t1062]
 - Shock hoop [t1474]
+- Shock Towers [t1468]
+- [Partial] Shocks (5125) [t1468]
 - [Partial] Solid Axle, e.g., Dana 44, H233b: Can be sourced from Isuzu Rodeo or late model F-250. [t1481]
 - [Partial] Solid Axle, Ford D44 common [t1471]
-- Solid Front Axle: Dana 44 is commonly used; Wagoneer axles offer driver-side drop for transfer case hook-up.; Options include Dana 44, Ford D60, or custom H233B conversion; Often requires matching rear gears [t2278, t1481, t1477]
+- Solid Front Axle: Dana 44 is commonly used; Wagoneer axles offer driver-side drop for transfer case hook-up. [t2278]
+- Solid Front Axle: Options include Dana 44, Ford D60, or custom H233B conversion [t1481]
+- [Partial] Solid Front Axle: Often requires matching rear gears [t1477]
+- [Partial] Source vehicle for joint [t1462]
 - [Partial] Stabilizer Bar [t1477]
+- [Partial] Steering box with forward-facing pitman arm [t1249]
 - Steering knuckle [t1474]
+- Stock pitman arm [t1462]
 - Suspension Mounts [t1477]
-- [Partial] Torsion Bars: Use commercially available 'upgraded' bars to handle extra engine weight, or custom springs if exceeding 650 lbs. [t2278]
 - Track bar bracket [t1474]
 - Transfer Case: Ensure compatibility with solid axle geometry, specifically looking at Wagoneer or late 70s F150 units for driver-side drop. [t2278]
+- [Partial] Vacuum Disconnect Avoidance [t2188]
+- [Partial] Waggy Dana 44: Rear solid axle assembly. [t1248]
+- [Partial] Yota Rear Axle [t2188]
+- Yukon Gear and Axle shaft: Dana60 rear axleshaft, 1.5" diameter, 35-spline, 30* pressure angle. [t1062]
 - Yukon manual locking hubs [t1474]
 
 ## Specifications
 
-- **Axle Bearing Type**: D60 Kingpin outters [t1474] ([Partial] [Unverified] single report)
+- **AAL kit contribution**: 2.5" [t1462] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Axle Width**: 65" [t1476] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Front Axle Model**: H233B Diamond [t1474] ([Unverified] single report)
+- **Calculated percentage difference between 4.56 and 4.636 gears**: 1.6529% [t1465] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Differential Cover Cost**: $75 [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Drag Link and Tie Rod Tube**: 1.5" 0.25" wall tube inches [t1251] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front Axle Type**: Dana 44, High Pinion [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front Driveshaft Budget**: $600 [t1466] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Front frame cut length**: 8" [t1472] ([Unverified] single report)
   - Comparison: owner-reported value.
+- **Front Locker Cost**: $585 [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front Rotor Diameter**: 11" [t1466] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front Suspension Type**: 3-Link [t1474] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Gear ratio**: 5.13 [t1248] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Gear Ratio Option 1**: 5.57 [t1474] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Gear Ratio Option 2**: 5.85 [t1474] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Nitrous horsepower**: 75 hp [t1472] ([Partial] [Unverified] single report)
+- **High Steer Bracket Cost**: $60 [t1466] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Shock Travel**: 14 inches [t1474] ([Partial] [Unverified] single report)
+- **Leaf Spring Cost**: $200 [t1466] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Tire Size**: 37 inches [t1474] ([Unverified] single report)
+- **Leaf Spring Lift Height**: 2.5" [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Lift shackle contribution**: 1.5" [t1462] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Matching H233b Gear Ratio**: 5.14 [t2188] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Maximum recommended tire size for stock IFS**: 33-inch [t2093] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **New Caliper Cost**: $39 [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Re-build Kit Cost**: $4 [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear Axle Type**: Ford 9" (semi-float) [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear Brake Cost (Drum Rebuild)**: $130 [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear gear ratio**: 5.13s [t1248] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear Locker Cost (Mini-Spool)**: $30 [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear track width reference**: 63 inches [t1465] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended D44 Gear Ratio**: 5.13s [t2188] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended Gear Ratio for 37-inch Tires**: 5.38s [t2188] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rotors Cost**: $60 [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Shock Hoops Cost**: $55 [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Shock Travel**: 10" [t1468] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spindle inner bore**: 1.59" [t1062] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spool spline count**: 35-spline [t1062] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Steering Arm Extension Length**: 6" [t1468] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Steering Incline Angle**: 10 degree [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Steering Kit Cost**: $229 [t1466] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **T-case gear ratio**: 3.7:1 [t1248] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Target Tire Size**: 37s [t2188] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Size Compatibility**: 37" inches [t1251] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Size for D44 or Bigger Requirement**: 37"+ inches [t1467] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Size Minimum for D44/HP D30**: 35's inches [t1467] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Top speed capability**: 50 mph [t1472] ([Unverified] single report)
   - Comparison: owner-reported value.
+- **Total rear lift height**: 4" [t1462] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total vehicle weight**: 3860 lbs [t1472] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Toyota axle rotor-to-rotor width**: ~59 inches [t1465] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Upgraded shaft outer diameter**: 1.5" [t1062] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -689,44 +1111,154 @@ _Procedure reported by [t1474]._
 - [Partial] The front 3rd member is approximately 1/2" longer than the aesthetic alternative but functions well without ABS. [t1474]
 - [Partial] The front axle sits on sway bar coilovers that carry the vehicle's weight until other components are fully integrated. [t1474]
 - Trim fenders to accommodate wider tires while retaining as much of the factory shape as possible. [t1474]
+- [Partial] Consider upgrading to a beefier arm in the future if needed. [t1462]
+- The stock arm is sufficient for current driving conditions. [t1462]
+- [Partial] The '82 Thunderbird CV may require verification against Nissan transfer case patterns. [t1462]
+- Combining shackles and an AAL kit provides significant lift without re-gearing immediately. [t1462]
+- [Partial] Keep the rear setup stock if running 33-inch tires to avoid unnecessary complexity. [t1462]
+- Running 33-inch tires pairs well with a 4.88 gear ratio. [t1462]
+- [Partial] Consider upgrading to 5.13 gears when moving to 35-inch tires. [t1462]
+- Removing the winch weight can cause the front end to rise higher than the rear. [t1462]
+- The original winch plate may not clear the chassis without a body lift in place. [t1462]
+- [Partial] The Nissan TD27 offers easier installation and better fitment than larger Cummins engines. [t1462]
+- Prioritize keeping components Nissan-sourced to maintain vehicle character. [t1462]
+- [Partial] Expect the engine to be quieter than a Cummins but louder than stock gasoline units. [t1462]
+- [Partial] Consider keeping the stock rear axle with re-gearing and lockers before committing to a full SAS. [t1837]
+- [Partial] A Single Offset Axle (SOA) setup can be implemented during a future SAS if the current rear axle is already upgraded. [t1837]
+- Consider using any axle with a driver-side drop diff, such as those from older F250s. [t2188]
+- A small amount of error between front and rear ratios is acceptable, but avoid pairing 5.13s with 5.38s. [t2188]
+- The stock H233b is strong but expensive to regear and lock; swapping it out can save money. [t2188]
+- A Ford 9-inch offers a simple, strong option with ample gearing and locker choices. [t2188]
+- If you narrow an axle, broken shafts cannot be replaced with standard spares; they must be sent out to be cut and resplined. [t2188]
+- A Toyota axle with IFS hubs measures approximately 59 inches rotor-to-rotor. [t1465]
+- [Partial] Two 2-inch spacers may be required to align the front track width with a 63-inch rear. [t1465]
+- Simply flipping a passenger drop axle without cutting will cause tires to turn in the wrong direction. [t1465]
+- Toyota housings can be difficult to cut and weld; consider aftermarket housings like Diamond or Trail Gear. [t1465]
+- An alternative is using a Wagoneer Dana 44 which naturally features driver side drop. [t1465]
+- Re-gearing one or both axles is often necessary when mixing donor parts with different ratios. [t1465]
+- The Ford 9-inch axle requires removal of axle shafts before the yoke can be removed to access the carrier and gears. [t1466]
+- [Partial] Parts for both axles are widely available due to their common use in vehicles ranging from Broncos to Mustangs. [t1466]
+- Front locker options include lunchbox (USA Standard Spartan), air lockers (ARB, Yukon Zip Locker), and electronic (Eaton E-Locker). [t1466]
+- [Partial] Rear configuration tested uses a mini-spool with chromolly cross-pins. [t1466]
+- [Partial] Warn is selected for complete unit lockouts due to durability. [t1466]
+- [Partial] The selected springs are stiffer than stock but balance well with an engine swap. [t1466]
+- The donor front brake system is a simplistic single cylinder design with easy caliper removal. [t1466]
+- Carquest 'Red' Pads are used for the brake pads. [t1466]
+- Rockauto offers slotted rotors, though they may not be cost-effective for this application. [t1466]
+- Disc brake conversion utilizes stock Ford rotors and 1980s Chevy Calipers, such as those from the Toronado. [t1466]
+- Parking brake functionality in a disc setup is limited to the Toronado caliper option. [t1466]
+- [Partial] Sticking with drums may save costs on master cylinder (M/C) and proportioning valve upgrades. [t1466]
+- The steering kit includes heims or tie-rods, DOM tubing, lock nuts, and weldable inserts. [t1466]
+- High steer setup requires a machine able flat top knuckle. [t1466]
+- Drag link spans the front axle, mounting on the lower portion of the knuckles. [t1466]
+- Options for covers include ARB, Blue Torch Fab, and Solid. [t1466]
+- The cover provides a visual enhancement effect. [t1466]
+- Universal shock hoops may require modification. [t1466]
+- [Partial] Master Overhaul kits are recommended for replacing seals, races, and bearings on older axles. [t1466]
+- New u-joints are required for the front axle. [t1466]
+- GM 14Bolt spindles require minor lathe work to fit into the H233b housing. [t1062]
+- Ruffstuff recommends not turning down spindles past 2.75" or 2 3/4". [t1062]
+- Leaf spring setups can be inexpensive and very reliable if the axle condition is good. [t1251]
+- Grand Wagoneer parts are widely available at any parts store and cost-effective. [t1251]
+- A vacuum disconnect axle can be identified by a specific component on the differential pumpkin. [t1251]
+- The build maintains a low stance, sitting approximately 1 inch higher than the previous Calmini control arm setup. [t1468]
+- This configuration accommodates 33-inch tires with room for 35-inch tires. [t1468]
+- Highway cruising at 75 mph is smooth and not overly bouncy or stiff. [t1468]
+- [Partial] Align steering links at the same angle to prevent pulling during suspension cycles. [t1468]
+- The modified solid axle setup offers significantly easier turning compared to independent front suspension. [t1468]
+- A Dana 44 with Chevy 8 lug outers and chromoly axles is recommended for high strength. [t1467]
+- Staying with the stock rear axle (likely 4.6 ratio) is cost-effective if budget is limited. [t1467]
+- Avoid using 4Hi on the highway when there is a gear difference between front and rear. [t1467]
+- Initial ride height may be high and require settling before finalizing spring selection. [t1248]
+- [Partial] Consider ordering 2-inch lift springs instead of 4-inch if the front sits too high after settling. [t1248]
+- [Partial] Shortening the existing pitman arm may substantially reduce turning radius due to its already short length. [t1249]
+- [Partial] Consider sourcing steering boxes from older hardbody trucks or Pathfinders which feature shorter pitman arms. [t1249]
+- [Partial] A Toyota FJ80 box is a potential candidate for this modification. [t1249]
+- Custom fabrication by professionals is recommended over DIY sleeving unless the vehicle is strictly for trail use or show purposes. [t1470]
+- If using a Dana axle, the stock front driveshaft yoke must be replaced. [t1470]
+- [Partial] Freight costs for specialized shafts can range from $100-$130 depending on location. [t1470]
+- [Partial] A sprung over leaf spring conversion often requires lengthening the rear shaft by approximately 6 inches. [t1470]
+- The transfer case end utilizes a 1310 series joint while the differential end uses a 1330 series joint in this specific configuration. [t1470]
+- Custom fabrication may be required to cut axles to size and weld mounting tabs. [t2180]
+- An 8.8 from a Crown Vic is wide enough but requires narrowing; an 8.8 from a Ranger or Mustang may be too narrow. [t2180]
+- Requires all associated lines and calipers from the donor vehicle. [t2180]
+- Axle flanges must be pressed off to accommodate the new brake setup. [t2180]
+- [Partial] Considered an 'easy swap' option for owners seeking disc brake functionality without extensive fabrication. [t2180]
+- The center sections of the axles are identical between the two vehicles. [t2189]
+- Pathfinder axles feature link mounts, whereas Xterra axles utilize leaf mounts. [t2189]
+- Shaft failures are uncommon unless the vehicle runs a doubler or Atlas locker with huge tires and serious low gears. [t2189]
+- Even with high-quality steering upgrade kits, 35-inch tires can cause rapid wear on the stock independent front suspension system. [t2093]
+- A solid axle swap is recommended if installing 35-inch tires. [t2093]
 
 ## Common mistakes
 
 - [Partial] Leaving the ABS box in place without hard tubing, leading to spongy pedals. [t1242]
 - [Partial] Mounting front calipers on the wrong side so bleed nipples aren't at the top (specifically for Dana axles). [t1242]
 - [Partial] Using a master cylinder with an M10 port that doesn't match the truck's M12 output. [t1242]
+- [Partial] Underestimating the cost of narrowing an axle if not performed in-house. [t2188]
+- [Partial] Overlooking the difficulty of sourcing spare parts for a narrowed configuration. [t2188]
+- [Partial] Failing to align the housing correctly during welding can compromise axle performance. [t1465]
+- [Partial] Attempting to flip a Toyota housing without specialized fabrication capabilities may lead to poor results. [t1465]
+- [Partial] Using non-vacuum disconnect Dana 44 axles which have different innards and may require scrapping internal components. [t1251]
+- [Partial] Overlooking the cost of rebuilding an axle that is in poor condition. [t1251]
+- [Partial] Consider using U-bolt skids to protect the suspension components, as suggested by community feedback. [t1468]
+- Using a D44 as an upgrade for the rear of a 2000-2004 V6 Xterra, as it may be weaker than stock. [t1467]
+- Using stock front shafts without verifying spline engagement depth may result in insufficient mating length. [t1470]
+- [Partial] Failing to account for different U-joint series sizes between the transfer case and differential can prevent proper installation. [t1470]
+- Attempting a direct swap without modifying axle mounts to leaf perches will result in incompatibility. [t2189]
+- Using the Pathfinder axle results in weaker 31-spline shafts compared to the stock Xterra configuration. [t2189]
+- [Partial] Installing 35-inch tires on a stock IFS without planning for significant steering component wear or replacement. [t2093]
 
 ## Diagrams (links only)
 
-- [image: http://forum.ruggedrocksoffroad.com/index.php?action=dlattach;topic=2323.0;attach=748;image] [t1474]
-- [image: http://forum.ruggedrocksoffroad.com/index.php?action=dlattach;topic=2323.0;attach=750;image] [t1474]
-- [image: http://forum.ruggedrocksoffroad.com/index.php?action=dlattach;topic=2323.0;attach=764;image] [t1474]
-- [image: http://forum.ruggedrocksoffroad.com/index.php?action=dlattach;topic=2323.0;attach=770;image] [t1474]
-- [image: http://forum.ruggedrocksoffroad.com/index.php?action=dlattach;topic=2323.0;attach=776;image] [t1474]
-- [image: http://i43.photobucket.com/albums/e360/_modified/100_0351.jpg] [t1471]
-- [image: http://i969.photobucket.com/albums/ae172/xterror04/IMG_3055_zpsusqeigjp.jpg] [t1238]
-- [image: http://imageshack.us/a/img692/4066/83139243.png] [t1474]
-- [image: https://imgur.com/9CkB2y2.jpg] [t1471]
 - http://completeoffroad.com/i-124127-tie-rod-and-drag-link-kit-dana-3044-and-60.html [t1476]
-- http://nissannut.com/projects/Driveshaft/ [t1237]
-- http://nissannut.com/projects/SAS_WD21/ [t1237]
+- [Partial] http://forum.ruggedrocksoffroad.com/index.php?action=dlattach;topic=2323.0;attach=748;image [t1474]
+- [Partial] http://forum.ruggedrocksoffroad.com/index.php?action=dlattach;topic=2323.0;attach=750;image [t1474]
+- [Partial] http://forum.ruggedrocksoffroad.com/index.php?action=dlattach;topic=2323.0;attach=776;image [t1474]
+- http://i43.photobucket.com/albums/e360/_modified/100_0351.jpg [t1471]
+- [Partial] http://i969.photobucket.com/albums/ae172/xterror04/IMG_3055_zpsusqeigjp.jpg [t1238]
+- http://imageshack.us/a/img692/4066/83139243.png [t1474]
+- [Partial] http://nissannut.com/projects/SAS_WD21/ [t1237]
 - http://www.autozone.com/brakes-and-.../8-cylinders-y-5-2l-mfi/348202_0_0/?counter=0 [t1242]
-- http://www.nissan4wheelers.com/topic/xterra-sas-etc [t1472]
-- http://www.pirate4x4.com/forum/nissan/865696-2001-monster-xterra.html [t1472]
-- http://xterranation.org/showthread.php?6661-2001-Xterra-Nxterra-cummins-4BT-and-SAS-build [t2165]
+- [Partial] http://www.currieenterprises.com/cestore/default_4x4.aspx [t2188]
+- [Partial] http://www.nissan4wheelers.com/topic/xterra-sas-etc [t1472]
+- [Partial] http://www.pirate4x4.com/forum/nissan/865696-2001-monster-xterra.html [t1472]
+- [Partial] http://www.ruffstuffspecialties.com/catalog/ [t2188]
+- [Partial] http://www.trail-gear.com/ [t2188]
+- [Partial] http://xterranation.org/showthread.php?6661-2001-Xterra-Nxterra-cummins-4BT-and-SAS-build [t2165]
+- [Partial] https://imgur.com/977W3As.jpg [t1679]
+- [Partial] https://imgur.com/9CkB2y2.jpg [t1471]
+- [Partial] https://imgur.com/mBuKl2T.jpg [t1679]
 
 ## Source attributions
 
-- **t1237**: ruination fan, "SAS SUA swap gathered info", 2019-02-16. https://www.xterranation.org/index.php?threads/sas-sua-swap-gathered-info.8688/
-- **t1238**: mantree, "What axle for sas", 2016-11-20. https://www.xterranation.org/index.php?threads/what-axle-for-sas.7848/
-- **t1242**: xterror04, "Bad Brake Fix after SAS", 2015-03-03. https://www.xterranation.org/index.php?threads/bad-brake-fix-after-sas.6563/
-- **t1277**: Jtryon01, "Solid axle swap.", 2021-06-18. https://www.xterranation.org/index.php?threads/solid-axle-swap.10110/
-- **t1471**: Roninjiro, "Why so much lift with an SAS", 2012-07-07. https://www.xterranation.org/index.php?threads/why-so-much-lift-with-an-sas.1933/
-- **t1472**: Xterrafauss, "SAS builds", 2013-07-19. https://www.xterranation.org/index.php?threads/sas-builds.3808/
-- **t1474**: SteeevO, "Gen 1 Xterra (D22) Rugged Rocks Diamond SAS", 2014-02-12. https://www.xterranation.org/index.php?threads/gen-1-xterra-d22-rugged-rocks-diamond-sas.4808/
-- **t1476**: ChiXterra, "SAS'ing", 2012-03-26. https://www.xterranation.org/index.php?threads/sasing.1307/
-- **t1477**: CrazySteve911, "Sas or locker?", 2013-06-02. https://www.xterranation.org/index.php?threads/sas-or-locker.3502/
-- **t1481**: Edodrian, "SAS Questions. Axles and SAS Kits", 2012-11-27. https://www.xterranation.org/index.php?threads/sas-questions-axles-and-sas-kits.2535/
-- **t2165**: diablo3662, "motor swaps ?", 2015-04-27. https://www.xterranation.org/index.php?threads/motor-swaps.6794/
-- **t2278**: Dirthouse, "V8 swap?", 2015-01-18. https://www.xterranation.org/index.php?threads/v8-swap.6403/
+- **t1062**: "Super H233b Build", 2021-11-17. https://www.xterranation.org/index.php?threads/super-h233b-build.10373/
+- **t1237**: "SAS SUA swap gathered info", 2019-02-16. https://www.xterranation.org/index.php?threads/sas-sua-swap-gathered-info.8688/
+- **t1238**: "What axle for sas", 2016-11-20. https://www.xterranation.org/index.php?threads/what-axle-for-sas.7848/
+- **t1242**: "Bad Brake Fix after SAS", 2015-03-03. https://www.xterranation.org/index.php?threads/bad-brake-fix-after-sas.6563/
+- **t1248**: "BlueX is finally SASd", 2016-04-27. https://www.xterranation.org/index.php?threads/bluex-is-finally-sasd.7632/
+- **t1249**: "Pitman arm for SAS", 2017-01-06. https://www.xterranation.org/index.php?threads/pitman-arm-for-sas.7948/
+- **t1251**: "SAS Weak Points?  Serviceability?  Durability?", 2016-08-19. https://www.xterranation.org/index.php?threads/sas-weak-points-serviceability-durability.7759/
+- **t1277**: "Solid axle swap.", 2021-06-18. https://www.xterranation.org/index.php?threads/solid-axle-swap.10110/
+- **t1462**: "My SAS build", 2015-09-02. https://www.xterranation.org/index.php?threads/my-sas-build.7164/
+- **t1465**: "SAS gearing", 2015-06-08. https://www.xterranation.org/index.php?threads/sas-gearing.6932/
+- **t1466**: "ChiXterra's SAS (in depth)", 2012-07-09. https://www.xterranation.org/index.php?threads/chixterras-sas-in-depth.1949/
+- **t1467**: "sas questions", 2014-11-04. https://www.xterranation.org/index.php?threads/sas-questions.6092/
+- **t1468**: "SUA Sas", 2015-03-02. https://www.xterranation.org/index.php?threads/sua-sas.6559/
+- **t1470**: "SAS drive shafts", 2014-07-07. https://www.xterranation.org/index.php?threads/sas-drive-shafts.5628/
+- **t1471**: "Why so much lift with an SAS", 2012-07-07. https://www.xterranation.org/index.php?threads/why-so-much-lift-with-an-sas.1933/
+- **t1472**: "SAS builds", 2013-07-19. https://www.xterranation.org/index.php?threads/sas-builds.3808/
+- **t1474**: "Gen 1 Xterra (D22) Rugged Rocks Diamond SAS", 2014-02-12. https://www.xterranation.org/index.php?threads/gen-1-xterra-d22-rugged-rocks-diamond-sas.4808/
+- **t1475**: "Coil Spring setup", 2014-03-10. https://www.xterranation.org/index.php?threads/coil-spring-setup.4940/
+- **t1476**: "SAS'ing", 2012-03-26. https://www.xterranation.org/index.php?threads/sasing.1307/
+- **t1477**: "Sas or locker?", 2013-06-02. https://www.xterranation.org/index.php?threads/sas-or-locker.3502/
+- **t1481**: "SAS Questions. Axles and SAS Kits", 2012-11-27. https://www.xterranation.org/index.php?threads/sas-questions-axles-and-sas-kits.2535/
+- **t1679**: "SAS Axles", 2013-01-08. https://www.xterranation.org/index.php?threads/sas-axles.2780/
+- **t1837**: "35's the big question", 2012-10-04. https://www.xterranation.org/index.php?threads/35s-the-big-question.2303/
+- **t2093**: "Might be a stupid question", 2015-07-31. https://www.xterranation.org/index.php?threads/might-be-a-stupid-question.7081/
+- **t2165**: "motor swaps ?", 2015-04-27. https://www.xterranation.org/index.php?threads/motor-swaps.6794/
+- **t2180**: "Rear Axles", 2013-03-09. https://www.xterranation.org/index.php?threads/rear-axles.3097/
+- **t2188**: "Calmini SAS kit question", 2012-09-30. https://www.xterranation.org/index.php?threads/calmini-sas-kit-question.2285/
+- **t2189**: "94 pathfinder axle", 2012-09-05. https://www.xterranation.org/index.php?threads/94-pathfinder-axle.2195/
+- **t2278**: "V8 swap?", 2015-01-18. https://www.xterranation.org/index.php?threads/v8-swap.6403/
 

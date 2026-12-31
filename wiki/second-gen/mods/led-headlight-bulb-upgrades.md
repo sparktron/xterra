@@ -56,5 +56,5 @@ Insert a Katana 9007 LED Bulb into the passenger side headlight, pushing the fan
 
 ## Source attributions
 
-- **t720**: sponge8bob, "Headlights...", 2017-12-28. https://www.xterranation.org/index.php?threads/headlights.8298/
+- **t720**: "Headlights...", 2017-12-28. https://www.xterranation.org/index.php?threads/headlights.8298/
 

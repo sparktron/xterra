@@ -5,25 +5,35 @@ title: Trim guide (X, S, SE, Off-Road, PRO-4X)
 generation: second-gen
 category: reference
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2011
+  trims:
+  - PRO-4X
   engine: []
   drivetrain: []
 shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: Engine cover
+  oem_part_no: ''
+- name: Rear Bilstein shocks
+  oem_part_no: ''
 sources:
+- t322
+- t546
+- t884
+- t886
 - t898
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -38,6 +48,16 @@ verification:
 
 [Partial] Compare the Pro-4X shocks to those on other trims. [t898]
 
+[Partial] Identifies that the engine cover was omitted on certain 2013 and later models as a cost-saving measure, while mounting brackets remain installed for potential retrofits. [t322]
+
+Notes that rear springs on both generations of the Xterra are soft to ensure a car-like ride, which is suitable for unloaded driving but problematic when hauling or towing. [t884]
+
+Notes that the 2015 Pro-4X trim comes equipped with Bilstein shocks from the factory. [t886]
+
+## Symptoms / When you need this
+
+- [Partial] Rear sag under load [t884]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -46,7 +66,21 @@ verification:
 
 _Procedure reported by [t898]._
 
+## Parts
+
+- [Partial] Engine cover: Available from Nissan or salvage yards; includes bolts for installation. [t322]
+- [Partial] Rear Bilstein shocks [t886]
+
+## Tips & gotchas
+
+- Salvage yards are a viable source for covers and mounting hardware. [t322]
+- The soft spring design applies to both the first and second generations of the Xterra. [t884]
+
 ## Source attributions
 
-- **t898**: nottmbantam, "Pro4X Shock Replacement - Non Bilstein?", 2015-10-04. https://www.xterranation.org/index.php?threads/pro4x-shock-replacement-non-bilstein.7243/
+- **t322**: "engine cover question -", 2022-12-23. https://www.xterranation.org/index.php?threads/engine-cover-question.10805/
+- **t546**: "Ordering struts", 2022-03-19. https://www.xterranation.org/index.php?threads/ordering-struts.10554/
+- **t884**: "S suspension bottoming out - need suggestions", 2018-12-20. https://www.xterranation.org/index.php?threads/s-suspension-bottoming-out-need-suggestions.8640/
+- **t886**: "Newbie Suspension Lift Questions", 2017-08-11. https://www.xterranation.org/index.php?threads/newbie-suspension-lift-questions.8202/
+- **t898**: "Pro4X Shock Replacement - Non Bilstein?", 2015-10-04. https://www.xterranation.org/index.php?threads/pro4x-shock-replacement-non-bilstein.7243/
 

@@ -8,11 +8,11 @@ applies_to:
   years:
   - 2005
   - 2006
+  - 2007
   - 2010
   - 2011
   - 2013
   trims:
-  - Frontier
   - OR
   - S
   - X
@@ -35,10 +35,14 @@ parts:
   oem_part_no: ''
 - name: Oxygen sensor
   oem_part_no: ''
+- name: Primary catalytic converter (B2)
+  oem_part_no: ''
 sources:
 - t12
 - t24
 - t69
+- t86
+- t90
 - t97
 - t101
 - t132
@@ -47,24 +51,28 @@ sources:
 - t327
 - t330
 - t333
+- t342
 - t343
 - t485
+- t510
 - t534
 - t654
 - t661
 - t665
 - t781
 - t785
+- t3087
 - t3099
-confidence: community-consensus
+- t3202
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 22
+  reviewed_items: 2
+  partial_items: 54
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 9
+  withheld_items: 37
   pending_safety_values: 0
 ---
 -->
@@ -72,6 +80,8 @@ verification:
 # Engine trouble codes (VQ40DE)
 
 > **Guide for this job:** [Engine trouble codes (VQ40DE)](../vehicle/guides/dtc-reference-vq40de.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -113,7 +123,33 @@ Monitor warmed-up idle RPM in gear and check for reduced vibration when shifting
 
 [Partial] Start by replacing the upstream O2 sensors and use aftermarket NGK downstream ones. [t3099]
 
+[Partial] Use a diagnostic scanner to check for stored trouble codes even if the Check Engine light is off, addressing potential causes like camshaft sensors or fuel pressure issues before modifying engine output. [t3087]
+
+Applies a Technical Service Bulletin ECM software update to correct rough idling, knocking, and rumbling that persist following spark plug and wire replacement. [t3202]
+
+[Partial] Identifies that the P0420 trouble code points to catalytic converter efficiency issues rather than a faulty sensor, specifically located after the catalyst on the passenger side. [t342]
+
+[Partial] Diagnose P0057 heater circuit by measuring battery voltage, testing harness resistance, inspecting the 15 A fuse, and replacing the oxygen sensor if needed. [t510]
+
+[Partial] Identifies a failed primary catalytic converter on the driver side by observing specific downstream oxygen sensor behavior and confirming with DTC P0430. [t86]
+
+## Symptoms / When you need this
+
+- P0430 trouble code present [t86]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Verify that the vehicle exhibits low idle speed, knocking, or rumbling symptoms following a spark plug and wire replacement.
+2. Contact a Nissan dealership to request a VIN check against their Technical database for applicable TSBs regarding ECM updates.
+3. [Partial] Ensure the technician accesses the backend diagnostic computer rather than relying solely on the Service Writer system to locate the specific TSB.
+4. [Partial] Confirm that the vehicle falls within the production date, model number, or range specified by the identified TSB.
+5. Perform the ECM update at no cost if the vehicle is covered under the applicable Technical Service Bulletin.
+
+_Procedure reported by [t3202]._
+
+<details><summary>Alternate procedure [t327] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
@@ -121,9 +157,11 @@ Monitor warmed-up idle RPM in gear and check for reduced vibration when shifting
 2. Identify specific cylinder numbers from the code (e.g., P0301 is Cylinder 1).
 3. Inspect spark plugs and ignition coils on that specific bank.
 
-_Procedure reported by [t327]._
+</details>
 
 <details><summary>Alternate procedure [t12] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Connect the OBD-II reader to the vehicle's diagnostic jack.
 2. Turn the ignition key to the ON position without starting the engine.
@@ -132,12 +170,16 @@ _Procedure reported by [t327]._
 
 <details><summary>Alternate procedure [t343] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Pull the spark plugs from both engine banks.
 2. Inspect the passenger side (Bank 1) plug color to determine fuel mixture.
 
 </details>
 
 <details><summary>Alternate procedure [t132] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Check the grounds located near the battery.
 2. Inspect and check the ground connection underneath the air box.
@@ -146,12 +188,16 @@ _Procedure reported by [t327]._
 
 <details><summary>Alternate procedure [t97] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Pour the catalytic cleaner into a gas tank that is approximately one-quarter full.
 2. [Partial] Drive for at least 15 miles to allow the solvents to circulate through the exhaust system.
 
 </details>
 
 <details><summary>Alternate procedure [t69] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Swap the failing Bank 1 Sensor 1 with a known good sensor from another bank to isolate the issue.
 2. Verify if the trouble code moves to the other bank, confirming the original part was at fault.
@@ -160,12 +206,16 @@ _Procedure reported by [t327]._
 
 <details><summary>Alternate procedure [t330] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Replace the engine air filter.
 2. Clean or replace the mass airflow sensor.
 
 </details>
 
 <details><summary>Alternate procedure [t534] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Unhook the negative cable from the battery.
 2. [Partial] Wait approximately 30 minutes while disconnected to allow codes to clear.
@@ -174,12 +224,16 @@ _Procedure reported by [t327]._
 
 <details><summary>Alternate procedure [t781] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Check the computer details to see if O2 sensors are reading off chart.
 2. Verify that other diagnostic tests have been performed at different locations.
 
 </details>
 
 <details><summary>Alternate procedure [t292] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Connect a cheap OBDII reader to the vehicle.
 2. Launch an app like Torque Pro on your smartphone.
@@ -188,12 +242,16 @@ _Procedure reported by [t327]._
 
 <details><summary>Alternate procedure [t296] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Connect a scanner to the vehicle's OBD port.
 2. [Partial] Pull up and record the specific trouble code displayed.
 
 </details>
 
 <details><summary>Alternate procedure [t333] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Connect a scanner to the vehicle.
 2. [Partial] Navigate to the emissions or catalyst test screen.
@@ -202,12 +260,16 @@ _Procedure reported by [t327]._
 
 <details><summary>Alternate procedure [t661] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Check the connection on the O2 sensor.
 2. [Partial] Inspect for moisture accumulation inside the connector.
 
 </details>
 
 <details><summary>Alternate procedure [t785] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Replace the oxygen sensors on the vehicle.
 2. [Partial] Drive the truck to allow it to settle.
@@ -216,6 +278,8 @@ _Procedure reported by [t327]._
 
 <details><summary>Alternate procedure [t3099] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Start by replacing the upstream O2 sensors before assuming other components are at fault.
 2. Use aftermarket NGK downstream sensors if budget is a concern.
 
@@ -223,17 +287,23 @@ _Procedure reported by [t327]._
 
 <details><summary>Alternate procedure [t101] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Check for a P011 code indicating timing issues.
 
 </details>
 
 <details><summary>Alternate procedure [t132] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Look for the specific code P1283.
 
 </details>
 
 <details><summary>Alternate procedure [t665] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Connect a Superchip Cortex programmer to the vehicle.
 
@@ -251,12 +321,17 @@ _Procedure reported by [t327]._
 - Cataclean: A blend of four solvents including hydrotreated light distillate, xylene, 1-propanol, and acetone. [t97]
 - [Partial] MAF Sensor: OEM or used [t330]
 - Oxygen sensor [t785]
+- Primary catalytic converter, B2 [t86]
 
 ## Specifications
 
-- **Idle RPM range**: 600-800 rpm [t485] ([Unverified] single report)
+- **DTC P0102**: P0102 [t90] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **DTC P0113**: P0113 [t90] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Low idle threshold**: < 500 rpm [t485] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble code**: P0420 [t342] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -273,9 +348,15 @@ _Procedure reported by [t327]._
 - Standard code readers may miss specific communication line codes. [t665]
 - [Partial] Consult Nissan's Consult 2 system for deeper diagnostics if standard scanners fail. [t665]
 - Note that misfires may be intermittent, appearing mostly during cold starts. [t327]
-- Consider swapping components to the opposite (driver's) side for easier access if diagnosis is needed later. [t327]
+- Swap the spark plugs from one bank to the other so that if a plug is at fault the misfire moves to the driver's bank, which is far easier to reach. [t327]
 - [Partial] Note that a bad downstream O2 sensor often causes a lean condition rather than just indicating 'possible bad sensor' as seen on other vehicles. [t661]
-- Check if mileage improves after replacement before assuming other issues. [t785]
+- Address underlying mechanical or sensor faults before relying on a tuner to band-aid the problem. [t3087]
+- Camshaft position sensors are inexpensive but difficult to replace. [t3087]
+- Service Writers may not see TSBs via standard VIN lookup; technicians must use the backend diagnostic system linked to Nissan's Technical database. [t3202]
+- The TSB applies to a specific portion of the production run rather than every vehicle in the model generation. [t3202]
+- A bad sensor rarely causes a P0420 code; it typically generates high or low voltage codes instead. [t342]
+- [Partial] The P0420 and P0430 codes almost always indicate issues with the catalytic converters. [t342]
+- [Partial] Compare downstream O2 sensor readings against A/F ratio sensors and B1 O2 sensor for stability [t86]
 
 ## Common mistakes
 
@@ -285,42 +366,40 @@ _Procedure reported by [t327]._
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/31/31634-c2237175ab64edd6b7d53ad12c529a48.jpg] [t69]
-- [image: https://www.xterranation.org/data/attachments/31/31635-0137df0cc22423a39d59d9b831a2d0ec.jpg] [t69]
-- http://cdn.memegenerator.net/instances/400x/34612217.jpg [t661]
-- http://jbeamphotos.com/users/jbeam/offroad/05Xterra/05Xterra_OBDII_Codes.htm [t12]
-- http://nissanhelp.com/diy/common/nissan_engine_codes_read_2.php [t12]
-- http://tapatalk.imageshack.com/v2/15/02/15/486ecab21e793e171d3bda2b167042a8.jpg [t296]
-- https://i.imgur.com/3O3AkEK.jpg?1 [t333]
-- https://i.imgur.com/Mqt9POQ.jpg [t97]
-- https://i.imgur.com/X4qso6f.jpg [t97]
-- https://seattleautomotive.com/files/SDS/12007 cataclean.pdf [t97]
+- [Partial] http://cdn.memegenerator.net/instances/400x/34612217.jpg [t661]
 - https://www.nicoclub.com/service-manual?fsm=Xterra/2005/ec.pdf [t132]
-- https://www.rockauto.com/en/catalog...67,exhaust+&+emission,oxygen+(o2)+sensor,5132 [t534]
-- https://www.xterranation.org/data/attachments/18/18322-7f80f824891dd0c370a9f70daad9ca94.jpg [t333]
+- [Partial] https://www.xterranation.org/data/attachments/18/18322-7f80f824891dd0c370a9f70daad9ca94.jpg [t333]
 - https://www.xterranation.org/data/attachments/21/21501-e5aba719b6561455ae01ded9c03999c4.jpg [t327]
 - https://www.xterranation.org/data/attachments/21/21502-64275370a12fd2fc281cf60eec1a51cd.jpg [t327]
+- https://www.xterranation.org/data/attachments/31/31634-c2237175ab64edd6b7d53ad12c529a48.jpg [t69]
+- https://www.xterranation.org/data/attachments/31/31635-0137df0cc22423a39d59d9b831a2d0ec.jpg [t69]
 
 ## Source attributions
 
-- **t12**: Muzikman, "2005+ Xterra OBD-II Codes", 2006-01-28. https://www.thenewx.org/threads/2005-xterra-obd-ii-codes.2393/
-- **t24**: Killswitch, "SMOD Hit List - Year, Mileage, User and Outcome", 2013-03-14. https://www.thenewx.org/threads/smod-hit-list-year-mileage-user-and-outcome.62655/
-- **t69**: mantiss, "Annoying P0133 O2 Sensor (B1S1) Circuit Slow Response Code", 2024-02-23. https://www.xterranation.org/index.php?threads/annoying-p0133-o2-sensor-b1s1-circuit-slow-response-code.11136/
-- **t97**: AlbatrossCafe, "P0420 Cat Code vs. CATACLEAN - I think it worked...?", 2021-01-08. https://www.xterranation.org/index.php?threads/p0420-cat-code-vs-cataclean-i-think-it-worked.9865/
-- **t101**: Yoshi64, "Help: Timing issues after clutch replacement", 2025-10-27. https://www.xterranation.org/index.php?threads/help-timing-issues-after-clutch-replacement.11401/
-- **t132**: smokey_the_xterra, "Pinging Under load after Cold Air Intake install.", 2022-08-24. https://www.xterranation.org/index.php?threads/pinging-under-load-after-cold-air-intake-install.10707/
-- **t292**: Maxxpags, "Reset check engine light", 2019-11-11. https://www.xterranation.org/index.php?threads/reset-check-engine-light.9199/
-- **t296**: Trexterra, "Xterras Simultaneously Fail to Start and Get Codes", 2015-02-15. https://www.xterranation.org/index.php?threads/xterras-simultaneously-fail-to-start-and-get-codes.6501/
-- **t327**: outback97, "P0301 came back, could use some advice please", 2022-03-21. https://www.xterranation.org/index.php?threads/p0301-came-back-could-use-some-advice-please.10556/
-- **t330**: Brunnie, "P0101 Code", 2020-02-04. https://www.xterranation.org/index.php?threads/p0101-code.9367/
-- **t333**: General_Tarfun, "O2 Sensor reads incomplete?", 2021-08-24. https://www.xterranation.org/index.php?threads/o2-sensor-reads-incomplete.10227/
-- **t343**: gearyr, "Replaced 02 sensor,  now code P0171 is showing", 2021-11-19. https://www.xterranation.org/index.php?threads/replaced-02-sensor-now-code-p0171-is-showing.10378/
-- **t485**: Xterrian13, "Vibration when idling", 2014-12-09. https://www.xterranation.org/index.php?threads/vibration-when-idling.6230/
-- **t534**: nalley4, "Overdrive Question", 2019-12-14. https://www.xterranation.org/index.php?threads/overdrive-question.9260/
-- **t654**: TN4x4Xterra, "PRG Motor Mounts?", 2015-09-24. https://www.xterranation.org/index.php?threads/prg-motor-mounts.7210/
-- **t661**: J Everett, "PO171 (Lean condition, left cylinder bank)", 2013-03-21. https://www.xterranation.org/index.php?threads/po171-lean-condition-left-cylinder-bank.3160/
-- **t665**: maillet282, "ABS/ VDC Off/ Slip light on and loss of 4x4 after river crossing", 2014-07-13. https://www.xterranation.org/index.php?threads/abs-vdc-off-slip-light-on-and-loss-of-4x4-after-river-crossing.5655/
-- **t781**: Razzmaniac, "Low idle", 2013-11-16. https://www.xterranation.org/index.php?threads/low-idle.4382/
-- **t785**: Deadpilot, "Gas milage question", 2012-10-29. https://www.xterranation.org/index.php?threads/gas-milage-question.2396/
-- **t3099**: Damon831, "O2 sensor or catalytic converter?", 2013-11-01. https://www.xterranation.org/index.php?threads/o2-sensor-or-catalytic-converter.4318/
+- **t12**: "2005+ Xterra OBD-II Codes", 2006-01-28. https://www.thenewx.org/threads/2005-xterra-obd-ii-codes.2393/
+- **t24**: "SMOD Hit List - Year, Mileage, User and Outcome", 2013-03-14. https://www.thenewx.org/threads/smod-hit-list-year-mileage-user-and-outcome.62655/
+- **t69**: "Annoying P0133 O2 Sensor (B1S1) Circuit Slow Response Code", 2024-02-23. https://www.xterranation.org/index.php?threads/annoying-p0133-o2-sensor-b1s1-circuit-slow-response-code.11136/
+- **t86**: "Switching out the primary cats", 2024-06-15. https://www.xterranation.org/index.php?threads/switching-out-the-primary-cats.11197/
+- **t90**: CAC, "Stalls after start", 2024-04-21. https://www.xterranation.org/index.php?threads/stalls-after-start.11169/
+- **t97**: "P0420 Cat Code vs. CATACLEAN - I think it worked...?", 2021-01-08. https://www.xterranation.org/index.php?threads/p0420-cat-code-vs-cataclean-i-think-it-worked.9865/
+- **t101**: "Help: Timing issues after clutch replacement", 2025-10-27. https://www.xterranation.org/index.php?threads/help-timing-issues-after-clutch-replacement.11401/
+- **t132**: "Pinging Under load after Cold Air Intake install.", 2022-08-24. https://www.xterranation.org/index.php?threads/pinging-under-load-after-cold-air-intake-install.10707/
+- **t292**: "Reset check engine light", 2019-11-11. https://www.xterranation.org/index.php?threads/reset-check-engine-light.9199/
+- **t296**: "Xterras Simultaneously Fail to Start and Get Codes", 2015-02-15. https://www.xterranation.org/index.php?threads/xterras-simultaneously-fail-to-start-and-get-codes.6501/
+- **t327**: "P0301 came back, could use some advice please", 2022-03-21. https://www.xterranation.org/index.php?threads/p0301-came-back-could-use-some-advice-please.10556/
+- **t330**: "P0101 Code", 2020-02-04. https://www.xterranation.org/index.php?threads/p0101-code.9367/
+- **t333**: "O2 Sensor reads incomplete?", 2021-08-24. https://www.xterranation.org/index.php?threads/o2-sensor-reads-incomplete.10227/
+- **t342**: "Which 02 sensor causes the cel?", 2021-12-22. https://www.xterranation.org/index.php?threads/which-02-sensor-causes-the-cel.10425/
+- **t343**: "Replaced 02 sensor,  now code P0171 is showing", 2021-11-19. https://www.xterranation.org/index.php?threads/replaced-02-sensor-now-code-p0171-is-showing.10378/
+- **t485**: "Vibration when idling", 2014-12-09. https://www.xterranation.org/index.php?threads/vibration-when-idling.6230/
+- **t510**: "P0057 Not Resolving", 2020-07-11. https://www.xterranation.org/index.php?threads/p0057-not-resolving.9596/
+- **t534**: "Overdrive Question", 2019-12-14. https://www.xterranation.org/index.php?threads/overdrive-question.9260/
+- **t654**: "PRG Motor Mounts?", 2015-09-24. https://www.xterranation.org/index.php?threads/prg-motor-mounts.7210/
+- **t661**: "PO171 (Lean condition, left cylinder bank)", 2013-03-21. https://www.xterranation.org/index.php?threads/po171-lean-condition-left-cylinder-bank.3160/
+- **t665**: "ABS/ VDC Off/ Slip light on and loss of 4x4 after river crossing", 2014-07-13. https://www.xterranation.org/index.php?threads/abs-vdc-off-slip-light-on-and-loss-of-4x4-after-river-crossing.5655/
+- **t781**: "Low idle", 2013-11-16. https://www.xterranation.org/index.php?threads/low-idle.4382/
+- **t785**: "Gas milage question", 2012-10-29. https://www.xterranation.org/index.php?threads/gas-milage-question.2396/
+- **t3087**: "Power loss", 2014-11-13. https://www.xterranation.org/index.php?threads/power-loss.6131/
+- **t3099**: "O2 sensor or catalytic converter?", 2013-11-01. https://www.xterranation.org/index.php?threads/o2-sensor-or-catalytic-converter.4318/
+- **t3202**: "ECM UPDATE !!!!!! TSB .... Important info", 2013-12-18. https://www.xterranation.org/index.php?threads/ecm-update-tsb-important-info.4522/
 

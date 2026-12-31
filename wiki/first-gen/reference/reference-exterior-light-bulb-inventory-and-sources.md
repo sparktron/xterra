@@ -40,5 +40,5 @@ verification:
 
 ## Source attributions
 
-- **t2114**: Prime, "LEDs. Lots of LEDs.", 2013-02-22. https://www.xterranation.org/index.php?threads/leds-lots-of-leds.3017/
+- **t2114**: "LEDs. Lots of LEDs.", 2013-02-22. https://www.xterranation.org/index.php?threads/leds-lots-of-leds.3017/
 

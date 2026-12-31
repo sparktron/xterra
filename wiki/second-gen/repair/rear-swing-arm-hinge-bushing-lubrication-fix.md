@@ -22,10 +22,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -53,11 +53,6 @@ _Procedure reported by [t199]._
 
 - Grease fitting, Zerk [t199]
 
-## Specifications
-
-- **Hinge bolt size**: 1 inch [t199] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - Plug weld the center of the mounting plate to increase welding surface area. [t199]
@@ -65,5 +60,5 @@ _Procedure reported by [t199]._
 
 ## Source attributions
 
-- **t199**: maillet282, "fixing Swing arm", 2018-01-26. https://www.xterranation.org/index.php?threads/fixing-swing-arm.8319/
+- **t199**: "fixing Swing arm", 2018-01-26. https://www.xterranation.org/index.php?threads/fixing-swing-arm.8319/
 

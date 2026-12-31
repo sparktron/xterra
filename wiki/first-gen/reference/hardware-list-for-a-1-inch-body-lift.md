@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 7
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 2
@@ -55,17 +55,23 @@ _Procedure reported by [t1483]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1483] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Secure the frame with two 12mm-1.25 x 140 bolts using a 10.9 hex head.
 
 </details>
 
 <details><summary>Alternate procedure [t1483] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Fit six 7/16-14 x 5 bolts with Grade 8 hex heads.
 
 </details>
 
 <details><summary>Alternate procedure [t1483] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Thread six Grade C lock nuts sized at 7/16-14.
 

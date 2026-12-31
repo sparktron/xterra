@@ -62,5 +62,5 @@ _Procedure reported by [t1859]._
 
 ## Source attributions
 
-- **t1859**: Prime, "How to: Replace Gen 1.5 H3 Foglight Bulb w/ LED Upgrade Goodness", 2013-12-20. https://www.xterranation.org/index.php?threads/how-to-replace-gen-1-5-h3-foglight-bulb-w-led-upgrade-goodness.4542/
+- **t1859**: "How to: Replace Gen 1.5 H3 Foglight Bulb w/ LED Upgrade Goodness", 2013-12-20. https://www.xterranation.org/index.php?threads/how-to-replace-gen-1-5-h3-foglight-bulb-w-led-upgrade-goodness.4542/
 

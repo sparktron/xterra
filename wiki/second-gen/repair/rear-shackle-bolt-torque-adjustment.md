@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -53,5 +53,5 @@ _Procedure reported by [t140]._
 
 ## Source attributions
 
-- **t140**: xyoverland, "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
+- **t140**: "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
 

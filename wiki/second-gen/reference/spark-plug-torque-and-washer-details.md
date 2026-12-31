@@ -54,5 +54,5 @@ _Procedure reported by [t3212]._
 
 ## Source attributions
 
-- **t3212**: Bluegrassen, "2nd Gen Spark plug change", 2012-03-15. https://www.xterranation.org/index.php?threads/2nd-gen-spark-plug-change.1220/
+- **t3212**: "2nd Gen Spark plug change", 2012-03-15. https://www.xterranation.org/index.php?threads/2nd-gen-spark-plug-change.1220/
 

@@ -7,10 +7,15 @@ category: diagnostics
 applies_to:
   years:
   - 2006
+  - 2007
   - 2009
-  trims:
+  - 2010
+  - 2015
+  year_ranges:
   - 09+
+  trims:
   - S
+  - SE
   - X
   engine: []
   drivetrain: []
@@ -21,23 +26,46 @@ tools:
 - Philips screwdriver
 - Wire cutters or similar tool
 - Physical key
-parts: []
+- Multimeter
+- Multimeter
+- Multimeter for continuity checks
+- Service manual with wiring diagrams
+- Wiring diagrams
+parts:
+- name: Electrical splicing tape
+  oem_part_no: ''
+- name: Heat shrink tubing
+  oem_part_no: ''
+- name: LED Bulbs
+  oem_part_no: ''
+- name: Resistor and Heatsink
+  oem_part_no: ''
 sources:
+- t164
 - t168
+- t171
+- t566
+- t576
+- t715
+- t718
+- t722
 - t764
+- t842
 - t936
+- t970
 - t982
 - t1027
+- t3204
 - t3205
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 18
+  reviewed_items: 1
+  partial_items: 60
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 4
+  withheld_items: 31
   pending_safety_values: 0
 ---
 -->
@@ -64,6 +92,41 @@ Remove steering wheel to access clock spring part number and check connectors. [
 
 [Partial] Inspect the rear door latch and apply grease, then try shooting lube into the lock. [t3205]
 
+Investigates a scenario where the 15a fog lamp fuse blows immediately upon engine startup while functioning correctly when the engine is off. This diagnostic path addresses potential amperage issues after replacing existing bulbs with new H11 units. [t164]
+
+[Partial] Identifies a loose wire within the body-side harness connector as a cause for random driver side window failure. This diagnostic step prevents unnecessary replacement of motors or regulators. [t715]
+
+[Partial] Verifies constant 12V supply and computer-controlled ground activation to isolate wiring or connection failures in the dome light system. [t718]
+
+Identifies that LED bulbs may fail to operate on the left side due to factory wiring incompatibility. The solution involves installing a resistor and heatsink or using alternative materials to resolve the issue. [t970]
+
+[Partial] Diagnose RPM-correlated rear speaker squeal from loose door wiring by verifying engine correlation, inspecting amplifier connections, and examining worn insulation in the door harness. [t722]
+
+[Partial] Activates the automatic door locking feature by holding the lock switch while the ignition is on, confirmed by hazard lamp blinks. [t842]
+
+[Partial] Activates the automatic door unlocking feature by holding the unlock switch while the ignition is on, confirmed by hazard lamp blinks. [t842]
+
+[Partial] Diagnose power door locks failing on all entrance doors where switches only operate the rear lift gate lock, noting the driver side separate power supply and front doors' shared ground circuit. [t576]
+
+## Symptoms / When you need this
+
+- Alarm activates when a door is opened immediately after unlocking with the remote [t171]
+- Issue occurs intermittently every few weeks regardless of which door is opened [t171]
+- Problem does not occur when the vehicle is stationary without recent unlock activity [t171]
+- Driver side window randomly stuck in down position [t715]
+- Window resumes operation after closing door while holding switch up [t715]
+- Dome lights no longer work after wiring modifications [t718]
+- No power to switches [t718]
+- Left tail light inoperative despite new bulb installation [t970]
+- Right side tail light functions correctly [t970]
+- Tail lights function normally [t566]
+- No brake lights, turn signals, or flashers [t566]
+- No power detected at the rear chassis wiring circuit [t566]
+- [Partial] Doors do not automatically unlock when the key is removed from the ignition. [t842]
+- Master and passenger switches only operate the rear lift gate lock [t576]
+- None of the four entrance door locks actuate when switches are pressed [t576]
+- All window switches operate properly [t576]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -88,6 +151,8 @@ _Procedure reported by [t764]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t936] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Close all doors until the door switches turn off.
 2. Turn the ignition switch on.
 3. [Partial] Hold the center console door lock button in the LOCK position for more than 5 seconds within 20 seconds of turning the ignition on.
@@ -99,7 +164,35 @@ _Procedure reported by [t764]. Photos of this job are in the source: <https://ww
 
 </details>
 
+<details><summary>Alternate procedure [t566] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Obtain a wiring diagram printout for the vehicle.
+2. Start testing at the trailer receptacle.
+3. Check continuity from the receptacle to chassis ground to rule out a short to ground.
+4. If continuity exists, disconnect connectors and check both sides to ground to isolate the direction of the fault.
+5. Disconnect connectors to check for a dead short or open circuit between them.
+6. If no continuity is found, locate the break in the wire between the two tested points.
+7. If both flashers are non-functional, use the diagram to identify where they share a path and work from that location.
+
+</details>
+
+<details><summary>Alternate procedure [t970] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Verify that fuses are intact.
+2. [Partial] Use a multimeter to check for power at the socket.
+3. [Partial] Trace the wires back from the socket to inspect for damage.
+4. [Partial] Check continuity of the wiring harness.
+5. [Partial] Install a resistor and heatsink if LED bulbs do not function with factory wiring.
+
+</details>
+
 <details><summary>Alternate procedure [t936] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Identify the specific auto-locking behavior you want to control.
 2. Determine if the issue is locking at 15 mph or unlocking when removing the key.
@@ -108,6 +201,8 @@ _Procedure reported by [t764]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t168] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the steering wheel to access the clock spring part number directly.
 2. [Partial] Disconnect the negative/ground wire for the air bag if it is wrapped around other connectors.
 
@@ -115,12 +210,16 @@ _Procedure reported by [t764]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t982] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Lock all the vehicle doors using a physical key.
 2. [Partial] Insert the same key into the driver's door lock cylinder.
 
 </details>
 
 <details><summary>Alternate procedure [t3205] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Inspect the rear door latch mechanism for proper engagement.
 2. [Partial] Apply grease to the latch components if movement is stiff.
@@ -132,9 +231,23 @@ _Procedure reported by [t764]. Photos of this job are in the source: <https://ww
 - Philips screwdriver [t764]
 - Wire cutters or similar tool [t764]
 - [Partial] Physical key [t982]
+- [Partial] Multimeter [t718]
+- [Partial] Multimeter [t970]
+- [Partial] Multimeter for continuity checks [t566]
+- Service manual with wiring diagrams [t566]
+- Wiring diagrams [t566]
+
+## Parts
+
+- Electrical splicing tape [t718]
+- [Partial] Heat shrink tubing [t718]
+- [Partial] LED Bulbs: May require additional components for compatibility [t970]
+- [Partial] Resistor and Heatsink: Can be sourced from benchstock or shop aluminum [t970]
 
 ## Specifications
 
+- **Bulb type**: H11 [t164] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **LED size**: 3mm [t764] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Wait time after first cycle**: 5 Seconds [t764] ([Partial] [Unverified] single report)
@@ -151,26 +264,58 @@ _Procedure reported by [t764]. Photos of this job are in the source: <https://ww
 - Perform this test to verify if the hidden keyless entry system is present without finding the FCC sticker under the dash. [t982]
 - [Partial] If successful, you can purchase a compatible remote fob and program it using an online guide. [t982]
 - Try shooting lube directly into the lock cylinder itself. [t3205]
+- [Partial] Consider that new H11 bulbs may require higher amperage than the original equipment, potentially causing the fuse to blow under engine load. [t164]
+- [Partial] Door switches are likely functional as the issue affects all doors equally [t171]
+- The root cause appears to be a failure of the alarm system to disable itself during the remote unlocking sequence [t171]
+- Check all connections before replacing expensive components like motors or regulators. [t715]
+- Wiggle the wires and play with the connector while the switches are plugged in to identify loose contacts. [t715]
+- The dome light system uses constant 12V power with the computer controlling activation via ground switching. [t718]
+- [Partial] Verify continuity at both dome plugs if splicing was performed previously. [t718]
+- Inspect crush connectors and electrical tape for integrity; consider stripping, twisting, and using heat shrink or rubber splicing tape. [t718]
+- If a trailer light harness is installed, inspect its wiring quality as it may contribute to the issue. [t970]
+- Check IPDM connectors for damage if ECM connection issues occurred previously. [t566]
+- Verify the presence of relays in the kick panel before proceeding further. [t566]
+- [Partial] The issue may be caused by a ground loop isolator if an aftermarket head unit is connected to a factory Rockford Fosgate amp. [t722]
+- [Partial] Consider RF interference from CB antenna cables routed near the speaker area, though this specific case had no CB installed. [t722]
+- [Partial] Adjusting the balance and fade settings can help isolate whether the noise affects front or rear speakers. [t722]
+- [Partial] The automatic locking function is set to ON before vehicle delivery. [t842]
+- The automatic unlocking function is set to ON before vehicle delivery. [t842]
+- [Partial] Front doors share a common ground circuit which may be the source of the fault. [t576]
 
 ## Common mistakes
 
 - [Partial] Removing the LED without replacing or soldering it securely, causing the light to illuminate and requiring a reset procedure. [t764]
 - [Partial] Messing up the solid solder connection on the positive pad so the system detects an open circuit. [t764]
 - [Partial] Assuming the head unit is faulty without checking if disconnecting the battery reset the system first. [t168]
+- [Partial] Do not assume door switch failure is the primary cause given the consistent behavior across all doors [t171]
+- [Partial] Stretching wires during installation can cause poor connections on power or ground sides. [t718]
+- [Partial] Overlooking open wires when no burned fuses are present [t566]
 
 ## Diagrams (links only)
 
-- http://www.amazon.com/Nissan-Xterra...F8&refRID=1G0479S74MYJHHRG2CGF#productDetails [t1027]
+- [Partial] http://www.amazon.com/Nissan-Xterra...F8&refRID=1G0479S74MYJHHRG2CGF#productDetails [t1027]
 - https://i.imgur.com/N4WFvtL.png?1 [t764]
-- https://i.imgur.com/qdS50o8.png [t764]
-- https://www.xterranation.org/data/attachments/30/30623-bacf71948d883209afc95b4c90b84d49.jpg [t168]
+- [Partial] https://i.imgur.com/qdS50o8.png [t764]
+- https://www.xterranation.org/data/attachments/17/17505-e3c26d6635d97072889a3dc93c6fcca6.jpg [t566]
+- https://www.xterranation.org/data/attachments/17/17506-496a5b621af9695be52ec1ec7e9484d0.jpg [t566]
+- [Partial] https://www.xterranation.org/data/attachments/17/17507-978d121481102ced67fa80282115d0a5.jpg [t566]
 
 ## Source attributions
 
-- **t168**: xyoverland, "Thought my clock spring was bad, but maybe not?", 2023-12-30. https://www.xterranation.org/index.php?threads/thought-my-clock-spring-was-bad-but-maybe-not.11092/
+- **t164**: mantiss, "Fog Lamp Fuse Blows as Soon as I Start the Engine", 2025-02-03. https://www.xterranation.org/index.php?threads/fog-lamp-fuse-blows-as-soon-as-i-start-the-engine.11302/
+- **t168**: "Thought my clock spring was bad, but maybe not?", 2023-12-30. https://www.xterranation.org/index.php?threads/thought-my-clock-spring-was-bad-but-maybe-not.11092/
+- **t171**: Westone, "Factory Alarm Does Not Disarm When Doors Unlocked", 2023-08-06. https://www.xterranation.org/index.php?threads/factory-alarm-does-not-disarm-when-doors-unlocked.11007/
+- **t566**: "Trailer lights but no brake lights and ...", 2021-07-02. https://www.xterranation.org/index.php?threads/trailer-lights-but-no-brake-lights-and.10145/
+- **t576**: "2007 power lock issue.", 2021-01-22. https://www.xterranation.org/index.php?threads/2007-power-lock-issue.9889/
+- **t715**: "Drivers Side Power Window Randomly Stuck Down", 2020-01-04. https://www.xterranation.org/index.php?threads/drivers-side-power-window-randomly-stuck-down.9306/
+- **t718**: "Dome Light Issue", 2019-12-06. https://www.xterranation.org/index.php?threads/dome-light-issue.9244/
+- **t722**: "Weird squeal from rear passenger speaker", 2019-10-17. https://www.xterranation.org/index.php?threads/weird-squeal-from-rear-passenger-speaker.9136/
 - **t764**: General_Tarfun, "How-to: Change Color Of Passenger Airbag Light LED (05-08)", 2019-08-05. https://www.xterranation.org/index.php?threads/how-to-change-color-of-passenger-airbag-light-led-05-08.8918/
+- **t842**: "Auto Unlock Not Working", 2018-12-18. https://www.xterranation.org/index.php?threads/auto-unlock-not-working.8638/
 - **t936**: J Everett, "HOW TO: Override the auto lock/unlock on 09+ Xterras", 2012-07-13. https://www.xterranation.org/index.php?threads/how-to-override-the-auto-lock-unlock-on-09-xterras.1976/
-- **t982**: MTboy, "Keyless entry ?", 2013-11-19. https://www.xterranation.org/index.php?threads/keyless-entry.4392/
-- **t1027**: BillCosby, "Fog Light Wiring...", 2014-12-26. https://www.xterranation.org/index.php?threads/fog-light-wiring.6297/
-- **t3205**: Bubba, "Door wont open", 2012-11-16. https://www.xterranation.org/index.php?threads/door-wont-open.2483/
+- **t970**: "Left Tail Light INOP", 2015-05-07. https://www.xterranation.org/index.php?threads/left-tail-light-inop.6833/
+- **t982**: "Keyless entry ?", 2013-11-19. https://www.xterranation.org/index.php?threads/keyless-entry.4392/
+- **t1027**: "Fog Light Wiring...", 2014-12-26. https://www.xterranation.org/index.php?threads/fog-light-wiring.6297/
+- **t3204**: "Window, Track Lubes??", 2013-09-19. https://www.xterranation.org/index.php?threads/window-track-lubes.4100/
+- **t3205**: "Door wont open", 2012-11-16. https://www.xterranation.org/index.php?threads/door-wont-open.2483/
 

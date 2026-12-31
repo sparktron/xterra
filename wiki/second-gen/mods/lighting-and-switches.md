@@ -17,7 +17,6 @@ tools:
 - Wire connectors
 - Fuses
 - Terminal strips
-- Test light
 parts:
 - name: 6-space fuse block
   oem_part_no: ''
@@ -33,19 +32,21 @@ sources:
 - t864
 - t975
 - t993
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 11
+  partial_items: 12
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
 
 # Lighting and Switches
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -68,6 +69,8 @@ _Procedure reported by [t864]._
 
 <details><summary>Alternate procedure [t975] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a commercial police or fire switch box into the vehicle cabin.
 2. Run power output wires from the switch box to individual relays.
 
@@ -79,7 +82,6 @@ _Procedure reported by [t864]._
 - [Partial] Wire connectors [t993]
 - [Partial] Fuses [t993]
 - Terminal strips [t864]
-- Test light [t864]
 
 ## Parts
 
@@ -88,13 +90,6 @@ _Procedure reported by [t864]._
 - Otrattw Switch (V1D1J66B-AFCN5-17U) [t993]
 - OTRATTW VM6-01 switch panel [t864]
 - Piaa Relay, with internal fuse [t993]
-
-## Specifications
-
-- **Relay capacity (common)**: 20A [t975] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Switch rating**: 5A [t975] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -107,16 +102,16 @@ _Procedure reported by [t864]._
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/0/900-f6b3d1789c87386ad5db2255d2e49bed.jpg] [t864]
-- [image: https://www.xterranation.org/data/attachments/0/901-d78dfb2db1862f3d58d144c8073f01ab.jpg] [t864]
-- http://i1278.photobucket.com/albums/y513/yorkdiver/Dash%202_zpsyjqfedcw.jpg [t975]
+- [Partial] http://i1278.photobucket.com/albums/y513/yorkdiver/Dash%202_zpsyjqfedcw.jpg [t975]
 - http://i785.photobucket.com/albums/yy131/treffley/Truck%20mods/DSCN1329.jpg [t993]
 - http://www.otrattw.com/J66B.jpg [t993]
 - http://www.whelen.com/auto/product.php?cat_id=66&prod_id=86 [t975]
+- https://www.xterranation.org/data/attachments/0/900-f6b3d1789c87386ad5db2255d2e49bed.jpg [t864]
+- https://www.xterranation.org/data/attachments/0/901-d78dfb2db1862f3d58d144c8073f01ab.jpg [t864]
 
 ## Source attributions
 
-- **t864**: smplone, "Never too many switches", 2013-09-05. https://www.xterranation.org/index.php?threads/never-too-many-switches.4036/
-- **t975**: Shadowdragon, "Switch Boxes", 2015-04-15. https://www.xterranation.org/index.php?threads/switch-boxes.6760/
+- **t864**: "Never too many switches", 2013-09-05. https://www.xterranation.org/index.php?threads/never-too-many-switches.4036/
+- **t975**: "Switch Boxes", 2015-04-15. https://www.xterranation.org/index.php?threads/switch-boxes.6760/
 - **t993**: Trexx, "How to: Otrattw Switch with Piaa orginal Relay + Adding a third light", 2013-01-22. https://www.xterranation.org/index.php?threads/how-to-otrattw-switch-with-piaa-orginal-relay-adding-a-third-light.2868/
 

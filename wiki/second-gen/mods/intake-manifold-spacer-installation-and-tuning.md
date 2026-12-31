@@ -23,11 +23,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 2
   partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -68,13 +68,9 @@ _Procedure reported by [t775]._
 ## Common mistakes
 
 - Using a crescent wrench instead of a 10mm wrench on tight spaces, which can be difficult. [t775]
-- Losing bolts during removal due to limited clearance with other metal components. [t775]
-
-## Diagrams (links only)
-
-- http://www.clubfrontier.org/forums/f114/cxj-spacer-gb-82365/ [t775]
+- It is easy to drop and lose a bolt while installing the intake manifold spacer. [t775]
 
 ## Source attributions
 
-- **t775**: snoborderphx, "Review: CJX IMS", 2013-05-07. https://www.xterranation.org/index.php?threads/review-cjx-ims.3382/
+- **t775**: "Review: CJX IMS", 2013-05-07. https://www.xterranation.org/index.php?threads/review-cjx-ims.3382/
 

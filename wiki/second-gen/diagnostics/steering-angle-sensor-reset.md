@@ -6,8 +6,9 @@ generation: second-gen
 category: diagnostics
 applies_to:
   years: []
-  trims:
+  year_ranges:
   - pre 07
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -21,10 +22,9 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 3
   pending_safety_values: 0
@@ -51,5 +51,5 @@ verification:
 
 ## Source attributions
 
-- **t291**: Ishmillion27, "Poppin them codes", 2021-07-25. https://www.xterranation.org/index.php?threads/poppin-them-codes.10191/
+- **t291**: "Poppin them codes", 2021-07-25. https://www.xterranation.org/index.php?threads/poppin-them-codes.10191/
 

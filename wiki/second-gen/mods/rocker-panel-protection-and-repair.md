@@ -12,7 +12,7 @@ applies_to:
   drivetrain: []
 shared_platform: []
 difficulty: null
-est_time: 3-4 hours to apply, overnight to use, 24 hours to cure
+est_time: null
 tools:
 - Paint roller
 - Small paintbrush
@@ -34,7 +34,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 9
+  partial_items: 10
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -111,9 +111,9 @@ _Procedure reported by [t769]. Photos of this job are in the source: <https://ww
 
 ## Diagrams (links only)
 
-- [image: https://i.imgur.com/9qGZTJj.jpg] [t769]
-- [image: https://i.imgur.com/KoYC3Kq.jpg] [t769]
-- [image: https://i.imgur.com/hxT9kp2.jpg] [t769]
+- https://i.imgur.com/9qGZTJj.jpg [t769]
+- https://i.imgur.com/KoYC3Kq.jpg [t769]
+- [Partial] https://i.imgur.com/hxT9kp2.jpg [t769]
 
 ## Source attributions
 

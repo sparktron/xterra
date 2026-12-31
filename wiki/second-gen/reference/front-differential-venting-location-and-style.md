@@ -53,5 +53,5 @@ _Procedure reported by [t626]._
 
 ## Source attributions
 
-- **t626**: TerryD, "How-to: Rear Diff Breather Extension Mod", 2020-04-28. https://www.xterranation.org/index.php?threads/how-to-rear-diff-breather-extension-mod.9486/
+- **t626**: "How-to: Rear Diff Breather Extension Mod", 2020-04-28. https://www.xterranation.org/index.php?threads/how-to-rear-diff-breather-extension-mod.9486/
 

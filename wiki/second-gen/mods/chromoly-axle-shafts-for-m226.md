@@ -6,8 +6,7 @@ generation: second-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -24,10 +23,9 @@ verification:
   reviewed_items: 0
   partial_items: 2
   partial_fields:
-  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -51,11 +49,7 @@ Email the manufacturer to join a pre-order list and wait for production confirma
 
 _Procedure reported by [t674]._
 
-## Diagrams (links only)
-
-- http://www.thenewx.org/forum/showthread.php?p=1975593#post1975593 [t674]
-
 ## Source attributions
 
-- **t674**: N.Y.X., "m226 Chromoly Axle Shafts, need 20 people to get STEEEVO to make them!!", 2014-10-02. https://www.xterranation.org/index.php?threads/m226-chromoly-axle-shafts-need-20-people-to-get-steeevo-to-make-them.5987/
+- **t674**: "m226 Chromoly Axle Shafts, need 20 people to get STEEEVO to make them!!", 2014-10-02. https://www.xterranation.org/index.php?threads/m226-chromoly-axle-shafts-need-20-people-to-get-steeevo-to-make-them.5987/
 

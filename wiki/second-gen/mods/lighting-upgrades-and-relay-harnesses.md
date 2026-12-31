@@ -19,11 +19,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 9
+  reviewed_items: 8
   partial_items: 8
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -74,8 +74,6 @@ _Procedure reported by [t760]. Photos of this job are in the source: <https://ww
 - **Upgraded High Beam amp load (Hella)**: 8.33 amps [t760] (Claude-reviewed)
   - Comparison: owner-reported value.
 - **Upgraded Low Beam amp load (Hella)**: 6.67 amps [t760] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Wire length per pack**: 15 feet [t760] (Claude-reviewed)
   - Comparison: owner-reported value.
 
 ## Diagrams (links only)

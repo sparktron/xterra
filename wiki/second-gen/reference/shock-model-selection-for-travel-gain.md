@@ -7,8 +7,7 @@ category: reference
 applies_to:
   years:
   - 2010
-  trims:
-  - AT/S
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -23,8 +22,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 0
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 2
   pending_safety_values: 0
@@ -35,13 +33,11 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
-
 ## Summary
 
 _No verified summary yet._
 
 ## Source attributions
 
-- **t553**: scoyoc, "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t553**: "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
 

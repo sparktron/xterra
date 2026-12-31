@@ -23,7 +23,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -56,5 +56,5 @@ _Procedure reported by [t1986]._
 
 ## Source attributions
 
-- **t1986**: TKDx00, "32's VS. 33's", 2012-03-15. https://www.xterranation.org/index.php?threads/32s-vs-33s.1223/
+- **t1986**: "32's VS. 33's", 2012-03-15. https://www.xterranation.org/index.php?threads/32s-vs-33s.1223/
 

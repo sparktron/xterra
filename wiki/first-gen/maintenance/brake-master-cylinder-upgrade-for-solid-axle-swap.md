@@ -42,5 +42,5 @@ Upgrade the brake master cylinder to handle increased pedal travel. [t1237]
 
 ## Source attributions
 
-- **t1237**: ruination fan, "SAS SUA swap gathered info", 2019-02-16. https://www.xterranation.org/index.php?threads/sas-sua-swap-gathered-info.8688/
+- **t1237**: "SAS SUA swap gathered info", 2019-02-16. https://www.xterranation.org/index.php?threads/sas-sua-swap-gathered-info.8688/
 

@@ -19,11 +19,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 1
+  reviewed_items: 1
+  partial_items: 0
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -32,21 +32,11 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
-
 ## Summary
 
 Distinguish between the two Camshaft Position sensors on either side of the rear engine block. [t338]
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Distinguish between the two Camshaft Position sensors on either side of the rear engine block.
-
-_Procedure reported by [t338]._
-
 ## Source attributions
 
-- **t338**: MARSHBUSTER, "Sensors", 2021-05-15. https://www.xterranation.org/index.php?threads/sensors.10051/
+- **t338**: "Sensors", 2021-05-15. https://www.xterranation.org/index.php?threads/sensors.10051/
 

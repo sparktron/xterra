@@ -5,10 +5,15 @@ title: Ball joints, tie rods and steering linkage
 generation: first-gen
 category: repair
 applies_to:
-  years: []
+  years:
+  - 2000
+  - 2001
+  - 2003
+  - 2004
   trims:
-  - AC
+  - SE
   - X
+  - XE
   engine: []
   drivetrain: []
 shared_platform:
@@ -22,37 +27,100 @@ tools:
 - Hammer
 - Pickle fork (optional)
 - Propane torch
+- Jack and jackstands
+- 24" 1/2" drive breaker bar
+- Jack stands
+- Ruler
+- String
+- Wrenches (sizes may vary from Tacoma reference)
+- Ball joint press
+- Large socket or pipe wrench
 parts:
+- name: Aftermarket centerlink
+  oem_part_no: ''
+- name: Aftermarket idler arm
+  oem_part_no: ''
+- name: Ball Joint
+  oem_part_no: ''
+- name: Ball joints
+  oem_part_no: ''
 - name: C-clip (retaining clip)
   oem_part_no: ''
 - name: Center Link
   oem_part_no: ''
+- name: Grassroots4x4 center link
+  oem_part_no: ''
+- name: Grease needle
+  oem_part_no: ''
+- name: Idler arm brace
+  oem_part_no: ''
+- name: Idler Arm Brace (IAB)
+  oem_part_no: ''
+- name: Lower Ball Joint
+  oem_part_no: ''
+- name: Lower Control Arm (LCA)
+  oem_part_no: 54560A
 - name: Manual hub assembly
+  oem_part_no: ''
+- name: Moog lower ball joints (greaseable)
+  oem_part_no: ''
+- name: Moog Upper Ball Joint
+  oem_part_no: K9022
+- name: OEM or reinforced aftermarket idler arm
+  oem_part_no: ''
+- name: Steering Box
+  oem_part_no: ''
+- name: Steering gear box
+  oem_part_no: ''
+- name: Steering gear box
   oem_part_no: ''
 - name: Tie Rod Ends (TRA)
   oem_part_no: ''
+- name: Upgraded tie rods
+  oem_part_no: ''
 sources:
+- t1051
+- t1306
+- t1315
+- t1374
 - t1381
+- t1500
+- t1595
 - t1763
 - t1766
+- t1771
+- t1867
 - t1905
+- t1926
+- t1930
+- t1935
+- t1977
+- t1978
+- t2079
+- t2084
 - t2130
+- t2213
+- t2244
 - t2303
-confidence: community-consensus
+- t2310
+- t2320
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 13
+  partial_items: 93
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 6
+  withheld_items: 38
   pending_safety_values: 0
 ---
 -->
 
 # Ball joints, tie rods and steering linkage
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -69,6 +137,96 @@ Inspect and check components to prevent stress failure or bending forces on stoc
 Source a late model Pathfinder front upper ball joint to replace one on an AC 3-inch suspension lift. [t1766]
 
 [Partial] Check the ball joints before driving and inspect the camper bolts for looseness. [t1381]
+
+[Partial] Check ball joint play by shaking wheel vertically, inspecting boots and rubber, installing grease fittings, and running a hand across the tire surface. [t2320]
+
+[Partial] Replaces the factory centerlink with an aftermarket unit that eliminates idler and pitman arm ball joints to resolve persistent sloppy steering. [t1867]
+
+[Partial] Adjusts the steering box mechanism to eliminate looseness caused by wear or lack of lubrication without replacing parts. [t1867]
+
+[Partial] Steering components should be addressed when upgrading to 33-inch tires by installing Bandit bushings or a Calmini steering kit. [t1978]
+
+Identifies the original Nissan idler arm bracket pin size to distinguish it from newer, thinner aftermarket replacements. [t1374]
+
+Describes creating a custom metal sleeve to adapt the thinner Nissan idler pin to fit Total Chaos King Kong teflon-lined bushings. [t1374]
+
+[Partial] Recommends Bandit4x4 bronze bushings as a more robust alternative to standard delrin bushings for the idler arm. [t1374]
+
+Recommends installing an Idler Arm Brace (IAB) as a minimum upgrade to improve steering stability when running 32-inch tires. [t1977]
+
+[Partial] Identifies excessive vertical movement in the idler arm assembly as a cause of steering wobble when bushings are confirmed new. Recommends replacing with reinforced aftermarket or newer OEM units. [t1500]
+
+[Partial] Recommends replacing the stock center link and idler arm, which are known weak points in first-generation Xterra steering systems. [t1595]
+
+[Partial] Suggests attempting to remove, re-pack, and tighten wheel bearings as a cost-effective solution before committing to full bearing replacement. [t1595]
+
+[Partial] Guides diagnosis toward the steering box as the root cause of sloppiness when linkage components show no movement but the box exhibits delay and noise. [t1595]
+
+[Partial] Details the specific threading direction for the steering box adjustment components to ensure correct centering and play reduction during installation. [t1595]
+
+[Partial] Tighten the steering gear box to reduce play by turning the adjustment screw. This procedure requires careful execution as small movements significantly affect the result. [t2213]
+
+[Partial] Inspect the steering gear box for power steering fluid leaks which indicate internal corrosion. Replace the unit if leakage is present to eliminate steering wheel play. [t2213]
+
+[Partial] Selects Napa Ch Products for lower ball joints, prioritizing units manufactured in Japan or Taiwan over Chinese versions to avoid premature failure. [t2244]
+
+[Partial] Replaces the standard center link with a Grassroots4x4 unit that removes an internal ball joint to prevent long-term slop and improve steering precision. [t2244]
+
+Recommends Moog inner and outer tie rod ends featuring grease zerks as a higher quality alternative to low-end service parts like Duralast. [t2244]
+
+[Partial] Suggests using OEM WD21 Nissan upper ball joints when installing aftermarket Upper Control Arms (UCAs) to ensure compatibility and longevity. [t2244]
+
+[Partial] Recommends the Total Chaos kit featuring Heim joints and over-engineered components for owners planning to keep their Independent Front Suspension (IFS) long term. [t2244]
+
+[Partial] Highlights a common failure in Moog products where boot material cracks shortly after installation, leading to rapid component ruin from debris. [t2244]
+
+[Partial] Advises choosing ball joints designed with greater degrees of rotation than standard Xterra OEM parts to prevent boot tearing on lifted vehicles. [t2244]
+
+[Partial] Recommends upgrading from AC brand ball joints to the higher-priced tier of Napa Chassis Products to avoid cracking and premature replacement. [t2244]
+
+[Partial] Combines Bandit idler arm bushings and a Grassroots center link to create a precise steering setup that reduces up-and-down movement. [t2244]
+
+[Partial] Identifies tie rod adjusters as a common failure point and recommends AC Heavy Duty units for improved strength over standard options. [t2244]
+
+[Partial] Replaces front suspension ball joints that showed no play but had compromised rubber seals to ensure safety. [t1051]
+
+[Partial] Replace defective AC upper ball joints with Moog K9022 after verifying branding and shoulder articulation while avoiding AC Delco parts. [t1926]
+
+[Partial] Highlights a potential installation issue where the lower ball joint upper nut leaves a 1/8" gap between the nut bottom and the control arm. [t1930]
+
+[Partial] Swaps the factory center link for a Grassroots4x4 unit to resolve vertical interference between the tie rod end and upper control arm mount. [t2079]
+
+[Partial] Adjust front wheel alignment by modifying tie rod lengths using jack stands, a ruler, string, and wrenches after soaking components with WD40. [t1306]
+
+[Partial] Select and install greaseable Moog lower ball joints using a press tool and large socket or pipe wrench to tighten the lock nut. [t1935]
+
+[Partial] Adjust steering box preload by turning the Allen key in 1/4 increments and measuring wheel slack travel. [t1315]
+
+## Symptoms / When you need this
+
+- Creaking noise from ball joints [t2320]
+- [Partial] Nervous steering feel with larger tires [t1977]
+- [Partial] Need for improved stability during wheeling [t1977]
+- Wobble on passenger side [t1500]
+- Whole assembly where drag link, idler arm and tie rod bolt together moves up and down easily [t1500]
+- [Partial] Visible wear on center link and idler arm [t1595]
+- Steering wheel play [t1595]
+- Steering play [t1595]
+- Definite delay between tire movement and steering column reaction [t1595]
+- Noise originating from the steering box area [t1595]
+- Steering wheel play [t1595]
+- Difficulty centering the new gearbox [t1595]
+- Steering play [t2213]
+- [Partial] Leaking power steering fluid [t2213]
+- Dry rotted rubber covers on upper and lower ball joints [t1051]
+- [Partial] Worn or failing ball joint on Calmini UCA [t1771]
+- Approximately 5/8" travel when steering right and left in park [t1926]
+- Loose threaded end with no resistance when wobbled back and forth [t1926]
+- Lack of articulation angle compared to new joints [t1926]
+- Tight turning feel with steering getting stuck [t2079]
+- Popping noise as the linkage forces through interference [t2079]
+- Vehicle drifts to the right when steering wheel is held straight [t1306]
+- Steering wheel requires constant leftward input to maintain straight path [t1306]
 
 ## Procedure
 
@@ -87,7 +245,32 @@ Source a late model Pathfinder front upper ball joint to replace one on an AC 3-
 
 _Procedure reported by [t2130]._
 
+<details><summary>Alternate procedure [t1315] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Turn the adjustment Allen key one full turn to the right.
+2. Measure the resulting wheel slack travel.
+3. [Partial] If slack increases, turn the Allen key one full turn to the left.
+4. Return the adjustment to the center position if necessary.
+5. [Partial] Perform all adjustments in 1/4 increments.
+
+</details>
+
+<details><summary>Alternate procedure [t1935] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Select Moog brand lower ball joints that feature grease fittings.
+2. [Partial] Gather a ball joint press and a large socket or pipe wrench for the lock nut.
+3. [Partial] Install the new ball joints using the press tool.
+4. Use the large socket or pipe wrench to tighten the ball joint lock nut.
+
+</details>
+
 <details><summary>Alternate procedure [t2303] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Inspect the center link for stress failure at the adjuster point.
 2. Check if the upper and lower arms are bent or broken due to bending forces.
@@ -96,12 +279,16 @@ _Procedure reported by [t2130]._
 
 <details><summary>Alternate procedure [t1763] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the wheel to access the ball joint.
 2. Disconnect the knuckle from the upper ball joint post.
 
 </details>
 
 <details><summary>Alternate procedure [t1905] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the castle nut from the upper ball joint.
 2. Unbolt the lower mount for the shock absorber to create clearance.
@@ -110,6 +297,8 @@ _Procedure reported by [t2130]._
 
 <details><summary>Alternate procedure [t1766] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Identify the need for a replacement ball joint on an AC 3-inch suspension lift control arm.
 2. Source a late model Pathfinder front upper ball joint instead of waiting for specialty parts.
 
@@ -117,8 +306,19 @@ _Procedure reported by [t2130]._
 
 <details><summary>Alternate procedure [t1381] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Check the ball joints before driving anywhere.
 2. [Partial] Inspect the camber bolts to ensure they are not loose.
+
+</details>
+
+<details><summary>Alternate procedure [t1374] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Have a machinist fabricate a metal sleeve with a 1" OD to slide over the thinner Nissan idler pin.
+2. [Partial] Press the fabricated sleeve onto the pin and apply Loctite for retention.
 
 </details>
 
@@ -130,13 +330,55 @@ _Procedure reported by [t2130]._
 - Hammer [t1905]
 - Pickle fork (optional) [t1905]
 - [Partial] Propane torch [t1905]
+- [Partial] Jack and jackstands [t2320]
+- 24" 1/2" drive breaker bar [t1051]
+- [Partial] Jack stands [t1306]
+- [Partial] Ruler [t1306]
+- [Partial] String [t1306]
+- [Partial] Wrenches (sizes may vary from Tacoma reference) [t1306]
+- [Partial] Ball joint press [t1935]
+- [Partial] Large socket or pipe wrench [t1935]
 
 ## Parts
 
+- [Partial] Aftermarket centerlink: Eliminates idler and pitman arm ball joints; brands mentioned include Grassroots 4X4, Total Chaos, Calmini, MOOG. [t1867]
+- Aftermarket idler arm: Double sheer design recommended for durability. [t1867]
+- Ball Joint [t1771]
+- Ball joints [t1051]
 - C-clip, retaining clip: Used on the original auto hub but often transferred or discarded for manual setups. [t2130]
 - Center Link: OEM style, stock center link [t2303]
+- [Partial] Grassroots4x4 center link [t2079]
+- Grease needle [t1935]
+- Idler arm brace: Installed but did not resolve the wobble issue. [t1500]
+- Idler Arm Brace, IAB [t1977]
+- Lower Ball Joint [t1930]
+- [Partial] Lower Control Arm, LCA (54560A): Sold as one unit with bushing and ball joint; lower ball joint not replaceable by Nissan. [t2320]
 - [Partial] Manual hub assembly: Often referred to as 'Hardbody' style, requiring fewer splines than auto hubs. [t2130]
+- Moog lower ball joints, greaseable [t1935]
+- Moog Upper Ball Joint (K9022) [t1926]
+- [Partial] OEM or reinforced aftermarket idler arm: Recommended replacement if the arm itself bends despite new bushings. [t1500]
+- Steering Box [t1595]
+- Steering gear box [t2213]
+- Steering gear box [t2213]
 - [Partial] Tie Rod Ends, TRA: Heavy Duty Trail Rated or upgraded steel version [t2303]
+- [Partial] Upgraded tie rods [t1977]
+
+## Specifications
+
+- **Center Link Wall Thickness**: 1/4" wall DOM tubing [t2084] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Fabricated adapter sleeve outer diameter**: 1" OD [t1374] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Grassroots4x4 heavy duty center link**: $230 [t2244] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Increased wheel slack measurement**: 2 inches [t1315] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Original idler arm pin diameter**: 25.5mm [t1374] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Total Chaos teflon bushing inner diameter**: 1" ID [t1374] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Wheel slack measurement**: 1 inch [t1315] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -148,6 +390,63 @@ _Procedure reported by [t2130]._
 - Consider using a tie rod puller instead of disassembling the hub and CV axle. [t1763]
 - Use a propane bottle torch to heat stuck hardware if mechanical force fails. [t1905]
 - Strike the knuckle area where the ball joint passes through with a hammer and beat it until vibration loosens it. [t1905]
+- Check for tears in boots and loose rubber; replace if found. [t2320]
+- Install grease fittings on ball joints if they do not come with them. [t2320]
+- Run hand across tire surface to check for warping which adds to steering issues. [t2320]
+- MOOG centerlinks may provide temporary relief but can return to sloppy status within months. [t1867]
+- Total Chaos kits are noted for high quality, while Grassroots 4X4 offers a budget-friendly option. [t1867]
+- Tightening the steering box is a free adjustment that can significantly improve steering feel before ordering new parts. [t1867]
+- A worn steering box often results from lack of lubrication or debris throwing parts off alignment. [t1867]
+- Steering components should be addressed when upgrading to 33-inch tires. [t1978]
+- [Partial] Consider installing Bandit bushings in the factory idler arm or a Calmini steering kit. [t1978]
+- Newer Nissan and aftermarket arms use a pin half as thick as the original, utilizing nylon bushings that may wear out within months. [t1374]
+- The Total Chaos King Kong system uses teflon lined sleeves for bushings which require a larger pin diameter than standard newer Nissan parts. [t1374]
+- [Partial] This solution avoids the need for spot welds if proper machine tools are available. [t1374]
+- Bandit4x4 bronze bushings are reported to last longer than delrin ones and can be installed in the idler arm to increase robustness. [t1374]
+- An IAB is recommended even if other stock steering components are retained. [t1977]
+- Ensure all parts in the IFS are in good shape as one bad part causes premature wear on others. [t1500]
+- Consider installing an Idler Arm Brace (IAB) to strengthen the assembly and prevent bending of adjusters. [t1595]
+- The Calmini idler arm brace is a recommended upgrade for added strength. [t1595]
+- [Partial] Repacking and tightening bearings can resolve issues without the need for immediate part replacement. [t1595]
+- [Partial] If tightening the gear box yields no change, replacement of the entire unit is likely required. [t1595]
+- A full heavy-duty (HD) steering setup is considered an end-game upgrade for long-term durability. [t1595]
+- Both the locking nut and adjustment screw feature left-handed threads (righty loosey, lefty tighty), contrary to common expectations where one is right-handed. [t1595]
+- Friction between bolted surfaces on idler/pitman arms and the center link can prevent the steering wheel from returning to center. [t2084]
+- [Partial] Allow several days of driving for the new components to break in and rotate more smoothly. [t2084]
+- A Grassroots center link reduces play compared to stock, but may require a break-in period for smoother rotation. [t2084]
+- A teeny amount of turn makes a large difference when adjusting. [t2213]
+- Junkyards may offer used steering gear boxes for under a hundred. [t2213]
+- Select Napa Chassis Products lower ball joints manufactured in Japan or Taiwan. [t2244]
+- Avoid Napa Chassis Products lower ball joints manufactured in China due to poor quality. [t2244]
+- [Partial] The Grassroots4x4 center link eliminates a ball joint from the assembly to prevent wear and slop over time. [t2244]
+- Moog tie rod ends feature zerks for grease pumping. [t2244]
+- Duralast tie rod ends are considered low-end service parts that may not last long. [t2244]
+- OEM WD21 Nissan upper ball joints are compatible with aftermarket UCAs. [t2244]
+- Buying the complete tie rod assembly from Nissan is often cheaper than purchasing tie rods and adjusters separately. [t2244]
+- The Total Chaos kit includes Heim joints and is over-engineered for durability. [t2244]
+- Moog ball joint and tie rod end boots are prone to cracking shortly after installation. [t2244]
+- Standard Xterra OEM ball joints lack sufficient flex for the range of motion required by lifted rigs. [t2244]
+- Napa Chassis Products offers two tiers of ball joints; the higher dollar tier provides better durability. [t2244]
+- The combination of Bandit idler arm bushings and a Grassroots center link creates a very tight steering feel. [t2244]
+- [Partial] Tie rod adjusters are consistently the weak link in the steering assembly. [t2244]
+- Upgrading to a Grassroots 4x4 center link can improve durability for lifted vehicles. [t2310]
+- Modifying the pitman and idler arm to a double shear configuration increases strength against flexing. [t2310]
+- [Partial] Replace ball joints even if they are tight and have no play, provided the rubber covers are dry rotted. [t1051]
+- [Partial] Verify condition of UCA and LCA bushings during replacement. [t1051]
+- Source the replacement ball joint from an 89 720 / D21 pickup for better quality than the Calmini stock unit. [t1771]
+- Calmini arms specifically utilize the 720 ball joints. [t1771]
+- [Partial] Verify the presence of branding on the part before purchase to ensure authenticity. [t1926]
+- Inspect the 'shoulder' area for articulation capability prior to buying. [t1926]
+- Avoid AC Delco upper ball joints due to reported design flaws and short lifespan. [t1926]
+- The gap allows visibility of splines in the press-in ball joint. [t1930]
+- [Partial] Original OEM joints often touched or nearly touched, unlike this aftermarket installation. [t1930]
+- Lifted trucks with stock center links experience increased angles on tie rods, creating vertical force that cantilevers the link upward. [t2079]
+- This interference occurs between the tie rod end/castle nut and the upper control arm mount or frame area. [t2079]
+- [Partial] Soak tie rod components with WD40 for a few days before adjustment to free up threads. [t1306]
+- Ensure sleeves are tightened securely before test driving to prevent thread damage. [t1306]
+- Nissan recommends replacing the entire Lower Control Arm (LCA), but individual ball joint replacement is viable. [t1935]
+- [Partial] Verify that selected joints are greaseable to avoid premature failure due to insufficient factory grease. [t1935]
+- Rock Auto and O Reilly's are recommended sources for Moog parts. [t1935]
 
 ## Common mistakes
 
@@ -156,18 +455,53 @@ _Procedure reported by [t2130]._
 - [Partial] Servicing a stock center link by replacing ball joints individually, as the design itself may be weak for larger tires. [t2303]
 - [Partial] Using standard length tie rod ends with a Calimini kit without accounting for longer adjusters. [t2303]
 - Struggling with lower ball joint removal due to limited space for the socket. [t1763]
+- Delaying steering upgrades may result in loose handling, especially after high mileage (e.g., 200k miles). [t1978]
+- [Partial] Assuming standard threading directions may lead to incorrect tightening or loosening during adjustment. [t1595]
+- [Partial] Failing to clamp the inner races of the bearings with a washer under the bolt head can cause binding. [t2084]
+- [Partial] Avoid contact between the bearing inner races and the outer sleeve, as this causes trouble. [t2084]
+- Using Chinese-manufactured Napa Chassis lower ball joints which are described as utter garbage. [t2244]
+- [Partial] Using Duralast tie rod ends which are described as very low end and short-lived. [t2244]
+- [Partial] Relying on Moog products where boot material cracks quickly, allowing debris and moisture to ruin the components. [t2244]
+- [Partial] Using standard OEM ball joints on lifted vehicles which leads to boot tearing due to insufficient degrees of rotation. [t2244]
+- [Partial] Using AC brand upper ball joints which are prone to cracking within 8 months. [t2244]
+- [Partial] Relying on standard tie rod adjusters which may not withstand heavy use compared to Heavy Duty options. [t2244]
+- Using OEM-type replacements may not provide sufficient longevity for off-road use compared to upgraded aftermarket parts. [t2310]
+- Ordering unbranded upper ball joints from AC Delco which failed in less than 1 month and 275 miles. [t1926]
+- [Partial] Driving the vehicle with loose tie rod sleeves can cause threads to jerk out of alignment. [t1306]
+- [Partial] Selecting non-greaseable joints (such as NAPA) which may contain insufficient initial grease leading to early wear. [t1935]
+- [Partial] Relying solely on factory grease without a maintenance plan, as some units feel adequate initially but fail within a year. [t1935]
+- Turning the Allen key fully to the right may increase slack rather than reduce it. [t1315]
 
 ## Diagrams (links only)
 
-- [image: http://sphotos-b.xx.fbcdn.net/hphotos-ash3/524285_3504585380651_932306080_n.jpg] [t2130]
-- [image: http://sphotos-b.xx.fbcdn.net/hphotos-snc7/376620_3504584340625_599902371_n.jpg] [t2130]
+- http://sphotos-b.xx.fbcdn.net/hphotos-ash3/524285_3504585380651_932306080_n.jpg [t2130]
+- http://sphotos-b.xx.fbcdn.net/hphotos-snc7/376620_3504584340625_599902371_n.jpg [t2130]
 
 ## Source attributions
 
-- **t1381**: Alien, "So, I Replaced My Tie Rods...", 2020-08-09. https://www.xterranation.org/index.php?threads/so-i-replaced-my-tie-rods.9637/
-- **t1763**: Gen X, "Replacing Ball Joints", 2018-01-22. https://www.xterranation.org/index.php?threads/replacing-ball-joints.8316/
-- **t1766**: FlightMedic, "Replacement for 4x4parts Ball Joints?", 2018-05-30. https://www.xterranation.org/index.php?threads/replacement-for-4x4parts-ball-joints.8440/
-- **t1905**: Chasema, "Drive axle replacement", 2014-11-18. https://www.xterranation.org/index.php?threads/drive-axle-replacement.6154/
-- **t2130**: The Chech, "Hub replacement from Autos to Manuals", 2012-08-24. https://www.xterranation.org/index.php?threads/hub-replacement-from-autos-to-manuals.2157/
-- **t2303**: 01XterraPhilly, "Steering upgrades to turn and handle 33s", 2015-02-13. https://www.xterranation.org/index.php?threads/steering-upgrades-to-turn-and-handle-33s.6496/
+- **t1051**: "Adventures of wrenching on an 04XE", 2026-02-08. https://www.xterranation.org/index.php?threads/adventures-of-wrenching-on-an-04xe.11493/
+- **t1306**: "Doesn't drive completely straight", 2021-10-14. https://www.xterranation.org/index.php?threads/doesnt-drive-completely-straight.10314/
+- **t1315**: Srkandt, "2001 SE Steering Box Adjustment", 2021-05-12. https://www.xterranation.org/index.php?threads/2001-se-steering-box-adjustment.10047/
+- **t1374**: "Testing The Water For A Group Buy On Steering Kits.", 2020-02-18. https://www.xterranation.org/index.php?threads/testing-the-water-for-a-group-buy-on-steering-kits.9386/
+- **t1381**: "So, I Replaced My Tie Rods...", 2020-08-09. https://www.xterranation.org/index.php?threads/so-i-replaced-my-tie-rods.9637/
+- **t1500**: "Idler arm issues?", 2019-10-21. https://www.xterranation.org/index.php?threads/idler-arm-issues.9147/
+- **t1595**: "Loose steering - bad center link?", 2018-08-05. https://www.xterranation.org/index.php?threads/loose-steering-bad-center-link.8512/
+- **t1763**: "Replacing Ball Joints", 2018-01-22. https://www.xterranation.org/index.php?threads/replacing-ball-joints.8316/
+- **t1766**: "Replacement for 4x4parts Ball Joints?", 2018-05-30. https://www.xterranation.org/index.php?threads/replacement-for-4x4parts-ball-joints.8440/
+- **t1771**: "Ball joint for Calmini UCA", 2018-01-30. https://www.xterranation.org/index.php?threads/ball-joint-for-calmini-uca.8323/
+- **t1867**: "Sloppy steering", 2016-04-19. https://www.xterranation.org/index.php?threads/sloppy-steering.7626/
+- **t1905**: "Drive axle replacement", 2014-11-18. https://www.xterranation.org/index.php?threads/drive-axle-replacement.6154/
+- **t1926**: "Upper Ball Joint Options", 2016-12-01. https://www.xterranation.org/index.php?threads/upper-ball-joint-options.7862/
+- **t1930**: "steering feels like it pulls at higher speeds", 2016-11-22. https://www.xterranation.org/index.php?threads/steering-feels-like-it-pulls-at-higher-speeds.7850/
+- **t1935**: "Lower ball joint", 2016-10-02. https://www.xterranation.org/index.php?threads/lower-ball-joint.7803/
+- **t1977**: "Repetitive question", 2012-12-30. https://www.xterranation.org/index.php?threads/repetitive-question.2711/
+- **t1978**: "Advice on Rim Dimensions", 2011-11-17. https://www.xterranation.org/index.php?threads/advice-on-rim-dimensions.370/
+- **t2079**: "Steering is binding", 2015-12-14. https://www.xterranation.org/index.php?threads/steering-is-binding.7386/
+- **t2084**: "3" SL alignment specs?", 2015-10-02. https://www.xterranation.org/index.php?threads/3-sl-alignment-specs.7240/
+- **t2130**: "Hub replacement from Autos to Manuals", 2012-08-24. https://www.xterranation.org/index.php?threads/hub-replacement-from-autos-to-manuals.2157/
+- **t2213**: "Steering play?", 2015-01-18. https://www.xterranation.org/index.php?threads/steering-play.6404/
+- **t2244**: "Buying new front suspension parts? Reviews and Discussion", 2014-07-03. https://www.xterranation.org/index.php?threads/buying-new-front-suspension-parts-reviews-and-discussion.5604/
+- **t2303**: "Steering upgrades to turn and handle 33s", 2015-02-13. https://www.xterranation.org/index.php?threads/steering-upgrades-to-turn-and-handle-33s.6496/
+- **t2310**: "How do you lose an alignment so quickly?", 2014-04-28. https://www.xterranation.org/index.php?threads/how-do-you-lose-an-alignment-so-quickly.5219/
+- **t2320**: "Funky Steering", 2014-09-08. https://www.xterranation.org/index.php?threads/funky-steering.5896/
 

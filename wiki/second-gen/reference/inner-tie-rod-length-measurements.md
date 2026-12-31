@@ -6,13 +6,10 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
-shared_platform:
-- Frontier
-- Titan
+shared_platform: []
 difficulty: null
 est_time: null
 tools: []
@@ -24,10 +21,9 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 3
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -56,5 +52,5 @@ _Procedure reported by [t812]._
 
 ## Source attributions
 
-- **t812**: General_Tarfun, "Did Rock Auto send me the wrong inner tie rods twice?", 2019-09-21. https://www.xterranation.org/index.php?threads/did-rock-auto-send-me-the-wrong-inner-tie-rods-twice.9093/
+- **t812**: "Did Rock Auto send me the wrong inner tie rods twice?", 2019-09-21. https://www.xterranation.org/index.php?threads/did-rock-auto-send-me-the-wrong-inner-tie-rods-twice.9093/
 

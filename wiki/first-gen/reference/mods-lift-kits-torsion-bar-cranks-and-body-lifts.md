@@ -16,15 +16,18 @@ est_time: null
 tools: []
 parts: []
 sources:
+- t1579
 - t1774
+- t2084
+- t2212
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 0
+  partial_items: 8
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 7
   pending_safety_values: 0
 ---
 -->
@@ -33,11 +36,91 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
+> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
+
 ## Summary
 
-_No verified summary yet._
+[Partial] Explains that rear suspension lift is approximately half the added length of a new shackle due to geometric leverage. This rule applies when replacing stock shackles with longer ones. [t2212]
+
+[Partial] Defines the correct measurement points for determining vehicle rake as the front and rear ends of the sliders to the ground. This method accounts for variables like tire pressure and tread wear. [t2212]
+
+[Partial] Clarifies that the ideal shackle angle is 90 degrees relative to the leaf spring pack eyes, not the ground. This orientation ensures a consistent lift ratio. [t2212]
+
+Notes that heavy aftermarket bumpers like the ARB can affect front end sag over time, especially when combined with additional accessories like winches. [t2212]
+
+[Partial] Recommended alignment specs for lifted Xterra suspension prioritize zero camber over maximum caster, with toe in independently adjustable via tie rods. [t2084]
+
+[Partial] Lift alignment specifications prioritize zero camber, noting that stock center links may have too much play while defining lift caster max as 1.6 degrees and toe in as about 0.32 degrees. [t2084]
+
+Converting the rear suspension from spring under axle to spring over axle increases ride height by 5.5 to 6 inches without other modifications. [t1579]
+
+The first-generation Xterra's independent front suspension design restricts maximum lift to 3 inches unless the front is converted to a solid axle. [t1579]
+
+## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Measure at the pinch seams or sliders at both the front and rear of the vehicle.
+2. Ensure measurements are taken on a flat garage floor with even tire PSI.
+
+_Procedure reported by [t2212]._
+
+## Specifications
+
+- **Camber**: 0.0Â°L.....0.0Â°R [t2084] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Caster (Left)**: 0.9Â°L [t2084] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Example lift from 3-inch shackle**: ~ 1.5" [t2212] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Factory Caster Range**: 1.7 - 2.7 degrees [t2084] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Ideal shackle angle orientation**: ~ 90Âº to the pack eyes [t2212] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Lift Caster Max (Passenger Side)**: 1.6 degrees [t2084] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Maximum front lift with IFS**: 3" [t1579] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear lift gain from SOA conversion**: 5.5 to 6" [t1579] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Target rake measurement range**: 1/2" - 3/4" [t2212] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Toe in (Left)**: 0.08"L [t2084] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Toe in (Right)**: 0.08"R [t2084] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Toe In Degrees Equivalent**: about 0.32 degrees toe in [t2084] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Total Toe In**: 0.16" [t2084] ([Unverified] single report)
+  - Comparison: owner-reported value.
+
+## Tips & gotchas
+
+- The 50% rule assumes the new shackle sits at the same angle as the OEM unit. [t2212]
+- A severe shackle angle typically indicates a problem; ideally, shackles should sit fairly vertically to swing freely. [t2212]
+- Measuring at wheel arches yields different results than measuring at slider ends. [t2212]
+- Tire pressure differences and tread wear significantly influence rake measurements; measure all four corners. [t2212]
+- The shackle interacts with the frame and pack end rather than 'seeing' the ground. [t2212]
+- If the shackle angle deviates from vertical, the lift ratio will change slightly. [t2212]
+- An ARB bumper alone may not pull the front end down significantly. [t2212]
+- Adding a winch with wire rope and roller fairlead increases weight substantially, leading to more sag over time. [t2212]
+- Prioritize zero camber over maximum caster to improve tire wear, as both are controlled by UCA bolts. [t2084]
+- Toe in is independently adjustable via tie rods and does not impact camber or caster settings. [t2084]
+- Lift specifications are similar to stock specs but prioritize zero camber for better tire wear. [t2084]
+- Stock center links may have too much play, causing measurements to change drastically when loading and unloading the vehicle. [t2084]
+- This configuration is common in pickup trucks and taller vehicles. [t1579]
+- The conversion may require significant cutting and welding as parts are not readily exchangeable between Xterra and Frontier. [t1579]
+- An SOA rear swap is only warranted if the front is also converted to a solid axle (SAS) to balance vehicle height. [t1579]
+- A full SAS conversion can net 4-6 inches of lift depending on assembly. [t1579]
+
+## Common mistakes
+
+- Using mismatched or unevenly worn tires can cause left-to-right and front-to-back rake issues that are difficult to adjust. [t2212]
 
 ## Source attributions
 
+- **t1579**: "Adopt-a-noob", 2018-11-29. https://www.xterranation.org/index.php?threads/adopt-a-noob.8615/
 - **t1774**: Neogixxer, "My lifted xterra rides like a lowered car, How to adjust suspension", 2017-09-28. https://www.xterranation.org/index.php?threads/my-lifted-xterra-rides-like-a-lowered-car-how-to-adjust-suspension.8232/
+- **t2084**: "3" SL alignment specs?", 2015-10-02. https://www.xterranation.org/index.php?threads/3-sl-alignment-specs.7240/
+- **t2212**: "3" SL Setup Questions", 2015-03-02. https://www.xterranation.org/index.php?threads/3-sl-setup-questions.6558/
 

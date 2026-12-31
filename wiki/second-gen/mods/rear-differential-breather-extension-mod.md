@@ -7,7 +7,7 @@ category: mods
 applies_to:
   years: []
   trims:
-  - Xterra
+  - Pro-4X
   engine: []
   drivetrain: []
 shared_platform:
@@ -26,17 +26,18 @@ parts:
 - name: Vacuum hose
   oem_part_no: ''
 sources:
+- t308
 - t626
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 7
+  partial_items: 13
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -76,6 +77,8 @@ _Procedure reported by [t626]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t626] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Locate the rear differential vent tube positioned behind the tail light assembly.
 2. [Partial] Extend or modify the existing breather line to direct airflow away from mud traps.
 
@@ -97,6 +100,7 @@ _Procedure reported by [t626]. Photos of this job are in the source: <https://ww
 
 - [Partial] Ensure the loop behind the tail light is short enough so the filter rides in the void. [t626]
 - Note that some owners prefer a U-shaped configuration facing downward for drainage. [t626]
+- This modification is recommended specifically for vehicles intended for off-road use. [t308]
 
 ## Common mistakes
 
@@ -105,13 +109,14 @@ _Procedure reported by [t626]. Photos of this job are in the source: <https://ww
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/12/12862-4ea1f64da988ba6fcc9876be6f330db7.jpg [t626]
-- https://www.xterranation.org/data/attachments/12/12863-f94e8f91717bf0b81eb51425b188c73d.jpg [t626]
-- https://www.xterranation.org/data/attachments/12/12864-ff101dfdf467d69969479d3ff181a0ed.jpg [t626]
-- https://www.xterranation.org/data/attachments/13/13010-a718e28b35467cf109e5a41a4aca99bb.jpg [t626]
-- https://www.xterranation.org/data/attachments/13/13011-c583b4be0652f7c1a08200a17cd63416.jpg [t626]
+- [Partial] https://www.xterranation.org/data/attachments/12/12862-4ea1f64da988ba6fcc9876be6f330db7.jpg [t626]
+- [Partial] https://www.xterranation.org/data/attachments/12/12863-f94e8f91717bf0b81eb51425b188c73d.jpg [t626]
+- [Partial] https://www.xterranation.org/data/attachments/12/12864-ff101dfdf467d69969479d3ff181a0ed.jpg [t626]
+- [Partial] https://www.xterranation.org/data/attachments/13/13010-a718e28b35467cf109e5a41a4aca99bb.jpg [t626]
+- [Partial] https://www.xterranation.org/data/attachments/13/13011-c583b4be0652f7c1a08200a17cd63416.jpg [t626]
 
 ## Source attributions
 
+- **t308**: "Break and ABS Lines", 2022-06-10. https://www.xterranation.org/index.php?threads/break-and-abs-lines.10644/
 - **t626**: TerryD, "How-to: Rear Diff Breather Extension Mod", 2020-04-28. https://www.xterranation.org/index.php?threads/how-to-rear-diff-breather-extension-mod.9486/
 

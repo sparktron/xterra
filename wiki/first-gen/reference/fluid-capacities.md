@@ -6,6 +6,7 @@ generation: first-gen
 category: reference
 applies_to:
   years:
+  - 2003
   - 2004
   trims:
   - X
@@ -15,25 +16,38 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: 5R30
+  oem_part_no: ''
+- name: 5W71C MT (4 cyl)
+  oem_part_no: ''
+- name: Brake fluid
+  oem_part_no: ''
 sources:
 - t1347
 - t1482
+- t1528
+- t2011
+- t2272
 - t2332
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 11
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 0
-  withheld_items: 0
+  unconfirmed_safety_values: 1
+  withheld_items: 11
   pending_safety_values: 0
 ---
 -->
 
 # Fluids and capacities
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
+
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -45,14 +59,50 @@ Use a homemade finish of spar urethane, boiled linseed oil, and mineral spirits 
 
 [Partial] Fluids and capacities [t2332]
 
+[Partial] The transfer case requires specific automatic transmission fluid, distinct from manual gear oil and unsuitable Matic D fluid. [t2011]
+
+[Partial] Identifies Zerex Asian Vehicle and Prestone as compatible coolants for the first-generation Xterra, noting color differences and mixing ratios used by owners. [t2272]
+
+[Partial] Owners should verify whether to use DOT 3 or DOT 4 brake fluid rather than gear oil for the first-generation Nissan Xterra clutch system. [t1528]
+
+## Parts
+
+- 5R30 [t2011]
+- 5W71C MT, 4 cyl [t2011]
+- Brake fluid: Used in the clutch master cylinder; distinct from gear oil. [t1528]
+
+## Specifications
+
+- **Manual transmission capacity (4 cyl)**: 4 pints pints [t2011] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Owner preferred coolant ratio**: 60/40 [t2272] ([Unverified] single report)
+  - Comparison: owner-reported value.
+
 ## Tips & gotchas
 
 - Use a homemade finish of spar urethane, boiled linseed oil, and mineral spirits for long-term protection. [t1482]
 - [Partial] Use this fluid to check for issues caused by tire size changes. [t1347]
+- [Partial] The 4-cylinder transmission uses 90w GL4 gear oil, not automatic fluid. [t2011]
+- Using automatic transmission fluid in the manual transmission (R30) can cause issues. [t2011]
+- The transfer case requires a specific type of automatic transmission fluid, distinct from the manual transmission's gear oil. [t2011]
+- Matic D fluid is not suitable for the manual transmission but applies to the transfer case context. [t2011]
+- Zerex Asian Vehicle is pink in color. [t2272]
+- Prestone extended life coolant can be mixed with any color for any make and model. [t2272]
+- [Partial] Owners should verify whether to use DOT 3 or DOT 4 brake fluid for first-generation models. [t1528]
+- Older brake fluid may appear clear while fluid in a used master cylinder often appears brown. [t1528]
+
+## Diagrams (links only)
+
+- [Partial] http://i1271.photobucket.com/albums/jj627/bfadalbumdos/2001%20T4R/P5152997_zpsa1f80f00.jpg [t2272]
+- [Partial] http://prestone.com/sites/default/p/thumbnails/prestoneextendedlife.png [t2272]
+- [Partial] http://www.smitsgroup.co.nz/images/objectimages/Peak-ready-use-2011.jpg [t2272]
 
 ## Source attributions
 
-- **t1347**: Turbo6, "shifting weird after new tire install", 2019-08-17. https://www.xterranation.org/index.php?threads/shifting-weird-after-new-tire-install.8994/
-- **t1482**: Slapdash Racing, "Diy Headlight Restoration - No More Cataracts!", 2020-11-19. https://www.xterranation.org/index.php?threads/diy-headlight-restoration-no-more-cataracts.9787/
-- **t2332**: NismoFire, "CBs & Antennas", 2011-11-16. https://www.xterranation.org/index.php?threads/cbs-antennas.368/
+- **t1347**: "shifting weird after new tire install", 2019-08-17. https://www.xterranation.org/index.php?threads/shifting-weird-after-new-tire-install.8994/
+- **t1482**: "Diy Headlight Restoration - No More Cataracts!", 2020-11-19. https://www.xterranation.org/index.php?threads/diy-headlight-restoration-no-more-cataracts.9787/
+- **t1528**: "Clutch Fluid Leak", 2020-01-27. https://www.xterranation.org/index.php?threads/clutch-fluid-leak.9346/
+- **t2011**: "2003 manual transmission capacity?", 2016-02-05. https://www.xterranation.org/index.php?threads/2003-manual-transmission-capacity.7492/
+- **t2272**: "Coolant Brand Recommendation", 2014-02-13. https://www.xterranation.org/index.php?threads/coolant-brand-recommendation.4811/
+- **t2332**: "CBs & Antennas", 2011-11-16. https://www.xterranation.org/index.php?threads/cbs-antennas.368/
 

@@ -5,7 +5,9 @@ title: '[diagnostics] EVAP system faults'
 generation: second-gen
 category: diagnostics
 applies_to:
-  years: []
+  years:
+  - 2007
+  - 2010
   trims:
   - OR
   engine: []
@@ -15,18 +17,31 @@ difficulty: null
 est_time: null
 tools:
 - Air compressor
-parts: []
+- Scan tool for reading codes
+parts:
+- name: Catalytic converters
+  oem_part_no: ''
+- name: Oxygen sensors
+  oem_part_no: ''
+- name: Spark plugs
+  oem_part_no: ''
 sources:
 - t295
+- t307
+- t465
+- t577
+- t651
+- t2944
+- t3203
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 2
+  reviewed_items: 1
+  partial_items: 13
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 17
   pending_safety_values: 0
 ---
 -->
@@ -39,35 +54,72 @@ verification:
 
 ## Summary
 
-Remove the evaporative canister and blast compressed air into its vent valve. [t295]
+One owner traced this code to a dirt-clogged valve on the evap canister that would not open and close properly, and fixed it by replacing that valve and adding a breather. [t295]
 
-## Procedure
+[Partial] Installs stainless steel M18x1.5 oxygen sensor extension spacers to reposition sensors away from the exhaust path, helping resolve P0420 catalyst efficiency codes for emissions testing. [t465]
 
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+[Partial] Clears the Service Engine Soon warning by either performing specific driving cycles to satisfy OBD requirements or by disconnecting the negative battery cable for approximately 30 minutes. [t3203]
 
-1. Remove the evaporative canister from the vehicle.
-2. Use an air compressor to blast compressed air into the vent valve located on the canister.
+Addresses persistent P0448 codes by thoroughly cleaning the evaporative emission canister, solenoid, and lines of dust, then installing a breather filter on the intake hose. [t577]
 
-_Procedure reported by [t295]._
+## Symptoms / When you need this
+
+- [Partial] Emissions test failure [t465]
+- Diagnostic trouble code P0420 present while vehicle runs well [t465]
+- Service Engine Soon light remains on after a loose gas cap is corrected [t3203]
+- P0430 trouble code present [t307]
+- P0430 trouble code present [t307]
+- High mileage (approximately 107k) [t307]
+- Check Engine Light (CEL) illumination [t2944]
+- Trouble codes P0420 and P0430 for both banks [t2944]
+- Increased exhaust sound from the tailpipe [t2944]
+- White smoke puff when revving above 4K RPM [t2944]
 
 ## Tools
 
 - Air compressor [t295]
+- [Partial] Scan tool for reading codes [t465]
+
+## Parts
+
+- [Partial] Catalytic converters: Source: 1-800-radiator [t307]
+- [Partial] Oxygen sensors: Walker or Original Equipment, OE brands recommended [t307]
+- Spark plugs: OEM parts from NGK [t307]
 
 ## Tips & gotchas
 
 - [Partial] Expect a significant amount of dirt and debris (described as 'sand storm') to be expelled from the valve. [t295]
 - Note that this issue is common enough that owners often wait for warmer weather before tackling it. [t295]
+- [Partial] Inspectors may visually inspect under the vehicle and potentially fail the test if they observe the extension spacers. [t465]
+- The issue occurs regardless of whether the fuel tank is completely empty or nearly full. [t651]
+- Local auto parts stores can read codes without clearing them if you do not have a code reader. [t3203]
+- Aftermarket O2 sensors generally perform well and do not require OE parts. [t307]
+- Downstream O2 sensors rarely fail on their own. [t307]
+- A spark plug change has been known to solve P0430 issues on similar platforms like the Frontier. [t307]
+- The solenoid often does not require replacement if it actuates after cleaning. [t577]
+- [Partial] Dust accumulation is a common cause of blockage between the tank and canister. [t577]
+- Periodic maintenance may be required to blow off the filter, such as dropping the spare tire. [t577]
+- The ECU requires approximately 50 miles of driving to verify sensor status after clearing codes. [t2944]
+- Excess hydrocarbons indicated by white smoke at high RPM suggest non-existent catalytic converters. [t2944]
 
 ## Common mistakes
 
 - Failing to properly clip electrical plugs back in after reassembly, which can cause intermittent codes. [t295]
+- [Partial] Expecting the light to clear after only a few miles of driving; multiple cycles or days may be required. [t3203]
+- [Partial] Installing sensor extensions that are too short, allowing excessive exhaust gas to reach the sensor prematurely. [t2944]
 
 ## Diagrams (links only)
 
-- http://www.thenewx.org/forum/15-how-tos/75314-how-solve-evap-canister-problem-%245.html [t295]
+- [Partial] https://www.xterranation.org/data/attachments/15/15612-2b67143412413c5b794a4fc7ecf6577e.jpg [t577]
+- [Partial] https://www.xterranation.org/data/attachments/21/21588-93cd8d03042a9a9791aaf332bb669ef9.jpg [t307]
 
 ## Source attributions
 
-- **t295**: maillet282, "Code P0448 - Evaporative Emission Control System Vent Control Circuit Close.", 2014-12-21. https://www.xterranation.org/index.php?threads/code-p0448-evaporative-emission-control-system-vent-control-circuit-close.6274/
+- **t295**: "Code P0448 - Evaporative Emission Control System Vent Control Circuit Close.", 2014-12-21. https://www.xterranation.org/index.php?threads/code-p0448-evaporative-emission-control-system-vent-control-circuit-close.6274/
+- **t307**: "P0430", 2022-03-28. https://www.xterranation.org/index.php?threads/p0430.10561/
+- **t465**: "02 sensor spacers", 2021-12-09. https://www.xterranation.org/index.php?threads/02-sensor-spacers.10410/
+- **t577**: "2007 0448 evap code", 2021-01-22. https://www.xterranation.org/index.php?threads/2007-0448-evap-code.9890/
+- **t651**: "When I fill up the tank, the nozzle keeps cutting off", 2015-11-22. https://www.xterranation.org/index.php?threads/when-i-fill-up-the-tank-the-nozzle-keeps-cutting-off.7350/
+- **t2944**: "New to me '05, need guru advice", 2016-07-15. https://www.xterranation.org/index.php?threads/new-to-me-05-need-guru-advice.7721/
+- **t3203**: ""Service Engine Soon' light", 2013-07-07. https://www.xterranation.org/index.php?threads/service-engine-soon-light.3743/
 

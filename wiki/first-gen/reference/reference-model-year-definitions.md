@@ -10,8 +10,7 @@ applies_to:
   - 2001
   - 2002
   - 2004
-  trims:
-  - Gen 1.5
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -26,10 +25,9 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 7
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->

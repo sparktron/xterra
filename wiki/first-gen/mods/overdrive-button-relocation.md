@@ -24,7 +24,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields:
   - applies_to
@@ -65,5 +65,5 @@ _Procedure reported by [t1662]._
 
 ## Source attributions
 
-- **t1662**: CrazySteve911, "Shifter change.", 2013-07-25. https://www.xterranation.org/index.php?threads/shifter-change.3838/
+- **t1662**: "Shifter change.", 2013-07-25. https://www.xterranation.org/index.php?threads/shifter-change.3838/
 

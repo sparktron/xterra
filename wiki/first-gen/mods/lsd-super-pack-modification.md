@@ -24,7 +24,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 2
   partial_items: 3
   partial_fields:
   - applies_to
@@ -67,9 +67,9 @@ _Procedure reported by [t1915]._
 ## Tips & gotchas
 
 - Use plain 80W-90 gear oil after assembly. [t1915]
-- Expect some tire chirping around tight corners due to increased resistance. [t1915]
+- A superpacked rear diff usually chirps or squeals the rear tires a little on tight corners, and the added resistance tends to wear the rear tires faster. [t1915]
 
 ## Source attributions
 
-- **t1915**: El Robot, "Swapping Rear Ends", 2014-03-14. https://www.xterranation.org/index.php?threads/swapping-rear-ends.4962/
+- **t1915**: "Swapping Rear Ends", 2014-03-14. https://www.xterranation.org/index.php?threads/swapping-rear-ends.4962/
 

@@ -44,5 +44,5 @@ verification:
 
 ## Source attributions
 
-- **t804**: Dutch169, "Latest Victim", 2013-07-08. https://www.xterranation.org/index.php?threads/latest-victim.3751/
+- **t804**: "Latest Victim", 2013-07-08. https://www.xterranation.org/index.php?threads/latest-victim.3751/
 

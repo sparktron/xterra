@@ -49,5 +49,5 @@ _Procedure reported by [t1474]._
 
 ## Source attributions
 
-- **t1474**: SteeevO, "Gen 1 Xterra (D22) Rugged Rocks Diamond SAS", 2014-02-12. https://www.xterranation.org/index.php?threads/gen-1-xterra-d22-rugged-rocks-diamond-sas.4808/
+- **t1474**: "Gen 1 Xterra (D22) Rugged Rocks Diamond SAS", 2014-02-12. https://www.xterranation.org/index.php?threads/gen-1-xterra-d22-rugged-rocks-diamond-sas.4808/
 

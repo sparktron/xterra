@@ -31,7 +31,7 @@ verification:
   partial_items: 7
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -70,7 +70,6 @@ _Procedure reported by [t1048]._
 
 ## Tips & gotchas
 
-- Perform this modification before starting a new semester. [t1048]
 - [Partial] Wrap the pipe in electrical tape to seal it off if using a hose clamp. [t1048]
 - Use galvanized plugs for durability, though plastic ones work too. [t1048]
 

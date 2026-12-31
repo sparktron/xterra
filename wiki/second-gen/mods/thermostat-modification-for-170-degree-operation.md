@@ -6,8 +6,7 @@ generation: second-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -45,7 +44,7 @@ Cut the cage off the bottom of a Nissan 300ZX 170° thermostat. [t286]
 
 1. Cut the cage off the bottom of a Nissan 300ZX 170* thermostat.
 
-_Procedure reported by [t286]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
+_Procedure reported by [t286], guide part 3 of 5. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
 
 ## Source attributions
 

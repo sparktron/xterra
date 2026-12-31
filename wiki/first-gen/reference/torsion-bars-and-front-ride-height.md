@@ -15,15 +15,18 @@ est_time: null
 tools: []
 parts: []
 sources:
+- t2009
+- t2255
 - t2257
+- t2305
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 12
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -38,21 +41,79 @@ verification:
 
 [Partial] Crank torsion bar links slightly further than target measurement to allow suspension components to settle. [t2257]
 
+Explains that the bump stop gap determines the upper control arm angle, which sets the truck's ride height regardless of torsion bar stiffness. [t2255]
+
+Describes how toe-in affects tire scrubbing, caster influences steering stability and road crown compensation, and camber impacts tread contact. [t2255]
+
+[Partial] Defines the correct procedure for measuring the gap between the upper control arm and bump stop to determine available lift room. This ensures accurate assessment of torsion bar adjustment potential. [t2305]
+
+Clarifies that the standard bump stop gap measurement is taken to the top of the rubber bumper, though measuring to the metal piece underneath is an alternative method requiring calculation. [t2305]
+
+Adjusting the index of factory torsion bars raises ride height but does not increase spring stiffness; however, it reduces available suspension travel which can cause a harsher feel over large bumps. [t2009]
+
+Original Equipment torsion bars require an indexer setting of 40Â°, while Sway-Away aftermarket bars should be set to 20Â° during installation. [t2009]
+
+## Symptoms / When you need this
+
+- [Partial] Harsh ride over speed bumps or large holes after raising height [t2009]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Ensure the truck is resting on the ground under its own weight completely.
+2. Drive around briefly to allow the suspension to settle before measuring.
+3. Measure the gap between the upper control arm and the rubber bump stop while the vehicle is loaded.
+
+_Procedure reported by [t2305]._
+
+<details><summary>Alternate procedure [t2257] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Crank the torsion bar links slightly further than your target measurement.
 2. [Partial] Drive the vehicle for several days to allow suspension components to settle.
 
-_Procedure reported by [t2257]._
+</details>
+
+## Specifications
+
+- **Camber angle equivalent to linear measurement**: .32 degrees degrees [t2255] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Example bump stop gap setting**: 0.5" inches [t2255] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - Do not obsess over exact numbers and measurements; tweak until it drives correctly. [t2257]
 - Watch out if you find yourself sitting on the bump stops too much, then back off a hair. [t2257]
+- [Partial] Swapping a new torsion bar alone does not increase lift height; adjustment of the existing bar is required. [t2255]
+- Ideally, zero camber places the tire perpendicular to the ground for flat tread contact. [t2255]
+- Excessive toe-in causes constant scrubbing of the outside edge of front tires. [t2255]
+- Caster angle provides steering stability; higher caster on the right tire compensates for road crown sloping to the right. [t2255]
+- Adjusting the left tire with slightly less caster than the right helps the vehicle track straight on most roads. [t2255]
+- Lifting the front end with a jack relieves pressure on torsion bars, causing tires to droop and narrowing the measured gap artificially. [t2305]
+- A 0.5-inch gap represents more inches of wheel travel due to suspension angles. [t2305]
+- The Xterra is designed to sit approximately 1.5 inches lower in the front than the rear. [t2305]
+- Ride stiffening requires a stronger material or larger diameter bar, not just re-indexing. [t2009]
+- Cranking bars limits travel distance to the new bump stop gap. [t2009]
+
+## Common mistakes
+
+- [Partial] Lifting the vehicle further before addressing cam bolts may prevent achieving a good alignment. [t2255]
+- Measuring the gap while the front is raised or pressure is off the suspension leads to inaccurate readings. [t2305]
+- Confusing larger tires with a suspension lift; larger tires raise the frame and axles but do not inherently change the bump stop gap unless torsion bars are adjusted. [t2305]
+
+## Diagrams (links only)
+
+- [Partial] http://i831.photobucket.com/albums/zz232/spddm0n/Xterra/Suspension/3F51D9C8-EAFB-4C49-B78D-90F7E73E2FCA_zps4qbsyn7d.jpg [t2305]
+- [Partial] http://i831.photobucket.com/albums/zz232/spddm0n/Xterra/Suspension/53FD3071-C63D-4E0A-8E6C-E8B2825325A2_zps4hfxnluq.jpg [t2305]
+- [Partial] http://i831.photobucket.com/albums/zz232/spddm0n/Xterra/Suspension/F94CFAC4-9AC6-4C3F-97CC-330B9639ED88_zpsmtvg1hrb.jpg [t2305]
 
 ## Source attributions
 
-- **t2257**: shyamrox, "PML - how to get full 1.5" in the front?", 2014-06-07. https://www.xterranation.org/index.php?threads/pml-how-to-get-full-1-5-in-the-front.5463/
+- **t2009**: "Does cranking up front torsion bars stiffen ride?", 2016-02-29. https://www.xterranation.org/index.php?threads/does-cranking-up-front-torsion-bars-stiffen-ride.7536/
+- **t2255**: "PML - Alignment", 2014-06-09. https://www.xterranation.org/index.php?threads/pml-alignment.5473/
+- **t2257**: "PML - how to get full 1.5" in the front?", 2014-06-07. https://www.xterranation.org/index.php?threads/pml-how-to-get-full-1-5-in-the-front.5463/
+- **t2305**: ".5" bump stop gap at stock ride height", 2014-12-22. https://www.xterranation.org/index.php?threads/5-bump-stop-gap-at-stock-ride-height.6279/
 

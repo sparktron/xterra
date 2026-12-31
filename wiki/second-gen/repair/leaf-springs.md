@@ -8,40 +8,75 @@ applies_to:
   years:
   - 2005
   - 2010
+  - 2016
   trims:
-  - AT/S
   - S
   engine: []
   drivetrain: []
 shared_platform: []
 difficulty: null
 est_time: null
-tools: []
+tools:
+- Garden hose
+- Air compressor
+- Simple Green cleaner
+- Jack
+- Vise grip
+- Jack
+- Vise grip
 parts:
+- name: Add-A-Leaf kit
+  oem_part_no: ''
 - name: Air Lift (AAL)
+  oem_part_no: ''
+- name: Center pin bolt
+  oem_part_no: ''
+- name: Cleaning agent
   oem_part_no: ''
 - name: Front leaf spring mount bolt
   oem_part_no: 54459-EA00A
+- name: High temp grease
+  oem_part_no: ''
+- name: Pinion angle shims
+  oem_part_no: ''
 - name: Rear Leaf Spring Front Bushing
+  oem_part_no: ''
+- name: Rear leaf spring shims
+  oem_part_no: ''
+- name: SB100 bushing kits
   oem_part_no: ''
 - name: Shackle nut
   oem_part_no: 08918-3421A
+- name: U-bolt flip kit
+  oem_part_no: ''
+- name: U-bolts
+  oem_part_no: ''
 - name: Upper shock mount nut
   oem_part_no: 08912-7421A
+- name: White lithium grease
+  oem_part_no: ''
 sources:
+- t365
 - t466
+- t496
 - t553
+- t554
 - t559
+- t690
+- t827
 - t892
 - t947
+- t1015
+- t2946
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 6
-  partial_fields: []
+  reviewed_items: 1
+  partial_items: 39
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 20
   pending_safety_values: 0
 ---
 -->
@@ -64,6 +99,41 @@ verification:
 
 [Partial] Install a rear leaf spring front bushing at the front mounting position. [t892]
 
+[Partial] Recommends replacing the standard center pin with a stronger 3/8-inch fine thread socket cap bolt when installing an add-a-leaf to prevent stripping. [t365]
+
+Suggests inspecting the current center bolt to determine if it is long enough for an add-a-leaf, allowing reuse after cleaning. [t365]
+
+[Partial] Identifies Stengel Bros, eBay, Amazon, and 4 Wheel Parts as sources for longer U-bolts required when adding a leaf. [t365]
+
+[Partial] Replaces the main leaf of the rear suspension with an Alcan component to restore load capacity. [t496]
+
+[Partial] Replaces deteriorated shackle bushings on OME leaf springs to resolve clunking sounds caused by component wear. This procedure is indicated when visual inspection shows damaged bushings and tightening U-bolts does not resolve the issue. [t554]
+
+[Partial] Addresses clunking caused by broken black plastic clamp bushings that hold leaf springs together. Replacing these components significantly reduces noise levels when the original bushings have fractured. [t554]
+
+[Partial] Removes the factory overload leaf during an Add-A-Leaf installation to prevent excessive pack thickness, unless towing heavy loads or using longer U-bolts. [t690]
+
+[Partial] Elevates the complete rear end on jack stands to allow free axle movement, simplifying component alignment during re-assembly compared to working one side at a time. [t690]
+
+[Partial] Applies high-temperature or white lithium grease between the leaves and around bushings to reduce friction. This method is effective for poly bushings which require frequent lubrication. [t1015]
+
+[Partial] Identifies bent clamps on the outer ends of leaves and worn bushings as noise sources. Includes checking chassis mount anchor ears for bending. [t1015]
+
+A procedure to access the mounting area by removing the front leaf pack bolt. This allows for peeling out the chassis mount ears using a vise grip. [t1015]
+
+## Symptoms / When you need this
+
+- [Partial] Need to install an add-a-leaf (OME-D37XL) requiring longer or stronger fasteners [t365]
+- Planning to install an Old Man Emu D37XL add-a-leaf [t365]
+- Need new longer U-bolts to accommodate an add-a-leaf [t365]
+- [Partial] Planning to install an Add-A-Leaf (AAL) suspension upgrade [t690]
+- [Partial] Difficulty aligning components when the axle is restricted by ground contact [t690]
+- Horrible squeaking noise from both leaf springs [t1015]
+- Squeaking noise from leaf springs [t1015]
+- Loud metal squeak from leaf springs [t1015]
+- Loud metal squeak from leaf springs [t1015]
+- Random metallic sounds [t2946]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -76,12 +146,16 @@ _Procedure reported by [t466]._
 
 <details><summary>Alternate procedure [t947] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the bolt from the dual air auxiliary leaf (AAL) assembly.
 2. [Partial] Run the bolt down through the stock leaf spring pack and then up through the AAL.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install an AllDogOffroad BrOverland leaf pack to raise the rear suspension and match front height.
 2. [Partial] Set the shock at a 1-inch lift position if using specific aftermarket kits, or zero setting for stock feel.
@@ -90,6 +164,8 @@ _Procedure reported by [t466]._
 
 <details><summary>Alternate procedure [t892] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Locate the front mounting position on the rear leaf springs.
 2. [Partial] Install a replacement bushing designed specifically for this front position.
 
@@ -97,17 +173,44 @@ _Procedure reported by [t466]._
 
 <details><summary>Alternate procedure [t559] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install an Air Lift (AAL) to accommodate the thicker two-leaf rear pack.
 
 </details>
 
+## Tools
+
+- [Partial] Garden hose [t1015]
+- [Partial] Air compressor [t1015]
+- [Partial] Simple Green cleaner [t1015]
+- [Partial] Jack [t1015]
+- [Partial] Vise grip [t1015]
+- Jack [t1015]
+- Vise grip [t1015]
+
 ## Parts
 
+- Add-A-Leaf kit [t690]
 - Air Lift, AAL: Helps manage ground clearance loss from longer U-bolts [t559]
+- Center pin bolt: Socket cap bolt, hex key drive, fine thread with nylock nut [t365]
+- Cleaning agent: PB Blaster recommended for cleaning existing bolts before removal [t365]
 - Front leaf spring mount bolt (54459-EA00A) [t466]
+- High temp grease: Cost under $10 [t1015]
+- Pinion angle shims [t827]
 - Rear Leaf Spring Front Bushing: Specifically noted as being for use on the front position of rear leaf springs, distinct from standard rear bushings. [t892]
+- Rear leaf spring shims: Attention required on one shim [t2946]
+- SB100 bushing kits [t554]
 - Shackle nut (08918-3421A) [t466]
+- U-bolt flip kit [t690]
+- U-bolts: Longer length required for HD leaf pack conversion [t365]
 - Upper shock mount nut (08912-7421A) [t466]
+- White lithium grease: Recommended for poly bushings [t1015]
+
+## Specifications
+
+- **Target pinion angle specification**: 1-3 deg deg [t827] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -115,12 +218,49 @@ _Procedure reported by [t466]._
 - Consider replacing the shackle itself instead of scraping old bushing material off. [t466]
 - Be aware that the rear leaf pack is two leaves thicker than stock, reducing about an inch of ground clearance. [t559]
 - Verify part compatibility by contacting the vendor if unsure about 'front' vs. 'rear' positioning terminology. [t892]
+- [Partial] Fine thread bolts are stronger and less likely to strip out compared to coarse threads. [t365]
+- These fasteners are available in various lengths at most hardware stores. [t365]
+- [Partial] Clean the bolt with PB Blaster prior to unbolting to maintain condition. [t365]
+- Stengel Bros is a recommended supplier for U-bolts. [t365]
+- [Partial] Online retailers like eBay and Amazon often offer free shipping on add-a-leaf kits. [t365]
+- [Partial] OME greasable shackles may require specific OME bushings rather than Whiteline or Nolathane options. [t554]
+- Replacing broken clamp bushings can reduce noise to approximately 10% of original levels. [t554]
+- [Partial] Additional clamps near the ends of longer leaves may be needed if lateral movement persists after replacement. [t554]
+- Ditch the overload leaf unless towing a heavy load, as it serves no practical purpose with an AAL installed. [t690]
+- Keeping the overload leaf requires longer U-bolts to accommodate the increased thickness of the leaf pack. [t690]
+- Supporting both the frame and the axle while disconnecting shocks allows the axle to move freely for easier alignment. [t690]
+- Working one side at a time is possible but significantly more difficult due to restricted axle movement. [t690]
+- OME leaf springs do not include built-in pinion correction and require separate shims. [t827]
+- Alcan leaf springs are designed to maintain factory pinion angles without additional shims unless modified. [t827]
+- Effectiveness depends on local conditions such as mud, dirt, and sand levels. [t1015]
+- [Partial] Dry graphite lubrication may require a one-week cure time before re-evaluation. [t1015]
+- Poly bushings tend to be noisy unless kept well-lubricated. [t1015]
+- Grease attracts more dirt and debris compared to dry lubricants. [t1015]
+- Clamps sandwiching the outer ends of leaves may become bent. [t1015]
+- [Partial] Consider welding a triangle piece to anchor ears to prevent bending. [t1015]
+- Check bushings for replacement needs during this inspection. [t1015]
+
+## Common mistakes
+
+- [Partial] Installing an AAL without removing the overload leaf or upgrading U-bolt length can result in a leaf spring that is too thick. [t690]
+- Attempting re-assembly with only three wheels on the ground can make lining up components unnecessarily difficult. [t690]
+
+## Diagrams (links only)
+
+- [Partial] https://www.fastener-warehouse.com/v/vspfiles/photos/18054096-2T.jpg [t365]
 
 ## Source attributions
 
-- **t466**: xyoverland, "Rear Suspension Upgrades - Extras and Things to Consider (2nd Gen)", 2021-11-01. https://www.xterranation.org/index.php?threads/rear-suspension-upgrades-extras-and-things-to-consider-2nd-gen.10351/
-- **t553**: scoyoc, "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
-- **t559**: TerryD, "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
-- **t892**: Timrich, "Leaf Spring Bushing", 2016-03-15. https://www.xterranation.org/index.php?threads/leaf-spring-bushing.7570/
-- **t947**: on_that_rayray, "Problem installing 2.5 Dual AAL", 2015-08-08. https://www.xterranation.org/index.php?threads/problem-installing-2-5-dual-aal.7112/
+- **t365**: "Looking for new Center Pin, U-Bolts And HD Add-a-Leaf", 2022-10-16. https://www.xterranation.org/index.php?threads/looking-for-new-center-pin-u-bolts-and-hd-add-a-leaf.10756/
+- **t466**: "Rear Suspension Upgrades - Extras and Things to Consider (2nd Gen)", 2021-11-01. https://www.xterranation.org/index.php?threads/rear-suspension-upgrades-extras-and-things-to-consider-2nd-gen.10351/
+- **t496**: XterraPA, "Evolution Of The Beast", 2020-05-04. https://www.xterranation.org/index.php?threads/evolution-of-the-beast.9504/
+- **t553**: "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t554**: "Single clunk when turning either direction, then again in opposite turn", 2021-09-14. https://www.xterranation.org/index.php?threads/single-clunk-when-turning-either-direction-then-again-in-opposite-turn.10264/
+- **t559**: "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t690**: "Overload Leaf Spring", 2020-06-20. https://www.xterranation.org/index.php?threads/overload-leaf-spring.9572/
+- **t827**: "Pinion angle shims", 2019-08-05. https://www.xterranation.org/index.php?threads/pinion-angle-shims.8921/
+- **t892**: "Leaf Spring Bushing", 2016-03-15. https://www.xterranation.org/index.php?threads/leaf-spring-bushing.7570/
+- **t947**: "Problem installing 2.5 Dual AAL", 2015-08-08. https://www.xterranation.org/index.php?threads/problem-installing-2-5-dual-aal.7112/
+- **t1015**: "horrible leaf spring squeeks", 2014-05-07. https://www.xterranation.org/index.php?threads/horrible-leaf-spring-squeeks.5285/
+- **t2946**: rolling rock, "New front rotors/pads", 2016-06-01. https://www.xterranation.org/index.php?threads/new-front-rotors-pads.7667/
 

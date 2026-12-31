@@ -61,5 +61,5 @@ _Procedure reported by [t927]._
 
 ## Source attributions
 
-- **t927**: 05x4x4, "Hood pin kit", 2014-06-09. https://www.xterranation.org/index.php?threads/hood-pin-kit.5476/
+- **t927**: "Hood pin kit", 2014-06-09. https://www.xterranation.org/index.php?threads/hood-pin-kit.5476/
 

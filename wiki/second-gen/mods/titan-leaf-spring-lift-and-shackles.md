@@ -7,8 +7,7 @@ category: mods
 applies_to:
   years:
   - 2005
-  trims:
-  - Silver
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -22,11 +21,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
-  partial_fields:
-  - applies_to
+  partial_items: 2
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -48,11 +46,6 @@ verification:
 1. Install Alcan 2-inch lift leaf packs.
 
 _Procedure reported by [t249]._
-
-## Specifications
-
-- **Lift height**: 2.0 in [t249] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -26,7 +26,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 0
   pending_safety_values: 0
 ---
 -->
@@ -55,5 +55,5 @@ _Procedure reported by [t3097]._
 
 ## Source attributions
 
-- **t3097**: coatimundi01, "Suggestions for new rear brake lines", 2014-03-10. https://www.xterranation.org/index.php?threads/suggestions-for-new-rear-brake-lines.4936/
+- **t3097**: "Suggestions for new rear brake lines", 2014-03-10. https://www.xterranation.org/index.php?threads/suggestions-for-new-rear-brake-lines.4936/
 

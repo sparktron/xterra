@@ -21,8 +21,6 @@ parts:
   oem_part_no: ''
 - name: 40-inch LED Light Bar
   oem_part_no: ''
-- name: 6-foot-10-inch light bar
-  oem_part_no: ''
 - name: Factory roof rack
   oem_part_no: ''
 sources:
@@ -35,7 +33,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -63,7 +61,6 @@ _Procedure reported by [t1029]._
 - 12-inch light bar [t1029]
 - 4-inch light bar [t1029]
 - 40-inch LED Light Bar [t1029]
-- 6-foot-10-inch light bar [t1029]
 - Factory roof rack [t1029]
 
 ## Tips & gotchas
@@ -72,5 +69,5 @@ _Procedure reported by [t1029]._
 
 ## Source attributions
 
-- **t1029**: RioDeColumbia, "LED 40" Light bar mounted on roof?", 2014-11-27. https://www.xterranation.org/index.php?threads/led-40-light-bar-mounted-on-roof.6185/
+- **t1029**: "LED 40" Light bar mounted on roof?", 2014-11-27. https://www.xterranation.org/index.php?threads/led-40-light-bar-mounted-on-roof.6185/
 

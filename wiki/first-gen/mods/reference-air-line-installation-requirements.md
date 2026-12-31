@@ -63,5 +63,5 @@ _Procedure reported by [t1916]._
 
 ## Source attributions
 
-- **t1916**: NMTerras, "Arb locker install cost", 2012-07-04. https://www.xterranation.org/index.php?threads/arb-locker-install-cost.1920/
+- **t1916**: "Arb locker install cost", 2012-07-04. https://www.xterranation.org/index.php?threads/arb-locker-install-cost.1920/
 

@@ -19,6 +19,8 @@ tools:
 parts:
 - name: Engine oil
   oem_part_no: ''
+- name: Engine Oil
+  oem_part_no: ''
 - name: Oil filter
   oem_part_no: ''
 sources:
@@ -27,11 +29,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 2
-  partial_items: 9
+  partial_items: 10
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -49,8 +51,6 @@ verification:
 ## Summary
 
 [Partial] Warm engine, drain old oil with new washer and filter, then refill to replace the fluid. [t60]
-
-[Unverified value] Fill the engine with 5 3/8 quarts of fresh motor oil. [t60]
 
 ## Procedure
 
@@ -77,12 +77,6 @@ verification:
 
 _Procedure reported by [t60]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-change-engine-oil-2nd-gen.4954/>_
 
-<details><summary>Alternate procedure [t60] [Partial]</summary>
-
-1. [Partial] [Unverified value] Fill the engine with 5 3/8 quarts of fresh motor oil.
-
-</details>
-
 ## Tools
 
 - 10mm socket or wrench [t60]
@@ -90,7 +84,8 @@ _Procedure reported by [t60]. Photos of this job are in the source: <https://www
 
 ## Parts
 
-- [Unverified value] Engine oil: Quantity: 5 3/8 quarts [t60]
+- Engine oil [t60]
+- [Partial] [Unverified value] Engine Oil: Quantity: 5 3/8 quarts [t60]
 - Oil filter [t60]
 
 ## Specifications

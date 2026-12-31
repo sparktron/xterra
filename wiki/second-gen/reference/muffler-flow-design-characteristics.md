@@ -48,5 +48,5 @@ _Procedure reported by [t657]._
 
 ## Source attributions
 
-- **t657**: RioDeColumbia, "Good aftermarket muffler?", 2015-02-10. https://www.xterranation.org/index.php?threads/good-aftermarket-muffler.6481/
+- **t657**: "Good aftermarket muffler?", 2015-02-10. https://www.xterranation.org/index.php?threads/good-aftermarket-muffler.6481/
 

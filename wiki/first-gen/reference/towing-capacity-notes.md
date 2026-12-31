@@ -6,10 +6,10 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - 4x4
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform: []
 difficulty: null
 est_time: null
@@ -43,5 +43,5 @@ The lower manual transmission towing rating is attributed to the clutch strength
 
 ## Source attributions
 
-- **t1997**: mantree, "Clutch change", 2016-07-02. https://www.xterranation.org/index.php?threads/clutch-change.7702/
+- **t1997**: "Clutch change", 2016-07-02. https://www.xterranation.org/index.php?threads/clutch-change.7702/
 

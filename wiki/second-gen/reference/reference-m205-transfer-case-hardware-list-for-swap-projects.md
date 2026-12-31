@@ -50,5 +50,5 @@ _Procedure reported by [t248]._
 
 ## Source attributions
 
-- **t248**: metzican, "M205 Rebuild and Install", 2013-10-10. https://www.xterranation.org/index.php?threads/m205-rebuild-and-install.4197/
+- **t248**: "M205 Rebuild and Install", 2013-10-10. https://www.xterranation.org/index.php?threads/m205-rebuild-and-install.4197/
 

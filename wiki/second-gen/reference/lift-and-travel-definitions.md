@@ -20,13 +20,13 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 6
+  reviewed_items: 1
+  partial_items: 10
   partial_fields:
   - difficulty
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -59,11 +59,15 @@ _Procedure reported by [t553]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Identify 'Articulation' as the difference in wheel height between two points (e.g., front to rear).
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Measure 'Clearance' as the space between ground level and the lowest point on the vehicle's underside.
 
@@ -71,11 +75,15 @@ _Procedure reported by [t553]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Define 'Droop' as the amount a tire sags from its normal full-weight position.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Determine if the setup is 'OE width' by checking bumper fitment before adjusting ride height.
 
@@ -85,9 +93,7 @@ _Procedure reported by [t553]._
 
 - **Front suspension travel limit**: 9 inches [t553] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Minimum recommended droop**: 2 to 2.5 inches [t553] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Single wheel articulation lift**: 22 inches [t553] ([Unverified] single report)
+- **Single wheel articulation lift**: 22 inches [t553] (Claude-reviewed)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -99,5 +105,5 @@ _Procedure reported by [t553]._
 
 ## Source attributions
 
-- **t553**: scoyoc, "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t553**: "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
 

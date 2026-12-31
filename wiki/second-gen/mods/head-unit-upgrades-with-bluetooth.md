@@ -75,5 +75,5 @@ _Procedure reported by [t973]._
 
 ## Source attributions
 
-- **t973**: BCGarrick, "I want a new radio", 2015-01-07. https://www.xterranation.org/index.php?threads/i-want-a-new-radio.6348/
+- **t973**: "I want a new radio", 2015-01-07. https://www.xterranation.org/index.php?threads/i-want-a-new-radio.6348/
 

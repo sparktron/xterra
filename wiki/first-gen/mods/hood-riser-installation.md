@@ -16,8 +16,6 @@ tools: []
 parts:
 - name: Flat washers (quantity varies)
   oem_part_no: ''
-- name: M8 x 1.25 x 30mm bolts
-  oem_part_no: ''
 sources:
 - t1856
 confidence: '[Unverified]'
@@ -28,7 +26,7 @@ verification:
   partial_fields:
   - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -60,7 +58,6 @@ _Procedure reported by [t1856]._
 ## Parts
 
 - Flat washers, quantity varies [t1856]
-- M8 x 1.25 x 30mm bolts [t1856]
 
 ## Tips & gotchas
 
@@ -79,5 +76,5 @@ _Procedure reported by [t1856]._
 
 ## Source attributions
 
-- **t1856**: caseycamby, ""Hood Riser" Mod", 2014-03-14. https://www.xterranation.org/index.php?threads/hood-riser-mod.4965/
+- **t1856**: ""Hood Riser" Mod", 2014-03-14. https://www.xterranation.org/index.php?threads/hood-riser-mod.4965/
 

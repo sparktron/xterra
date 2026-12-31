@@ -21,7 +21,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 0
+  partial_items: 1
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
@@ -42,9 +42,9 @@ _No verified summary yet._
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/27/27968-2a66c1d6fb06e65a38786fd641e94537.jpg] [t250]
+- [Partial] https://www.xterranation.org/data/attachments/27/27968-2a66c1d6fb06e65a38786fd641e94537.jpg [t250]
 
 ## Source attributions
 
-- **t250**: TerryD, "Shock Length?", 2020-07-27. https://www.xterranation.org/index.php?threads/shock-length.9615/
+- **t250**: "Shock Length?", 2020-07-27. https://www.xterranation.org/index.php?threads/shock-length.9615/
 

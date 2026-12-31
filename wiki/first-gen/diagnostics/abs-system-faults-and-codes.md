@@ -7,9 +7,9 @@ category: diagnostics
 applies_to:
   years:
   - 2002
-  trims:
+  trims: []
+  engine:
   - V6
-  engine: []
   drivetrain: []
 shared_platform: []
 difficulty: null
@@ -22,8 +22,9 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
-  partial_fields: []
+  partial_items: 4
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
   withheld_items: 1
   pending_safety_values: 0
@@ -52,9 +53,9 @@ _Procedure reported by [t1055]._
 ## Diagrams (links only)
 
 - https://www.xterranation.org/data/attachments/35/35313-61d4110827cb6ee1a22994dc2c095c59.jpg [t1055]
-- https://www.xterranation.org/data/attachments/35/35324-b298ee711e72abfe2074513840554891.jpg [t1055]
+- [Partial] https://www.xterranation.org/data/attachments/35/35324-b298ee711e72abfe2074513840554891.jpg [t1055]
 
 ## Source attributions
 
-- **t1055**: Huskerguy84, "How difficult is replacing ABS Brake Pump Module", 2025-02-04. https://www.xterranation.org/index.php?threads/how-difficult-is-replacing-abs-brake-pump-module.11303/
+- **t1055**: "How difficult is replacing ABS Brake Pump Module", 2025-02-04. https://www.xterranation.org/index.php?threads/how-difficult-is-replacing-abs-brake-pump-module.11303/
 

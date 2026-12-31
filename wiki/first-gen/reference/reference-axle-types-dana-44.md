@@ -6,8 +6,7 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - Wagoneer
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -15,8 +14,6 @@ difficulty: null
 est_time: null
 tools: []
 parts:
-- name: Axle Type
-  oem_part_no: ''
 - name: Lug Pattern
   oem_part_no: ''
 sources:
@@ -26,10 +23,9 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -54,7 +50,6 @@ _Procedure reported by [t2278]._
 
 ## Parts
 
-- Axle Type: Dana 44 is widely used in Jeeps and F150s. [t2278]
 - Lug Pattern: Wagoneer axles feature a 6-lug pattern. [t2278]
 
 ## Common mistakes
@@ -64,5 +59,5 @@ _Procedure reported by [t2278]._
 
 ## Source attributions
 
-- **t2278**: Dirthouse, "V8 swap?", 2015-01-18. https://www.xterranation.org/index.php?threads/v8-swap.6403/
+- **t2278**: "V8 swap?", 2015-01-18. https://www.xterranation.org/index.php?threads/v8-swap.6403/
 

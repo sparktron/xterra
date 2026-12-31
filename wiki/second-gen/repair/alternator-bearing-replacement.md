@@ -25,7 +25,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -48,18 +48,11 @@ verification:
 
 _Procedure reported by [t32]._
 
-## Specifications
-
-- **Front bearing size**: 17x47x14 [t32] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Rear bearing size**: 10x27x11 [t32] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - Note that the front bearing is a WBD 6303D and the rear is an NSK B10-50D. [t32]
 
 ## Source attributions
 
-- **t32**: Muzikman, "How-to: 2005 Xterra Alternator Rebuild (Work In Progress)", 2006-01-28. https://www.thenewx.org/threads/how-to-2005-xterra-alternator-rebuild-work-in-progress.3527/
+- **t32**: "How-to: 2005 Xterra Alternator Rebuild (Work In Progress)", 2006-01-28. https://www.thenewx.org/threads/how-to-2005-xterra-alternator-rebuild-work-in-progress.3527/
 

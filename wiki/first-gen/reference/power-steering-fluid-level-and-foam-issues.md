@@ -54,5 +54,5 @@ Slowly pour power steering fluid to fix foamy levels from an unburped system. [t
 
 ## Source attributions
 
-- **t2289**: AZhiAZiAM, "Power Steering.", 2012-12-05. https://www.xterranation.org/index.php?threads/power-steering.2581/
+- **t2289**: "Power Steering.", 2012-12-05. https://www.xterranation.org/index.php?threads/power-steering.2581/
 

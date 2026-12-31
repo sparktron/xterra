@@ -9,53 +9,133 @@ applies_to:
   - 2000
   - 2001
   - 2002
+  - 2003
   - 2004
   trims:
-  - V6
+  - SE
   - X
   - XE
-  - Xterra
-  engine: []
+  engine:
+  - V6
   drivetrain: []
 shared_platform:
 - Frontier
-difficulty: null
+difficulty: 4
 est_time: null
 tools:
 - Combustion leak tester (chemical test)
 - Code reader
 - Carb cleaner
 - Scan tool capable of reading readiness status
+- Consult II or III scanner (optional)
+- Multimeter
+- Toothbrush for cleaning
+- OBDII scanner for code retrieval
+- Multimeter for ohming wires
+- OBDII scanner for code retrieval
+- Basic hand tools for disassembly
+- OBDII scanner
+- Bidirectional scan tool (Mucar 682AI)
+- Visual inspection tools for rubber hose cracks
+- OBD2 scanner
+- Card cleaner spray
+- Screwdriver
+- Carb cleaner spray
+- Scanner
+- Scanner
 parts:
+- name: Catalytic Converter
+  oem_part_no: ''
 - name: Downstream O2 sensor
   oem_part_no: ''
 - name: ECM
   oem_part_no: ''
+- name: Fuel Injector (Cylinder 5)
+  oem_part_no: ''
+- name: Fuel injectors
+  oem_part_no: ''
+- name: Fuel Pressure Regulator
+  oem_part_no: ''
+- name: Fuse 15
+  oem_part_no: ''
+- name: Idle Air Control Valve (IACV)
+  oem_part_no: ''
+- name: Injector pigtails
+  oem_part_no: ''
+- name: Intake Plenum Gasket
+  oem_part_no: ''
+- name: Knock Sensor
+  oem_part_no: ''
+- name: NTK Oxygen Sensors (OE equivalent)
+  oem_part_no: ''
+- name: O2 Sensor (Bank 1 Sensor 1, OEM)
+  oem_part_no: ''
+- name: Oil pressure sending unit
+  oem_part_no: ''
+- name: Oxygen Sensor (Bank 2)
+  oem_part_no: ''
+- name: Rear Oxygen Sensor
+  oem_part_no: ''
+- name: Rubber air intake hose
+  oem_part_no: ''
+- name: Spark Plugs and Wires
+  oem_part_no: ''
+- name: Throttle Position Sensor (TPS)
+  oem_part_no: ''
 - name: Upstream O2 sensor
   oem_part_no: ''
+- name: Wiring Harness
+  oem_part_no: ''
 sources:
+- t1051
+- t1086
 - t1089
+- t1268
 - t1281
+- t1282
 - t1289
+- t1296
 - t1298
 - t1303
 - t1316
+- t1323
 - t1326
+- t1329
+- t1336
+- t1337
+- t1339
 - t1503
+- t1505
+- t1506
+- t1510
+- t1512
+- t1518
+- t1520
+- t1530
 - t1533
 - t1594
 - t1687
+- t1705
+- t1873
+- t1878
+- t1898
 - t2016
 - t2017
+- t2149
+- t2156
+- t2176
+- t2292
+- t2295
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 24
+  reviewed_items: 1
+  partial_items: 110
   partial_fields:
   - applies_to
+  - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 7
+  withheld_items: 76
   pending_safety_values: 0
 ---
 -->
@@ -96,16 +176,113 @@ Suck air from the radiator with a tester, wait two minutes for fluid reaction, t
 
 [Partial] Install upstream and downstream O2 sensors, extending wires or using eliminators as needed for custom setups. [t1687]
 
+[Partial] Diagnose P0505 idle air control valve circuit faults by cleaning with a toothbrush, checking rubber lines, and verifying about 10 ohms resistance. [t1510]
+
+[Partial] Diagnose O2 sensor low voltage codes P0131 and P0151 using an OBDII scanner, multimeter, NTK Oxygen Sensors, and checks for wiring or vacuum leaks. [t1282]
+
+[Partial] Diagnose intermittent misfire and white smoke on VG33E engine using OBDII scanner, hand tools, fuel injector, O2 sensor, spark plugs, wires, and fuel pressure regulator. [t1323]
+
+[Partial] Clarifies that the knock sensor code P0325 is common on VG33 engines but typically remains stored without illuminating the check engine light unless accompanied by other faults. [t1512]
+
+[Partial] Identifies P0430 as a catalytic converter efficiency fault that may not cause immediate driveability problems but requires monitoring to prevent masking other issues. [t1518]
+
+Locates the oil pressure sending unit beside the oil filter as a potential source of leaks that drip onto the steering control arm. [t1873]
+
+Addresses engine light issues caused by high voltage pending codes affecting both upstream and downstream sensors on left and right sides. [t2156]
+
+[Partial] Uses a bidirectional scanner to identify cylinder 1 misfire causing a lean condition, leading to injector replacement. [t1051]
+
+Diagnose P0138 and P0152 high voltage O2 sensor faults on Bank 2 by checking harness connectors for water ingress or loose connections. [t1505]
+
+[Partial] Diagnose P0462 fuel level sensor code causes triggered by a low gas tank reading or recent dashboard work. [t1506]
+
+[Partial] Diagnose P0171 lean code with fuel trim analysis using an OBD2 scanner and card cleaner spray while checking O2 sensors. [t1530]
+
+[Partial] Trouble code P0420 indicates catalytic converter efficiency issues, where oil burning causes gasket disintegration that fouls the converters. [t1898]
+
+[Partial] Identify P0430 code location on Bank 2 driver side as the sensor after the cat, using a scanner for voltage readings if needed. [t1268]
+
+Investigates a P0505 idle air control valve code that appears after installing a 2-inch body lift and disappears when the lift is removed, despite normal idling. [t2176]
+
+Identifies the specific diagnostic trouble code associated with the idle air control valve found during power loss diagnosis. [t2176]
+
+[Partial] Diagnose power loss after warm-up with fuel trim analysis by pulling long term fuel trims, checking O2 sensors, inspecting spark plugs, and unplugging sensors. [t1337]
+
+[Partial] Documents a specific case where a P0037 code appeared alongside an engine temperature reading of 219 degrees, suggesting potential sensor or cooling system correlation. [t1705]
+
+[Partial] Diagnose P0505 IAC code causing idle and high-speed vibration. [t1336]
+
+## Symptoms / When you need this
+
+- P0505 trouble code present [t1510]
+- [Partial] Idle may be too high or unstable [t1510]
+- Vehicle runs normally despite the code [t1510]
+- Check engine light always on with occasional flashing [t1282]
+- Vehicle fails smog inspection despite good running condition [t1282]
+- Loss of power during hill acceleration [t1282]
+- [Partial] Severe intermittent misfire [t1323]
+- White smoke from exhaust and valve cover [t1323]
+- Diesel-like clicking sound from engine [t1323]
+- Rich air/fuel mix smell [t1323]
+- High oil consumption [t1323]
+- Check engine light on intermittently [t1512]
+- Code P0325 present but may not be the sole cause of illumination [t1512]
+- Rough idle until codes are thrown [t1296]
+- Code triggered by hitting bumps too hard [t1296]
+- Code P0420 indicating front catalytic converter not working correctly [t1296]
+- [Partial] Oil dripping onto the front steering control arm [t1873]
+- Bank 1 lean code [t1051]
+- Misfire on cylinder 1 [t1051]
+- RPMs drop quickly then spike back up when decelerating [t1339]
+- Issue occurs more frequently in cold weather [t1339]
+- Higher idle speed (1200-1400 RPM in park warm, ~950 RPM in drive) [t1339]
+- Reduced fuel economy [t1339]
+- Sticky gas pedal when stopping and accelerating [t1505]
+- High voltage readings on O2 sensors [t1505]
+- Rough idle with slight shakiness [t1530]
+- P0171 trouble code (Lean bank 1) [t1530]
+- Short term fuel trim dropping to -25% [t1530]
+- Long term fuel trim stuck at 35.7% or 37.5% [t1530]
+- Vacuum leak present [t1329]
+- Rubber seal between injector and intake is loose [t1329]
+- Power loss at highway speeds (struggling to reach 55-60 mph) [t2176]
+- Reduced fuel economy (dropped from 15 mpg to 10 mpg in town) [t2176]
+- Power loss [t2176]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Connect an OBD scan tool to the vehicle port.
+2. [Partial] Read the live temperature data from the engine control unit.
+3. [Partial] Compare the scan tool reading with the dashboard gauge display while idling and driving.
+4. Confirm if the heater core is producing warm air despite a static gauge needle.
+
+_Procedure reported by [t1878]._
+
+<details><summary>Alternate procedure [t2295] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Observe if the engine idles high and runs roughly after driving for a while.
+2. [Partial] Check if the rough idle condition stops when the transmission is shifted into neutral.
+3. Verify if the issue occurs more frequently when the vehicle is fully warmed up.
+4. [Partial] Inspect the thermostat as the primary cause if symptoms appear during cold weather conditions.
+
+</details>
+
+<details><summary>Alternate procedure [t1316] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the upper intake manifold to access components underneath.
 2. Swap a fuel injector from cylinder 4 into another cylinder location.
 
-_Procedure reported by [t1316]._
+</details>
 
 <details><summary>Alternate procedure [t1289] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Clear the code using a scanner.
 2. [Partial] Observe if the SES light stays off for a short duration before returning.
@@ -114,12 +291,16 @@ _Procedure reported by [t1316]._
 
 <details><summary>Alternate procedure [t1289] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Inspect the sensor located on top of the transmission.
 2. Check if it is properly plugged back in after a clutch installation.
 
 </details>
 
 <details><summary>Alternate procedure [t1298] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Drive the vehicle for approximately 50 complete driving cycles.
 2. [Partial] Verify that the Check Engine Light remains off throughout this period.
@@ -128,12 +309,16 @@ _Procedure reported by [t1316]._
 
 <details><summary>Alternate procedure [t1533] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the intake manifold to access the valve.
 2. [Partial] Replace any broken gaskets using red RTV sealant if necessary.
 
 </details>
 
 <details><summary>Alternate procedure [t1303] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Connect the vehicle to a computer diagnostic machine.
 2. [Partial] Read and record any trouble codes displayed.
@@ -142,12 +327,16 @@ _Procedure reported by [t1316]._
 
 <details><summary>Alternate procedure [t1303] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Disconnect the four oxygen sensors to force the engine into full open loop operation.
 2. [Partial] Drive approximately 4 miles while monitoring for a new code that appears after stalling.
 
 </details>
 
 <details><summary>Alternate procedure [t2016] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Pull the fuel pump fuse to release pressure in the fuel lines.
 2. Start the engine a few times while the fuse is out.
@@ -156,12 +345,16 @@ _Procedure reported by [t1316]._
 
 <details><summary>Alternate procedure [t2017] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Suck air out of the radiator using a tester device.
 2. [Partial] Wait two minutes for the fluid to react.
 
 </details>
 
 <details><summary>Alternate procedure [t1503] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Drive the vehicle for approximately 50 miles to allow monitors to activate.
 2. Perform a long highway drive that includes some light trail driving if needed.
@@ -170,6 +363,8 @@ _Procedure reported by [t1316]._
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Scan for O2 sensor circuit faults after installing new headers or cats.
 2. Look specifically for codes P160 and P161 related to Bank 2 Sensor 2.
 
@@ -177,12 +372,16 @@ _Procedure reported by [t1316]._
 
 <details><summary>Alternate procedure [t1687] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install upstream O2 sensors into the header just before the collector, placing one on each side.
 2. [Partial] If using a custom mid-pipe setup without primary cats, install downstream O2 sensors in the mid pipes further down.
 
 </details>
 
 <details><summary>Alternate procedure [t1326] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Swap the ECM to match the supercharger setup for better fuel mapping.
 
@@ -194,18 +393,92 @@ _Procedure reported by [t1316]._
 - [Partial] Code reader [t1503]
 - [Partial] Carb cleaner [t1503]
 - Scan tool capable of reading readiness status [t1503]
+- Consult II or III scanner (optional) [t1510]
+- [Partial] Multimeter [t1510]
+- [Partial] Toothbrush for cleaning [t1510]
+- [Partial] OBDII scanner for code retrieval [t1282]
+- [Partial] Multimeter for ohming wires [t1282]
+- [Partial] OBDII scanner for code retrieval [t1323]
+- [Partial] Basic hand tools for disassembly [t1323]
+- [Partial] OBDII scanner [t2149]
+- Bidirectional scan tool (Mucar 682AI) [t1051]
+- [Partial] Visual inspection tools for rubber hose cracks [t1339]
+- OBD2 scanner [t1530]
+- [Partial] Card cleaner spray [t1530]
+- [Partial] Screwdriver [t1329]
+- [Partial] Carb cleaner spray [t1329]
+- Scanner [t2176]
+- Scanner [t2176]
 
 ## Parts
 
+- Catalytic Converter: Coated in platinum; may be integrated into the header making access difficult. [t1296]
 - [Partial] Downstream O2 sensor: For mid-pipe setup [t1687]
 - ECM [t1326]
+- Fuel Injector, Cylinder 5 [t1323]
+- Fuel injectors [t1051]
+- [Partial] Fuel Pressure Regulator [t1323]
+- Fuse 15: Located in fuse box inside cab by left knee; supplies power to IACV and Throttle Position switch. [t1510]
+- Idle Air Control Valve, IACV: Nissan OEM recommended over aftermarket; located at back end of intake plenum. [t1510]
+- Injector pigtails [t1051]
+- [Partial] Intake Plenum Gasket: Paper gasket required if removing plenum. [t1510]
+- Knock Sensor: Tends to fail easily on Supercharged models; may require relocation. [t1296]
+- NTK Oxygen Sensors, OE equivalent [t1282]
+- O2 Sensor, Bank 1 Sensor 1, OEM [t1323]
+- Oil pressure sending unit [t1873]
+- [Partial] Oxygen Sensor, Bank 2 [t1505]
+- Rear Oxygen Sensor: Can be moved out of the exhaust pipe using a CEL eliminator or spark plug non-fouler. [t1296]
+- Rubber air intake hose: Check bottom surface for cracking that allows unmetered air entry during throttle changes. [t1339]
+- Spark Plugs and Wires [t1323]
+- [Partial] Throttle Position Sensor, TPS: Adjustment may resolve surge if previously modified or misaligned. [t1339]
 - Upstream O2 sensor: One per side [t1687]
+- [Partial] Wiring Harness [t1505]
 
 ## Specifications
 
-- **Code for rough idle/stalling**: P1320 [t1303] ([Unverified] single report)
+- **Bank 1 O2 sensor codes**: P0132, P0134, P1143 [t1086] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Bank 2 O2 sensor code**: P0152 [t1086] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Engine temperature reading during fault observation**: 219 degrees [t1705] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **EVAP canister purge valve code**: P1444 [t1086] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Fuel level sending unit code**: P0462 [t1086] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Injector price per unit**: $236 [t1316] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Knock sensor code**: P0328 [t1086] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Multiple cylinder misfire code**: P0300 [t1086] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **O2 sensor healthy operating range**: 0.25v to 0.75v [t1705] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code**: P0325 [t1512] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code**: P0301 [t1051] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code**: P0462 [t1506] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble code for bank 1 downstream sensor heater circuit**: P0037 [t1705] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P0138**: P0138 [t1505] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P0152**: P0152 [t1505] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P0327**: P0327 [t1520] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P0328**: P0328 [t1520] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P0420**: P0420 [t1323, t1898] ([Unverified] not independently corroborated)
+  - Comparison: owner-reported value.
+- **Trouble Code P0430**: P0430 [t1323] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P0430**: P0430 [t1268] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P0505**: P0505 [t1336] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code P1456**: P1456 [t1520] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -225,6 +498,52 @@ _Procedure reported by [t1316]._
 - P160 suggests no activity was detected by the sensor. [t1089]
 - Extend the wire on one of the upstream sensors if necessary to reach the bung hole. [t1687]
 - Use check engine light eliminators in mid-pipe setups to fool the computer into thinking primary cats are still working. [t1687]
+- [Partial] Cleaning with a toothbrush can resolve the code without replacement. [t1510]
+- Consult II or III scanners allow functional testing but are costly ($5k+ for real units). [t1510]
+- Check rubber lines to IACV for cracks causing air bypass issues. [t1510]
+- NTK brand sensors are the actual OE parts supplied by Nissan and can be sourced via RockAuto.com. [t1282]
+- [Partial] If codes persist after sensor replacement, check for damaged wiring or incorrect connector plugging. [t1282]
+- A vacuum leak caused by a bad injector O-ring can mimic O2 sensor issues and cause smog failure. [t1282]
+- Consider adding fuel treatment such as Royal Purple Max-Clean to fresh gasoline. [t1323]
+- Read codes only when the check engine light is currently illuminated. [t1512]
+- [Partial] Consider O2 sensor issues if the knock sensor code appears intermittently. [t1512]
+- [Partial] A resistor can replace a faulty knock sensor as a cost-effective solution. [t1512]
+- A P0300 code without specific cylinder codes may indicate an intermittent or fluke issue. [t1086]
+- [Partial] The knock sensor (P0328) is located by the firewall and is difficult to replace. [t1086]
+- The single-wire sensor located on the metal tube near the top radiator hose sends data to the dash gauge, while the engine uses a separate sensor. [t1878]
+- [Partial] A thermostat stuck open may not trigger an ECU fault code but can cause delayed gauge response due to stagnant coolant flow. [t1878]
+- [Partial] For Supercharged vehicles, relocating the sensor is recommended to prevent limp mode. [t1296]
+- Bank 1 is located on the passenger side of the engine. [t1296]
+- [Partial] Consider using a universal catalytic converter model from an aftermarket shop for cost savings. [t1296]
+- [Partial] Verify if the catalytic converter is integrated into the header before planning removal. [t1296]
+- The code may not cause immediate driveability issues and can be cleared repeatedly until repairs are feasible. [t1518]
+- Leaving the light on without addressing it risks missing other emerging problems. [t1518]
+- [Partial] Leaks from this component throw oil all around the steering area. [t1873]
+- A knock sensor code alone may indicate the engine motor is not likely to have major problems. [t2149]
+- Multiple sensors may trigger high voltage pending codes simultaneously before a real code is confirmed. [t2156]
+- [Partial] Clean MAF sensor even if readings appear expected. [t1051]
+- Inspect the bottom of the rubber air intake hose for cracks that allow air in when throttle position changes. [t1339]
+- [Partial] Consider replacing vacuum hoses on vehicles approximately 12 years old. [t1339]
+- Check harness connectors for water ingress or loose connections. [t1505]
+- [Partial] If no water damage and connections are firm, replace sensors directly. [t1505]
+- [Partial] This issue may be related to recent work performed on the dashboard. [t1506]
+- [Partial] Spray card cleaner around the engine to measure ST and LT readings for vacuum leaks. [t1530]
+- Oil burning can cause gasket disintegration which fouls catalytic converters. [t1898]
+- [Partial] Oil leaking from the mating surface between the engine and transmission on an automatic vehicle is likely a main seal leak. [t2292]
+- [Partial] The aluminum component with a hole located at this junction is the bell housing. [t2292]
+- [Partial] A vacuum leak was considered but ruled out because the symptom does not occur consistently at all times. [t2295]
+- This specific code may appear during extreme cold conditions and persist even after temperatures rise. [t2295]
+- If a code reader does not specify Sensor 1 or Sensor 2, use a scanner capable of voltage readings or replace both upstream and downstream sensors. [t1268]
+- [Partial] Spray carb cleaner around the area while listening for engine sound changes to confirm the leak. [t1329]
+- [Partial] The code may be intermittent or related to the physical installation of the body lift rather than a component failure. [t2176]
+- The code may appear after body modifications even if the truck idles fine. [t2176]
+- A failing component may not trigger a CEL if it is degrading rather than completely failed. [t1337]
+- Lean conditions are indicated if fuel consumption issues are not noticeable alongside power loss. [t1337]
+- [Partial] PCV valve inspection is a recommended step when diagnosing power loss in first-generation Xterras. [t1337]
+- [Partial] A flat-lined downstream sensor or a downstream sensor mimicking the upstream pattern may indicate a faulty sensor or catalytic converter issue. [t1705]
+- [Partial] A loose fuel cap may trigger code P1456 and contribute to hesitation symptoms. [t1520]
+- Front catalytic converters cost approximately $700 each, totaling around $2000 for replacement. [t1520]
+- Used catalytic converters are available at RockAuto for approximately $350. [t1520]
 
 ## Common mistakes
 
@@ -232,34 +551,65 @@ _Procedure reported by [t1316]._
 - [Partial] Skipping the depressurization step, which can lead to messy fuel leaks during other repairs. [t2016]
 - [Partial] Not waiting for the engine to warm up enough after replacing a regulator that dumps extra fuel into cylinder #6. [t2016]
 - [Partial] Relying solely on oil dipstick readings which can yield false negatives or be inaccurate due to short length. [t2017]
+- [Partial] Using aftermarket knockoff parts instead of Nissan OEM when replacing. [t1510]
+- [Partial] Overlooking ground connections on the intake manifold before replacing components. [t1510]
+- [Partial] Do not assume piston rings or valve problems immediately without eliminating fuel system issues first. [t1323]
+- [Partial] Overlooking the bottom surface of the intake hose where cracks commonly form. [t1339]
+- Adjusting the Throttle Position Sensor without verifying if it was previously modified. [t1339]
+- [Partial] Relying solely on used converters without verifying size compatibility can result in incorrect parts installation. [t1520]
 
 ## Diagrams (links only)
 
-- [image: http://i275.photobucket.com/albums/jj299/cyclemut/kacodes1.jpg] [t1281]
-- [image: http://i275.photobucket.com/albums/jj299/cyclemut/kacodes2.jpg] [t1281]
-- [image: http://i275.photobucket.com/albums/jj299/cyclemut/vgcodes1.jpg] [t1281]
-- [image: http://i275.photobucket.com/albums/jj299/cyclemut/vgcodes2.jpg] [t1281]
-- [image: http://i275.photobucket.com/albums/jj299/cyclemut/vgcodes3.jpg] [t1281]
 - http://alldatadiy.com/techtips/ALLDATA/20091031.html?affiliate_id=21181&click_id=3853575402&clickId=3853575402 [t1303]
 - http://i26.photobucket.com/albums/c131/SVandeBogart/IMAG2284_zpsdazy63r4.jpg [t2016]
+- http://i275.photobucket.com/albums/jj299/cyclemut/kacodes1.jpg [t1281]
+- http://i275.photobucket.com/albums/jj299/cyclemut/kacodes2.jpg [t1281]
+- http://i275.photobucket.com/albums/jj299/cyclemut/vgcodes1.jpg [t1281]
+- http://i275.photobucket.com/albums/jj299/cyclemut/vgcodes2.jpg [t1281]
+- http://i275.photobucket.com/albums/jj299/cyclemut/vgcodes3.jpg [t1281]
+- [Partial] http://i71.photobucket.com/albums/i152/racerxxl/Xterra/P0430.jpg [t1518]
 - http://images.tapatalk-cdn.com/15/07/18/bfe1ab26e15abbc1427a0aa737b40a3c.jpg [t2016]
-- http://www.nicoclub.com/FSM/Xterra/2001_Xterra/ec.pdf#page=660 [t1503]
-- https://autoservicecosts.com/wp-content/uploads/2018/11/cropped-favicon-white-32x32.png [t1303]
-- https://www.youtube.com/watch?v=uVn-IDi7da8 [t2017]
+- [Partial] http://www.nicoclub.com/FSM/Xterra/2001_Xterra/ec.pdf#page=660 [t1503]
 
 ## Source attributions
 
-- **t1089**: KChurch86, "1st Gen. Exhaust options", 2012-01-15. https://www.xterranation.org/index.php?threads/1st-gen-exhaust-options.755/
+- **t1051**: "Adventures of wrenching on an 04XE", 2026-02-08. https://www.xterranation.org/index.php?threads/adventures-of-wrenching-on-an-04xe.11493/
+- **t1086**: "Obd help needed", 2022-04-14. https://www.xterranation.org/index.php?threads/obd-help-needed.10588/
+- **t1089**: "1st Gen. Exhaust options", 2012-01-15. https://www.xterranation.org/index.php?threads/1st-gen-exhaust-options.755/
+- **t1268**: "2002 Nissan Xterra O2 sensor problem", 2021-12-21. https://www.xterranation.org/index.php?threads/2002-nissan-xterra-o2-sensor-problem.10424/
 - **t1281**: Cyclemut, "'04 CEL Codes w/ titles KA and VG engines", 2011-11-18. https://www.xterranation.org/index.php?threads/04-cel-codes-w-titles-ka-and-vg-engines.388/
-- **t1289**: xbassman, "CPS code after install of new clutch????", 2015-09-25. https://www.xterranation.org/index.php?threads/cps-code-after-install-of-new-clutch.7214/
-- **t1298**: shyamrox, "CEL - misfire on Cylinder #3 - fixed, will it clear itself?", 2014-06-20. https://www.xterranation.org/index.php?threads/cel-misfire-on-cylinder-3-fixed-will-it-clear-itself.5540/
-- **t1303**: XGrrl, "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
-- **t1316**: RoninSwanson, "P0304 after head gasket and DT header install", 2019-03-11. https://www.xterranation.org/index.php?threads/p0304-after-head-gasket-and-dt-header-install.8714/
-- **t1326**: xEndlessfight503x, "Vg33e to Vg33er swap. Who has done it?", 2019-10-12. https://www.xterranation.org/index.php?threads/vg33e-to-vg33er-swap-who-has-done-it.9119/
-- **t1503**: KChurch86, "Multiple codes pulled tonight", 2013-08-07. https://www.xterranation.org/index.php?threads/multiple-codes-pulled-tonight.3897/
-- **t1533**: RoninSwanson, "p0505 - idle air control valve.   replace before shorts out your ecm", 2019-03-13. https://www.xterranation.org/index.php?threads/p0505-idle-air-control-valve-replace-before-shorts-out-your-ecm.8718/
-- **t1594**: Alien, "Now that I have replaced the steering gearbox...", 2018-10-08. https://www.xterranation.org/index.php?threads/now-that-i-have-replaced-the-steering-gearbox.8573/
-- **t1687**: 1stGENXterra, "Header install!!", 2018-03-08. https://www.xterranation.org/index.php?threads/header-install.8366/
-- **t2016**: Cameron23, "Low/rough idle needle doesn't jump truck doesn't die", 2015-05-03. https://www.xterranation.org/index.php?threads/low-rough-idle-needle-doesnt-jump-truck-doesnt-die.6822/
-- **t2017**: ddddddd, "Leaking Coolant, drips off bell housing", 2015-07-01. https://www.xterranation.org/index.php?threads/leaking-coolant-drips-off-bell-housing.7003/
+- **t1282**: "On board computer needed", 2021-08-29. https://www.xterranation.org/index.php?threads/on-board-computer-needed.10234/
+- **t1289**: "CPS code after install of new clutch????", 2015-09-25. https://www.xterranation.org/index.php?threads/cps-code-after-install-of-new-clutch.7214/
+- **t1296**: "P0328 and P0420 - 2004 SE/SC", 2014-09-25. https://www.xterranation.org/index.php?threads/p0328-and-p0420-2004-se-sc.5955/
+- **t1298**: "CEL - misfire on Cylinder #3 - fixed, will it clear itself?", 2014-06-20. https://www.xterranation.org/index.php?threads/cel-misfire-on-cylinder-3-fixed-will-it-clear-itself.5540/
+- **t1303**: "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
+- **t1316**: "P0304 after head gasket and DT header install", 2019-03-11. https://www.xterranation.org/index.php?threads/p0304-after-head-gasket-and-dt-header-install.8714/
+- **t1323**: "Diagnosing 3.3L VG33E issues - running out of ideas & $$ fast - SOS!", 2021-07-27. https://www.xterranation.org/index.php?threads/diagnosing-3-3l-vg33e-issues-running-out-of-ideas-fast-sos.10192/
+- **t1326**: "Vg33e to Vg33er swap. Who has done it?", 2019-10-12. https://www.xterranation.org/index.php?threads/vg33e-to-vg33er-swap-who-has-done-it.9119/
+- **t1329**: "injector seal question", 2021-05-21. https://www.xterranation.org/index.php?threads/injector-seal-question.10065/
+- **t1336**: MOXterra, "Iac Valve Issues At Higher Speed", 2020-11-13. https://www.xterranation.org/index.php?threads/iac-valve-issues-at-higher-speed.9776/
+- **t1337**: "Power Loss After Warm Up?", 2020-09-09. https://www.xterranation.org/index.php?threads/power-loss-after-warm-up.9686/
+- **t1339**: "RPMs drop and surge when decelerating", 2016-12-27. https://www.xterranation.org/index.php?threads/rpms-drop-and-surge-when-decelerating.7890/
+- **t1503**: "Multiple codes pulled tonight", 2013-08-07. https://www.xterranation.org/index.php?threads/multiple-codes-pulled-tonight.3897/
+- **t1505**: "Help me out", 2013-07-28. https://www.xterranation.org/index.php?threads/help-me-out.3854/
+- **t1506**: "P0462 fuel level sensor", 2013-05-31. https://www.xterranation.org/index.php?threads/p0462-fuel-level-sensor.3486/
+- **t1510**: "p0505", 2012-04-14. https://www.xterranation.org/index.php?threads/p0505.1435/
+- **t1512**: "Knock Sensor", 2012-03-06. https://www.xterranation.org/index.php?threads/knock-sensor.1145/
+- **t1518**: "P0430", 2011-11-17. https://www.xterranation.org/index.php?threads/p0430.377/
+- **t1520**: "2003 Hesitating/stumbling At Cruising Speed, Codes P1456, P0420 & P0430", 2020-07-23. https://www.xterranation.org/index.php?threads/2003-hesitating-stumbling-at-cruising-speed-codes-p1456-p0420-p0430.9605/
+- **t1530**: bm2004x, "P0171 Lean bank 1", 2019-09-07. https://www.xterranation.org/index.php?threads/p0171-lean-bank-1.9064/
+- **t1533**: "p0505 - idle air control valve.   replace before shorts out your ecm", 2019-03-13. https://www.xterranation.org/index.php?threads/p0505-idle-air-control-valve-replace-before-shorts-out-your-ecm.8718/
+- **t1594**: "Now that I have replaced the steering gearbox...", 2018-10-08. https://www.xterranation.org/index.php?threads/now-that-i-have-replaced-the-steering-gearbox.8573/
+- **t1687**: "Header install!!", 2018-03-08. https://www.xterranation.org/index.php?threads/header-install.8366/
+- **t1705**: "O2 Sensor Voltage", 2018-03-31. https://www.xterranation.org/index.php?threads/o2-sensor-voltage.8391/
+- **t1873**: "Oil leak", 2016-01-07. https://www.xterranation.org/index.php?threads/oil-leak.7432/
+- **t1878**: "Temp gauge takes a long while to react.", 2015-11-05. https://www.xterranation.org/index.php?threads/temp-gauge-takes-a-long-while-to-react.7318/
+- **t1898**: "Oil problem", 2016-07-14. https://www.xterranation.org/index.php?threads/oil-problem.7717/
+- **t2016**: "Low/rough idle needle doesn't jump truck doesn't die", 2015-05-03. https://www.xterranation.org/index.php?threads/low-rough-idle-needle-doesnt-jump-truck-doesnt-die.6822/
+- **t2017**: "Leaking Coolant, drips off bell housing", 2015-07-01. https://www.xterranation.org/index.php?threads/leaking-coolant-drips-off-bell-housing.7003/
+- **t2149**: "Power issues", 2014-08-08. https://www.xterranation.org/index.php?threads/power-issues.5769/
+- **t2156**: "Oxygen Sensor Part Numbers and Locations?", 2014-06-11. https://www.xterranation.org/index.php?threads/oxygen-sensor-part-numbers-and-locations.5497/
+- **t2176**: "Power loss", 2015-02-05. https://www.xterranation.org/index.php?threads/power-loss.6461/
+- **t2292**: "Oil leak at mating surface and a hole?", 2014-08-11. https://www.xterranation.org/index.php?threads/oil-leak-at-mating-surface-and-a-hole.5777/
+- **t2295**: "Idling high/rough", 2014-06-09. https://www.xterranation.org/index.php?threads/idling-high-rough.5477/
 

@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -24,7 +23,6 @@ verification:
   reviewed_items: 0
   partial_items: 1
   partial_fields:
-  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -48,7 +46,7 @@ Inspect the donor vehicle for a hidden feature. [t286]
 
 1. Inspect the donor vehicle for a hidden feature.
 
-_Procedure reported by [t286]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
+_Procedure reported by [t286], guide part 3 of 5. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-vk-swap-with-auto-trans.8909/>_
 
 ## Source attributions
 

@@ -38,5 +38,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1483**: drbandkgb, "DIY Body lift parts", 2011-10-27. https://www.xterranation.org/index.php?threads/diy-body-lift-parts.21/
+- **t1483**: "DIY Body lift parts", 2011-10-27. https://www.xterranation.org/index.php?threads/diy-body-lift-parts.21/
 

@@ -27,7 +27,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 10
+  partial_items: 13
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -63,17 +63,23 @@ _Procedure reported by [t3217]._
 
 <details><summary>Alternate procedure [t3217] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Apply adhesive-backed rubber pads to the contact points where hood cushion pads meet the body.
 
 </details>
 
 <details><summary>Alternate procedure [t3217] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Untwist the hood bumpers to adjust tension.
 
 </details>
 
 <details><summary>Alternate procedure [t3217] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Weld the hood shut to eliminate movement.
 
@@ -103,5 +109,5 @@ _Procedure reported by [t3217]._
 
 ## Source attributions
 
-- **t3217**: civicjoe, "Hood Squeak Cures?", 2011-11-03. https://www.xterranation.org/index.php?threads/hood-squeak-cures.216/
+- **t3217**: "Hood Squeak Cures?", 2011-11-03. https://www.xterranation.org/index.php?threads/hood-squeak-cures.216/
 

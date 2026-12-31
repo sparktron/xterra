@@ -24,7 +24,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -62,7 +62,6 @@ _Procedure reported by [t55]. Photos of this job are in the source: <https://www
 
 ## Diagrams (links only)
 
-- http://www.xterranation.org/attachment.php?attachmentid=251&d=1336189564 [t55]
 - https://www.xterranation.org/data/attachments/0/167-aaa386bd51c51f781f2e4d93d598caa9.jpg [t55]
 
 ## Source attributions

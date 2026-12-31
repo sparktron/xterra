@@ -60,7 +60,7 @@ verification:
 8. Flip the switch upside-down to reverse the +12vdc and Ground connections for illumination when OFF.
 9. Open the sunglasses holder about 1 inch to see the switches.
 
-_Procedure reported by [t4]. Photos of this job are in the source: <https://www.thenewx.org/threads/how-to-from-the-battery-to-the-roof-lights-and-in-between-pbr.37578/>_
+_Procedure reported by [t4], guide part 4 of 4. Photos of this job are in the source: <https://www.thenewx.org/threads/how-to-from-the-battery-to-the-roof-lights-and-in-between-pbr.37578/>_
 
 ## Parts
 

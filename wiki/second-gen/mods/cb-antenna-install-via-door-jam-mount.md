@@ -89,5 +89,5 @@ _Procedure reported by [t837]._
 
 ## Source attributions
 
-- **t837**: tommyboy, "CB Antenna Install", 2011-10-27. https://www.xterranation.org/index.php?threads/cb-antenna-install.31/
+- **t837**: "CB Antenna Install", 2011-10-27. https://www.xterranation.org/index.php?threads/cb-antenna-install.31/
 

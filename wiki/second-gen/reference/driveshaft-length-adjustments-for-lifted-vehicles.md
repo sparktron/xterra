@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -55,5 +54,5 @@ _Procedure reported by [t525]._
 
 ## Source attributions
 
-- **t525**: TerryD, "Driveshafts, Yokes, Flanges, Ect (thinking Outloud)", 2020-08-17. https://www.xterranation.org/index.php?threads/driveshafts-yokes-flanges-ect-thinking-outloud.9644/
+- **t525**: "Driveshafts, Yokes, Flanges, Ect (thinking Outloud)", 2020-08-17. https://www.xterranation.org/index.php?threads/driveshafts-yokes-flanges-ect-thinking-outloud.9644/
 

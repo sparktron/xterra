@@ -40,7 +40,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 4
   partial_items: 5
   partial_fields:
   - applies_to
@@ -98,5 +98,5 @@ _Procedure reported by [t516]._
 
 ## Source attributions
 
-- **t516**: TerryD, "Vq40de Valve Covers And Gaskets", 2019-12-07. https://www.xterranation.org/index.php?threads/vq40de-valve-covers-and-gaskets.9248/
+- **t516**: "Vq40de Valve Covers And Gaskets", 2019-12-07. https://www.xterranation.org/index.php?threads/vq40de-valve-covers-and-gaskets.9248/
 

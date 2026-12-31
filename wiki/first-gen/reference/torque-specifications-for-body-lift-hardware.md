@@ -23,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -36,7 +36,7 @@ verification:
 
 ## Summary
 
-Use 10mm bolts with 7/16-inch washers for a 2- by -3-inch lift. [t1483]
+_No verified summary yet._
 
 ## Procedure
 

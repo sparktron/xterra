@@ -31,7 +31,7 @@ verification:
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -65,11 +65,7 @@ _Procedure reported by [t1539]._
 - QD3.2ETi Engine [t1539]
 - Wiring Harness with ECU [t1539]
 
-## Diagrams (links only)
-
-- https://www.xterranation.org/data/attachments/14/14136-e2ad2257bbe133041048a17c98bcce71.jpg [t1539]
-
 ## Source attributions
 
-- **t1539**: XnamedChristine, "In A Pickle Swap Issue", 2020-08-18. https://www.xterranation.org/index.php?threads/in-a-pickle-swap-issue.9646/
+- **t1539**: "In A Pickle Swap Issue", 2020-08-18. https://www.xterranation.org/index.php?threads/in-a-pickle-swap-issue.9646/
 

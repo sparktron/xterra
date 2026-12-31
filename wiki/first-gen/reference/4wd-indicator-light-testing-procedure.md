@@ -22,7 +22,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields:
   - applies_to
@@ -54,5 +54,5 @@ _Procedure reported by [t1044]._
 
 ## Source attributions
 
-- **t1044**: Nesty, "Diy- 2wd to 4wd conversion (Pic Heavy)", 2013-10-04. https://www.xterranation.org/index.php?threads/diy-2wd-to-4wd-conversion-pic-heavy.4176/
+- **t1044**: "Diy- 2wd to 4wd conversion (Pic Heavy)", 2013-10-04. https://www.xterranation.org/index.php?threads/diy-2wd-to-4wd-conversion-pic-heavy.4176/
 

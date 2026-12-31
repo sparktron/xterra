@@ -7,9 +7,15 @@ category: reference
 applies_to:
   years:
   - 2005
+  - 2007
+  - 2011
+  - 2012
+  - 2014
   trims:
-  - Gen 2
+  - Off-Road
+  - PRO-4X
   - S
+  - SE
   - X
   engine: []
   drivetrain: []
@@ -20,33 +26,71 @@ tools: []
 parts:
 - name: 285/75R16 Tire
   oem_part_no: ''
+- name: Air Lift RideControl kit
+  oem_part_no: '59562'
+- name: Diehard 24F AGM
+  oem_part_no: ''
+- name: Firestone set up
+  oem_part_no: ''
+- name: Firestone Sport-Rite kit
+  oem_part_no: ''
 - name: Ford Truck Wheel
+  oem_part_no: ''
+- name: Hitch mount rack with motorcycle
+  oem_part_no: ''
+- name: Interstate MTZ-34R
   oem_part_no: ''
 - name: Lug Pattern Adapter
   oem_part_no: ''
+- name: Lug Pattern Adapter
+  oem_part_no: ''
+- name: Motorcycle trailer tow weight
+  oem_part_no: ''
+- name: Odyssey 34R
+  oem_part_no: ''
+- name: OEM Wheels
+  oem_part_no: ''
+- name: Tire chains
+  oem_part_no: ''
 sources:
+- t205
+- t210
+- t211
 - t214
+- t219
+- t388
+- t421
+- t422
+- t425
 - t428
 - t431
 - t559
+- t614
 - t623
 - t740
 - t744
 - t746
-confidence: community-consensus
+- t749
+- t886
+- t903
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 35
+  reviewed_items: 3
+  partial_items: 72
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 0
-  withheld_items: 15
+  unconfirmed_safety_values: 6
+  withheld_items: 70
   pending_safety_values: 0
 ---
 -->
 
 # [mods] Tires, wheels and fitment
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
+
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -70,11 +114,7 @@ Check if the EVAP canister is directly behind the left rear wheel. [t623]
 
 [Partial] Mount new tires on the larger diameter wheel with a bolt pattern of 6x114.3 and lug threads of 12mm by 1.25. [t428]
 
-[Partial] Compare the new wheel's inside edge depth to stock measurements of a 16x7 wheel with an approximate 30mm offset. [t428]
-
 [Partial] Select a Toyo Open Country A/T II tire with Xtreme sizing and an overall height of approximately 32.6 inches. [t428]
-
-[Partial] Verify the new aftermarket wheel weight of approximately 40 to 60 lbs against stock specifications. [t428]
 
 Install new TPMS sensors on the larger diameter wheel. [t428]
 
@@ -98,16 +138,75 @@ Expect a fuel mileage drop of 2-3 MPG when switching from stock to larger tires.
 
 [Partial] Observe that larger tires rotate less at highway speeds, resulting in slightly lower RPMs. [t744]
 
+[Partial] Identifies the factory Tire Pressure Monitoring System sensor frequency as 315MHz for a 2007 model year vehicle. [t211]
+
+Recommends the VDO SE10001HP as a high-quality replacement sensor for Tire Pressure Monitoring Systems. [t211]
+
+Notes that stock Xterra wheels feature shorter TPMS valve stems compared to the longer stems found on Frontier vehicles. [t211]
+
+[Partial] Identifies the factory wheel bolt pattern for the second-generation Xterra to verify compatibility with aftermarket wheels. [t219]
+
+[Partial] Confirms the factory wheel diameter for the second-generation Xterra to assist in selecting compatible replacement sizes. [t219]
+
+[Partial] Compares stock 24F and larger 34R AGM batteries to determine the best choice based on cold cranking amps and vehicle equipment like a winch. [t388]
+
+ProComp AT Sport long-term noise and balancing issues are reported at the 30k mile noise threshold mileage. [t422]
+
+[Partial] Calculates overall height and width in inches from standard metric tire markings by applying specific division and multiplication steps. [t749]
+
+Defines the maximum load handling capability of the Air Lift RideControl kit for comparison with other suspension aids. [t903]
+
+[Partial] Provides the load handling limit for the Firestone Sport-Rite kit to assist in component selection. [t903]
+
+[Partial] Documents the operating air pressure range observed to achieve specific ride height and quality on a stock vehicle. [t903]
+
+[Partial] Class S tire chains are required for Pro-4X with 265/75R16 tires, especially in winter driving conditions. [t210]
+
+[Partial] Defines the factory wheel specifications including width, bolt pattern, offset, and backspacing for 16-inch wheels on the second-generation Xterra. [t421]
+
+[Partial] Identifies that the 2010 Xterra S trim comes with 16-inch OEM wheels while the SE trim uses 17-inch wheels, clarifying discrepancies when sourcing parts. [t425]
+
+Identifies specific weight loads associated with transporting a dual sport motorcycle on a hitch rack or towing a trailer to inform rear suspension upgrades. [t886]
+
+[Partial] Identifies the factory wheel offset value to establish a baseline for comparing aftermarket wheel positioning and tire clearance. [t205]
+
+Notes that stock wheels are particularly well-suited for vehicles modified with a Titan axle swap due to increased control arm spacing. [t205]
+
+[Partial] Describes the impact of moving from stock to lower offset wheels on tire clearance at full steering lock and suspension compression. [t205]
+
+## Symptoms / When you need this
+
+- Aftermarket wheels with a 6x5.5 or 6x139.7 bolt pattern will not fit the vehicle. [t219]
+- Smaller 15-inch wheels may not clear the brake components on second-generation models. [t219]
+- [Partial] Slow starts on cold mornings [t388]
+- [Partial] Winter driving conditions requiring traction devices in states like Colorado [t210]
+- Discrepancy between online listings and actual vehicle wheel size [t425]
+- Limited aftermarket choices for specific wheel sizes [t425]
+- Carrying dual sport motorcycle on hitch mount rack [t886]
+- [Partial] Towing motorcycle trailer [t886]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Divide the aspect ratio number by 25.4 to determine the width in inches.
+2. [Partial] Multiply the resulting width by the percentage value derived from the aspect ratio.
+3. Double the result of the previous multiplication and add the wheel diameter to find the total height.
+
+_Procedure reported by [t749]._
+
+<details><summary>Alternate procedure [t428] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Calculate wheel offset requirements using a tire/wheel size calculator.
 2. Select an 18x9 inch wheel with a -10mm (or 0) offset to clear calipers.
 
-_Procedure reported by [t428]._
+</details>
 
 <details><summary>Alternate procedure [t431] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Choose the LT255/85R16 size for a 32.8-inch diameter.
 
@@ -115,11 +214,15 @@ _Procedure reported by [t428]._
 
 <details><summary>Alternate procedure [t431] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Select the LT265/75R16 size for a 32.1-inch diameter.
 
 </details>
 
 <details><summary>Alternate procedure [t431] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select the LT265/75R16 size for a 32.8-inch diameter.
 
@@ -127,11 +230,15 @@ _Procedure reported by [t428]._
 
 <details><summary>Alternate procedure [t214] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Choose between 1-inch or 2-inch spacers to achieve a total stance width of 2-4 inches.
 
 </details>
 
 <details><summary>Alternate procedure [t428] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount new tires on the larger diameter wheel.
 
@@ -139,11 +246,15 @@ _Procedure reported by [t428]._
 
 <details><summary>Alternate procedure [t428] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Compare the new wheel's inside edge depth to stock measurements.
 
 </details>
 
 <details><summary>Alternate procedure [t428] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a Toyo Open Country A/T II tire with 'Xtreme' sizing for deeper tread.
 
@@ -151,11 +262,15 @@ _Procedure reported by [t428]._
 
 <details><summary>Alternate procedure [t428] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Verify the new wheel weight against stock specifications.
 
 </details>
 
 <details><summary>Alternate procedure [t428] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Determine the fender clearance extension of the new tire setup.
 
@@ -163,11 +278,15 @@ _Procedure reported by [t428]._
 
 <details><summary>Alternate procedure [t428] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install new TPMS sensors on the larger diameter wheel.
 
 </details>
 
 <details><summary>Alternate procedure [t428] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Test fit the wheel to ensure caliper clearance with a 10mm offset.
 
@@ -175,11 +294,15 @@ _Procedure reported by [t428]._
 
 <details><summary>Alternate procedure [t428] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select a tire with 'Xtreme' construction for aggressive shoulder design.
 
 </details>
 
 <details><summary>Alternate procedure [t428] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Compare the new tire's overall height to stock dimensions.
 
@@ -187,11 +310,15 @@ _Procedure reported by [t428]._
 
 <details><summary>Alternate procedure [t428] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Verify the total weight increase of the wheel/tire combo.
 
 </details>
 
 <details><summary>Alternate procedure [t746] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a 16-inch rim diameter to accommodate wider tires.
 
@@ -199,11 +326,15 @@ _Procedure reported by [t428]._
 
 <details><summary>Alternate procedure [t746] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Look for a newer lug pattern of six lugs with a 5-inch spacing.
 
 </details>
 
 <details><summary>Alternate procedure [t744] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Expect a fuel mileage drop of 2-3 MPG when switching from stock to larger tires.
 
@@ -212,68 +343,85 @@ _Procedure reported by [t428]._
 ## Parts
 
 - [Partial] 285/75R16 Tire [t746]
+- Air Lift RideControl kit (59562) [t903]
+- Diehard 24F AGM [t388]
+- Firestone set up [t903]
+- Firestone Sport-Rite kit [t903]
 - [Partial] Ford Truck Wheel [t746]
+- Hitch mount rack with motorcycle [t886]
+- Interstate MTZ-34R [t388]
 - [Partial] Lug Pattern Adapter [t746]
+- [Partial] Lug Pattern Adapter [t746]
+- Motorcycle trailer tow weight [t886]
+- Odyssey 34R [t388]
+- OEM Wheels: 16-inch wheels on S trim; 17-inch wheels on SE trim [t425]
+- [Partial] Tire chains: Class S rating required for 265/75R16 tires [t210]
 
 ## Specifications
 
-- **Aftermarket offset**: -10mm (or 0) [t428] ([Partial] [Unverified] single report)
+- **24F AGM CCA**: 710 [t388] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **24F Reserve Capacity**: 120 [t388] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **34R Reserve Capacity**: 125 [t388] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Aftermarket tire height**: ~32.6" [t428] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Aftermarket wheel weight**: ~40-60lbs [t428] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **BFG KO D tire weight total (x4)**: 232.8 lbs [t740] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **BFG KO E tire weight total (x4)**: 222.8 lbs [t740] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Bolt pattern (metric)**: 6x114.3 [t428] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Bolt pattern (SAE)**: 6x4.5 [t428] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Fender stick-out (relative to stock)**: ~1.6" [t428] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Fuel economy loss with upgraded tires**: 2-3 MPG [t744] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Goodyear Duratrack tire weight total (x4)**: 220 lbs [t740] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Inside edge depth (relative to stock)**: ~4mm [t428] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Lug nut/nut weight (total)**: ~240lbs [t428] ([Partial] [Unverified] single report)
+- **Interstate MTZ-34R CCA**: 800 [t388] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Lug thread size**: 12mm x 1.25 [t428] ([Unverified] single report)
+- **Max Load**: 3415lbs [t422] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Max Pressure**: 80psi [t422] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Metzker KM2 tire weight (x1)**: 60 lbs [t740] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Metzker KM2 tire weight (x1)**: 59 lbs [t740] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
+- **MSRP**: 175.99/ea [t422] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Nissan S Alloy wheel weight per unit**: 27 lbs lbs [t740] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Offset**: +30mm offset [t421] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Outside edge extension (relative to stock)**: ~46mm [t428] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Overall height increase**: ~32.6" [t428] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Stock backspacing**: ~5.2" [t428] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Stock offset**: ~30mm [t428] ([Unverified] single report)
+- **Section Width**: 10.2" [t422] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Stock steel rim weight per unit**: 38-40 lbs lbs [t740] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Stock steel tire weight total (x4)**: 152-160 lbs [t740] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Stock tire height**: ~30.6" [t428] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Stock tire weight**: ~35lbs [t428] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Stock wheel width**: 16x7 [t428] ([Unverified] single report)
+- **Stock wheel size**: 16" x 7" [t421] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Tire size**: 285/65R18 [t428] ([Unverified] single report)
+- **Tire Diameter**: 31.6" [t422] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire size for clearance analysis**: 33s [t205] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Tire weight (Toyo)**: ~58lbs [t428] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Total aftermarket assembly weight**: ~392lbs [t428] ([Unverified] single report)
+- **Warranty**: 60,000mi NON-PRORATED [t422] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Total stock assembly weight**: ~240lbs [t428] ([Partial] [Unverified] single report)
+- **Weight capacity**: 2,000lbs lbs [t903] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Weight capacity**: 3,000lbs lbs [t903] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Wheel offset**: +30 [t205] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Wheel offset for Titan swap**: +30 [t205] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -294,21 +442,58 @@ _Procedure reported by [t428]._
 - Lug/lug centric spacers put all pressure directly on the stock Xterra lugs. [t214]
 - Use online sizing charts to predict fitment. [t746]
 - Check backspacing values when selecting a wider wheel. [t746]
+- Consider powder coating existing 16-inch wheels as an alternative to purchasing new smaller sizes. [t219]
+- [Partial] The 34R is recommended over the 24F if the vehicle has a winch. [t388]
+- [Partial] Stock alternators may not fully charge larger batteries, potentially keeping them at about 80% charge. [t388]
+- OEM wheels from any second-generation Xterra are interchangeable. [t614]
+- An online converter is available for those who prefer not to calculate manually. [t749]
+- [Partial] [Unverified value] Running 15 psi on a stock Xterra provides approximately 3/4" of lift and great ride quality [t903]
+- Carry chains even if rarely installed, as they may be required for law compliance or unexpected severe weather physics. [t210]
+- Chains are primarily mandated for commercial vehicles but can apply to passenger SUVs under specific restrictions. [t210]
+- Do not confuse offset with backspacing. [t421]
+- The common belief of 5.5 inches backspacing is a misconception; actual measurement is under 5 1/4 inches. [t421]
+- Moving from 16-inch to 17-inch wheels requires purchasing new tires. [t425]
+- Wheel size change does not result in a noticeable performance difference. [t425]
+- Tongue weight for the motorcycle trailer is not specified in this context. [t886]
+- Both +20 and 0 offset wheels position the tire wider than the original equipment +30 offset. [t205]
+- The actual distance variation may differ slightly depending on the specific tire selected. [t205]
+- Stock wheels on a standard second-generation setup may cause inner fender rubbing without offset adjustments. [t205]
+- Titan swapping can result in an improved turn radius compared to using offset rims or spacers alone. [t205]
+- [Partial] Stock wheels tuck the tire into the fender liner, often requiring a melt modification. [t205]
+- Lower offset wheels push the tire outward toward the actual fender, potentially requiring corner cutting and bending at full lock. [t205]
+
+## Common mistakes
+
+- Assuming a 6x5.5 or 6x139.7 bolt pattern is compatible without checking the stock specification. [t219]
+- Selecting 15-inch wheels without verifying brake clearance requirements for the second generation. [t219]
+- [Partial] Ensure the percentage part of the aspect ratio formula is included in the calculation. [t749]
 
 ## Diagrams (links only)
 
-- http://www.rimsntires.com/specspro.jsp [t428]
-- http://www.tirerack.com/ [t746]
-- http://www.tirerack.com/tires/surve...ratio=75&diameter=16&tireSearch=true&filter=y [t740]
+- [Partial] http://www.tirerack.com/tires/surve...ratio=75&diameter=16&tireSearch=true&filter=y [t740]
+- [Partial] https://cdn11.bigcommerce.com/s-1gfd17pa/products/604821/images/1397830/Allied-White-Spoke-Wheel-15x6-6x55-6x1397-White-0MM-8056060-BB-Wheels_970413__46142.1666263240.350.525.jpg?c=2 [t219]
+- [Partial] https://www.xterranation.org/data/attachments/16/16689-66946b70b499886ea871d3fce28b2fb4.jpg [t219]
 
 ## Source attributions
 
-- **t214**: snoborderphx, "Wheel Spacers Overview: Hub/Lug/Wheel-Centric", 2015-04-07. https://www.xterranation.org/index.php?threads/wheel-spacers-overview-hub-lug-wheel-centric.6706/
-- **t428**: doo, "18x9 DPR Commando matte black wheels with 285/65r18 Toyo Open Country tires", 2015-02-02. https://www.xterranation.org/index.php?threads/18x9-dpr-commando-matte-black-wheels-with-285-65r18-toyo-open-country-tires.6453/
-- **t431**: Levi_Xterra, "Experience with Cooper Tires??", 2014-03-16. https://www.xterranation.org/index.php?threads/experience-with-cooper-tires.4977/
-- **t559**: TerryD, "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
-- **t623**: sleeper00, "35's are a Go!", 2012-03-25. https://www.xterranation.org/index.php?threads/35s-are-a-go.1295/
-- **t740**: drbandkgb, "Tire debate "weight issues"", 2013-02-25. https://www.xterranation.org/index.php?threads/tire-debate-weight-issues.3044/
-- **t744**: gunna15, "Ordering new tires today.....", 2012-11-28. https://www.xterranation.org/index.php?threads/ordering-new-tires-today.2539/
-- **t746**: Bubba, "Steel wheels and tire sizequestions", 2012-09-19. https://www.xterranation.org/index.php?threads/steel-wheels-and-tire-sizequestions.2249/
+- **t205**: "Offset for aftermarket wheels on 2011 Pro-4X", 2026-08-31. https://www.xterranation.org/index.php?threads/offset-for-aftermarket-wheels-on-2011-pro-4x.11712/
+- **t210**: "What tire chains for Pro-4X?", 2023-09-16. https://www.xterranation.org/index.php?threads/what-tire-chains-for-pro-4x.11030/
+- **t211**: "TPS question", 2022-04-12. https://www.xterranation.org/index.php?threads/tps-question.10584/
+- **t214**: "Wheel Spacers Overview: Hub/Lug/Wheel-Centric", 2015-04-07. https://www.xterranation.org/index.php?threads/wheel-spacers-overview-hub-lug-wheel-centric.6706/
+- **t219**: "White Spoke Wheels", 2021-05-03. https://www.xterranation.org/index.php?threads/white-spoke-wheels.10037/
+- **t388**: "AGM Battery Size/Fitment", 2022-03-04. https://www.xterranation.org/index.php?threads/agm-battery-size-fitment.10544/
+- **t421**: "Assistance on XD Heist Fitment", 2019-08-31. https://www.xterranation.org/index.php?threads/assistance-on-xd-heist-fitment.9043/
+- **t422**: "ProComp AT Sport Opinions/Experience?", 2017-02-15. https://www.xterranation.org/index.php?threads/procomp-at-sport-opinions-experience.8012/
+- **t425**: "2010 wheel mystery???", 2018-06-29. https://www.xterranation.org/index.php?threads/2010-wheel-mystery.8476/
+- **t428**: "18x9 DPR Commando matte black wheels with 285/65r18 Toyo Open Country tires", 2015-02-02. https://www.xterranation.org/index.php?threads/18x9-dpr-commando-matte-black-wheels-with-285-65r18-toyo-open-country-tires.6453/
+- **t431**: "Experience with Cooper Tires??", 2014-03-16. https://www.xterranation.org/index.php?threads/experience-with-cooper-tires.4977/
+- **t559**: "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t614**: "Wheel sizes", 2014-07-20. https://www.xterranation.org/index.php?threads/wheel-sizes.5686/
+- **t623**: "35's are a Go!", 2012-03-25. https://www.xterranation.org/index.php?threads/35s-are-a-go.1295/
+- **t740**: "Tire debate "weight issues"", 2013-02-25. https://www.xterranation.org/index.php?threads/tire-debate-weight-issues.3044/
+- **t744**: "Ordering new tires today.....", 2012-11-28. https://www.xterranation.org/index.php?threads/ordering-new-tires-today.2539/
+- **t746**: "Steel wheels and tire sizequestions", 2012-09-19. https://www.xterranation.org/index.php?threads/steel-wheels-and-tire-sizequestions.2249/
+- **t749**: "Converting Metric Tire sizes to Inches", 2011-10-28. https://www.xterranation.org/index.php?threads/converting-metric-tire-sizes-to-inches.53/
+- **t886**: "Newbie Suspension Lift Questions", 2017-08-11. https://www.xterranation.org/index.php?threads/newbie-suspension-lift-questions.8202/
+- **t903**: "Ordered! Air Lift 59562 RideControl, ride control (not Firestone Sport-Rite)", 2015-09-24. https://www.xterranation.org/index.php?threads/ordered-air-lift-59562-ridecontrol-ride-control-not-firestone-sport-rite.7211/
 

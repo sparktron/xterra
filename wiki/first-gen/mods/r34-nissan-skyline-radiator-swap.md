@@ -6,8 +6,7 @@ generation: first-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - NA
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -21,11 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
-  partial_fields:
-  - applies_to
+  partial_items: 3
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -44,8 +42,6 @@ verification:
 
 - **Height reduction**: ~2" shorter [t1720] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Radiator core count**: 3 rows [t1720] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Width reduction**: ~1.5" narrower [t1720] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
@@ -55,5 +51,5 @@ verification:
 
 ## Source attributions
 
-- **t1720**: xterror04, "Replacement Radiator", 2016-05-30. https://www.xterranation.org/index.php?threads/replacement-radiator.7666/
+- **t1720**: "Replacement Radiator", 2016-05-30. https://www.xterranation.org/index.php?threads/replacement-radiator.7666/
 

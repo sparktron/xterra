@@ -27,7 +27,7 @@ verification:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -49,11 +49,6 @@ verification:
 1. [Partial] Install the lower ball joint with its specific bolt and nut combination.
 
 _Procedure reported by [t247]._
-
-## Specifications
-
-- **Ball Joint Bolt Part Number**: 40178-7S01A [t247] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 

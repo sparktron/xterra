@@ -23,16 +23,18 @@ parts:
   oem_part_no: ''
 - name: Power steering pump
   oem_part_no: ''
+- name: Power Steering Pump
+  oem_part_no: ''
 - name: Seal kit
   oem_part_no: ''
 sources:
 - t1139
 - t2289
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 6
+  reviewed_items: 1
+  partial_items: 8
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -42,6 +44,8 @@ verification:
 -->
 
 # Power steering pump replacement
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -62,6 +66,8 @@ _Procedure reported by [t1139]._
 
 <details><summary>Alternate procedure [t2289] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Swap out the power steering pump.
 2. Replace the associated high-pressure lines.
 
@@ -74,7 +80,8 @@ _Procedure reported by [t1139]._
 ## Parts
 
 - [Partial] High Pressure Line: Often the most expensive part of the swap. [t2289]
-- [Partial] Power steering pump: OE or Napa reman; OEM or aftermarket [t1139, t2289]
+- [Partial] Power steering pump: OE or Napa reman [t1139]
+- [Partial] Power Steering Pump: OEM or aftermarket [t2289]
 - Seal kit: Approx $14, handles leaks but not impeller issues [t1139]
 
 ## Tips & gotchas
@@ -86,6 +93,6 @@ _Procedure reported by [t1139]._
 
 ## Source attributions
 
-- **t1139**: kirk, "2003 Xterra Power Steering Pump Replacement", 2022-09-06. https://www.xterranation.org/index.php?threads/2003-xterra-power-steering-pump-replacement.10720/
-- **t2289**: AZhiAZiAM, "Power Steering.", 2012-12-05. https://www.xterranation.org/index.php?threads/power-steering.2581/
+- **t1139**: "2003 Xterra Power Steering Pump Replacement", 2022-09-06. https://www.xterranation.org/index.php?threads/2003-xterra-power-steering-pump-replacement.10720/
+- **t2289**: "Power Steering.", 2012-12-05. https://www.xterranation.org/index.php?threads/power-steering.2581/
 

@@ -32,7 +32,7 @@ verification:
   partial_items: 7
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -72,8 +72,6 @@ _Procedure reported by [t926]. Photos of this job are in the source: <https://ww
 
 - **Cobra Head ID**: 3" ID [t926] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Flexible Hose Length (approx)**: < 1 foot [t926] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Hoseclamps Quantity**: (4) [t926] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
@@ -83,8 +81,8 @@ _Procedure reported by [t926]. Photos of this job are in the source: <https://ww
 
 ## Diagrams (links only)
 
-- [image: http://intakehoses.com/Merchant2/graphics/00000001/90CB30.jpg] [t926]
-- [image: http://www.usplastic.com/catalog/images/products/duct/48658p.jpg] [t926]
+- http://intakehoses.com/Merchant2/graphics/00000001/90CB30.jpg [t926]
+- http://www.usplastic.com/catalog/images/products/duct/48658p.jpg [t926]
 
 ## Source attributions
 

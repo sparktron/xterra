@@ -23,7 +23,7 @@ verification:
   partial_items: 0
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -36,16 +36,11 @@ verification:
 
 #7 is four times stiffer than #3. [t140]
 
-## Specifications
-
-- **#7 stiffness relative to #3**: 4 times stiffer [t140] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Diagrams (links only)
 
-- [image: https://www.thenewx.org/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://www.thenewx.org/attachments/1662273722192-png.146808/] [t140]
+- https://www.thenewx.org/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://www.thenewx.org/attachments/1662273722192-png.146808/ [t140]
 
 ## Source attributions
 
-- **t140**: xyoverland, "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
+- **t140**: "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
 

@@ -55,10 +55,10 @@ _Procedure reported by [t905]._
 
 ## Diagrams (links only)
 
-- [image: http://i2.photobucket.com/albums/y25/TheDorkKnight1/Xterra/Hatch%20LED/IMAG0549_zpsf60f727f.jpg] [t905]
-- [image: http://photos.oradat.com/xmaint/G2%20hatch%20switch.jpg] [t905]
+- http://i2.photobucket.com/albums/y25/TheDorkKnight1/Xterra/Hatch%20LED/IMAG0549_zpsf60f727f.jpg [t905]
+- http://photos.oradat.com/xmaint/G2%20hatch%20switch.jpg [t905]
 
 ## Source attributions
 
-- **t905**: emtmark, "The big light up", 2015-09-15. https://www.xterranation.org/index.php?threads/the-big-light-up.7187/
+- **t905**: "The big light up", 2015-09-15. https://www.xterranation.org/index.php?threads/the-big-light-up.7187/
 

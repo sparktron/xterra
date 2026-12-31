@@ -48,11 +48,11 @@ sources:
 - t272
 - t440
 - t991
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 17
+  partial_items: 21
   partial_fields:
   - difficulty
   unconfirmed_safety_values: 0
@@ -62,6 +62,8 @@ verification:
 -->
 
 # ViAir On Board Air System Installation
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -99,12 +101,16 @@ _Procedure reported by [t991]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t272] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount the compressor near the battery or in a location with easy access.
 2. [Partial] Run power from the battery to an inline fuse, then connect that fused line to a switch.
 
 </details>
 
 <details><summary>Alternate procedure [t440] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the air tank in a convenient location such as under the rear seat, on the driver's side plastic panel, or beneath where the spare tire used to sit.
 2. [Partial] Connect custom-length 1/4-inch hoses with swivel fittings between the compressor and the tank if standard barbed fittings leak.
@@ -160,7 +166,7 @@ _Procedure reported by [t991]. Photos of this job are in the source: <https://ww
 
 ## Source attributions
 
-- **t272**: outback97, "How To: ARB CKMA12 Install - On Board Air for 2nd Gen Xterras", 2019-09-10. https://www.xterranation.org/index.php?threads/how-to-arb-ckma12-install-on-board-air-for-2nd-gen-xterras.9074/
-- **t440**: civicjoe, "Got OBA? - On Board Air", 2012-01-27. https://www.xterranation.org/index.php?threads/got-oba-on-board-air.843/
+- **t272**: "How To: ARB CKMA12 Install - On Board Air for 2nd Gen Xterras", 2019-09-10. https://www.xterranation.org/index.php?threads/how-to-arb-ckma12-install-on-board-air-for-2nd-gen-xterras.9074/
+- **t440**: "Got OBA? - On Board Air", 2012-01-27. https://www.xterranation.org/index.php?threads/got-oba-on-board-air.843/
 - **t991**: 11Pro4x, "How To: ViAir On Board Air System", 2012-12-31. https://www.xterranation.org/index.php?threads/how-to-viair-on-board-air-system.2717/
 

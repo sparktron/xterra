@@ -56,5 +56,5 @@ _Procedure reported by [t1303]._
 
 ## Source attributions
 
-- **t1303**: XGrrl, "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
+- **t1303**: Xtre, "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
 

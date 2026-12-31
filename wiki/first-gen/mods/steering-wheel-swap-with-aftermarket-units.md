@@ -6,8 +6,7 @@ generation: first-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - Pro-2x
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -22,10 +21,9 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 1
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -51,5 +49,5 @@ _Procedure reported by [t1454]._
 
 ## Source attributions
 
-- **t1454**: Prime, "Steering Wheel Swap?", 2013-11-24. https://www.xterranation.org/index.php?threads/steering-wheel-swap.4419/
+- **t1454**: "Steering Wheel Swap?", 2013-11-24. https://www.xterranation.org/index.php?threads/steering-wheel-swap.4419/
 

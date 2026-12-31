@@ -27,11 +27,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -59,7 +59,7 @@ Drill holes, install pins and dimple spots, then create larger holes through the
 
 ## Specifications
 
-- **.5-inch drill bit**: .5" [t927] ([Unverified] single report)
+- **.5-inch drill bit**: .5" [t927] (Claude-reviewed)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -67,13 +67,7 @@ Drill holes, install pins and dimple spots, then create larger holes through the
 - [Partial] Use HD washers on both sides of the core support pins for stability. [t927]
 - Cut shock bushings in half to use as rest stops under the hood if rubber hood stops are removed. [t927]
 
-## Diagrams (links only)
-
-- http://img.tapatalk.com/d/14/06/10/2e2y3u3e.jpg [t927]
-- http://img.tapatalk.com/d/14/06/10/8e5uzate.jpg [t927]
-- http://img.tapatalk.com/d/14/06/10/tude4ega.jpg [t927]
-
 ## Source attributions
 
-- **t927**: 05x4x4, "Hood pin kit", 2014-06-09. https://www.xterranation.org/index.php?threads/hood-pin-kit.5476/
+- **t927**: "Hood pin kit", 2014-06-09. https://www.xterranation.org/index.php?threads/hood-pin-kit.5476/
 

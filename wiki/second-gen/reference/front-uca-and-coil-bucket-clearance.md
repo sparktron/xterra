@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 0
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -38,5 +38,5 @@ Check that upper control arms do not contact the coil bucket. [t544]
 
 ## Source attributions
 
-- **t544**: XTERRA2FISH, "Rear end sag", 2021-09-04. https://www.xterranation.org/index.php?threads/rear-end-sag.10241/
+- **t544**: "Rear end sag", 2021-09-04. https://www.xterranation.org/index.php?threads/rear-end-sag.10241/
 

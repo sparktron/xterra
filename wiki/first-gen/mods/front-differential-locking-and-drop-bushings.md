@@ -23,6 +23,7 @@ tools:
 - 6mm hex/allen wrench
 - Torque wrench
 - Propane torch
+- Pry bar
 - Various punches (3/8" recommended)
 - Impact wrench with wobble extensions
 - Strong friends or transmission jack/jack stands
@@ -36,6 +37,7 @@ tools:
 - 1/2" breaker bar
 - Angle grinder with grinding disk
 - PB Blaster
+- Feeler gauges
 parts:
 - name: Bearing caps
   oem_part_no: ''
@@ -58,11 +60,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 1
-  partial_items: 18
+  reviewed_items: 5
+  partial_items: 19
   partial_fields: []
-  unconfirmed_safety_values: 0
-  withheld_items: 4
+  unconfirmed_safety_values: 8
+  withheld_items: 6
   pending_safety_values: 0
 ---
 -->
@@ -95,13 +97,14 @@ _Procedure reported by [t2125]._
 - Feeler gauges [t2125]
 - [Partial] Dead blow hammer or rubber mallet [t2125]
 - [Partial] Teflon tape [t2125]
-- Pry bar [t2125]
+- [Partial] Pry bar [t2125]
 - [Partial] Jack (modified scissor jack recommended) [t2125]
 - [Partial] Motorcycle jack [t2125]
 - Assorted breaker bars (14mm, 17mm) [t2125]
 - 6mm hex/allen wrench [t2125]
 - Torque wrench [t2125]
 - Propane torch [t2125]
+- Pry bar [t2125]
 - [Partial] Various punches (3/8" recommended) [t2125]
 - [Partial] Impact wrench with wobble extensions [t2125]
 - [Partial] Strong friends or transmission jack/jack stands [t2125]
@@ -115,6 +118,7 @@ _Procedure reported by [t2125]._
 - 1/2" breaker bar [t2125]
 - Angle grinder with grinding disk [t2125]
 - PB Blaster [t2125]
+- Feeler gauges [t2125]
 
 ## Parts
 
@@ -145,7 +149,7 @@ _Procedure reported by [t2125]._
   - Comparison: owner-reported value.
 - **Long Axle Flange**: 23-31 foot pounds [t2125] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Short Axle Bolt**: 25-33 foot pounds [t2125] ([Unverified] single report)
+- **Short Axle Bolt**: 25-33 foot pounds [t2125] (Claude-reviewed)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas

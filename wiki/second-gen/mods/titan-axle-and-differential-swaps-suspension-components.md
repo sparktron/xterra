@@ -28,7 +28,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 6
+  partial_items: 7
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -59,6 +59,8 @@ _Procedure reported by [t265]._
 
 <details><summary>Alternate procedure [t265] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Mount Radflo 2.0 shocks with spacers to achieve lift.
 
 </details>
@@ -81,5 +83,5 @@ _Procedure reported by [t265]._
 
 ## Source attributions
 
-- **t265**: eddieb, "Another titan swap", 2014-08-02. https://www.xterranation.org/index.php?threads/another-titan-swap.5743/
+- **t265**: "Another titan swap", 2014-08-02. https://www.xterranation.org/index.php?threads/another-titan-swap.5743/
 

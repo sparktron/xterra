@@ -19,11 +19,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 2
-  partial_items: 3
+  reviewed_items: 0
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -38,25 +38,7 @@ verification:
 
 ## Summary
 
-[Partial] [Unverified value] Torque the front brake slide pin bolt to 32 ft-lbs, then remove and torque the torque member bolt to 136 ft-lbs. [t73]
-
 [Partial] Torque the rear brake slide pin bolt, then remove and torque the torque member bolt. [t73]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. [Unverified value] Torque the front brake slide pin bolt to 32 ft-lbs.
-2. [Partial] [Unverified value] Remove and torque the torque member bolt to 136 ft-lbs.
-
-_Procedure reported by [t73]._
-
-<details><summary>Alternate procedure [t73] [Partial]</summary>
-
-1. [Unverified value] Torque the rear brake slide pin bolt to 19 ft-lbs.
-2. [Partial] [Unverified value] Remove and torque the torque member bolt to 76 ft-lbs.
-
-</details>
 
 ## Tips & gotchas
 
@@ -64,5 +46,5 @@ _Procedure reported by [t73]._
 
 ## Source attributions
 
-- **t73**: Just a Hunter, "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
+- **t73**: "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
 

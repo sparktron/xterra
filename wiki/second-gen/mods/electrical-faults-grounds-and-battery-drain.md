@@ -23,11 +23,11 @@ parts:
 sources:
 - t6
 - t751
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 11
+  partial_items: 17
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -37,6 +37,8 @@ verification:
 -->
 
 # Electrical faults, grounds and battery drain
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -63,12 +65,16 @@ _Procedure reported by [t6]._
 
 <details><summary>Alternate procedure [t6] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Locate the existing plug/harness behind the passenger side kick panel.
 2. Plug in the kit's sub-harness into this location and zip tie it securely to the existing wiring.
 
 </details>
 
 <details><summary>Alternate procedure [t6] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the protective plug from an existing harness attached to the inner frame rail behind the driver's side rear tire.
 2. Identify and remove two dummy plugs of different sizes (Murphy-proofing).
@@ -77,12 +83,16 @@ _Procedure reported by [t6]._
 
 <details><summary>Alternate procedure [t6] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Route the harness to the desired location for the trailer receptacle.
 2. [Partial] Mount the 7-pin receptacle at that chosen spot.
 
 </details>
 
 <details><summary>Alternate procedure [t751] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Connect pin 2 to the fuse block.
 2. Run a wire from pin 3 to red CB wires.
@@ -111,12 +121,12 @@ _Procedure reported by [t6]._
 
 ## Diagrams (links only)
 
-- http://i1109.photobucket.com/albums/h436/mailmar282/switch install/e9492671-5127-41e4-81c7-2a3e9cb56865_zps9b93ad33.jpg [t751]
-- http://www.courtesyparts.com/Mercha...n=PROD&Store_Code=CP&Product_Code=999T8-N5005 [t6]
+- http://i1109.photobucket.com/albums/h436/mailmar282/switch%20install/e9492671-5127-41e4-81c7-2a3e9cb56865_zps9b93ad33.jpg [t751]
+- [Partial] http://www.courtesyparts.com/Mercha...n=PROD&Store_Code=CP&Product_Code=999T8-N5005 [t6]
 - http://www.otrattw.com/J66a.pdf [t751]
 
 ## Source attributions
 
-- **t6**: brutus_skx, "How-to: Install 7-Pin Wiring Harness", 2007-06-17. https://www.thenewx.org/threads/how-to-install-7-pin-wiring-harness.4849/
-- **t751**: maillet282, "How To: swap stock switches to OTRATTW switches", 2014-05-11. https://www.xterranation.org/index.php?threads/how-to-swap-stock-switches-to-otrattw-switches.5311/
+- **t6**: "How-to: Install 7-Pin Wiring Harness", 2007-06-17. https://www.thenewx.org/threads/how-to-install-7-pin-wiring-harness.4849/
+- **t751**: "How To: swap stock switches to OTRATTW switches", 2014-05-11. https://www.xterranation.org/index.php?threads/how-to-swap-stock-switches-to-otrattw-switches.5311/
 

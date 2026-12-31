@@ -6,10 +6,10 @@ generation: first-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - 2WD
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 2WD
 shared_platform: []
 difficulty: null
 est_time: null
@@ -22,10 +22,9 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 2
   partial_items: 1
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -62,5 +61,5 @@ _Procedure reported by [t2251]._
 
 ## Source attributions
 
-- **t2251**: Scott Peele, "Torsion Bar replacement", 2014-06-12. https://www.xterranation.org/index.php?threads/torsion-bar-replacement.5499/
+- **t2251**: "Torsion Bar replacement", 2014-06-12. https://www.xterranation.org/index.php?threads/torsion-bar-replacement.5499/
 

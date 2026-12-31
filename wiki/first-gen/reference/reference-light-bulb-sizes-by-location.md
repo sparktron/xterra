@@ -23,8 +23,6 @@ parts:
   oem_part_no: ''
 - name: 3157NALL
   oem_part_no: ''
-- name: '9004'
-  oem_part_no: ''
 - name: H3-55W
   oem_part_no: ''
 - name: T5
@@ -34,11 +32,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 2
   partial_items: 8
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 6
   pending_safety_values: 0
 ---
 -->
@@ -63,7 +61,6 @@ verification:
 - [Partial] 194: Parking, front side marker, shifter, and map light bulb [t1153]
 - [Partial] 3057LL: Tail and stop light bulb, also used for rear turn signals [t1153]
 - 3157NALL: Rear turn signal light bulb [t1153]
-- [Partial] 9004: Low beam and high beam headlight bulb, 2000-2001; 2002+ is 9007 [t1153]
 - [Partial] H3-55W: Fog or driving light bulb, transitional to 890-series on some models [t1153]
 - [Partial] T5: Instrument cluster and AC control panel bulb, wired with blue covers on some units [t1153]
 
@@ -73,11 +70,7 @@ verification:
   - Comparison: owner-reported value.
 - **Dome Light Bulb Size**: DE3175 [t1153] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Fog/Driving Light Bulb Size**: H3-55W [t1153] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Front Side Marker Light Bulb Size**: 194 [t1153] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Front Turn Signal Light Bulb Size**: 1156A [t1153] ([Partial] [Unverified] single report)
+- **Front Side Marker Light Bulb Size**: 194 [t1153] (Claude-reviewed)
   - Comparison: owner-reported value.
 - **High Beam Headlight Bulb Size**: 9004 [t1153] ([Unverified] single report)
   - Comparison: owner-reported value.
@@ -93,20 +86,14 @@ verification:
   - Comparison: owner-reported value.
 - **Parking Light Bulb Size**: 194 [t1153] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Rear Turn Signal Light Bulb Size**: 3157NALL [t1153] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Stop Light Bulb Size**: 3057LL [t1153] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tail Light Bulb Size**: 3057LL [t1153] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 
-- http://shop.advanceautoparts.com/webapp/wcs/stores/servlet/product_silverstar-ultra-twin-halogen-headlight-sylvania_5080129-p?searchTerm=headlight+9007+bulb# [t1153]
-- http://www.autopartswarehouse.com/d...QFog_Light_BulbQQ20012003QQW0133-1641014.html [t1153]
+- [Partial] http://shop.advanceautoparts.com/webapp/wcs/stores/servlet/product_silverstar-ultra-twin-halogen-headlight-sylvania_5080129-p?searchTerm=headlight+9007+bulb# [t1153]
+- [Partial] http://www.autopartswarehouse.com/d...QFog_Light_BulbQQ20012003QQW0133-1641014.html [t1153]
 - http://www.elightbulbs.com/Eiko-404...C-ProductAds?gclid=CIaa8cb40soCFYI_aQodTX8EVg [t1153]
 
 ## Source attributions
 
-- **t1153**: RATTFINK, "2000 - 2004 Nissan Xterra Light Bulb Sizes", 2012-02-01. https://www.xterranation.org/index.php?threads/2000-2004-nissan-xterra-light-bulb-sizes.879/
+- **t1153**: "2000 - 2004 Nissan Xterra Light Bulb Sizes", 2012-02-01. https://www.xterranation.org/index.php?threads/2000-2004-nissan-xterra-light-bulb-sizes.879/
 

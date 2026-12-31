@@ -27,7 +27,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -47,11 +47,7 @@ verification:
 - [Partial] Rocker switch, 6-button plate [t864]
 - [Partial] Toggle switch with Amber LED [t864]
 
-## Tips & gotchas
-
-- Look for switches that have independent illumination and dependent power. [t864]
-
 ## Source attributions
 
-- **t864**: smplone, "Never too many switches", 2013-09-05. https://www.xterranation.org/index.php?threads/never-too-many-switches.4036/
+- **t864**: "Never too many switches", 2013-09-05. https://www.xterranation.org/index.php?threads/never-too-many-switches.4036/
 

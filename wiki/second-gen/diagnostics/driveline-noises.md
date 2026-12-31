@@ -8,16 +8,17 @@ applies_to:
   years:
   - 2009
   - 2010
+  - 2011
+  - 2013
+  - 2014
   - 2015
   trims:
-  - 2nd Gen
   - Nismo
   - Off-Road
   - P4X
   - Pro-4X
   - S
   - SE
-  - X
   engine: []
   drivetrain: []
 shared_platform: []
@@ -26,32 +27,65 @@ est_time: null
 tools:
 - Magnetic angle gauge
 - Jack stands
-parts: []
+parts:
+- name: 3rd Gen 4Runner Springs
+  oem_part_no: ''
+- name: Bilstein 5100 Shocks
+  oem_part_no: ''
+- name: Drive shaft U-joints
+  oem_part_no: ''
+- name: Drop bracket
+  oem_part_no: ''
+- name: Leaf spring
+  oem_part_no: ''
+- name: SPC Upper Control Arms
+  oem_part_no: ''
+- name: U-joints
+  oem_part_no: ''
+- name: Upper strut mount
+  oem_part_no: ''
 sources:
 - t119
 - t125
 - t126
+- t131
+- t137
+- t153
+- t252
 - t345
+- t366
 - t373
 - t495
+- t539
+- t551
+- t638
+- t668
+- t680
+- t694
+- t700
 - t794
 - t799
 - t801
+- t823
+- t827
 - t874
 - t879
+- t884
+- t897
 - t958
 - t1006
 - t1018
 - t3088
+- t3089
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 25
+  reviewed_items: 1
+  partial_items: 86
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 7
+  withheld_items: 37
   pending_safety_values: 0
 ---
 -->
@@ -98,7 +132,79 @@ Inspect tie rods, check the drag link if equipped, examine the idler arm, look a
 
 [Partial] Check the front passenger hub assembly for play and spin the tire by hand to listen. [t125]
 
+[Partial] Identifies the upper strut mount as a source of popping or clicking noises when driving over bumps or turning, confirmed by isolating the sound in the upper control arm area. [t366]
+
+[Partial] Suggests inspecting the leaf spring as a potential cause of popping sounds that occur specifically when the suspension compresses or decompresses. [t366]
+
+[Partial] Investigates front and rear drive shaft U-joints as a potential cause for rumbling noises that occur specifically when the gas pedal is pressed. [t668]
+
+[Partial] Diagnose CV axle failure by inspecting the driver side boot and checking joint play for popping sounds in 4hi or 4lo. [t680]
+
+[Partial] Identifies driveshaft vibration occurring between 30 and 40 mph as a symptom of incorrect pinion angle following suspension lift installation. [t827]
+
+[Partial] Identifies a slight grinding sound from the Anti-Lock Brake System (ABLS) when entering on-ramps aggressively or tapping brakes, often without an illuminated slip light. This condition may indicate a need for steering angle sensor recalibration. [t897]
+
+[Partial] Identifies a squealing noise originating near the rear U-joints that occurs specifically when applying brakes slowly at low vehicle speeds. Replacing seized joints resolves the issue. [t3089]
+
+[Partial] Identifies mushy ride quality and bottoming out as symptoms of soft factory leaf springs designed for a car-like ride, which sag under load or during towing. [t884]
+
+Identifies that CV joints may bind when the vehicle is lifted more than 4 inches, requiring a drop bracket system to resolve driveline angles. [t700]
+
+Identifies the cause of a hard clunk when front wheels drop off obstacles as undampened travel in emulsion shocks, though this specific issue applies to emulsion designs rather than IFP units. [t153]
+
+[Partial] Diagnose shaky steering and pull by inspecting control arm bushings, wheel bearings, ball joints, tie rod ends, front wheels, calipers, and brake hoses. [t823]
+
+[Partial] Have an assistant shake the truck back and forth to listen for rattling noises from the driver side motor mount area, then inspect mounts and check bolts by hand. [t131]
+
+Isolates the rubber hood stops as a potential cause for transient squeaking sounds on bumps by temporarily lifting the hood during operation. This procedure helps distinguish body-related noise from actual suspension component wear. [t638]
+
+## Symptoms / When you need this
+
+- Pop or rattle noise over bumps [t366]
+- Noise occurs during steering maneuvers [t366]
+- Single pop or click heard in the upper control arm area when wacking the tire on a lift [t366]
+- Popping noise similar to strut mount issues [t366]
+- Rumbling underneath the car during acceleration at speeds up to 120 km/h (60 mph) [t668]
+- Creaking noises during off-road driving [t694]
+- Noise originating from front or rear suspension areas [t694]
+- [Partial] Driveshaft vibration between 30 and 40 mph [t827]
+- Slight grinding sound during ABLS operation [t897]
+- No slip warning light illumination in some cases [t897]
+- Slip light flashing briefly [t897]
+- Squealing sound from underneath the vehicle towards the middle [t3089]
+- [Partial] Noise begins only when applying the brake slowly at low speeds [t3089]
+- Inconsistent clunking noise on bumps in straight lines and during turns [t252]
+- Rear suspension feels very mushy [t884]
+- Suspension bottoms out on decent-sized bumps even on pavement [t884]
+- [Partial] CV joint binding during suspension travel [t700]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Inspect lower control arm bushings for wear that causes alignment differences between driving and static conditions.
+2. [Partial] Check wheel bearings for damage or play.
+3. Examine upper and lower ball joints for condition.
+4. [Partial] Inspect inner and outer tie rod ends (ball joints) for wear.
+5. [Partial] Verify front wheels are not bent, which can affect alignment machine readings.
+6. Raise the wheel to check if it turns freely, indicating a hung caliper or collapsed brake hose.
+
+_Procedure reported by [t823]._
+
+<details><summary>Alternate procedure [t638] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Locate a bumpy area in a parking lot or low-speed street that triggers the squeaking sound.
+2. [Partial] Drive over the bumps to confirm the presence of the noise.
+3. [Partial] Pull the hood release lever while driving or immediately after stopping on the bump.
+4. Observe if the squeaking sound stops once the hood is released.
+5. Apply grease to the rubber hood stops if they are identified as the source of the noise.
+6. [Partial] Attach small felt furniture leg pads to the hood stops to eliminate remaining squeaks.
+
+</details>
+
+<details><summary>Alternate procedure [t1018] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
@@ -107,9 +213,11 @@ Inspect tie rods, check the drag link if equipped, examine the idler arm, look a
 3. Shift into drive while applying throttle to hear another click or pop.
 4. Drive around normally until shifting into reverse causes one final pop.
 
-_Procedure reported by [t1018]._
+</details>
 
 <details><summary>Alternate procedure [t1006] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Inspect the tie rods for bends or wear.
 2. Check if the drag link is bent (if equipped).
@@ -119,12 +227,16 @@ _Procedure reported by [t1018]._
 
 <details><summary>Alternate procedure [t373] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Measure the driveshaft angle.
 2. Measure the rear axle housing pinion angle.
 
 </details>
 
 <details><summary>Alternate procedure [t373] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Load the cargo area with approximately 450 lbs of weight to simulate a heavier vehicle load.
 2. Take the vehicle for a test drive while carrying this extra weight.
@@ -133,6 +245,8 @@ _Procedure reported by [t1018]._
 
 <details><summary>Alternate procedure [t126] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Set the parking brake firmly.
 2. [Partial] Shift the transmission into neutral.
 
@@ -140,19 +254,16 @@ _Procedure reported by [t1018]._
 
 <details><summary>Alternate procedure [t879] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Turn off the Vehicle Dynamic Control (VDC) system.
 2. [Partial] Drive into sand or mud to simulate low-traction conditions.
 
 </details>
 
-<details><summary>Alternate procedure [t799] [Partial]</summary>
-
-1. Shift the transmission into neutral.
-2. Apply the parking brake firmly to hold the vehicle steady.
-
-</details>
-
 <details><summary>Alternate procedure [t794] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Listen for a faint whine coming from the rear end while driving between 50 and 70 mph.
 2. Observe that the noise disappears when accelerating or decelerating.
@@ -161,12 +272,16 @@ _Procedure reported by [t1018]._
 
 <details><summary>Alternate procedure [t495] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Rock the front wheels at 6, 12, 3, and 9 o'clock positions to check for play.
 2. [Partial] Drive over rough pavement or exit ramps at highway speeds (approx. 65-70 mph) while decelerating.
 
 </details>
 
 <details><summary>Alternate procedure [t874] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Check the radiator fluid for a milky appearance.
 2. If milky, inspect the transmission to see if it is damaged.
@@ -175,12 +290,16 @@ _Procedure reported by [t1018]._
 
 <details><summary>Alternate procedure [t345] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the front differential from the vehicle.
 2. [Partial] Disconnect or remove the front driveshaft to isolate the noise source.
 
 </details>
 
 <details><summary>Alternate procedure [t801] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Listen for strange popping sounds coming from the rear end while cornering.
 2. [Partial] Note if a delay of about 4 seconds occurs before the differential catches up with a loud noise.
@@ -189,12 +308,16 @@ _Procedure reported by [t1018]._
 
 <details><summary>Alternate procedure [t958] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Pull the rear tire off the hub.
 2. [Partial] Place the truck on jack stands to support the axle weight.
 
 </details>
 
 <details><summary>Alternate procedure [t3088] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Put the vehicle in 4-LO.
 2. Listen for a winding sound followed by a clanking noise.
@@ -203,12 +326,16 @@ _Procedure reported by [t1018]._
 
 <details><summary>Alternate procedure [t125] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Check the front passenger hub assembly for play.
 2. [Partial] Spin the tire by hand to listen for odd noises.
 
 </details>
 
 <details><summary>Alternate procedure [t345] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Listen for a whine occurring between 53mph and 59mph.
 
@@ -219,6 +346,17 @@ _Procedure reported by [t1018]._
 - [Partial] Magnetic angle gauge [t373]
 - [Partial] Jack stands [t958]
 
+## Parts
+
+- 3rd Gen 4Runner Springs [t252]
+- Bilstein 5100 Shocks [t252]
+- [Partial] Drive shaft U-joints: Check both front and rear units [t668]
+- [Partial] Drop bracket: Required for lifts above 4 inches to correct CV angles [t700]
+- [Partial] Leaf spring: Potential source of popping when the spring compresses or decompresses. [t366]
+- SPC Upper Control Arms [t252]
+- U-joints: Three units required for replacement; two were found seized. [t3089]
+- [Partial] Upper strut mount: Component identified as the source of noise after ruling out sway bar, ball joint, and wheel bearing. [t366]
+
 ## Tips & gotchas
 
 - [Partial] Aim for a difference between 1 and 3 degrees between shafts to minimize vibration. [t373]
@@ -227,7 +365,7 @@ _Procedure reported by [t1018]._
 - [Partial] Aim for 450 lbs as a starting point, with room to add another 50-100 lbs if needed. [t373]
 - Check for up and down movement in the rear axle housing to detect pinion play. [t126]
 - Distinguish between general play and specific directional movement to diagnose backlash vs. wear. [t119]
-- Stomp on the throttle while driving in loose terrain to activate the system and see it at work. [t879]
+- In sand or mud, switch the VDC off and floor the throttle to watch the brake-based ABLS limited slip work. [t879]
 - Note that this system effectively acts as a decent alternative to a mechanical limited slip differential. [t879]
 - Note that the noise happens once per gear shift and then stops repeating for a bit. [t1018]
 - Check if wheels are straight before diagnosing further. [t1018]
@@ -242,6 +380,28 @@ _Procedure reported by [t1018]._
 - Determine if steering darts left/right when suspension moves up and down, rather than just feeling jarring on impacts. [t1006]
 - Check underneath the vehicle to locate leaks or damage after hearing unusual noises. [t3088]
 - Note that noise may be more pronounced during acceleration and braking than when coasting in neutral. [t125]
+- Note that the noise may not occur on a lift if there is no load applied to the suspension. [t366]
+- [Partial] Premature failure may occur even with moderate driving conditions if alignment, balance, or part quality is compromised. [t539]
+- [Partial] A popping sound occurring every rotation in 4hi or 4lo, but not in 2wd, often indicates a broken CV axle spline rather than a differential issue. [t680]
+- This failure mode is common when high rotational momentum from wheel spin meets sudden traction, sending a jarring force through the system. [t680]
+- [Partial] Soak suspect points one by one to isolate the noise source. [t694]
+- Be aware that two different parts may be generating the noise simultaneously. [t694]
+- A rule of thumb suggests using 1 degree of shim correction for every inch of lift. [t827]
+- Check if the vehicle is equipped with 32-inch or 33-inch tires. [t897]
+- [Partial] Consider recalibrating the steering angle sensor if noise persists. [t897]
+- [Partial] Consider DIY repair if labor costs are high compared to part cost. [t3089]
+- [Partial] Confirm all nuts are tight before investigating play between components. [t252]
+- [Partial] Consider flushing and changing front differential fluid if the noise started shortly after a recent service. [t551]
+- [Partial] Inspect brake pads for hardware pieces that may be breaking off or extending beyond the rotor surface. [t551]
+- Stock leaf springs are intentionally soft to provide a car-like ride quality. [t884]
+- Soft springs cause the rear end to sag when hauling cargo or towing trailers. [t884]
+- CV joints handle lift combinations up to 3 inches with ease depending on suspension setup. [t700]
+- In emulsion front shocks with downward mounting, nearly two inches of shock travel when extending is completely undampened due to gas pockets. [t153]
+- Undampened travel increases the chance for damage as the shock hits the internal stop very hard. [t153]
+- A bent wheel on the front can throw off an alignment machine that hooks up directly to the wheel. [t823]
+- Alignment readings may differ when driving compared to sitting on an alignment rack if bushings are bad. [t823]
+- The sound described is transient and does not affect suspension alignment or performance. [t638]
+- This issue often occurs on street roads rather than off-road terrain. [t638]
 
 ## Common mistakes
 
@@ -249,33 +409,58 @@ _Procedure reported by [t1018]._
 - [Partial] Ignoring U-joints and wheel weights before checking fluid levels. [t874]
 - [Partial] Assuming the rear differential is the culprit without checking the front hubs first. [t125]
 - [Partial] Relying solely on a shake test if play has already developed silently. [t125]
+- [Partial] Do not assume the differential has failed if the vehicle drives perfectly in 2-wheel drive mode. [t680]
+- Using standard shims with Alcan leaf springs may require reversing the shims if a Tom Woods U-joint conversion is present. [t827]
+- Excessive shimming on certain setups can introduce additional or minor vibrations. [t827]
+- [Partial] Using incorrect top hats for the suspension component swap [t252]
+- [Partial] Installing brake pads that are slightly oversized, causing them to extend beyond the rotor diameter. [t551]
+- Confusing shock function with spring function; shocks control motion while springs hold vehicle weight. [t884]
+- [Partial] Assuming rear shock behavior applies directly to front emulsion shocks without considering mount orientation and gas pocket location. [t153]
+- [Partial] Overlooking a simple loose bolt in the motor mount area after replacing other suspension components. [t131]
+- [Partial] Do not assume the noise originates from suspension components without first ruling out hood stop interference. [t638]
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/1/1769-9da2b86fb83f02526018885395525963.jpg] [t3088]
-- [image: https://www.xterranation.org/data/attachments/1/1770-0f4a979653874d8b91104f59d0f3f858.jpg] [t3088]
+- [Partial] http://i197.photobucket.com/albums/aa223/frog7055/20141106_195841_zpsb9a3010f.jpg [t680]
+- [Partial] http://i694.photobucket.com/albums/vv302/dualpurpose/IMG_20141115_162323_zps09d652ff.jpg [t680]
 - http://www.baja101.com/4x4abc/4WD101/img/diff.jpg [t958]
 - http://www.oemnissanparts.com/media/images/oe/mechanical/F599070.gif [t958]
-- http://www.thenewx.org/forum/showthread.php?t=57971&page=2 [t794]
-- https://i.imgur.com/H1A34hX.jpg?1 [t345]
-- https://youtu.be/UmiML8LMfK8?si=avDlTDwd6l4R-gr_ [t126]
-- www.justinandersdenmark.com [t495]
+- [Partial] https://www.xterranation.org/data/attachments/1/1769-9da2b86fb83f02526018885395525963.jpg [t3088]
+- [Partial] https://www.xterranation.org/data/attachments/1/1770-0f4a979653874d8b91104f59d0f3f858.jpg [t3088]
+- [Partial] https://youtu.be/UmiML8LMfK8?si=avDlTDwd6l4R-gr_ [t126]
 
 ## Source attributions
 
 - **t119**: KC!, "2015 Xterra P4X M226 Pinion Seal Replacement", 2026-05-02. https://www.xterranation.org/index.php?threads/2015-xterra-p4x-m226-pinion-seal-replacement.11532/
-- **t125**: Donnie_DeLo_Pro4x, "Humming with very slight vibration at Highway speeds", 2024-04-19. https://www.xterranation.org/index.php?threads/humming-with-very-slight-vibration-at-highway-speeds.11167/
-- **t126**: xyoverland, "Noise from rear after installing M226", 2024-03-25. https://www.xterranation.org/index.php?threads/noise-from-rear-after-installing-m226.11155/
-- **t345**: AlbatrossCafe, "Whining Front Diff - Next Steps?", 2020-10-26. https://www.xterranation.org/index.php?threads/whining-front-diff-next-steps.9752/
-- **t373**: Maxxpags, "Installed Ironman lift yesterday, got a vibration now", 2022-06-10. https://www.xterranation.org/index.php?threads/installed-ironman-lift-yesterday-got-a-vibration-now.10642/
-- **t495**: jconway23, "Front End Noise", 2014-09-10. https://www.xterranation.org/index.php?threads/front-end-noise.5906/
-- **t794**: Razzmaniac, "Rear Differential Whine", 2013-07-19. https://www.xterranation.org/index.php?threads/rear-differential-whine.3806/
-- **t799**: Razzmaniac, "U-JOINT going bad???", 2013-12-30. https://www.xterranation.org/index.php?threads/u-joint-going-bad.4576/
-- **t801**: hoplesshumansrus, "Exploded rear dif/ axle on 09' S", 2013-12-09. https://www.xterranation.org/index.php?threads/exploded-rear-dif-axle-on-09-s.4492/
-- **t874**: Xybergeek, "Unknown Rumble", 2012-04-30. https://www.xterranation.org/index.php?threads/unknown-rumble.1520/
-- **t879**: gorillamel, "Posi-traction", 2012-06-14. https://www.xterranation.org/index.php?threads/posi-traction.1798/
-- **t958**: jasandunlop, "Clicking from left rear, sounds like bearings to me, what do you think?", 2015-05-06. https://www.xterranation.org/index.php?threads/clicking-from-left-rear-sounds-like-bearings-to-me-what-do-you-think.6831/
-- **t1006**: Prime, "Bumpsteer", 2015-03-29. https://www.xterranation.org/index.php?threads/bumpsteer.6669/
-- **t1018**: JeffPro4x, "Clunk/Click from front suspension", 2014-08-12. https://www.xterranation.org/index.php?threads/clunk-click-from-front-suspension.5782/
-- **t3088**: Levi_Xterra, "Help! 4x4 system warning", 2014-08-24. https://www.xterranation.org/index.php?threads/help-4x4-system-warning.5831/
+- **t125**: "Humming with very slight vibration at Highway speeds", 2024-04-19. https://www.xterranation.org/index.php?threads/humming-with-very-slight-vibration-at-highway-speeds.11167/
+- **t126**: "Noise from rear after installing M226", 2024-03-25. https://www.xterranation.org/index.php?threads/noise-from-rear-after-installing-m226.11155/
+- **t131**: "Rattle over bumps and when I turn, motor mounts?", 2022-09-04. https://www.xterranation.org/index.php?threads/rattle-over-bumps-and-when-i-turn-motor-mounts.10718/
+- **t137**: "2013 Xterra Pro4x Auto Suspension Question", 2026-08-02. https://www.xterranation.org/index.php?threads/2013-xterra-pro4x-auto-suspension-question.11672/
+- **t153**: TerryD, "Radflo Front Shocks: Emulsion vs IFP vs External Res", 2023-05-29. https://www.xterranation.org/index.php?threads/radflo-front-shocks-emulsion-vs-ifp-vs-external-res.10945/
+- **t252**: Mixdnuts, "Clunky clunk", 2021-10-20. https://www.xterranation.org/index.php?threads/clunky-clunk.10324/
+- **t345**: "Whining Front Diff - Next Steps?", 2020-10-26. https://www.xterranation.org/index.php?threads/whining-front-diff-next-steps.9752/
+- **t366**: "Pop over bumps and when steering", 2022-07-26. https://www.xterranation.org/index.php?threads/pop-over-bumps-and-when-steering.10681/
+- **t373**: "Installed Ironman lift yesterday, got a vibration now", 2022-06-10. https://www.xterranation.org/index.php?threads/installed-ironman-lift-yesterday-got-a-vibration-now.10642/
+- **t495**: "Front End Noise", 2014-09-10. https://www.xterranation.org/index.php?threads/front-end-noise.5906/
+- **t539**: "U-joint question", 2015-07-02. https://www.xterranation.org/index.php?threads/u-joint-question.7010/
+- **t551**: "Slow roll squeak from front upon first movement in morning. 2011 Pro4X.", 2021-11-09. https://www.xterranation.org/index.php?threads/slow-roll-squeak-from-front-upon-first-movement-in-morning-2011-pro4x.10363/
+- **t638**: "Troubleshoot: Left Front Suspension Squeak On Bumps, 2015 P4x/mt", 2019-12-23. https://www.xterranation.org/index.php?threads/troubleshoot-left-front-suspension-squeak-on-bumps-2015-p4x-mt.9279/
+- **t668**: "2005 X-Terra SE - rumbling when pressing gas pedal", 2015-12-09. https://www.xterranation.org/index.php?threads/2005-x-terra-se-rumbling-when-pressing-gas-pedal.7378/
+- **t680**: "What causes this? Busted CV and/or diff?", 2014-11-15. https://www.xterranation.org/index.php?threads/what-causes-this-busted-cv-and-or-diff.6140/
+- **t694**: "Help Identifying Possible Suspension/steering Noises? (video)", 2020-08-31. https://www.xterranation.org/index.php?threads/help-identifying-possible-suspension-steering-noises-video.9669/
+- **t700**: "Cv Angles", 2020-05-24. https://www.xterranation.org/index.php?threads/cv-angles.9538/
+- **t794**: "Rear Differential Whine", 2013-07-19. https://www.xterranation.org/index.php?threads/rear-differential-whine.3806/
+- **t799**: "U-JOINT going bad???", 2013-12-30. https://www.xterranation.org/index.php?threads/u-joint-going-bad.4576/
+- **t801**: "Exploded rear dif/ axle on 09' S", 2013-12-09. https://www.xterranation.org/index.php?threads/exploded-rear-dif-axle-on-09-s.4492/
+- **t823**: "Shaky and Unbalanced Steering", 2019-08-17. https://www.xterranation.org/index.php?threads/shaky-and-unbalanced-steering.8995/
+- **t827**: "Pinion angle shims", 2019-08-05. https://www.xterranation.org/index.php?threads/pinion-angle-shims.8921/
+- **t874**: "Unknown Rumble", 2012-04-30. https://www.xterranation.org/index.php?threads/unknown-rumble.1520/
+- **t879**: "Posi-traction", 2012-06-14. https://www.xterranation.org/index.php?threads/posi-traction.1798/
+- **t884**: "S suspension bottoming out - need suggestions", 2018-12-20. https://www.xterranation.org/index.php?threads/s-suspension-bottoming-out-need-suggestions.8640/
+- **t897**: "Abs noise", 2015-11-14. https://www.xterranation.org/index.php?threads/abs-noise.7336/
+- **t958**: "Clicking from left rear, sounds like bearings to me, what do you think?", 2015-05-06. https://www.xterranation.org/index.php?threads/clicking-from-left-rear-sounds-like-bearings-to-me-what-do-you-think.6831/
+- **t1006**: "Bumpsteer", 2015-03-29. https://www.xterranation.org/index.php?threads/bumpsteer.6669/
+- **t1018**: "Clunk/Click from front suspension", 2014-08-12. https://www.xterranation.org/index.php?threads/clunk-click-from-front-suspension.5782/
+- **t3088**: "Help! 4x4 system warning", 2014-08-24. https://www.xterranation.org/index.php?threads/help-4x4-system-warning.5831/
+- **t3089**: YouWatchHockey, "Squealing coming from underneath my X at low speeds", 2014-08-16. https://www.xterranation.org/index.php?threads/squealing-coming-from-underneath-my-x-at-low-speeds.5799/
 

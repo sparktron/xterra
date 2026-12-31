@@ -59,5 +59,5 @@ _Procedure reported by [t586]._
 
 ## Source attributions
 
-- **t586**: maillet282, "hefty gas tank skid install issue", 2014-05-20. https://www.xterranation.org/index.php?threads/hefty-gas-tank-skid-install-issue.5379/
+- **t586**: "hefty gas tank skid install issue", 2014-05-20. https://www.xterranation.org/index.php?threads/hefty-gas-tank-skid-install-issue.5379/
 

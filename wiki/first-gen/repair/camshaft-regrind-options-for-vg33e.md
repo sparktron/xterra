@@ -7,8 +7,7 @@ category: repair
 applies_to:
   years:
   - 2002
-  trims:
-  - Project Beast
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -22,10 +21,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -47,13 +46,6 @@ verification:
 1. Regrind cams to a 131H profile or a 256H profile.
 
 _Procedure reported by [t1555]._
-
-## Specifications
-
-- **Alternative Grind pattern**: 256H [t1555] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Grind pattern**: 131H [t1555] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 

@@ -25,7 +25,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -69,7 +69,7 @@ _Procedure reported by [t1074]._
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/35/35001-2e6c31b2124b5626d2ff05ce8c1c61a7.jpg [t1074]
+- [Partial] https://www.xterranation.org/data/attachments/35/35001-2e6c31b2124b5626d2ff05ce8c1c61a7.jpg [t1074]
 
 ## Source attributions
 

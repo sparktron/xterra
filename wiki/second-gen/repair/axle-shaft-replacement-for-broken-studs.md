@@ -59,5 +59,5 @@ verification:
 
 ## Source attributions
 
-- **t526**: Gen X, "Replace Axle Shaft For Egged Out Wheel Studs?", 2020-07-25. https://www.xterranation.org/index.php?threads/replace-axle-shaft-for-egged-out-wheel-studs.9609/
+- **t526**: "Replace Axle Shaft For Egged Out Wheel Studs?", 2020-07-25. https://www.xterranation.org/index.php?threads/replace-axle-shaft-for-egged-out-wheel-studs.9609/
 

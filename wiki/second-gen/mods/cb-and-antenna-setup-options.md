@@ -29,7 +29,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -64,11 +64,7 @@ _Procedure reported by [t158]._
 - [Partial] Roof rail mounting avoids drilling holes in the roof but requires a specific mount design or adapter. [t158]
 - Door jamb/taillight mounts are popular for low-profile looks inside the cabin. [t158]
 
-## Diagrams (links only)
-
-- http://www.k0bg.com/antmount.html [t158]
-
 ## Source attributions
 
-- **t158**: Macland, "CB and antenna setup on a budget", 2013-02-10. https://www.xterranation.org/index.php?threads/cb-and-antenna-setup-on-a-budget.2971/
+- **t158**: "CB and antenna setup on a budget", 2013-02-10. https://www.xterranation.org/index.php?threads/cb-and-antenna-setup-on-a-budget.2971/
 

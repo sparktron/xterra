@@ -20,7 +20,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields:
   - applies_to
@@ -51,10 +51,10 @@ _Procedure reported by [t803]._
 
 ## Specifications
 
-- **External Case Type**: NP205 [t803] ([Unverified] single report)
+- **External Case Type**: NP205 [t803] (Claude-reviewed)
   - Comparison: owner-reported value.
 
 ## Source attributions
 
-- **t803**: gorillamel, "Gen I t-case vs. Gen II t-case", 2013-09-13. https://www.xterranation.org/index.php?threads/gen-i-t-case-vs-gen-ii-t-case.4074/
+- **t803**: "Gen I t-case vs. Gen II t-case", 2013-09-13. https://www.xterranation.org/index.php?threads/gen-i-t-case-vs-gen-ii-t-case.4074/
 

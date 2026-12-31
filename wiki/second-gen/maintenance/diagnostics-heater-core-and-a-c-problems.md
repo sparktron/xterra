@@ -14,17 +14,19 @@ difficulty: null
 est_time: null
 tools:
 - Pressure gauges
+- Water source
 parts: []
 sources:
 - t16
+- t503
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 0
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 6
+  withheld_items: 7
   pending_safety_values: 0
 ---
 -->
@@ -33,23 +35,28 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
+> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
+
 ## Summary
 
-_No verified summary yet._
+[Partial] Restore airflow through the front end by washing out clogged condenser and radiator fins, which is particularly effective after off-roading. [t503]
 
 ## Tools
 
 - Pressure gauges [t16]
+- [Partial] Water source [t503]
 
 ## Tips & gotchas
 
 - Be aware that simple auto kits may struggle to reach the desired low-side pressure without triggering high-pressure safety. [t16]
+- Fins often become clogged from off-roading, and washing them makes a significant difference in cooling performance. [t503]
 
 ## Diagrams (links only)
 
-- http://i20.photobucket.com/albums/b210/jeffazar/AllData/ACPressure_zps592f2139-1.jpg [t16]
+- [Partial] http://i20.photobucket.com/albums/b210/jeffazar/AllData/ACPressure_zps592f2139-1.jpg [t16]
 
 ## Source attributions
 
-- **t16**: XterraPA, "Air Conditoning Information", 2007-03-02. https://www.thenewx.org/threads/air-conditoning-information.65352/
+- **t16**: "Air Conditoning Information", 2007-03-02. https://www.thenewx.org/threads/air-conditoning-information.65352/
+- **t503**: "Half @$$ cold AC", 2019-08-27. https://www.xterranation.org/index.php?threads/half-cold-ac.9030/
 

@@ -17,21 +17,17 @@ tools:
 - Vice and pipe wrench
 - Punch and hammer
 - Sockets (19mm) and wrenches (27mm)
-parts:
-- name: D21 Manual Steering Box
-  oem_part_no: ''
-- name: Pitman Arm
-  oem_part_no: ''
+parts: []
 sources:
 - t1846
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 7
+  reviewed_items: 1
+  partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -62,11 +58,6 @@ _Procedure reported by [t1846]._
 - Punch and hammer [t1846]
 - [Partial] Sockets (19mm) and wrenches (27mm) [t1846]
 
-## Parts
-
-- D21 Manual Steering Box: Year range 1986.5-1990 for correct spline size; avoids offsetting the idler pivot by 10mm. [t1846]
-- [Partial] Pitman Arm: From a 4WD Hardbody or Pathfinder with power steering, 1986.5-1989; shorter length than 2WD manual versions. [t1846]
-
 ## Tips & gotchas
 
 - Save the original bolts from the old box for reuse. [t1846]
@@ -79,5 +70,5 @@ _Procedure reported by [t1846]._
 
 ## Source attributions
 
-- **t1846**: Silver dude, "Replacing a Idler arm with a D21 Steering box", 2017-12-19. https://www.xterranation.org/index.php?threads/replacing-a-idler-arm-with-a-d21-steering-box.8296/
+- **t1846**: "Replacing a Idler arm with a D21 Steering box", 2017-12-19. https://www.xterranation.org/index.php?threads/replacing-a-idler-arm-with-a-d21-steering-box.8296/
 

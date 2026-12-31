@@ -21,11 +21,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 4
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -55,6 +55,8 @@ _Procedure reported by [t701]._
 
 <details><summary>Alternate procedure [t701] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Hook an extra clear hose to the power steering return line.
 2. [Partial] Turn the steering wheel side-to-side while watching for old fluid in the bucket below.
 
@@ -62,9 +64,9 @@ _Procedure reported by [t701]._
 
 ## Diagrams (links only)
 
-- https://www.youtube.com/watch?v=3gXTGBUZkh8 [t701]
+- [Partial] https://www.youtube.com/watch?v=3gXTGBUZkh8 [t701]
 
 ## Source attributions
 
-- **t701**: Just a Hunter, "Power Steering Maintenance", 2019-09-14. https://www.xterranation.org/index.php?threads/power-steering-maintenance.9080/
+- **t701**: "Power Steering Maintenance", 2019-09-14. https://www.xterranation.org/index.php?threads/power-steering-maintenance.9080/
 

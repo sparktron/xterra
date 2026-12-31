@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -38,16 +38,7 @@ verification:
 
 [Partial] Identify if the vehicle has an Automatic Transmission or Manual Transmission and use a manual radiator with a bottom tube for ATF cycling. [t648]
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Identify if the vehicle has an Automatic Transmission (AT) or Manual Transmission (MT).
-2. [Partial] If using a manual transmission radiator on an automatic, ensure it includes a bottom tube for ATF cycling.
-
-_Procedure reported by [t648]._
-
 ## Source attributions
 
-- **t648**: X4Life, "differences in radiators in automatic or manual xterra", 2016-03-07. https://www.xterranation.org/index.php?threads/differences-in-radiators-in-automatic-or-manual-xterra.7553/
+- **t648**: "differences in radiators in automatic or manual xterra", 2016-03-07. https://www.xterranation.org/index.php?threads/differences-in-radiators-in-automatic-or-manual-xterra.7553/
 

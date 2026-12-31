@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -49,9 +49,9 @@ _Procedure reported by [t2031]._
 
 ## Diagrams (links only)
 
-- http://www.ebay.com/itm/111532671256?_trksid=p2060778.m1438.l2649&ssPageName=STRK:MEBIDX:IT [t2031]
+- [Partial] http://www.ebay.com/itm/111532671256?_trksid=p2060778.m1438.l2649&ssPageName=STRK:MEBIDX:IT [t2031]
 
 ## Source attributions
 
-- **t2031**: Phillip Klingensmith, "supercharger rebuild", 2014-04-08. https://www.xterranation.org/index.php?threads/supercharger-rebuild.5132/
+- **t2031**: "supercharger rebuild", 2014-04-08. https://www.xterranation.org/index.php?threads/supercharger-rebuild.5132/
 

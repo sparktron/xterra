@@ -58,5 +58,5 @@ verification:
 
 ## Source attributions
 
-- **t225**: JeffPro4x, "Rear Storage Area, Tools and Spares", 2021-07-21. https://www.xterranation.org/index.php?threads/rear-storage-area-tools-and-spares.10180/
+- **t225**: "Rear Storage Area, Tools and Spares", 2021-07-21. https://www.xterranation.org/index.php?threads/rear-storage-area-tools-and-spares.10180/
 

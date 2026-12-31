@@ -25,7 +25,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -61,11 +61,7 @@ _Procedure reported by [t1483]._
 - **Puck width**: 2 inches [t1483] ([Unverified] single report)
   - Comparison: owner-reported value.
 
-## Tips & gotchas
-
-- Cutting a standard puck is an alternative to buying specific sizes. [t1483]
-
 ## Source attributions
 
-- **t1483**: drbandkgb, "DIY Body lift parts", 2011-10-27. https://www.xterranation.org/index.php?threads/diy-body-lift-parts.21/
+- **t1483**: "DIY Body lift parts", 2011-10-27. https://www.xterranation.org/index.php?threads/diy-body-lift-parts.21/
 

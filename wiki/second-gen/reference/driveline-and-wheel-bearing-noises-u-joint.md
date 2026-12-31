@@ -21,7 +21,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 6
+  partial_items: 7
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 2
@@ -51,6 +51,8 @@ _Procedure reported by [t874]._
 
 <details><summary>Alternate procedure [t874] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Inspect the front wheel bearings for failure.
 
 </details>
@@ -64,5 +66,5 @@ _Procedure reported by [t874]._
 
 ## Source attributions
 
-- **t874**: Xybergeek, "Unknown Rumble", 2012-04-30. https://www.xterranation.org/index.php?threads/unknown-rumble.1520/
+- **t874**: "Unknown Rumble", 2012-04-30. https://www.xterranation.org/index.php?threads/unknown-rumble.1520/
 

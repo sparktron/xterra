@@ -21,7 +21,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -60,5 +60,5 @@ _Procedure reported by [t964]._
 
 ## Source attributions
 
-- **t964**: Jay Arr Ell, "Overwhelmed with CB info", 2015-07-14. https://www.xterranation.org/index.php?threads/overwhelmed-with-cb-info.7033/
+- **t964**: "Overwhelmed with CB info", 2015-07-14. https://www.xterranation.org/index.php?threads/overwhelmed-with-cb-info.7033/
 

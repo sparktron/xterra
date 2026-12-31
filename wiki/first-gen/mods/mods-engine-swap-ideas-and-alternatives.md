@@ -56,5 +56,5 @@ verification:
 
 ## Source attributions
 
-- **t1730**: XterraJunkie, ""Hypothetical" engine swap ideas", 2016-05-30. https://www.xterranation.org/index.php?threads/hypothetical-engine-swap-ideas.7664/
+- **t1730**: ""Hypothetical" engine swap ideas", 2016-05-30. https://www.xterranation.org/index.php?threads/hypothetical-engine-swap-ideas.7664/
 

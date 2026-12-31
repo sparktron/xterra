@@ -8,7 +8,6 @@ applies_to:
   years:
   - 2011
   trims:
-  - Matic S
   - X
   engine: []
   drivetrain: []
@@ -36,17 +35,19 @@ sources:
 - t62
 - t92
 - t183
+- t329
 - t488
+- t2936
 - t3090
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 10
-  partial_items: 29
+  reviewed_items: 8
+  partial_items: 62
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 1
-  withheld_items: 11
+  withheld_items: 24
   pending_safety_values: 0
 ---
 -->
@@ -131,25 +132,13 @@ Plan for the mender to be a pain in the ass using 5/16" tubing. [t62]
 
 Attach inlet and outlet lines from two clean buckets to the vehicle's cooler. [t3090]
 
+Recognizes that automatic transmission fluid can remain clear at high mileage and recommends replacing the original Matic J fluid with new Matic S compatible fluid. [t2936]
+
+[Partial] Recommends using Valvoline Maxlife Automatic Transmission Fluid for flush and fill procedures. This option provides comparable performance at a lower cost than the branded Nissan S type fluid. [t329]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Optionally do the bypass first by swapping the two hoses shown, one of them at the bottom of the radiator on the passenger side.
-2. Loosen the bolt located on the bottom of the transmission pan.
-3. Allow the old fluid to drain out completely from the pan.
-4. [Unverified value] Reinstall and torque the pan bolt down to 25 ft-lbs.
-5. Add 4 or 5 quarts of Matic-S through the dipstick fill tube in the engine bay; its cap comes off with a 10mm socket.
-6. Remove the hose from the supply transmission line and attach a longer extension hose to it.
-7. Submerge the end of that extended hose into a bucket to catch the fluid.
-8. Have a helper run the truck until the fluid coming out of the hose turns red.
-9. [Unverified value] Pour the remaining 6 or 7 quarts of Matic-S back into the transmission through the dipstick tube using a funnel.
-10. Check the fluid level.
-11. Run the shifter through all the gears with the truck off.
-
-_Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job are in the source: <https://www.thenewx.org/threads/how-to-transmission-pmf-poor-mans-flush-pbr.30213/>_
-
-<details><summary>Alternate procedure [t34] [Partial]</summary>
 
 1. Drain the old transmission fluid from the pan into a container.
 2. [Partial] Attach clear hose to the supply line at the exit of the OEM radiator cooler (or dipstick tube).
@@ -157,9 +146,11 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 4. [Partial] Have an assistant shift through each gear while you monitor the output for color change.
 5. Repeat filling and shifting cycles until the draining fluid turns a bright red.
 
-</details>
+_Procedure reported by [t34]._
 
 <details><summary>Alternate procedure [t92] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Drain the automatic transmission pan to remove old fluid.
 2. Refill the transmission with fresh fluid.
@@ -168,12 +159,16 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t488] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Locate the green knob dipstick on the left side of the engine.
 2. Undo the 10mm bolt securing the dipstick tube.
 
 </details>
 
 <details><summary>Alternate procedure [t183] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Drain the transmission fluid completely.
 2. Fill with fresh fluid to replace burnt black liquid.
@@ -182,12 +177,16 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Jack up the rear end of the vehicle.
 2. [Partial] Hook up two hoses and one measured receptacle to the lower ATF radiator hose.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Start the engine and put it in gear.
 2. Let the transmission run for 5 to 10 seconds.
@@ -196,6 +195,8 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t3090] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Attach an inlet line from a bucket of new ATF to the vehicle's cooler.
 2. Connect an outlet line from that same setup to an empty second bucket.
 
@@ -203,11 +204,15 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Pour the measured amount of new fluid back into the system.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Repeat the cycle, shifting through every gear a couple of times.
 
@@ -215,11 +220,15 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Continue until the fluid coming out matches the color of the fluid going in.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Check the level on the dipstick.
 
@@ -227,11 +236,15 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Drive the vehicle until the transmission temperature reaches about 120 degrees.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Check the level again and add a little if needed.
 
@@ -239,11 +252,15 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Perform the service every two years regardless of mileage.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Do the power steering service at the same time.
 
@@ -251,11 +268,15 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Use 5/16 inch clear tubing for the best results.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Ensure the lower ATF radiator hose is accessible.
 
@@ -263,11 +284,15 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Use a measured receptacle to track the exact amount of fluid.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Write down the amount of fluid in and out on each cycle to avoid losing track.
 
@@ -275,11 +300,15 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Start with a partial container of ATF if necessary.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Verify the shifting feels smooth after completion.
 
@@ -287,11 +316,15 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Take the vehicle on a desert day trip to test performance.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Look for old fluid that is noticeably browner and dirtier than bright red.
 
@@ -299,11 +332,15 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Check for any slippage when offroading uphill.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Ensure the pump is not running dry to prevent bearing damage.
 
@@ -311,11 +348,15 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Use long 90-degree needle nose pliers if the auxiliary fan blocks access.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Grind down the hose mender to make it easier to remove barbed ends.
 
@@ -323,11 +364,15 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Work the lower ATF rad hose loose from under the right side of the fan.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Accept that there is very little room for hands in the engine bay.
 
@@ -335,17 +380,23 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Consider removing the auxiliary fan if easier access is desired.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Use 3/8 inch tubing as an alternative to the 5/16 size.
 
 </details>
 
 <details><summary>Alternate procedure [t62] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Plan for the mender to be a pain in the ass to remove.
 
@@ -371,13 +422,9 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 - **Dipstick tube bolt size**: 10mm [t488] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Initial fill amount via dipstick tube**: 4 to 5 quarts [t34] (Claude-reviewed)
-  - Comparison: owner-reported value.
 - **New fluid capacity per bucket**: 12 qts [t3090] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Run time per cycle**: 5-10 seconds [t62] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Service interval**: Every 2 years [t62] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Target temp**: ~120° [t62] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
@@ -390,11 +437,11 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 - Use a 5-gallon fast-food veggie oil container to catch fluid and keep the garage clean. [t34]
 - Monitor color change by looking through clear hose or using a bright light. [t34]
-- [Partial] [Unverified value] Ensure you fill exactly half of a standard 5-gallon jug (approx. 12 quarts) for proper measurement. [t34]
 - Consider a 'poor man's flush' to extract fluid from the torque converter and valved-off portions of the body for better results than a simple drain. [t92]
 - Pull up the dipstick and rotate it 90 degrees to read the fluid level. [t488]
 - Ask the shop if they use reverse flow or forward flow; prefer forward flow to avoid sucking sediment into valves. [t3090]
 - Use a 5-gallon bucket for new fluid and an empty one for drainage. [t3090]
+- Valvoline Maxlife ATF is a suitable and more affordable substitute for Nissan branded transmission fluid. [t329]
 
 ## Common mistakes
 
@@ -403,17 +450,19 @@ _Procedure reported by [t34]; 5 steps reworded by a reviewer. Photos of this job
 
 ## Diagrams (links only)
 
-- [image: https://lh3.googleusercontent.com/pw/AP1GczNna0_M7w85H4LS-HByYGQd12yW_8NDSxy086nldBt9qqyAscS8s3h2OmEhTESyhPww0lQzqLJxsgIirr_WO9nYn36k0O8HhpUpw5Vp3XJfZkAGA0Y0=w2400] [t62]
 - http://www.thenewx.org/forum/picture.php?albumid=434&pictureid=9921 [t34]
 - http://www.thenewx.org/forum/picture.php?albumid=434&pictureid=9929 [t34]
+- https://lh3.googleusercontent.com/pw/AP1GczNna0_M7w85H4LS-HByYGQd12yW_8NDSxy086nldBt9qqyAscS8s3h2OmEhTESyhPww0lQzqLJxsgIirr_WO9nYn36k0O8HhpUpw5Vp3XJfZkAGA0Y0=w2400 [t62]
 
 ## Source attributions
 
-- **t24**: Killswitch, "SMOD Hit List - Year, Mileage, User and Outcome", 2013-03-14. https://www.thenewx.org/threads/smod-hit-list-year-mileage-user-and-outcome.62655/
+- **t24**: "SMOD Hit List - Year, Mileage, User and Outcome", 2013-03-14. https://www.thenewx.org/threads/smod-hit-list-year-mileage-user-and-outcome.62655/
 - **t34**: Rook, "How-to: Transmission PMF (Poor Man's Flush) - PBR", 2009-07-07. https://www.thenewx.org/threads/how-to-transmission-pmf-poor-mans-flush-pbr.30213/
-- **t62**: outback97, "First time ATF PMF, have a question", 2024-10-25. https://www.xterranation.org/index.php?threads/first-time-atf-pmf-have-a-question.11273/
-- **t92**: westslope, "Automatic Transmission plug drain and filler plugs ... replace?", 2024-03-05. https://www.xterranation.org/index.php?threads/automatic-transmission-plug-drain-and-filler-plugs-replace.11141/
-- **t183**: TerryD, "Shrockworks Skids and Cooling", 2023-06-20. https://www.xterranation.org/index.php?threads/shrockworks-skids-and-cooling.10970/
-- **t488**: Maxxpags, "Info help with ATF change", 2021-04-16. https://www.xterranation.org/index.php?threads/info-help-with-atf-change.10016/
-- **t3090**: maillet282, "Automatic Transmision service", 2014-06-17. https://www.xterranation.org/index.php?threads/automatic-transmision-service.5528/
+- **t62**: "First time ATF PMF, have a question", 2024-10-25. https://www.xterranation.org/index.php?threads/first-time-atf-pmf-have-a-question.11273/
+- **t92**: "Automatic Transmission plug drain and filler plugs ... replace?", 2024-03-05. https://www.xterranation.org/index.php?threads/automatic-transmission-plug-drain-and-filler-plugs-replace.11141/
+- **t183**: "Shrockworks Skids and Cooling", 2023-06-20. https://www.xterranation.org/index.php?threads/shrockworks-skids-and-cooling.10970/
+- **t329**: "Starter clicks but wont turn over", 2022-02-27. https://www.xterranation.org/index.php?threads/starter-clicks-but-wont-turn-over.10535/
+- **t488**: "Info help with ATF change", 2021-04-16. https://www.xterranation.org/index.php?threads/info-help-with-atf-change.10016/
+- **t2936**: Stephen Bosbach, "Clear trans. fluid?", 2018-12-26. https://www.xterranation.org/index.php?threads/clear-trans-fluid.8645/
+- **t3090**: "Automatic Transmision service", 2014-06-17. https://www.xterranation.org/index.php?threads/automatic-transmision-service.5528/
 

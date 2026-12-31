@@ -25,7 +25,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -40,16 +40,11 @@ verification:
 
 [Partial] The Dana 44 rear axle is the specific type used on Pro-4X manuals. [t800]
 
-## Specifications
-
-- **Rear axle for Pro-4X manual**: Dana 44 variant [t800] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - The Dana 44 rear axle is found in all Pro-4X models, specifically noted as a variant. [t800]
 
 ## Source attributions
 
-- **t800**: BigTim55, "Difference between 4x4 and 4x2 transmission", 2013-06-20. https://www.xterranation.org/index.php?threads/difference-between-4x4-and-4x2-transmission.3613/
+- **t800**: "Difference between 4x4 and 4x2 transmission", 2013-06-20. https://www.xterranation.org/index.php?threads/difference-between-4x4-and-4x2-transmission.3613/
 

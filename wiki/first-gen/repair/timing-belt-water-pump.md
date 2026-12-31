@@ -7,37 +7,69 @@ category: repair
 applies_to:
   years:
   - 2002
-  trims:
-  - Project Beast
+  - 2003
+  trims: []
+  engine:
   - non-supercharged
-  engine: []
   drivetrain: []
 shared_platform: []
-difficulty: null
+difficulty: 4
 est_time: null
 tools:
 - Air tools
 - Harmonic balancer puller with custom adapter
 - Thread locker
+- Drill guide
+- Drill bits
+- Cutting oil or PB Blaster
+- Screw extractor set (e.g., SnapOn E1020)
+- Socket and hex nut
+- Inspection mirror
 parts:
 - name: Blue thread lock
   oem_part_no: ''
+- name: Coolant
+  oem_part_no: ''
+- name: Cylinder Head Gasket
+  oem_part_no: ''
+- name: Front crank seals
+  oem_part_no: ''
+- name: Lower timing belt cover bolt with rubber washer
+  oem_part_no: ''
 - name: New bolts/studs
   oem_part_no: ''
+- name: Timing Belt
+  oem_part_no: ''
+- name: Timing Belt
+  oem_part_no: ''
+- name: Timing belt
+  oem_part_no: ''
+- name: Timing Belt Tensioner
+  oem_part_no: ''
+- name: Water Pump
+  oem_part_no: ''
 sources:
+- t1050
 - t1100
+- t1292
+- t1323
 - t1503
 - t1555
+- t1832
+- t1873
 - t2000
-confidence: community-consensus
+- t2054
+- t2126
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 9
+  partial_items: 34
   partial_fields:
   - applies_to
+  - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 19
   pending_safety_values: 0
 ---
 -->
@@ -45,6 +77,8 @@ verification:
 # Timing belt and water pump (VG33E)
 
 > **Guide for this job:** [Timing belt and water pump (VG33E)](../vehicle/guides/timing-belt-water-pump.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -58,16 +92,51 @@ Remove the entire timing cover to access internal components. [t1100]
 
 Apply blue thread lock and ensure new water pump studs do not hit the shoulder. [t1503]
 
+[Partial] Replace timing belt, tensioner, water pump and head gasket on VG33E while checking for warpage, removing carbon, and adjusting idle speed and ignition timing. [t1323]
+
+[Partial] Replace the timing belt, install a new water pump while access is available, and install a new thermostat during the same service interval. [t1832]
+
+Recommends repairing any front engine seals during the scheduled timing belt replacement to avoid contamination and reduce labor time. [t1873]
+
+[Partial] Extract a broken lower timing cover bolt deep in the block using cutting oil or PB Blaster, a drill guide, and a screw extractor set. [t2054]
+
+[Partial] Install the timing belt kit with slightly tight tension to prevent slippage, as belts stretch over time and do not shrink. [t2126]
+
+Uses a cardboard box to sort and track the placement of four different types of timing cover screws during reassembly. [t1050]
+
+[Partial] Swaps a failing GMB water pump showing weep hole leakage for an Aisin replacement during the timing belt service. [t1050]
+
+Investigates a failure to start immediately following the completion of the timing belt and water pump replacement job. [t1050]
+
+## Symptoms / When you need this
+
+- [Partial] High mileage (approx. 157k) without documented belt service [t1292]
+- Risk of teeth wear causing timing slip or belt snap [t1292]
+- Documented repairs include timing belt and water pump replacement [t1323]
+- [Partial] Oil leak at the front of the motor [t1873]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Complete the installation of the timing belt and water pump.
+2. Attempt to start the engine immediately after reassembly.
+3. Verify that the engine fails to start.
+
+_Procedure reported by [t1050]._
+
+<details><summary>Alternate procedure [t2000] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Loosen the front tire air pressure significantly to make working under the vehicle easier.
 2. [Partial] Use an adapter on the harmonic balancer bolt if the stock puller is too small.
 
-_Procedure reported by [t2000]._
+</details>
 
 <details><summary>Alternate procedure [t1100] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the entire timing cover to access internal components.
 2. Pull off the harmonic balancer or crank pulley.
@@ -76,12 +145,16 @@ _Procedure reported by [t2000]._
 
 <details><summary>Alternate procedure [t1555] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the timing belt.
 2. [Partial] Replace the water pump.
 
 </details>
 
 <details><summary>Alternate procedure [t1503] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install new bolts or studs on the water pump.
 
@@ -92,11 +165,26 @@ _Procedure reported by [t2000]._
 - Air tools [t2000]
 - [Partial] Harmonic balancer puller with custom adapter [t2000]
 - [Partial] Thread locker [t1503]
+- [Partial] Drill guide [t2054]
+- [Partial] Drill bits [t2054]
+- [Partial] Cutting oil or PB Blaster [t2054]
+- [Partial] Screw extractor set (e.g., SnapOn E1020) [t2054]
+- [Partial] Socket and hex nut [t2054]
+- Inspection mirror [t2054]
 
 ## Parts
 
 - Blue thread lock [t1503]
+- [Partial] Coolant [t1292]
+- Cylinder Head Gasket [t1323]
+- [Partial] Front crank seals [t1873]
+- Lower timing belt cover bolt with rubber washer: Dealer parts may be incorrect due to FSM drawing errors; verify position before ordering. [t2054]
 - New bolts/studs [t1503]
+- Timing Belt [t1292]
+- Timing Belt [t1323]
+- [Partial] Timing belt [t1873]
+- Timing Belt Tensioner [t1323]
+- Water Pump [t1323]
 
 ## Tips & gotchas
 
@@ -106,15 +194,41 @@ _Procedure reported by [t2000]._
 - [Partial] Use special tools for the balancer if available, but adapt with regular toolbox items if needed. [t1100]
 - Apply a dab of blue thread lock to secure fasteners. [t1503]
 - Ensure the bolt does not run into the shoulder (non-threaded portion) during installation. [t1503]
+- If the belt snaps on an interference engine, it can cause a hole in the block or bend internal components. [t1292]
+- DIY replacement takes approximately 6 hours for first-time attempts. [t1292]
+- Ensure cylinder head surfaces are checked for warpage during gasket replacement. [t1323]
+- Adjust idle speed and ignition timing after head gasket installation. [t1323]
+- [Partial] Consider replacing all drive belts and hoses at this time as preventative maintenance. [t1832]
+- Repairing seals while accessing the timing belt prevents contamination of the old belt. [t1873]
+- The vehicle has limited reserve oil capacity, making leak monitoring important. [t1873]
+- Ensure the extractor is not too large to avoid stripping the threads of the parent hole. [t2054]
+- Broken bolts deep in holes can dull drill bits quickly; monitor bit condition during drilling. [t2054]
+- Timing belts tend to stretch and become looser over time; they do not shrink to fit, so initial tension should account for this stretch. [t2126]
+- This method helps track which screw goes where during reassembly. [t1050]
+- [Partial] Ensure M6 bolts are tightened exactly equally to avoid uneven pressure during pulling. [t1050]
+- An impact wrench may be required to loosen the crankshaft bolt initially. [t1050]
+- [Partial] GMB pumps are noted to have mixed reliability reviews, while Aisin is a preferred alternative. [t1050]
 
 ## Common mistakes
 
 - Running bolts too deep into the unthreaded shoulder [t1503]
+- [Partial] Do not overlook carbon removal on cylinder heads before installing new gaskets. [t1323]
+- Attempting extraction with an EZ Out tool when the broken shaft is too far inside to engage effectively. [t2054]
+- [Partial] Installing timing belts too loose without accounting for the material's tendency to stretch rather than shrink. [t2126]
+- Uneven tightening of puller bolts can cause uneven pressure and tool slippage. [t1050]
+- Standard pullers may lack sufficient snout length to stay in existing divots on the bolt head. [t1050]
 
 ## Source attributions
 
-- **t1100**: Dj357, "Water pump replacement", 2024-07-10. https://www.xterranation.org/index.php?threads/water-pump-replacement.11222/
-- **t1503**: KChurch86, "Multiple codes pulled tonight", 2013-08-07. https://www.xterranation.org/index.php?threads/multiple-codes-pulled-tonight.3897/
+- **t1050**: "Starting a timing belt and water pump job", 2026-08-28. https://www.xterranation.org/index.php?threads/starting-a-timing-belt-and-water-pump-job.11707/
+- **t1100**: "Water pump replacement", 2024-07-10. https://www.xterranation.org/index.php?threads/water-pump-replacement.11222/
+- **t1292**: "Weird vibration and CEL?", 2015-07-06. https://www.xterranation.org/index.php?threads/weird-vibration-and-cel.7016/
+- **t1323**: "Diagnosing 3.3L VG33E issues - running out of ideas & $$ fast - SOS!", 2021-07-27. https://www.xterranation.org/index.php?threads/diagnosing-3-3l-vg33e-issues-running-out-of-ideas-fast-sos.10192/
+- **t1503**: "Multiple codes pulled tonight", 2013-08-07. https://www.xterranation.org/index.php?threads/multiple-codes-pulled-tonight.3897/
 - **t1555**: Will O'Brien, "Minon - VG33 Resurrection/rebuild", 2019-03-31. https://www.xterranation.org/index.php?threads/minon-vg33-resurrection-rebuild.8731/
-- **t2000**: Rhaas, "Timing Belt & water pump change", 2016-03-09. https://www.xterranation.org/index.php?threads/timing-belt-water-pump-change.7561/
+- **t1832**: "Granite4x2's 2004 build", 2013-04-02. https://www.xterranation.org/index.php?threads/granite4x2s-2004-build.3211/
+- **t1873**: "Oil leak", 2016-01-07. https://www.xterranation.org/index.php?threads/oil-leak.7432/
+- **t2000**: "Timing Belt & water pump change", 2016-03-09. https://www.xterranation.org/index.php?threads/timing-belt-water-pump-change.7561/
+- **t2054**: "Lower timing belt cover bolt snapped off inside block...too small for EZ Out?", 2015-05-17. https://www.xterranation.org/index.php?threads/lower-timing-belt-cover-bolt-snapped-off-inside-block-too-small-for-ez-out.6874/
+- **t2126**: "Bucking Under Heavy Load?", 2015-07-14. https://www.xterranation.org/index.php?threads/bucking-under-heavy-load.7035/
 

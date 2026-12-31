@@ -57,5 +57,5 @@ _Procedure reported by [t1065]._
 
 ## Source attributions
 
-- **t1065**: triangles, "How-To: Oil pan removal to fix oil leak at rear of oil pan that kills starters.", 2023-08-30. https://www.xterranation.org/index.php?threads/how-to-oil-pan-removal-to-fix-oil-leak-at-rear-of-oil-pan-that-kills-starters.11018/
+- **t1065**: relentless044, "How-To: Oil pan removal to fix oil leak at rear of oil pan that kills starters.", 2023-08-30. https://www.xterranation.org/index.php?threads/how-to-oil-pan-removal-to-fix-oil-leak-at-rear-of-oil-pan-that-kills-starters.11018/
 

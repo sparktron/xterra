@@ -24,7 +24,7 @@ verification:
   partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -56,5 +56,5 @@ verification:
 
 ## Source attributions
 
-- **t2277**: drbandkgb, "Avg your mpg's", 2011-12-05. https://www.xterranation.org/index.php?threads/avg-your-mpgs.498/
+- **t2277**: "Avg your mpg's", 2011-12-05. https://www.xterranation.org/index.php?threads/avg-your-mpgs.498/
 

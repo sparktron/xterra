@@ -47,5 +47,5 @@ The 2013 S trim lists a specific 'Gearbox' as standard equipment. [t800]
 
 ## Source attributions
 
-- **t800**: BigTim55, "Difference between 4x4 and 4x2 transmission", 2013-06-20. https://www.xterranation.org/index.php?threads/difference-between-4x4-and-4x2-transmission.3613/
+- **t800**: "Difference between 4x4 and 4x2 transmission", 2013-06-20. https://www.xterranation.org/index.php?threads/difference-between-4x4-and-4x2-transmission.3613/
 

@@ -8,7 +8,8 @@ applies_to:
   years: []
   trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 2WD
 shared_platform:
 - Frontier
 difficulty: null
@@ -18,19 +19,21 @@ parts: []
 sources:
 - t35
 - t681
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
 
 # Transfer case conversion and shifting
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -49,13 +52,8 @@ verification:
 
 _Procedure reported by [t681]._
 
-## Diagrams (links only)
-
-- http://www.clubfrontier.org/forums/f103/penski-sexy6chick-07-se-53031/ [t681]
-- http://www.clubfrontier.org/forums/f15/penski-4wheeldrive-81307/ [t681]
-
 ## Source attributions
 
-- **t35**: USMMA11NC, "How-to: Convert 2wd to 4x4", 2012-01-31. https://www.thenewx.org/threads/how-to-convert-2wd-to-4x4.50752/
-- **t681**: 05x4x4, "Atlas II", 2014-11-04. https://www.xterranation.org/index.php?threads/atlas-ii.6094/
+- **t35**: "How-to: Convert 2wd to 4x4", 2012-01-31. https://www.thenewx.org/threads/how-to-convert-2wd-to-4x4.50752/
+- **t681**: "Atlas II", 2014-11-04. https://www.xterranation.org/index.php?threads/atlas-ii.6094/
 

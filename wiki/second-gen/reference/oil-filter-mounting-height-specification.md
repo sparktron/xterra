@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -46,12 +46,7 @@ verification:
 
 _Procedure reported by [t91]._
 
-## Specifications
-
-- **Filter height**: 2/3 beyond contact [t91] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Source attributions
 
-- **t91**: westslope, "Stud oil cooler:  replace or clean up the thread?  PROBLEM SOLVED", 2024-03-16. https://www.xterranation.org/index.php?threads/stud-oil-cooler-replace-or-clean-up-the-thread-problem-solved.11145/
+- **t91**: "Stud oil cooler:  replace or clean up the thread?  PROBLEM SOLVED", 2024-03-16. https://www.xterranation.org/index.php?threads/stud-oil-cooler-replace-or-clean-up-the-thread-problem-solved.11145/
 

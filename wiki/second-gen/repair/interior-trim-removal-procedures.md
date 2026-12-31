@@ -12,18 +12,21 @@ applies_to:
 shared_platform: []
 difficulty: null
 est_time: null
-tools: []
+tools:
+- Pry tool
+- 10mm socket or wrench
 parts: []
 sources:
+- t624
 - t938
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 8
   pending_safety_values: 0
 ---
 -->
@@ -38,25 +41,57 @@ verification:
 
 Remove all plastic panels, interior lights, and push-pop handles located in the center. [t938]
 
+[Partial] Remove the door trim panel without damage by prying fasteners, releasing tabs, and removing three 10mm screws using pry tools. [t624]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Open the door fully and ensure the window is rolled up.
+2. Disconnect the negative terminal on the battery.
+3. Pry up gently with a tool to pop out the door lock and window button assembly.
+4. Disconnect the white connector from the button assembly.
+5. Insert hands into the hole where the lock trim was located near the latch.
+6. Depress the two internal tabs and pry outward gently with a tool to release the trim.
+7. Insert a pry tool into the notch on the top of the opposite side of the latch trim and pry it out.
+8. Press inward from the side and slightly upward while prying around the arm rest to release locking tabs.
+9. Remove three 10mm screws, noting that the stainless screw belongs near the latch.
+10. Pry outward gently at the small notch on the bottom of the door trim to pop the plastic fastener.
+11. Move the tool around the door perimeter until all fasteners are released.
+12. Pull the door trim away at the bottom and lift it upward to remove it completely.
+13. Inspect the white plastic cover around the inner door opening and avoid tearing it.
+
+_Procedure reported by [t624]._
+
+<details><summary>Alternate procedure [t938] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove all plastic panels from the front to back of the vehicle.
 2. [Partial] Take off interior lights and push-pop handles located in the center.
 
-_Procedure reported by [t938]._
+</details>
+
+## Tools
+
+- Pry tool [t624]
+- [Partial] 10mm socket or wrench [t624]
 
 ## Tips & gotchas
 
 - Have two people work together to handle the fabric safely without creasing it. [t938]
+- Reassembly is the reverse of removal. [t624]
+- [Partial] Apply blue Loctite to screws during reinstallation to prevent loosening. [t624]
+- If the white plastic cover must be removed, reinstall it using RTV sealant. [t624]
 
 ## Common mistakes
 
 - Pulling the headliner down too far and risking a permanent crease or tear. [t938]
 - Forgetting that some clips are hidden under roof cross members and can break if not pulled correctly. [t938]
+- Failing to disconnect the battery before working on power door lock or window switches may cause blown fuses or module damage. [t624]
 
 ## Source attributions
 
-- **t938**: mudchet, "Question: How to remove headliner?", 2013-09-10. https://www.xterranation.org/index.php?threads/question-how-to-remove-headliner.4055/
+- **t624**: "Remove the Door Trim", 2021-01-04. https://www.xterranation.org/index.php?threads/remove-the-door-trim.9859/
+- **t938**: "Question: How to remove headliner?", 2013-09-10. https://www.xterranation.org/index.php?threads/question-how-to-remove-headliner.4055/
 

@@ -7,8 +7,10 @@ category: mods
 applies_to:
   years:
   - 2002
-  trims:
+  - 2004
+  year_ranges:
   - 02-04
+  trims:
   - X
   - XE
   engine: []
@@ -48,23 +50,26 @@ sources:
 - t1457
 - t1482
 - t1811
+- t1832
 - t1850
 - t1852
 - t2233
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 25
+  partial_items: 50
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 11
   pending_safety_values: 0
 ---
 -->
 
 # Trim guide (XE, SE and S/C)
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -98,6 +103,12 @@ Leave the stock water temperature sensor in place and use its single wire for an
 
 Apply light coats of Plasti Dip and allow the final coat to dry completely before removing tape or peeling off excess. [t1811]
 
+[Partial] Remove exterior plastic trim pieces and apply Krylon Fusion satin black paint to restore faded plastics. [t1832]
+
+[Partial] Apply black bedliner coating to the Nissan logos and the front and rear door sill plates. [t1832]
+
+[Partial] Remove front seat upholstery, repair tears like those on the side bolster, and reupholster both driver and passenger seats for a matching appearance. [t1832]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -109,12 +120,16 @@ _Procedure reported by [t1457]._
 
 <details><summary>Alternate procedure [t1457] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the headliner completely from the ceiling.
 2. Scrub dried foam residue off the roof using an upholstery attachment on a shop vac or with a wire brush.
 
 </details>
 
 <details><summary>Alternate procedure [t2233] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the stock incandescent bulb from the climate control panel.
 2. [Partial] Select a T-Series instrument cluster LED bulb with 360-degree light dispersion.
@@ -123,12 +138,16 @@ _Procedure reported by [t1457]._
 
 <details><summary>Alternate procedure [t1226] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the original seat from the vehicle.
 2. [Partial] Inspect the replacement SE seat pan to ensure it matches the XE unit.
 
 </details>
 
 <details><summary>Alternate procedure [t1227] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Lay the vinyl flooring over the existing floor area.
 2. [Partial] Cut custom access holes for every component underneath.
@@ -137,12 +156,16 @@ _Procedure reported by [t1457]._
 
 <details><summary>Alternate procedure [t1482] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Apply a homemade long varnish to the headlight lens instead of using a standard UV coat.
 2. Mix spar urethane with boiled linseed oil and thin it down with mineral spirits.
 
 </details>
 
 <details><summary>Alternate procedure [t1482] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Polish the headlight lens using Mother's Mag & Aluminum Polish.
 2. Buff off the polish with an orbital buffer.
@@ -151,12 +174,16 @@ _Procedure reported by [t1457]._
 
 <details><summary>Alternate procedure [t1482] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Apply a Meguiar's Heavy Duty Headlight Restoration Kit to the lens.
 2. Skip using the UV coat supplied in the kit if you prefer.
 
 </details>
 
 <details><summary>Alternate procedure [t1482] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Apply Armor All Restoration Kit to the headlight lens.
 2. [Partial] Buff off with a cloth or similar method.
@@ -165,12 +192,16 @@ _Procedure reported by [t1457]._
 
 <details><summary>Alternate procedure [t1852] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Leave the stock water temperature sensor in place near the front of the engine block.
 2. Use the single-wire connection on that front sensor to feed a new aftermarket gauge.
 
 </details>
 
 <details><summary>Alternate procedure [t1313] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the broken fender plastic doohickey from all four corners.
 2. Decide whether to replace them with new parts or simply leave them off.
@@ -179,12 +210,25 @@ _Procedure reported by [t1457]._
 
 <details><summary>Alternate procedure [t1811] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Apply 3 to 4 light coats of Plasti Dip for best results.
 2. Allow the final coat to dry completely before removing tape or peeling off excess.
 
 </details>
 
+<details><summary>Alternate procedure [t1832] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Apply black bedliner coating to the Nissan logos.
+2. Apply black bedliner coating to the front and rear door sill plates.
+
+</details>
+
 <details><summary>Alternate procedure [t1482] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Apply Turtle Wax Restoration to the headlight lens.
 
@@ -229,6 +273,9 @@ _Procedure reported by [t1457]._
 - [Partial] Note that all four corners are typically broken simultaneously. [t1313]
 - Use a wider spray nozzle ($1.85) for more even coverage. [t1811]
 - [Partial] Rub lacquer thinner on scratched areas to smooth them out before adding another coat. [t1811]
+- This process restores faded plastics, making the vehicle appear new. [t1832]
+- The grille center trim bar can be painted with KY2 touch-up paint to match the body color. [t1832]
+- Reupholster both driver and passenger seats to ensure a matching appearance even if only one was damaged. [t1832]
 
 ## Common mistakes
 
@@ -241,24 +288,23 @@ _Procedure reported by [t1457]._
 
 ## Diagrams (links only)
 
-- [image: http://ecx.images-amazon.com/images/I/21Jjzjx3mPL._SL500_AA300_.jpg] [t1811]
-- [image: http://i969.photobucket.com/albums/ae172/xterror04/iowa/2012-06-26_18-06-37_93.jpg] [t1811]
-- http://i745.photobucket.com/albums/xx98/drewbentz/by0e_zps550b513a.jpg [t1850]
-- http://www.ebay.com/itm/Nissan-4843...ash=item4ae8b14b5a:g:EyEAAOxygPtSvD2M&vxp=mtr [t1850]
-- http://www.vleds.com/bulb-type/instrument-gauge-cluster/t3-t4-t5-neo-wedge.html [t2233]
-- https://hosting.photobucket.com/images/f325/Bayani2K6/0/dd88b0b9-8379-4421-9cb2-6e8ea1b8549b-original.jpg?width=590&height=370&fit=bounds [t1226]
-- https://www.stockinteriors.com/AutoCarpet.asp?Itemid=17952&ModelId=738 [t1227]
-- https://www.xterranation.org/data/attachments/17/17754-2ff74614e5a89ca4fa58bc4026db7213.jpg [t1313]
+- [Partial] http://ecx.images-amazon.com/images/I/21Jjzjx3mPL._SL500_AA300_.jpg [t1811]
+- [Partial] http://i745.photobucket.com/albums/xx98/drewbentz/by0e_zps550b513a.jpg [t1850]
+- [Partial] http://i969.photobucket.com/albums/ae172/xterror04/iowa/2012-06-26_18-06-37_93.jpg [t1811]
+- [Partial] http://www.vleds.com/bulb-type/instrument-gauge-cluster/t3-t4-t5-neo-wedge.html [t2233]
+- [Partial] https://hosting.photobucket.com/images/f325/Bayani2K6/0/dd88b0b9-8379-4421-9cb2-6e8ea1b8549b-original.jpg?width=590&height=370&fit=bounds [t1226]
+- [Partial] https://www.stockinteriors.com/AutoCarpet.asp?Itemid=17952&ModelId=738 [t1227]
 
 ## Source attributions
 
-- **t1226**: Hetzer, "2002 XE seat upgrade", 2019-06-30. https://www.xterranation.org/index.php?threads/2002-xe-seat-upgrade.8794/
-- **t1227**: Hetzer, "Replacing interior floor carpet", 2019-07-10. https://www.xterranation.org/index.php?threads/replacing-interior-floor-carpet.8800/
+- **t1226**: "2002 XE seat upgrade", 2019-06-30. https://www.xterranation.org/index.php?threads/2002-xe-seat-upgrade.8794/
+- **t1227**: "Replacing interior floor carpet", 2019-07-10. https://www.xterranation.org/index.php?threads/replacing-interior-floor-carpet.8800/
 - **t1313**: cbrianroll, "replace fender plastic doohickey?", 2021-07-17. https://www.xterranation.org/index.php?threads/replace-fender-plastic-doohickey.10174/
-- **t1457**: robcarync, "How to physically get the headliner out of the truck...", 2014-05-17. https://www.xterranation.org/index.php?threads/how-to-physically-get-the-headliner-out-of-the-truck.5364/
-- **t1482**: Slapdash Racing, "Diy Headlight Restoration - No More Cataracts!", 2020-11-19. https://www.xterranation.org/index.php?threads/diy-headlight-restoration-no-more-cataracts.9787/
-- **t1811**: xterror04, "Plasti Dip", 2012-06-26. https://www.xterranation.org/index.php?threads/plasti-dip.1866/
-- **t1850**: Prime, "How to: Replace Gen 1.5 Steering Wheel w/ Leathery Goodness", 2014-01-04. https://www.xterranation.org/index.php?threads/how-to-replace-gen-1-5-steering-wheel-w-leathery-goodness.4590/
-- **t1852**: Joey, "gauge installation", 2017-01-08. https://www.xterranation.org/index.php?threads/gauge-installation.7957/
-- **t2233**: Scott Peele, "Replacement LED's for climate control panel", 2014-07-07. https://www.xterranation.org/index.php?threads/replacement-leds-for-climate-control-panel.5630/
+- **t1457**: "How to physically get the headliner out of the truck...", 2014-05-17. https://www.xterranation.org/index.php?threads/how-to-physically-get-the-headliner-out-of-the-truck.5364/
+- **t1482**: "Diy Headlight Restoration - No More Cataracts!", 2020-11-19. https://www.xterranation.org/index.php?threads/diy-headlight-restoration-no-more-cataracts.9787/
+- **t1811**: "Plasti Dip", 2012-06-26. https://www.xterranation.org/index.php?threads/plasti-dip.1866/
+- **t1832**: "Granite4x2's 2004 build", 2013-04-02. https://www.xterranation.org/index.php?threads/granite4x2s-2004-build.3211/
+- **t1850**: "How to: Replace Gen 1.5 Steering Wheel w/ Leathery Goodness", 2014-01-04. https://www.xterranation.org/index.php?threads/how-to-replace-gen-1-5-steering-wheel-w-leathery-goodness.4590/
+- **t1852**: "gauge installation", 2017-01-08. https://www.xterranation.org/index.php?threads/gauge-installation.7957/
+- **t2233**: "Replacement LED's for climate control panel", 2014-07-07. https://www.xterranation.org/index.php?threads/replacement-leds-for-climate-control-panel.5630/
 

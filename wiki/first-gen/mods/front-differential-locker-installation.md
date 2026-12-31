@@ -28,8 +28,8 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 8
+  reviewed_items: 3
+  partial_items: 9
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -47,7 +47,7 @@ verification:
 
 [Partial] Remove the front differential, cut out old rubber bushings and metal sleeves if necessary, then install new ones. [t2125]
 
-Remove front crossmember and lift differential at an angle to insert bolts before swinging rear upward. [t2125]
+Raise the differential front end first at an angle so the front mount can be bolted, then swing the rear up and attach the crossmember; one installer managed this with the front crossmember still between the frame rails. [t2125]
 
 ## Procedure
 
@@ -62,6 +62,8 @@ Remove front crossmember and lift differential at an angle to insert bolts befor
 _Procedure reported by [t2125]._
 
 <details><summary>Alternate procedure [t2125] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the front differential from the vehicle.
 2. Cut out or remove old rubber bushings and metal sleeves if necessary.
@@ -95,5 +97,5 @@ _Procedure reported by [t2125]._
 
 ## Source attributions
 
-- **t2125**: robcarync, "How To:  Lokk and Drop Your Front Diff (Front Lokka and Diff Drop Bushings Install)", 2014-01-22. https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/
+- **t2125**: "How To:  Lokk and Drop Your Front Diff (Front Lokka and Diff Drop Bushings Install)", 2014-01-22. https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/
 

@@ -64,5 +64,5 @@ _Procedure reported by [t7]._
 
 ## Source attributions
 
-- **t7**: jedge99, "How-to: Air Conditioner Fix - PBR", 2013-12-22. https://www.thenewx.org/threads/how-to-air-conditioner-fix-pbr.30207/
+- **t7**: "How-to: Air Conditioner Fix - PBR", 2013-12-22. https://www.thenewx.org/threads/how-to-air-conditioner-fix-pbr.30207/
 

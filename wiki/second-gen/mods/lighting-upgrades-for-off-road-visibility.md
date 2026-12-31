@@ -17,10 +17,6 @@ tools: []
 parts:
 - name: B&M Light Bar
   oem_part_no: ''
-- name: Eagle Eye Lights (6" or 7")
-  oem_part_no: ''
-- name: HID Fog Lamps (7")
-  oem_part_no: ''
 - name: KC Daylighters (6")
   oem_part_no: ''
 - name: N.Y.X LED Light Bars
@@ -31,11 +27,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 6
+  partial_items: 5
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -62,14 +58,11 @@ _Procedure reported by [t1031]._
 ## Parts
 
 - [Partial] B&M Light Bar: Homebrew option from Xterra Performance [t1031]
-- [Partial] Eagle Eye Lights, 6" or 7": Available as individual units or sets of four [t1031]
-- HID Fog Lamps, 7": Self-contained housing, sold in pairs for ~$100 [t1031]
 - KC Daylighters, 6": 130W long range with yellow covers and rock guards available separately [t1031]
 - [Partial] N.Y.X LED Light Bars: Suggested for cheap 22-inch bars [t1031]
 
 ## Tips & gotchas
 
-- Combine individual lights with a homebrew or B&M bar to keep costs around $200. [t1031]
 - [Partial] Consider low-end LED bars if budget allows more than standard halogens. [t1031]
 - [Partial] Mounting 32-inch bars above the windshield, on the hood, or in the bumper mouth requires minimal work. [t1031]
 
@@ -79,5 +72,5 @@ _Procedure reported by [t1031]._
 
 ## Source attributions
 
-- **t1031**: newguy, "Off-road lights", 2014-12-02. https://www.xterranation.org/index.php?threads/off-road-lights.6202/
+- **t1031**: "Off-road lights", 2014-12-02. https://www.xterranation.org/index.php?threads/off-road-lights.6202/
 

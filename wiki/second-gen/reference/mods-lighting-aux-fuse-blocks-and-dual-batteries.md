@@ -7,7 +7,6 @@ category: reference
 applies_to:
   years: []
   trims:
-  - '2003'
   - PRO-4X
   - X
   engine: []
@@ -21,15 +20,7 @@ tools:
 - Small sewing pin
 - Paperclip
 parts:
-- name: 12/2 awg stranded cable
-  oem_part_no: ''
-- name: 80A circuit breaker
-  oem_part_no: ''
 - name: Auxiliary power box
-  oem_part_no: ''
-- name: Bussmann AMG-175 High Current Fuse
-  oem_part_no: ''
-- name: Mega/AMG 298 Series Bolt Down Holder
   oem_part_no: ''
 - name: Odyssey PC-1750
   oem_part_no: ''
@@ -37,11 +28,11 @@ parts:
   oem_part_no: ''
 - name: Optima Yellow Top
   oem_part_no: ''
-- name: Rubber grommet or cable gland
-  oem_part_no: ''
-- name: Sealed fuse box with relay kit
+- name: Optima Yellow Top
   oem_part_no: ''
 - name: Sears Die Hard Platinum (Group 65)
+  oem_part_no: ''
+- name: Sears Die Hard Platinum Group 65
   oem_part_no: ''
 sources:
 - t15
@@ -49,23 +40,24 @@ sources:
 - t157
 - t158
 - t282
-- t383
 - t923
 - t2947
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 2
-  partial_items: 34
+  partial_items: 56
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 14
+  withheld_items: 12
   pending_safety_values: 0
 ---
 -->
 
 # [mods] Lighting, aux fuse blocks and dual batteries
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -111,23 +103,13 @@ Connect the Metra 40-NI12 AM/FM antenna adapter. [t282]
 
 Follow package instructions to set up the Axxess ASWC steering wheel control adapter. [t282]
 
-Connect the Axxess AX-NIS24SWC-6V adapter for Aux In and Rear Camera. [t282]
+On nav-equipped units, the Axxess AX-NIS24SWC-6V adapter is the part listed for aux input and the rear camera. [t282]
 
 [Partial] Ensure the factory microphone receives 5V input in addition to signal wires. [t282]
 
 [Partial] Mount the factory microphone on top of the A pillar near the sunshade. [t282]
 
 [Partial] Verify the airbag light remains connected during dash removal to avoid needing a system reset. [t282]
-
-Install an 80A circuit breaker on the positive wire before it passes through the firewall. [t383]
-
-[Partial] Run a 4awg positive and matching 12/2 awg stranded negative ground wire from the battery. [t383]
-
-Install a Maxi/Mega bolt-down style fuse holder near the battery with a Bussmann AMG-175 High Current Fuse. [t383]
-
-Run two large gauge wires through the firewall to a sealed fuse box mounted in the cab. [t383]
-
-[Partial] Tap into the dash light circuit and use a T-tap connector with a factory grommet. [t383]
 
 [Partial] Choose between a spot beam pattern or flood pattern based on preference. [t923]
 
@@ -148,12 +130,16 @@ _Procedure reported by [t157]._
 
 <details><summary>Alternate procedure [t157] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Select a Single Pole, Single Throw (SPST) switch for simple on-off power control.
 2. Use a Double Pole, Single Throw (DPST) switch if isolating both live and neutral wires is required.
 
 </details>
 
 <details><summary>Alternate procedure [t157] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Choose a Push-to-Make (SPST Momentary) switch that returns to the normally open position when released.
 2. Select a Push-to-Break (SPST Momentary) switch that returns to the normally closed position when released.
@@ -162,12 +148,16 @@ _Procedure reported by [t157]._
 
 <details><summary>Alternate procedure [t157] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a Single Pole, Double Throw (SPDT) switch to control separate devices in two positions.
 2. Use the Center Off version of an SPDT for forward-off-reverse motor control.
 
 </details>
 
 <details><summary>Alternate procedure [t157] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a switch with independent upper and lower illumination pins for dash lighting integration.
 2. [Partial] Ensure the switch has separate ground pins if wiring two lights together, or use one shared pin.
@@ -176,12 +166,16 @@ _Procedure reported by [t157]._
 
 <details><summary>Alternate procedure [t157] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Use a 4-pin switch where the input pin also serves as power for an upper lamp.
 2. Wire a dual-illuminated switch with green on top (headlamp circuit) and red on bottom (switch active).
 
 </details>
 
 <details><summary>Alternate procedure [t157] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Source Carling Contura SPST switches from OTRATTW for specific electrical needs.
 2. [Partial] Grab extra jumpers to verify wiring logic before finalizing the installation.
@@ -190,12 +184,16 @@ _Procedure reported by [t157]._
 
 <details><summary>Alternate procedure [t282] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Match wires from the new head unit harness to the Metra adapter wires.
 2. Crimp or solder connections as necessary.
 
 </details>
 
 <details><summary>Alternate procedure [t282] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Plug RCA cables from the Metra harness into the back of a Rockford Fosgate head unit.
 2. [Partial] Leave speaker wires disconnected if using this setup.
@@ -204,26 +202,16 @@ _Procedure reported by [t157]._
 
 <details><summary>Alternate procedure [t282] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Use a small sewing pin or paperclip to extract three specific pins from the wiring harness for steering wheel controls.
 2. Push the target pin forward from the wire side and hold it.
 
 </details>
 
-<details><summary>Alternate procedure [t383] [Partial]</summary>
-
-1. Install a main breaker on the positive wire before it passes through the firewall.
-2. Connect this 80A breaker to trip if draw exceeds capacity, protecting the fuse block from overheating.
-
-</details>
-
-<details><summary>Alternate procedure [t383] [Partial]</summary>
-
-1. Run a 4awg positive wire from the battery to the main fuse block.
-2. [Partial] Route a matching negative ground wire alongside it.
-
-</details>
-
 <details><summary>Alternate procedure [t2947] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Ensure the engine bay has enough room for a large battery if planning to add a second unit.
 2. [Partial] Consider that adding a dual system may require side and top posts on both batteries.
@@ -232,11 +220,15 @@ _Procedure reported by [t157]._
 
 <details><summary>Alternate procedure [t17] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Identify the 'Ign relay' source for 12v power available when ignition is on or starting.
 
 </details>
 
 <details><summary>Alternate procedure [t158] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Plug the CB radio into an auxiliary power box located in the center console.
 
@@ -244,11 +236,15 @@ _Procedure reported by [t157]._
 
 <details><summary>Alternate procedure [t158] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Connect the CB radio directly to the battery for hot and cold wires.
 
 </details>
 
 <details><summary>Alternate procedure [t158] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Run a power line from the center console to feed an auxiliary box.
 
@@ -256,11 +252,15 @@ _Procedure reported by [t157]._
 
 <details><summary>Alternate procedure [t282] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Crimp or solder the extracted pins to appropriate connections on the head unit or ASWC adapter.
 
 </details>
 
 <details><summary>Alternate procedure [t282] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Connect the Fakra C Male to SMA Male adapter for GPS functionality.
 
@@ -268,11 +268,15 @@ _Procedure reported by [t157]._
 
 <details><summary>Alternate procedure [t282] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Connect the Metra 40-NI12 AM/FM antenna adapter.
 
 </details>
 
 <details><summary>Alternate procedure [t282] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Follow package instructions to set up the Axxess ASWC steering wheel control adapter.
 
@@ -280,11 +284,15 @@ _Procedure reported by [t157]._
 
 <details><summary>Alternate procedure [t282] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Connect the Axxess AX-NIS24SWC-6V adapter for Aux In and Rear Camera.
 
 </details>
 
 <details><summary>Alternate procedure [t282] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the factory microphone on top of the A pillar near the sunshade.
 
@@ -292,29 +300,15 @@ _Procedure reported by [t157]._
 
 <details><summary>Alternate procedure [t282] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Verify the airbag light remains connected during dash removal to avoid needing a system reset.
 
 </details>
 
-<details><summary>Alternate procedure [t383] [Partial]</summary>
-
-1. Install a Maxi/Mega bolt-down style fuse holder near the battery.
-
-</details>
-
-<details><summary>Alternate procedure [t383] [Partial]</summary>
-
-1. Run two large gauge wires (positive and negative) through the firewall to a sealed fuse box mounted in the cab.
-
-</details>
-
-<details><summary>Alternate procedure [t383] [Partial]</summary>
-
-1. [Partial] Tap into the dash light circuit to illuminate switch lights only when running.
-
-</details>
-
 <details><summary>Alternate procedure [t923] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Choose between a Spot beam pattern or Flood pattern based on preference.
 
@@ -322,11 +316,15 @@ _Procedure reported by [t157]._
 
 <details><summary>Alternate procedure [t2947] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Look for a side terminal on the main battery if powering just a winch.
 
 </details>
 
 <details><summary>Alternate procedure [t2947] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a battery size that fits the engine bay constraints.
 
@@ -341,29 +339,21 @@ _Procedure reported by [t157]._
 
 ## Parts
 
-- [Partial] 12/2 awg stranded cable [t383]
-- [Partial] 80A circuit breaker [t383]
 - Auxiliary power box [t158]
-- Bussmann AMG-175 High Current Fuse [t383]
-- Mega/AMG 298 Series Bolt Down Holder [t383]
 - Odyssey PC-1750: Unusual AGM sizes, military application standards [t2947]
 - [Partial] Odyssey Yellow Top: AGM deep discharge, military/commercial standards, 2-year warranty [t2947]
-- Optima Yellow Top: AGM deep discharge, good for winches; Best choice for winches alone [t2947]
-- Rubber grommet or cable gland [t383]
-- Sealed fuse box with relay kit [t383]
-- Sears Die Hard Platinum, Group 65: Same as Odyssey PC-1750 repackaged, gray case, ~$100 less than Odyssey; Repackaged Odyssey with gray case and ~4/8 year warranty [t2947]
+- Optima Yellow Top: AGM deep discharge, good for winches [t2947]
+- [Partial] Optima Yellow Top: Best choice for winches alone [t2947]
+- Sears Die Hard Platinum, Group 65: Same as Odyssey PC-1750 repackaged, gray case, ~$100 less than Odyssey [t2947]
+- Sears Die Hard Platinum Group 65: Repackaged Odyssey with gray case and ~4/8 year warranty [t2947]
 
 ## Specifications
 
 - **Factory mic voltage requirement**: 5V [t282] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Main fuse rating for inverter protection**: 175A [t383] (Claude-reviewed)
-  - Comparison: owner-reported value.
 - **Pin slot locations on harness**: 6, 15, and 16 [t282] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Steering control pins to extract**: 3 [t282] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Wire gauge for main run through firewall**: 4awg [t383] (Claude-reviewed)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -372,37 +362,29 @@ _Procedure reported by [t157]._
 - Note that this method may result in slight alternator hum if not squelched. [t158]
 - [Partial] This method is described as definitive with no further discussion needed compared to other options. [t158]
 - This setup is described as 'fine' until upgraded, but may transmit alternator noise if not squelched. [t158]
-- Use a separate relay box with its own fuses for individual lights and accessories. [t383]
-- Use stranded wire instead of solid wire to handle vibration. [t383]
-- [Partial] Choose a bolt-down style so you only replace the fuse itself if it blows. [t383]
-- [Partial] Mount the fuse box under the seat or outboard of the brake pedal if hood space is tight. [t383]
-- Use cable glands for waterproofing and strain relief. [t383]
-- [Partial] Use a T-tap connector rather than adding an extra fuse for signal wires. [t383]
-- Find a factory grommet near the passenger footwell wall to feed multiple 4 gauge wires through. [t383]
 - Optima has a dual post version but it is larger. [t2947]
 - Sears Platinum (Die Hard) offers a dual post version that appears larger than the Odyssey's. [t2947]
 
 ## Diagrams (links only)
 
-- [image: http://photos.oradat.com/xmaint/Zombie%20Lights/switch.jpg] [t157]
-- [image: http://www.semperx.com/images/gallery/funny-switch.jpg] [t157]
-- [image: http://www.semperx.com/images/gallery/swabc.gif] [t157]
-- [image: http://www.semperx.com/images/gallery/swpbrk.gif] [t157]
-- [image: http://www.semperx.com/images/gallery/swpush.gif] [t157]
-- [image: http://www.semperx.com/images/gallery/swspst.gif] [t157]
-- [image: http://www.semperx.com/images/gallery/swspst.jpg] [t157]
-- [image: http://www.semperx.com/images/gallery/toggle.jpg] [t157]
-- http://www.semperx.com/images/gallery/funny-switch.jpg [t15]
+- http://photos.oradat.com/xmaint/Zombie%20Lights/switch.jpg [t157]
+- [Partial] http://www.semperx.com/images/gallery/funny-switch.jpg [t15]
+- [Partial] http://www.semperx.com/images/gallery/funny-switch.jpg [t157]
+- http://www.semperx.com/images/gallery/swabc.gif [t157]
+- http://www.semperx.com/images/gallery/swpbrk.gif [t157]
+- http://www.semperx.com/images/gallery/swpush.gif [t157]
 - http://www.semperx.com/images/gallery/swspst.gif [t15]
+- http://www.semperx.com/images/gallery/swspst.gif [t157]
+- http://www.semperx.com/images/gallery/swspst.jpg [t157]
+- http://www.semperx.com/images/gallery/toggle.jpg [t157]
 
 ## Source attributions
 
 - **t15**: "Switches and You | Second Generation Nissan Xterra Forums". https://www.thenewx.org/threads/switches-and-you.43111/
-- **t17**: tnelson, "IPDM Fuse List", 2017-05-05. https://www.thenewx.org/threads/ipdm-fuse-list.266890/
-- **t157**: Oz_X, "Switches and You", 2012-03-20. https://www.xterranation.org/index.php?threads/switches-and-you.1269/
-- **t158**: Macland, "CB and antenna setup on a budget", 2013-02-10. https://www.xterranation.org/index.php?threads/cb-and-antenna-setup-on-a-budget.2971/
+- **t17**: "IPDM Fuse List", 2017-05-05. https://www.thenewx.org/threads/ipdm-fuse-list.266890/
+- **t157**: "Switches and You", 2012-03-20. https://www.xterranation.org/index.php?threads/switches-and-you.1269/
+- **t158**: "CB and antenna setup on a budget", 2013-02-10. https://www.xterranation.org/index.php?threads/cb-and-antenna-setup-on-a-budget.2971/
 - **t282**: meisanerd, "How To: Replace the 2015 Rockford Fosgate Nav unit", 2022-07-22. https://www.xterranation.org/index.php?threads/how-to-replace-the-2015-rockford-fosgate-nav-unit.10676/
-- **t383**: Sturmovik, "Need some tips and help with fuse/relay boxes", 2022-01-04. https://www.xterranation.org/index.php?threads/need-some-tips-and-help-with-fuse-relay-boxes.10449/
-- **t923**: RioDeColumbia, "LED cube light difference?", 2015-07-26. https://www.xterranation.org/index.php?threads/led-cube-light-difference.7070/
-- **t2947**: mudchet, "Battery recommendations", 2013-02-02. https://www.xterranation.org/index.php?threads/battery-recommendations.2925/
+- **t923**: "LED cube light difference?", 2015-07-26. https://www.xterranation.org/index.php?threads/led-cube-light-difference.7070/
+- **t2947**: "Battery recommendations", 2013-02-02. https://www.xterranation.org/index.php?threads/battery-recommendations.2925/
 

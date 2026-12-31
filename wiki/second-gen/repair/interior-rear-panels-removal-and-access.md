@@ -63,5 +63,5 @@ _Procedure reported by [t444]._
 
 ## Source attributions
 
-- **t444**: Dephep, "rear panels", 2014-02-13. https://www.xterranation.org/index.php?threads/rear-panels.4809/
+- **t444**: "rear panels", 2014-02-13. https://www.xterranation.org/index.php?threads/rear-panels.4809/
 

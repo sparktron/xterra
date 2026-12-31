@@ -24,7 +24,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
@@ -69,10 +69,10 @@ _Procedure reported by [t1037]._
 
 ## Diagrams (links only)
 
-- http://i2.wp.com/www.rockcrawler.com/wp-content/uploads/2014/01/VisionX-A-Pillar-Mount-Optimus-LED-Light.jpg [t1037]
-- http://img.tapatalk.com/d/13/07/12/eredupyg.jpg [t1037]
+- [Partial] http://i2.wp.com/www.rockcrawler.com/wp-content/uploads/2014/01/VisionX-A-Pillar-Mount-Optimus-LED-Light.jpg [t1037]
+- [Partial] http://img.tapatalk.com/d/13/07/12/eredupyg.jpg [t1037]
 
 ## Source attributions
 
-- **t1037**: 05x4x4, "A-pillar lights", 2013-07-11. https://www.xterranation.org/index.php?threads/a-pillar-lights.3771/
+- **t1037**: "A-pillar lights", 2013-07-11. https://www.xterranation.org/index.php?threads/a-pillar-lights.3771/
 

@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -53,9 +53,9 @@ _Procedure reported by [t1000]._
 
 ## Diagrams (links only)
 
-- http://forums.gpsreview.net/viewtopic.php?t=14460 [t1000]
+- [Partial] http://forums.gpsreview.net/viewtopic.php?t=14460 [t1000]
 
 ## Source attributions
 
-- **t1000**: J Everett, "DIY: HOW-TO modify the 05-08 Nissan GPS dock to fit a 14XX series NÃ¼vi", 2011-12-01. https://www.xterranation.org/index.php?threads/diy-how-to-modify-the-05-08-nissan-gps-dock-to-fit-a-14xx-series-n%C3%83%C2%BCvi.467/
+- **t1000**: "DIY: HOW-TO modify the 05-08 Nissan GPS dock to fit a 14XX series NÃ¼vi", 2011-12-01. https://www.xterranation.org/index.php?threads/diy-how-to-modify-the-05-08-nissan-gps-dock-to-fit-a-14xx-series-n%C3%83%C2%BCvi.467/
 

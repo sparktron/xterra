@@ -7,9 +7,9 @@ category: repair
 applies_to:
   years:
   - 2000
-  trims:
+  trims: []
+  engine:
   - V6
-  engine: []
   drivetrain: []
 shared_platform:
 - Frontier
@@ -44,5 +44,5 @@ verification:
 
 ## Source attributions
 
-- **t1904**: xterraminator, "Transfer Case replacement", 2014-12-31. https://www.xterranation.org/index.php?threads/transfer-case-replacement.6323/
+- **t1904**: "Transfer Case replacement", 2014-12-31. https://www.xterranation.org/index.php?threads/transfer-case-replacement.6323/
 

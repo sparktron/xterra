@@ -26,7 +26,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -41,12 +41,7 @@ verification:
 
 Nissan issues a Technical Service Bulletin to address the VIAS rattle. [t30]
 
-## Specifications
-
-- **TSB Number**: NTB05-015b [t30] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Source attributions
 
-- **t30**: Fresh Prince, "How-to: VIAS Rattle Fix", 2015-02-15. https://www.thenewx.org/threads/how-to-vias-rattle-fix.181130/
+- **t30**: "How-to: VIAS Rattle Fix", 2015-02-15. https://www.thenewx.org/threads/how-to-vias-rattle-fix.181130/
 

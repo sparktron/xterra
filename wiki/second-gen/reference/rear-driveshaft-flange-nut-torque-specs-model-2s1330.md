@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -32,29 +32,11 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
-
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
-[Partial] [Unverified value] Torque the rear driveshaft flange nut to 71 ft-lbs and replace it. [t73]
-
-[Partial] [Unverified value] Torque the rear driveshaft flange nut to 41 ft-lbs and replace it. [t73]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. [Partial] [Unverified value] Torque the rear driveshaft flange nut to 71 ft-lbs.
-
-_Procedure reported by [t73]._
-
-<details><summary>Alternate procedure [t73] [Partial]</summary>
-
-1. [Partial] [Unverified value] Torque the rear driveshaft flange nut to 41 ft-lbs.
-
-</details>
+_No verified summary yet._
 
 ## Tips & gotchas
 
@@ -62,5 +44,5 @@ _Procedure reported by [t73]._
 
 ## Source attributions
 
-- **t73**: Just a Hunter, "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
+- **t73**: "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
 

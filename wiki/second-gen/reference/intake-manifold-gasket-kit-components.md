@@ -22,7 +22,7 @@ parts:
 sources:
 - t67
 - t327
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
@@ -37,6 +37,8 @@ verification:
 -->
 
 # Intake manifold gasket kit components
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -57,6 +59,6 @@ The Fel-Pro kit includes an oblong gasket for the electric throttle control actu
 
 ## Source attributions
 
-- **t67**: TheFauxFox, "How-to: DIY Spark Plug and Intake Plenum Gasket Replacement", 2017-08-12. https://www.xterranation.org/index.php?threads/how-to-diy-spark-plug-and-intake-plenum-gasket-replacement.8203/
-- **t327**: outback97, "P0301 came back, could use some advice please", 2022-03-21. https://www.xterranation.org/index.php?threads/p0301-came-back-could-use-some-advice-please.10556/
+- **t67**: westslope, "How-to: DIY Spark Plug and Intake Plenum Gasket Replacement", 2017-08-12. https://www.xterranation.org/index.php?threads/how-to-diy-spark-plug-and-intake-plenum-gasket-replacement.8203/
+- **t327**: "P0301 came back, could use some advice please", 2022-03-21. https://www.xterranation.org/index.php?threads/p0301-came-back-could-use-some-advice-please.10556/
 

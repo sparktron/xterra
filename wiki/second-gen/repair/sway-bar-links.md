@@ -7,6 +7,7 @@ category: repair
 applies_to:
   years:
   - 2005
+  - 2011
   - 2015
   trims:
   - P4X
@@ -15,7 +16,7 @@ applies_to:
   drivetrain: []
 shared_platform:
 - Frontier
-difficulty: null
+difficulty: 4
 est_time: < 2 hours per arm
 tools:
 - Stiff wire brush
@@ -28,7 +29,6 @@ tools:
 - Emery cloth
 - 3/4 inch wrench
 - 17mm socket
-- Drilling hammer (3-4 lb)
 - Breaker bar
 - Cheater pipe
 - Needle-nose pliers
@@ -36,7 +36,6 @@ tools:
 - 22mm socket
 - Slide hammer
 - Seal puller (specifically one with two internal jaws)
-- 1-1/2 inch diameter hole saw (preferably 1-3/4 inches deep)
 - Corded or air drill with extra batteries
 - Goggles and gloves
 - Hand saw or Sawzall
@@ -50,12 +49,50 @@ tools:
 - Brake cleaner
 - Drill (1/2"-20 size implied)
 - Loctite or Locking nuts (optional)
+- Shallowest available socket
+- Extension bar
+- Ball joint press kit or hydraulic press
+- Snap ring pliers
+- Sockets and hammer
+- Pitman arm
+- Dremel tool
+- Grinder
+- Heat source
+- WD-40
+- Punch
+- Hammer
+- Grinder
+- Dremel tool
+- Heat source
+- WD-40
+- Reciprocating saw (Sawzall)
+- Hole saw
+- Hammer
+- Punch
+- Sawzall (reciprocating saw)
+- Hammer and punch
+- Press (for bushing removal)
+- Sawzall
+- Hole saw
+- Hammer
+- Punch
+- Box wrench
+- Jack
+- Torque wrench
 parts:
+- name: Bearing spacers
+  oem_part_no: BR-614x42
 - name: Custom Brake Line Bracket
   oem_part_no: ''
 - name: Delrin LCA Bushings
   oem_part_no: ''
 - name: Delrin LCA Bushings (PRG brand)
+  oem_part_no: ''
+- name: Delrin replacement bushings
+  oem_part_no: ''
+- name: Delrin washers
+  oem_part_no: ''
+- name: Delrin washers
   oem_part_no: ''
 - name: Extended Brake Lines
   oem_part_no: ''
@@ -63,30 +100,60 @@ parts:
   oem_part_no: ''
 - name: Febest Camber Bolt
   oem_part_no: 0229-004
+- name: FK AIN16T
+  oem_part_no: ''
+- name: KYB Gas-a-Just II rear shocks
+  oem_part_no: ''
+- name: Longer replacement studs
+  oem_part_no: ''
+- name: Lower control arms (LCA)
+  oem_part_no: ''
 - name: Nissan Cam Washer
   oem_part_no: 545591Z600
+- name: Nissan Lower Control Arms (LCA)
+  oem_part_no: ''
+- name: Nisstec 2-inch spacer and shackle kit
+  oem_part_no: ''
+- name: OME front and rear suspension kit
+  oem_part_no: ''
 - name: Pinion Seal
   oem_part_no: 38189-ZJ00A
+- name: PRG Frontier/Xterra REV-1 Rebuild Kit
+  oem_part_no: ''
+- name: Rear bearing (spherical)
+  oem_part_no: SB-10T
 - name: Self-Lube Bronze Race Ball Joint Linkage (Male Shank)
   oem_part_no: 6072K14/2
 - name: Self-Lube Bronze Race Ball Joint Rod End
   oem_part_no: 6072K34/2
 - name: SPC Upper Control Arm
   oem_part_no: ''
+- name: Top bushings (rubber)
+  oem_part_no: ''
+- name: WD40 silicone variant
+  oem_part_no: ''
 - name: Zip Ties
   oem_part_no: ''
 sources:
 - t119
+- t197
 - t270
 - t411
+- t493
 - t553
 - t559
+- t561
+- t562
 - t642
 - t754
 - t768
 - t811
+- t819
+- t821
 - t828
+- t830
 - t856
+- t896
 - t959
 - t996
 - t1022
@@ -94,11 +161,12 @@ confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 68
+  partial_items: 131
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 0
-  withheld_items: 15
+  - difficulty
+  unconfirmed_safety_values: 2
+  withheld_items: 56
   pending_safety_values: 0
 ---
 -->
@@ -106,6 +174,8 @@ verification:
 # Sway bar links and bushings
 
 > **Guide for this job:** [Sway bar links and bushings](../vehicle/guides/sway-bar-links.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -120,8 +190,6 @@ verification:
 [Partial] Remove the CV axle from the differential and use a two-jawed seal puller. [t754]
 
 [Partial] Install four Febest Camber Bolts and Nissan Cam Washers on the vehicle's lower control arms. [t642]
-
-Drill out stock bushings, saw through outer sleeves, then install Delrin LCA Bushings with copper anti-seize. [t270]
 
 Grease the outside of the Delrin LCA bushing sleeves with a good quality synthetic grease. [t270]
 
@@ -148,6 +216,34 @@ Grind down, re-weld with full penetration, then grind again for a flush surface.
 [Partial] Swap the upper control arm to an aftermarket unit with a ball joint instead of a uniball. [t559]
 
 [Partial] Replace sway bar links and bushings with Self-Lube Bronze Race Ball Joint Rod End and Linkage. [t996]
+
+[Partial] Investigates causes of rear instability and compression sounds following an OME and Deaver AAL installation, focusing on U-bolt torque sequences and lubrication. [t493]
+
+[Partial] Identifies worn spherical bearings in rear shocks by checking for zero play and listening for metal-on-metal clanking when the shock is detached at the top. This procedure addresses rattling over light chatter caused by seized or damaged bushings. [t562]
+
+[Partial] Describes a procedure for removing rear shocks when lower bolts are seized in the bushing, involving cutting, grinding, heating, and trimming shock skids to access components. [t562]
+
+[Partial] Replaces worn upper control arm spherical bearings with FK AIN16T units, recommended to replace both sides simultaneously due to correlated failure patterns. [t561]
+
+Shims the lower control arm in place using Delrin washers to block movement without full bushing replacement. [t821]
+
+[Partial] Identifies that the studs included with the Nisstec 2-inch spacer and shackle kit are too short to engage the thread for front bump stops, requiring replacement with longer studs. [t896]
+
+## Symptoms / When you need this
+
+- Inability to remove socket from bolt after loosening due to interference with the skid plate. [t197]
+- Rear wabbling while turning or driving through roundabouts [t493]
+- Spring compression sound heard during minor bumps [t493]
+- [Partial] Minor vibration at 35-40 mph speed [t493]
+- Rattle from the rear when driving over very light chatter [t562]
+- Metal clanking sound heard when pushing the shock up and down with it detached at the top [t562]
+- Clunking noise from driver side front upper control arm [t819]
+- Horrible squeaking sound [t819]
+- [Partial] Forward and backward movement from bushings on new or used LCAs [t821]
+- Wheel hammering on road surface with forceful pull to one side [t821]
+- Forward and backward movement from bushings [t821]
+- Worn out bushings allowing inner sleeve movement [t821]
+- Bump stop studs are too short to start the thread [t896]
 
 ## Procedure
 
@@ -177,6 +273,8 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t270] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Get a 1-1/2 inch diameter hole saw with a length of 1-3/4 inches.
 2. Wear safety goggles and gloves to protect against hot melted rubber.
 3. Drill out the center of each stock bushing using a corded, air, or battery-powered drill until two fully charged batteries are depleted.
@@ -192,6 +290,8 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t811] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Clean the spindle with a stiff wire brush using quick back-and-forth vibrating motions.
 2. Avoid brushing smooth mating surfaces designed to fit snugly against the wheel bearing hub assembly too aggressively.
 3. Soak critical rusted areas with gelled or liquid rust remover, then rinse thoroughly in lukewarm water and dry completely.
@@ -204,6 +304,8 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t642] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Check Parts Souq to see if they have the bolts in stock.
 2. [Partial] Buy four Febest Camber Bolts with part number 0229-004 for $6.95 each.
 3. Purchase four Nissan Camber Washers with part number 545591Z600 for $6.15 total.
@@ -214,6 +316,8 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t768] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the front UCA bolt.
 2. Pull the rear UCA bolt out as far as possible from its hole.
 3. Twist the entire UCA by pushing the front end inward to angle the rear bolt backward.
@@ -223,12 +327,16 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t856] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Undo the bottom bolt on the spindle that compresses the knuckle around the ball joint end.
 2. [Partial] Loosen and remove the nut from this bottom bolt.
 
 </details>
 
 <details><summary>Alternate procedure [t754] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the CV axle from the differential.
 2. Use a seal puller with two internal jaws to grip the old side seal inside the housing.
@@ -237,12 +345,16 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t119] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the companion flange to access the pinion seal.
 2. [Partial] Inspect for a secondary dust shield or seal behind the main pinion seal, noting it may be absent despite FSM diagrams.
 
 </details>
 
 <details><summary>Alternate procedure [t1022] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install adjustable camber bolts in place of the stock front control arm bolts.
 2. Perform a wheel alignment to adjust the new angles.
@@ -251,12 +363,16 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t411] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the factory rear differential cover.
 2. Clean the internal welds thoroughly using brake cleaner.
 
 </details>
 
 <details><summary>Alternate procedure [t411] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Grind down the outside of a leaking factory diff cover weld.
 2. Re-weld the area with full penetration to expose unmelted parts.
@@ -265,11 +381,15 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a rear sway bar relocation kit to prevent the shock from rubbing against the bar during full extension.
 
 </details>
 
 <details><summary>Alternate procedure [t559] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Keep the sway bar installed to manage rear droop.
 
@@ -277,11 +397,15 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t959] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Extend the front brake lines to accommodate increased suspension travel.
 
 </details>
 
 <details><summary>Alternate procedure [t959] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Fabricate a small bracket to lift the rear brake lines up.
 
@@ -299,7 +423,6 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 - [Partial] Emery cloth [t811]
 - [Partial] 3/4 inch wrench [t856]
 - [Partial] 17mm socket [t856]
-- Drilling hammer (3-4 lb) [t856]
 - [Partial] Breaker bar [t856]
 - [Partial] Cheater pipe [t856]
 - [Partial] Needle-nose pliers [t856]
@@ -307,7 +430,6 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 - [Partial] 22mm socket [t856]
 - Slide hammer [t754]
 - Seal puller (specifically one with two internal jaws) [t754]
-- [Partial] 1-1/2 inch diameter hole saw (preferably 1-3/4 inches deep) [t270]
 - [Partial] Corded or air drill with extra batteries [t270]
 - Goggles and gloves [t270]
 - Hand saw or Sawzall [t270]
@@ -321,20 +443,65 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 - Brake cleaner [t411]
 - [Partial] Drill (1/2"-20 size implied) [t996]
 - Loctite or Locking nuts (optional) [t996]
+- Shallowest available socket [t197]
+- Extension bar [t197]
+- Ball joint press kit or hydraulic press [t562]
+- Snap ring pliers [t562]
+- Sockets and hammer [t562]
+- Pitman arm [t562]
+- Dremel tool [t562]
+- Grinder [t562]
+- Heat source [t562]
+- [Partial] WD-40 [t562]
+- Punch [t562]
+- Hammer [t562]
+- Grinder [t562]
+- Dremel tool [t562]
+- Heat source [t562]
+- WD-40 [t562]
+- Reciprocating saw (Sawzall) [t821]
+- Hole saw [t821]
+- Hammer [t821]
+- Punch [t821]
+- Sawzall (reciprocating saw) [t821]
+- Hammer and punch [t821]
+- [Partial] Press (for bushing removal) [t821]
+- Sawzall [t821]
+- [Partial] Hole saw [t821]
+- Hammer [t821]
+- Punch [t821]
+- Box wrench [t830]
+- Jack [t830]
+- Torque wrench [t830]
 
 ## Parts
 
+- Bearing spacers (BR-614x42) [t562]
 - Custom Brake Line Bracket [t959]
 - Delrin LCA Bushings [t270]
 - [Partial] Delrin LCA Bushings, PRG brand: Features a loose-fitting sleeve that becomes snug after installation. [t270]
+- Delrin replacement bushings [t821]
+- Delrin washers [t821]
+- Delrin washers [t821]
 - [Partial] Extended Brake Lines [t959]
 - [Partial] Extended sway bar links: To increase length and prevent bottoming [t828]
 - Febest Camber Bolt (0229-004) [t642]
+- FK AIN16T [t561]
+- KYB Gas-a-Just II rear shocks: Approximately 1/4 inch longer than stock shocks [t830]
+- [Partial] Longer replacement studs: Required to allow thread engagement for bump stops [t896]
+- Lower control arms, LCA [t821]
 - [Partial] Nissan Cam Washer (545591Z600) [t642]
+- Nissan Lower Control Arms, LCA [t821]
+- [Partial] Nisstec 2-inch spacer and shackle kit: Includes bump stops with undersized studs [t896]
+- OME front and rear suspension kit [t493]
 - Pinion Seal (38189-ZJ00A) [t119]
+- PRG Frontier/Xterra REV-1 Rebuild Kit [t819]
+- [Partial] Rear bearing, spherical (SB-10T) [t562]
 - Self-Lube Bronze Race Ball Joint Linkage, Male Shank (6072K14/2) [t996]
 - Self-Lube Bronze Race Ball Joint Rod End (6072K34/2) [t996]
 - SPC Upper Control Arm: Features sealed ball joints for better alignment dialing [t559]
+- [Partial] Top bushings, rubber: May require bedding in period [t830]
+- WD40 silicone variant [t493]
 - Zip Ties [t959]
 
 ## Specifications
@@ -345,15 +512,13 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
   - Comparison: owner-reported value.
 - **Febest Bolt Part Number**: 0229-004 [t642] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Linkage Stud Thread Size**: 1/2"-20 RH Thrd Male Shank [t996] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Nissan Washer Part Number**: 545591Z600 [t642] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Rod End Thread Size**: 1/2"-20 RH Thrd Female Shank [t996] ([Partial] [Unverified] single report)
+- **Rear shock top nut**: 40 ft-lb [t830] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Set Total Cost**: $13.10 [t642] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Total Cost per Bolt**: $6.95 [t642] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Wheel lug nuts**: 100 ft-lb [t830] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -392,6 +557,31 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 - [Partial] Ensure good penetration on any re-welded areas to prevent future leaks. [t411]
 - Grind down again after welding to remove stress risers and create a flush surface. [t411]
 - [Partial] Ensure the substrate is clean before applying new welds. [t411]
+- Tighten the bolt slightly to free the socket before attempting to slide the skid down. [t197]
+- Ensure the bolt is not tightened too much, which would hinder later skid removal. [t197]
+- OME shocks are stiffer than OE, especially S, X, and SE packages, which may translate more road feel to the body. [t493]
+- Rubber bushings may creak if torqued at original ride height rather than under load with the lift installed. [t493]
+- [Partial] Stiff AAL components rubbing against softer stock springs can cause noise; lubricate connection ends. [t493]
+- U-bolts from Nisstec may require higher torque values than stock specifications for smaller U-bolts. [t493]
+- [Partial] Retorque U-bolts twice after driving to allow components to settle into position. [t493]
+- [Partial] Ensure vehicle weight is on the back axle when torquing U-bolts to prevent bushings from being stressed out of position. [t493]
+- [Partial] Apply anti-seize compound extensively to all components during reassembly to prevent future seizing. [t562]
+- Radflo uses FK bearings; the FK part number may be readable directly on the bearing itself for sourcing alternatives. [t562]
+- [Partial] Consider using a ball joint press kit or hydraulic press rather than just sockets and a hammer to avoid damaging parts. [t562]
+- [Partial] Removing the leaf springs is not strictly required but may be necessary depending on access constraints. [t562]
+- Lower shock mounts are surprisingly flimsy; handle them carefully to avoid weakening through excessive bending. [t562]
+- Replace both upper control arm bearings at the same time as they tend to fail close together. [t561]
+- FK AIN16T bearings are designed for a 1-inch bore setup, distinct from the 7/8-inch bore found on some PRG Xterra/Frontier UCA's. [t561]
+- Measure existing components before purchasing replacements to ensure compatibility. [t819]
+- Sourcing uniballs and heims individually is often more cost-effective than buying a full rebuild kit. [t819]
+- Use a hole saw to cut through the rubber if the inner sleeve cannot be removed by hand. [t821]
+- PRG Delrin bushings are recommended over Whiteline for easier installation. [t821]
+- If inner sleeves do not slide out by hand, use a hole saw to cut through the rubber. [t821]
+- [Partial] This option is faster than full bushing replacement. [t821]
+- If the inner sleeve is worn enough, it can be slid out by hand before cutting. [t821]
+- [Partial] Contact the manufacturer or supplier directly to source longer studs compatible with the kit. [t896]
+- Apply a thin coating of oil to top bushings to assist sliding. [t830]
+- Inspect top washers for dished shape, which may be standard stamped design. [t830]
 
 ## Common mistakes
 
@@ -405,6 +595,16 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 - Using antiseize directly on the outside of the Delrin bushings, as it contains abrasives that can wear down the material. [t270]
 - [Partial] Forgetting to grease the bushes which leads to noise after initial break-in. [t270]
 - Trying to remove the front bolt before pulling the rear one out first. [t768]
+- [Partial] Attempting to remove the socket without first backing out the bolt can cause binding against the skid plate. [t197]
+- [Partial] Torquing U-bolts without the vehicle weight on the back axle. [t493]
+- [Partial] Tightening one side of the shim plate farther than the other too soon, causing lateral pressure and a crooked plate. [t493]
+- [Partial] Torquing bolts too high initially without counting threads, leading to stretched threads or uneven tension. [t493]
+- Tightening one side farther than the other too soon, causing the plate to become crooked and press against bolts laterally instead of compressing the axle and leaf pack. [t493]
+- [Partial] Failing to apply anti-seize can result in bolts seizing within the bushing, requiring cutting tools for removal. [t562]
+- [Partial] Bending lower shock mounts back and forth excessively during bolt removal may weaken these flimsy components. [t562]
+- [Partial] Failing to remove the outer sleeve can significantly increase installation time. [t821]
+- Using Whiteline polyurethane bushings which can be difficult to install compared to Delrin. [t821]
+- Failing to replace nuts or top washers during shock installation. [t830]
 
 ## Diagrams (links only)
 
@@ -414,32 +614,48 @@ _Procedure reported by [t856]. Photos of this job are in the source: <https://ww
 - http://www.rockauto.com/catalog/moreinfo.php?pk=1057095&cc=1431467 [t1022]
 - https://i.imgur.com/5IlSvjr.jpg [t270]
 - https://i.imgur.com/BZve0jP.jpg [t270]
-- https://i.imgur.com/EOuU2HV.jpg [t270]
+- [Partial] https://i.imgur.com/EOuU2HV.jpg [t270]
 - https://i.imgur.com/Obf9HuC.jpg [t270]
 - https://i.imgur.com/Uildong.png [t642]
-- https://i.imgur.com/tK1i4VD.jpg [t856]
-- https://i.imgur.com/ytOqAOl.jpg [t856]
 - https://imgur.com/QdexEgN [t270]
-- https://www.xterranation.org/data/attachments/4/4472-5659ef29bb722d395f9510cc1b47dbe2.jpg [t856]
-- https://www.xterranation.org/data/attachments/4/4476-cf6128b1800b1ceeb9e099642b1b9d95.jpg [t856]
-- https://www.xterranation.org/data/attachments/8/8220-72497e084075a100dc2a81051b815dcb.jpg [t768]
-- https://www.xterranation.org/data/attachments/8/8221-7697392003392d05415a49f0976354e9.jpg [t768]
-- https://www.xterranation.org/data/attachments/8/8222-5254b9d92cb225ed3e49197bda38c567.jpg [t768]
+- [Partial] https://www.xterranation.org/data/attachments/14/14889-bae9066e9877e66b547a16cfb812db29.jpg [t493]
+- [Partial] https://www.xterranation.org/data/attachments/14/14890-d5808eb533668b968d4f8bfd77cc9b8a.jpg [t493]
+- [Partial] https://www.xterranation.org/data/attachments/14/14891-a3e379a01aa11cfa20a6a6cd6e65487e.jpg [t493]
+- [Partial] https://www.xterranation.org/data/attachments/14/14892-b145ec43b2cce2fafd88cd1cc2297c79.jpg [t493]
+- [Partial] https://www.xterranation.org/data/attachments/14/14893-56fb8db1537e766acd9a325435221fef.jpg [t493]
+- [Partial] https://www.xterranation.org/data/attachments/14/14894-6ef994142795fe662532ce5b4a20a4ff.jpg [t493]
+- [Partial] https://www.xterranation.org/data/attachments/14/14895-1085253400aca1ae497bf96864da671d.jpg [t493]
+- [Partial] https://www.xterranation.org/data/attachments/14/14896-ba503f87ef1933e0fce301bb8f699958.jpg [t493]
+- [Partial] https://www.xterranation.org/data/attachments/14/14897-e19a9f3f8bf53b03c43596355d5f6955.jpg [t493]
+- [Partial] https://www.xterranation.org/data/attachments/14/14898-c730592032bdbf41db1a052c1b5892b2.jpg [t493]
+- [Partial] https://www.xterranation.org/data/attachments/14/14902-a557a28e8eff603d1677c22d53f91310.jpg [t493]
+- [Partial] https://www.xterranation.org/data/attachments/14/14903-2bd26d7e63afd2259aa3a8b4f952dfcb.jpg [t493]
+- [Partial] https://www.xterranation.org/data/attachments/4/4472-5659ef29bb722d395f9510cc1b47dbe2.jpg [t856]
+- [Partial] https://www.xterranation.org/data/attachments/4/4476-cf6128b1800b1ceeb9e099642b1b9d95.jpg [t856]
+- [Partial] https://www.xterranation.org/data/attachments/8/8222-5254b9d92cb225ed3e49197bda38c567.jpg [t768]
 
 ## Source attributions
 
 - **t119**: KC!, "2015 Xterra P4X M226 Pinion Seal Replacement", 2026-05-02. https://www.xterranation.org/index.php?threads/2015-xterra-p4x-m226-pinion-seal-replacement.11532/
+- **t197**: "Modify Shrockworks Rad Skid For Easier Access / Removal?", 2019-12-23. https://www.xterranation.org/index.php?threads/modify-shrockworks-rad-skid-for-easier-access-removal.9278/
 - **t270**: JeffNJM3, "How To - Install Delrin Lca Bushings", 2020-02-16. https://www.xterranation.org/index.php?threads/how-to-install-delrin-lca-bushings.9384/
-- **t411**: Macland, "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
-- **t553**: scoyoc, "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
-- **t559**: TerryD, "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t411**: "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
+- **t493**: "Ome Suspension Kit With Deaver Aal", 2020-11-03. https://www.xterranation.org/index.php?threads/ome-suspension-kit-with-deaver-aal.9763/
+- **t553**: "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t559**: "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t561**: "PRG UCA Spherical Bearing Bolt & Spacers", 2021-05-11. https://www.xterranation.org/index.php?threads/prg-uca-spherical-bearing-bolt-spacers.10045/
+- **t562**: "Double checking - Is this a symptom of worn shock bushings?", 2021-04-19. https://www.xterranation.org/index.php?threads/double-checking-is-this-a-symptom-of-worn-shock-bushings.10022/
 - **t642**: General_Tarfun, "How-to: OEM Nissan-Style Cam Bolts", 2019-08-05. https://www.xterranation.org/index.php?threads/how-to-oem-nissan-style-cam-bolts.8917/
-- **t754**: westslope, "How not to remove and replace the front differential side seal", 2019-09-06. https://www.xterranation.org/index.php?threads/how-not-to-remove-and-replace-the-front-differential-side-seal.9061/
+- **t754**: "How not to remove and replace the front differential side seal", 2019-09-06. https://www.xterranation.org/index.php?threads/how-not-to-remove-and-replace-the-front-differential-side-seal.9061/
 - **t768**: ChillyX, "How to remove uca driver rear bolt without cutting", 2019-05-25. https://www.xterranation.org/index.php?threads/how-to-remove-uca-driver-rear-bolt-without-cutting.8768/
-- **t811**: outback97, "Remove Knuckle And Hub If Replacing Lca + Uca?  Lower Control Armageddon Complete", 2019-12-16. https://www.xterranation.org/index.php?threads/remove-knuckle-and-hub-if-replacing-lca-uca-lower-control-armageddon-complete.9265/
-- **t828**: jorge.alves.5015, "Clunk in front after lift?", 2016-04-19. https://www.xterranation.org/index.php?threads/clunk-in-front-after-lift.7624/
+- **t811**: "Remove Knuckle And Hub If Replacing Lca + Uca?  Lower Control Armageddon Complete", 2019-12-16. https://www.xterranation.org/index.php?threads/remove-knuckle-and-hub-if-replacing-lca-uca-lower-control-armageddon-complete.9265/
+- **t819**: "UCA clunking", 2019-08-29. https://www.xterranation.org/index.php?threads/uca-clunking.9036/
+- **t821**: "LCA bushings", 2019-08-23. https://www.xterranation.org/index.php?threads/lca-bushings.9016/
+- **t828**: "Clunk in front after lift?", 2016-04-19. https://www.xterranation.org/index.php?threads/clunk-in-front-after-lift.7624/
+- **t830**: "odd chunk going around corners - new shocks", 2019-03-25. https://www.xterranation.org/index.php?threads/odd-chunk-going-around-corners-new-shocks.8724/
 - **t856**: Rook, "How-to: Siezed Cam Bolt (and LCA) Removal and Reinstallation", 2012-03-14. https://www.xterranation.org/index.php?threads/how-to-siezed-cam-bolt-and-lca-removal-and-reinstallation.1214/
-- **t959**: on_that_rayray, "Lifting Question!", 2015-05-07. https://www.xterranation.org/index.php?threads/lifting-question.6836/
-- **t996**: gorillamel, "Gen 2: Build your own endlinks", 2012-12-10. https://www.xterranation.org/index.php?threads/gen-2-build-your-own-endlinks.2605/
-- **t1022**: 2011XTERROR, "2" spacer lift", 2014-07-25. https://www.xterranation.org/index.php?threads/2-spacer-lift.5711/
+- **t896**: Nathan949374, "Uca front bump stops", 2015-12-13. https://www.xterranation.org/index.php?threads/uca-front-bump-stops.7385/
+- **t959**: "Lifting Question!", 2015-05-07. https://www.xterranation.org/index.php?threads/lifting-question.6836/
+- **t996**: "Gen 2: Build your own endlinks", 2012-12-10. https://www.xterranation.org/index.php?threads/gen-2-build-your-own-endlinks.2605/
+- **t1022**: "2" spacer lift", 2014-07-25. https://www.xterranation.org/index.php?threads/2-spacer-lift.5711/
 

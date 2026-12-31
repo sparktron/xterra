@@ -38,5 +38,5 @@ Identify the vent control valve as a potential source of the error. [t12]
 
 ## Source attributions
 
-- **t12**: Muzikman, "2005+ Xterra OBD-II Codes", 2006-01-28. https://www.thenewx.org/threads/2005-xterra-obd-ii-codes.2393/
+- **t12**: "2005+ Xterra OBD-II Codes", 2006-01-28. https://www.thenewx.org/threads/2005-xterra-obd-ii-codes.2393/
 

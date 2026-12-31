@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 0
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -32,21 +32,11 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
-
 ## Summary
 
 Select bolts rated as grade 8. [t1008]
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Select bolts rated as grade 8.
-
-_Procedure reported by [t1008]._
-
 ## Source attributions
 
-- **t1008**: rolling rock, "Rough country basic 2.5" lift, thoughts?", 2014-01-19. https://www.xterranation.org/index.php?threads/rough-country-basic-2-5-lift-thoughts.4658/
+- **t1008**: "Rough country basic 2.5" lift, thoughts?", 2014-01-19. https://www.xterranation.org/index.php?threads/rough-country-basic-2-5-lift-thoughts.4658/
 

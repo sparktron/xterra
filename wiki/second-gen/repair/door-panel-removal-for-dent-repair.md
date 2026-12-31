@@ -59,5 +59,5 @@ _Procedure reported by [t454]._
 
 ## Source attributions
 
-- **t454**: dhyde79, "HELP!!! (need rear door panel off to fix a dent)", 2012-05-14. https://www.xterranation.org/index.php?threads/help-need-rear-door-panel-off-to-fix-a-dent.1583/
+- **t454**: "HELP!!! (need rear door panel off to fix a dent)", 2012-05-14. https://www.xterranation.org/index.php?threads/help-need-rear-door-panel-off-to-fix-a-dent.1583/
 

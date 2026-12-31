@@ -5,7 +5,10 @@ title: '[mods] Lighting and auxiliary wiring'
 generation: first-gen
 category: reference
 applies_to:
-  years: []
+  years:
+  - 2002
+  - 2003
+  - 2004
   trims: []
   engine: []
   drivetrain: []
@@ -13,17 +16,38 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: Brown wire
+  oem_part_no: ''
+- name: Green wire
+  oem_part_no: ''
+- name: Ground bolt
+  oem_part_no: ''
+- name: Lime wire with Red stripe (L/R)
+  oem_part_no: ''
+- name: Red wire with Black stripe
+  oem_part_no: ''
+- name: Red wire with Blue stripe (R/B)
+  oem_part_no: ''
+- name: White wire
+  oem_part_no: ''
+- name: Yellow wire
+  oem_part_no: ''
 sources:
+- t1156
 - t1619
+- t1956
+- t2232
+- t2334
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
-  partial_fields: []
+  partial_items: 12
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 9
   pending_safety_values: 0
 ---
 -->
@@ -38,12 +62,48 @@ verification:
 
 [Partial] Install fog lights, add light tabs under the hoop for bars, and ensure side markers align. [t1619]
 
+Defines the wire colors and functions for a standard 4-flat trailer connector, noting that brake and turn signals share wires. [t1956]
+
+Identifies the specific location of a 10mm ground bolt for electrical connections, situated under the lower trim in the trunk area. [t1956]
+
+Describes blue tap splices found on fog light wiring as devices used to bridge signals from the existing harness to new destinations, often indicating previous owner modifications. [t1156]
+
+Divide total watts by 12 volts to determine amperage, then verify wiring, switches, and relays handle the calculated load. [t2334]
+
+## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Divide the total power in watts by 12 volts to determine the current draw in amps.
+2. Verify that wiring, switches, and relays are rated to handle the calculated amperage.
+
+_Procedure reported by [t2334]._
+
+## Parts
+
+- [Partial] Brown wire [t1956]
+- [Partial] Green wire [t1956]
+- [Partial] Ground bolt [t1956]
+- [Partial] Lime wire with Red stripe, L/R [t2232]
+- Red wire with Black stripe [t2232]
+- Red wire with Blue stripe, R/B [t2232]
+- [Partial] White wire [t1956]
+- [Partial] Yellow wire [t1956]
+
 ## Tips & gotchas
 
 - [Partial] Add light tabs underneath the hoop for mounting 8-inch Hella or LED bars. [t1619]
 - [Partial] Ensure side marker lights align with custom touches on the bumper sides. [t1619]
+- [Partial] The 4-flat wiring lacks a dedicated brake signal, making it unsuitable for a standalone third brake light without additional logic. [t1956]
+- On the passenger side, pull the lower trim to find the bolt approximately 1.5" up from the bottom where the metal turns for the back. [t1956]
+- [Partial] LED lights consume very little amperage compared to other lighting types. [t2334]
+- The stock alternator is sufficient for most lighting setups unless the total load becomes excessive. [t2334]
 
 ## Source attributions
 
-- **t1619**: Xterraforce, "RLC Welding and Fabrication", 2011-10-31. https://www.xterranation.org/index.php?threads/rlc-welding-and-fabrication.140/
+- **t1156**: "Total confusion on fog light wiring", 2025-03-24. https://www.xterranation.org/index.php?threads/total-confusion-on-fog-light-wiring.11328/
+- **t1619**: "RLC Welding and Fabrication", 2011-10-31. https://www.xterranation.org/index.php?threads/rlc-welding-and-fabrication.140/
+- **t1956**: "Aftermarket third brake light", 2015-10-06. https://www.xterranation.org/index.php?threads/aftermarket-third-brake-light.7250/
+- **t2232**: "Fog Light overide?", 2014-08-02. https://www.xterranation.org/index.php?threads/fog-light-overide.5744/
+- **t2334**: "Can I use both fog lights?", 2014-03-24. https://www.xterranation.org/index.php?threads/can-i-use-both-fog-lights.5037/
 

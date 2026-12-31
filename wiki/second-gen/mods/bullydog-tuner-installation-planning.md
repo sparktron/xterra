@@ -23,7 +23,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -36,7 +36,7 @@ verification:
 
 ## Summary
 
-Connect a BullyDog performance tuner to the engine. [t797]
+_No verified summary yet._
 
 ## Procedure
 
@@ -48,5 +48,5 @@ _Procedure reported by [t797]._
 
 ## Source attributions
 
-- **t797**: 05x4x4, "Blew up my front end", 2014-02-16. https://www.xterranation.org/index.php?threads/blew-up-my-front-end.4828/
+- **t797**: "Blew up my front end", 2014-02-16. https://www.xterranation.org/index.php?threads/blew-up-my-front-end.4828/
 

@@ -5,28 +5,46 @@ title: Transmission and transfer case problems
 generation: first-gen
 category: diagnostics
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2000
+  - 2002
+  trims:
+  - SE
   engine: []
   drivetrain: []
 shared_platform: []
 difficulty: null
 est_time: null
-tools: []
+tools:
+- Code reader
+- Replacement relay
+- Scan tool for clearing codes
 parts:
+- name: Duralast HVAC Blower Motor Relay
+  oem_part_no: '20228'
+- name: Output shaft speed sensor
+  oem_part_no: sn7152
 - name: Valvoline Max Life ATF
   oem_part_no: ''
 sources:
+- t1057
+- t1114
 - t1347
+- t1353
+- t1578
+- t1870
+- t2059
 - t2127
-confidence: community-consensus
+- t2197
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
-  partial_fields: []
+  partial_items: 22
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 22
   pending_safety_values: 0
 ---
 -->
@@ -34,6 +52,8 @@ verification:
 # Transmission and transfer case problems
 
 > **Guide for this job:** [Transmission and transfer case problems](../vehicle/guides/transmission-transfer-case-issues.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -43,32 +63,122 @@ Compare the input shaft of a known good transmission to the suspect unit, then i
 
 [Partial] Drain the transmission fluid completely, then fill it with Valvoline Max Life ATF. [t1347]
 
+[Partial] Resolve P1706 code caused by faulty Park/Neutral Position relay using Duralast HVAC Blower Motor Relay 20228. [t1114]
+
+[Partial] Diagnose P0720 output shaft speed sensor circuit faults by inspecting the sn7152 sensor, intake manifold grounds, and passenger wheel well pigtail connector. [t1353]
+
+Source the P0744 TCC solenoid part, which costs $415 at the dealer. [t2059]
+
+A used TCM from the same model year with identical engine and transmission is plug-and-play without requiring reprogramming. [t1057]
+
+Diagnose inability to shift into lower gears by inspecting the transmission linkage under the vehicle for wear or foreign object blockage. [t1870]
+
+## Symptoms / When you need this
+
+- Service engine light with code P1706 [t1114]
+- Vehicle fails to start in gear (Park or Neutral required) [t1114]
+- Gear selector feels loose and misaligned [t1114]
+- Gear selector feels loose [t1114]
+- Selector does not line up perfectly with selected gear [t1114]
+- Accidental shifting into neutral when bumped [t1114]
+- Service Engine Soon light illuminated [t1353]
+- Trouble code P0720 present [t1353]
+- [Partial] Clunking noise from inside the bell housing when stationary and stepping on the gas [t1578]
+- [Partial] Noise disappears once the vehicle starts moving [t1578]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Drive the vehicle to verify that Park, Reverse, Neutral, and Drive functions operate correctly.
+2. Confirm that the shifter cannot move past the Drive position into 2 or 1 gears.
+3. Position yourself under the truck to visually inspect the transmission linkage assembly.
+4. Check for worn components on the linkage mechanism.
+5. [Partial] Look for foreign objects such as mud, debris, or organic matter blocking the linkage movement.
+
+_Procedure reported by [t1870]._
+
+<details><summary>Alternate procedure [t2127] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Compare the input shaft of a known good transmission to the suspect unit.
 2. [Partial] Inspect the material composition of both shafts.
 
-_Procedure reported by [t2127]._
+</details>
 
 <details><summary>Alternate procedure [t1347] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Drain the transmission fluid completely.
 2. [Partial] Fill it with Valvoline Max Life ATF until full.
 
 </details>
 
+<details><summary>Alternate procedure [t1057] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Clear diagnostic codes on both the vehicle and the scanner.
+2. [Partial] Inspect transmission wiring for faults and check for blown fuses supplying power to the TCM.
+
+</details>
+
+## Tools
+
+- Code reader [t1114]
+- Replacement relay [t1114]
+- [Partial] Scan tool for clearing codes [t1353]
+
 ## Parts
 
+- Duralast HVAC Blower Motor Relay (20228) [t1114]
+- Output shaft speed sensor (sn7152) [t1353]
 - Valvoline Max Life ATF [t1347]
+
+## Specifications
+
+- **Part Cost (Dealer)**: $415 [t2059] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble Code**: P0744 [t2059] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - Allow time for the new fluid to circulate and mix with what remains in the transmission. [t1347]
+- A jumper wire in place of the relay indicates a previous workaround to bypass a suspected failure. [t1114]
+- [Partial] If the linkage moves correctly with the shifter, the issue is likely internal to the shifter body rather than the transmission cable. [t1114]
+- [Partial] Sensor grounds to the top of the intake manifold. [t1353]
+- Inspect lower pigtail connector in the passenger wheel well area for loose connections. [t1353]
+- The issue may not be related to tire balance or alignment if the vehicle holds steady at certain speeds without continuous shaking. [t2197]
+- [Partial] Previous radiator leaks should be monitored, though they may not currently be active. [t2197]
+- A used TCM from the same model year with identical engine and transmission is plug-and-play without requiring reprogramming. [t1057]
+- Codes may persist after TCM replacement if the root cause is faulty wiring or a blown fuse rather than the module itself. [t1057]
+- Symptoms of transmission power loss include the vehicle being stuck in one gear, sluggish starts, and high RPMs at higher speeds. [t1057]
+- Consider replacing both the flex plate and torque converter simultaneously if dropping the transmission to avoid repeating the job. [t1578]
+- [Partial] Consider recent maintenance work, such as exhaust system removal, which may have introduced debris into the undercarriage area. [t1870]
+
+## Common mistakes
+
+- [Partial] Overlooking the lower pigtail connector in the passenger wheel well. [t1353]
+- [Partial] Do not assume an internal transmission failure if external linkage is obstructed by mud or debris. [t1870]
+
+## Diagrams (links only)
+
+- [Partial] http://parts.nissanusa.com/nissanpa...eid=14&groupid=F&sectionid=311&partcode=31100 [t1578]
+- [Partial] http://www.makcotransmissionparts.com/TC-DA31L.html [t1578]
+- [Partial] http://www.trafficlinesinc.com/pictures/rumble_strip.jpg [t2197]
 
 ## Source attributions
 
-- **t1347**: Turbo6, "shifting weird after new tire install", 2019-08-17. https://www.xterranation.org/index.php?threads/shifting-weird-after-new-tire-install.8994/
-- **t2127**: nail_it_95, "Automatic transmission interchange", 2015-05-28. https://www.xterranation.org/index.php?threads/automatic-transmission-interchange.6906/
+- **t1057**: "TCM plug and play", 2024-12-18. https://www.xterranation.org/index.php?threads/tcm-plug-and-play.11283/
+- **t1114**: "P 1706 question", 2026-02-19. https://www.xterranation.org/index.php?threads/p-1706-question.11503/
+- **t1347**: "shifting weird after new tire install", 2019-08-17. https://www.xterranation.org/index.php?threads/shifting-weird-after-new-tire-install.8994/
+- **t1353**: "Output shaft speed sensor", 2018-10-18. https://www.xterranation.org/index.php?threads/output-shaft-speed-sensor.8584/
+- **t1578**: Nissan3161, "Torque converter question", 2016-02-07. https://www.xterranation.org/index.php?threads/torque-converter-question.7499/
+- **t1870**: "Shifter Problem", 2016-04-19. https://www.xterranation.org/index.php?threads/shifter-problem.7625/
+- **t2059**: "Tcc code", 2014-01-23. https://www.xterranation.org/index.php?threads/tcc-code.4687/
+- **t2127**: "Automatic transmission interchange", 2015-05-28. https://www.xterranation.org/index.php?threads/automatic-transmission-interchange.6906/
+- **t2197**: "Are you ready to rumble!!!!?", 2012-06-06. https://www.xterranation.org/index.php?threads/are-you-ready-to-rumble.1748/
 

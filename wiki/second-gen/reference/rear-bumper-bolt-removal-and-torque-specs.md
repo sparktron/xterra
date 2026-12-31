@@ -65,5 +65,5 @@ _Procedure reported by [t994]._
 
 ## Source attributions
 
-- **t994**: darkknight, "Trouble with Rear Bumper Bolts", 2012-12-26. https://www.xterranation.org/index.php?threads/trouble-with-rear-bumper-bolts.2684/
+- **t994**: "Trouble with Rear Bumper Bolts", 2012-12-26. https://www.xterranation.org/index.php?threads/trouble-with-rear-bumper-bolts.2684/
 

@@ -23,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -53,5 +53,5 @@ _Procedure reported by [t5]._
 
 ## Source attributions
 
-- **t5**: RamTest, "Torn Oil Hose during Timing Chain Guide Job", 2025-05-30. https://www.thenewx.org/threads/torn-oil-hose-during-timing-chain-guide-job.291789/
+- **t5**: "Torn Oil Hose during Timing Chain Guide Job", 2025-05-30. https://www.thenewx.org/threads/torn-oil-hose-during-timing-chain-guide-job.291789/
 

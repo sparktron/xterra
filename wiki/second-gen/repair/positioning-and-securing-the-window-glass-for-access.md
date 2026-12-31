@@ -50,8 +50,8 @@ verification:
 
 ## Diagrams (links only)
 
-- [image: https://i.imgur.com/W4cdXsu.jpg] [t852]
-- [image: https://i.imgur.com/ytlpAdG.jpg] [t852]
+- https://i.imgur.com/W4cdXsu.jpg [t852]
+- https://i.imgur.com/ytlpAdG.jpg [t852]
 
 ## Source attributions
 

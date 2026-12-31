@@ -22,12 +22,12 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields:
   - est_time
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -60,12 +60,7 @@ Cut base first to cover angled tray area before turning over for stenciling afte
 
 - [Partial] Cutting angles on all four sides without enough sanding can prevent the top piece from sitting flush so the lid closes properly. [t935]
 
-## Diagrams (links only)
-
-- https://www.xterranation.org/data/attachments/0/894-ca997588b4ebdf709c42a703618d6c31.jpg [t935]
-- https://www.xterranation.org/data/attachments/0/896-232cb42cf45b3f3d35dd81e010f5230f.jpg [t935]
-
 ## Source attributions
 
-- **t935**: smplone, "Hidden Cargo / Tray Organizer", 2013-09-01. https://www.xterranation.org/index.php?threads/hidden-cargo-tray-organizer.4018/
+- **t935**: "Hidden Cargo / Tray Organizer", 2013-09-01. https://www.xterranation.org/index.php?threads/hidden-cargo-tray-organizer.4018/
 

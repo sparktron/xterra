@@ -48,5 +48,5 @@ _Procedure reported by [t706]._
 
 ## Source attributions
 
-- **t706**: xyoverland, "Puddle Lights/rock Lights Install Locations", 2020-07-29. https://www.xterranation.org/index.php?threads/puddle-lights-rock-lights-install-locations.9619/
+- **t706**: "Puddle Lights/rock Lights Install Locations", 2020-07-29. https://www.xterranation.org/index.php?threads/puddle-lights-rock-lights-install-locations.9619/
 

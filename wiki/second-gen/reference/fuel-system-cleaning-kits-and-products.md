@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -55,11 +55,15 @@ _Procedure reported by [t2949]._
 
 <details><summary>Alternate procedure [t2949] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Run a drip process through a vacuum line positioned as close to the throttle body as possible.
 
 </details>
 
 <details><summary>Alternate procedure [t2949] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Apply BG 44k cleaner to the system.
 
@@ -73,14 +77,8 @@ _Procedure reported by [t2949]._
   - Comparison: owner-reported value.
 - **BG 3-part kit part number**: bg-k2901 [t2949] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Recommended service interval**: every 6 months [t2949] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
-## Diagrams (links only)
-
-- http://3mauto.com/3m-fuel-system-tune-up-kit-39089.html [t2949]
 
 ## Source attributions
 
-- **t2949**: Macland, "Fuel System Cleaning", 2015-09-21. https://www.xterranation.org/index.php?threads/fuel-system-cleaning.7201/
+- **t2949**: "Fuel System Cleaning", 2015-09-21. https://www.xterranation.org/index.php?threads/fuel-system-cleaning.7201/
 

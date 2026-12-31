@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -38,19 +38,12 @@ verification:
 
 [Partial] Stock tire size is 265/65R17 with a tread depth of 17/32 inches. [t620]
 
-## Specifications
-
-- **Stock tire size**: 265/65R17 [t620] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tread depth original (Falken)**: 17/32 inches [t620] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/0/796-702f7683e2fd78a803b296242038a84c.jpg [t620]
-- https://www.xterranation.org/data/attachments/0/797-4b4a5335e2869fab95ecaecc17cd78a6.jpg [t620]
+- [Partial] https://www.xterranation.org/data/attachments/0/796-702f7683e2fd78a803b296242038a84c.jpg [t620]
+- [Partial] https://www.xterranation.org/data/attachments/0/797-4b4a5335e2869fab95ecaecc17cd78a6.jpg [t620]
 
 ## Source attributions
 
-- **t620**: xterror04, "Tires for my pathfinder", 2013-07-05. https://www.xterranation.org/index.php?threads/tires-for-my-pathfinder.3717/
+- **t620**: "Tires for my pathfinder", 2013-07-05. https://www.xterranation.org/index.php?threads/tires-for-my-pathfinder.3717/
 

@@ -70,5 +70,5 @@ _Procedure reported by [t769]._
 
 ## Source attributions
 
-- **t769**: Deltaphi216, "How-to for 2005-11: Herculined Rocker Panels", 2011-11-18. https://www.xterranation.org/index.php?threads/how-to-for-2005-11-herculined-rocker-panels.387/
+- **t769**: "How-to for 2005-11: Herculined Rocker Panels", 2011-11-18. https://www.xterranation.org/index.php?threads/how-to-for-2005-11-herculined-rocker-panels.387/
 

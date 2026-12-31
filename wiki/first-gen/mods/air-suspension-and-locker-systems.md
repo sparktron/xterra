@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -54,10 +54,10 @@ _Procedure reported by [t2074]._
 
 ## Diagrams (links only)
 
-- http://img.tapatalk.com/d/13/06/16/e2e6uha4.jpg [t2074]
-- http://www.harborfreight.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/i/m/image_10675.jpg [t2074]
+- [Partial] http://img.tapatalk.com/d/13/06/16/e2e6uha4.jpg [t2074]
+- [Partial] http://www.harborfreight.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/i/m/image_10675.jpg [t2074]
 
 ## Source attributions
 
-- **t2074**: Prime, "Does anyone know how to fix an ARB air line?", 2013-06-15. https://www.xterranation.org/index.php?threads/does-anyone-know-how-to-fix-an-arb-air-line.3582/
+- **t2074**: "Does anyone know how to fix an ARB air line?", 2013-06-15. https://www.xterranation.org/index.php?threads/does-anyone-know-how-to-fix-an-arb-air-line.3582/
 

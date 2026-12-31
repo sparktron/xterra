@@ -52,5 +52,5 @@ _Procedure reported by [t3085]._
 
 ## Source attributions
 
-- **t3085**: Back2Baja, "Air Conditioning Stuck on in the Iowa Winter!!", 2014-12-19. https://www.xterranation.org/index.php?threads/air-conditioning-stuck-on-in-the-iowa-winter.6269/
+- **t3085**: "Air Conditioning Stuck on in the Iowa Winter!!", 2014-12-19. https://www.xterranation.org/index.php?threads/air-conditioning-stuck-on-in-the-iowa-winter.6269/
 

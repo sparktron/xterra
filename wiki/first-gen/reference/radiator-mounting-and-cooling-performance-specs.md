@@ -8,8 +8,7 @@ applies_to:
   years:
   - 2002
   - 2004
-  trims:
-  - NA
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -23,11 +22,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -42,14 +41,6 @@ verification:
 
 _No verified summary yet._
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Drain the radiator completely.
-
-_Procedure reported by [t1720]._
-
 ## Specifications
 
 - **Electric fan operation temp**: > 180° [t1720] ([Partial] [Unverified] single report)
@@ -61,5 +52,5 @@ _Procedure reported by [t1720]._
 
 ## Source attributions
 
-- **t1720**: xterror04, "Replacement Radiator", 2016-05-30. https://www.xterranation.org/index.php?threads/replacement-radiator.7666/
+- **t1720**: "Replacement Radiator", 2016-05-30. https://www.xterranation.org/index.php?threads/replacement-radiator.7666/
 

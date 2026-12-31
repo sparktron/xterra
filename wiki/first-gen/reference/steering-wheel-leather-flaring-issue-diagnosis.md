@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -36,7 +36,7 @@ verification:
 
 ## Summary
 
-Inspect the top of the steering wheel to identify if leather has given out. [t1231]
+One owner reports the steering wheel leather failed at the top and flared, so the wheel covering needed replacing. [t1231]
 
 ## Procedure
 
@@ -52,5 +52,5 @@ _Procedure reported by [t1231]._
 
 ## Source attributions
 
-- **t1231**: ddddddd, "Leather treatment/repair/replacement options?", 2014-02-18. https://www.xterranation.org/index.php?threads/leather-treatment-repair-replacement-options.4842/
+- **t1231**: "Leather treatment/repair/replacement options?", 2014-02-18. https://www.xterranation.org/index.php?threads/leather-treatment-repair-replacement-options.4842/
 

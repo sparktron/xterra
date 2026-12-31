@@ -22,10 +22,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -60,10 +60,9 @@ _Procedure reported by [t2940]._
 
 ## Diagrams (links only)
 
-- https://uploads.tapatalk-cdn.com/20170228/38b2b9c06b2e5de842b1091ba986f5bc.jpg [t2940]
-- https://uploads.tapatalk-cdn.com/20170228/975f5125bebf3fb0097e76ea58cf2e14.jpg [t2940]
+- [Partial] https://uploads.tapatalk-cdn.com/20170228/975f5125bebf3fb0097e76ea58cf2e14.jpg [t2940]
 
 ## Source attributions
 
-- **t2940**: njnewb, "Axe and shovel mount inside tailgate", 2017-02-27. https://www.xterranation.org/index.php?threads/axe-and-shovel-mount-inside-tailgate.8034/
+- **t2940**: "Axe and shovel mount inside tailgate", 2017-02-27. https://www.xterranation.org/index.php?threads/axe-and-shovel-mount-inside-tailgate.8034/
 

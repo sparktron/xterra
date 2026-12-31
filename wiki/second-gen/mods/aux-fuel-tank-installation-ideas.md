@@ -36,6 +36,8 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
+
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
@@ -53,7 +55,7 @@ _Procedure reported by [t870]._
 
 ## Parts
 
-- Auxiliary fuel tank: Preferably 15 gallons, lower profile around 10 inches high [t870]
+- [Unverified value] Auxiliary fuel tank: Preferably 15 gallons, lower profile around 10 inches high [t870]
 - [Partial] Fuel cell or rectangular/square tank: With side fill-up capability preferred [t870]
 
 ## Specifications
@@ -69,5 +71,5 @@ _Procedure reported by [t870]._
 
 ## Source attributions
 
-- **t870**: metzican, "Aux fuel tank", 2015-01-27. https://www.xterranation.org/index.php?threads/aux-fuel-tank.6436/
+- **t870**: "Aux fuel tank", 2015-01-27. https://www.xterranation.org/index.php?threads/aux-fuel-tank.6436/
 

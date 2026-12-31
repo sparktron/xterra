@@ -7,16 +7,23 @@ category: diagnostics
 applies_to:
   years:
   - 2005
+  - 2006
+  - 2007
   - 2008
+  - 2010
   - 2011
+  - 2012
+  - 2013
+  - 2014
   trims:
   - PRO-4X
   - S
+  - SE
   - X
   engine: []
   drivetrain: []
 shared_platform: []
-difficulty: null
+difficulty: 1
 est_time: null
 tools:
 - Multimeter
@@ -26,42 +33,116 @@ tools:
 - OBDLink MX+ scan tool
 - Bluetooth-enabled smartphone or tablet
 - Phone (for taking pictures)
+- Battery charger
+- Hair dryer
+- Code reader (e.g., ScanGauge)
+- Contact cleaner
+- Digital voltmeter
+- Bully Dog Pro GT Gas Tuner (PN-40410, 40415, 40417)
+- GPS device for speed verification
+- Nissan Consult 2 system (potential alternative)
+- Aluminum foil for shielding tests
 parts:
 - name: 5-pin relay
   oem_part_no: ''
+- name: ABS sensor wiring and plug
+  oem_part_no: ''
+- name: Air Filter
+  oem_part_no: ''
+- name: Bully Dog Pro GT Gas Tuner
+  oem_part_no: PN-40410, 40415, 40417
+- name: Crank Position Sensor
+  oem_part_no: ''
+- name: Curt custom 4-wire cable
+  oem_part_no: '55441'
+- name: Hose from valve cover to air intake tube
+  oem_part_no: ''
+- name: Hyper Tech in-line module
+  oem_part_no: ''
+- name: Intake Tube Boots
+  oem_part_no: ''
+- name: IPDM (Intelligent Power Distribution Module)
+  oem_part_no: ''
+- name: Mass Air Flow Sensor
+  oem_part_no: ''
+- name: O2 sensor
+  oem_part_no: ''
+- name: Rag
+  oem_part_no: ''
+- name: Relay JD1912
+  oem_part_no: ''
 - name: Rocker switch
   oem_part_no: ''
+- name: Sandpaper
+  oem_part_no: ''
+- name: Small hose on throttle body
+  oem_part_no: ''
+- name: Standard 4-pin flat trailer connector
+  oem_part_no: ''
 - name: Washer fluid
+  oem_part_no: ''
+- name: Wheel speed sensor retaining bolt
   oem_part_no: ''
 sources:
 - t7
 - t11
 - t18
 - t19
+- t64
+- t65
 - t77
+- t82
 - t102
+- t118
+- t129
+- t135
+- t159
+- t223
 - t269
 - t289
 - t300
+- t329
+- t331
+- t348
+- t351
+- t381
+- t390
+- t391
+- t392
+- t486
+- t508
 - t517
+- t650
 - t665
+- t675
+- t704
 - t710
+- t717
 - t753
 - t776
 - t793
+- t839
+- t845
+- t846
+- t908
+- t918
+- t971
 - t974
+- t979
 - t1040
 - t1042
+- t2952
 - t3085
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 2
-  partial_items: 45
+  reviewed_items: 5
+  partial_items: 153
   partial_fields:
   - applies_to
+  - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 14
+  withheld_items: 78
   pending_safety_values: 0
 ---
 -->
@@ -114,6 +195,101 @@ Inspect the ABS sensor wiring at the wheel hub plug connection for sheared wires
 
 Check engine bay wiring, inspect fuses and relays, then look at the radiator and air intake. [t1040]
 
+[Partial] Check battery voltage, charge it, clear P0301, idle briefly, and drive approximately 10 miles to address low voltage causing cylinder one misfire. [t392]
+
+[Partial] Confirms that most EFI engines require specific fuel pressure to start up. This diagnostic step involves checking voltage at the fuel pump when the key is on to rule out fuel delivery issues. [t331]
+
+Identifies a failing Intelligent Power Distribution Module (IPDM) as a cause for multiple unrelated dashboard lights ('Christmas tree') due to CANbus communication errors. Replacing the IPDM or checking power supply grounds can resolve phantom faults. [t351]
+
+[Partial] This procedure addresses a no-crank condition with intermittent electrical operation by inspecting and cleaning the battery negative terminal connection. It resolves issues where the terminal drifted or had dried acid preventing proper grounding. [t390]
+
+[Partial] This method clears an illuminated Vehicle Dynamic Control (VDC) off light that occurs after a battery disconnection. Driving the vehicle for a short distance at a moderate speed resets the system. [t390]
+
+Activate remote start by pressing the lock button three times, stop via brake pedal or repeating the sequence, then turn the key ON. [t391]
+
+[Partial] Identifies a faulty oxygen sensor caused by driving through deep water, resulting in intermittent power loss and check engine light activation. This procedure involves replacing the sensor and checking for remaining fluid contamination. [t650]
+
+[Partial] Identifies a lean condition causing rough low idle after the vehicle sits for 10 minutes by checking for trouble code P1283 and testing the Mass Air Flow sensor. [t129]
+
+[Partial] Visually inspect all vacuum hoses for damage or disconnection and perform a smoke test to confirm the absence of leaks. [t135]
+
+[Partial] Clean the throttle body and fuel injectors to resolve load hesitation caused by dirty components that do not trigger a Check Engine Light. [t135]
+
+[Partial] Diagnose TPMS sensor failures by scanning for trouble codes C1708 through C1724 using a BCM-capable scanner, swapping sensors, and forcing codes. [t223]
+
+[Partial] Investigates low idle RPM drops to 500-550 that recover to 700-750, potentially caused by oil from aftermarket K&N filters interfering with the Mass Air Flow sensor. Replacing the filter with a paper element and cleaning the MAF often resolves the issue. [t348]
+
+[Partial] Diagnoses a condition where the horn sounds when turning the ignition to accessory without cranking, caused by damaged insulation on an aftermarket light bar relay circuit. [t381]
+
+Identifies insufficient voltage at the OEM connector causing missing trailer running lights by measuring output with a digital voltmeter. [t704]
+
+Confirms that the Bully Dog Pro GT tuner does not correct speedometer readings based on tire size or gear ratios for Nissan vehicles, unlike its functionality for Ford, Chevrolet, and Jeep. Owners must rely on GPS verification or alternative modules for accurate speed display. [t717]
+
+[Partial] Hold the odometer button, turn the key to "on", and release when "test" displays to access dashboard self-diagnostic mode. [t846]
+
+[Partial] Identifies a faulty oxygen sensor caused by deep water exposure that triggers the check engine light, while noting persistent loud engine drone requiring further investigation. [t2952]
+
+[Partial] Identifies a short circuit within the IPDM as the cause of blown fuse 36 when front marker lights fail to operate. This procedure isolates the fault by disconnecting specific plugs while monitoring fuse integrity. [t908]
+
+Identifies reduced remote locking range during the 30-second shutdown period of computer-based aftermarket stereos. This diagnostic applies when owners experience short-range operation immediately after turning off the vehicle. [t845]
+
+[Partial] Identifies a failing starter motor as the cause of intermittent clicking without engine turnover. Replacing the starter resolves the issue when physical impact temporarily restores function. [t329]
+
+[Partial] Troubleshoot recurring flashing airbag light with no OBD II codes by disconnecting the battery, locating the module under center console cup holders, and swapping it with a known good unit. [t65]
+
+Investigates a no-crank issue occurring after dash removal for heater core service by checking fuses and steering column connections. [t82]
+
+Investigates a condition where the VDC indicator shows off but the vehicle remains limited to speeds below 5 mph despite rolling distance attempts. [t118]
+
+[Partial] Tests the white ground and brown tail light wires to diagnose why ambient trailer lights fail while signals work. This procedure confirms whether power reaches the correct pins on a standard 4-pin flat connector. [t159]
+
+## Symptoms / When you need this
+
+- Engine cranks but will not fire [t331]
+- Gauge needles drop below resting position by about 1/4" and shake violently [t331]
+- No smell of gas or flooding [t331]
+- Condition occurs only in cold weather after sitting for a few days [t331]
+- Engine cranks but does not fire [t331]
+- VDC, ABS, and Slip lights illuminated [t351]
+- Unable to shift into 4WD [t351]
+- TPMS light on [t351]
+- Rear passenger side retaining bolt snapped [t351]
+- Multiple dash lights illuminated simultaneously [t351]
+- Radio will not power on or reboot unexpectedly [t971]
+- Touch screen has no power [t971]
+- [Partial] Bluetooth connectivity issues and system locking up [t971]
+- Rough idle at approximately 400 rpm when starting warm [t129]
+- Vehicle requires throttle input to maintain stable idle [t129]
+- Check engine light is illuminated [t129]
+- Horn sounds when key is turned to accessory position [t381]
+- Engine does not crank [t381]
+- Check engine light illuminates after clearing [t486]
+- Recurring MAF sensor trouble code despite sensor replacement [t486]
+- Trailer running lights do not illuminate while parking lights are active [t704]
+- Digital voltmeter reads only 4.5 volts on the running light pin [t704]
+- [Partial] Speedometer reading appears inaccurate compared to GPS data after installing larger tires [t717]
+- Discrepancy between advertised tuner features and actual Nissan vehicle performance [t717]
+- ABS, SLIP, and VDC warning lights illuminate intermittently [t839]
+- Lights reactivate during sharp turns accompanied by unusual ABS noise [t839]
+- Steering wheel shaking [t839]
+- Interference on 146.52 Mhz frequency lasting 15-20 seconds after turning the car on or off [t918]
+- Interference occurs when Sony head unit is powered ON [t918]
+- Loss of power during second drive through deep water [t2952]
+- Check engine light illuminating at random times initially [t2952]
+- Check engine light remaining permanently on after two days [t2952]
+- Loud engine noise with weird sounds and significant engine drone [t2952]
+- Intermittent rough idle [t508]
+- Flashing airbag warning light returns shortly after reset [t65]
+- No OBD II trouble codes detected with standard scanner [t65]
+- [Partial] Front right brake caliper locked up due to rust and corrosion [t64]
+- Vehicle dragging after brake fluid flush [t64]
+- Wheel remains locked even after replacing caliper and hydraulic hose [t64]
+- VDC indicator light is off on the dashboard [t118]
+- Vehicle speed does not exceed 5 mph [t118]
+- Overdrive light fails to illuminate when the shift button is pressed [t118]
+- Trailer turn signals and brake lights function correctly [t159]
+- [Partial] Ambient or running lights do not illuminate when vehicle headlights are on [t159]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -133,7 +309,23 @@ Check engine bay wiring, inspect fuses and relays, then look at the radiator and
 
 _Procedure reported by [t753]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-abs-off-mod.9070/>_
 
+<details><summary>Alternate procedure [t908] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Swap in new front LED bulbs and wire up load resistors to verify turn signal operation.
+2. Consult the Factory Service Manual (FSM) to trace the marker light circuit to the IPDM and fuse 36.
+3. Replace fuse 36 immediately after observing it has blown.
+4. Use a continuity checker to inspect the two plugs on the IPDM associated with the marker light circuit.
+5. Disconnect both marker light circuit plugs from the IPDM while monitoring if fuse 36 blows again.
+6. Pull the ground feed plugs connected to the IPDM and check if the fuse continues to blow.
+7. Use a multimeter to verify that the fuse leg shows continuity to ground, indicating an internal short within the IPDM.
+
+</details>
+
 <details><summary>Alternate procedure [t102] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Unplug the wiring from the Mass Air Flow (MAF) sensor located at the air filter box outlet.
 2. Start the engine to trigger a MIL or 'Check Engine Light'.
@@ -143,7 +335,33 @@ _Procedure reported by [t753]. Photos of this job are in the source: <https://ww
 
 </details>
 
+<details><summary>Alternate procedure [t392] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Check battery voltage with a scan tool or multimeter.
+2. Connect a charger to the battery for several hours.
+3. Clear the diagnostic trouble code using a scan tool.
+4. Start the engine and allow it to idle briefly.
+5. Drive the vehicle for approximately 10 miles including stop-and-go traffic and highway speeds at 70 mph.
+
+</details>
+
+<details><summary>Alternate procedure [t390] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Disconnect the negative battery terminal and inspect for loose connections or drift.
+2. Clean the battery terminal and post thoroughly with sandpaper to remove dried acid and corrosion.
+3. Wipe the cleaned surfaces with a rag before reinstallation.
+4. Reconnect the negative battery terminal securely.
+5. [Partial] Check that the vehicle cranks and starts immediately after reconnection.
+
+</details>
+
 <details><summary>Alternate procedure [t77] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Check for any visible leaks in the reservoir.
 2. [Partial] Verify if the rear washer system functions correctly.
@@ -152,7 +370,53 @@ _Procedure reported by [t753]. Photos of this job are in the source: <https://ww
 
 </details>
 
+<details><summary>Alternate procedure [t391] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Press the lock button on the remote three times to initiate engine start.
+2. Allow the vehicle to run for the set duration or press the brake pedal to stop the engine.
+3. Alternatively, press the lock button three times again to shut down the engine.
+4. Insert the key and turn it to the ON position to drive away after a remote start.
+
+</details>
+
+<details><summary>Alternate procedure [t223] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Scan the vehicle for trouble codes C1708 through C1724 using a scanner capable of reading the BCM.
+2. [Partial] Swap the suspect sensor with a spare unit to isolate the issue.
+3. [Partial] Perform a test drive and rescan the system.
+4. Force a code by leaving one sensor out of the vehicle during operation.
+
+</details>
+
+<details><summary>Alternate procedure [t65] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Disconnect the vehicle battery completely.
+2. [Partial] Allow the system to sit for a period before proceeding.
+3. Locate the airbag module situated underneath the center console cup holders.
+4. [Partial] Swap the existing module with a known good unit from another vehicle if available.
+
+</details>
+
+<details><summary>Alternate procedure [t64] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Bleed the rear right wheel first.
+2. [Partial] Proceed to bleed the front left wheel.
+3. [Partial] Continue by bleeding the rear left wheel.
+4. [Partial] Finish the sequence by bleeding the front right wheel.
+
+</details>
+
 <details><summary>Alternate procedure [t11] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Find a bolt or nut on the vehicle body to use as a ground point.
 2. Remove the fastener and sand down the area until bare metal is exposed.
@@ -162,13 +426,37 @@ _Procedure reported by [t753]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t665] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Start the engine to ensure it is running.
 2. Shift the 4WD selector knob into High (4Hi).
 3. [Partial] Locate and pull the ABS/ECU fuse from the engine bay fuse panel.
 
 </details>
 
+<details><summary>Alternate procedure [t390] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Drive the vehicle in a straight line for a distance of 20-50 feet.
+2. Maintain a speed of approximately 20 mph during this drive.
+3. [Partial] Verify that the VDC off light extinguishes after completing the drive.
+
+</details>
+
+<details><summary>Alternate procedure [t846] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Hold the odometer button in.
+2. Turn the key to the "on" position.
+3. Release the odometer button when "test" is displayed on the screen.
+
+</details>
+
 <details><summary>Alternate procedure [t7] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Locate the fuse and relay box under the hood next to the windshield washer bottle.
 2. Check the blower motor relay within that box.
@@ -177,12 +465,16 @@ _Procedure reported by [t753]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t517] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Switch the vehicle into 4WD mode.
 2. Drive forward for a few feet.
 
 </details>
 
 <details><summary>Alternate procedure [t793] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Start the engine in Drive to replicate the issue.
 2. [Partial] Turn on the headlights while driving at night.
@@ -191,12 +483,16 @@ _Procedure reported by [t753]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t1042] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Identify the 7-pin trailer harness male connector on the vehicle side.
 2. Verify wire functions by testing with ignition or running lights active.
 
 </details>
 
 <details><summary>Alternate procedure [t289] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Clean all chassis ground connections thoroughly.
 2. [Partial] Scrub the top of the battery terminals to remove corrosion.
@@ -205,19 +501,16 @@ _Procedure reported by [t753]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t289] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Inspect the left rear wheel speed sensor for signs of failure.
 2. Trace the wire running to that specific speed sensor.
 
 </details>
 
-<details><summary>Alternate procedure [t710] [Partial]</summary>
-
-1. [Partial] Wait at least 8 hours after the engine stops or disconnecting it to allow voltage readings to stabilize.
-2. Check the Open Circuit Voltage (OCV) with a multimeter.
-
-</details>
-
 <details><summary>Alternate procedure [t776] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Inspect the ABS sensor wiring at the wheel hub plug connection.
 2. Check if the wire has sheared off exactly where it plugs into the hub.
@@ -226,6 +519,8 @@ _Procedure reported by [t753]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t3085] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Disconnect the negative side of the battery.
 2. Leave it disconnected for 10 minutes to reset the system.
 
@@ -233,8 +528,28 @@ _Procedure reported by [t753]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t1040] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Check all wiring in the engine bay to ensure nothing is loose.
 2. [Partial] Inspect fuses and relays for continuity issues.
+
+</details>
+
+<details><summary>Alternate procedure [t135] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Visually inspect all vacuum hoses for signs of damage or disconnection.
+2. [Partial] Perform a smoke test to confirm the absence of leaks.
+
+</details>
+
+<details><summary>Alternate procedure [t135] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Clean the throttle body.
+2. [Partial] Clean the fuel injectors.
 
 </details>
 
@@ -247,12 +562,55 @@ _Procedure reported by [t753]. Photos of this job are in the source: <https://ww
 - [Partial] OBDLink MX+ scan tool [t300]
 - [Partial] Bluetooth-enabled smartphone or tablet [t300]
 - [Partial] Phone (for taking pictures) [t3085]
+- [Partial] Battery charger [t331]
+- [Partial] Hair dryer [t331]
+- Code reader (e.g., ScanGauge) [t486]
+- [Partial] Contact cleaner [t486]
+- Digital voltmeter [t704]
+- Bully Dog Pro GT Gas Tuner (PN-40410, 40415, 40417) [t717]
+- [Partial] GPS device for speed verification [t717]
+- [Partial] Nissan Consult 2 system (potential alternative) [t717]
+- [Partial] Aluminum foil for shielding tests [t918]
 
 ## Parts
 
 - [Partial] 5-pin relay [t753]
+- [Partial] ABS sensor wiring and plug [t839]
+- [Partial] Air Filter: Avoid oiled filters like K&N which may cause MAF issues; Fram mentioned as current filter. [t486]
+- Bully Dog Pro GT Gas Tuner (PN-40410, 40415, 40417) [t717]
+- Crank Position Sensor [t118]
+- Curt custom 4-wire cable (55441) [t704]
+- Hose from valve cover to air intake tube [t508]
+- [Partial] Hyper Tech in-line module [t717]
+- Intake Tube Boots: Rubber couplings between air box and throttle body prone to splitting on the bottom side. [t486]
+- [Partial] IPDM, Intelligent Power Distribution Module: 2011 models typically feature the upgraded black style unit. [t351]
+- Mass Air Flow Sensor: Hitachi brand recommended as OE manufacturer; parts store brands often unreliable. [t486]
+- [Partial] O2 sensor: Replaced due to failure confirmed by shop diagnosis [t2952]
+- Rag [t390]
+- Relay JD1912 [t381]
 - [Partial] Rocker switch [t753]
+- Sandpaper [t390]
+- [Partial] Small hose on throttle body [t508]
+- Standard 4-pin flat trailer connector [t159]
 - [Partial] Washer fluid [t77]
+- Wheel speed sensor retaining bolt: Provides ground for the sensor; prone to snapping due to rust. [t351]
+
+## Specifications
+
+- **Battery voltage reading**: 11.5V [t392] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Diagnostic trouble code**: P0301 [t392] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Diagnostic trouble code for CANbus issues**: U1000 [t351] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Fuse**: 36 [t908] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **IPDM replacement cost estimate**: $50-100 [t351] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Stereo shutdown duration**: 30 seconds [t845] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Trouble codes for TPMS**: C1708-C1724 [t223] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -270,7 +628,6 @@ _Procedure reported by [t753]. Photos of this job are in the source: <https://ww
 - [Partial] Test with a second person watching for electrical flickers or irregularities to spot ground faults easily. [t793]
 - [Partial] Use this method to trick the ECU when shifting between 2WD and 4Hi in wet or muddy conditions. [t665]
 - [Partial] This avoids disconnecting connectors under a heavy rig while driving. [t665]
-- Consider using a mixture of white cleaning vinegar (7%) and tap water to flush the system. [t77]
 - [Partial] Cycle the washer often to prevent thickened fluid from clogging nozzles. [t77]
 - Note that factory colors may vary and aftermarket plugs can differ from OEM layouts. [t1042]
 - [Partial] Check if specific wires are 'always hot' (ACC) versus ignition-powered for auxiliary applications like charging a trailer battery. [t1042]
@@ -285,6 +642,48 @@ _Procedure reported by [t753]. Photos of this job are in the source: <https://ww
 - Cycle the key from off to on several times after reconnecting. [t3085]
 - [Partial] Check for a loose connection at the positive terminal while the negative is off. [t3085]
 - Look at the radiator and air intake for damage caused by rolling. [t1040]
+- [Partial] If the code returns after charging, inspect the coil pack and spark plugs. [t392]
+- [Partial] Shut ignition off, wait a few seconds, and attempt to restart if the issue is intermittent. [t331]
+- [Partial] Heat the ECU with a hair dryer to test for cracked solder issues. [t331]
+- [Partial] Road salt in Ontario Canada accelerates rust on sensor bolts. [t351]
+- [Partial] A snapped bolt may prevent the sensor from being pushed fully into place. [t351]
+- [Partial] Check battery, fuses, wiring, connectors, and alternator for power supply issues. [t351]
+- [Partial] Inspect for salt corrosion on power-related components if the vehicle operates in high-salt environments. [t351]
+- Inspect fusible links inside the IPDM and at the battery terminal before condemning the IPDM. [t390]
+- Check for damaged pins or sockets in the IPDM connector if fuses appear good. [t390]
+- This reset is necessary anytime the battery has been disconnected on these vehicles. [t390]
+- [Partial] The unit is typically located under the dash on the driver's side. [t391]
+- The issue may be related to the touch screen unit itself, which is known to fail frequently. [t971]
+- [Partial] If resetting does not resolve the issue permanently, replacement of the radio unit may be required. [t971]
+- Verify if the IPDM unit is white or black, as early white units are known for various issues. [t129]
+- Unplugging the MAF sensor can help determine if a bad signal is causing the rough start. [t129]
+- [Partial] This procedure is recommended as a first step when no Check Engine Light is present. [t135]
+- [Partial] A successful smoke test with no detected leaks suggests looking toward sensor performance or fuel delivery. [t135]
+- [Partial] A flashing then solid indicator pattern often indicates dead sensors or a bad BCM ground. [t223]
+- Ensure the scan tool is capable of reading codes directly from the Body Control Module (BCM). [t223]
+- Oil from K&N filters may not work well with these trucks, causing interference. [t348]
+- [Partial] Aftermarket MAF sensors can cause issues; verify if the unit is OE/Hitachi brand. [t348]
+- [Partial] Clean MAF sensor connections with contact cleaner. [t486]
+- [Partial] Inspect intake boots by removing them completely as splits may be hidden on the bottom side. [t486]
+- [Partial] Clear codes using a handheld scanner like ScanGauge for immediate feedback. [t486]
+- [Partial] Check for relays located behind the passenger kick panel, potentially wrapped in foam within a wiring harness bundle [t704]
+- Inspect OEM connector contacts; bright copper indicates good condition despite low voltage [t704]
+- Bully Dog Pro GT is effective for changing shift points and smoothing idle on automatic transmissions. [t717]
+- Tuner profiles can be changed via email download if originally purchased for a different vehicle, such as a Silverado. [t717]
+- [Partial] Check if the Check Engine light is also illuminated to narrow diagnosis. [t839]
+- [Partial] This procedure accesses a self-diagnostic mode or systems check menu. [t846]
+- [Partial] Individual messages within this mode may require service manual instructions for interpretation. [t846]
+- [Partial] Isolate the computer by covering it with aluminum foil to see if interference attenuates or stops [t918]
+- The ECU is located behind the dash between driver and passenger at floor level with a large wire bundle [t918]
+- [Partial] If the fuse continues to blow with all external plugs disconnected, the short is internal to the IPDM unit. [t908]
+- The issue affects computer-based stereos such as Pioneer navigation units and Chinese Android models. [t845]
+- [Partial] Physical impact on a failing starter can temporarily restore operation, confirming the diagnosis before replacement. [t329]
+- [Partial] OEM molded hoses may be difficult to find at general auto parts stores; consider ordering them for a future tune-up or sourcing from specialty vendors. [t508]
+- Standard OBD II scanners may not detect specific airbag system codes; advanced scanning equipment is recommended. [t65]
+- [Partial] The issue may stem from insulation loss on wires connecting to the black fitting at the top of the ignition switch. [t82]
+- The VDC OFF indication may signal a separate issue that has disabled the system rather than a simple switch reset. [t118]
+- Match connections by wire function and color rather than relying solely on left-to-right pin position. [t159]
+- Wire colors may vary between vehicles or trailers; test them if they do not match expected functions. [t159]
 
 ## Common mistakes
 
@@ -293,34 +692,76 @@ _Procedure reported by [t753]. Photos of this job are in the source: <https://ww
 - Reading voltage immediately after use, which can be artificially high due to alternator output and lead to incorrect state-of-charge assumptions. [t710]
 - [Partial] Accepting that an entire ABS drivetrain assembly must be replaced when only the harness plug is damaged. [t776]
 - [Partial] Dunking relays or fuses into cleaning solution instead of just the main unit metal and plastic. [t3085]
+- [Partial] Assuming the battery is fully functional when it may have a bad cell despite cranking [t331]
+- Overlooking a loose negative terminal that drifted back up and over after initial disconnection. [t390]
+- [Partial] Cutting spliced wires without addressing damaged insulation can cause horn activation issues. [t381]
+- [Partial] Using oiled air filters which can foul the MAF sensor. [t486]
+- Overlooking hidden splits in intake boots that allow unmetered air entry. [t486]
+- [Partial] Relying solely on license plate light feed without a dedicated relay kit may cause future electrical issues if trailer lights short or fail [t704]
+- [Partial] Improper wire disconnection during previous hub replacement, such as cutting the plug and twisting wires without soldering. [t839]
+- [Partial] Do not assume the key fob batteries are faulty if all four fobs exhibit the same behavior. [t845]
+- [Partial] Avoid attributing the range loss solely to the BCM wiring without considering RF interference from the stereo unit. [t845]
+- Overfilling the master cylinder and closing the cap immediately can create excessive pressure causing leaks. [t64]
 
 ## Diagrams (links only)
 
-- [image: https://www.thenewx.org/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://i.imgur.com/qfTPObn.jpg] [t753]
 - http://i1048.photobucket.com/albums/s372/ddmetz/7pintrailer_zpsce55287f.jpg [t1042]
+- [Partial] http://i38.photobucket.com/albums/e121/jdiem328/IMG_20150314_191600_260_zpsovhsn23f.jpg [t675]
 - http://img.tapatalk.com/d/14/07/06/atavygur.jpg [t1042]
-- http://www.thenewx.org/forum/15-how-tos/112170-how-test-abs-wires-sensors-pbr.html [t665]
+- [Partial] http://www.thenewx.org/forum/15-how-tos/112170-how-test-abs-wires-sensors-pbr.html [t665]
 - https://www.obdlink.com/wp-content/uploads/2020/07/main_2024.jpg [t300]
+- [Partial] https://www.thenewx.org/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://i.imgur.com/qfTPObn.jpg [t753]
+- [Partial] https://www.xterranation.org/data/attachments/20/20113-7ba76b611d2e5cdb10de69c908adb562.jpg [t331]
 
 ## Source attributions
 
 - **t7**: jedge99, "How-to: Air Conditioner Fix - PBR", 2013-12-22. https://www.thenewx.org/threads/how-to-air-conditioner-fix-pbr.30207/
-- **t11**: alkeli, "Wiring Explained: Relays, Fuses, Breakers and Lights (PIC HEAVY)", 2009-07-22. https://www.thenewx.org/threads/wiring-explained-relays-fuses-breakers-and-lights-pic-heavy.28282/
-- **t18**: TeXas-Hooligan, "ABS BRAKE VDC SLIP Lights all 'ON'", 2019-04-16. https://www.thenewx.org/threads/abs-brake-vdc-slip-lights-all-on.283005/
-- **t19**: impeerical, "Electrical Issues, ECM or Bad Ground?", 2022-02-11. https://www.thenewx.org/threads/electrical-issues-ecm-or-bad-ground.284270/
-- **t77**: westslope, "Windshield washer fluid level sensor", 2025-04-12. https://www.xterranation.org/index.php?threads/windshield-washer-fluid-level-sensor.11336/
-- **t102**: e207, "Air intake rubber thingies.....", 2022-07-06. https://www.xterranation.org/index.php?threads/air-intake-rubber-thingies.10663/
-- **t269**: oceanshrks, "7Pin towing install woes", 2023-05-25. https://www.xterranation.org/index.php?threads/7pin-towing-install-woes.10944/
-- **t289**: Dylans33, "HELP!! Im completely lost with these issues.", 2024-06-09. https://www.xterranation.org/index.php?threads/help-im-completely-lost-with-these-issues.11192/
-- **t300**: bo911km, "Recommend a code reader", 2023-03-19. https://www.xterranation.org/index.php?threads/recommend-a-code-reader.10898/
+- **t11**: "Wiring Explained: Relays, Fuses, Breakers and Lights (PIC HEAVY)", 2009-07-22. https://www.thenewx.org/threads/wiring-explained-relays-fuses-breakers-and-lights-pic-heavy.28282/
+- **t18**: "ABS BRAKE VDC SLIP Lights all 'ON'", 2019-04-16. https://www.thenewx.org/threads/abs-brake-vdc-slip-lights-all-on.283005/
+- **t19**: "Electrical Issues, ECM or Bad Ground?", 2022-02-11. https://www.thenewx.org/threads/electrical-issues-ecm-or-bad-ground.284270/
+- **t64**: "Front Right Brake Caliper issue", 2024-10-03. https://www.xterranation.org/index.php?threads/front-right-brake-caliper-issue.11266/
+- **t65**: "Flashing airbag light coming back after reset, steps to troubleshoot?", 2024-09-16. https://www.xterranation.org/index.php?threads/flashing-airbag-light-coming-back-after-reset-steps-to-troubleshoot.11260/
+- **t77**: "Windshield washer fluid level sensor", 2025-04-12. https://www.xterranation.org/index.php?threads/windshield-washer-fluid-level-sensor.11336/
+- **t82**: RVGypsy19, "No crank or start", 2024-12-22. https://www.xterranation.org/index.php?threads/no-crank-or-start.11284/
+- **t102**: "Air intake rubber thingies.....", 2022-07-06. https://www.xterranation.org/index.php?threads/air-intake-rubber-thingies.10663/
+- **t118**: "VDC won't disengage", 2026-04-29. https://www.xterranation.org/index.php?threads/vdc-wont-disengage.11531/
+- **t129**: "Rough/low idle start when warm (truck has been sitting off for 10ish mins after a drive)", 2022-11-12. https://www.xterranation.org/index.php?threads/rough-low-idle-start-when-warm-truck-has-been-sitting-off-for-10ish-mins-after-a-drive.10774/
+- **t135**: "Xterra hesitation under load 2-3k rpm", 2022-04-20. https://www.xterranation.org/index.php?threads/xterra-hesitation-under-load-2-3k-rpm.10596/
+- **t159**: "Trailer lights not working.", 2026-10-12. https://www.xterranation.org/index.php?threads/trailer-lights-not-working.11958/
+- **t223**: "Tpms Error", 2020-04-06. https://www.xterranation.org/index.php?threads/tpms-error.9456/
+- **t269**: "7Pin towing install woes", 2023-05-25. https://www.xterranation.org/index.php?threads/7pin-towing-install-woes.10944/
+- **t289**: "HELP!! Im completely lost with these issues.", 2024-06-09. https://www.xterranation.org/index.php?threads/help-im-completely-lost-with-these-issues.11192/
+- **t300**: "Recommend a code reader", 2023-03-19. https://www.xterranation.org/index.php?threads/recommend-a-code-reader.10898/
+- **t329**: "Starter clicks but wont turn over", 2022-02-27. https://www.xterranation.org/index.php?threads/starter-clicks-but-wont-turn-over.10535/
+- **t331**: "No start condition when it's cold outside and the truck has been sitting for a few days", 2022-01-06. https://www.xterranation.org/index.php?threads/no-start-condition-when-its-cold-outside-and-the-truck-has-been-sitting-for-a-few-days.10451/
+- **t348**: "Idle RPM issue", 2021-10-07. https://www.xterranation.org/index.php?threads/idle-rpm-issue.10297/
+- **t351**: "2011 Pro4X xmas tree dash", 2021-08-29. https://www.xterranation.org/index.php?threads/2011-pro4x-xmas-tree-dash.10233/
+- **t381**: MCN, "Starting the engine gives you a honk", 2022-09-01. https://www.xterranation.org/index.php?threads/starting-the-engine-gives-you-a-honk.10717/
+- **t390**: "Did I kill my IPDM?", 2022-01-31. https://www.xterranation.org/index.php?threads/did-i-kill-my-ipdm.10498/
+- **t391**: "Remote Starter", 2022-01-11. https://www.xterranation.org/index.php?threads/remote-starter.10460/
+- **t392**: "Can low battery cause a P0301?", 2022-01-04. https://www.xterranation.org/index.php?threads/can-low-battery-cause-a-p0301.10447/
+- **t486**: "Mass Flow air sensor question", 2021-08-12. https://www.xterranation.org/index.php?threads/mass-flow-air-sensor-question.10214/
+- **t508**: "Need Some Hoses", 2020-09-22. https://www.xterranation.org/index.php?threads/need-some-hoses.9700/
 - **t517**: Bill C, "Changed battery - now 4WD light is on", 2019-10-25. https://www.xterranation.org/index.php?threads/changed-battery-now-4wd-light-is-on.9160/
-- **t665**: maillet282, "ABS/ VDC Off/ Slip light on and loss of 4x4 after river crossing", 2014-07-13. https://www.xterranation.org/index.php?threads/abs-vdc-off-slip-light-on-and-loss-of-4x4-after-river-crossing.5655/
-- **t710**: outback97, "Agm Battery / Charger Questions", 2020-04-15. https://www.xterranation.org/index.php?threads/agm-battery-charger-questions.9467/
+- **t650**: "Engine Issues *Please Help!*", 2015-10-16. https://www.xterranation.org/index.php?threads/engine-issues-please-help.7273/
+- **t665**: "ABS/ VDC Off/ Slip light on and loss of 4x4 after river crossing", 2014-07-13. https://www.xterranation.org/index.php?threads/abs-vdc-off-slip-light-on-and-loss-of-4x4-after-river-crossing.5655/
+- **t675**: "Question about VDC off switch", 2015-03-14. https://www.xterranation.org/index.php?threads/question-about-vdc-off-switch.6602/
+- **t704**: "Problem With Trailer Running Lights", 2020-08-19. https://www.xterranation.org/index.php?threads/problem-with-trailer-running-lights.9649/
+- **t710**: "Agm Battery / Charger Questions", 2020-04-15. https://www.xterranation.org/index.php?threads/agm-battery-charger-questions.9467/
+- **t717**: "Bully Dog Pro ?'s", 2019-12-07. https://www.xterranation.org/index.php?threads/bully-dog-pro-s.9247/
 - **t753**: PhullD, "How-To: ABS Off Mod", 2019-09-08. https://www.xterranation.org/index.php?threads/how-to-abs-off-mod.9070/
-- **t776**: Razzmaniac, "ABS. VDO, SLIP lights on and NO 4WD", 2014-02-16. https://www.xterranation.org/index.php?threads/abs-vdo-slip-lights-on-and-no-4wd.4825/
-- **t793**: Trexterra, "Feels Like Limp Mode... No Codes... Pending SMOD?", 2014-04-20. https://www.xterranation.org/index.php?threads/feels-like-limp-mode-no-codes-pending-smod.5182/
-- **t974**: Macland, "Alternator issues 2nd Gen", 2014-10-01. https://www.xterranation.org/index.php?threads/alternator-issues-2nd-gen.5982/
-- **t1040**: xterraminator, "Starting engine after airbags deploy", 2014-08-31. https://www.xterranation.org/index.php?threads/starting-engine-after-airbags-deploy.5864/
-- **t1042**: metzican, "7 Pin Trailer wiring schematic", 2014-07-05. https://www.xterranation.org/index.php?threads/7-pin-trailer-wiring-schematic.5619/
-- **t3085**: Back2Baja, "Air Conditioning Stuck on in the Iowa Winter!!", 2014-12-19. https://www.xterranation.org/index.php?threads/air-conditioning-stuck-on-in-the-iowa-winter.6269/
+- **t776**: "ABS. VDO, SLIP lights on and NO 4WD", 2014-02-16. https://www.xterranation.org/index.php?threads/abs-vdo-slip-lights-on-and-no-4wd.4825/
+- **t793**: "Feels Like Limp Mode... No Codes... Pending SMOD?", 2014-04-20. https://www.xterranation.org/index.php?threads/feels-like-limp-mode-no-codes-pending-smod.5182/
+- **t839**: "ABS, SLIP, and VDC lights?", 2019-08-01. https://www.xterranation.org/index.php?threads/abs-slip-and-vdc-lights.8859/
+- **t845**: "Aftermarket stereo affecting keyless entry", 2017-05-05. https://www.xterranation.org/index.php?threads/aftermarket-stereo-affecting-keyless-entry.8103/
+- **t846**: "Information from the dashboard N50", 2017-04-15. https://www.xterranation.org/index.php?threads/information-from-the-dashboard-n50.8079/
+- **t908**: Prime, "No front marker lights. Possible bad IPDM", 2016-04-16. https://www.xterranation.org/index.php?threads/no-front-marker-lights-possible-bad-ipdm.7618/
+- **t918**: "RF Electronics noise?", 2015-06-08. https://www.xterranation.org/index.php?threads/rf-electronics-noise.6934/
+- **t971**: "2014 Xterra Pro-4x Radio not powering on...", 2015-03-30. https://www.xterranation.org/index.php?threads/2014-xterra-pro-4x-radio-not-powering-on.6680/
+- **t974**: "Alternator issues 2nd Gen", 2014-10-01. https://www.xterranation.org/index.php?threads/alternator-issues-2nd-gen.5982/
+- **t979**: "USB with Android", 2015-02-18. https://www.xterranation.org/index.php?threads/usb-with-android.6512/
+- **t1040**: "Starting engine after airbags deploy", 2014-08-31. https://www.xterranation.org/index.php?threads/starting-engine-after-airbags-deploy.5864/
+- **t1042**: "7 Pin Trailer wiring schematic", 2014-07-05. https://www.xterranation.org/index.php?threads/7-pin-trailer-wiring-schematic.5619/
+- **t2952**: Beefyneck, "Engine Issue *Please Help*", 2015-10-17. https://www.xterranation.org/index.php?threads/engine-issue-please-help.7275/
+- **t3085**: "Air Conditioning Stuck on in the Iowa Winter!!", 2014-12-19. https://www.xterranation.org/index.php?threads/air-conditioning-stuck-on-in-the-iowa-winter.6269/
 

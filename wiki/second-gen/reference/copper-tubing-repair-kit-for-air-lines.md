@@ -23,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -54,5 +54,5 @@ _Procedure reported by [t122]._
 
 ## Source attributions
 
-- **t122**: AlbatrossCafe, "Anyone set up an ARB air locker themselves? I think I broke mine..", 2021-10-21. https://www.xterranation.org/index.php?threads/anyone-set-up-an-arb-air-locker-themselves-i-think-i-broke-mine.10328/
+- **t122**: "Anyone set up an ARB air locker themselves? I think I broke mine..", 2021-10-21. https://www.xterranation.org/index.php?threads/anyone-set-up-an-arb-air-locker-themselves-i-think-i-broke-mine.10328/
 

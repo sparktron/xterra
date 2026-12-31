@@ -7,9 +7,9 @@ category: diagnostics
 applies_to:
   years:
   - 2002
-  trims:
+  trims: []
+  engine:
   - SC
-  engine: []
   drivetrain: []
 shared_platform: []
 difficulty: null
@@ -23,8 +23,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -47,5 +46,5 @@ verification:
 
 ## Source attributions
 
-- **t1682**: Brad303, "'02 SC thermostate replacement", 2019-06-02. https://www.xterranation.org/index.php?threads/02-sc-thermostate-replacement.8771/
+- **t1682**: "'02 SC thermostate replacement", 2019-06-02. https://www.xterranation.org/index.php?threads/02-sc-thermostate-replacement.8771/
 

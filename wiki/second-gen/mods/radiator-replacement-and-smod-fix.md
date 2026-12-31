@@ -68,5 +68,5 @@ _Procedure reported by [t88]._
 
 ## Source attributions
 
-- **t88**: 401Gremlin, "Radiator replacement", 2024-05-26. https://www.xterranation.org/index.php?threads/radiator-replacement.11186/
+- **t88**: "Radiator replacement", 2024-05-26. https://www.xterranation.org/index.php?threads/radiator-replacement.11186/
 

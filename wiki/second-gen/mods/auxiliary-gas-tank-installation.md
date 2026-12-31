@@ -30,10 +30,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -64,8 +64,7 @@ verification:
 
 ## Diagrams (links only)
 
-- https://www.thenewx.org/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://i.imgur.com/MW5sdHR.jpg [t68]
-- https://www.thenewx.org/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://i.imgur.com/gMAADaN.jpg [t68]
+- [Partial] https://www.thenewx.org/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://i.imgur.com/gMAADaN.jpg [t68]
 
 ## Source attributions
 

@@ -21,7 +21,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -59,5 +59,5 @@ _Procedure reported by [t900]._
 
 ## Source attributions
 
-- **t900**: Beefyneck, "Titan Swap?", 2015-10-17. https://www.xterranation.org/index.php?threads/titan-swap.7277/
+- **t900**: "Titan Swap?", 2015-10-17. https://www.xterranation.org/index.php?threads/titan-swap.7277/
 

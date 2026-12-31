@@ -22,11 +22,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 3
-  withheld_items: 3
+  unconfirmed_safety_values: 2
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -45,8 +45,6 @@ verification:
 
 ## Specifications
 
-- **Axle family classification**: D60 variant [t669] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Axle part number**: M226 [t669] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Axle variant strength comparison**: M226 (D44) [t669] ([Unverified] single report)
@@ -54,5 +52,5 @@ verification:
 
 ## Source attributions
 
-- **t669**: jhill15, "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
+- **t669**: "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
 

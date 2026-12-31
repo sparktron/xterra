@@ -44,5 +44,5 @@ verification:
 
 ## Source attributions
 
-- **t828**: jorge.alves.5015, "Clunk in front after lift?", 2016-04-19. https://www.xterranation.org/index.php?threads/clunk-in-front-after-lift.7624/
+- **t828**: "Clunk in front after lift?", 2016-04-19. https://www.xterranation.org/index.php?threads/clunk-in-front-after-lift.7624/
 

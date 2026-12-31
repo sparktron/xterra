@@ -63,5 +63,5 @@ _Procedure reported by [t70]._
 
 ## Source attributions
 
-- **t70**: Prime, "How-To: OEM Locker Bypass and install custom OTRATTW Switch", 2017-02-06. https://www.xterranation.org/index.php?threads/how-to-oem-locker-bypass-and-install-custom-otrattw-switch.8000/
+- **t70**: "How-To: OEM Locker Bypass and install custom OTRATTW Switch", 2017-02-06. https://www.xterranation.org/index.php?threads/how-to-oem-locker-bypass-and-install-custom-otrattw-switch.8000/
 

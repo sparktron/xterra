@@ -53,5 +53,5 @@ _Procedure reported by [t1256]._
 
 ## Source attributions
 
-- **t1256**: drbandkgb, "Full list of Recalls", 2011-10-27. https://www.xterranation.org/index.php?threads/full-list-of-recalls.6/
+- **t1256**: drbandkgb (2011-10-27) (part), "Full list of Recalls", 2011-10-27. https://www.xterranation.org/index.php?threads/full-list-of-recalls.6/
 

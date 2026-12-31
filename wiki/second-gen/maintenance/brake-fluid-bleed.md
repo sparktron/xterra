@@ -7,8 +7,7 @@ category: maintenance
 applies_to:
   years:
   - 2011
-  trims:
-  - MT
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -34,11 +33,11 @@ sources:
 - t76
 - t988
 - t3092
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 16
+  partial_items: 17
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -50,6 +49,8 @@ verification:
 # Brake fluid flush and bleeding
 
 > **Guide for this job:** [Brake fluid flush and bleeding](../vehicle/guides/brake-fluid-bleed.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -110,11 +111,11 @@ _Procedure reported by [t76]._
 
 - https://lh4.googleusercontent.com/-dqaQalgWZpM/UN5Y_XEoCfI/AAAAAAAABKQ/Hsl7EtNpe5U/s600/IMG_3351_450x600.JPG [t988]
 - https://lh6.googleusercontent.com/-oWlOD1dWv8o/UN5Y--G0v9I/AAAAAAAABKI/Cl8ZQxFCwp0/s800/IMG_3345_800x600.JPG [t988]
-- https://www.xterranation.org/data/attachments/38/38632-f5c9dd02027d79e060b5990135537c20.jpg [t76]
+- [Partial] https://www.xterranation.org/data/attachments/38/38632-f5c9dd02027d79e060b5990135537c20.jpg [t76]
 
 ## Source attributions
 
-- **t76**: Lukas, "Squishy brakes", 2026-03-24. https://www.xterranation.org/index.php?threads/squishy-brakes.11521/
+- **t76**: "Squishy brakes", 2026-03-24. https://www.xterranation.org/index.php?threads/squishy-brakes.11521/
 - **t988**: Airmapper, "How To: Brake Fluid Flush (& Clutch if MT)", 2012-12-28. https://www.xterranation.org/index.php?threads/how-to-brake-fluid-flush-clutch-if-mt.2703/
-- **t3092**: coatimundi01, "Need help with brakes!", 2014-04-19. https://www.xterranation.org/index.php?threads/need-help-with-brakes.5178/
+- **t3092**: "Need help with brakes!", 2014-04-19. https://www.xterranation.org/index.php?threads/need-help-with-brakes.5178/
 

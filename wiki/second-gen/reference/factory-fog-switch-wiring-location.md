@@ -52,5 +52,5 @@ _Procedure reported by [t56]._
 
 ## Source attributions
 
-- **t56**: 2k11pro4x, "How-to: Fog lights by-pass without giving up factory switch", 2011-12-15. https://www.xterranation.org/index.php?threads/how-to-fog-lights-by-pass-without-giving-up-factory-switch.561/
+- **t56**: "How-to: Fog lights by-pass without giving up factory switch", 2011-12-15. https://www.xterranation.org/index.php?threads/how-to-fog-lights-by-pass-without-giving-up-factory-switch.561/
 

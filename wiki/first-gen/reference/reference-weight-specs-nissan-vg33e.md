@@ -49,5 +49,5 @@ verification:
 
 ## Source attributions
 
-- **t2278**: Dirthouse, "V8 swap?", 2015-01-18. https://www.xterranation.org/index.php?threads/v8-swap.6403/
+- **t2278**: "V8 swap?", 2015-01-18. https://www.xterranation.org/index.php?threads/v8-swap.6403/
 

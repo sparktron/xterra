@@ -45,5 +45,5 @@ verification:
 
 ## Source attributions
 
-- **t1481**: Edodrian, "SAS Questions. Axles and SAS Kits", 2012-11-27. https://www.xterranation.org/index.php?threads/sas-questions-axles-and-sas-kits.2535/
+- **t1481**: "SAS Questions. Axles and SAS Kits", 2012-11-27. https://www.xterranation.org/index.php?threads/sas-questions-axles-and-sas-kits.2535/
 

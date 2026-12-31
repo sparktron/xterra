@@ -31,7 +31,7 @@ verification:
   partial_items: 8
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -96,7 +96,6 @@ _Procedure reported by [t758]. Photos of this job are in the source: <https://ww
 
 - https://i.imgur.com/ZURUY7p.jpg [t758]
 - https://i.imgur.com/dp5Dze6.jpg?1 [t758]
-- https://i.imgur.com/ujGdOxj.jpg [t758]
 - https://i.imgur.com/vPvE9DO.jpg [t758]
 
 ## Source attributions

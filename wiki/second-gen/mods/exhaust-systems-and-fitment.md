@@ -24,7 +24,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -72,5 +72,5 @@ _Procedure reported by [t334]._
 
 ## Source attributions
 
-- **t334**: Prime, "Catback Options", 2021-08-17. https://www.xterranation.org/index.php?threads/catback-options.10219/
+- **t334**: "Catback Options", 2021-08-17. https://www.xterranation.org/index.php?threads/catback-options.10219/
 

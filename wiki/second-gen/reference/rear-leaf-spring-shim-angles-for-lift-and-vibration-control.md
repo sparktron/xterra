@@ -23,7 +23,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -48,8 +48,6 @@ _Procedure reported by [t140]._
 
 ## Specifications
 
-- **Common shim angles used**: 2 to 4 degrees [t140] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Shim angle per inch of lift**: 1 degree [t140] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
@@ -59,5 +57,5 @@ _Procedure reported by [t140]._
 
 ## Source attributions
 
-- **t140**: xyoverland, "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
+- **t140**: "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
 

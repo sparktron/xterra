@@ -52,5 +52,5 @@ _Procedure reported by [t3099]._
 
 ## Source attributions
 
-- **t3099**: Damon831, "O2 sensor or catalytic converter?", 2013-11-01. https://www.xterranation.org/index.php?threads/o2-sensor-or-catalytic-converter.4318/
+- **t3099**: "O2 sensor or catalytic converter?", 2013-11-01. https://www.xterranation.org/index.php?threads/o2-sensor-or-catalytic-converter.4318/
 

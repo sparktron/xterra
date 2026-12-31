@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - X
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -28,7 +27,7 @@ verification:
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -54,5 +53,5 @@ verification:
 
 ## Source attributions
 
-- **t596**: Kyle, "Side plastic pieces", 2013-06-20. https://www.xterranation.org/index.php?threads/side-plastic-pieces.3617/
+- **t596**: "Side plastic pieces", 2013-06-20. https://www.xterranation.org/index.php?threads/side-plastic-pieces.3617/
 

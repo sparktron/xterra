@@ -60,5 +60,5 @@ _Procedure reported by [t466]; 1 step reworded by a reviewer._
 
 ## Source attributions
 
-- **t466**: xyoverland, "Rear Suspension Upgrades - Extras and Things to Consider (2nd Gen)", 2021-11-01. https://www.xterranation.org/index.php?threads/rear-suspension-upgrades-extras-and-things-to-consider-2nd-gen.10351/
+- **t466**: "Rear Suspension Upgrades - Extras and Things to Consider (2nd Gen)", 2021-11-01. https://www.xterranation.org/index.php?threads/rear-suspension-upgrades-extras-and-things-to-consider-2nd-gen.10351/
 

@@ -49,5 +49,5 @@ _Procedure reported by [t1668]._
 
 ## Source attributions
 
-- **t1668**: CrazySteve911, "How To Foam Bed", 2013-03-25. https://www.xterranation.org/index.php?threads/how-to-foam-bed.3173/
+- **t1668**: "How To Foam Bed", 2013-03-25. https://www.xterranation.org/index.php?threads/how-to-foam-bed.3173/
 

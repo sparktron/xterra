@@ -49,5 +49,5 @@ _Procedure reported by [t347]._
 
 ## Source attributions
 
-- **t347**: AlbatrossCafe, "Would you guys replace this CV, the boot, or let it die?", 2021-10-14. https://www.xterranation.org/index.php?threads/would-you-guys-replace-this-cv-the-boot-or-let-it-die.10313/
+- **t347**: "Would you guys replace this CV, the boot, or let it die?", 2021-10-14. https://www.xterranation.org/index.php?threads/would-you-guys-replace-this-cv-the-boot-or-let-it-die.10313/
 

@@ -25,11 +25,11 @@ parts:
 sources:
 - t499
 - t3083
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 7
+  partial_items: 10
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -38,6 +38,8 @@ verification:
 -->
 
 # Brake pads and rotors upgrade
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -58,6 +60,8 @@ _Procedure reported by [t499]._
 
 <details><summary>Alternate procedure [t3083] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select ceramic brake pads for reduced dust.
 2. [Partial] Choose drilled, slotted rotors to aid heat dissipation.
 
@@ -77,10 +81,10 @@ _Procedure reported by [t499]._
 
 ## Diagrams (links only)
 
-- http://www.xterraperformance.com/BRAKES_c_53.html [t3083]
+- [Partial] http://www.xterraperformance.com/BRAKES_c_53.html [t3083]
 
 ## Source attributions
 
-- **t499**: Gen X, "Brake Upgrade", 2020-03-29. https://www.xterranation.org/index.php?threads/brake-upgrade.9435/
-- **t3083**: Xterradude05, "Brakes", 2011-10-31. https://www.xterranation.org/index.php?threads/brakes.131/
+- **t499**: "Brake Upgrade", 2020-03-29. https://www.xterranation.org/index.php?threads/brake-upgrade.9435/
+- **t3083**: "Brakes", 2011-10-31. https://www.xterranation.org/index.php?threads/brakes.131/
 

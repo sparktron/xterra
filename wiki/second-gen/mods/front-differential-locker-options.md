@@ -59,5 +59,5 @@ verification:
 
 ## Source attributions
 
-- **t121**: Gen X, "LOKKA for 2010 R180 Front Diff", 2022-03-16. https://www.xterranation.org/index.php?threads/lokka-for-2010-r180-front-diff.10553/
+- **t121**: "LOKKA for 2010 R180 Front Diff", 2022-03-16. https://www.xterranation.org/index.php?threads/lokka-for-2010-r180-front-diff.10553/
 

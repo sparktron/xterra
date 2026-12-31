@@ -6,8 +6,7 @@ generation: second-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - Silver
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -22,9 +21,8 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 3
   partial_fields:
-  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -54,11 +52,13 @@ _Procedure reported by [t246]._
 
 <details><summary>Alternate procedure [t246] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Mount 2-inch Alcan leaf springs rated for approximately 550 lbs of extra weight.
 
 </details>
 
 ## Source attributions
 
-- **t246**: sleeper00, "Titan Swap Registry", 2011-12-20. https://www.xterranation.org/index.php?threads/titan-swap-registry.599/
+- **t246**: Beard, "Titan Swap Registry", 2011-12-20. https://www.xterranation.org/index.php?threads/titan-swap-registry.599/
 

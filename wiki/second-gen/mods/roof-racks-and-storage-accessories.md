@@ -18,11 +18,7 @@ tools:
 - Zip ties
 - Felt from furniture
 parts:
-- name: 2 X 90 degree PVC elbows
-  oem_part_no: ''
 - name: 3 X 10' pieces of 1 inch PVC pipe
-  oem_part_no: ''
-- name: 3 X 2-1/4 inch exhaust clamps
   oem_part_no: ''
 - name: 4 X PVC end caps (optional)
   oem_part_no: ''
@@ -39,19 +35,21 @@ parts:
 sources:
 - t939
 - t940
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 9
+  partial_items: 8
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
 
 # Roof racks and storage accessories
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -79,9 +77,7 @@ _Procedure reported by [t940]._
 
 ## Parts
 
-- [Partial] 2 X 90 degree PVC elbows [t939]
 - 3 X 10' pieces of 1 inch PVC pipe [t939]
-- [Partial] 3 X 2-1/4 inch exhaust clamps [t939]
 - 4 X PVC end caps, optional [t939]
 - [Partial] 6 foot piece of steel rail [t939]
 - Bicycle pump [t939]
@@ -103,7 +99,7 @@ _Procedure reported by [t940]._
 
 - https://i.imgur.com/3GKKUal.jpg [t939]
 - https://i.imgur.com/KEjEoYl.jpg [t939]
-- https://i.imgur.com/Uevicbf.jpg [t939]
+- [Partial] https://i.imgur.com/Uevicbf.jpg [t939]
 - https://i.imgur.com/d2I40vA.jpg [t939]
 - https://i.imgur.com/pcojhe7.jpg [t939]
 - https://i.imgur.com/yEq5mRN.jpg [t939]
@@ -111,5 +107,5 @@ _Procedure reported by [t940]._
 ## Source attributions
 
 - **t939**: jmnielsen, "How To: Homebrew X-Awning", 2012-05-17. https://www.xterranation.org/index.php?threads/how-to-homebrew-x-awning.1611/
-- **t940**: Macland, "Mini how to: Quick Fists on roof rack", 2013-03-03. https://www.xterranation.org/index.php?threads/mini-how-to-quick-fists-on-roof-rack.3081/
+- **t940**: "Mini how to: Quick Fists on roof rack", 2013-03-03. https://www.xterranation.org/index.php?threads/mini-how-to-quick-fists-on-roof-rack.3081/
 

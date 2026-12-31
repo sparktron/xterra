@@ -25,7 +25,7 @@ verification:
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 0
   pending_safety_values: 0
 ---
 -->
@@ -58,5 +58,5 @@ _Procedure reported by [t812]._
 
 ## Source attributions
 
-- **t812**: General_Tarfun, "Did Rock Auto send me the wrong inner tie rods twice?", 2019-09-21. https://www.xterranation.org/index.php?threads/did-rock-auto-send-me-the-wrong-inner-tie-rods-twice.9093/
+- **t812**: "Did Rock Auto send me the wrong inner tie rods twice?", 2019-09-21. https://www.xterranation.org/index.php?threads/did-rock-auto-send-me-the-wrong-inner-tie-rods-twice.9093/
 

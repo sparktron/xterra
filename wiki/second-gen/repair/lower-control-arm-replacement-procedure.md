@@ -56,5 +56,5 @@ _Procedure reported by [t811]._
 
 ## Source attributions
 
-- **t811**: outback97, "Remove Knuckle And Hub If Replacing Lca + Uca?  Lower Control Armageddon Complete", 2019-12-16. https://www.xterranation.org/index.php?threads/remove-knuckle-and-hub-if-replacing-lca-uca-lower-control-armageddon-complete.9265/
+- **t811**: "Remove Knuckle And Hub If Replacing Lca + Uca?  Lower Control Armageddon Complete", 2019-12-16. https://www.xterranation.org/index.php?threads/remove-knuckle-and-hub-if-replacing-lca-uca-lower-control-armageddon-complete.9265/
 

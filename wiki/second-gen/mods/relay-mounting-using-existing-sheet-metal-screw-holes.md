@@ -58,5 +58,5 @@ _Procedure reported by [t4]._
 
 ## Source attributions
 
-- **t4**: XJ-TERRA, "-How-to: From the Battery to the Roof Lights and In-between - PBR", 2010-12-26. https://www.thenewx.org/threads/how-to-from-the-battery-to-the-roof-lights-and-in-between-pbr.37578/
+- **t4**: "-How-to: From the Battery to the Roof Lights and In-between - PBR", 2010-12-26. https://www.thenewx.org/threads/how-to-from-the-battery-to-the-roof-lights-and-in-between-pbr.37578/
 

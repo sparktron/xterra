@@ -21,7 +21,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -46,9 +46,9 @@ Run a simulation at 20k# pulling on the shackle point to check for deflection. [
 
 ## Tips & gotchas
 
-- Run a simulation at 20k# pulling on the shackle point to check for deflection. [t192]
+- The builder recalls an FEA of the original winch plate loaded at 20k# on a shackle point, which showed some deflection but nothing broke. [t192]
 
 ## Source attributions
 
-- **t192**: blakens, "Custom Front Bumper for my '05", 2019-08-06. https://www.xterranation.org/index.php?threads/custom-front-bumper-for-my-05.8938/
+- **t192**: "Custom Front Bumper for my '05", 2019-08-06. https://www.xterranation.org/index.php?threads/custom-front-bumper-for-my-05.8938/
 

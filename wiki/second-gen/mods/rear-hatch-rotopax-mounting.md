@@ -28,8 +28,6 @@ parts:
   oem_part_no: ''
 - name: Four Grade 8 lock nuts
   oem_part_no: ''
-- name: Four large diameter rubber washers
-  oem_part_no: ''
 - name: Four large diameter stainless steel washers (approx. 1 1/4")
   oem_part_no: ''
 - name: Four small diameter rubber washers
@@ -57,11 +55,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 16
+  reviewed_items: 3
+  partial_items: 18
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -106,6 +104,8 @@ _Procedure reported by [t472]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t472] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install the rear hatch or gate to support water containers.
 2. [Partial] Mount two-gallon gas cans and a ladder on top of the setup.
 
@@ -126,7 +126,6 @@ _Procedure reported by [t472]. Photos of this job are in the source: <https://ww
 - Four 1/4" galvanized bonded sealing washers [t472]
 - Four Grade 8 bolts, 1/4" x 1 1/2" long [t472]
 - [Partial] Four Grade 8 lock nuts [t472]
-- Four large diameter rubber washers [t472]
 - [Partial] Four large diameter stainless steel washers, approx. 1 1/4" [t472]
 - [Partial] Four small diameter rubber washers [t472]
 - Four small diameter stainless steel washers [t472]
@@ -154,8 +153,8 @@ _Procedure reported by [t472]. Photos of this job are in the source: <https://ww
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/17/17214-4c6c6f834b81a2307dbc1566aba1973e.jpg] [t472]
-- [image: https://www.xterranation.org/data/attachments/17/17215-a8fba7986b5a698b3eece9aaeec0304a.jpg] [t472]
+- https://www.xterranation.org/data/attachments/17/17214-4c6c6f834b81a2307dbc1566aba1973e.jpg [t472]
+- https://www.xterranation.org/data/attachments/17/17215-a8fba7986b5a698b3eece9aaeec0304a.jpg [t472]
 
 ## Source attributions
 

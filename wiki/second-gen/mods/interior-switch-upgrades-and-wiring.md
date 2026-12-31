@@ -88,7 +88,7 @@ _Procedure reported by [t751]. Photos of this job are in the source: <https://ww
 
 ## Diagrams (links only)
 
-- [image: http://www.otrattw.com/wiring/J66.png] [t751]
+- http://www.otrattw.com/wiring/J66.png [t751]
 
 ## Source attributions
 

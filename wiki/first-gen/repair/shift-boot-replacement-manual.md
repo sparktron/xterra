@@ -12,8 +12,7 @@ applies_to:
 shared_platform: []
 difficulty: null
 est_time: null
-tools:
-- Lubricant
+tools: []
 parts:
 - name: Upper Transmission Shift Boot
   oem_part_no: 32862-3S500
@@ -26,7 +25,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -39,7 +38,7 @@ verification:
 
 ## Summary
 
-Remove shift knob, pull decorative boot, stretch new boot over shaft, and secure bottom near transmission hole. [t1356]
+_No verified summary yet._
 
 ## Procedure
 
@@ -52,10 +51,6 @@ Remove shift knob, pull decorative boot, stretch new boot over shaft, and secure
 
 _Procedure reported by [t1356]._
 
-## Tools
-
-- Lubricant [t1356]
-
 ## Parts
 
 - Upper Transmission Shift Boot (32862-3S500): Rubber boot connecting directly to the top of the transmission. [t1356]
@@ -65,11 +60,7 @@ _Procedure reported by [t1356]._
 - Use tire protectant or similar lubricant on the shifter shaft if the new boot is tight. [t1356]
 - Take time when stretching a new boot over the wide upper shaft opening. [t1356]
 
-## Diagrams (links only)
-
-- http://i254.photobucket.com/albums/hh99/schultenj/HOW-TO%20Transmission%20Clutch/2012-06-01_21-08-30_140.jpg [t1356]
-
 ## Source attributions
 
-- **t1356**: Racer Xterra, "1st Gen Manual upper trans shift boot replacement", 2018-06-18. https://www.xterranation.org/index.php?threads/1st-gen-manual-upper-trans-shift-boot-replacement.8462/
+- **t1356**: "1st Gen Manual upper trans shift boot replacement", 2018-06-18. https://www.xterranation.org/index.php?threads/1st-gen-manual-upper-trans-shift-boot-replacement.8462/
 

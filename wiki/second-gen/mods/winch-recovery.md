@@ -31,19 +31,21 @@ parts:
 sources:
 - t403
 - t925
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
 
 # Winches and recovery gear
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -64,6 +66,8 @@ _Procedure reported by [t403]._
 
 <details><summary>Alternate procedure [t925] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a Badlands 9500lb winch to the vehicle.
 
 </details>
@@ -83,12 +87,8 @@ _Procedure reported by [t403]._
 - Fun the winch out about once a month to keep it lubed up. [t403]
 - Consider how often you will use the winch versus the cost of purchase. [t403]
 
-## Diagrams (links only)
-
-- [image: https://www.warn.com/truck/winches/images/r-mark.gif] [t403]
-
 ## Source attributions
 
-- **t403**: Beefyneck, "Winches, Need to pick one! Give your thoughts please", 2016-02-02. https://www.xterranation.org/index.php?threads/winches-need-to-pick-one-give-your-thoughts-please.7486/
-- **t925**: HAIRY_XTERRY, "lots of New Parts", 2014-07-08. https://www.xterranation.org/index.php?threads/lots-of-new-parts.5636/
+- **t403**: "Winches, Need to pick one! Give your thoughts please", 2016-02-02. https://www.xterranation.org/index.php?threads/winches-need-to-pick-one-give-your-thoughts-please.7486/
+- **t925**: "lots of New Parts", 2014-07-08. https://www.xterranation.org/index.php?threads/lots-of-new-parts.5636/
 

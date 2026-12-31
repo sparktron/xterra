@@ -25,7 +25,7 @@ verification:
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -42,5 +42,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1688**: xgorillamasterx, "5.0 or 5.6 titan swap", 2019-01-17. https://www.xterranation.org/index.php?threads/5-0-or-5-6-titan-swap.8664/
+- **t1688**: "5.0 or 5.6 titan swap", 2019-01-17. https://www.xterranation.org/index.php?threads/5-0-or-5-6-titan-swap.8664/
 

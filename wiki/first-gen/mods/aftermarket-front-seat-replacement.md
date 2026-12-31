@@ -24,7 +24,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -63,9 +63,9 @@ _Procedure reported by [t1664]._
 
 ## Diagrams (links only)
 
-- http://www.dezertrangers.com/vb/parts-accessories/179720.htm [t1664]
+- [Partial] http://www.dezertrangers.com/vb/parts-accessories/179720.htm [t1664]
 
 ## Source attributions
 
-- **t1664**: TKDx00, "Aftermarket Front Seat replacement", 2013-06-22. https://www.xterranation.org/index.php?threads/aftermarket-front-seat-replacement.3623/
+- **t1664**: "Aftermarket Front Seat replacement", 2013-06-22. https://www.xterranation.org/index.php?threads/aftermarket-front-seat-replacement.3623/
 

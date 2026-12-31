@@ -44,5 +44,5 @@ Distinguish between early and later model e-locker internals based on two versus
 
 ## Source attributions
 
-- **t669**: jhill15, "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
+- **t669**: "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
 

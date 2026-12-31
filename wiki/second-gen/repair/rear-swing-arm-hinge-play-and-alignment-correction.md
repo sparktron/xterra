@@ -64,5 +64,5 @@ _Procedure reported by [t199]._
 
 ## Source attributions
 
-- **t199**: maillet282, "fixing Swing arm", 2018-01-26. https://www.xterranation.org/index.php?threads/fixing-swing-arm.8319/
+- **t199**: "fixing Swing arm", 2018-01-26. https://www.xterranation.org/index.php?threads/fixing-swing-arm.8319/
 

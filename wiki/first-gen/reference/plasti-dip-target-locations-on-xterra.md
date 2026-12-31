@@ -12,7 +12,8 @@ applies_to:
 shared_platform: []
 difficulty: null
 est_time: null
-tools: []
+tools:
+- Spray cans
 parts: []
 sources:
 - t1272
@@ -20,10 +21,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 0
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 6
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -32,11 +33,22 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
+> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
+
 ## Summary
 
-_No verified summary yet._
+[Partial] Focus application on areas prone to fading or bug damage. [t1272]
+
+## Tools
+
+- [Partial] Spray cans [t1272]
+
+## Tips & gotchas
+
+- Ideal for front grilles, rear bumpers (less abuse), and door handles. [t1272]
+- [Partial] Good option for wheels if you plan to swap them soon. [t1272]
 
 ## Source attributions
 
-- **t1272**: RCMIKE, "plasti dip, anyone use it", 2014-11-24. https://www.xterranation.org/index.php?threads/plasti-dip-anyone-use-it.6175/
+- **t1272**: "plasti dip, anyone use it", 2014-11-24. https://www.xterranation.org/index.php?threads/plasti-dip-anyone-use-it.6175/
 

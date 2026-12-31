@@ -27,11 +27,11 @@ parts:
 sources:
 - t374
 - t879
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 9
+  partial_items: 10
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
@@ -41,6 +41,8 @@ verification:
 -->
 
 # Mods: Suspension lift and brake line extension
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -62,6 +64,8 @@ _Procedure reported by [t374]._
 
 <details><summary>Alternate procedure [t879] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install Upper Control Arms (UCAs) from a Titan to accommodate the longer front axle.
 
 </details>
@@ -81,6 +85,6 @@ _Procedure reported by [t374]._
 
 ## Source attributions
 
-- **t374**: Maxxpags, "Nisstec lift kit", 2022-05-15. https://www.xterranation.org/index.php?threads/nisstec-lift-kit.10622/
-- **t879**: gorillamel, "Posi-traction", 2012-06-14. https://www.xterranation.org/index.php?threads/posi-traction.1798/
+- **t374**: "Nisstec lift kit", 2022-05-15. https://www.xterranation.org/index.php?threads/nisstec-lift-kit.10622/
+- **t879**: "Posi-traction", 2012-06-14. https://www.xterranation.org/index.php?threads/posi-traction.1798/
 

@@ -44,5 +44,5 @@ verification:
 
 ## Source attributions
 
-- **t1890**: KBC, "Anyone rebuild their engine?", 2017-02-01. https://www.xterranation.org/index.php?threads/anyone-rebuild-their-engine.7994/
+- **t1890**: "Anyone rebuild their engine?", 2017-02-01. https://www.xterranation.org/index.php?threads/anyone-rebuild-their-engine.7994/
 

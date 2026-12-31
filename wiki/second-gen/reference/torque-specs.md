@@ -7,11 +7,13 @@ category: reference
 applies_to:
   years:
   - 2005
+  - 2007
+  - 2011
   - 2013
   - 2015
   trims:
   - P4X
-  - PRO-2X
+  - PRO-4X
   - S
   - X
   engine: []
@@ -23,11 +25,19 @@ est_time: null
 tools:
 - Torch wrench or torque wrench
 - 14mm hex socket
+- Torque wrench
+- Torque wrench
+- Torque wrench
+- Torque wrench
+- Angle gauge
+- Torque wrench
 parts:
 - name: Adjustable Cam Bolts
   oem_part_no: ''
 - name: Nissan OEM Cam Bolt
   oem_part_no: 545807S000
+- name: Nissan OEM Cam Bolt
+  oem_part_no: ''
 - name: Nissan OEM Cam Bolt
   oem_part_no: ''
 - name: OE Disk Eccentric Washer
@@ -47,10 +57,12 @@ sources:
 - t98
 - t119
 - t289
+- t367
 - t373
 - t395
 - t411
 - t485
+- t493
 - t559
 - t612
 - t642
@@ -60,15 +72,16 @@ sources:
 - t932
 - t1020
 - t1022
-confidence: community-consensus
+- t6796
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 3
-  partial_items: 26
+  reviewed_items: 5
+  partial_items: 48
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 1
-  withheld_items: 23
+  unconfirmed_safety_values: 4
+  withheld_items: 33
   pending_safety_values: 0
 ---
 -->
@@ -76,6 +89,8 @@ verification:
 # Torque specifications
 
 > **Guide for this job:** [Torque specifications](../vehicle/guides/torque-specs.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
@@ -103,8 +118,6 @@ Torque specifications vary by U-bolt diameter. [t373]
 
 [Partial] Replace the crush washers on the banjo bolts with thicker ones. [t98]
 
-[Partial] [Unverified value] Torque the pinion nut to 5 in-lbs to increase preload. [t119]
-
 Install new Mitzone red aluminum rocker covers and gaskets to seal the cylinder head. [t69]
 
 [Partial] Re-torque all nuts and use thread-on nuts to prevent grinding off material. [t559]
@@ -123,22 +136,32 @@ Install new Mitzone red aluminum rocker covers and gaskets to seal the cylinder 
 
 [Partial] Raise the idle speed by 75 rpm using a tuner. [t485]
 
-[Partial] Lower the idle speed by 50 rpm to resolve a Check Engine Light. [t485]
+Lists specific torque requirements for critical bolts securing the timing cover, tensioners, and cam/crank sprockets during service. [t6796]
+
+Defines the precise tightening requirement for M6 bolts securing the timing cover to the cylinder head. [t6796]
+
+[Partial] Specifies the tightening value for M8 bolts used to mount the hydraulic tensioners on both cylinder banks. [t6796]
+
+[Partial] Provides the specific torque requirement for steering column fasteners based on a 2008 service manual reference. [t367]
+
+[Partial] Provides the recommended torque value for Nisstec U-bolts used with Deaver Add-A-Leaf kits, noting it differs from stock values. [t493]
+
+## Symptoms / When you need this
+
+- Need to determine correct tightening force for steering column assembly [t367]
 
 ## Procedure
 
-1. Lower the idle speed by 50 rpm to resolve a Check Engine Light triggered during hot idling with maximum A/C.
-
-_Procedure reported by [t485]._
-
-<details><summary>Alternate procedure [t25] [Partial]</summary>
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Monitor the ATF temperature to assess cooling needs.
 2. [Partial] Add a fan to the OEM air-cooler if bypassing the rad-cooler.
 
-</details>
+_Procedure reported by [t25]._
 
 <details><summary>Alternate procedure [t411] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Locate the BTF rear differential fill plug.
 2. [Partial] Use a 14mm hex socket to remove or tighten the plug.
@@ -147,11 +170,15 @@ _Procedure reported by [t485]._
 
 <details><summary>Alternate procedure [t26] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Tighten the Intake Manifold Spacer bolts to specification.
 
 </details>
 
 <details><summary>Alternate procedure [t11] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Select a relay rated for at least 30-AMPS to handle the load.
 
@@ -159,11 +186,15 @@ _Procedure reported by [t485]._
 
 <details><summary>Alternate procedure [t43] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Locate the exhaust studs connecting the pipes.
 
 </details>
 
 <details><summary>Alternate procedure [t811] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Unverified value] Torque the axle nuts to 101 ft-lb.
 
@@ -171,11 +202,15 @@ _Procedure reported by [t485]._
 
 <details><summary>Alternate procedure [t642] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the existing cam bolts from the engine.
 
 </details>
 
 <details><summary>Alternate procedure [t642] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install the new cam bolts, ensuring the integrated washer is seated correctly.
 
@@ -183,11 +218,15 @@ _Procedure reported by [t485]._
 
 <details><summary>Alternate procedure [t98] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Replace the crush washers on the banjo bolts with thicker ones to ensure a good seal.
 
 </details>
 
 <details><summary>Alternate procedure [t69] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install new 'Mitzone' red aluminum rocker covers/gaskets to seal the cylinder head.
 
@@ -195,11 +234,15 @@ _Procedure reported by [t485]._
 
 <details><summary>Alternate procedure [t559] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Re-torque all nuts installed during the lift procedure after a week or so.
 
 </details>
 
 <details><summary>Alternate procedure [t612] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Tighten the two top bolts that anchor the rear bumper to the frame.
 
@@ -207,11 +250,15 @@ _Procedure reported by [t485]._
 
 <details><summary>Alternate procedure [t881] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Torque the front differential carrier bolts to secure the new locker unit.
 
 </details>
 
 <details><summary>Alternate procedure [t289] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Locate the front lower control arm bushing bolts.
 
@@ -219,17 +266,23 @@ _Procedure reported by [t485]._
 
 <details><summary>Alternate procedure [t559] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install cam bolts to guarantee proper alignment after suspension work.
 
 </details>
 
 <details><summary>Alternate procedure [t485] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Raise the idle speed by 75 rpm using a tuner to mitigate vibration.
 
 </details>
 
 <details><summary>Alternate procedure [t485] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Raise the idle speed by 75 rpm using a tuner to solve rough idling issues.
 
@@ -239,12 +292,19 @@ _Procedure reported by [t485]._
 
 - [Partial] Torch wrench or torque wrench [t811]
 - [Partial] 14mm hex socket [t411]
+- Torque wrench [t6796]
+- Torque wrench [t6796]
+- [Partial] Torque wrench [t6796]
+- Torque wrench [t6796]
+- Angle gauge [t6796]
+- Torque wrench [t6796]
 
 ## Parts
 
 - [Partial] Adjustable Cam Bolts: Optional but recommended for alignment [t559]
 - Nissan OEM Cam Bolt (545807S000) [t642]
 - Nissan OEM Cam Bolt [t642]
+- [Partial] Nissan OEM Cam Bolt [t642]
 - OE Disk Eccentric Washer [t642]
 - OE Nut-Slock [t642]
 - Thicker Crush Washers: To replace thin Z1-supplied washers [t98]
@@ -255,17 +315,21 @@ _Procedure reported by [t485]._
   - Comparison: owner-reported value.
 - **Idle lower amount**: +50 rpm [t485] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Idle raise amount**: +75 rpm [t485] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Nissan OEM Cam Bolt Price (per unit)**: $5.19 [t642] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Nisstec U-bolt torque specification**: 87 pound [t493] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **OE Disk Eccentric Washer Price**: $3.59 [t642] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **OE Nut-Slock Price (per unit)**: $0.59 [t642] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Pin-transverse link (Camber bolt) Price at NissansPartsDeal.com**: $18.69 [t642] ([Unverified] single report)
+- **Pin-transverse link (Camber bolt) Price at NissansPartsDeal.com**: $18.69 [t642] (Claude-reviewed)
   - Comparison: owner-reported value.
 - **Recommended relay rating**: 30-AMP [t11] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Steering column fasteners**: 44 ft-lbs [t367] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **User applied torque value**: 100 pounds [t493] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -278,6 +342,8 @@ _Procedure reported by [t485]._
 - [Partial] Check the thickness of supplied crush washers before installation to ensure a proper seal on banjo bolts. [t98]
 - [Partial] Use thread-on nuts to prevent grinding off too much material when trimming hanging U-bolts with a wheel grinder. [t559]
 - The aluminum housing is prone to breaking if spider gear fragments get wedged between main gears and the case. [t881]
+- Crankshaft sprocket bolt requires an angle turn after initial torque. [t6796]
+- [Partial] Stock torque specifications are designed for smaller U-bolts; Nisstec components may require higher values. [t493]
 
 ## Common mistakes
 
@@ -285,31 +351,34 @@ _Procedure reported by [t485]._
 
 ## Diagrams (links only)
 
-- https://www.thenewx.org/cdn-cgi/image/format=auto,onerror=redirect,quality=50,width=1920,fit=scale-down/https://images.platforum.cloud/banners/thenewx_org_banner_2880w.jpg [t28]
+- [Partial] https://www.xterranation.org/data/attachments/23/23869-4611effb75135a864d69b3a2249b4f05.jpg [t367]
 
 ## Source attributions
 
-- **t11**: alkeli, "Wiring Explained: Relays, Fuses, Breakers and Lights (PIC HEAVY)", 2009-07-22. https://www.thenewx.org/threads/wiring-explained-relays-fuses-breakers-and-lights-pic-heavy.28282/
-- **t25**: jeff_redx, "Thoughts and Observations on Engine and Auto Trans Cooling", 2008-12-28. https://www.thenewx.org/threads/thoughts-and-observations-on-engine-and-auto-trans-cooling.65980/
-- **t26**: N.Y.X., "Want a Little More Power from Your X? Start Here", 2014-04-09. https://www.thenewx.org/threads/want-a-little-more-power-from-your-x-start-here.98161/
+- **t11**: "Wiring Explained: Relays, Fuses, Breakers and Lights (PIC HEAVY)", 2009-07-22. https://www.thenewx.org/threads/wiring-explained-relays-fuses-breakers-and-lights-pic-heavy.28282/
+- **t25**: "Thoughts and Observations on Engine and Auto Trans Cooling", 2008-12-28. https://www.thenewx.org/threads/thoughts-and-observations-on-engine-and-auto-trans-cooling.65980/
+- **t26**: "Want a Little More Power from Your X? Start Here", 2014-04-09. https://www.thenewx.org/threads/want-a-little-more-power-from-your-x-start-here.98161/
 - **t28**: "Torque Specs | Second Generation Nissan Xterra Forums". https://www.thenewx.org/threads/torque-specs.1407/
-- **t43**: Old Army, "How-to: Exhaust without the Drone", 2006-07-10. https://www.thenewx.org/threads/how-to-exhaust-without-the-drone.285733/
-- **t69**: mantiss, "Annoying P0133 O2 Sensor (B1S1) Circuit Slow Response Code", 2024-02-23. https://www.xterranation.org/index.php?threads/annoying-p0133-o2-sensor-b1s1-circuit-slow-response-code.11136/
-- **t73**: Just a Hunter, "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
+- **t43**: "How-to: Exhaust without the Drone", 2006-07-10. https://www.thenewx.org/threads/how-to-exhaust-without-the-drone.285733/
+- **t69**: "Annoying P0133 O2 Sensor (B1S1) Circuit Slow Response Code", 2024-02-23. https://www.xterranation.org/index.php?threads/annoying-p0133-o2-sensor-b1s1-circuit-slow-response-code.11136/
+- **t73**: "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
 - **t98**: Brunnie, "Z1 Transmission Cooler Upgrade", 2026-05-04. https://www.xterranation.org/index.php?threads/z1-transmission-cooler-upgrade.11535/
 - **t119**: KC!, "2015 Xterra P4X M226 Pinion Seal Replacement", 2026-05-02. https://www.xterranation.org/index.php?threads/2015-xterra-p4x-m226-pinion-seal-replacement.11532/
-- **t289**: Dylans33, "HELP!! Im completely lost with these issues.", 2024-06-09. https://www.xterranation.org/index.php?threads/help-im-completely-lost-with-these-issues.11192/
-- **t373**: Maxxpags, "Installed Ironman lift yesterday, got a vibration now", 2022-06-10. https://www.xterranation.org/index.php?threads/installed-ironman-lift-yesterday-got-a-vibration-now.10642/
-- **t395**: Gen X, "Replace Battery Terminals, Battery & Alternator", 2021-10-08. https://www.xterranation.org/index.php?threads/replace-battery-terminals-battery-alternator.10299/
-- **t411**: Macland, "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
-- **t485**: Xterrian13, "Vibration when idling", 2014-12-09. https://www.xterranation.org/index.php?threads/vibration-when-idling.6230/
-- **t559**: TerryD, "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
-- **t612**: NoahSki, "Firestone Destination MT", 2014-08-18. https://www.xterranation.org/index.php?threads/firestone-destination-mt.5807/
-- **t642**: General_Tarfun, "How-to: OEM Nissan-Style Cam Bolts", 2019-08-05. https://www.xterranation.org/index.php?threads/how-to-oem-nissan-style-cam-bolts.8917/
-- **t811**: outback97, "Remove Knuckle And Hub If Replacing Lca + Uca?  Lower Control Armageddon Complete", 2019-12-16. https://www.xterranation.org/index.php?threads/remove-knuckle-and-hub-if-replacing-lca-uca-lower-control-armageddon-complete.9265/
-- **t881**: Ron ap Rhys, "ARB Locker for the R180", 2012-02-01. https://www.xterranation.org/index.php?threads/arb-locker-for-the-r180.882/
-- **t882**: gorillamel, "Lunchbox Locker", 2012-02-05. https://www.xterranation.org/index.php?threads/lunchbox-locker.925/
-- **t932**: tommyboy, "2" Lift, (Spacers and AAL)", 2011-10-27. https://www.xterranation.org/index.php?threads/2-lift-spacers-and-aal.29/
-- **t1020**: Kyle, "Selecting a Lift?", 2014-08-10. https://www.xterranation.org/index.php?threads/selecting-a-lift.5775/
-- **t1022**: 2011XTERROR, "2" spacer lift", 2014-07-25. https://www.xterranation.org/index.php?threads/2-spacer-lift.5711/
+- **t289**: "HELP!! Im completely lost with these issues.", 2024-06-09. https://www.xterranation.org/index.php?threads/help-im-completely-lost-with-these-issues.11192/
+- **t367**: "2 Inch Body Lift Question", 2022-08-10. https://www.xterranation.org/index.php?threads/2-inch-body-lift-question.10701/
+- **t373**: "Installed Ironman lift yesterday, got a vibration now", 2022-06-10. https://www.xterranation.org/index.php?threads/installed-ironman-lift-yesterday-got-a-vibration-now.10642/
+- **t395**: "Replace Battery Terminals, Battery & Alternator", 2021-10-08. https://www.xterranation.org/index.php?threads/replace-battery-terminals-battery-alternator.10299/
+- **t411**: "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
+- **t485**: "Vibration when idling", 2014-12-09. https://www.xterranation.org/index.php?threads/vibration-when-idling.6230/
+- **t493**: "Ome Suspension Kit With Deaver Aal", 2020-11-03. https://www.xterranation.org/index.php?threads/ome-suspension-kit-with-deaver-aal.9763/
+- **t559**: "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t612**: "Firestone Destination MT", 2014-08-18. https://www.xterranation.org/index.php?threads/firestone-destination-mt.5807/
+- **t642**: "How-to: OEM Nissan-Style Cam Bolts", 2019-08-05. https://www.xterranation.org/index.php?threads/how-to-oem-nissan-style-cam-bolts.8917/
+- **t811**: "Remove Knuckle And Hub If Replacing Lca + Uca?  Lower Control Armageddon Complete", 2019-12-16. https://www.xterranation.org/index.php?threads/remove-knuckle-and-hub-if-replacing-lca-uca-lower-control-armageddon-complete.9265/
+- **t881**: "ARB Locker for the R180", 2012-02-01. https://www.xterranation.org/index.php?threads/arb-locker-for-the-r180.882/
+- **t882**: "Lunchbox Locker", 2012-02-05. https://www.xterranation.org/index.php?threads/lunchbox-locker.925/
+- **t932**: "2" Lift, (Spacers and AAL)", 2011-10-27. https://www.xterranation.org/index.php?threads/2-lift-spacers-and-aal.29/
+- **t1020**: "Selecting a Lift?", 2014-08-10. https://www.xterranation.org/index.php?threads/selecting-a-lift.5775/
+- **t1022**: "2" spacer lift", 2014-07-25. https://www.xterranation.org/index.php?threads/2-spacer-lift.5711/
+- **t6796**: "VQ40DE Timing Chain Service Interval - The New X Forum". https://www.thenewx.org/forums/thread-vq40de-timing-chain-service/
 

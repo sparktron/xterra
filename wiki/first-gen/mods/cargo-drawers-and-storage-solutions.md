@@ -22,6 +22,8 @@ parts:
   oem_part_no: ''
 - name: Drawer slides
   oem_part_no: ''
+- name: Drawer slides
+  oem_part_no: ''
 - name: Foam-core material
   oem_part_no: ''
 - name: Piano hinges
@@ -33,11 +35,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 15
+  reviewed_items: 2
+  partial_items: 22
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -81,6 +83,8 @@ _Procedure reported by [t1685]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1685] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Cut plywood to dimensions slightly larger than the design specifications.
 2. [Partial] Wedge the box tightly into the cargo area or secure it with wire turnbuckles at front and rear sides.
 
@@ -96,6 +100,7 @@ _Procedure reported by [t1685]. Photos of this job are in the source: <https://w
 ## Parts
 
 - [Partial] Cabinet grade plywood [t1685]
+- [Partial] Drawer slides [t1685]
 - Drawer slides [t1685]
 - [Partial] Foam-core material [t1685]
 - [Partial] Piano hinges [t1685]
@@ -110,11 +115,10 @@ _Procedure reported by [t1685]. Photos of this job are in the source: <https://w
 
 ## Diagrams (links only)
 
-- http://farm8.staticflickr.com/7082/7113990905_3c69d1aba8.jpg [t1685]
-- http://farm8.staticflickr.com/7099/7113988831_79f8a8f254.jpg [t1685]
-- http://farm9.staticflickr.com/8146/7113990393_5d13d66639.jpg [t1685]
-- http://www.drawerslides.com/c/knape-vogt-8505 [t1685]
-- http://www.lowes.com/pd_81432-93052-T46322G24_0__?productId=3109867&Ntt=drawer+slide [t1685]
+- [Partial] http://farm8.staticflickr.com/7082/7113990905_3c69d1aba8.jpg [t1685]
+- [Partial] http://farm8.staticflickr.com/7099/7113988831_79f8a8f254.jpg [t1685]
+- [Partial] http://farm9.staticflickr.com/8146/7113990393_5d13d66639.jpg [t1685]
+- [Partial] http://www.drawerslides.com/c/knape-vogt-8505 [t1685]
 
 ## Source attributions
 

@@ -5,34 +5,46 @@ title: Power steering fluid service
 generation: first-gen
 category: maintenance
 applies_to:
-  years: []
+  years:
+  - 2000
   trims:
   - SE
   engine: []
   drivetrain: []
 shared_platform: []
-difficulty: null
+difficulty: 2
 est_time: null
 tools: []
 parts:
+- name: Lucas Power Steering Fix
+  oem_part_no: ''
+- name: Lucas power steering fluid
+  oem_part_no: ''
 - name: Power Steering Fluid
   oem_part_no: ''
 sources:
+- t1362
+- t1772
 - t2018
 - t2289
-confidence: community-consensus
+- t2320
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
-  partial_fields: []
+  partial_items: 10
+  partial_fields:
+  - applies_to
+  - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
 
 # Power steering fluid service
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -41,6 +53,19 @@ verification:
 [Partial] Identify and confirm the power steering fluid type by smearing samples on a white cloth. [t2018]
 
 Drain the entire power steering system and pour in fresh power steering fluid. [t2289]
+
+Lift the entire front end, open the steering fluid reservoir, and keep turning the wheel to bleed the power steering system. [t2320]
+
+[Partial] Recommends flushing the power steering system and using Lucas Power Steering Fix and fluid to restore function when the internal torsion rod valve is worn but not leaking. [t1362]
+
+[Partial] Lucas power steering fluid reduces system noise and stops small leaks around the output shaft. [t1772]
+
+## Symptoms / When you need this
+
+- Steering feels inconsistent or hard to turn [t2320]
+- [Partial] Air bubbles in fluid reservoir [t2320]
+- Steering effort varies or feels stiff [t1362]
+- [Partial] Internal wear in the steering box [t1362]
 
 ## Procedure
 
@@ -53,6 +78,8 @@ _Procedure reported by [t2018]._
 
 <details><summary>Alternate procedure [t2289] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Drain the entire power steering system.
 2. [Partial] Pour in fresh power steering fluid.
 
@@ -60,14 +87,23 @@ _Procedure reported by [t2018]._
 
 ## Parts
 
+- Lucas Power Steering Fix: Additive used during fluid flush [t1362]
+- Lucas power steering fluid: Recommended replacement fluid [t1362]
 - [Partial] Power Steering Fluid: New, high-quality oil [t2289]
 
 ## Tips & gotchas
 
 - Wear out like other oils over time. [t2289]
+- Lift the entire front end before bleeding. [t2320]
+- Open steering fluid reservoir and keep turning the wheel to purge air. [t2320]
+- [Partial] This service may bring the box back to life for a while if it is not leaking. [t1362]
+- Lucas power steering fluid can reduce system noise and stop small leaks around the output shaft. [t1772]
 
 ## Source attributions
 
-- **t2018**: ddddddd, "How to tell what kind of fluid is leaking?", 2013-10-25. https://www.xterranation.org/index.php?threads/how-to-tell-what-kind-of-fluid-is-leaking.4274/
-- **t2289**: AZhiAZiAM, "Power Steering.", 2012-12-05. https://www.xterranation.org/index.php?threads/power-steering.2581/
+- **t1362**: "Rack and pinion help", 2021-10-07. https://www.xterranation.org/index.php?threads/rack-and-pinion-help.10296/
+- **t1772**: "Steering pump or Box goin?", 2018-01-21. https://www.xterranation.org/index.php?threads/steering-pump-or-box-goin.8313/
+- **t2018**: "How to tell what kind of fluid is leaking?", 2013-10-25. https://www.xterranation.org/index.php?threads/how-to-tell-what-kind-of-fluid-is-leaking.4274/
+- **t2289**: "Power Steering.", 2012-12-05. https://www.xterranation.org/index.php?threads/power-steering.2581/
+- **t2320**: "Funky Steering", 2014-09-08. https://www.xterranation.org/index.php?threads/funky-steering.5896/
 

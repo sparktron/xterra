@@ -68,5 +68,5 @@ _Procedure reported by [t594]._
 
 ## Source attributions
 
-- **t594**: Zombieitch, "Carbonfiber skids", 2013-06-26. https://www.xterranation.org/index.php?threads/carbonfiber-skids.3665/
+- **t594**: "Carbonfiber skids", 2013-06-26. https://www.xterranation.org/index.php?threads/carbonfiber-skids.3665/
 

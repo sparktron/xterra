@@ -8,7 +8,12 @@ applies_to:
   years:
   - 2005
   - 2006
+  - 2007
+  - 2011
+  - 2014
+  - 2015
   trims:
+  - PRO-4X
   - X
   engine: []
   drivetrain: []
@@ -31,6 +36,9 @@ tools:
 - Cheater Bars (for breaker bars)
 - Breaker Bars
 - Impact Wrench
+- Mechanic's stethoscope or long screwdriver
+- Calipers
+- Front crankshaft pulley bolt tool
 parts:
 - name: Main Seal
   oem_part_no: 13510-7Y000
@@ -39,17 +47,19 @@ parts:
 - name: Tensioners
   oem_part_no: 13097-ZK01C
 sources:
+- t496
 - t990
+- t6796
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 8
   partial_fields:
   - applies_to
   - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 5
+  withheld_items: 9
   pending_safety_values: 0
 ---
 -->
@@ -60,13 +70,23 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
-
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
 [Partial] Remove the radiator to gain access for removing the crankshaft pulley. [t990]
+
+[Partial] A step-by-step process to assess the condition of timing components using auditory checks, plunger position analysis, and dimensional measurements. [t6796]
+
+A sequence of actions to confirm proper installation, alignment, and function after replacing the timing chain kit. [t6796]
+
+[Partial] Replaces critical engine internal components including the timing chain, tensioners, pulleys, rear gasket, and oil pump to restore engine health. [t496]
+
+## Symptoms / When you need this
+
+- Chain rattle on cold start [t6796]
+- Intermittent rough idle [t6796]
+- Cold-start rattle [t6796]
 
 ## Procedure
 
@@ -94,6 +114,9 @@ _Procedure reported by [t990]._
 - Cheater Bars (for breaker bars) [t990]
 - Breaker Bars [t990]
 - Impact Wrench [t990]
+- Mechanic's stethoscope or long screwdriver [t6796]
+- Calipers [t6796]
+- [Partial] Front crankshaft pulley bolt tool [t6796]
 
 ## Parts
 
@@ -107,6 +130,9 @@ _Procedure reported by [t990]._
 - [Partial] Dip new parts in fresh oil before installation to ensure proper seating and reduce noise. [t990]
 - Take lots of pictures during disassembly, especially timing marks on cams and crankshaft sprockets. [t990]
 - Use drift pins inserted into large bolt holes to align the heavy front cover easily. [t990]
+- Compare sound characteristics between left and right cylinder banks. [t6796]
+- New guide rails measure 8mm at the contact surface. [t6796]
+- Ensure all timing marks remain aligned after both rotations. [t6796]
 
 ## Common mistakes
 
@@ -114,5 +140,7 @@ _Procedure reported by [t990]._
 
 ## Source attributions
 
-- **t990**: Deadpilot, "2005-2012 Timing Chain Replacement", 2011-11-05. https://www.xterranation.org/index.php?threads/2005-2012-timing-chain-replacement.252/
+- **t496**: XterraPA, "Evolution Of The Beast", 2020-05-04. https://www.xterranation.org/index.php?threads/evolution-of-the-beast.9504/
+- **t990**: "2005-2012 Timing Chain Replacement", 2011-11-05. https://www.xterranation.org/index.php?threads/2005-2012-timing-chain-replacement.252/
+- **t6796**: "VQ40DE Timing Chain Service Interval - The New X Forum". https://www.thenewx.org/forums/thread-vq40de-timing-chain-service/
 

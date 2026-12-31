@@ -60,5 +60,5 @@ _Procedure reported by [t83]._
 
 ## Source attributions
 
-- **t83**: CocoLoco74, "Is there a bearing maker recommended for axle seal rplmt", 2021-01-19. https://www.xterranation.org/index.php?threads/is-there-a-bearing-maker-recommended-for-axle-seal-rplmt.9883/
+- **t83**: "Is there a bearing maker recommended for axle seal rplmt", 2021-01-19. https://www.xterranation.org/index.php?threads/is-there-a-bearing-maker-recommended-for-axle-seal-rplmt.9883/
 

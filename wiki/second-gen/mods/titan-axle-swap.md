@@ -43,13 +43,33 @@ parts:
   oem_part_no: ''
 - name: CV Axles
   oem_part_no: ''
+- name: Drive shafts
+  oem_part_no: ''
+- name: Front differential
+  oem_part_no: M205
+- name: Front differential
+  oem_part_no: R180
+- name: Front Differential (205)
+  oem_part_no: ''
+- name: Front shocks
+  oem_part_no: Radflo 2.5s non-resi
 - name: M205 Differential
   oem_part_no: ''
 - name: M226 Rear Differential (from Titan)
   oem_part_no: ''
+- name: Nisstec MKII 2.5 Titan Swap Coilovers
+  oem_part_no: ''
+- name: Rear Differential (M226)
+  oem_part_no: ''
 - name: Rough Country Upper Control Arms (UCA)
   oem_part_no: ''
 - name: Titan Front Axle
+  oem_part_no: ''
+- name: Titan Front Axle
+  oem_part_no: ''
+- name: Titan front suspension components
+  oem_part_no: ''
+- name: Titan hubs and rotors
   oem_part_no: ''
 - name: Titan M205 Front Differential
   oem_part_no: ''
@@ -59,22 +79,32 @@ parts:
   oem_part_no: ''
 - name: Two Upper Control Arms
   oem_part_no: ''
+- name: Upper control arms
+  oem_part_no: SPC UCAs
+- name: V8 Pathy extended axles
+  oem_part_no: ''
 sources:
 - t247
 - t265
 - t266
+- t360
+- t370
 - t462
+- t496
 - t797
-confidence: community-consensus
+- t825
+- t889
+- t954
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 4
-  partial_items: 38
+  reviewed_items: 3
+  partial_items: 76
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 16
+  withheld_items: 37
   pending_safety_values: 0
 ---
 -->
@@ -82,6 +112,8 @@ verification:
 # Titan axle, differential and brake swaps
 
 > **Guide for this job:** [Titan axle, differential and brake swaps](../vehicle/guides/titan-axle-swap.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
@@ -131,6 +163,34 @@ Verify the VDC system recalibrates or turns off after a brief test drive if the 
 
 Consider buying used parts from individuals or a junkyard. [t266]
 
+[Partial] Swapping the front suspension to a Nissan Titan configuration increases track width, wheel travel, and differential strength while improving aesthetics. This modification is recommended for vehicles intended for serious rock crawling or regular off-road use. [t889]
+
+Owners can achieve a wider stance without a full differential swap by installing V8 Pathy extended axles. This approach requires swapping CV ends onto the new axles but avoids changing the suspension geometry. [t889]
+
+[Partial] Describes the Nisstec MKII 2.5 Titan Swap Coilovers as a rebuildable alternative to Radflo systems with specific spring rate options. [t370]
+
+[Partial] Integrates Nissan Titan parts into the Xterra, specifically an engine swap and a rear differential cover for enhanced durability. [t496]
+
+[Partial] Replaces front suspension components with a Titan axle setup including specific shocks and upper control arms to maximize travel and durability. [t825]
+
+Offers a cost-effective alternative to the M205 swap by utilizing the stock R180 differential paired with extended drive shafts from the Infinity QX56. [t825]
+
+Recommends using Titan hubs, rotors, and big brake kits to replace stock Xterra braking systems when installing a long travel front suspension. [t954]
+
+## Symptoms / When you need this
+
+- Desire for increased stability and wider stance [t889]
+- [Partial] Need for stronger differentials and axles [t889]
+- Requirement for greater wheel travel [t889]
+- [Partial] Budget planning for major suspension upgrades [t889]
+- [Partial] Front differential casing failure on fully swapped vehicles [t360]
+- [Partial] Rear differential failures in early Titans under street conditions [t360]
+- Need for improved front suspension performance [t370]
+- Desire for rebuildable components [t370]
+- [Partial] Need for increased wheel travel beyond stock limits [t825]
+- [Partial] Desire for robust off-road performance without full custom builds [t825]
+- Stock Xterra brakes described as inadequate for upgraded setups [t954]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -143,12 +203,16 @@ _Procedure reported by [t247]._
 
 <details><summary>Alternate procedure [t247] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install the Titan front axle assembly to replace the factory unit.
 2. Remove the original Xterra front driveshaft once the new rear axle is in place.
 
 </details>
 
 <details><summary>Alternate procedure [t247] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Source a 2011 PRO-4X rear axle from a pull-a-part for better value.
 2. [Partial] Swap the existing M226 front and rear axles to match.
@@ -157,12 +221,16 @@ _Procedure reported by [t247]._
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Replace the Xterra's front suspension with a Nissan Titan M205 unit.
 2. [Partial] Install two new Titan CV halfshafts to connect the larger differential to the wheels.
 
 </details>
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install two new upper control arms from the Titan.
 2. Install two new lower control arms from the Titan.
@@ -171,12 +239,16 @@ _Procedure reported by [t247]._
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Secure the new front differential using twelve M205 halfshaft flange bolts or nuts.
 2. Install three 19mm diff/frame bolts, ensuring two have matching nuts.
 
 </details>
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install eight new 14mm front drive shaft (DS) bolts or nuts.
 2. [Partial] Fit two new 32mm halfaxle/hub nuts to secure the wheels.
@@ -185,12 +257,16 @@ _Procedure reported by [t247]._
 
 <details><summary>Alternate procedure [t265] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a M205 rear differential from the Titan or Frontier.
 2. Mount rough country upper control arms to handle increased articulation.
 
 </details>
 
 <details><summary>Alternate procedure [t797] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a used or rebuilt Titan front differential into the Xterra.
 2. Swap in CV axles from a Nissan Pathfinder to match the new setup.
@@ -199,11 +275,15 @@ _Procedure reported by [t247]._
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Fill the new front differential with three quarts of 80W-90 or 75W-90 synthetic gear oil.
 
 </details>
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install PRG tie rod extensions to adjust steering geometry.
 
@@ -211,11 +291,15 @@ _Procedure reported by [t247]._
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Fit 1-inch spacers to the suspension if additional lift is desired.
 
 </details>
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Apply anti-seize grease to all bolt threads for easier future service.
 
@@ -223,11 +307,15 @@ _Procedure reported by [t247]._
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Replace halfaxle castle ring pins if the new ones did not come with them.
 
 </details>
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Lengthen the front ABS lines by bypassing connectors and hard-wiring an additional 12 inches of wire to both sides.
 
@@ -235,17 +323,23 @@ _Procedure reported by [t247]._
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Perform a garage alignment using a sharpie and measuring tape to center the steering wheel.
 
 </details>
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install extended front brake lines to accommodate the wider spindle position.
 
 </details>
 
 <details><summary>Alternate procedure [t462] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Verify the VDC system recalibrates or turns off after a brief test drive if the steering wheel sensor is confused.
 
@@ -270,26 +364,34 @@ _Procedure reported by [t247]._
 - 2011 Xterra Rear Axle [t247]
 - Brake Booster, Nissan: Often requires extra gaskets and a vacuum check valve [t247]
 - [Partial] CV Axles [t265]
+- [Partial] Drive shafts [t825]
+- Front differential (M205) [t825]
+- [Partial] Front differential (R180) [t825]
+- [Partial] Front Differential, 205 [t360]
+- Front shocks (Radflo 2.5s non-resi) [t825]
 - M205 Differential: Can be new with minor shipping scarring [t265]
 - M226 Rear Differential, from Titan [t247]
+- Nisstec MKII 2.5 Titan Swap Coilovers [t370]
+- [Partial] Rear Differential, M226 [t360]
 - [Partial] Rough Country Upper Control Arms, UCA [t265]
 - Titan Front Axle: Includes spindles and hubs [t247]
+- [Partial] Titan Front Axle [t247]
+- [Partial] Titan front suspension components [t889]
+- Titan hubs and rotors: Compatible with Dirt King long travel kit. [t954]
 - Titan M205 Front Differential [t462]
 - Two Lower Control Arms [t462]
 - Two Titan CV Halfshafts [t462]
 - Two Upper Control Arms [t462]
+- Upper control arms (SPC UCAs) [t825]
+- V8 Pathy extended axles [t889]
 
 ## Specifications
 
 - **ABS line extension length**: 12 inches [t462] (Claude-reviewed)
   - Comparison: owner-reported value.
-- **Bearing replacement cost (approx)**: $23 per side set [t462] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Differential Type**: M205 [t265] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Halfaxle/hub nut size**: 32mm [t462] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Recommended fluid viscosity**: 80W-90 or 75W-90 Synthetic [t462] (Claude-reviewed)
   - Comparison: owner-reported value.
 - **Spacer thickness**: 1 inch [t462] (Claude-reviewed)
   - Comparison: owner-reported value.
@@ -316,19 +418,42 @@ _Procedure reported by [t247]._
 - [Partial] Select a differential over extended axles to allow for future upgrades. [t265]
 - [Partial] Consider buying from a junkyard as the cheapest option. [t266]
 - Look for parts sold by individuals who found them rather than new inventory. [t266]
+- [Partial] The swap is considered justified primarily for regular rock crawling or semi-difficult trails. [t889]
+- For daily driving with occasional light off-roading, a standard suspension lift may suffice without the complexity of a Titan swap. [t889]
+- Selling original extended axles and CV boots can help break even on the front differential cost. [t889]
+- [Partial] The swap includes adjusting rear shackles and installing rear wheel spacers. [t889]
+- This configuration is ideal for crawling and medium-speed off-roading but may not be optimal for high-speed desert running. [t889]
+- CV ends must be swapped onto the extended axles during installation. [t889]
+- The VQ40DE power output is considered ideal for the Titan driveline components. [t360]
+- [Partial] Nisstec MKII coilovers are rebuildable, offering long-term cost savings compared to non-rebuildable units. [t370]
+- PRG sourced shocks may come with longer springs than Nisstec sourced units. [t370]
+- Titan swap provides approximately 6 inches of additional front width, requiring rear wheel spacers. [t825]
+- Radflo shocks ordered from PRG are valved differently than other brands and preferred. [t825]
+- This setup allows owners to defer the M205 swap until gear ratios are finalized. [t825]
+- The Nissan front suspension is robust, allowing CVs to operate at steeper angles. [t825]
+- Titan components are inherently stronger than stock Xterra parts. [t954]
+- [Partial] This swap is particularly beneficial when running a wider track stance. [t954]
+
+## Common mistakes
+
+- [Partial] Overestimating the need for a full Titan swap when only basic trail use is planned. [t889]
 
 ## Diagrams (links only)
 
-- http://img.tapatalk.com/d/14/02/17/mydy3aqy.jpg [t797]
+- [Partial] http://img.tapatalk.com/d/14/02/17/mydy3aqy.jpg [t797]
 - http://www.semperx.com/images/gallery/DSC_4438a.jpg [t462]
-- http://www.xterranation.org/attachment.php?attachmentid=2468&d=1406995713 [t265]
-- https://www.xterranation.org/data/attachments/1/1729-b008612439448468c4d785237a8541f4.jpg [t265]
 
 ## Source attributions
 
-- **t247**: Prime, "Complete Front & Rear Titan Swap", 2021-03-01. https://www.xterranation.org/index.php?threads/complete-front-rear-titan-swap.9928/
-- **t265**: eddieb, "Another titan swap", 2014-08-02. https://www.xterranation.org/index.php?threads/another-titan-swap.5743/
-- **t266**: gardy, "TS parts", 2014-05-26. https://www.xterranation.org/index.php?threads/ts-parts.5405/
-- **t462**: Oz_X, "Pre Titan Swap Checklist", 2012-05-12. https://www.xterranation.org/index.php?threads/pre-titan-swap-checklist.1571/
-- **t797**: 05x4x4, "Blew up my front end", 2014-02-16. https://www.xterranation.org/index.php?threads/blew-up-my-front-end.4828/
+- **t247**: "Complete Front & Rear Titan Swap", 2021-03-01. https://www.xterranation.org/index.php?threads/complete-front-rear-titan-swap.9928/
+- **t265**: "Another titan swap", 2014-08-02. https://www.xterranation.org/index.php?threads/another-titan-swap.5743/
+- **t266**: "TS parts", 2014-05-26. https://www.xterranation.org/index.php?threads/ts-parts.5405/
+- **t360**: "Suspension Advice", 2023-02-20. https://www.xterranation.org/index.php?threads/suspension-advice.10869/
+- **t370**: "Updated Nisstec MKII vs. Radflo coilovers", 2022-07-15. https://www.xterranation.org/index.php?threads/updated-nisstec-mkii-vs-radflo-coilovers.10672/
+- **t462**: "Pre Titan Swap Checklist", 2012-05-12. https://www.xterranation.org/index.php?threads/pre-titan-swap-checklist.1571/
+- **t496**: XterraPA, "Evolution Of The Beast", 2020-05-04. https://www.xterranation.org/index.php?threads/evolution-of-the-beast.9504/
+- **t797**: "Blew up my front end", 2014-02-16. https://www.xterranation.org/index.php?threads/blew-up-my-front-end.4828/
+- **t825**: "2011 lift options?", 2019-08-12. https://www.xterranation.org/index.php?threads/2011-lift-options.8977/
+- **t889**: "To titan swap or not to titan swap", 2016-11-02. https://www.xterranation.org/index.php?threads/to-titan-swap-or-not-to-titan-swap.7827/
+- **t954**: "Building a pre-runner!!", 2015-05-31. https://www.xterranation.org/index.php?threads/building-a-pre-runner.6910/
 

@@ -19,11 +19,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 1
-  partial_items: 2
+  reviewed_items: 0
+  partial_items: 0
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -32,28 +32,11 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
-
-> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
-
 ## Summary
 
-[Partial] [Unverified value] Swap in a 2.7L TD27T turbo diesel engine and keep the original automatic transmission. [t2165]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. [Unverified value] Swap in a 2.7L TD27T turbo diesel engine.
-2. [Partial] Keep the original automatic transmission.
-
-_Procedure reported by [t2165]._
-
-## Diagrams (links only)
-
-- http://www.xterranation.org/showthread.php?947-RoninJiro-s-Build-(now-diesel) [t2165]
+_No verified summary yet._
 
 ## Source attributions
 
-- **t2165**: diablo3662, "motor swaps ?", 2015-04-27. https://www.xterranation.org/index.php?threads/motor-swaps.6794/
+- **t2165**: "motor swaps ?", 2015-04-27. https://www.xterranation.org/index.php?threads/motor-swaps.6794/
 

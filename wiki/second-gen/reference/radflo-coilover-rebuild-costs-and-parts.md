@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -40,10 +40,10 @@ verification:
 
 ## Specifications
 
-- **Radflo rebuild cost**: $350 [t891] ([Unverified] single report)
+- **Radflo rebuild cost**: $350 [t891] (Claude-reviewed)
   - Comparison: owner-reported value.
 
 ## Source attributions
 
-- **t891**: Prime, "Older Radflo coilovers", 2016-09-02. https://www.xterranation.org/index.php?threads/older-radflo-coilovers.7772/
+- **t891**: "Older Radflo coilovers", 2016-09-02. https://www.xterranation.org/index.php?threads/older-radflo-coilovers.7772/
 

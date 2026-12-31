@@ -62,5 +62,5 @@ _Procedure reported by [t272]._
 
 ## Source attributions
 
-- **t272**: outback97, "How To: ARB CKMA12 Install - On Board Air for 2nd Gen Xterras", 2019-09-10. https://www.xterranation.org/index.php?threads/how-to-arb-ckma12-install-on-board-air-for-2nd-gen-xterras.9074/
+- **t272**: "How To: ARB CKMA12 Install - On Board Air for 2nd Gen Xterras", 2019-09-10. https://www.xterranation.org/index.php?threads/how-to-arb-ckma12-install-on-board-air-for-2nd-gen-xterras.9074/
 

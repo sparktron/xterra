@@ -54,5 +54,5 @@ _Procedure reported by [t2954]._
 
 ## Source attributions
 
-- **t2954**: jconway23, "Squeaky Leaf Spring", 2015-07-06. https://www.xterranation.org/index.php?threads/squeaky-leaf-spring.7015/
+- **t2954**: "Squeaky Leaf Spring", 2015-07-06. https://www.xterranation.org/index.php?threads/squeaky-leaf-spring.7015/
 

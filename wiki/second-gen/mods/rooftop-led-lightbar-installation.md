@@ -49,11 +49,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 11
+  reviewed_items: 4
+  partial_items: 8
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 7
+  withheld_items: 10
   pending_safety_values: 0
 ---
 -->
@@ -66,22 +66,7 @@ verification:
 
 ## Summary
 
-Soak roof airdam bolts, remove knee panel openings, and mount the lightbar with longer M6 bolts if needed. [t167]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Soak roof airdam bolts with penetrating oil 24 hours in advance to ensure smooth removal.
-2. Remove the three covered openings on the driver side knee panel using a rasp or reamer for switch fitment.
-3. Replace small connectors on the wiring harness switch with larger receivers to attach securely to the rocker switch.
-4. [Partial] Pull power wire from the passenger side fuse box and integrate it into the driver side rocker switch circuit.
-5. Mount the lightbar brackets, noting that M6 1x40 length hex head bolts are needed if rubber pads sit higher than a standard thread depth.
-6. Run wiring externally down the passenger side windshield using RTV sealant on the underside and black silicone to fill exposed tops for concealment.
-7. Apply weather-proofing electrical tape with an additional wrap of standard tape over light switch connectors near the brake booster.
-8. [Partial] Fill the Xterra airdam base holes with silicon and apply blue Loctite to bolts to prevent leaks.
-
-_Procedure reported by [t167]._
+_No verified summary yet._
 
 ## Tools
 
@@ -109,8 +94,6 @@ _Procedure reported by [t167]._
 
 ## Specifications
 
-- **Bolt length for high-mounted brackets**: 1x40 (M6 hex head) [t167] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Lightbar size**: 40 inch Curved Double Row LED [t167] ([Unverified] single report)
   - Comparison: owner-reported value.
 

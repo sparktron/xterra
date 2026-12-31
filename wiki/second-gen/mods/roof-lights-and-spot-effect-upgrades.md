@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -49,12 +49,11 @@ _Procedure reported by [t54]._
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/39/39194-9f885cdc6488f4bbbdef23143b1070ee.jpg [t54]
-- https://www.xterranation.org/data/attachments/39/39195-2ab481493256a38182ef4a744795ced1.jpg [t54]
-- https://www.xterranation.org/data/attachments/39/39196-a9765e9ffa4068707a2ccd8d453d427d.jpg [t54]
-- https://www.xterranation.org/data/attachments/39/39197-cf09040ddaf0daf165d9161efedb234c.jpg [t54]
+- [Partial] https://www.xterranation.org/data/attachments/39/39194-9f885cdc6488f4bbbdef23143b1070ee.jpg [t54]
+- [Partial] https://www.xterranation.org/data/attachments/39/39195-2ab481493256a38182ef4a744795ced1.jpg [t54]
+- [Partial] https://www.xterranation.org/data/attachments/39/39197-cf09040ddaf0daf165d9161efedb234c.jpg [t54]
 
 ## Source attributions
 
-- **t54**: PNWPRO4X, "Roof lights/boob lights mods upgrades?", 2026-08-08. https://www.xterranation.org/index.php?threads/roof-lights-boob-lights-mods-upgrades.11683/
+- **t54**: "Roof lights/boob lights mods upgrades?", 2026-08-08. https://www.xterranation.org/index.php?threads/roof-lights-boob-lights-mods-upgrades.11683/
 

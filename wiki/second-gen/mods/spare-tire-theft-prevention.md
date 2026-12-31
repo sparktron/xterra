@@ -68,5 +68,5 @@ _Procedure reported by [t622]._
 
 ## Source attributions
 
-- **t622**: AOW, "Spare Tire Lock", 2013-10-24. https://www.xterranation.org/index.php?threads/spare-tire-lock.4267/
+- **t622**: "Spare Tire Lock", 2013-10-24. https://www.xterranation.org/index.php?threads/spare-tire-lock.4267/
 

@@ -64,5 +64,5 @@ _Procedure reported by [t440]._
 
 ## Source attributions
 
-- **t440**: civicjoe, "Got OBA? - On Board Air", 2012-01-27. https://www.xterranation.org/index.php?threads/got-oba-on-board-air.843/
+- **t440**: "Got OBA? - On Board Air", 2012-01-27. https://www.xterranation.org/index.php?threads/got-oba-on-board-air.843/
 

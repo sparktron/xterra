@@ -38,5 +38,5 @@ verification:
 
 ## Source attributions
 
-- **t2218**: Prime, "Dash illumination. LED swap and color change.", 2014-10-21. https://www.xterranation.org/index.php?threads/dash-illumination-led-swap-and-color-change.6051/
+- **t2218**: "Dash illumination. LED swap and color change.", 2014-10-21. https://www.xterranation.org/index.php?threads/dash-illumination-led-swap-and-color-change.6051/
 

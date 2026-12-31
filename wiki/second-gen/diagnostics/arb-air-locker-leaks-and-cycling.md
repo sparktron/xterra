@@ -19,11 +19,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 3
+  reviewed_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -38,15 +38,6 @@ verification:
 
 Apply soapy water to all air locker joints and watch for bubbles forming at the seal rings. [t802]
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Apply soapy water to all air locker joints.
-2. Watch for bubbles forming at the seals.
-
-_Procedure reported by [t802]._
-
 ## Tips & gotchas
 
 - Look specifically at the seal rings where they crimp into tight tolerances. [t802]
@@ -59,5 +50,5 @@ _Procedure reported by [t802]._
 
 ## Source attributions
 
-- **t802**: metzican, "ARB Leaking", 2013-10-18. https://www.xterranation.org/index.php?threads/arb-leaking.4245/
+- **t802**: "ARB Leaking", 2013-10-18. https://www.xterranation.org/index.php?threads/arb-leaking.4245/
 

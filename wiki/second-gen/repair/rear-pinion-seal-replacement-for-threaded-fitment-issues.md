@@ -6,8 +6,7 @@ generation: second-gen
 category: repair
 applies_to:
   years: []
-  trims:
-  - X
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -22,10 +21,9 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -51,5 +49,5 @@ _Procedure reported by [t794]._
 
 ## Source attributions
 
-- **t794**: Razzmaniac, "Rear Differential Whine", 2013-07-19. https://www.xterranation.org/index.php?threads/rear-differential-whine.3806/
+- **t794**: "Rear Differential Whine", 2013-07-19. https://www.xterranation.org/index.php?threads/rear-differential-whine.3806/
 

@@ -22,7 +22,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 2
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -41,7 +41,9 @@ verification:
 
 [Partial] Identify the rear differential's four spider gear configuration. [t669]
 
+[Partial] Identify the rear differential's four spider gear configuration. [t669]
+
 ## Source attributions
 
-- **t669**: jhill15, "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
+- **t669**: "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
 

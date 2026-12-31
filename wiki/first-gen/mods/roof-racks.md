@@ -5,8 +5,12 @@ title: Roof racks and storage
 generation: first-gen
 category: mods
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2000
+  - 2002
+  - 2004
+  trims:
+  - X
   engine: []
   drivetrain: []
 shared_platform: []
@@ -17,6 +21,17 @@ tools:
 - Bicycle pump
 - Bungee cord
 - Vise grips
+- Steel clamps
+- Bolt and wingnut or Quick Fist (optional)
+- White grease
+- Garbage bag (for winter)
+- Nuts and bolts with knobs
+- JBweld (for seat mounting)
+- Bolt/wingnut or Quick Fist (optional)
+- Phillips head screwdriver
+- Phillips head screwdriver
+- Masking tape
+- Paint masks for logos
 parts:
 - name: '#18 x 1 inch Hex Bolts (5/16 in.)'
   oem_part_no: ''
@@ -26,8 +41,6 @@ parts:
   oem_part_no: ''
 - name: 1/2 in. x 10 ft. Electric Metallic Tube Conduit
   oem_part_no: ''
-- name: 1/8 in. x 1 in. Zinc-Plated Fender Washer
-  oem_part_no: ''
 - name: 1/8 in. x 3/16 in. Aluminum Rivets
   oem_part_no: ''
 - name: 2 x 90-degree PVC elbows
@@ -36,33 +49,72 @@ parts:
   oem_part_no: ''
 - name: 3 X 10' pieces of 1-inch PVC pipe
   oem_part_no: ''
-- name: 4 x PVC end caps (optional)
+- name: 4 rear hooks
   oem_part_no: ''
-- name: 6-foot piece of steel rail
+- name: 4 x PVC end caps (optional)
   oem_part_no: ''
 - name: Camo tarp
   oem_part_no: ''
+- name: Cargo area separator net
+  oem_part_no: ''
+- name: Exhaust clamp
+  oem_part_no: ''
+- name: Fluorescent yellow cordage
+  oem_part_no: ''
 - name: Grommets (additional)
   oem_part_no: ''
+- name: Hi-Lift jack
+  oem_part_no: ''
+- name: Hi-Lift jack mount clamps
+  oem_part_no: ''
+- name: Krylon black dual (paint+primer)
+  oem_part_no: ''
+- name: Loc-Rac
+  oem_part_no: ''
+- name: Metal ceiling hooks
+  oem_part_no: 79936-2Z603
+- name: Metal ceiling hooks
+  oem_part_no: 79936-2Z603
+- name: Molle Panels with hardware
+  oem_part_no: ''
+- name: Molle Panels with hardware
+  oem_part_no: ''
 - name: Nilight 90020B Mounting Bracket
+  oem_part_no: ''
+- name: Nissan KY2 (Granite) paint
+  oem_part_no: ''
+- name: Plastic-coated aluminum closet rack
+  oem_part_no: ''
+- name: Primer and flat black paint
+  oem_part_no: ''
+- name: Raingler ceiling cargo net
+  oem_part_no: ''
+- name: Rear seat mount hardware
   oem_part_no: ''
 - name: Roof rack with side rails
   oem_part_no: ''
 - name: Tarp
   oem_part_no: ''
 sources:
+- t1451
+- t1452
 - t1458
+- t1461
 - t1484
 - t1692
 - t1808
+- t1832
+- t2245
+- t2250
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 15
-  partial_fields: []
+  reviewed_items: 2
+  partial_items: 50
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 31
   pending_safety_values: 0
 ---
 -->
@@ -83,31 +135,37 @@ Identify the rubber trim piece attached to the front fairing, then remove the en
 
 Inspect rear roof supports to see if they are still attached to the headliner. [t1458]
 
+[Partial] Secures a heavy Hi-Lift jack to the vehicle's roof rack using custom or commercial clamps, keeping gear out of the interior and accessible from outside. [t1461]
+
+[Partial] Places a 48-inch Hi-Lift jack horizontally under the rear seat or in the cargo area to protect it from weather and free up roof space. [t1461]
+
+[Partial] Install DepHep Molle panels using factory Metal ceiling hooks 79936-2Z603 with a Phillips head screwdriver, ensuring hook orientation faces away from the window and L brackets face the window. [t2245]
+
+[Partial] Install DepHep Molle panels with hardware and Metal ceiling hooks 79936-2Z603 using a Phillips head screwdriver, ensuring hooks face away from windows and L brackets face them. [t2245]
+
+[Partial] Constructs a functional roof rack from scrap materials to provide cargo carrying capacity without significant expense. [t1451]
+
+[Partial] Integrates a MOLLE window panel with the ceiling cargo net by adjusting hook orientation to ensure both components function together. [t1452]
+
+[Partial] This procedure involves priming and painting factory silver roof rack rails flat black, then applying custom masks to paint the XTerra logo in Nissan KY2 (Granite) body color for a customized appearance. [t2250]
+
+## Symptoms / When you need this
+
+- Need to keep heavy or muddy equipment away from interior items [t1461]
+- Desire for exterior accessibility of recovery gear [t1461]
+- [Partial] Need to protect jack from weather elements [t1461]
+- Desire for combined overhead storage and passenger/cargo separation [t1452]
+- Factory silver roof rack does not match the vehicle or look good [t2250]
+
 ## Procedure
 
 1. Inspect the rear roof supports to see if they are still attached to the headliner.
 
 _Procedure reported by [t1458]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/roof-supports-attn-headliner-diyers.5123/>_
 
-<details><summary>Alternate procedure [t1484] [Partial]</summary>
-
-1. Cut two pieces of 1-1/2 in. x 14-Gauge zinc-plated slotted angle to a length of 72 inches each.
-2. [Partial] Cut five pieces of 1/2 in. electric metallic tube conduit, with three cross bars cut from the first piece and one bar remaining on each of the other two pieces.
-3. Drill out four fender washers per cross bar location to fit the rivets inside the slotted angle iron.
-4. Attach the angled side rails to the stock roof rails using 5/16 in. #18 x 1 inch hex bolts and nylock nuts through the Nilight mounting brackets.
-5. Position a conduit piece between each pair of angle iron cross bars, ensuring three fit per 10 ft length where possible.
-6. [Partial] Secure the first end of each conduit to its corresponding slotted angle using two EMT straps with aluminum rivets on one side.
-7. Flip the assembly over and secure the opposite ends of all five conduits to their respective angles using more EMT straps and aluminum rivets.
-8. [Partial] Install a 1/8 in. x 3/16 in. aluminum finishing washer under each exposed head of the six rivets per cross bar location for a flush finish.
-9. Prime the entire assembled roof rack structure with primer coat paint.
-10. [Partial] Apply two coats of topcoat paint over the primed surface to complete the fabrication.
-11. Mount the driver-side assembly onto the vehicle's stock rails by attaching the Nilight brackets and bolting them in place.
-12. [Partial] Rotate the passenger-side mounting brackets slightly inward until they sit at a 90-degree angle relative to the rack frame.
-13. Attach the passenger-side assembly to the vehicle using bolts through the adjusted brackets.
-
-</details>
-
 <details><summary>Alternate procedure [t1692] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Take the exhaust clamps and place them on the roof rack.
 2. Put the back side of each clamp onto the rail first.
@@ -125,6 +183,8 @@ _Procedure reported by [t1458]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1692] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Attach a tarp to the roof rack rails using grommets.
 2. Tie off the tarp grommets directly onto the roof rack rails.
 
@@ -132,12 +192,16 @@ _Procedure reported by [t1458]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1484] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Attach a Thule cargo box to the roof rack bars.
 2. Load approximately 80 pounds of gear into the box.
 
 </details>
 
 <details><summary>Alternate procedure [t1808] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Identify the rubber trim piece attached to the front fairing.
 2. Remove the entire assembly as one single unit.
@@ -150,6 +214,17 @@ _Procedure reported by [t1458]. Photos of this job are in the source: <https://w
 - Bicycle pump [t1692]
 - [Partial] Bungee cord [t1692]
 - [Partial] Vise grips [t1484]
+- [Partial] Steel clamps [t1461]
+- Bolt and wingnut or Quick Fist (optional) [t1461]
+- [Partial] White grease [t1461]
+- [Partial] Garbage bag (for winter) [t1461]
+- [Partial] Nuts and bolts with knobs [t1461]
+- [Partial] JBweld (for seat mounting) [t1461]
+- [Partial] Bolt/wingnut or Quick Fist (optional) [t1461]
+- [Partial] Phillips head screwdriver [t2245]
+- [Partial] Phillips head screwdriver [t2245]
+- Masking tape [t2250]
+- Paint masks for logos [t2250]
 
 ## Parts
 
@@ -157,16 +232,31 @@ _Procedure reported by [t1458]. Photos of this job are in the source: <https://w
 - #6 Nickel Plated Finishing Washer: 100-piece pack; optional but recommended for a flush finish, $5.25. [t1484]
 - 1-1/2 in. x 14-Gauge Zinc-Plated Slotted Angle, 72 in.: Two pieces required, $18.28 each. [t1484]
 - 1/2 in. x 10 ft. Electric Metallic Tube Conduit: Five pieces used to create cross bars; cut into three 33-inch sections per piece if needed. [t1484]
-- 1/8 in. x 1 in. Zinc-Plated Fender Washer: Drill out standard washers to 3/16 inch if needed; four per cross bar required. [t1484]
 - [Partial] 1/8 in. x 3/16 in. Aluminum Rivets: 50-pack required; buy an extra pack to account for breakage during crimping. [t1484]
 - 2 x 90-degree PVC elbows [t1692]
 - [Partial] 2x 3-inch exhaust clamps [t1692]
 - [Partial] 3 X 10' pieces of 1-inch PVC pipe [t1692]
+- [Partial] 4 rear hooks [t1452]
 - [Partial] 4 x PVC end caps, optional [t1692]
-- 6-foot piece of steel rail [t1692]
 - Camo tarp [t1692]
+- [Partial] Cargo area separator net [t1452]
+- [Partial] Exhaust clamp [t1461]
+- Fluorescent yellow cordage [t1451]
 - [Partial] Grommets, additional [t1692]
+- [Partial] Hi-Lift jack [t1461]
+- Hi-Lift jack mount clamps [t1461]
+- Krylon black dual, paint+primer [t1451]
+- Loc-Rac [t1461]
+- Metal ceiling hooks (79936-2Z603) [t2245]
+- Metal ceiling hooks (79936-2Z603) [t2245]
+- Molle Panels with hardware: Includes 3 tabs, screws for plastic, and bolts for panel attachment. [t2245]
+- Molle Panels with hardware: Includes 3 tabs, screws for plastic, and bolts for panel attachment. [t2245]
 - Nilight 90020B Mounting Bracket: Two per pack; three packs used for the build, $9 each. [t1484]
+- Nissan KY2, Granite paint [t2250]
+- Plastic-coated aluminum closet rack [t1451]
+- Primer and flat black paint [t2250]
+- Raingler ceiling cargo net [t1452]
+- [Partial] Rear seat mount hardware [t1461]
 - Roof rack with side rails [t1692]
 - Tarp [t1692]
 
@@ -184,21 +274,46 @@ _Procedure reported by [t1458]. Photos of this job are in the source: <https://w
 - [Partial] Note that the bottom seal is integrated into this removable cover rather than sitting directly on the roof rails, preventing damage during removal or painting prep. [t1808]
 - Note that these supports may have detached from the roof during previous removals or over time. [t1458]
 - [Partial] Check for similar loose support issues in other Xterra owners who have removed their headliners before. [t1458]
+- [Partial] Use white grease on the jack and wrap in a garbage bag during winter if mounted on the roof. [t1461]
+- [Partial] Consider mounting through holes in the jack for easier installation compared to clamping around it. [t1461]
+- A 48-inch jack fits well under the rear seat without rattling or vibrating. [t1461]
+- The rear seat naturally prevents shifting, though a bolt/wingnut or Quick Fist can be added for extra security. [t1461]
+- Ensure the open part of the metal ceiling hook faces away from the window. [t2245]
+- The L brackets on the bottom of the panel should face the window. [t2245]
+- The open part of the metal ceiling hook must face away from the window. [t2245]
+- L brackets on the bottom of the panel should face the window. [t2245]
+- [Partial] Position the rack approximately at the third line down from the top of the rear glass. [t1451]
+- Small nets require only the four rear hooks. [t1452]
+- Large nets require both the Oh-bar bars and the four ceiling hooks. [t1452]
+- Extra mounts are available to create additional tie-down points. [t1452]
+- The ceiling net, MOLLE window panel, and cargo separator can all work together. [t1452]
+- Turning the hooks around is necessary to install the window panel. [t1452]
+- [Partial] Order graphics and masks from Graveyard Graphics for this application. [t2250]
 
 ## Common mistakes
 
 - [Partial] Rushing the process without realizing the whole front spoiler assembly comes off together. [t1808]
+- Dropping the heavy jack onto the roof can cause dents. [t1461]
+- Storing the jack on rear seats without protection can damage seats and interior doors. [t1461]
+- [Partial] A 60-inch jack may not fit under the rear seat if a DepHep rack is also installed. [t1461]
 
 ## Diagrams (links only)
 
 - http://i1199.photobucket.com/albums/aa464/jmnielsen1/_DSC3150.jpg [t1692]
-- http://img.tapatalk.com/d/14/04/08/epy6uqyn.jpg [t1458]
-- http://img.tapatalk.com/d/14/04/08/pa6ypujy.jpg [t1458]
+- [Partial] http://i969.photobucket.com/albums/ae172/xterror04/Mobile%20Uploads/image_zps1da6ae1c.jpg [t2245]
+- [Partial] http://i969.photobucket.com/albums/ae172/xterror04/Mobile%20Uploads/image_zps3843823a.jpg [t2245]
+- [Partial] http://i969.photobucket.com/albums/ae172/xterror04/Mobile%20Uploads/image_zpsc6da0370.jpg [t2245]
 
 ## Source attributions
 
+- **t1451**: "Low-cost Lobo", 2014-09-28. https://www.xterranation.org/index.php?threads/low-cost-lobo.5969/
+- **t1452**: "Ceiling cargo net", 2014-11-05. https://www.xterranation.org/index.php?threads/ceiling-cargo-net.6096/
 - **t1458**: KChurch86, "Roof supports? ATTN: HEADLINER DIY'ers", 2014-04-07. https://www.xterranation.org/index.php?threads/roof-supports-attn-headliner-diyers.5123/
+- **t1461**: "Hi-lift jack roof rack mount", 2014-02-07. https://www.xterranation.org/index.php?threads/hi-lift-jack-roof-rack-mount.4775/
 - **t1484**: Gen X, "DIY Roof Rack", 2019-11-21. https://www.xterranation.org/index.php?threads/diy-roof-rack.9217/
 - **t1692**: jmnielsen, "How To: Homebrew X-Awning", 2012-05-17. https://www.xterranation.org/index.php?threads/how-to-homebrew-x-awning.1614/
-- **t1808**: Rocket, "How to remove Roof Rack Front Cover", 2013-07-17. https://www.xterranation.org/index.php?threads/how-to-remove-roof-rack-front-cover.3800/
+- **t1808**: "How to remove Roof Rack Front Cover", 2013-07-17. https://www.xterranation.org/index.php?threads/how-to-remove-roof-rack-front-cover.3800/
+- **t1832**: "Granite4x2's 2004 build", 2013-04-02. https://www.xterranation.org/index.php?threads/granite4x2s-2004-build.3211/
+- **t2245**: xterror04, "DepHep Molle Panels from XERRA PERFORMANCE", 2014-10-16. https://www.xterranation.org/index.php?threads/dephep-molle-panels-from-xerra-performance.6036/
+- **t2250**: "Roof rack paint job...with a little help from Graveyard Graphics", 2014-07-07. https://www.xterranation.org/index.php?threads/roof-rack-paint-job-with-a-little-help-from-graveyard-graphics.5627/
 

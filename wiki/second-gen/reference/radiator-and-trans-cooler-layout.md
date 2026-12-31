@@ -23,7 +23,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -48,5 +48,5 @@ _Procedure reported by [t998]._
 
 ## Source attributions
 
-- **t998**: Logisense, "How to bypass radiator", 2012-05-04. https://www.xterranation.org/index.php?threads/how-to-bypass-radiator.1542/
+- **t998**: mudchet, "How to bypass radiator", 2012-05-04. https://www.xterranation.org/index.php?threads/how-to-bypass-radiator.1542/
 

@@ -16,18 +16,16 @@ tools: []
 parts:
 - name: Low profile strut channel
   oem_part_no: ''
-- name: Wood shims (2x4)
-  oem_part_no: ''
 sources:
 - t41
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 2
-  partial_items: 2
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -54,7 +52,6 @@ _Procedure reported by [t41]._
 ## Parts
 
 - [Partial] Low profile strut channel: Optional reinforcement; 6'8" length mentioned [t41]
-- Wood shims, 2x4: To shim up the front of the system ~2 inches [t41]
 
 ## Tips & gotchas
 
@@ -63,10 +60,10 @@ _Procedure reported by [t41]._
 
 ## Diagrams (links only)
 
-- https://images1.mcmaster.com/init/gfx/favicon/192x192.png?ver=1766419622 [t41]
-- https://www.mcmaster.com/init/gfx/favicon/favicon.ico [t41]
+- [Partial] https://images1.mcmaster.com/init/gfx/favicon/192x192.png?ver=1766419622 [t41]
+- [Partial] https://www.mcmaster.com/init/gfx/favicon/favicon.ico [t41]
 
 ## Source attributions
 
-- **t41**: Keevohh, "How-to: Xterra Interior Buildout Drawer and Kitchen System", 2021-09-01. https://www.thenewx.org/threads/how-to-xterra-interior-buildout-drawer-and-kitchen-system.282917/
+- **t41**: "How-to: Xterra Interior Buildout Drawer and Kitchen System", 2021-09-01. https://www.thenewx.org/threads/how-to-xterra-interior-buildout-drawer-and-kitchen-system.282917/
 

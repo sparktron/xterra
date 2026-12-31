@@ -67,5 +67,5 @@ verification:
 
 ## Source attributions
 
-- **t904**: Prime, "Project Red Turn Signals Suck", 2016-12-23. https://www.xterranation.org/index.php?threads/project-red-turn-signals-suck.7886/
+- **t904**: "Project Red Turn Signals Suck", 2016-12-23. https://www.xterranation.org/index.php?threads/project-red-turn-signals-suck.7886/
 
