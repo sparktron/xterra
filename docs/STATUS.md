@@ -1,6 +1,6 @@
 # Project status
 
-**Updated** 2026-12-23 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 merged to `master` in PR 26, the Task 17 applicability follow-ups (factory trims only, years filed as trims) in PR 27; the production database is migrated and fully verified; `wiki/` has not been regenerated
+**Updated** 2026-12-30 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 merged to `master` in PR 26, the Task 17 applicability follow-ups (factory trims only, years filed as trims) in PR 27; the production database is migrated and fully verified; `wiki/` has not been regenerated
 
 Phase 2 is implemented: closed-list job identity (08), one collection policy (09), source revisions and normalized
 posts (10), post-boundary chunks that keep evidence (11), one evidence selector with real attribution (12), review
@@ -39,21 +39,46 @@ with whole-set validation and a withheld-text leak check (19). Details, tests an
   forum listing gave. No thread is in error now. No fact or verdict changed. Tests: `tests/test_retry_errors.py`; the suite
   passed 387.
 - `xw status` still shows `xterranation` as `failed` ("thread or chunk error"), set by the first trial harvest while other
-  threads were still in error. A harvest that ends clean does not clear an earlier status; the next `xw run` sets it again.
+  threads were still in error, and `xterranation-gen1` as `queued`, though neither has chunks left to do. A harvest that ends clean
+  does not clear an earlier status; the next `xw run` sets it again.
+- **All pending chunks are extracted and verified** (2026-12-25 sample of 24, the other 1,544 on 2026-12-29/30), on v1 settings with
+  `huihui-qwen3.5-27b-abliterated`, after a backup (`data/xw.sqlite.bak-pre-extract-1568-2026-12-25`). No chunk or fact
+  failed. 2,223 new facts (5,333 in all). `xw census`: 41,943 claims expected and judged, none missing, stale or failed. Every
+  fact and verdict from before is unchanged (compared row by row with the backup, 2026-12-30). Extraction took 7.5 hours and verification 6.7. Of 5,826 decoys, 6 were accepted
+  and those calls discarded. New verdicts: 8,379 supported, 6,243 partial, 3,638 unsupported.
+- **The rejection rate rose because the verifier changed, not because the new facts are worse.** Without diagram claims, 17%
+  of the new claims are unsupported against 6% of the older forum claims. The November notes below record a 9B verifier; this run used
+  the 27B. Re-judged by the 27B, 30 random older facts (231 claims) went from 4% to 27% unsupported; 30 new ones got
+  18%. The pre-December prompt gave 23% and 12%, so the stricter prompt explains about 5 points; the rest is
+  probably the change of model (inferred, the 9B was not re-run). The older verdicts are therefore more lenient than the new ones. They still stand; nothing was re-verified in the database.
+  Source text read for six older facts whose claims the 27B newly rejects: most rejections are fair (an owner's
+  description turned into a step), at least one looks too strict (the headlight-hood summary, fact 2298).
+- **The two faults that made `xw export` refuse are fixed** (2026-12-30). Fact 5342 lists one product and its part
+  numbers as a tool and as a part. (1) The source lists the numbers with commas and no spaces, and `grounding._flat` read the first
+  comma as a decimal point, so the tool was withheld although the verifier supported it. A comma between two numbers of four or
+  more digits now separates a list; decimals and thousands are read as before. (2) `publish.withheld_leaks` compared a withheld
+  text with a part's name and number separately, though the page prints them on one line, so it reported a leak. It now also
+  compares the whole printed line, and does the same for an undisputed spec's item and value. Recomputing every fact whose claim or source
+  holds such a list (252 of 5,333) changes one claim, that tool, from withheld to published; none is lost and no safety value changes.
+  On a disposable copy of the full database, preview export and QA pass in both layouts: legacy 1,877 pages, jobs 114 pages, each from
+  5,315 facts. Against the previews made without fact 5342, only its page and the indexes and source lists that count it differ.
+  The suite passed 392. No real export ran.
+- **Trouble codes are still never extracted**: no stored fact has a `dtcs` value, and all 97 targeted retries recovered nothing.
+  The site review of 2026-11-04 found the same gap; `prompts/extract.md` has no rule for codes or engines.
 - Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.
   As a result, 96 pages lose the `community-consensus` tag and 7 safety specs become marked unconfirmed. Nothing
   newly publishes or is withheld.
 - Task 14 changes only the torque-reference report, which now shows store and drawing comparisons in separate columns.
 
 **Not run:** nothing was published or exported to `wiki/`. There was no live crawl beyond those 46 threads, no conditional refresh against a real
-forum, no extraction (newly kept posts were not extracted), no `wiki-reviewer` round on a new batch, and no interactive
-`xw triage`. No non-preview export ran: `xw export` refuses while production has 1,568 pending chunks. Tasks 18, 20 and 21 need approval because they involve GPU work, rollout or crawling.
+forum, no re-extraction of threads whose newly kept posts came after their extraction, no `wiki-reviewer` round on a new batch, and no interactive
+`xw triage`. No non-preview export ran. Tasks 18, 20 and 21 need approval because they involve GPU work, rollout or crawling.
 
 See the [Phase 1 engineering record](PHASE-1-IMPLEMENTATION.md) for measurements, per-task tests,
 migration and host commands. Keep production on v1. The checked-in reports still contain rejected
 excerpts. Do not publish or index those files. Use a new isolated preview for inspection.
 The 1,328 diagram classifications, six missing judgments and six decoy retries the main DB needed were done on 2026-12-22.
-The 1,568 pending chunks (1,520 before the 46 failed threads were read) also remain. No working wiki pages were regenerated.
+The 1,568 pending chunks were done by 2026-12-30. No working wiki pages were regenerated.
 The host finished the guarded arm independently. Resume returned complete for all 825 expected claims.
 The new LM Studio response checks still require a host smoke test and two-chunk sample.
 The final offline suite passed 250 tests. Both isolated previews passed QA. The 310-fact replay retained 176 topics and 203 procedures with zero of the 40 known excerpts.

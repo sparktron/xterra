@@ -78,6 +78,9 @@ The local model is not trusted. Each item names the guarding test, or says none 
   `test_a_diagram_address_with_a_space_publishes_encoded_on_the_verdict_it_has`,
   `test_an_image_address_with_a_parenthesis_is_grounded_only_as_a_whole_marker`,
   `test_a_diagram_address_with_a_parenthesis_publishes_on_the_verdict_it_has`.
+  A comma between two numbers of four or more digits separates a list ("PN-40410,40415"), never a decimal or a thousands
+  group (`grounding._flat`). Tests: `test_a_comma_list_of_long_numbers_without_spaces_is_read_as_whole_numbers`,
+  `test_a_comma_list_never_changes_decimals_or_thousands_or_lends_a_unit`.
   `ground_fact` returns lists index-aligned with the fact's lists; a new list field on `Fact` needs a matching
   entry. `export.load_rows` recomputes grounding from chunk text on every export (`facts.grounding_json` is not read),
   so a tightened rule applies to old facts. Tests: `tests/test_grounding.py`.
@@ -158,7 +161,9 @@ The local model is not trusted. Each item names the guarding test, or says none 
   checks the staged pages and models as a whole: every staged `.md` carries `GENERATED`, JSON and CSV parse, each generation has its
   supporting files, every page model has its page, every local link resolves to a staged file or a hand-made file in `wiki/` (curated
   guides included; a generated page about to be replaced does not count), nothing is staged under a curated `vehicle/` folder, and no
-  withheld item's text (8 or more words, unless a published item says the same) appears in any public file. A refusal raises
+  withheld item's text (8 or more words, unless a published item says the same) appears in any public file. A part's name with its number, and an
+  undisputed spec's item with its value, count as one published item, because the page prints each on one line
+  (`export.published_strings`; `test_a_published_part_never_excuses_a_different_withheld_text`). A refusal raises
   `PublishError`; `xw export` prints the problems and exits 1. Publishing writes `data/publish/pending.json`, moves models, then wiki
   pages, removes stale files, writes `manifest.json` (SHA-256 of every file) and removes the pending file; `qa` refuses while it exists.
   A future public search index must be built into the staged set so the leak check covers it. Tests: `tests/test_publish_manifest.py`.
