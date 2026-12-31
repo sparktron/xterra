@@ -1702,13 +1702,15 @@ _DIAGNOSTIC_KEYS = {"withheld", "metadata_withheld"}
 
 
 def published_strings(value: Any, key: str = "") -> list[str]:
-    """Every text a page model publishes (not its withheld-item locators), for the publish leak check."""
+    """Every text a page model publishes (not its withheld-item locators), for the publish leak check. A part's name and
+    number, and an undisputed spec's item and value, are also given together, as `render_model` prints them on one line."""
     if key in _DIAGNOSTIC_KEYS:
         return []
     if isinstance(value, str):
         return [value]
     if isinstance(value, dict):
-        return [s for k, v in value.items() for s in published_strings(v, str(k))]
+        line = [f"{value[a]} {value[b]}" for a, b in (("name", "part_number"), ("item", "display")) if value.get(a) and value.get(b)]
+        return line + [s for k, v in value.items() for s in published_strings(v, str(k))]
     if isinstance(value, (list, tuple)):
         return [s for v in value for s in published_strings(v)]
     return []

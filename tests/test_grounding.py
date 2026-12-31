@@ -1,6 +1,6 @@
 from xw.grounding import (dtc_grounded, grounded_terms, ground_fact, has_long_overlap, link_address, link_grounded,
-                          number_tokens,
-                          part_grounded, spec_grounded, spec_value_grounded)
+                          number_tokens, numbers_grounded,
+                          part_grounded, spec_grounded, spec_value_grounded, unit_grounded)
 from xw.schemas import Fact, Part, Spec
 
 TEXT = "Torque the pivot bolts to 83 ft-lb. Drain 1,000 ml and refill 7,5 l. New arm 54500-EA000. Code P0340 returned. [image: https://x.invalid/a.png]"
@@ -10,6 +10,25 @@ def test_number_tokens_normalise():
     assert number_tokens("83 ft-lb (113 N·m)") == ["83", "113"]
     assert number_tokens("1,000 ml") == ["1000"]
     assert number_tokens("7,5 l") == ["7.5"]
+
+
+def test_a_comma_list_of_long_numbers_without_spaces_is_read_as_whole_numbers():
+    """A source that wrote "(PN-40410,40415,40417)" was read as 40410.40415 and 40417, so a supported tool that named
+    all three was withheld (2026-12-30). Only whole numbers the source prints count."""
+    src = "The tuner (PN-40410,40415,40417) fits 2005,2006 trucks."
+    assert number_tokens(src) == ["40410", "40415", "40417", "2005", "2006"]
+    assert numbers_grounded("Tuner (PN-40410, 40415, 40417)", src) and numbers_grounded("Fits 2006 trucks", src)
+    for wrong in ("PN-40416", "PN-4041", "PN-0415", "40410.40415", "4041040415", "2005.2006", "2007"):
+        assert not numbers_grounded(wrong, src), wrong
+
+
+def test_a_comma_list_never_changes_decimals_or_thousands_or_lends_a_unit():
+    for text, tokens in (("7,5 l", ["7.5"]), ("12,75 mm", ["12.75"]), ("0,0015 in", ["0.0015"]), ("12,3456", ["12.3456"]),
+                         ("1,000 ml", ["1000"]), ("1,234,567", ["1234567"]), ("10,000 miles", ["10000"])):
+        assert number_tokens(text) == tokens, text
+    src = "It ran 5000,6000 psi in the test."
+    assert unit_grounded("6000", "psi", src)
+    assert not unit_grounded("5000", "psi", src)      # the source puts the unit on the last number only
 
 
 def test_spec_grounded_true_and_false():

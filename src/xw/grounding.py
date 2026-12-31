@@ -24,8 +24,10 @@ _NUM = re.compile(r"\d+(?:\.\d+)?")
 
 
 def _flat(text: str) -> str:
-    """Lowercase, collapse whitespace, and normalize 1,000 -> 1000 and 7,5 -> 7.5."""
+    """Lowercase, collapse whitespace, and normalize 1,000 -> 1000 and 7,5 -> 7.5. A comma between two numbers of four or
+    more digits is neither: it separates a list the writer gave no spaces ("PN-40410,40415", "2005,2006")."""
     text = text.lower().replace(" ", " ")
+    text = re.sub(r",(?<=\d{4},)(?=\d{4})", ", ", text)
     text = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", text)
     text = re.sub(r"(?<=\d),(?=\d)", ".", text)
     return re.sub(r"\s+", " ", text)
