@@ -49,5 +49,5 @@ verification:
 
 ## Source attributions
 
-- **t2064**: TKDx00, "Front Axle/CV assembly Replacement", 2013-10-06. https://www.xterranation.org/index.php?threads/front-axle-cv-assembly-replacement.4183/
+- **t2064**: "Front Axle/CV assembly Replacement", 2013-10-06. https://www.xterranation.org/index.php?threads/front-axle-cv-assembly-replacement.4183/
 

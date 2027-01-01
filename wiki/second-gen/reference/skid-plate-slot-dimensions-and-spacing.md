@@ -23,7 +23,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -36,7 +36,7 @@ verification:
 
 ## Summary
 
-Drill holes at slot ends and use staggered slots measuring one-quarter to three-eighths inch wide by four inches long. [t183]
+_No verified summary yet._
 
 ## Procedure
 
@@ -57,5 +57,5 @@ _Procedure reported by [t183]._
 
 ## Source attributions
 
-- **t183**: TerryD, "Shrockworks Skids and Cooling", 2023-06-20. https://www.xterranation.org/index.php?threads/shrockworks-skids-and-cooling.10970/
+- **t183**: "Shrockworks Skids and Cooling", 2023-06-20. https://www.xterranation.org/index.php?threads/shrockworks-skids-and-cooling.10970/
 

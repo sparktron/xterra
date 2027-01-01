@@ -10,18 +10,14 @@ applies_to:
   - 2012
   - 2013
   - 2014
+  - 2015
   trims:
-  - D40
-  - Gen2
   - OR
   - Off-Road
-  - PRO-2X
   - PRO-4X
   - S
   - SE
-  - Titan
   - X
-  - Xterra
   engine: []
   drivetrain: []
 shared_platform:
@@ -36,6 +32,7 @@ tools:
 - Grinder
 - Jack stands
 - Tire removal tools
+- Jack stands
 - Breaker bar or cheater bar
 - Wrenches and sockets (17mm, 19mm, 22mm)
 - Needle nose pliers
@@ -44,46 +41,137 @@ tools:
 - Floor jack
 - Vice grips
 - Step bits for drilling
-- Sawzall
 - Pneumatic cutting wheel
 - '#8 hardened bolts with nuts and washers (from Ace Hardware)'
 - Wire brush/hammer/maul
 - Wrench
 - Jack
+- Jackstands
+- Jack
 - Measuring tool
 - Welder
+- Welder
+- Saw
 - Saw
 - Wrench or pliers (implied for undoing and spacing)
 parts:
 - name: 1.5-inch Spring Spacer
   oem_part_no: ''
+- name: 1/2" spacer
+  oem_part_no: ''
 - name: 1/2-inch Spacer
+  oem_part_no: ''
+- name: 1/4" top spacer
   oem_part_no: ''
 - name: 2-inch Add-A-Leaf
   oem_part_no: ''
 - name: 2-inch body lift block (5 per side)
   oem_part_no: ''
+- name: 2-inch body lift kit
+  oem_part_no: ''
 - name: 6 Inch Lift Kit
+  oem_part_no: ''
+- name: Add-a-leaf (AAL)
+  oem_part_no: ''
+- name: Add-A-Leaf (AAL) suspension kit
+  oem_part_no: ''
+- name: Adjustable Air Lift (AAL)
+  oem_part_no: ''
+- name: Adjustable bolt
   oem_part_no: ''
 - name: Adjustable Rear Shackles
   oem_part_no: ''
+- name: Adjustable rear shackles
+  oem_part_no: ''
 - name: Adjustable shackle
+  oem_part_no: ''
+- name: Adjustable shackles
+  oem_part_no: ''
+- name: Adjustable Shocks
   oem_part_no: ''
 - name: Adjustable spring seat top hats
   oem_part_no: ''
+- name: Aftermarket leaf springs (AAL)
+  oem_part_no: ''
+- name: Aftermarket UCAs (e.g., SPC)
+  oem_part_no: ''
+- name: Alcan 4-inch leafs
+  oem_part_no: ''
 - name: Alcan custom leaf springs
+  oem_part_no: ''
+- name: Alcan rear springs
+  oem_part_no: ''
+- name: AllDogsOffroad Upper Control Arms
+  oem_part_no: ''
+- name: Anti-wrap bar
+  oem_part_no: ''
+- name: Axles
+  oem_part_no: ''
+- name: Axles
+  oem_part_no: ''
+- name: BFG A/T tires
+  oem_part_no: ''
+- name: Bilstein 4600
   oem_part_no: ''
 - name: Bilstein 5100 adjustable shocks
   oem_part_no: ''
+- name: Bilstein 5100 Front Height Adjustable
+  oem_part_no: ''
+- name: Bilstein 5100 shocks
+  oem_part_no: ''
+- name: Bilstein 5100 shocks
+  oem_part_no: ''
+- name: Bilstein 5100 shocks (Frontier rear)
+  oem_part_no: ''
+- name: Bilstein 5125 shocks
+  oem_part_no: ''
+- name: Bilstein 5125 shocks
+  oem_part_no: ''
 - name: Bilstein 6112 Assembled Coilover
   oem_part_no: ''
+- name: Body lift kit
+  oem_part_no: ''
+- name: Body lift kit
+  oem_part_no: ''
+- name: Booster
+  oem_part_no: ''
+- name: Brake lines
+  oem_part_no: ''
+- name: Bump stop spacers
+  oem_part_no: ''
 - name: Bump stop stud
+  oem_part_no: ''
+- name: Bump stops
+  oem_part_no: ''
+- name: Bump stops for UCA
+  oem_part_no: ENS-9-9132G
+- name: Calipers
+  oem_part_no: ''
+- name: Cam bolts
+  oem_part_no: ''
+- name: Camber bolts
   oem_part_no: ''
 - name: Camber bolts and washers
   oem_part_no: ''
 - name: Coil spacers
   oem_part_no: ''
+- name: Coil springs
+  oem_part_no: ''
+- name: Coil springs
+  oem_part_no: ''
 - name: Coil-over shock
+  oem_part_no: ''
+- name: Coil-over shock
+  oem_part_no: ''
+- name: Coilovers
+  oem_part_no: ''
+- name: Coilovers (Bilstein or OME)
+  oem_part_no: ''
+- name: Complete lift kit (3-3.5 inch)
+  oem_part_no: ''
+- name: Constant Load Leaf Springs (7 leaves plus overload)
+  oem_part_no: ''
+- name: Custom Alcan Leaf Springs
   oem_part_no: ''
 - name: Custom leaf pack
   oem_part_no: ''
@@ -91,59 +179,167 @@ parts:
   oem_part_no: ''
 - name: Dakar Leaf Packs (2 new spring packs)
   oem_part_no: ''
+- name: Dirt King long travel race kit
+  oem_part_no: ''
 - name: Extended axle
   oem_part_no: ''
 - name: Extended brake line
+  oem_part_no: ''
+- name: Extended driveshaft
+  oem_part_no: ''
+- name: Extended Front Brake Line kit
+  oem_part_no: ''
+- name: Extended length shocks (e.g., Bilstein 5125 +3")
+  oem_part_no: ''
+- name: Extended radiator hoses
+  oem_part_no: ''
+- name: Extended Rear Brake Line kit
+  oem_part_no: ''
+- name: Extended U-bolt kit
+  oem_part_no: ''
+- name: Frame braces
   oem_part_no: ''
 - name: Front Axle/Differential
   oem_part_no: ''
 - name: Front differential
   oem_part_no: ''
+- name: Front differential bracket drop or Titan swap components
+  oem_part_no: ''
+- name: Front Spacer Lift
+  oem_part_no: ''
+- name: Front sway bar (removed)
+  oem_part_no: ''
+- name: Hellwig LP15 helper spring
+  oem_part_no: ''
+- name: Ironman Stage 2 Foam Cell Pro Lift
+  oem_part_no: ''
+- name: Leaf packs
+  oem_part_no: ''
 - name: Leaf spring
   oem_part_no: ''
 - name: Leaf spring shims
+  oem_part_no: ''
+- name: Leaf springs
   oem_part_no: ''
 - name: Leaf springs and shackles
   oem_part_no: ''
 - name: Lift Kit
   oem_part_no: ''
+- name: Lift spacer
+  oem_part_no: ''
+- name: Lift spacers
+  oem_part_no: ''
 - name: Longer coil overs or shocks
   oem_part_no: ''
 - name: Longer U-Bolts
+  oem_part_no: ''
+- name: Lower Control Arms
+  oem_part_no: ''
+- name: Lower Control Arms and Tie Rod Ends
   oem_part_no: ''
 - name: M12x120mm bolt
   oem_part_no: 5-M12x120mm
 - name: M205 Locker
   oem_part_no: ''
+- name: Master cylinder
+  oem_part_no: ''
+- name: MK84 Coilovers with top spacer
+  oem_part_no: ''
+- name: New cam bolt kit
+  oem_part_no: ''
 - name: New cotter pins
   oem_part_no: ''
 - name: New U-bolts
   oem_part_no: ''
+- name: Nisstec coil overs
+  oem_part_no: ''
+- name: Nisstec coilovers
+  oem_part_no: ''
 - name: Nisstec Complete OME Kit
   oem_part_no: ''
+- name: Nisstec MK84 Coilovers
+  oem_part_no: ''
+- name: Nisstec MKII Titan Swap Coilovers
+  oem_part_no: ''
+- name: Old Man Emu (OME) Front Lift with Shocks
+  oem_part_no: ''
+- name: OME coilovers
+  oem_part_no: ''
 - name: OME CS061R Dakar Rear Leaf Springs
+  oem_part_no: ''
+- name: OME Dakar Leaf Springs
+  oem_part_no: ''
+- name: OME Dakar rear leaf springs
+  oem_part_no: ''
+- name: OME Dakar Rear Leaf Springs (MD or HD)
   oem_part_no: ''
 - name: OME Front Coil Spring Kit
   oem_part_no: ''
 - name: OME Front Shocks
   oem_part_no: ''
-- name: OME half-rate leaf springs (alternative)
+- name: OME kit components
   oem_part_no: ''
 - name: OME leaf springs
   oem_part_no: ''
+- name: PRG 2-inch lift kit
+  oem_part_no: ''
 - name: PRG 2-inch spacers (Aluminum)
+  oem_part_no: ''
+- name: PRG Shackles
   oem_part_no: ''
 - name: PRG Upper Control Arms
   oem_part_no: ''
+- name: QX 56 R180 CVs
+  oem_part_no: ''
+- name: Radflo Coilovers
+  oem_part_no: ''
+- name: Radflo emulsions
+  oem_part_no: ''
+- name: Radflo Extended Travel Shocks (2-inch)
+  oem_part_no: ''
 - name: Radflo TS Kit
+  oem_part_no: ''
+- name: Rancho RS6594B Drop Bracket Lift Kit
+  oem_part_no: ''
+- name: Rear drive shaft shims
+  oem_part_no: ''
+- name: Rear leaf spring assembly
+  oem_part_no: ''
+- name: Rear lift kit
   oem_part_no: ''
 - name: Rear lift kit
   oem_part_no: ''
 - name: Rear Tire Carrier
   oem_part_no: ''
+- name: Rear tire carrier bumper
+  oem_part_no: ''
+- name: Relocation brackets
+  oem_part_no: ''
+- name: Replacement leaf packs
+  oem_part_no: ''
+- name: Reservoir shocks (Rear)
+  oem_part_no: ''
 - name: Roof Rack
   oem_part_no: ''
+- name: Rotors
+  oem_part_no: ''
+- name: Rough Country 2.5 inch lift kit
+  oem_part_no: ''
+- name: Rough Country 4-inch Drop Bracket Kit
+  oem_part_no: ''
+- name: Shackles
+  oem_part_no: ''
+- name: Shackles
+  oem_part_no: ''
+- name: Shims
+  oem_part_no: ''
+- name: Shocks
+  oem_part_no: ''
+- name: Shocks
+  oem_part_no: Bilstein 5100/5125
 - name: Skid Plates
+  oem_part_no: ''
+- name: Skids and sliders
   oem_part_no: ''
 - name: Sliders
   oem_part_no: ''
@@ -151,11 +347,65 @@ parts:
   oem_part_no: ''
 - name: Spacer plates (Nisstec)
   oem_part_no: ''
+- name: Spacers
+  oem_part_no: ''
+- name: SPC UCA's
+  oem_part_no: ''
+- name: SPC Upper Control Arms
+  oem_part_no: ''
+- name: Standard shocks
+  oem_part_no: ''
+- name: Stock Upper Control Arms (UCA)
+  oem_part_no: ''
+- name: Suspension kit
+  oem_part_no: Old Man Emu complete kit
+- name: Suspension lift kit
+  oem_part_no: ''
+- name: Suspension lift kit
+  oem_part_no: ''
+- name: Sway bars
+  oem_part_no: ''
 - name: Swing arm
+  oem_part_no: ''
+- name: Tie Rod Ends
+  oem_part_no: ''
+- name: Timbren SES bump stops
+  oem_part_no: ''
+- name: Tires
+  oem_part_no: 285/75R16
+- name: Titan control arms
+  oem_part_no: ''
+- name: Titan suspension components
+  oem_part_no: ''
+- name: Titan swap Radflo units
+  oem_part_no: ''
+- name: Titan UCA and LCA
   oem_part_no: ''
 - name: Titan Upper Control Arms
   oem_part_no: ''
+- name: Toyota 4Runner springs
+  oem_part_no: ''
+- name: Toyota Tundra shocks and coils with custom top hats
+  oem_part_no: ''
+- name: Toyota Tundra springs
+  oem_part_no: ''
+- name: Upgraded and longer rear shocks
+  oem_part_no: ''
+- name: Upgraded coilovers with higher weight rated springs
+  oem_part_no: ''
+- name: Upgraded upper control arms
+  oem_part_no: ''
+- name: Upper Control Arms
+  oem_part_no: ''
+- name: Upper control arms
+  oem_part_no: ''
+- name: Upper control arms
+  oem_part_no: ''
 - name: Upper control arms (UCA)
+  oem_part_no: ''
+- name: Wheel bearings
+  oem_part_no: ''
+- name: Wheel spacer
   oem_part_no: ''
 - name: Wheel spacer
   oem_part_no: ''
@@ -164,11 +414,23 @@ parts:
 - name: Winch
   oem_part_no: ''
 sources:
+- t142
+- t143
+- t147
 - t148
 - t217
 - t253
+- t256
+- t258
+- t352
+- t360
+- t370
 - t373
 - t374
+- t375
+- t376
+- t378
+- t379
 - t423
 - t458
 - t459
@@ -176,28 +438,58 @@ sources:
 - t545
 - t548
 - t553
+- t555
+- t557
 - t558
 - t559
 - t612
+- t687
+- t689
+- t690
+- t691
 - t693
+- t696
+- t702
+- t703
 - t747
 - t755
+- t814
 - t817
+- t820
+- t822
+- t824
+- t825
+- t826
+- t827
 - t829
 - t881
+- t886
 - t888
+- t889
+- t894
 - t895
+- t901
 - t925
 - t932
 - t933
+- t944
+- t946
+- t949
 - t951
+- t953
+- t954
+- t955
 - t959
+- t960
+- t961
 - t962
 - t1004
 - t1007
 - t1008
 - t1011
+- t1013
 - t1014
+- t1017
 - t1020
 - t1022
 - t1023
@@ -205,14 +497,14 @@ sources:
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 3
-  partial_items: 178
+  reviewed_items: 6
+  partial_items: 524
   partial_fields:
   - applies_to
   - difficulty
   - shared_platform
-  unconfirmed_safety_values: 0
-  withheld_items: 92
+  unconfirmed_safety_values: 2
+  withheld_items: 214
   pending_safety_values: 0
 ---
 -->
@@ -220,6 +512,8 @@ verification:
 # Lift kits and suspension lifts
 
 > **Guide for this job:** [Lift kits and suspension lifts](../vehicle/guides/lift-kits.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -278,8 +572,6 @@ Install Titan upper and lower control arms, then use extended or replaced axle s
 Set adjustable Bilstein 5100s to a specific height, install spacer plates above the coil spring if additional lift is desired. [t817]
 
 Determine total carry or tow weight and select an appropriate leaf spring set. [t888]
-
-Install the lift kit components then torque all hardware to specification. [t1008]
 
 [Partial] Install a 6 inch lift kit and swap to custom over-damped rear springs. [t253]
 
@@ -393,9 +685,17 @@ Install a weld-on universal shock hoop on the front frame. [t1007]
 
 [Partial] Install a Calmini 5-inch lift kit specifically designed for the Xterra R180. [t1007]
 
-Fit 10-inch travel Fox coilovers to achieve a total of about 16 inches of wheel travel. [t1007]
+[Partial] Fit 10-inch travel Fox coilovers to achieve a total of about 16 inches of wheel travel. [t1007]
+
+[Partial] Install a Calmini 5-inch lift kit and perform an engine swap. [t1007]
+
+[Partial] Install 10-inch travel Fox 2.5-inch coilovers on the front and add a dual-rate spring kit. [t1007]
 
 [Partial] Install an OME leaf pack and fit shackle lifts for a total of 8-8.5 inches. [t1007]
+
+Install a weld-on universal shock hoop on the front frame. [t1007]
+
+Install 10-inch travel Fox coilovers to achieve a total of about 16 inches of wheel travel. [t1007]
 
 [Partial] Install a complete 2-inch OME suspension lift kit and observe a significant drop in fuel mileage. [t3208]
 
@@ -405,7 +705,7 @@ Fit 10-inch travel Fox coilovers to achieve a total of about 16 inches of wheel 
 
 [Partial] Install a 2-inch lift kit along with heavy aftermarket accessories. [t3208]
 
-Install a 2-inch lift kit and observe steady fuel mileage. [t3208]
+[Partial] Install a 2-inch lift kit and observe steady fuel mileage. [t3208]
 
 Install a 2-inch lift kit to modify the vehicle's stance. [t3208]
 
@@ -418,6 +718,10 @@ Install a 2-inch lift kit to modify the vehicle's stance. [t3208]
 [Partial] Install a 2-inch lift kit and expect fuel mileage to drop by roughly fifty miles. [t3208]
 
 [Partial] Install a 2-inch lift kit to raise the chassis and experience a drop in fuel economy. [t3208]
+
+Install a 2-inch lift kit and observe a fuel mileage drop. [t3208]
+
+[Partial] Install a 2-inch lift kit to raise the chassis and notice decreased fuel mileage. [t3208]
 
 [Partial] Install the complete Nisstec OME kit with Dakar leaf packs and add extended rear shackles. [t374]
 
@@ -483,6 +787,215 @@ Trim the front fenders to accommodate wider tires. [t933]
 
 [Partial] Install a 1-inch spacer, adjust the Radflo coilovers, then set the spacer height to 3". [t1023]
 
+Utilizing Toyota Tundra shocks and coils with custom top hats can cost approximately half the price of a dedicated Titan swap set from Radflo. This approach allows savings to be redirected toward upper control arms and rear suspension components. [t889]
+
+[Partial] Swapping the front differential is generally easier than removing and reinstalling the control arms. A complete front end swap, including rear shackle adjustment and wheel spacer installation, can be completed in under five hours. [t889]
+
+When selecting Alcan rear springs, owners should consider total added weight from bumpers, tires, armor, and gear. A common recommendation is a 450# rating for vehicles carrying significant tools and camping equipment. [t889]
+
+[Partial] A 2-inch body lift installation on a second-gen Xterra takes 6-8 hours to clear 33s or 35s tires by raising fenders. [t949]
+
+[Partial] A body lift impacts center of gravity less than a suspension lift by raising only the lighter body, leaving frame height unchanged. [t949]
+
+Raising fenders by 2 inches via a body lift allows for a 4-inch tire diameter increase, adding 2 inches to frame and differential ground clearance. [t949]
+
+[Partial] Replaces stock rear leaf springs with custom units from Alcan to maintain ride height when hauling heavy loads like pop-up campers. [t142]
+
+[Partial] Recommends swapping to Titan components when a lift height greater than two inches is desired, as the original front-end geometry limits further elevation. [t143]
+
+[Partial] Removes a top spacer from the front suspension to reduce total lift height, addressing bouncy handling caused by exceeding the stock suspension's travel limits. [t147]
+
+[Partial] Recommends upgrading from medium to heavy duty coil springs when installing a steel bumper and winch to maintain proper ride quality. [t147]
+
+Installing a Titan-based drop bracket lift requires swapping multiple front-end components to match the new knuckles, including bearings, brakes, and wheels. [t258]
+
+[Partial] Achieving significant rear lift with a spring-over-axle setup often requires custom leaf springs or Frontier components to address axle wrap and perch height issues. [t258]
+
+[Partial] The Rough Country 4-inch drop bracket kit is recommended for Titan swaps, requiring added frame braces and custom skid plates. [t258]
+
+The Rancho RS6594B drop bracket lift kit is noted for including necessary braces, though it requires Titan component integration. [t258]
+
+[Partial] Evaluates the necessity of reservoir shocks for a 2-inch lift setup intended for overlanding, rocks, and light towing. Concludes that standard shocks are sufficient unless the vehicle is used for desert racing or constant suspension cycling. [t360]
+
+[Partial] Discusses the impact of upper control arm height on suspension compression when using extended travel shocks. Recommends AllDogsOffroad uppers to maintain stock bump stops and full compression, avoiding the need for taller bump stops required by SPC arms. [t360]
+
+[Partial] Reduces harsh ride caused by high spring rates and sway bar removal by lowering rates to approximately 550# or adjusting based on vehicle weight. [t370]
+
+[Partial] Body lifts fit tires greater than 33 inches but raise the center of gravity, while combining them with a 2-inch suspension lift is recommended for 3-4 inches of total lift. [t379]
+
+[Partial] Check if chosen aftermarket bumper brands include default provisions for a 2-inch body lift or specify extra holes and brackets when ordering. [t379]
+
+Identifies that a 2-inch front spacer lift reduces upper control arm travel, creating approximately half an inch of clearance between the UCA and coil bucket. [t696]
+
+Removes the front sway bar to eliminate travel limitations in both directions, recommended as a first step before installing other components. [t814]
+
+[Partial] Replaces standard rear shocks with extended length versions to significantly improve down-travel capabilities compared to stock or shorter units. [t814]
+
+[Partial] Recommends upgrading to aftermarket Upper Control Arms (UCAs) to prevent contact between the UCA and coil bucket at a 2-inch lift height. [t814]
+
+[Partial] Proposes swapping to a Titan front end (UCA, LCA, CVs) as a cost-effective solution to overcome the travel limitations of stock-width components. [t814]
+
+Highlights the risk of the lower ball joint (LBJ) boot pinching on the outboard side when lifting between 3.5 and 4 inches. [t814]
+
+Identifies Frontier rear Bilstein 5100 shocks as a bolt-on solution compatible with the Xterra, supporting up to 2 inches of lift. Suggests this option when planning a suspension lift. [t822]
+
+Replaces stock spongy coil and leaf springs with a matched Old Man Emu system to correct droop and improve ride quality. [t825]
+
+Describes the need to reverse or remove shims when combining Alcan leaf springs with a Tom Woods Double Cardan driveshaft setup. [t827]
+
+[Partial] Advises against exceeding a 3.5 to 4-inch total front lift when using coilovers with top spacers, as higher heights cause loss of down travel and bind CV joints. [t894]
+
+[Partial] Converts the rear suspension to a spring-over-axle configuration, requiring significant front lift, driveshaft extension, and anti-wrap measures to achieve level stance and reduce axle wrap. [t901]
+
+[Partial] Adds cam bolts and upper control arm bump stops to a Rough Country 2.5-inch lift installation, noting that bump stops are temporary until UCAs are installed. [t944]
+
+[Partial] Addresses the gap between the front bumper and frame when installing a 2-inch body lift on vehicles with an ARB Bumper+Winch by fabricating new relocation brackets. [t953]
+
+[Partial] Replaces stock front spindles and upper control arms with a boxed Dirt King long travel kit to increase wheel travel, widen the track, and accommodate Titan brake components. [t954]
+
+[Partial] Installs Alcan 4-inch leaf springs, PRG shackles, and Radflo emulsion shocks to achieve a total lift of 6-6.5 inches for off-road capability. [t954]
+
+Combines a 3-inch suspension lift with a 2-inch body lift to accommodate 35-inch tires, requiring minor fender trimming. [t1013]
+
+Guidance on choosing front coilover spring rates between 600-650 lbs to balance ride comfort with the added weight of bumpers, sliders, and winches. [t1017]
+
+[Partial] Outlines rear suspension strategies including new leaf packs from OME, Iron Man, Alcan, or Deaver, versus workable solutions like Adjustable Air Lift (AAL) with adjustable shackles. [t256]
+
+[Partial] Identifies the necessity of extended brake line kits and U-bolt kits when installing front and rear suspension lift components. [t256]
+
+Highlights the use of OEM Titan lower control arms, tie rod ends, and Infiniti axles as compatible components for Xterra suspension upgrades. [t256]
+
+[Partial] Achieves a 2-inch suspension lift with minimal modifications by installing rear shackles and front coil spacers, suitable for owners seeking a modest height increase. [t352]
+
+Recommends upgrading to Titan-length front components when installing a 3 or 4-inch lift to accommodate stock CV shaft dimensions and prevent disarticulation issues. [t352]
+
+Provides price ranges for basic 2-inch lifts, comprehensive setups with coilovers, and extensive 3-to-4-inch Titan-width conversions to assist budget planning. [t352]
+
+[Partial] Removes specific leaves from the Ironman stage 2 Foam Cell Pro lift pack to reduce excessive stiffness while maintaining approximately 2 inches of rear lift. [t375]
+
+[Partial] For Xterra models equipped with a rear tire carrier, bumper, skids, and sliders, removing only the overload leaf provides at least 2 inches of lift with a great ride quality. [t375]
+
+Evaluates lift strategies ranging from budget spacer setups to comprehensive Titan component swaps, balancing cost against ride quality and future tire upgrades. [t376]
+
+[Partial] This procedure installs Hellwig 550# helper springs on vehicles equipped with Alcan leaf springs by removing the central clamp bolt to accommodate the spring clamps. It achieves a level ride height under load and reduces highway bounce. [t555]
+
+[Partial] Installs OME Dakar rear leaf springs to increase ride height, noting that initial lift may exceed advertised 1.5 inches before settling with weight and mileage. [t689]
+
+Evaluates using an add-a-leaf or adjustable shackles to achieve a 1.5 to 2-inch rear lift, noting that extended shackles stress original springs while add-a-leaves offer better longevity. [t691]
+
+Describes the requirement to add spacers to bump stops when pairing OME lift springs with extended shackles to prevent spring inversion and subsequent failure. [t691]
+
+Evaluates the existence of complete off-the-shelf lift kits providing 3 to 3.5 inches of lift, concluding that such single-source kits are unavailable without significant custom part selection. [t703]
+
+Analyzes the actual suspension travel achievable when installing Titan control arms, correcting common misconceptions about total travel distance. [t703]
+
+[Partial] Defines the specific component changes required as lift height increases from 2 inches to over 3 inches, including UCA usage and sway bar retention. [t703]
+
+[Partial] Provides a cost breakdown example for building a custom lift system, highlighting the expense of front-end components versus rear leaf springs. [t703]
+
+[Partial] Provides specific product recommendations for front and rear suspension upgrades suitable for vehicles with existing lift configurations. [t826]
+
+[Partial] Replaces stock front springs with higher-rated coilovers to support added weight from steel bumpers and winches, while installing upgraded upper control arms prevents the arm from striking the coil bucket during full suspension compression. [t886]
+
+[Partial] Installs one to two additional leaf springs into the rear spring pack combined with adjustable shackles to lower the mounting angle, raising vehicle height while supporting extra cargo or towing loads. [t886]
+
+[Partial] Compares body lifts and suspension lifts to determine the best approach for adding minimal ground clearance specifically for snow chain fitment. [t946]
+
+Describes a specific configuration using a PRG 2-inch lift, upper control arms, and shackles to support 285/75R16 tires with minor fender modifications. [t946]
+
+A new production run of 2-inch body lift kits is available from ENissanparts, designed to fit second-generation Nissan Xterra and Frontier vehicles. [t955]
+
+[Partial] Evaluates the on-road comfort of a Nisstec Radflo extended travel lift kit equipped with 650# springs, noting improved ride quality compared to worn stock Bilstein shocks. [t961]
+
+Mount the Timbren SES system using three bolts per side and align springs precisely with the axle. [t820]
+
+[Partial] The Timbren SES eliminates sway and bouncing while towing, improving handling under significant tongue weight from hitch carriers. [t820]
+
+[Partial] Reduces ride height on adjustable coilovers by backing off adjusters, applying a starting point of half the desired drop in turns. [t378]
+
+Describes a front lift setup using OME coilovers and spacers, noting that camber bolts alone may be insufficient for alignment at 2.5 inches of lift. [t687]
+
+Details the installation of OME Dakar rear leaf springs paired with Bilstein 5100 shocks, requiring leveling adjustments. [t687]
+
+[Partial] Replaces upper control arms, installs extended radiator hoses and brake lines, fits new leaf springs and shackles, and mounts Bilstein 5125 shocks for improved off-road capability. [t702]
+
+## Symptoms / When you need this
+
+- Need for increased payload capacity due to bumpers, winches, or armor [t889]
+- [Partial] Desire for custom suspension tuning [t889]
+- Need for new rear suspension components [t889]
+- Concerns regarding labor complexity for suspension modifications [t889]
+- [Partial] Need to determine appropriate spring rate based on vehicle load [t889]
+- [Partial] Rear end sags significantly below tire level when towing a camper or carrying heavy cargo. [t142]
+- [Partial] Inability to find matching front struts for lifts higher than 2 inches [t143]
+- Suspension feels bouncy and floats after hitting holes or ruts [t147]
+- Front end dives under braking with added weight [t147]
+- Excessive front dive under braking with added weight [t147]
+- Need for increased underbody clearance [t258]
+- Poor results with standard spring-over setups [t258]
+- [Partial] Axle wrap issues [t258]
+- [Partial] Need to raise the belly of the Xterra [t258]
+- [Partial] Need for underbody clearance without excessive overall vehicle height [t258]
+- [Partial] Planning a 2-inch lift with 33-inch tires [t360]
+- Intended use includes moderate rock crawling and light towing [t360]
+- Limited up-travel due to increased arm height [t360]
+- Need for taller bump stops on lower control arms [t360]
+- [Partial] Harsh front ride quality [t370]
+- [Partial] Coil bind issues [t370]
+- [Partial] Wobbly bottom bearings [t370]
+- Limited up-travel due to taller SPC Forged UCAs [t557]
+- [Partial] Binding of CV joints or fender liner contact during compression [t557]
+- Reduced suspension travel after installing a 2-inch front spacer lift [t696]
+- [Partial] Contact between upper control arms and coil buckets (CBC) [t696]
+- Constant wheel-lifts [t814]
+- [Partial] Limited suspension travel after lifting [t814]
+- [Partial] Excessive positive camber after lifting [t814]
+- [Partial] Hard slamming sounds from suspension components [t814]
+- Risk of UCA contacting coil buckets [t814]
+- [Partial] Rapid wear on ball joints and CV boots at higher lifts [t814]
+- Desire for maximum suspension travel [t814]
+- [Partial] Boot creasing or opening due to suspension articulation [t814]
+- Stock suspension feels spongy or ineffective [t825]
+- [Partial] Vehicle exhibits drooping stance [t825]
+- [Partial] Front end feels hoppy under load or with stiff springs [t825]
+- [Partial] Need for balanced ride quality between desert and trail use [t825]
+- Persistent vibration despite initial shim installation [t827]
+- Loss of suspension down travel [t894]
+- CV joint binding [t894]
+- Desire for increased ground clearance without under-axle spring packs [t901]
+- Need to match rear ride height with front suspension [t901]
+- [Partial] Planning or performing a suspension lift installation [t944]
+- Gap appears between the front bumper and vehicle body after lifting [t953]
+- Desire for increased wheel travel on 2WD models [t954]
+- [Partial] Need for wider track stance and improved braking capacity [t954]
+- [Partial] Need for significant rear lift on 2WD models [t954]
+- [Partial] Requirement for dual-use vehicle (off-road and family camping) [t954]
+- [Partial] Desire to replace worn stock suspension [t256]
+- Rear leaf pack softening and hitting bump stops [t256]
+- Need to level vehicle for future cargo and bumper additions [t256]
+- [Partial] Standard brake lines may be too short after lifting the vehicle [t256]
+- Desire for 3 inches of lift for overlanding and light towing [t376]
+- Need to carry camping gear and a dirt bike on a hitch rack [t376]
+- Sagging rear suspension [t555]
+- Need for additional support during long trips with camping gear [t555]
+- [Partial] Sagging OEM rear suspension [t689]
+- Desire for enhanced on-road and off-road comfort [t691]
+- Need for 1.5 to 2 inch maximum rear lift [t691]
+- [Partial] Risk of spring inversion causing fatigue [t691]
+- [Partial] Need for level stance between front and rear [t691]
+- Desire for increased ride height between 3 and 3.5 inches [t703]
+- Need for a complete kit rather than piecing together components from multiple manufacturers [t703]
+- Claims of 12 inches of travel with Titan swaps found to be inaccurate [t703]
+- [Partial] Need to select appropriate kit components based on desired lift height and ride quality goals [t703]
+- [Partial] Desire for improved ride quality [t824]
+- [Partial] Leaking front struts (shocks) [t826]
+- Worn rear shocks [t826]
+- [Partial] Requirement for increased down travel for off-roading [t886]
+- [Partial] Need to carry heavy hitch-mounted racks or tow trailers [t886]
+- [Partial] Need for additional ground clearance to accommodate snow chains on all four tires [t946]
+- Vehicle not aligning properly after installing new camber bolts [t687]
+- Need to level the vehicle after installing new rear components [t687]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -496,13 +1009,27 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t817] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Set the adjustable Bilstein 5100 shocks to a specific lift height (commonly 0-2 inches).
 2. Install spacer plates above the coil spring if additional lift is desired.
 3. [Partial] Verify that upper control arms have enough clearance for the combined shock and spacer height.
 
 </details>
 
+<details><summary>Alternate procedure [t378] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Determine the total ride height reduction required for the vehicle.
+2. [Partial] Calculate the initial adjustment amount by taking half of the desired drop distance.
+3. Back off the coilover adjusters by the calculated number of turns to lower the coils.
+
+</details>
+
 <details><summary>Alternate procedure [t373] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Jack up the truck to support the frame on jackstands.
 2. Allow the suspension to fully droop.
@@ -511,12 +1038,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t558] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Weigh the vehicle on a scale while it is fully loaded for wheeling conditions.
 2. Calculate the total weight currently sitting on the rear axle.
 
 </details>
 
 <details><summary>Alternate procedure [t829] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install drop brackets to raise the frame and body.
 2. [Partial] Cut the second (rear) front crossmember on the Xterra to accommodate the bracket.
@@ -525,12 +1056,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t548] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Replace the rear leaf springs with a unit containing an additional fifth leaf.
 2. This addition compensates for sagging caused by extra weight compared to the original Frontier pickup design.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Set the front spring perch to a specific height (e.g., 0.5 inches) using an adjustable Bilstein shock.
 2. [Partial] Install extended studs on the top of the front shocks if additional lift is needed beyond the stock range.
@@ -539,12 +1074,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t932] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Apply PB Blaster to rear leaf spring bolts two to three weeks before disassembly.
 2. Install adjustable shocks in the front position.
 
 </details>
 
 <details><summary>Alternate procedure [t932] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install rear air auxiliary lift (AAL) to correct sagging leaf springs.
 2. [Partial] Mount shackles on the front suspension.
@@ -553,12 +1092,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t148] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the Bilstein 6112 assembled coilovers in place of the existing shocks.
 2. [Partial] Ensure the vehicle is a V6 model for proper fitment.
 
 </details>
 
 <details><summary>Alternate procedure [t559] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install 2.5 inches of lift in the front.
 2. [Partial] Add 1.5 inches of lift to the rear.
@@ -567,12 +1110,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t612] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the adjustable shackle kit.
 2. [Partial] Cut a slot in the lower bolt of the passenger side rear shackle if necessary to clear components.
 
 </details>
 
 <details><summary>Alternate procedure [t612] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Cut the frame-rubbing sections of the rear bumper using a cutting wheel.
 2. Thread two bolts into the original top mount holes on each side to act as anchors.
@@ -581,19 +1128,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t895] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install upper control arms (UCAs) to prevent coil bucket contact.
 2. [Partial] Add a 2-inch spacer on top of the stock coilover in the front.
 
 </details>
 
-<details><summary>Alternate procedure [t1022] [Partial]</summary>
-
-1. Install 1.5-inch rear shackle spacers to raise the vehicle height.
-2. Mount 2-inch front strut spacer blocks onto the upper control arms.
-
-</details>
-
 <details><summary>Alternate procedure [t888] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Determine the total weight you will carry or tow.
 2. Select a leaf spring set designed for that specific load capacity.
@@ -602,12 +1146,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t253] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the front lift kit designed for a Nissan Frontier.
 2. Swap to over-damped rear springs on the Xterra to match the new height.
 
 </details>
 
 <details><summary>Alternate procedure [t959] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install upper control arms to prevent caster bump steer issues.
 2. Add a 1.5-inch spacer on top of the existing coil spring for additional height.
@@ -616,12 +1164,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t962] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a 1-inch spacer on top of the front coil spring.
 2. [Partial] Add an air auxiliary leaf (AAL) in the rear to provide additional lift.
 
 </details>
 
 <details><summary>Alternate procedure [t962] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install Radflo coilover shocks in the front.
 2. [Partial] Add a dual leaf air auxiliary (AAL) to the rear suspension.
@@ -630,12 +1182,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t962] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a Nisstec Ultimate Extended kit on the front coil springs.
 2. Add an air auxiliary leaf (AAL) to the rear suspension.
 
 </details>
 
 <details><summary>Alternate procedure [t1004] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Compress the spring sufficiently to allow the upper control arm ball joint to reach the spindle.
 2. [Partial] Place a jack stand under the lower control arm (LCA) or knuckle area.
@@ -644,12 +1200,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1020] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a body lift kit on top of an existing 2-inch suspension lift to gain additional height.
 2. [Partial] Expect the total added height from this combination to be between 1 and 3 inches.
 
 </details>
 
 <details><summary>Alternate procedure [t1020] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Replace stock upper control arms with longer units to accommodate increased ride height.
 2. [Partial] Install 3-inch coil spacers on top of the existing suspension setup.
@@ -658,12 +1218,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1020] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Swap in Titan OEM upper control arms (UCAs) for improved articulation.
 2. [Partial] Install Titan lower control arms to handle the increased leverage.
 
 </details>
 
 <details><summary>Alternate procedure [t1020] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Fit pathy half shafts to handle the increased angle caused by higher lift.
 2. [Partial] Extend brake lines to prevent binding or rubbing at full extension.
@@ -672,12 +1236,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t423] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a double AAL to raise the rear by approximately 2.5 inches.
 2. Add front top spacers or adjustable coilovers of about 2 inches to match the rear height.
 
 </details>
 
 <details><summary>Alternate procedure [t544] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a complete OME medium leaf spring kit in the rear.
 2. [Partial] Add Nitrocharger shocks to the suspension setup.
@@ -686,12 +1254,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t545] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install heavy-duty coil springs.
 2. Add a Broverland leaf pack to the rear.
 
 </details>
 
 <details><summary>Alternate procedure [t545] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a Dobinsons lift kit.
 2. Source the kit through Z1 Offroad.
@@ -700,12 +1272,7 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t545] [Partial]</summary>
 
-1. Install an Ironman4x4 Nitro Gas Stage 1 kit.
-2. [Partial] Use the assembled heavy-duty coils included in the set.
-
-</details>
-
-<details><summary>Alternate procedure [t545] [Partial]</summary>
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install an Old Man Emu (OME) kit.
 2. Add a 0.5-inch lift spacer to the front.
@@ -714,12 +1281,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t693] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install the recessed U-bolt plate over the leaf spring pack.
 2. Torque all nuts evenly while weight is on the axle to prevent uneven loosening.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install Radflo 2.5-inch extended length coil overs.
 2. [Partial] Select springs rated between 600 and 650 lb/in based on bumper weight and winch load.
@@ -728,12 +1299,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install SPC upper control arms (UCAs) to replace stock units.
 2. [Partial] Ensure the UCA ball joints are greasable for easier maintenance.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install adjustable cam bolts to fine-tune alignment.
 2. Replace stock lower control arms (LCAs) with new ones, as they often require cutting for clearance.
@@ -742,12 +1317,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install Alcan leaf springs in the rear.
 2. [Partial] Select spring weight between 400 and 500 lbs over stock rating.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install PRG adjustable shackles in the rear.
 2. Set shackle adjustment to the lowest setting for initial lift.
@@ -756,12 +1335,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Jack the vehicle up high enough to set it on jackstands.
 2. Detach the coilover and sway bar completely from the assembly.
 
 </details>
 
 <details><summary>Alternate procedure [t217] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a 2-inch body lift kit.
 2. [Partial] Mount a roof rack with an integrated light bar.
@@ -770,12 +1353,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t559] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the OME front coil spring kit.
 2. [Partial] Add a 1-inch spacer (0.5 inch thick) to achieve approximately one inch of lift.
 
 </details>
 
 <details><summary>Alternate procedure [t1007] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a Calmini 5-inch lift kit on the front.
 2. Perform an engine swap from a Titan to increase power.
@@ -784,12 +1371,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1007] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install an OME 1.5 to 2-inch leaf pack on the rear.
 2. Fit 1.5-inch lift shackles to the rear suspension.
 
 </details>
 
 <details><summary>Alternate procedure [t1007] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a Calmini 5-inch lift kit on the front.
 2. [Partial] Perform an engine swap from a Titan to increase power.
@@ -798,12 +1389,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1007] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install 10-inch travel Fox 2.5-inch coilovers on the front.
 2. Add a dual-rate spring kit to the coilovers.
 
 </details>
 
 <details><summary>Alternate procedure [t3208] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a complete 2-inch OME suspension lift kit.
 2. Observe a significant drop in fuel mileage due to increased aerodynamic drag from the raised chassis.
@@ -812,12 +1407,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t3208] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a 2-inch lift kit combined with 285-width tires.
 2. [Partial] Expect fuel mileage to drop drastically, potentially yielding only around 220 miles per tank.
 
 </details>
 
 <details><summary>Alternate procedure [t3208] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a 2-inch lift kit along with heavy aftermarket accessories like bumpers, sliders, and skids.
 2. [Partial] Expect highway fuel economy to settle around 15-17 MPG despite the added weight.
@@ -826,12 +1425,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t3208] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a 2-inch lift kit to raise the vehicle's center of gravity.
 2. [Partial] Observe that fuel mileage remains steady at approximately 15.3-15.4 MPG regardless of driving conditions.
 
 </details>
 
 <details><summary>Alternate procedure [t3208] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a 2-inch lift kit to modify the vehicle's stance.
 2. [Partial] Experience a general drop in fuel efficiency that is typical for any aftermarket bolt-on modification.
@@ -840,12 +1443,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t3208] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a 2-inch lift kit to raise the chassis.
 2. [Partial] Realize that while power may compensate for weight, fuel consumption increases noticeably.
 
 </details>
 
 <details><summary>Alternate procedure [t3208] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a 2-inch lift kit to alter the vehicle's aerodynamics.
 2. Observe that fuel mileage drops significantly, requiring more frequent refueling.
@@ -854,12 +1461,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t3208] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a 2-inch lift kit to raise the vehicle.
 2. [Partial] Notice that fuel mileage decreases, with estimates suggesting a loss of about 1.5 MPG.
 
 </details>
 
 <details><summary>Alternate procedure [t3208] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a 2-inch lift kit to change the vehicle's profile.
 2. Expect fuel mileage to drop, with some owners seeing a reduction of roughly fifty miles per tank.
@@ -868,12 +1479,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t3208] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a 2-inch lift kit to raise the chassis.
 2. Experience a drop in fuel economy that is attributed primarily to increased air flow underneath the truck.
 
 </details>
 
 <details><summary>Alternate procedure [t3208] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a 2-inch lift kit to modify the vehicle's stance.
 2. [Partial] Observe that fuel mileage drops, with estimates suggesting a loss of about 1.5 MPG.
@@ -882,12 +1497,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t374] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the complete lift kit with Dakar leaf packs.
 2. Add extended rear shackles if aiming for a full 2-inch lift to prevent shackle binding.
 
 </details>
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the rear sway bar.
 2. Test drive to ensure handling is acceptable without it.
@@ -896,12 +1515,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install 2-inch spacers on the rear wheels.
 2. Check alignment to see if front and rear track widths match.
 
 </details>
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install extended front axles while keeping the stock front differential.
 2. [Partial] Select coil-overs that match the desired ride height.
@@ -910,12 +1533,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount the CV joints onto the extended axles.
 2. [Partial] Have a local shop perform this task if mounting is difficult.
 
 </details>
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a rear lift kit to level the vehicle.
 2. [Partial] Consider adding an air auxiliary line (AAL) for fine-tuning.
@@ -924,12 +1551,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install coil-overs on the front.
 2. [Partial] Ensure measurements are correct for the chosen coils.
 
 </details>
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a front differential from the Titan swap.
 2. [Partial] Swap to an M205 locker if budget allows.
@@ -938,12 +1569,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Extend the front brake lines to accommodate wider wheels.
 2. [Partial] Fabricate a bracket for rear brake line extension if needed.
 
 </details>
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the swing arm to check fitment.
 2. [Partial] Perform this step either with stock suspension or after installing a lift.
@@ -952,12 +1587,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a Radflo TS kit for cooling.
 2. [Partial] Pair it with a rear lift kit.
 
 </details>
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a custom leaf pack for maximum lift.
 2. [Partial] This is the most expensive route but offers precision.
@@ -966,12 +1605,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install 2-inch spacers on the rear wheels.
 2. [Partial] Verify if this matches the front track width.
 
 </details>
 
 <details><summary>Alternate procedure [t459] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a front differential from the Titan.
 2. [Partial] Swap to an M205 locker if budget allows.
@@ -980,12 +1623,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1011] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install 2.5-inch strut spacers to raise the front ride height.
 2. [Partial] Add adjustable rear shackles to lift and adjust the rear suspension.
 
 </details>
 
 <details><summary>Alternate procedure [t933] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a 2-inch body lift kit to raise the vehicle height.
 2. Relocate the front bumper by fabricating or purchasing specific brackets.
@@ -994,12 +1641,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t951] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Undo the rear brake lines from their bracket on the axle.
 2. Create a small spacer to hold the brake line further away from the axle.
 
 </details>
 
 <details><summary>Alternate procedure [t1014] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install the OME Dakar rear leaf springs in place of broken stock units.
 2. Fit longer U-bolts to secure the new spring pack, as factory bolts are often too short.
@@ -1008,6 +1659,8 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1023] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a 1-inch spacer between the coilover body and the shock mount.
 2. [Partial] Adjust the Radflo coilovers to compensate for reduced down-travel.
 
@@ -1015,12 +1668,7 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1023] [Partial]</summary>
 
-1. Install a 1-inch spacer between the coilover body and the shock mount.
-2. Adjust the Radflo coilovers to compensate for reduced down-travel.
-
-</details>
-
-<details><summary>Alternate procedure [t1023] [Partial]</summary>
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a 1-inch spacer between the coilover body and the shock mount.
 2. Adjust the Radflo coilovers to compensate for reduced down-travel.
@@ -1028,6 +1676,17 @@ _Procedure reported by [t559]._
 </details>
 
 <details><summary>Alternate procedure [t1023] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Install a 1-inch spacer between the coilover body and the shock mount.
+2. Adjust the Radflo coilovers to compensate for reduced down-travel.
+
+</details>
+
+<details><summary>Alternate procedure [t1023] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a 1-inch spacer between the coilover body and the shock mount.
 2. [Partial] Adjust the Radflo coilovers to compensate for reduced down-travel.
@@ -1036,12 +1695,7 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1023] [Partial]</summary>
 
-1. [Partial] Install a 1-inch spacer between the coilover body and the shock mount.
-2. Adjust the Radflo coilovers to compensate for reduced down-travel.
-
-</details>
-
-<details><summary>Alternate procedure [t1023] [Partial]</summary>
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a 1-inch spacer between the coilover body and the shock mount.
 2. Adjust the Radflo coilovers to compensate for reduced down-travel.
@@ -1050,26 +1704,16 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1023] [Partial]</summary>
 
-1. Install a 1-inch spacer between the coilover body and the shock mount.
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Install a 1-inch spacer between the coilover body and the shock mount.
 2. Adjust the Radflo coilovers to compensate for reduced down-travel.
 
 </details>
 
 <details><summary>Alternate procedure [t1023] [Partial]</summary>
 
-1. Install a 1-inch spacer between the coilover body and the shock mount.
-2. Adjust the Radflo coilovers to compensate for reduced down-travel.
-
-</details>
-
-<details><summary>Alternate procedure [t1023] [Partial]</summary>
-
-1. Install a 1-inch spacer between the coilover body and the shock mount.
-2. Adjust the Radflo coilovers to compensate for reduced down-travel.
-
-</details>
-
-<details><summary>Alternate procedure [t1023] [Partial]</summary>
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a 1-inch spacer between the coilover body and the shock mount.
 2. Adjust the Radflo coilovers to compensate for reduced down-travel.
@@ -1078,12 +1722,52 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1023] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a 1-inch spacer between the coilover body and the shock mount.
 2. Adjust the Radflo coilovers to compensate for reduced down-travel.
+
+</details>
+
+<details><summary>Alternate procedure [t1023] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Install a 1-inch spacer between the coilover body and the shock mount.
+2. Adjust the Radflo coilovers to compensate for reduced down-travel.
+
+</details>
+
+<details><summary>Alternate procedure [t1023] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Install a 1-inch spacer between the coilover body and the shock mount.
+2. Adjust the Radflo coilovers to compensate for reduced down-travel.
+
+</details>
+
+<details><summary>Alternate procedure [t1023] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Install a 1-inch spacer between the coilover body and the shock mount.
+2. Adjust the Radflo coilovers to compensate for reduced down-travel.
+
+</details>
+
+<details><summary>Alternate procedure [t820] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Mount the Timbren SES system using three bolts on each side of the vehicle.
+2. Align the springs precisely with the axle to ensure proper positioning.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Select a spring rate that matches the desired lift height (e.g., 500-550 lb/in for near-stock settings).
 
@@ -1091,11 +1775,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t932] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install front spring spacers designed to fit inside the coil spring and strut assembly.
 
 </details>
 
 <details><summary>Alternate procedure [t612] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install the body lift spacers between the frame and the body.
 
@@ -1103,17 +1791,23 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t895] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a 2-inch spacer on top of the stock coilover in the front.
 
 </details>
 
 <details><summary>Alternate procedure [t895] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a 2-inch spacer on top of the stock coilover in the front.
 
 </details>
 
 <details><summary>Alternate procedure [t959] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install adjustable shackles in the highest notch position to gain rear lift.
 
@@ -1121,11 +1815,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t959] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Add an Add-A-Leaf (AAL) to the existing leaf pack for additional lift and stiffness.
 
 </details>
 
 <details><summary>Alternate procedure [t423] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount Bilstein 5100 shocks to the front.
 
@@ -1133,11 +1831,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t423] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a double AAL to the rear.
 
 </details>
 
 <details><summary>Alternate procedure [t423] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Achieve a total ride height increase of 4.5 inches.
 
@@ -1145,11 +1847,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Turn the wheels while fully stuffed to check for clearance.
 
 </details>
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Cut the fender to match measurements taken from a straight outer ridge.
 
@@ -1157,11 +1863,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Weld square tubing onto the fender edge to seal it.
 
 </details>
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Run a 1x2 piece of square tubing vertically up the inside wall of the fender.
 
@@ -1169,11 +1879,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install thick-walled 1.5" DOM tubing horizontally for added strength.
 
 </details>
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Trim the back of the front fenders about an inch to clear tires at full lock.
 
@@ -1181,11 +1895,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Combine a 3-inch front sway bar lift with a 2-inch body lift.
 
 </details>
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install revolver shackles in the rear for additional lift.
 
@@ -1193,11 +1911,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Run 35-inch tires on a setup with a 3-inch front sway bar lift.
 
 </details>
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Attach pucks to create a 2-inch body lift.
 
@@ -1205,11 +1927,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Cut the pucks in half to create two 1-inch body lift sections.
 
 </details>
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Buy double the hardware to accommodate cut pucks.
 
@@ -1217,11 +1943,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a 3-inch front sway bar lift.
 
 </details>
 
 <details><summary>Alternate procedure [t747] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a 2-inch body lift.
 
@@ -1229,11 +1959,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1007] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a shock hoop on the front frame to replace the stock coil bucket.
 
 </details>
 
 <details><summary>Alternate procedure [t1007] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a Calmini 5-inch lift kit specifically designed for the Xterra R180.
 
@@ -1241,11 +1975,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1007] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Fit 10-inch travel Fox coilovers to achieve a total of about 16 inches of wheel travel.
 
 </details>
 
 <details><summary>Alternate procedure [t1007] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a shock hoop on the front frame to replace the stock coil bucket.
 
@@ -1253,11 +1991,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t1007] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install 10-inch travel Fox coilovers to achieve a total of about 16 inches of wheel travel.
 
 </details>
 
 <details><summary>Alternate procedure [t925] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a 2-inch lift kit to the vehicle.
 
@@ -1265,11 +2007,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t925] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a Titan front axle or differential swap to the vehicle.
 
 </details>
 
 <details><summary>Alternate procedure [t925] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a Shrockworks full skid plate set to the vehicle.
 
@@ -1277,11 +2023,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t925] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a Shrockworks slider set to the vehicle.
 
 </details>
 
 <details><summary>Alternate procedure [t925] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a Hepdep drop-in roof rack to the vehicle.
 
@@ -1289,11 +2039,15 @@ _Procedure reported by [t559]._
 
 <details><summary>Alternate procedure [t925] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a Nisstec 1.5-inch wheel spacer set to the vehicle.
 
 </details>
 
 <details><summary>Alternate procedure [t925] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a Badlands 9500lb winch to the vehicle.
 
@@ -1305,8 +2059,9 @@ _Procedure reported by [t559]._
 - Wood blocks [t755]
 - Vice or similar clamping device [t755]
 - [Partial] Grinder [t755]
-- Jack stands [t373, t932, t747]
+- [Partial] Jack stands [t373]
 - [Partial] Tire removal tools [t373]
+- [Partial] Jack stands [t932]
 - Breaker bar or cheater bar [t932]
 - [Partial] Wrenches and sockets (17mm, 19mm, 22mm) [t932]
 - [Partial] Needle nose pliers [t932]
@@ -1315,89 +2070,231 @@ _Procedure reported by [t559]._
 - Floor jack [t932]
 - Vice grips [t932]
 - [Partial] Step bits for drilling [t932]
-- Sawzall [t559]
 - Pneumatic cutting wheel [t559]
 - [Partial] #8 hardened bolts with nuts and washers (from Ace Hardware) [t559]
 - [Partial] Wire brush/hammer/maul [t559]
 - [Partial] Wrench [t959]
 - Jack [t747]
+- Jackstands [t747]
+- [Partial] Jack [t747]
 - [Partial] Measuring tool [t747]
+- [Partial] Welder [t747]
 - Welder [t747]
+- [Partial] Saw [t747]
 - [Partial] Saw [t747]
 - [Partial] Wrench or pliers (implied for undoing and spacing) [t951]
 
 ## Parts
 
 - 1.5-inch Spring Spacer [t959]
+- [Partial] 1/2" spacer [t557]
 - 1/2-inch Spacer [t559]
+- 1/4" top spacer [t557]
 - [Partial] 2-inch Add-A-Leaf [t959]
 - 2-inch body lift block, 5 per side [t755]
+- 2-inch body lift kit [t955]
 - [Partial] 6 Inch Lift Kit: For 2WD/4WD applications [t253]
+- [Partial] Add-a-leaf, AAL: Preferred for long-term durability without new springs [t691]
+- [Partial] Add-A-Leaf, AAL suspension kit [t886]
+- [Partial] Adjustable Air Lift, AAL [t256]
+- [Partial] Adjustable bolt [t687]
 - Adjustable Rear Shackles [t959]
+- [Partial] Adjustable rear shackles [t886]
 - [Partial] Adjustable shackle [t459]
+- [Partial] Adjustable shackles: Stresses original equipment springs over time [t691]
+- Adjustable Shocks: Bilstein 5100s installed at 0 lift position. [t696]
 - [Partial] Adjustable spring seat top hats: Required for silver 5100s to run lift spacers. [t559]
+- [Partial] Aftermarket leaf springs, AAL [t376]
+- Aftermarket UCAs, e.g., SPC [t814]
+- Alcan 4-inch leafs [t954]
 - Alcan custom leaf springs: Custom made to fit specific lift height and weight needs [t888]
+- Alcan rear springs [t889]
+- [Partial] AllDogsOffroad Upper Control Arms [t360]
+- Anti-wrap bar [t901]
+- Axles [t256]
+- [Partial] Axles [t256]
+- [Partial] BFG A/T tires: Recommended for 3-3.5 inch lift builds. [t703]
+- Bilstein 4600: Budget option for front shock replacement, reusing existing components [t826]
 - [Partial] Bilstein 5100 adjustable shocks: Front units are typically set to 0-2 inches; rear units accommodate leaf spring lift. [t817]
+- Bilstein 5100 Front Height Adjustable: Recommended for front strut replacement or combo with rear [t826]
+- Bilstein 5100 shocks [t256]
+- Bilstein 5100 shocks [t687]
+- Bilstein 5100 shocks, Frontier rear [t822]
+- Bilstein 5125 shocks [t256]
+- Bilstein 5125 shocks [t702]
 - [Partial] Bilstein 6112 Assembled Coilover [t148]
+- [Partial] Body lift kit [t1013]
+- [Partial] Body lift kit: Recommended for running larger tires and adding minimal clearance, couple of mm without altering suspension preload. [t946]
+- Booster [t258]
+- Brake lines [t702]
+- [Partial] Bump stop spacers: Required when using extended shackles with OME springs [t691]
 - [Partial] Bump stop stud [t932]
+- Bump stops [t256]
+- [Partial] Bump stops for UCA (ENS-9-9132G) [t944]
+- Calipers [t258]
+- Cam bolts [t944]
+- Camber bolts [t814]
 - Camber bolts and washers [t932]
 - Coil spacers: e.g., 2" NissteC [t951]
+- Coil springs [t147]
+- Coil springs [t256]
+- [Partial] Coil-over shock [t459]
 - Coil-over shock [t459]
+- Coilovers [t376]
+- [Partial] Coilovers, Bilstein or OME: Provides 1.5 inch lift on front shocks and coils [t691]
+- [Partial] Complete lift kit, 3-3.5 inch: Not available as a single off-the-shelf product; requires custom assembly. [t703]
+- Constant Load Leaf Springs, 7 leaves plus overload [t375]
+- Custom Alcan Leaf Springs [t142]
 - Custom leaf pack [t459]
 - [Partial] Custom rear springs: Specifically 'spring over' type for the Xterra [t253]
 - [Partial] Dakar Leaf Packs, 2 new spring packs [t374]
+- Dirt King long travel race kit: Includes boxed components; allows use of Titan hubs/rotors. [t954]
 - [Partial] Extended axle [t459]
 - [Partial] Extended brake line [t459]
+- Extended driveshaft [t901]
+- Extended Front Brake Line kit [t256]
+- [Partial] Extended length shocks, e.g., Bilstein 5125 +3" [t814]
+- Extended radiator hoses [t702]
+- Extended Rear Brake Line kit [t256]
+- Extended U-bolt kit [t256]
+- [Partial] Frame braces [t258]
 - Front Axle/Differential [t925]
 - Front differential [t459]
+- Front differential bracket drop or Titan swap components [t901]
+- Front Spacer Lift: Nisstec brand, 2-inch height. [t696]
+- [Partial] Front sway bar, removed [t814]
+- Hellwig LP15 helper spring [t690]
+- Ironman Stage 2 Foam Cell Pro Lift [t375]
+- Leaf packs [t256]
 - [Partial] Leaf spring [t459]
 - Leaf spring shims [t373]
+- Leaf springs [t702]
 - [Partial] Leaf springs and shackles: Rear shocks provide no lift; rear shackle length determines how much leaf spring travel is utilized. [t817]
 - [Partial] Lift Kit [t925]
+- [Partial] Lift spacer [t147]
+- Lift spacers [t376]
 - Longer coil overs or shocks: Adjustable ones recommended for front. [t951]
 - Longer U-Bolts [t1014]
+- [Partial] Lower Control Arms [t256]
+- Lower Control Arms and Tie Rod Ends [t256]
 - M12x120mm bolt (5-M12x120mm) [t755]
 - [Partial] M205 Locker [t459]
+- Master cylinder [t258]
+- MK84 Coilovers with top spacer [t894]
+- New cam bolt kit [t687]
 - New cotter pins [t932]
 - New U-bolts [t373]
+- Nisstec coil overs: Shorter than PRG units; allows for specific lift heights with stock bump stops. [t703]
+- Nisstec coilovers [t824]
 - Nisstec Complete OME Kit [t374]
+- Nisstec MK84 Coilovers: Recommended for front suspension [t826]
+- Nisstec MKII Titan Swap Coilovers [t370]
+- Old Man Emu, OME Front Lift with Shocks: Recommended for front suspension setup [t826]
+- OME coilovers [t687]
 - OME CS061R Dakar Rear Leaf Springs [t1014]
+- OME Dakar Leaf Springs: Recommended pairing with OME rear shocks [t826]
+- OME Dakar rear leaf springs [t687]
+- OME Dakar Rear Leaf Springs, MD or HD [t689]
 - OME Front Coil Spring Kit: Silver 5100s or yellow/blue 4600s [t559]
 - OME Front Shocks [t559]
-- OME half-rate leaf springs, alternative: Cheaper option but may flatten under heavy armor or load within 1-2 years [t888]
+- OME kit components: Includes heavy coils and leaves or medium options depending on load requirements. [t703]
 - OME leaf springs: Ensure plastic black liners are intact to prevent shifting noise [t559]
+- PRG 2-inch lift kit: Includes shackles and PRG Upper Control Arms, UCA. [t946]
 - PRG 2-inch spacers, Aluminum: Requires careful torque to prevent stripping [t932]
+- PRG Shackles [t954]
 - PRG Upper Control Arms [t959]
+- QX 56 R180 CVs [t814]
+- Radflo Coilovers: Recommended for front suspension; rebuild service available [t826]
+- Radflo emulsions [t954]
+- [Partial] Radflo Extended Travel Shocks, 2-inch [t360]
 - Radflo TS Kit [t459]
+- [Partial] Rancho RS6594B Drop Bracket Lift Kit [t258]
+- Rear drive shaft shims [t901]
+- [Partial] Rear leaf spring assembly: New rear leaf springs required for optimal performance in custom builds. [t703]
+- [Partial] Rear lift kit [t459]
 - Rear lift kit [t459]
 - Rear Tire Carrier [t925]
+- Rear tire carrier bumper [t375]
+- [Partial] Relocation brackets: Custom fabrication required as ARB does not offer stock options for this application [t953]
+- Replacement leaf packs [t376]
+- [Partial] Reservoir shocks, Rear [t360]
 - Roof Rack [t925]
+- Rotors [t258]
+- Rough Country 2.5 inch lift kit [t944]
+- [Partial] Rough Country 4-inch Drop Bracket Kit [t258]
+- Shackles [t376]
+- Shackles [t702]
+- Shims [t256]
+- Shocks [t147]
+- Shocks (Bilstein 5100/5125) [t825]
 - Skid Plates [t925]
+- Skids and sliders [t375]
 - Sliders [t925]
 - Spacer: 1-inch spacer, 0.5 inch thick [t559]
 - [Partial] Spacer plates, Nisstec: Mounted above the coil spring, effectively doubling their physical thickness in total lift calculation. [t817]
+- Spacers [t256]
+- SPC UCA's [t687]
+- [Partial] SPC Upper Control Arms [t360]
+- [Partial] Standard shocks [t360]
+- Stock Upper Control Arms, UCA: Usable for 2-inch lifts but not sufficient for 2.5-inch lifts. [t703]
+- Suspension kit (Old Man Emu complete kit) [t825]
+- [Partial] Suspension lift kit [t1013]
+- Suspension lift kit: Increases ride height by changing suspension preload but maintains stock limitations at full compression. [t946]
+- Sway bars: Recommended to remain installed for street and mild off-road use; removal suggested only for serious wheeling. [t703]
 - [Partial] Swing arm [t459]
+- [Partial] Tie Rod Ends [t256]
+- Timbren SES bump stops [t690]
+- Tires (285/75R16): Target tire size for the described lift setup. [t946]
+- [Partial] Titan control arms: Used in conjunction with shocks and bump stops to determine total travel. [t703]
+- [Partial] Titan suspension components: Required for lift heights exceeding 2 inches due to geometry constraints [t143]
+- Titan swap Radflo units [t889]
+- [Partial] Titan UCA and LCA [t814]
 - [Partial] Titan Upper Control Arms: Stock units available, often from PRG or JY Auto Parts. [t881]
+- Toyota 4Runner springs [t889]
+- Toyota Tundra shocks and coils with custom top hats [t889]
+- Toyota Tundra springs [t889]
+- [Partial] Upgraded and longer rear shocks [t886]
+- Upgraded coilovers with higher weight rated springs [t886]
+- Upgraded upper control arms [t886]
+- Upper Control Arms [t256]
+- Upper control arms [t376]
+- Upper control arms [t702]
 - Upper control arms, UCA: Recommended if lifting more than 2 inches to prevent the upper arm from hitting the bucket. [t817]
+- Wheel bearings [t258]
+- [Partial] Wheel spacer [t459]
 - Wheel spacer [t459]
 - Wheel Spacers [t925]
 - Winch [t925]
 
 ## Specifications
 
+- **3-to-4-inch Titan-width lift conversion**: $2500 [t352] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Block bolt torque spec**: 45 ft/lb [t755] (Claude-reviewed)
+  - Comparison: owner-reported value.
+- **Body lift height**: 2" [t949] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Body lift height per side**: 2 inches [t755] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
+- **Budget lift height**: 2 inches [t376] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Coil spring type**: 5100s Heavy Duty [t545] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Coilover and leaf spring lift height**: 3" [t376] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Coilover Diameter**: 2.5 inches [t1007] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Coilover Travel**: 10 inches [t1007] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
+- **Complete front and rear suspension setup (excluding driveshaft)**: $5,200.00 [t352] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Driveshaft upgrade addition**: $400 [t352] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front lift (with spacer)**: 0.5" [t374] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Front Lift Height**: 5 inches [t1007] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front lift height with OME coilovers**: 1.5 inch [t687] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Front lift threshold**: < 2 inches [t895] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
@@ -1405,9 +2302,9 @@ _Procedure reported by [t559]._
   - Comparison: owner-reported value.
 - **Front strut spacer size**: 2" [t1022] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Kit model**: Ironman4x4 Nitro Gas Stage 1 [t545] ([Unverified] single report)
+- **Front suspension travel (Nisstec coil overs)**: 10" inches [t703] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Kit origin**: Dobinsons via Z1 Offroad [t545] ([Unverified] single report)
+- **Front suspension travel (Titan swap)**: 10 1/2" inches [t703] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Leaf Pack Size**: 1.5 to 2 inches [t1007] ([Unverified] single report)
   - Comparison: owner-reported value.
@@ -1419,7 +2316,13 @@ _Procedure reported by [t559]._
   - Comparison: owner-reported value.
 - **Lift Height**: 2 inch [t933] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
+- **Lift height**: 4" [t258] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Lift range**: 1 inch - 1.5 inches [t545] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Minimum down travel requirement**: 2 1/2" inches [t703] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Optimal ride quality lift height**: 2-2.5" [t376] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Rear lift height**: 2 inches [t895] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
@@ -1434,6 +2337,10 @@ _Procedure reported by [t559]._
 - **Rear shackle spacer size**: 1.5" [t1022] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Rear spring length**: 2 inches [t895] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended spring weight rating**: 450# [t889] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Resulting frame clearance gain from tire radius**: 2" [t949] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Shock spring rate**: 650# [t962] (Claude-reviewed)
   - Comparison: owner-reported value.
@@ -1451,7 +2358,23 @@ _Procedure reported by [t559]._
   - Comparison: owner-reported value.
 - **Spacer thickness**: 0.5" [t559] ([Unverified] single report)
   - Comparison: owner-reported value.
+- **Spring rate**: 650# [t961] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spring rate comparison**: 650 [t889] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spring rate comparison**: 500 -/+ [t889] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire diameter increase capacity**: 4" [t949] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire size fitment for primary motivation**: 35's [t949] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire size fitment with minor trimming**: 33s [t949] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Titan swap lift height**: 4-4.5" [t376] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Total expected lift with OME setup**: 1-2 inches [t559] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Total front lift height with spacer**: 2.5 inch [t687] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Total Wheel Travel**: ~16 inches [t1007] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
@@ -1465,7 +2388,6 @@ _Procedure reported by [t559]._
 - Aim to order springs rated for a load slightly higher than your current loaded weight to prevent excessive settling. [t558]
 - The curved center of the SLR bracket provides extra ground clearance in the middle. [t829]
 - [Partial] Drop brackets raise suspension travel while keeping front driveline specs within factory limits. [t829]
-- Use heavier springs or a spacer at the top to increase load capacity when running higher settings like 0.5 inches. [t553]
 - Consider adding extended brake lines and larger bump stops (e.g., Timbren) if using Titan-length coilovers. [t553]
 - [Partial] Extend the rear bump stop by the exact amount of lift added with shackles to prevent inverting leaf springs. [t553]
 - [Partial] Turn the steering wheel full lock on each side while removing sway bar links to gain working room. [t932]
@@ -1530,6 +2452,7 @@ _Procedure reported by [t559]._
 - Longer travel coils make tuning easier but cost more. [t459]
 - Shorter, cheaper coils work fine for trail riding. [t459]
 - [Partial] Consider this as part of future suspension upgrades [t925]
+- [Partial] Consider this as part of a full suspension upgrade [t925]
 - Use for carrying additional tires [t925]
 - [Partial] Provides underbody protection [t925]
 - [Partial] Open for suggestions on specific style [t925]
@@ -1539,6 +2462,147 @@ _Procedure reported by [t559]._
 - [Partial] Expect the rear brake lines on 3-5" lifts to need this spacer mod. [t951]
 - [Partial] Consider using adjustable shackles in the rear to manage lift angles and diff alignment. [t1014]
 - [Partial] Add a 3-degree shim under the leaf springs if additional height is desired, though it may not always be strictly necessary. [t1014]
+- [Partial] Notching the B-pillars is necessary to install custom top hats which lower the shock position and increase payload capacity. [t889]
+- [Partial] Custom top hats allow for a heavier spring rate without sacrificing stroke length. [t889]
+- Savings from using Toyota components can fund the purchase of new upper control arms and rear shocks. [t889]
+- Existing Radflo units can be rebuilt, sold, or kept for future use. [t889]
+- The differential removal process is less complex than control arm extraction. [t889]
+- Consult with Alcan representatives by providing details on armor, bumper, tire plans, cargo load, and usage frequency. [t889]
+- Tire size also plays a role in determining the appropriate spring weight. [t889]
+- A body lift raises the fenders to create room for larger tires without moving the frame or axles. [t949]
+- For second-generation models, a 3-inch body lift requires significantly more work than a 2-inch lift due to steering system lengthening and bracket relocation. [t949]
+- Most aftermarket armor vendors design bumpers and sliders specifically for stock height or 2-inch body lifts; 3-inch lifts may result in poor fitment. [t949]
+- A body lift has less impact on center of gravity compared to a suspension lift because it lifts only the lighter body rather than the heavy frame and axles. [t949]
+- For the same tire clearance, a rig with a body lift maintains a lower center of gravity than one using only a suspension lift. [t949]
+- Raising the fenders by 2 inches allows for a 4-inch increase in tire diameter, which subsequently adds 2 inches to frame and differential ground clearance via the increased tire radius. [t949]
+- A body lift does not inherently add suspension travel or articulation; its primary function is creating space for larger tires. [t949]
+- Weigh the fully loaded vehicle at a CAT scale to determine the difference between current axle load and stock specifications before ordering. [t142]
+- The front-end geometry of the Xterra restricts lift height beyond 2 inches without a component swap. [t143]
+- Stock front suspension does not perform well with over 2 inches of total lift. [t147]
+- Consider switching to heavy duty coils if adding significant front weight like a winch and bumper. [t147]
+- Heavy duty springs are recommended over medium duty when adding a winch and steel bumper. [t147]
+- OME heavy springs may not pair well with 5100 series shocks due to valving differences. [t147]
+- [Partial] Titan kits require a complete brake system swap from the Titan vehicle. [t258]
+- Wheel bolt patterns differ between Titan and Xterra/Frontier platforms. [t258]
+- Standard spring-over setups often fail due to excessive arch combined with short axle perches. [t258]
+- Using Frontier leaf springs allows moving the rear shackle back and relocating the axle rearward. [t258]
+- Total lift height equals original perch thickness plus axle tube, new perch, and leaf pack thickness. [t258]
+- Custom skid plates are required for the radiator and engine, with modifications likely needed for the transmission skid. [t258]
+- [Partial] The Rancho kit includes braces, addressing a common need for structural reinforcement. [t258]
+- Consider overall vehicle height before installing, as the Xterra is already tall at stock height. [t258]
+- Reservoir shocks are primarily beneficial for desert racing to move mass and reduce unsprung weight. [t360]
+- [Partial] Standard shocks provide adequate cooling unless the suspension is constantly cycling. [t360]
+- SPC upper arms may require taller bump stops on the lower control arm, potentially limiting up-travel. [t360]
+- AllDogsOffroad uppers allow for stock bump stop usage and full compression recovery. [t360]
+- Ride quality depends heavily on vehicle weight; heavier loads may require higher spring rates. [t370]
+- Replacing worn uni balls in the bottom of coilovers is an easy maintenance task. [t370]
+- Body lifts are primarily used to fit larger tires greater than 33 inches. [t379]
+- Suspension lifts over 2.5 inches can cause excessive wear on front suspension components. [t379]
+- Combining a body lift with a smaller suspension lift (e.g., 2-inch) is recommended for vehicles needing 3-4 inches of total lift. [t379]
+- Many aftermarket bumpers are designed with provisions to accommodate a 2-inch body lift. [t379]
+- Some brands require specific selection of these features during the ordering process. [t379]
+- An extended radiator hose is a requirement for 2-inch body lifts, especially when using the stock radiator. [t379]
+- [Partial] Removing the bottom of the fan shroud can provide additional clearance without causing overheating issues in hot climates. [t379]
+- [Partial] A 1/4" spacer can provide approximately 1/2" of clearance. [t557]
+- [Partial] Installing spacers moves the top of the arm away from the fender but does not alter the control arm position relative to the inner fender during compression. [t557]
+- Bump stop trimming is a static value adjustment independent of spacer installation. [t557]
+- Helper springs are designed to engage only when the leaf pack squats under load. [t690]
+- Tightening helper springs can provide lift by pulling up on the spring pack. [t690]
+- Helper springs bolt directly onto the top of the leaf pack and work with or without an AAL. [t690]
+- Extended travel coilovers are necessary to significantly increase suspension travel beyond what UCAs alone provide. [t696]
+- UCA upgrade is a necessary clearance item for lifts exceeding 2 inches due to factory design limitations. [t696]
+- Removing the sway bar helps reduce swaying even without wheel spacers if stronger coils are installed. [t814]
+- [Partial] At 2 inches of lift, removing the sway bar is critical to prevent travel limitations. [t814]
+- Extended brake lines are not required for a 2-inch lift setup. [t814]
+- The Bilstein 5125 +3 inch version provides significantly more down-travel than the 5100 model. [t814]
+- [Partial] Consider an adjustable shackle kit to complement extended rear shocks. [t814]
+- If budget is limited, thin poly bump stops at the contact point on stock UCAs may suffice for a 2-inch lift. [t814]
+- Stock UCAs may be within 1/4 inch of coil buckets after lifting, causing hard impacts. [t814]
+- A stock-width setup with long-travel shocks can perform well on trails but may wear parts faster than a Titan swap. [t814]
+- Investing in proper upper control arms for the Titan swap significantly improves performance over bare minimum setups. [t814]
+- The LBJ boot is prone to pinching on the outboard side once lift height reaches 3.5-4 inches. [t814]
+- [Partial] This issue can eventually lead to the crease opening up and potential failure. [t814]
+- A 1.5 inch AAL in the rear combined with new shocks can increase capacity and restore handling. [t822]
+- Bilstein 5100 front shocks set up two notches may complement a rear lift setup. [t822]
+- The kit provides a 1.5-inch lift, often resulting in approximately 2 inches over worn stock components. [t825]
+- [Partial] Components are matched for ride and handling characteristics without multi-sourcing. [t825]
+- Bilstein 5100 shocks do not respond well to heavily increased spring rates like the Fat Bob's Garage conversion. [t825]
+- A 650 lb/in spring on a 2.0-inch shock may feel similar to a 600 lb/in spring on a 2.5-inch shock. [t825]
+- [Partial] A 4 inch plus rear lift with a Tom Woods U-joint conversion may require shims to be reversed or removed entirely. [t827]
+- [Partial] Avoid combining spacers that result in more than 3.5 to 4 inches of total lift height. [t894]
+- [Partial] Exceeding this range negatively impacts ride quality and component longevity. [t894]
+- Spring over axle is generally less desirable for higher speed running, such as desert driving, compared to spring under axle. [t901]
+- Achieving a level vehicle stance often requires cranking down coilovers significantly after installing the conversion. [t901]
+- Bump stops serve as a temporary solution until Upper Control Arms (UCAs) can be installed. [t944]
+- The specified bump stops tuck up nicely inside the stock UCA. [t944]
+- Cutting the original legs that attach to the frame horn reduces bumper strength, requiring new bracing. [t953]
+- Consider skipping a body lift if larger tires are not planned, as tire fitment is the primary benefit. [t953]
+- The kit is more expensive than standard lifts but offers fully boxed construction. [t954]
+- [Partial] Consider this for daily drivers if local laws allow the wider front stance without fender modifications. [t954]
+- A lift of 6-6.5 inches is achievable with this combination. [t954]
+- For dune hopping, consider upgrading to SAWs with a 2.5 remote reservoir. [t954]
+- Contact both manufacturers directly to verify stock availability before ordering, as smaller market orders may be delayed by larger shipments. [t960]
+- [Partial] Both kits utilize Deaver springs; however, supply chain issues with the spring manufacturer can cause order delays. [t960]
+- Trim 2-3 inches from the back side of the front fenders to clear 35-inch tires. [t1013]
+- A 600-650 lb range is considered the sweet spot for balancing daily comfort with off-road lift capacity. [t1017]
+- Choosing a firmer spring rate helps prevent sagging when full armor is eventually installed. [t1017]
+- Direct consultation with Nisstec representatives can provide tailored recommendations. [t1017]
+- Moog springs may be too tight or have too many coils, causing binding issues for some users. [t256]
+- Consider FJ springs as a future upgrade when changing the front bumper. [t256]
+- Alcan leaf packs with +500lb capacity at 2-inch lift work well for users carrying full drawer sets and tools. [t256]
+- Adjustable shackles allow fine-tuning of the rear level as vehicle weight increases over time. [t256]
+- [Partial] Use shims dependent on the amount of lift, typically one shim for every inch lifted. [t256]
+- Consider Mevotech serviceable items as suggested by ADO for suspension components. [t256]
+- A 2-inch lift is achievable with minor modifications compared to larger lifts. [t352]
+- Stock CV shaft dimensions are insufficient for 3 or 4-inch lifts without upgrading to Titan-length front components. [t352]
+- Consider the ultimate goal of the lift, such as looks versus off-roading capability, when choosing between a band-aid approach or a comprehensive solution. [t352]
+- [Partial] A comprehensive setup including all front and rear modifications plus a driveshaft upgrade is necessary for significant lift heights. [t352]
+- [Partial] Consulting online spring rate calculators and local shops can help determine the optimal number of leaves to remove. [t375]
+- [Partial] Removing leaves allows for a stiffer pack while achieving just under 2 inches of lift. [t375]
+- [Partial] Vehicles with heavy rear accessories may only require the removal of the overload leaf rather than multiple leaves. [t375]
+- A 2-inch lift maintains sufficient down travel to absorb impacts from potholes, speed bumps, and rocks without topping out the shock. [t376]
+- Titan swaps allow running stock gearing with 33-inch tires initially, then upgrading to 35-inch tires later with only minor suspension adjustments. [t376]
+- Bring the removed clamp bolts in the vehicle as a backup in case of unexpected issues. [t555]
+- [Partial] Ensure U-bolts are snug against the sides of the leaf pack for stability. [t555]
+- Compare final ride height against OEM specifications rather than old sagging springs. [t689]
+- Expect initial lift to be higher than advertised, settling closer to 1.5 inches after adding weight and driving miles. [t689]
+- HD leaf springs may provide a rougher ride unless significant rear weight is added. [t689]
+- Extended shackles are rough on OE springs and may cause breakdown over time. [t691]
+- OME lift kits include new rear springs that allow the use of extended shackles for fine-tuning ride height. [t691]
+- OME lift kits provide new rear springs of better quality than second-generation OE springs. [t691]
+- Review Crabby's lift thread and Bilstein 5100 pitfalls threads for detailed setup information. [t691]
+- [Partial] For a 3 to 3.5 inch lift, new rear leaf springs are required rather than just spacers. [t703]
+- Off-the-shelf kits may result in less desirable ride quality compared to custom assemblies. [t703]
+- Stock bump stops are often insufficient for higher lifts and must be accounted for in total travel calculations. [t703]
+- A reasonable 3.5 inch lift is achievable only when acceptable down travel is maintained. [t703]
+- The Melt Mod allows for larger tire fitment without a lift kit. [t703]
+- Medium coils and springs are recommended unless carrying significant extra weight. [t703]
+- 2.5-inch kits require additional modifications due to coil bucket contact issues. [t703]
+- 3-inch lifts push the limits of stock width geometry regarding ride quality and down travel. [t703]
+- Lifts above 3 inches generally necessitate a Titan swap (T-Swap) to maintain performance. [t703]
+- [Partial] Investing in new leaf packs is advisable even with moderate mileage due to stock rear leaf quality. [t703]
+- [Partial] Custom builds often require a higher budget than off-the-shelf kits. [t703]
+- [Partial] Removing the front sway bar can significantly improve ride quality when paired with aftermarket suspension components. [t824]
+- [Partial] Bilstein 5100s can replace a 1-inch spacer lift and provide an additional 1-inch of lift. [t826]
+- [Partial] Preloading worn coil springs with Bilstein 5100s may result in poor ride quality due to soft damping rates on bouncy coils. [t826]
+- Stock upper control arms may hit the coil bucket (top circular mount) if down travel is increased without an upgrade. [t886]
+- Adjustable shackles allow mounting the leaf pack at a lower angle, pushing the vehicle higher. [t886]
+- Nisstec offers choices for longer shocks suitable for lifted configurations. [t886]
+- A body lift is preferred if the primary goal is adding a few millimeters of clearance for chains rather than significantly increasing tire size. [t946]
+- [Partial] Suspension lifts raise the vehicle but do not increase the available space at full suspension compression compared to stock setups. [t946]
+- [Partial] This configuration allows for snow chain usage without major modifications. [t946]
+- [Partial] Minor trimming or melting of fenders is required to accommodate 285/75R16 tires with this lift height. [t946]
+- The kit is part of a new production run organized by Brian at ENissanparts. [t955]
+- Radflo shocks with 650# springs may offer better comfort than stock Bilstein shocks that have become worn. [t961]
+- The installation is technically easy but can be tedious when aligning springs with the axle. [t820]
+- [Partial] Consider adding a lift kit later to reduce stiffness felt over large bumps at high speed. [t820]
+- [Partial] This system pairs well with an Add-A-Leaf (AAL) suspension modification. [t820]
+- The system significantly improves handling under significant tongue weight from hitch carriers. [t820]
+- Unloaded ride quality remains largely unaffected by the addition of the springs. [t820]
+- Use a starting point of adjusting the coils down by half of the total height you wish to drop before reassembling and testing. [t378]
+- For a 1.5-inch lift, a new camber bolt kit may be sufficient without upper control arms. [t687]
+- [Partial] Consider installing an adjustable bolt to assist with alignment following the installation of rear leaf springs and shocks. [t687]
+- [Partial] Plan for a significant amount of work during the spring season. [t702]
 
 ## Common mistakes
 
@@ -1559,44 +2623,82 @@ _Procedure reported by [t559]._
 - Adding heavy components before finalizing suspension specs for load capacity. [t888]
 - [Partial] Bottoming out shocks due to limited travel if not balanced with longer shock bodies. [t959]
 - [Partial] Boltting up the UCA before fully seating it by compressing the spring enough, leading to constant contact with the coils bucket. [t1004]
+- [Partial] Assuming that a body lift lowers the frame relative to the ground; the frame remains stationary while only the body is raised. [t949]
+- Confusing the effects of a suspension lift (which raises the frame and axles) with those of a body lift (which creates tire clearance). [t949]
+- Subtracting the body lift height from the total frame clearance gain, as the body lift itself does not alter frame-to-ground distance without accompanying tire changes. [t949]
+- [Partial] Installing too much lift (over 2 inches) which causes the shocks to top out. [t147]
+- [Partial] Installing a drop bracket lift may not be worthwhile if the goal is to reduce overall vehicle height. [t258]
+- [Partial] Setting shocks to maximum adjustment immediately can cause coil bind and break Lower Control Arms (LCA). [t370]
+- [Partial] Relying solely on body lifts for ground clearance rather than looks, as they raise the center of gravity. [t379]
+- [Partial] Assuming shock spacers alone will resolve bump setup issues without considering up-travel limitations. [t557]
+- [Partial] Failing to remove the front sway bar before lifting can severely limit suspension travel. [t814]
+- [Partial] Omitting camber bolts at a 2-inch lift height can result in suboptimal positive camber angles. [t814]
+- Using standard length shocks like the 5100 may restrict down travel compared to longer options. [t814]
+- [Partial] Relying solely on stock UCAs without modifications can lead to component contact and reduced down-travel at higher lifts. [t814]
+- Pushing stock width components beyond their limits (CV, lower ball joint, TRE) leads to accelerated part wear. [t814]
+- [Partial] Overlooking LBJ boot integrity at higher lift heights (3.5-4") can result in premature component failure. [t814]
+- Using stock control arms with heavy springs can limit front wheel travel to about 7 inches and cause ball joint binding. [t825]
+- [Partial] Failing to account for the interaction between Alcan springs and Tom Woods driveshaft conversions can lead to unresolved vibrations. [t827]
+- Failing to address front lift requirements can result in an unlevel truck. [t901]
+- [Partial] Neglecting driveshaft angle and length adjustments may cause operational issues. [t901]
+- Attempting to match increased front track width in the rear using only spacers may be insufficient; a different rear axle might be required. [t954]
+- Selecting springs that are too soft may cause drastic sagging under the weight of full armor. [t1017]
+- Choosing springs that are too harsh can result in an uncomfortable daily driving experience. [t1017]
+- [Partial] Selecting a Broverland leaf pack rated for +400 constant weight when daily load is lighter, potentially resulting in a stiff ride. [t256]
+- [Partial] Failing to reduce leaf count on constant load springs may result in an overly stiff ride. [t375]
+- Choosing a lift height that is too high for the budget can result in poor ride quality and quick shock topping out. [t376]
+- Relying on spacers and shackles may not be ideal if the owner prefers a more robust solution like a Titan swap. [t376]
+- Attempting to reinstall the central clamp bolt over the helper spring without modifying the clamp length results in a poor fit. [t555]
+- [Partial] Running extended shackles with original equipment springs without replacement can lead to spring fatigue and failure. [t691]
+- Failing to add spacers to bump stops can cause springs to invert, leading to fatigue and eventual failure. [t691]
+- [Partial] Overestimating suspension travel as 12 inches without accounting for bump stop subtraction. [t703]
+- Removing sway bars unnecessarily when the vehicle is intended primarily for street and mild off-road use. [t703]
+- [Partial] Using budget shocks like the Bilstein 4600 on vehicles with significant coil spring sag without replacing the springs. [t826]
+- Drivers may notice increased stiffness when hitting large bumps at speed without a lift kit installed. [t820]
+- [Partial] Relying solely on new camber bolts for alignment when the total front lift reaches 2.5 inches. [t687]
 
 ## Diagrams (links only)
 
-- [image: http://www.ironman4x4.com/cdn/shop/files/IWEDGE12-4-Degree-Leaf-Spring-Caster-Wedge-Kit-1.jpg?v=1721046148] [t373]
-- [image: https://i.imgur.com/1BqVHJA.jpg] [t932]
-- [image: https://i.imgur.com/227Zddv.jpg[] [t755]
-- [image: https://i.imgur.com/C5SXcSf.jpg] [t755]
-- [image: https://i.imgur.com/VhdmICz.jpg] [t932]
-- [image: https://i.imgur.com/jVandbz.jpg] [t755]
-- [image: https://i.imgur.com/mPIyZ10.jpg] [t755]
-- [image: https://media.roughcountry.com/media/catalog/product/0/5/05-15_frontier_6in_suspension_-_87930_preview_1_2.jpg] [t253]
-- [image: https://www.xterranation.org/data/attachments/12/12179-baf3337926a44fecd64a3c6beeb2f5bc.jpg] [t559]
-- http://daystarweb.com/productdetail.php?productID=450 [t1008]
+- [Partial] http://daystarweb.com/productdetail.php?productID=450 [t1008]
 - http://i1048.photobucket.com/albums/s372/ddmetz/2012-10-25190226.jpg [t959]
-- http://i242.photobucket.com/albums/ff217/drbandkgb/2009 Xterra KGB/DSC_2034-1_zps89263031.jpg [t932]
-- http://i242.photobucket.com/albums/ff217/drbandkgb/2009 Xterra KGB/IMG_4770_zpse34ea4c9.jpg [t932]
+- http://i242.photobucket.com/albums/ff217/drbandkgb/2009%20Xterra%20KGB/DSC_2034-1_zps89263031.jpg [t932]
+- http://i242.photobucket.com/albums/ff217/drbandkgb/2009%20Xterra%20KGB/IMG_4770_zpse34ea4c9.jpg [t932]
 - http://i87.photobucket.com/albums/k155/dsmboy1991/97ACB7B7-0787-4810-A7B6-1F5F6C5DC87E.jpg [t951]
 - http://i87.photobucket.com/albums/k155/dsmboy1991/F067B297-9C5A-4B6B-901A-A40167CCD468.jpg [t951]
-- http://wizzard005.smugmug.com/Unfil...llaneous-Pictures/calni/882007023_Yicay-L.jpg [t1007]
-- http://www.ezaccessory.com [t459]
+- [Partial] http://www.ezaccessory.com [t459]
 - http://www.hannemannfiberglass.com/custom.asp?id=457567&page=3 [t747]
-- http://www.nissteclifts.com/index.p...rt&page=shop.browse&category_id=173&Itemid=72 [t459]
+- http://www.ironman4x4.com/cdn/shop/files/IWEDGE12-4-Degree-Leaf-Spring-Caster-Wedge-Kit-1.jpg?v=1721046148 [t373]
+- [Partial] http://www.nissteclifts.com/index.p...rt&page=shop.browse&category_id=173&Itemid=72 [t459]
+- [Partial] http://www.nissteclifts.com/index.p...tegory_id=157&option=com_virtuemart&Itemid=76 [t960]
 - http://www.nissteclifts.com/index.p...tegory_id=173&option=com_virtuemart&Itemid=72 [t1022]
+- [Partial] http://www.prgproducts.com/shop/product/4wd_advanced_coilover_kit/ [t960]
 - http://www.prgproducts.com/shop/product/prg-2xe31mk-x/ [t962]
-- http://www.purenissan.com/np17905.jpg [t458]
+- [Partial] http://www.purenissan.com/np17905.jpg [t458]
 - http://www.rockauto.com/catalog/moreinfo.php?pk=1057095&cc=1431467 [t1022]
-- http://www.rocky-road.com/xterra-lift-kit.html [t1020]
-- http://www.roughcountry.com/nissan-suspension-lift-kit-867.html [t1008]
-- http://www.xterraperformance.com/2-Xterra-Body-Lift_p_174.html [t1020]
-- https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-prn1/t1/942180_10151396768956596_1802991352_n.jpg [t932]
+- [Partial] http://www.roughcountry.com/nissan-suspension-lift-kit-867.html [t1008]
+- [Partial] http://www.xterraperformance.com/2-Xterra-Body-Lift_p_174.html [t1020]
+- [Partial] https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-prn1/t1/942180_10151396768956596_1802991352_n.jpg [t932]
+- https://i.imgur.com/1BqVHJA.jpg [t932]
+- [Partial] https://i.imgur.com/23oHsOJ.jpg [t555]
+- [Partial] https://i.imgur.com/86gib9R.jpg [t555]
+- https://i.imgur.com/9GlOpkF.jpg [t555]
+- [Partial] https://i.imgur.com/C5SXcSf.jpg [t755]
+- [Partial] https://i.imgur.com/MAArpMY.jpg [t555]
+- [Partial] https://i.imgur.com/Mrr9YWv.jpg [t555]
+- [Partial] https://i.imgur.com/RpQQpIu.jpg [t555]
+- https://i.imgur.com/VhdmICz.jpg [t932]
+- https://i.imgur.com/jVandbz.jpg [t755]
+- https://i.imgur.com/mPIyZ10.jpg [t755]
 - https://i.postimg.cc/wv9nPDxK/SLR-kit.jpg [t829]
+- https://media.roughcountry.com/media/catalog/product/0/5/05-15_frontier_6in_suspension_-_87930_preview_1_2.jpg [t253]
 - https://nissteclifts-com.3dcartstores.com/assets/images/N-TOP1.jpg [t374]
 - https://sphotos-b.xx.fbcdn.net/hphotos-prn1/885112_10151298182181596_1867123950_o.jpg [t932]
 - https://www.alldogsoffroad.com/images/thumbs/0001386_alldogs-offroad-recessed-ubolt-plates-for-2nd-gen-nissan-xterra_550.png [t693]
 - https://www.bilsteinlifts.com/shop/...-relocation-kit-fk42-nissan-xterra-2005-2018/ [t553]
 - https://www.kyb.com/save/ [t548]
 - https://www.suspensionlifts.com/wp-content/uploads/sl-normalized/2026/03/bilstein-6112-assembled-1-2-inch-front-lift-coilovers-for-2005-2015-nissan-xterra-4wd-v6-only-793405-normalized-3jw7BT.jpg [t148]
-- https://www.xterranation.org/data/attachments/0/862-9897ce9e31829dd9a7a027c1fa6bf74f.jpg [t1007]
+- [Partial] https://www.xterranation.org/data/attachments/0/862-9897ce9e31829dd9a7a027c1fa6bf74f.jpg [t1007]
+- [Partial] https://www.xterranation.org/data/attachments/12/12179-baf3337926a44fecd64a3c6beeb2f5bc.jpg [t559]
 - https://www.xterranation.org/data/attachments/12/12545-4121ffc3d9d82c8f8f64b6a33a34c080.jpg [t553]
 - https://www.xterranation.org/data/attachments/18/18432-d36e5323187a9ab2725746f68edc1e86.jpg [t217]
 - https://www.xterranation.org/data/attachments/18/18854-0cc7195a55dab5edb5db6cb2c0b977da.jpg [t217]
@@ -1607,49 +2709,92 @@ _Procedure reported by [t559]._
 - https://www.xterranation.org/data/attachments/21/21440-a5149318f3322e583df5a8966141699f.jpg [t217]
 - https://www.xterranation.org/data/attachments/21/21441-0b255e8c4ff915396489d3ed4f2d35e0.jpg [t217]
 - https://www.xterranation.org/data/attachments/21/21443-c1d09e8e550207221a1c0587b0c9f0ef.jpg [t217]
-- https://www.xterranation.org/data/attachments/21/21641-7c77d7dab0776a87a527aeef74b92a55.jpg [t544]
-- https://www.xterranation.org/data/attachments/7/7175-5779c8cea35c40729e12ad67f7cd0a5a.jpg [t423]
-- https://www.xterranation.org/data/attachments/9/9667-f1032d3e60d68f5748514e968b19c120.jpg [t817]
-- https://www.xterranation.org/data/attachments/9/9668-e048a8573b6c30d80d4524fe66683621.jpg [t817]
+- [Partial] https://www.xterranation.org/data/attachments/21/21641-7c77d7dab0776a87a527aeef74b92a55.jpg [t544]
+- [Partial] https://www.xterranation.org/data/attachments/34/34544-c862c32fd87a30fd37ece86d7af3f2b1.jpg [t142]
+- [Partial] https://www.xterranation.org/data/attachments/7/7175-5779c8cea35c40729e12ad67f7cd0a5a.jpg [t423]
+- [Partial] https://www.xterranation.org/data/attachments/9/9667-f1032d3e60d68f5748514e968b19c120.jpg [t817]
+- [Partial] https://www.xterranation.org/data/attachments/9/9668-e048a8573b6c30d80d4524fe66683621.jpg [t817]
 
 ## Source attributions
 
-- **t148**: Plucky, "Front shocks", 2023-12-04. https://www.xterranation.org/index.php?threads/front-shocks.11078/
-- **t217**: AdventureRider81, "Members running 35" tires", 2019-08-09. https://www.xterranation.org/index.php?threads/members-running-35-tires.8966/
-- **t253**: mariodrb27, "Nissan Xterra and Nissan Frontier", 2021-09-30. https://www.xterranation.org/index.php?threads/nissan-xterra-and-nissan-frontier.10285/
-- **t373**: Maxxpags, "Installed Ironman lift yesterday, got a vibration now", 2022-06-10. https://www.xterranation.org/index.php?threads/installed-ironman-lift-yesterday-got-a-vibration-now.10642/
-- **t374**: Maxxpags, "Nisstec lift kit", 2022-05-15. https://www.xterranation.org/index.php?threads/nisstec-lift-kit.10622/
-- **t423**: Southpaw, "Very early take on my new setup", 2017-09-28. https://www.xterranation.org/index.php?threads/very-early-take-on-my-new-setup.8231/
-- **t458**: CALMINI Products, "New Product Release! Wheel Travel Correction Bracket", 2012-10-05. https://www.xterranation.org/index.php?threads/new-product-release-wheel-travel-correction-bracket.2305/
-- **t459**: lyons05X, "Working on a TS parts list", 2013-11-18. https://www.xterranation.org/index.php?threads/working-on-a-ts-parts-list.4391/
-- **t544**: XTERRA2FISH, "Rear end sag", 2021-09-04. https://www.xterranation.org/index.php?threads/rear-end-sag.10241/
-- **t545**: silverX, "Bilstein vs Robinsons vs Ironman4x4 ?", 2022-03-29. https://www.xterranation.org/index.php?threads/bilstein-vs-robinsons-vs-ironman4x4.10563/
-- **t548**: osky1976, "strut and shock replacement", 2022-03-14. https://www.xterranation.org/index.php?threads/strut-and-shock-replacement.10551/
-- **t553**: scoyoc, "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
-- **t558**: Prime, "Proper spec for ordering Titan Swap Alcan springs?", 2021-05-20. https://www.xterranation.org/index.php?threads/proper-spec-for-ordering-titan-swap-alcan-springs.10064/
-- **t559**: TerryD, "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
-- **t612**: NoahSki, "Firestone Destination MT", 2014-08-18. https://www.xterranation.org/index.php?threads/firestone-destination-mt.5807/
-- **t693**: xyoverland, "Ado Launches Recessed U-bolt Plates For 2nd Gen X", 2020-08-25. https://www.xterranation.org/index.php?threads/ado-launches-recessed-u-bolt-plates-for-2nd-gen-x.9657/
-- **t747**: dhyde79, "help me understand.....", 2012-02-19. https://www.xterranation.org/index.php?threads/help-me-understand.1032/
+- **t142**: "Rear suspension", 2024-11-01. https://www.xterranation.org/index.php?threads/rear-suspension.11274/
+- **t143**: "Raising my '06 Xterra", 2024-09-21. https://www.xterranation.org/index.php?threads/raising-my-06-xterra.11261/
+- **t147**: "Unusual handling, mid duty coils & OME shocks", 2024-01-11. https://www.xterranation.org/index.php?threads/unusual-handling-mid-duty-coils-ome-shocks.11108/
+- **t148**: "Front shocks", 2023-12-04. https://www.xterranation.org/index.php?threads/front-shocks.11078/
+- **t217**: "Members running 35" tires", 2019-08-09. https://www.xterranation.org/index.php?threads/members-running-35-tires.8966/
+- **t253**: "Nissan Xterra and Nissan Frontier", 2021-09-30. https://www.xterranation.org/index.php?threads/nissan-xterra-and-nissan-frontier.10285/
+- **t256**: "TS suspension questions", 2021-06-29. https://www.xterranation.org/index.php?threads/ts-suspension-questions.10138/
+- **t258**: "Drop Bracket Lifts", 2020-08-25. https://www.xterranation.org/index.php?threads/drop-bracket-lifts.9656/
+- **t352**: "Recommended Suspension Lift kits", 2021-04-07. https://www.xterranation.org/index.php?threads/recommended-suspension-lift-kits.9995/
+- **t360**: "Suspension Advice", 2023-02-20. https://www.xterranation.org/index.php?threads/suspension-advice.10869/
+- **t370**: "Updated Nisstec MKII vs. Radflo coilovers", 2022-07-15. https://www.xterranation.org/index.php?threads/updated-nisstec-mkii-vs-radflo-coilovers.10672/
+- **t373**: "Installed Ironman lift yesterday, got a vibration now", 2022-06-10. https://www.xterranation.org/index.php?threads/installed-ironman-lift-yesterday-got-a-vibration-now.10642/
+- **t374**: "Nisstec lift kit", 2022-05-15. https://www.xterranation.org/index.php?threads/nisstec-lift-kit.10622/
+- **t375**: "Ironman Leaf Springs (Constant Load)", 2022-05-17. https://www.xterranation.org/index.php?threads/ironman-leaf-springs-constant-load.10624/
+- **t376**: "Suspension lift questions", 2022-05-10. https://www.xterranation.org/index.php?threads/suspension-lift-questions.10619/
+- **t378**: TerryD, "Need to lower Rads....", 2022-04-15. https://www.xterranation.org/index.php?threads/need-to-lower-rads.10592/
+- **t379**: "Body Lift?", 2022-03-30. https://www.xterranation.org/index.php?threads/body-lift.10565/
+- **t423**: "Very early take on my new setup", 2017-09-28. https://www.xterranation.org/index.php?threads/very-early-take-on-my-new-setup.8231/
+- **t458**: "New Product Release! Wheel Travel Correction Bracket", 2012-10-05. https://www.xterranation.org/index.php?threads/new-product-release-wheel-travel-correction-bracket.2305/
+- **t459**: "Working on a TS parts list", 2013-11-18. https://www.xterranation.org/index.php?threads/working-on-a-ts-parts-list.4391/
+- **t544**: "Rear end sag", 2021-09-04. https://www.xterranation.org/index.php?threads/rear-end-sag.10241/
+- **t545**: "Bilstein vs Robinsons vs Ironman4x4 ?", 2022-03-29. https://www.xterranation.org/index.php?threads/bilstein-vs-robinsons-vs-ironman4x4.10563/
+- **t548**: "strut and shock replacement", 2022-03-14. https://www.xterranation.org/index.php?threads/strut-and-shock-replacement.10551/
+- **t553**: "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t555**: "Alcans + helper springs possible?", 2021-06-20. https://www.xterranation.org/index.php?threads/alcans-helper-springs-possible.10116/
+- **t557**: "SPC Forged UCAs contacting top of fender", 2021-05-31. https://www.xterranation.org/index.php?threads/spc-forged-ucas-contacting-top-of-fender.10089/
+- **t558**: "Proper spec for ordering Titan Swap Alcan springs?", 2021-05-20. https://www.xterranation.org/index.php?threads/proper-spec-for-ordering-titan-swap-alcan-springs.10064/
+- **t559**: "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t612**: "Firestone Destination MT", 2014-08-18. https://www.xterranation.org/index.php?threads/firestone-destination-mt.5807/
+- **t687**: "Ome  Dakar Rear Leaf Springs (lift Question) Continued", 2020-11-19. https://www.xterranation.org/index.php?threads/ome-dakar-rear-leaf-springs-lift-question-continued.9785/
+- **t689**: "Ome  Dakar Rear Leaf Springs (lift Question)", 2020-10-27. https://www.xterranation.org/index.php?threads/ome-dakar-rear-leaf-springs-lift-question.9757/
+- **t690**: "Overload Leaf Spring", 2020-06-20. https://www.xterranation.org/index.php?threads/overload-leaf-spring.9572/
+- **t691**: "Shackles Or Aal", 2020-10-15. https://www.xterranation.org/index.php?threads/shackles-or-aal.9732/
+- **t693**: "Ado Launches Recessed U-bolt Plates For 2nd Gen X", 2020-08-25. https://www.xterranation.org/index.php?threads/ado-launches-recessed-u-bolt-plates-for-2nd-gen-x.9657/
+- **t696**: "2" Front Spacer, Now What?", 2020-05-23. https://www.xterranation.org/index.php?threads/2-front-spacer-now-what.9534/
+- **t702**: kryter, "14 Pro4x", 2020-02-24. https://www.xterranation.org/index.php?threads/14-pro4x.9400/
+- **t703**: "Complete 3-3 1/2" Kit?", 2020-01-15. https://www.xterranation.org/index.php?threads/complete-3-3-1-2-kit.9326/
+- **t747**: "help me understand.....", 2012-02-19. https://www.xterranation.org/index.php?threads/help-me-understand.1032/
 - **t755**: Rook, "How-To: 2nd Gen AC 2" Body Lift!", 2012-03-14. https://www.xterranation.org/index.php?threads/how-to-2nd-gen-ac-2-body-lift.1212/
-- **t817**: X4Life, "Adjustable bilstien 5100s", 2015-12-02. https://www.xterranation.org/index.php?threads/adjustable-bilstien-5100s.7364/
-- **t829**: 9heavens, "SLR drop bracket installtion.", 2019-06-15. https://www.xterranation.org/index.php?threads/slr-drop-bracket-installtion.8781/
-- **t881**: Ron ap Rhys, "ARB Locker for the R180", 2012-02-01. https://www.xterranation.org/index.php?threads/arb-locker-for-the-r180.882/
-- **t888**: njnewb, "Good leaf springs?", 2016-10-26. https://www.xterranation.org/index.php?threads/good-leaf-springs.7819/
-- **t895**: RioDeColumbia, "Suspension lift question", 2015-07-27. https://www.xterranation.org/index.php?threads/suspension-lift-question.7074/
-- **t925**: HAIRY_XTERRY, "lots of New Parts", 2014-07-08. https://www.xterranation.org/index.php?threads/lots-of-new-parts.5636/
-- **t932**: tommyboy, "2" Lift, (Spacers and AAL)", 2011-10-27. https://www.xterranation.org/index.php?threads/2-lift-spacers-and-aal.29/
-- **t933**: TKDx00, "Purpose for a GEN2 BL", 2014-02-09. https://www.xterranation.org/index.php?threads/purpose-for-a-gen2-bl.4784/
-- **t951**: BjFife, "another suspension lift question", 2015-05-20. https://www.xterranation.org/index.php?threads/another-suspension-lift-question.6882/
-- **t959**: on_that_rayray, "Lifting Question!", 2015-05-07. https://www.xterranation.org/index.php?threads/lifting-question.6836/
-- **t962**: RioDeColumbia, "Best way to start lifting X?", 2015-05-02. https://www.xterranation.org/index.php?threads/best-way-to-start-lifting-x.6817/
-- **t1004**: on_that_rayray, "Upper Control Arm Question!", 2015-04-19. https://www.xterranation.org/index.php?threads/upper-control-arm-question.6771/
-- **t1007**: 05x4x4, "Hybrid front suspension:", 2013-08-18. https://www.xterranation.org/index.php?threads/hybrid-front-suspension.3942/
-- **t1008**: rolling rock, "Rough country basic 2.5" lift, thoughts?", 2014-01-19. https://www.xterranation.org/index.php?threads/rough-country-basic-2-5-lift-thoughts.4658/
-- **t1011**: trav007, "2nd gen lift", 2014-11-11. https://www.xterranation.org/index.php?threads/2nd-gen-lift.6122/
-- **t1014**: MissFire, "Question about adding OME Dakar Leaf Springs", 2014-09-12. https://www.xterranation.org/index.php?threads/question-about-adding-ome-dakar-leaf-springs.5919/
-- **t1020**: Kyle, "Selecting a Lift?", 2014-08-10. https://www.xterranation.org/index.php?threads/selecting-a-lift.5775/
-- **t1022**: 2011XTERROR, "2" spacer lift", 2014-07-25. https://www.xterranation.org/index.php?threads/2-spacer-lift.5711/
-- **t1023**: Fromfrontier2Xterra, "1" spacer w/ radflos", 2014-07-25. https://www.xterranation.org/index.php?threads/1-spacer-w-radflos.5713/
-- **t3208**: Kevin Roberts, "Got a gas mileage Question for Everyone.", 2013-02-24. https://www.xterranation.org/index.php?threads/got-a-gas-mileage-question-for-everyone.3036/
+- **t814**: "2" Suspension Suggestions to Increasing Travel", 2019-10-23. https://www.xterranation.org/index.php?threads/2-suspension-suggestions-to-increasing-travel.9152/
+- **t817**: "Adjustable bilstien 5100s", 2015-12-02. https://www.xterranation.org/index.php?threads/adjustable-bilstien-5100s.7364/
+- **t820**: "Timbren SES works great!", 2019-08-25. https://www.xterranation.org/index.php?threads/timbren-ses-works-great.9021/
+- **t822**: "Rear shock suggestions for a fair amount of tongue weight????", 2019-07-23. https://www.xterranation.org/index.php?threads/rear-shock-suggestions-for-a-fair-amount-of-tongue-weight.8810/
+- **t824**: "Tie Rods", 2019-08-10. https://www.xterranation.org/index.php?threads/tie-rods.8969/
+- **t825**: "2011 lift options?", 2019-08-12. https://www.xterranation.org/index.php?threads/2011-lift-options.8977/
+- **t826**: "Need Help, My Front Struts Are Leaking!!!", 2019-08-06. https://www.xterranation.org/index.php?threads/need-help-my-front-struts-are-leaking.8935/
+- **t827**: "Pinion angle shims", 2019-08-05. https://www.xterranation.org/index.php?threads/pinion-angle-shims.8921/
+- **t829**: "SLR drop bracket installtion.", 2019-06-15. https://www.xterranation.org/index.php?threads/slr-drop-bracket-installtion.8781/
+- **t881**: "ARB Locker for the R180", 2012-02-01. https://www.xterranation.org/index.php?threads/arb-locker-for-the-r180.882/
+- **t886**: "Newbie Suspension Lift Questions", 2017-08-11. https://www.xterranation.org/index.php?threads/newbie-suspension-lift-questions.8202/
+- **t888**: "Good leaf springs?", 2016-10-26. https://www.xterranation.org/index.php?threads/good-leaf-springs.7819/
+- **t889**: "To titan swap or not to titan swap", 2016-11-02. https://www.xterranation.org/index.php?threads/to-titan-swap-or-not-to-titan-swap.7827/
+- **t894**: "MK84 Coilover", 2016-02-08. https://www.xterranation.org/index.php?threads/mk84-coilover.7501/
+- **t895**: "Suspension lift question", 2015-07-27. https://www.xterranation.org/index.php?threads/suspension-lift-question.7074/
+- **t901**: "Questions about Spring over Axel", 2015-10-02. https://www.xterranation.org/index.php?threads/questions-about-spring-over-axel.7236/
+- **t925**: "lots of New Parts", 2014-07-08. https://www.xterranation.org/index.php?threads/lots-of-new-parts.5636/
+- **t932**: "2" Lift, (Spacers and AAL)", 2011-10-27. https://www.xterranation.org/index.php?threads/2-lift-spacers-and-aal.29/
+- **t933**: "Purpose for a GEN2 BL", 2014-02-09. https://www.xterranation.org/index.php?threads/purpose-for-a-gen2-bl.4784/
+- **t944**: "Anything special that needs to be done with a 2.5 lift?", 2015-09-12. https://www.xterranation.org/index.php?threads/anything-special-that-needs-to-be-done-with-a-2-5-lift.7183/
+- **t946**: "2''-3'' Lift advice", 2015-08-21. https://www.xterranation.org/index.php?threads/2-3-lift-advice.7141/
+- **t949**: "Is a 2" BL worth getting?", 2015-07-27. https://www.xterranation.org/index.php?threads/is-a-2-bl-worth-getting.7072/
+- **t951**: "another suspension lift question", 2015-05-20. https://www.xterranation.org/index.php?threads/another-suspension-lift-question.6882/
+- **t953**: "Body Lift Question!", 2015-06-19. https://www.xterranation.org/index.php?threads/body-lift-question.6975/
+- **t954**: "Building a pre-runner!!", 2015-05-31. https://www.xterranation.org/index.php?threads/building-a-pre-runner.6910/
+- **t955**: JeffPro4x, "2nd gen 2" BL kits", 2015-06-25. https://www.xterranation.org/index.php?threads/2nd-gen-2-bl-kits.6989/
+- **t959**: "Lifting Question!", 2015-05-07. https://www.xterranation.org/index.php?threads/lifting-question.6836/
+- **t960**: "Nisstec vs PRG lift kit", 2015-05-07. https://www.xterranation.org/index.php?threads/nisstec-vs-prg-lift-kit.6838/
+- **t961**: "Nisstec radflo kit ride quality?", 2015-05-07. https://www.xterranation.org/index.php?threads/nisstec-radflo-kit-ride-quality.6835/
+- **t962**: "Best way to start lifting X?", 2015-05-02. https://www.xterranation.org/index.php?threads/best-way-to-start-lifting-x.6817/
+- **t1004**: "Upper Control Arm Question!", 2015-04-19. https://www.xterranation.org/index.php?threads/upper-control-arm-question.6771/
+- **t1007**: "Hybrid front suspension:", 2013-08-18. https://www.xterranation.org/index.php?threads/hybrid-front-suspension.3942/
+- **t1008**: "Rough country basic 2.5" lift, thoughts?", 2014-01-19. https://www.xterranation.org/index.php?threads/rough-country-basic-2-5-lift-thoughts.4658/
+- **t1011**: "2nd gen lift", 2014-11-11. https://www.xterranation.org/index.php?threads/2nd-gen-lift.6122/
+- **t1013**: "First time lifting", 2014-09-20. https://www.xterranation.org/index.php?threads/first-time-lifting.5934/
+- **t1014**: "Question about adding OME Dakar Leaf Springs", 2014-09-12. https://www.xterranation.org/index.php?threads/question-about-adding-ome-dakar-leaf-springs.5919/
+- **t1017**: "Spring Rates", 2014-09-06. https://www.xterranation.org/index.php?threads/spring-rates.5890/
+- **t1020**: "Selecting a Lift?", 2014-08-10. https://www.xterranation.org/index.php?threads/selecting-a-lift.5775/
+- **t1022**: "2" spacer lift", 2014-07-25. https://www.xterranation.org/index.php?threads/2-spacer-lift.5711/
+- **t1023**: "1" spacer w/ radflos", 2014-07-25. https://www.xterranation.org/index.php?threads/1-spacer-w-radflos.5713/
+- **t3208**: "Got a gas mileage Question for Everyone.", 2013-02-24. https://www.xterranation.org/index.php?threads/got-a-gas-mileage-question-for-everyone.3036/
 

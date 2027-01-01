@@ -22,12 +22,12 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -59,13 +59,12 @@ _Procedure reported by [t275]._
 ## Tips & gotchas
 
 - [Partial] Run fingers gently along the edge where the molding sits to feel for bumps or uneven surfaces. [t275]
-- Check both sides, as rust may start on one side but affect the other. [t275]
 
 ## Common mistakes
 
-- Wearing out wire brushes too fast due to the sharp inside lip of the door opening. [t275]
+- Cleaning rust under the rear door moldings with a Dremel wire brush wore out two brushes because the small lip on the inside chewed them up. [t275]
 
 ## Source attributions
 
-- **t275**: TheCrabby1, "What's Hiding Under The Rubber Trim ?", 2020-02-03. https://www.xterranation.org/index.php?threads/whats-hiding-under-the-rubber-trim.9363/
+- **t275**: "What's Hiding Under The Rubber Trim ?", 2020-02-03. https://www.xterranation.org/index.php?threads/whats-hiding-under-the-rubber-trim.9363/
 

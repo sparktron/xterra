@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -38,7 +38,7 @@ verification:
 
 ## Summary
 
-[Partial] [Unverified value] Torque the front leaf spring mount bolt to 84 ft-lbs, then remove and torque the two axle U-bolt nuts to 53 ft-lbs each. [t73]
+_No verified summary yet._
 
 ## Procedure
 
@@ -55,5 +55,5 @@ _Procedure reported by [t73]._
 
 ## Source attributions
 
-- **t73**: Just a Hunter, "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
+- **t73**: "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
 

@@ -58,5 +58,5 @@ _Procedure reported by [t447]._
 
 ## Source attributions
 
-- **t447**: drbandkgb, "Cup holders on Amazon", 2013-07-04. https://www.xterranation.org/index.php?threads/cup-holders-on-amazon.3709/
+- **t447**: "Cup holders on Amazon", 2013-07-04. https://www.xterranation.org/index.php?threads/cup-holders-on-amazon.3709/
 

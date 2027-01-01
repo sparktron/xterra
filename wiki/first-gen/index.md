@@ -27,121 +27,214 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
 | [[diagnostics] Driveline and wheel bearing noises (SAS)](diagnostics/diagnostics-driveline-and-wheel-bearing-noises-sas.md) |  | [Unverified] | 1 |
-| [[diagnostics] EVAP system faults](diagnostics/diagnostics-evap-system-faults.md) |  | [Unverified] | 1 |
+| [[diagnostics] EVAP system faults](diagnostics/diagnostics-evap-system-faults.md) |  | [Unverified] | 13 |
 | [[reference] Timing adjustment procedures after distributor swap](diagnostics/reference-timing-adjustment-procedures-after-distributor-swa.md) |  | [Unverified] | 1 |
+| [[repair] Timing belt and water pump (VG33E)](diagnostics/repair-timing-belt-and-water-pump-vg33e.md) |  | [Unverified] | 1 |
 | [ABS codes and how to pull 'em](diagnostics/abs-codes-and-how-to-pull-em.md) |  | [Unverified] | 2 |
 | [ABS system faults and codes](diagnostics/abs-system-faults-and-codes.md) |  | [Unverified] | 1 |
+| [Air, cabin and fuel filters](diagnostics/air-cabin-and-fuel-filters.md) |  | [Unverified] | 1 |
 | [Ball joint noise at full lock](diagnostics/ball-joint-noise-at-full-lock.md) |  | [Unverified] | 1 |
+| [Ball joints, tie rods and steering linkage](diagnostics/ball-joints-tie-rods-and-steering-linkage.md) |  | [Unverified] | 4 |
+| [Body mount cushion insulator replacement](diagnostics/body-mount-cushion-insulator-replacement.md) |  | [Unverified] | 1 |
+| [Clutch and transmission replacement](diagnostics/clutch-and-transmission-replacement.md) |  | [Unverified] | 3 |
+| [Clutch hydraulic system fluid contamination](diagnostics/clutch-hydraulic-system-fluid-contamination.md) |  | [Unverified] | 1 |
+| [Control arms and bushings](diagnostics/control-arms-and-bushings.md) |  | [Unverified] | 2 |
+| [Coolant leak diagnosis and source identification](diagnostics/coolant-leak-diagnosis-and-source-identification.md) |  | [Unverified] | 1 |
 | [Coolant system leak diagnosis](diagnostics/coolant-system-leak-diagnosis.md) |  | [Unverified] | 1 |
+| [Cruise control disengage switch failure](diagnostics/cruise-control-disengage-switch-failure.md) |  | [Unverified] | 1 |
+| [Cruise control stopped working.](diagnostics/cruise-control-stopped-working.md) |  | [Unverified] | 1 |
+| [CV axles and U-joints](diagnostics/cv-axles-and-u-joints.md) |  | [Unverified] | 1 |
 | [Diagnostics](diagnostics/diagnostics.md) |  | community-consensus | 8 |
 | [Diagnostics: Constant high-pitched squeaking noises](diagnostics/diagnostics-constant-high-pitched-squeaking-noises.md) |  | [Unverified] | 1 |
 | [Diagnostics: Engine idle and stalling issues](diagnostics/diagnostics-engine-idle-and-stalling-issues.md) |  | [Unverified] | 1 |
 | [Diagnostics: Ignition signal and coil issues (P1320)](diagnostics/diagnostics-ignition-signal-and-coil-issues-p1320.md) |  | [Unverified] | 1 |
 | [Diagnostics: Knock Sensor Codes](diagnostics/diagnostics-knock-sensor-codes.md) |  | [Unverified] | 1 |
-| Door, window and lock electrical faults |  | not-started | 0 |
-| [Driveline and wheel bearing noises](diagnostics/driveline-noises.md) |  | community-consensus | 2 |
-| [Electrical faults, grounds and battery drain](diagnostics/electrical-faults.md) |  | community-consensus | 2 |
-| [Engine noise diagnosis](diagnostics/engine-noises.md) |  | community-consensus | 3 |
+| [Door, window and lock electrical faults](diagnostics/door-window-electrical.md) |  | community-consensus | 18 |
+| [Drive belts and tensioners](diagnostics/drive-belts-and-tensioners.md) |  | [Unverified] | 1 |
+| [Driveline and wheel bearing noises](diagnostics/driveline-noises.md) |  | community-consensus | 31 |
+| [Electrical faults, grounds and battery drain](diagnostics/electrical-faults.md) |  | community-consensus | 51 |
+| [Engine noise diagnosis](diagnostics/engine-noises.md) |  | [Unverified] | 12 |
 | [Engine noise diagnosis (Cylinder Head Casting)](diagnostics/engine-noise-diagnosis-cylinder-head-casting.md) |  | [Unverified] | 1 |
 | [Engine noise diagnosis (Freeze Plug)](diagnostics/engine-noise-diagnosis-freeze-plug.md) |  | [Unverified] | 1 |
 | [Engine noise diagnosis (Rear Main Seal)](diagnostics/engine-noise-diagnosis-rear-main-seal.md) |  | [Unverified] | 1 |
-| [Engine trouble codes (KA24DE and VG33E)](diagnostics/dtc-reference.md) |  | community-consensus | 13 |
-| EVAP system faults |  | not-started | 0 |
+| [Engine trouble codes (KA24DE and VG33E)](diagnostics/dtc-reference.md) |  | community-consensus | 39 |
+| [EVAP system faults](diagnostics/evap-system.md) |  | [Unverified] | 5 |
 | [Factory clutch bypass switch behavior](diagnostics/factory-clutch-bypass-switch-behavior.md) |  | [Unverified] | 1 |
-| Frame and spring hanger rust |  | not-started | 0 |
+| [Frame and spring hanger rust](diagnostics/frame-rust.md) |  | [Unverified] | 1 |
+| [Front and rear differential fluid change](diagnostics/front-and-rear-differential-fluid-change.md) |  | [Unverified] | 1 |
+| [Front brakes dragging excessively](diagnostics/front-brakes-dragging-excessively.md) |  | [Unverified] | 1 |
+| [Front end squeaking](diagnostics/front-end-squeaking.md) |  | [Unverified] | 1 |
 | [Front locker steering feel and resistance](diagnostics/front-locker-steering-feel-and-resistance.md) |  | [Unverified] | 1 |
 | [Front sway bar link wear and bushings](diagnostics/front-sway-bar-link-wear-and-bushings.md) |  | [Unverified] | 1 |
-| [Fuel pump and sending unit issues](diagnostics/fuel-pump-and-sending-unit-issues.md) |  | [Unverified] | 1 |
+| [Fuel pump and sending unit faults](diagnostics/fuel-pump-and-sending-unit-faults.md) |  | [Unverified] | 1 |
+| [Fuel pump and sending unit issues](diagnostics/fuel-pump-and-sending-unit-issues.md) |  | [Unverified] | 2 |
 | [Fuel system faults and delivery issues](diagnostics/fuel-system-faults-and-delivery-issues.md) |  | [Unverified] | 1 |
-| Fuse and relay maps |  | not-started | 0 |
-| [Heater core and A/C problems](diagnostics/heater-core-ac.md) |  | community-consensus | 3 |
-| [Ignition, distributor and misfires](diagnostics/ignition-misfire.md) |  | [Unverified] | 1 |
+| [Fuse and relay maps](diagnostics/fuse-relay-map.md) |  | [Unverified] | 1 |
+| [Heater core and A/C problems](diagnostics/heater-core-ac.md) |  | [Unverified] | 6 |
+| [Ignition, distributor and misfires](diagnostics/ignition-misfire.md) |  | community-consensus | 23 |
+| [Leaf spring and shackle repair](diagnostics/leaf-spring-and-shackle-repair.md) |  | [Unverified] | 1 |
+| [Lighting and auxiliary wiring](diagnostics/lighting-and-auxiliary-wiring.md) |  | [Unverified] | 2 |
 | [O2 sensor and knock sensor code analysis](diagnostics/o2-sensor-and-knock-sensor-code-analysis.md) |  | [Unverified] | 1 |
+| [Rear axle centering and wheel fitment diagnosis](diagnostics/rear-axle-centering-and-wheel-fitment-diagnosis.md) |  | [Unverified] | 1 |
+| [Rear differential limited slip identification](diagnostics/rear-differential-limited-slip-identification.md) |  | [Unverified] | 1 |
+| [Shocks and bump stops](diagnostics/shocks-and-bump-stops.md) |  | [Unverified] | 1 |
 | [SRS airbag plug configuration differences](diagnostics/srs-airbag-plug-configuration-differences.md) |  | [Unverified] | 1 |
+| [Starter and alternator](diagnostics/starter-and-alternator.md) |  | [Unverified] | 1 |
+| [Steering box and linkage diagnosis](diagnostics/steering-box-and-linkage-diagnosis.md) |  | [Unverified] | 1 |
+| [Steering box leak](diagnostics/steering-box-leak.md) |  | [Unverified] | 1 |
 | [Steering bump stop geometry and pairing](diagnostics/steering-bump-stop-geometry-and-pairing.md) |  | [Unverified] | 1 |
 | [Steering bump stops and clunks](diagnostics/steering-bump-stops-and-clunks.md) |  | [Unverified] | 1 |
-| [Transmission and transfer case problems](diagnostics/transmission-transfer-case-issues.md) | [Guide](vehicle/guides/transmission-transfer-case-issues.md) | community-consensus | 2 |
+| [Thermostat sensor vs OBD port temperature reading discrepancy](diagnostics/thermostat-sensor-vs-obd-port-temperature-reading-discrepanc.md) |  | [Unverified] | 1 |
+| [Tires, wheels and fitment](diagnostics/tires-wheels-and-fitment.md) |  | [Unverified] | 2 |
+| [Torsion bars and front ride height](diagnostics/torsion-bars-and-front-ride-height.md) |  | [Unverified] | 2 |
+| [Transfer case and transfer case problems](diagnostics/transfer-case-and-transfer-case-problems.md) |  | [Unverified] | 1 |
+| [Transmission and transfer case problems](diagnostics/transmission-transfer-case-issues.md) | [Guide](vehicle/guides/transmission-transfer-case-issues.md) | [Unverified] | 9 |
 | [Transmission pressure control solenoid codes](diagnostics/transmission-pressure-control-solenoid-codes.md) |  | [Unverified] | 1 |
+| [Washer pump and switch diagnosis](diagnostics/washer-pump-and-switch-diagnosis.md) |  | [Unverified] | 1 |
+| [Windshield washer pump diagnosis and replacement](diagnostics/windshield-washer-pump-diagnosis-and-replacement.md) |  | [Unverified] | 1 |
+| [Windshield washer pump electrical faults](diagnostics/windshield-washer-pump-electrical-faults.md) |  | [Unverified] | 1 |
 
 ### Maintenance
 
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
+| [[diagnostics] EVAP system faults](maintenance/diagnostics-evap-system-faults.md) |  | [Unverified] | 2 |
 | [[reference] Torque specifications for ignition components](maintenance/reference-torque-specifications-for-ignition-components.md) |  | [Unverified] | 1 |
-| [Air, cabin and fuel filters](maintenance/air-fuel-filters.md) |  | [Unverified] | 1 |
-| [Automatic transmission fluid change](maintenance/atf-change.md) |  | [Unverified] | 1 |
+| [Air, cabin and fuel filters](maintenance/air-fuel-filters.md) |  | [Unverified] | 4 |
+| [Automatic transmission fluid change](maintenance/atf-change.md) |  | [Unverified] | 3 |
 | [Automatic transmission fluid service (failsafe mode)](maintenance/automatic-transmission-fluid-service-failsafe-mode.md) |  | [Unverified] | 1 |
-| Brake fluid flush and bleeding |  | not-started | 0 |
+| [Brake fluid flush and bleeding](maintenance/brake-fluid-bleed.md) |  | [Unverified] | 1 |
 | [Brake master cylinder upgrade for solid axle swap](maintenance/brake-master-cylinder-upgrade-for-solid-axle-swap.md) |  | [Unverified] | 1 |
-| Brake pads, rotors and drums | [Guide](vehicle/guides/brake-service.md) | guide only | 0 |
+| [Brake pads, rotors and drums](maintenance/brake-service.md) | [Guide](vehicle/guides/brake-service.md) | [Unverified] | 3 |
+| [Bumpers, sliders and skid plates](maintenance/bumpers-sliders-and-skid-plates.md) |  | [Unverified] | 1 |
 | [Cam seal replacement during timing service](maintenance/cam-seal-replacement-during-timing-service.md) |  | [Unverified] | 1 |
 | [Clutch hydraulic system service](maintenance/clutch-hydraulic-system-service.md) |  | [Unverified] | 1 |
 | Coolant drain and refill |  | not-started | 0 |
-| [Door, window and lock electrical faults](maintenance/door-window-and-lock-electrical-faults.md) |  | community-consensus | 2 |
+| [Door, window and lock electrical faults](maintenance/door-window-and-lock-electrical-faults.md) |  | [Unverified] | 2 |
 | Drive belts and tensioners |  | not-started | 0 |
 | Engine oil and filter change | [Guide](vehicle/guides/engine-oil-change.md) | guide only | 0 |
-| [Front and rear differential fluid change](maintenance/differential-fluid.md) |  | [Unverified] | 1 |
+| [Front and rear differential fluid change](maintenance/differential-fluid.md) |  | [Unverified] | 4 |
+| [Front differential mounts / Bushings](maintenance/front-differential-mounts-bushings.md) |  | [Unverified] | 1 |
 | [Front steering bumper cap replacement](maintenance/front-steering-bumper-cap-replacement.md) |  | [Unverified] | 1 |
 | [Fuel filter change and tank drain procedure](maintenance/fuel-filter-change-and-tank-drain-procedure.md) |  | [Unverified] | 1 |
-| Maintenance schedule (normal and severe use) |  | not-started | 0 |
-| Manual transmission fluid change |  | not-started | 0 |
-| [Power steering fluid service](maintenance/power-steering-fluid.md) |  | community-consensus | 2 |
-| [Spark plugs and wires](maintenance/spark-plugs.md) |  | community-consensus | 2 |
+| [Headlight lens restoration](maintenance/headlight-lens-restoration.md) |  | [Unverified] | 1 |
+| [Intake and upper engine cleaning with Seafoam](maintenance/intake-and-upper-engine-cleaning-with-seafoam.md) |  | [Unverified] | 1 |
+| [Maintenance schedule (normal and severe use)](maintenance/maintenance-schedule.md) |  | [Unverified] | 4 |
+| [Manual transmission fluid change](maintenance/manual-trans-fluid.md) |  | [Unverified] | 2 |
+| [Power steering fluid service](maintenance/power-steering-fluid.md) |  | [Unverified] | 5 |
+| [Rear axle centering and wheel fitment diagnosis](maintenance/rear-axle-centering-and-wheel-fitment-diagnosis.md) |  | [Unverified] | 1 |
+| [Rear differential fluid service](maintenance/rear-differential-fluid-service.md) |  | [Unverified] | 1 |
+| [Spark plugs and wires](maintenance/spark-plugs.md) |  | [Unverified] | 5 |
+| [Steering box leak](maintenance/steering-box-leak.md) |  | [Unverified] | 1 |
 | [Thermostat replacement during timing service](maintenance/thermostat-replacement-during-timing-service.md) |  | [Unverified] | 1 |
+| [Timing belt and water pump (VG33E)](maintenance/timing-belt-and-water-pump-vg33e.md) |  | [Unverified] | 5 |
 | [Timing belt change](maintenance/timing-belt-change.md) |  | [Unverified] | 1 |
 | [Timing belt change intervals and mileage](maintenance/timing-belt-change-intervals-and-mileage.md) |  | [Unverified] | 1 |
 | [Timing belt kit selection and parts sourcing](maintenance/timing-belt-kit-selection-and-parts-sourcing.md) |  | [Unverified] | 1 |
 | [Timing belt replacement and coolant upgrade](maintenance/timing-belt-replacement-and-coolant-upgrade.md) |  | [Unverified] | 1 |
 | [Timing belt tensioner replacement and failure points](maintenance/timing-belt-tensioner-replacement-and-failure-points.md) |  | [Unverified] | 1 |
+| [Tire pressure and wear verification](maintenance/tire-pressure-and-wear-verification.md) |  | [Unverified] | 1 |
+| [Tires, wheels and fitment](maintenance/tires-wheels-and-fitment.md) |  | [Unverified] | 1 |
 | Transfer case fluid change |  | not-started | 0 |
 | [Water pump and cam seal service during belt change](maintenance/water-pump-and-cam-seal-service-during-belt-change.md) |  | [Unverified] | 1 |
-| Wheel bearings and hubs | [Guide](vehicle/guides/wheel-bearing-service.md) | guide only | 0 |
+| [Wheel bearings and hubs](maintenance/wheel-bearing-service.md) | [Guide](vehicle/guides/wheel-bearing-service.md) | [Unverified] | 1 |
 
 ### Repair Procedures
 
 | Topic | Guide | Status | Threads |
 |---|---|---|---|
-| [[mods] Intake, exhaust and tuning](repair/mods-intake-exhaust-and-tuning.md) |  | [Unverified] | 1 |
+| [[diagnostics] Engine noise diagnosis](repair/diagnostics-engine-noise-diagnosis.md) |  | [Unverified] | 1 |
+| [[diagnostics] Engine trouble codes (KA24DE and VG33E)](repair/diagnostics-engine-trouble-codes-ka24de-and-vg33e.md) |  | [Unverified] | 3 |
+| [[diagnostics] EVAP system faults](repair/diagnostics-evap-system-faults.md) |  | [Unverified] | 5 |
+| [[diagnostics] Frame and spring hanger rust](repair/diagnostics-frame-and-spring-hanger-rust.md) |  | [Unverified] | 2 |
+| [[diagnostics] Ignition, distributor and misfires](repair/diagnostics-ignition-distributor-and-misfires.md) |  | [Unverified] | 9 |
+| [[mods] Intake, exhaust and tuning](repair/mods-intake-exhaust-and-tuning.md) |  | [Unverified] | 5 |
 | [[reference] Leaf spring and shackle repair](repair/reference-leaf-spring-and-shackle-repair.md) |  | [Unverified] | 1 |
 | [[reference] Torque specifications](repair/reference-torque-specifications.md) |  | [Unverified] | 1 |
+| [A-pillar tweeter replacement strategies](repair/a-pillar-tweeter-replacement-strategies.md) |  | [Unverified] | 1 |
+| [Alignment trouble](repair/alignment-trouble.md) |  | [Unverified] | 1 |
 | [Ball joints and control arms](repair/ball-joints-and-control-arms.md) |  | [Unverified] | 1 |
-| [Ball joints, tie rods and steering linkage](repair/ball-joints-tie-rods.md) |  | community-consensus | 6 |
+| [Ball joints, tie rods and steering linkage](repair/ball-joints-tie-rods.md) |  | [Unverified] | 25 |
 | [Block removal for deep rebuilds](repair/block-removal-for-deep-rebuilds.md) |  | [Unverified] | 1 |
 | [Blower motor resistor replacement](repair/blower-motor-resistor-replacement.md) |  | [Unverified] | 1 |
+| [Body mount cushion insulator replacement](repair/body-mount-cushion-insulator-replacement.md) |  | [Unverified] | 1 |
+| [Brake booster vacuum hose replacement](repair/brake-booster-vacuum-hose-replacement.md) |  | [Unverified] | 1 |
+| [Brake fluid flush and bleeding](repair/brake-fluid-flush-and-bleeding.md) |  | [Unverified] | 1 |
 | [Brake line extension for single piston calipers](repair/brake-line-extension-for-single-piston-calipers.md) |  | [Unverified] | 1 |
+| [Brake pads, rotors and drums](repair/brake-pads-rotors-and-drums.md) |  | [Unverified] | 2 |
+| [Brake system upgrades and fluid selection](repair/brake-system-upgrades-and-fluid-selection.md) |  | [Unverified] | 1 |
+| [Broken factory body mount](repair/broken-factory-body-mount.md) |  | [Unverified] | 1 |
+| [Bumper bracket bolt failures during body lift installation](repair/bumper-bracket-bolt-failures-during-body-lift-installation.md) |  | [Unverified] | 1 |
+| [Bumpers, sliders and skid plates](repair/bumpers-sliders-and-skid-plates.md) |  | [Unverified] | 2 |
 | [Camshaft regrind options for VG33E](repair/camshaft-regrind-options-for-vg33e.md) |  | [Unverified] | 1 |
-| Clutch and transmission replacement |  | not-started | 0 |
+| [Clutch and transmission replacement](repair/clutch-transmission-swap.md) |  | [Unverified] | 7 |
 | [Clutch change](repair/clutch-change.md) |  | [Unverified] | 1 |
-| Control arms and bushings |  | not-started | 0 |
+| [Clutch hydraulic system air bleeding procedure](repair/clutch-hydraulic-system-air-bleeding-procedure.md) |  | [Unverified] | 1 |
+| [Control arms and bushings](repair/control-arms-bushings.md) |  | [Unverified] | 14 |
+| [Coolant loss due to radiator cap seal failure](repair/coolant-loss-due-to-radiator-cap-seal-failure.md) |  | [Unverified] | 1 |
+| [Coolant system leaks and hose replacement](repair/coolant-system-leaks-and-hose-replacement.md) |  | [Unverified] | 1 |
 | [Cooling system and head gasket repair](repair/cooling-system-and-head-gasket-repair.md) |  | [Unverified] | 1 |
+| [Cooling system failures during body lift installation](repair/cooling-system-failures-during-body-lift-installation.md) |  | [Unverified] | 1 |
 | [Cooling system upgrades with silicone hoses](repair/cooling-system-upgrades-with-silicone-hoses.md) |  | [Unverified] | 1 |
-| [CV axles and U-joints](repair/cv-axles.md) |  | [Unverified] | 1 |
+| [Cowl panel and wiper housing removal](repair/cowl-panel-and-wiper-housing-removal.md) |  | [Unverified] | 1 |
+| [Crankcase ventilation elbows and hose repair](repair/crankcase-ventilation-elbows-and-hose-repair.md) |  | [Unverified] | 1 |
+| [Cruise control stopped working.](repair/cruise-control-stopped-working.md) |  | [Unverified] | 1 |
+| [CV axles and U-joints](repair/cv-axles.md) |  | [Unverified] | 12 |
 | [Diagnostics: Electrical faults on steering column stalks](repair/diagnostics-electrical-faults-on-steering-column-stalks.md) |  | [Unverified] | 1 |
-| Differential rebuild and re-gearing |  | not-started | 0 |
+| [Differential rebuild and re-gearing](repair/differential-rebuild.md) |  | [Unverified] | 6 |
 | [Distributor cap cleaning for misfires](repair/distributor-cap-cleaning-for-misfires.md) |  | [Unverified] | 1 |
-| [Distributor replacement for misfires](repair/distributor-replacement-for-misfires.md) |  | [Unverified] | 1 |
+| [Distributor replacement for misfires](repair/distributor-replacement-for-misfires.md) |  | [Unverified] | 2 |
+| [Door removal and reinstallation procedure](repair/door-removal-and-reinstallation-procedure.md) |  | [Unverified] | 1 |
 | [Door window regulator replacement](repair/door-window-regulator-replacement.md) |  | [Unverified] | 1 |
+| [Door, window and lock electrical faults](repair/door-window-and-lock-electrical-faults.md) |  | [Unverified] | 14 |
+| [Driveline and wheel bearing noises](repair/driveline-and-wheel-bearing-noises.md) |  | [Unverified] | 3 |
+| [Electrical faults, grounds and battery drain](repair/electrical-faults-grounds-and-battery-drain.md) |  | community-consensus | 13 |
+| [Engine noise diagnosis](repair/engine-noise-diagnosis.md) |  | [Unverified] | 1 |
 | [Exhaust headers swap for VG33E](repair/exhaust-headers-swap-for-vg33e.md) |  | [Unverified] | 1 |
-| [Exhaust manifold replacement for misfires](repair/exhaust-manifold-replacement-for-misfires.md) |  | [Unverified] | 1 |
+| [Exhaust heat shield removal and replacement](repair/exhaust-heat-shield-removal-and-replacement.md) |  | [Unverified] | 2 |
+| [Exhaust manifold and catalytic converter replacement](repair/exhaust-manifold-and-catalytic-converter-replacement.md) |  | [Unverified] | 1 |
+| [Exhaust manifold replacement for misfires](repair/exhaust-manifold-replacement-for-misfires.md) |  | [Unverified] | 2 |
+| [Exhaust system modifications and cat removal](repair/exhaust-system-modifications-and-cat-removal.md) |  | [Unverified] | 1 |
+| [Extended Diff Breather Tube on 2004?](repair/extended-diff-breather-tube-on-2004.md) |  | [Unverified] | 1 |
 | [Fix power steering clamp leaks](repair/fix-power-steering-clamp-leaks.md) |  | [Unverified] | 1 |
 | [Fixing gap between ball joint nut and knuckle](repair/fixing-gap-between-ball-joint-nut-and-knuckle.md) |  | [Unverified] | 1 |
 | [Fixing intermittent fog light bulb failures](repair/fixing-intermittent-fog-light-bulb-failures.md) |  | [Unverified] | 1 |
 | [Fixing shorted transmission solenoid wiring](repair/fixing-shorted-transmission-solenoid-wiring.md) |  | [Unverified] | 1 |
+| [Fog light bulb connector variations](repair/fog-light-bulb-connector-variations.md) |  | [Unverified] | 1 |
 | [Fog light bulb replacement and housing removal](repair/fog-light-bulb-replacement-and-housing-removal.md) |  | [Unverified] | 1 |
+| [Front brake caliper repair](repair/front-brake-caliper-repair.md) |  | [Unverified] | 1 |
+| [Front brakes dragging excessively](repair/front-brakes-dragging-excessively.md) |  | [Unverified] | 1 |
 | [Front control arm and suspension geometry adjustment](repair/front-control-arm-and-suspension-geometry-adjustment.md) |  | [Unverified] | 1 |
 | [Front CV axle and ball joint removal](repair/front-cv-axle-and-ball-joint-removal.md) |  | [Unverified] | 1 |
+| [Front differential drop installation](repair/front-differential-drop-installation.md) |  | [Unverified] | 1 |
 | [Front differential internal rebuild procedure](repair/front-differential-internal-rebuild-procedure.md) |  | [Unverified] | 1 |
 | [Front differential removal for locking differentials](repair/front-differential-removal-for-locking-differentials.md) |  | [Unverified] | 1 |
+| [Front drive shaft and differential alignment](repair/front-drive-shaft-and-differential-alignment.md) |  | [Unverified] | 1 |
+| [Front end squeaking](repair/front-end-squeaking.md) |  | [Unverified] | 1 |
+| [Front splash guard removal and modification](repair/front-splash-guard-removal-and-modification.md) |  | [Unverified] | 1 |
 | [Front spring hanger modification for leaf springs](repair/front-spring-hanger-modification-for-leaf-springs.md) |  | [Unverified] | 1 |
+| [Front suspension and steering component replacement](repair/front-suspension-and-steering-component-replacement.md) |  | [Unverified] | 1 |
+| [Front suspension and steering rebuild](repair/front-suspension-and-steering-rebuild.md) |  | [Unverified] | 1 |
 | [Front suspension geometry and steering setup](repair/front-suspension-geometry-and-steering-setup.md) |  | [Unverified] | 1 |
+| [Front wheel bearing and hub assembly service](repair/front-wheel-bearing-and-hub-assembly-service.md) |  | [Unverified] | 1 |
+| [Front wheel hub bolt failure and stud conversion](repair/front-wheel-hub-bolt-failure-and-stud-conversion.md) |  | [Unverified] | 1 |
+| [Fuel filter holder repair](repair/fuel-filter-holder-repair.md) |  | [Unverified] | 1 |
 | [Fuel pressure regulator replacement under intake plenum](repair/fuel-pressure-regulator-replacement-under-intake-plenum.md) |  | [Unverified] | 1 |
-| Fuel pump and sending unit |  | not-started | 0 |
+| [Fuel pump and sending unit](repair/fuel-pump.md) |  | [Unverified] | 12 |
+| [Gauge cluster light bulb replacement](repair/gauge-cluster-light-bulb-replacement.md) |  | [Unverified] | 1 |
 | [Hammering techniques for loose ball joints](repair/hammering-techniques-for-loose-ball-joints.md) |  | [Unverified] | 1 |
+| [Harmonic balancer replacement procedure](repair/harmonic-balancer-replacement-procedure.md) |  | [Unverified] | 1 |
 | [Head removal for valve job access](repair/head-removal-for-valve-job-access.md) |  | [Unverified] | 1 |
-| [Heater core and A/C problems](repair/heater-core-and-a-c-problems.md) |  | community-consensus | 2 |
+| [Headlight bulb retaining ring replacement](repair/headlight-bulb-retaining-ring-replacement.md) |  | [Unverified] | 1 |
+| [Headliner adhesive selection for sagging repair](repair/headliner-adhesive-selection-for-sagging-repair.md) |  | [Unverified] | 1 |
+| [Heater core and A/C problems](repair/heater-core-and-a-c-problems.md) |  | [Unverified] | 4 |
+| [HVAC Mode Door Control Knob stuck](repair/hvac-mode-door-control-knob-stuck.md) |  | [Unverified] | 1 |
 | [Installing lower ball joints and tightening nuts](repair/installing-lower-ball-joints-and-tightening-nuts.md) |  | [Unverified] | 1 |
+| [Instrument cluster bezel removal](repair/instrument-cluster-bezel-removal.md) |  | [Unverified] | 1 |
 | [Intake and PCV hose replacement](repair/intake-and-pcv-hose-replacement.md) |  | [Unverified] | 1 |
-| [Interior trim and headliner removal](repair/interior-trim-and-headliner-removal.md) |  | [Unverified] | 1 |
+| [Intake manifold gasket replacement and sealing](repair/intake-manifold-gasket-replacement-and-sealing.md) |  | [Unverified] | 1 |
+| [Intake manifold removal and service](repair/intake-manifold-removal-and-service.md) |  | [Unverified] | 1 |
+| [Interior trim and headliner removal](repair/interior-trim-and-headliner-removal.md) |  | [Unverified] | 2 |
 | [JDM Engine Clutch and Drive Belt Service](repair/jdm-engine-clutch-and-drive-belt-service.md) |  | [Unverified] | 1 |
 | [JDM Engine Cooling System Service](repair/jdm-engine-cooling-system-service.md) |  | [Unverified] | 1 |
 | [JDM Engine Gasket and Seal Prep](repair/jdm-engine-gasket-and-seal-prep.md) |  | [Unverified] | 1 |
@@ -153,55 +246,107 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [JDM Engine Timing and Drive Train Service](repair/jdm-engine-timing-and-drive-train-service.md) |  | [Unverified] | 1 |
 | [JDM Engine Transmission Output Swap](repair/jdm-engine-transmission-output-swap.md) |  | [Unverified] | 1 |
 | [JDM Engine Valve Cover and Oil Pan Sealing](repair/jdm-engine-valve-cover-and-oil-pan-sealing.md) |  | [Unverified] | 1 |
-| Leaf spring and shackle repair |  | not-started | 0 |
+| [Knock Sensor relocation and wiring](repair/knock-sensor-relocation-and-wiring.md) |  | [Unverified] | 1 |
+| [Leaf spring and shackle repair](repair/leaf-springs.md) |  | [Unverified] | 10 |
 | [Leaf spring replacement and bushing swap](repair/leaf-spring-replacement-and-bushing-swap.md) |  | [Unverified] | 1 |
+| [Lifted Alignment Specifications](repair/lifted-alignment-specifications.md) |  | [Unverified] | 1 |
 | [Lifter and spring replacement for VG33E](repair/lifter-and-spring-replacement-for-vg33e.md) |  | [Unverified] | 1 |
+| [Lighting and auxiliary wiring](repair/lighting-and-auxiliary-wiring.md) |  | community-consensus | 6 |
+| [Lockers and traction aids](repair/lockers-and-traction-aids.md) |  | [Unverified] | 1 |
+| [Lower intake manifold removal and stud replacement](repair/lower-intake-manifold-removal-and-stud-replacement.md) |  | [Unverified] | 1 |
 | [Lower steering column shaft replacement](repair/lower-steering-column-shaft-replacement.md) |  | [Unverified] | 1 |
+| [Manual hub maintenance and repair](repair/manual-hub-maintenance-and-repair.md) |  | [Unverified] | 1 |
+| [Manual hubs installation and hardware upgrades](repair/manual-hubs-installation-and-hardware-upgrades.md) |  | [Unverified] | 1 |
+| [mods | Lift kits, torsion bar cranks and body lifts](repair/mods-lift-kits-torsion-bar-cranks-and-body-lifts.md) |  | [Unverified] | 2 |
+| [Nissan emblems](repair/nissan-emblems.md) |  | [Unverified] | 1 |
 | [Oil pan and starter access](repair/oil-pan-and-starter-access.md) |  | [Unverified] | 1 |
-| [Oil pan gasket replacement](repair/oil-pan-gasket-replacement.md) |  | [Unverified] | 1 |
+| [Oil pan gasket replacement](repair/oil-pan-gasket-replacement.md) |  | [Unverified] | 2 |
 | [Oil pan removal and leak fixes](repair/oil-pan-removal-and-leak-fixes.md) |  | [Unverified] | 1 |
 | [Oil pan replacement (VG33E)](repair/oil-pan-replacement-vg33e.md) |  | [Unverified] | 1 |
 | [Output shaft seal replacement method](repair/output-shaft-seal-replacement-method.md) |  | [Unverified] | 1 |
+| [Overhead console and map light mounting repair](repair/overhead-console-and-map-light-mounting-repair.md) |  | [Unverified] | 1 |
+| [Parking brake adjustment and drum inspection](repair/parking-brake-adjustment-and-drum-inspection.md) |  | [Unverified] | 1 |
+| [Parts diagrams](repair/parts-diagrams.md) |  | [Unverified] | 1 |
+| [Plastic bedliner removal and reapplication](repair/plastic-bedliner-removal-and-reapplication.md) |  | [Unverified] | 1 |
+| [Power steering fluid service](repair/power-steering-fluid-service.md) |  | [Unverified] | 3 |
 | [Power steering gear rebuild](repair/power-steering-gear-rebuild.md) |  | [Unverified] | 1 |
-| [Power steering hardline replacement](repair/power-steering-hardline-replacement.md) |  | [Unverified] | 1 |
-| [Power steering pump replacement](repair/power-steering-pump-replacement.md) |  | community-consensus | 2 |
+| [Power steering hardline replacement](repair/power-steering-hardline-replacement.md) |  | [Unverified] | 2 |
+| [Power steering pump replacement](repair/power-steering-pump-replacement.md) |  | [Unverified] | 2 |
+| [Radiator mount bushings and support](repair/radiator-mount-bushings-and-support.md) |  | [Unverified] | 1 |
 | [Radiator replacement and hose swap](repair/radiator-replacement-and-hose-swap.md) |  | [Unverified] | 1 |
+| [Rear axle centering and wheel fitment diagnosis](repair/rear-axle-centering-and-wheel-fitment-diagnosis.md) |  | [Unverified] | 1 |
 | [Rear axle water intrusion repair](repair/rear-axle-water-intrusion-repair.md) |  | [Unverified] | 1 |
+| [Rear axle wheel bearings](repair/rear-axle-wheel-bearings.md) |  | [Unverified] | 1 |
 | [Rear brake line length adjustment](repair/rear-brake-line-length-adjustment.md) |  | [Unverified] | 1 |
 | [Rear brake line replacement and bleeding](repair/rear-brake-line-replacement-and-bleeding.md) |  | [Unverified] | 1 |
+| [Rear differential fill and drain plug sealing](repair/rear-differential-fill-and-drain-plug-sealing.md) |  | [Unverified] | 1 |
+| [Rear differential gasket replacement](repair/rear-differential-gasket-replacement.md) |  | [Unverified] | 1 |
+| [Rear door shell assembly sequence](repair/rear-door-shell-assembly-sequence.md) |  | [Unverified] | 1 |
 | [Rear driveshaft clearance and binding fix](repair/rear-driveshaft-clearance-and-binding-fix.md) |  | [Unverified] | 1 |
+| [Rear hatch buckle replacement for longer cargo](repair/rear-hatch-buckle-replacement-for-longer-cargo.md) |  | [Unverified] | 1 |
+| [Rear main seal and oil pan gasket replacement](repair/rear-main-seal-and-oil-pan-gasket-replacement.md) |  | [Unverified] | 1 |
 | [Rear main seal replacement procedure](repair/rear-main-seal-replacement-procedure.md) |  | [Unverified] | 1 |
+| [Rear wiper arm alignment adjustment](repair/rear-wiper-arm-alignment-adjustment.md) |  | [Unverified] | 1 |
+| [Rear wiper motor replacement](repair/rear-wiper-motor-replacement.md) |  | [Unverified] | 1 |
 | [Removing stuck lower ball joints from knuckles](repair/removing-stuck-lower-ball-joints-from-knuckles.md) |  | [Unverified] | 1 |
 | [Repair](repair/repair.md) |  | [Unverified] | 1 |
+| [Repair of loose heat shields and gap guards](repair/repair-of-loose-heat-shields-and-gap-guards.md) |  | [Unverified] | 1 |
 | [Replace brittle automatic transmission shift cable lock plate](repair/replace-brittle-automatic-transmission-shift-cable-lock-plat.md) |  | [Unverified] | 1 |
 | [Replace corroded lower steering column shaft and joint with new design](repair/replace-corroded-lower-steering-column-shaft-and-joint-with.md) |  | [Unverified] | 1 |
 | [Replace cracked alloy wheel spokes with bright finish units](repair/replace-cracked-alloy-wheel-spokes-with-bright-finish-units.md) |  | [Unverified] | 1 |
 | [Replace crank position sensor for warm-up stalling](repair/replace-crank-position-sensor-for-warm-up-stalling.md) |  | [Unverified] | 1 |
 | [Replace fuel tank inlet shutter valve to stop filler leaks](repair/replace-fuel-tank-inlet-shutter-valve-to-stop-filler-leaks.md) |  | [Unverified] | 1 |
-| [Replace power steering reservoir and hoses](repair/replace-power-steering-reservoir-and-hoses.md) |  | [Unverified] | 1 |
+| [Replace power steering reservoir and hoses](repair/replace-power-steering-reservoir-and-hoses.md) |  | [Unverified] | 2 |
 | [Replace supercharger coupler assembly](repair/replace-supercharger-coupler-assembly.md) |  | [Unverified] | 1 |
 | [Replace valve cover gaskets to stop exhaust dripping](repair/replace-valve-cover-gaskets-to-stop-exhaust-dripping.md) |  | [Unverified] | 1 |
 | [Reprogram ECU to fix supercharger fail-safe mode and RPM limiter](repair/reprogram-ecu-to-fix-supercharger-fail-safe-mode-and-rpm-lim.md) |  | [Unverified] | 1 |
 | [Reseal rear ABS sensor to prevent water intrusion and bearing failure](repair/reseal-rear-abs-sensor-to-prevent-water-intrusion-and-bearin.md) |  | [Unverified] | 1 |
-| Sensor replacement (cam, crank, O2, MAF) |  | not-started | 0 |
+| [Roof rack removal and installation](repair/roof-rack-removal-and-installation.md) |  | [Unverified] | 1 |
+| [Roof support repair and modification](repair/roof-support-repair-and-modification.md) |  | [Unverified] | 1 |
+| [Seat options](repair/seat-options.md) |  | [Unverified] | 1 |
+| [Sensor replacement (cam, crank, O2, MAF)](repair/sensors.md) |  | community-consensus | 30 |
 | [Shift boot replacement (manual)](repair/shift-boot-replacement-manual.md) |  | [Unverified] | 1 |
-| Shocks and bump stops |  | not-started | 0 |
-| Starter and alternator |  | not-started | 0 |
+| [Shocks and bump stops](repair/shocks-springs.md) |  | [Unverified] | 8 |
+| [Solid axle swap (SAS)](repair/solid-axle-swap-sas.md) |  | [Unverified] | 3 |
+| [Spare tire carrier removal without tool](repair/spare-tire-carrier-removal-without-tool.md) |  | [Unverified] | 1 |
+| [Spark plugs and wires](repair/spark-plugs-and-wires.md) |  | [Unverified] | 1 |
+| [Starter and alternator](repair/starter-alternator.md) |  | community-consensus | 11 |
+| [Steering box leak](repair/steering-box-leak.md) |  | [Unverified] | 1 |
+| [Steering box replacement and rebuild](repair/steering-box-replacement-and-rebuild.md) |  | [Unverified] | 1 |
+| [Steering column lock cylinder replacement](repair/steering-column-lock-cylinder-replacement.md) |  | [Unverified] | 1 |
+| [Steering linkage and gear box replacement](repair/steering-linkage-and-gear-box-replacement.md) |  | [Unverified] | 1 |
+| [Steering linkage and idler arm upgrades](repair/steering-linkage-and-idler-arm-upgrades.md) |  | [Unverified] | 1 |
+| [Steering linkage maintenance and rebuild](repair/steering-linkage-maintenance-and-rebuild.md) |  | [Unverified] | 1 |
 | [Steering wheel replacement and airbag swap](repair/steering-wheel-replacement-and-airbag-swap.md) |  | [Unverified] | 1 |
+| [Supercharger (factory and aftermarket)](repair/supercharger-factory-and-aftermarket.md) |  | [Unverified] | 1 |
 | [Swap generic fuel pump relay for original Nissan unit](repair/swap-generic-fuel-pump-relay-for-original-nissan-unit.md) |  | [Unverified] | 1 |
+| [Sway bar bushing brackets repair](repair/sway-bar-bushing-brackets-repair.md) |  | [Unverified] | 1 |
+| [Thermostat housing replacement](repair/thermostat-housing-replacement.md) |  | [Unverified] | 1 |
 | [Thermostat replacement procedure](repair/thermostat-replacement-procedure.md) |  | [Unverified] | 1 |
-| [Thermostat, radiator and cooling fan](repair/thermostat-radiator.md) |  | [Unverified] | 1 |
-| [Timing belt and water pump (VG33E)](repair/timing-belt-water-pump.md) | [Guide](vehicle/guides/timing-belt-water-pump.md) | community-consensus | 4 |
-| Timing chain and guides (KA24DE) |  | not-started | 0 |
+| [Thermostat, radiator and cooling fan](repair/thermostat-radiator.md) |  | community-consensus | 12 |
+| [Timing belt and water pump (VG33E)](repair/timing-belt-water-pump.md) | [Guide](vehicle/guides/timing-belt-water-pump.md) | [Unverified] | 11 |
+| [Timing chain and guides (KA24DE)](repair/timing-chain-ka24de.md) |  | [Unverified] | 3 |
+| [Tires, wheels and fitment](repair/tires-wheels-and-fitment.md) |  | [Unverified] | 5 |
 | [Torsion bar lock nut and adjusting nut technique](repair/torsion-bar-lock-nut-and-adjusting-nut-technique.md) |  | [Unverified] | 1 |
-| [Torsion bars and front ride height](repair/torsion-bars.md) | [Guide](vehicle/guides/torsion-bars.md) | community-consensus | 2 |
+| [Torsion bars and front ride height](repair/torsion-bars.md) | [Guide](vehicle/guides/torsion-bars.md) | [Unverified] | 11 |
 | [TRA (Torsion Bar Adjuster) replacement and adjustment](repair/tra-torsion-bar-adjuster-replacement-and-adjustment.md) |  | [Unverified] | 1 |
+| [Transfer case fluid change](repair/transfer-case-fluid-change.md) |  | [Unverified] | 1 |
+| [Transfer case output shaft seal replacement](repair/transfer-case-output-shaft-seal-replacement.md) |  | [Unverified] | 1 |
 | [Transfer case swap and linkage modification](repair/transfer-case-swap-and-linkage-modification.md) |  | [Unverified] | 1 |
 | [Transfer case to axle driveshaft connection](repair/transfer-case-to-axle-driveshaft-connection.md) |  | [Unverified] | 1 |
+| [Transmission and transfer case problems](repair/transmission-and-transfer-case-problems.md) |  | [Unverified] | 4 |
 | [Turn signal stalk replacement for fog light switch](repair/turn-signal-stalk-replacement-for-fog-light-switch.md) |  | [Unverified] | 1 |
 | [Using heat and jack pressure for stubborn joints](repair/using-heat-and-jack-pressure-for-stubborn-joints.md) |  | [Unverified] | 1 |
-| [Valve cover gasket replacement](repair/valve-cover-gasket-replacement.md) |  | community-consensus | 2 |
+| [Valve cover gasket replacement](repair/valve-cover-gasket-replacement.md) |  | [Unverified] | 3 |
+| [Valve cover gasket replacement and inspection](repair/valve-cover-gasket-replacement-and-inspection.md) |  | [Unverified] | 1 |
 | [Valve job with Ferrea intake valves](repair/valve-job-with-ferrea-intake-valves.md) |  | [Unverified] | 1 |
+| [Washer pump and switch diagnosis](repair/washer-pump-and-switch-diagnosis.md) |  | [Unverified] | 1 |
+| [Water pump and timing belt service impact on cooling](repair/water-pump-and-timing-belt-service-impact-on-cooling.md) |  | [Unverified] | 1 |
+| [Wheel bearings and hubs](repair/wheel-bearings-and-hubs.md) |  | [Unverified] | 8 |
+| [Wheel stud replacement and installation methods](repair/wheel-stud-replacement-and-installation-methods.md) |  | [Unverified] | 1 |
+| [Winches and recovery gear](repair/winches-and-recovery-gear.md) |  | [Unverified] | 1 |
+| [Windshield washer pump replacement](repair/windshield-washer-pump-replacement.md) |  | [Unverified] | 1 |
+| [Wiper bolt cover replacement](repair/wiper-bolt-cover-replacement.md) |  | [Unverified] | 1 |
 
 ### Modifications & Off-Road Builds
 
@@ -209,6 +354,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 |---|---|---|---|
 | [2WD to 4WD Conversion Guide](mods/2wd-to-4wd-conversion-guide.md) |  | [Unverified] | 1 |
 | [2WD to 4WD Conversion Wiring and Parts](mods/2wd-to-4wd-conversion-wiring-and-parts.md) |  | [Unverified] | 1 |
+| [[diagnostics] EVAP system faults](mods/diagnostics-evap-system-faults.md) |  | [Unverified] | 1 |
 | [[mods] Crawler gears for low-range torque](mods/mods-crawler-gears-for-low-range-torque.md) |  | [Unverified] | 1 |
 | [[mods] Engine swap (V8)](mods/mods-engine-swap-v8.md) |  | [Unverified] | 1 |
 | [[mods] Engine swap ideas and alternatives](mods/mods-engine-swap-ideas-and-alternatives.md) |  | [Unverified] | 1 |
@@ -222,8 +368,9 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [[reference] Air line installation requirements](mods/reference-air-line-installation-requirements.md) |  | [Unverified] | 1 |
 | [[reference] Body lift hardware specifications](mods/reference-body-lift-hardware-specifications.md) |  | [Unverified] | 1 |
 | [[reference] Labor costs for locker install](mods/reference-labor-costs-for-locker-install.md) |  | [Unverified] | 1 |
-| [[reference] Torque specifications](mods/reference-torque-specifications.md) |  | community-consensus | 3 |
+| [[reference] Torque specifications](mods/reference-torque-specifications.md) |  | [Unverified] | 3 |
 | [[reference] Xterra and Frontier parts interchange](mods/reference-xterra-and-frontier-parts-interchange.md) |  | [Unverified] | 1 |
+| [AC Compressor Conversion](mods/ac-compressor-conversion.md) |  | [Unverified] | 1 |
 | [Aftermarket front seat replacement](mods/aftermarket-front-seat-replacement.md) |  | [Unverified] | 1 |
 | [Air suspension and locker systems](mods/air-suspension-and-locker-systems.md) |  | [Unverified] | 1 |
 | [Alternator upgrades and capacity](mods/alternator-upgrades-and-capacity.md) |  | [Unverified] | 1 |
@@ -232,12 +379,19 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Applying Plasti Dip with two cans simultaneously](mods/applying-plasti-dip-with-two-cans-simultaneously.md) |  | [Unverified] | 1 |
 | [Auto to manual transmission swap](mods/auto-to-manual-transmission-swap.md) |  | [Unverified] | 1 |
 | [Auxiliary input for factory radio](mods/auxiliary-input-for-factory-radio.md) |  | [Unverified] | 1 |
-| [Body lift parts and installation](mods/body-lift-parts-and-installation.md) |  | community-consensus | 2 |
-| [Bumpers and tire carriers](mods/bumpers-and-tire-carriers.md) |  | community-consensus | 2 |
+| [Ball joints, tie rods and steering linkage](mods/ball-joints-tie-rods-and-steering-linkage.md) |  | [Unverified] | 3 |
+| [Body lift parts and installation](mods/body-lift-parts-and-installation.md) |  | [Unverified] | 2 |
+| [Brake caliper and drum painting](mods/brake-caliper-and-drum-painting.md) |  | [Unverified] | 1 |
+| [Brake lines and auxiliary wiring](mods/brake-lines-and-auxiliary-wiring.md) |  | [Unverified] | 1 |
+| [Branch Cables](mods/branch-cables.md) |  | [Unverified] | 1 |
+| [Bump stops and ride quality](mods/bump-stops-and-ride-quality.md) |  | [Unverified] | 1 |
+| [Bumpers and tire carriers](mods/bumpers-and-tire-carriers.md) |  | [Unverified] | 2 |
 | [Bumpers and Winches](mods/bumpers-and-winches.md) |  | [Unverified] | 1 |
-| [Bumpers, sliders and skid plates](mods/bumpers-armor.md) |  | community-consensus | 16 |
+| [Bumpers, sliders and skid plates](mods/bumpers-armor.md) |  | community-consensus | 36 |
 | [Cargo Drawers and Storage Solutions](mods/cargo-drawers-and-storage-solutions.md) |  | [Unverified] | 1 |
 | [Climate control LED strip installation](mods/climate-control-led-strip-installation.md) |  | [Unverified] | 1 |
+| [Control arms and bushings](mods/control-arms-and-bushings.md) |  | [Unverified] | 1 |
+| [Corbeau Baja RS & XRS suspension seats installation](mods/corbeau-baja-rs-xrs-suspension-seats-installation.md) |  | [Unverified] | 1 |
 | [Creating textured finishes with Plasti Dip](mods/creating-textured-finishes-with-plasti-dip.md) |  | [Unverified] | 1 |
 | [Custom Griffin Radiator fabrication](mods/custom-griffin-radiator-fabrication.md) |  | [Unverified] | 1 |
 | [Custom tube bumpers](mods/custom-tube-bumpers.md) |  | [Unverified] | 1 |
@@ -246,9 +400,14 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Dash illumination LED swap and color change](mods/dash-illumination-led-swap-and-color-change.md) |  | [Unverified] | 1 |
 | [Diesel engine swap (TD27T)](mods/diesel-engine-swap-td27t.md) |  | [Unverified] | 1 |
 | [Diesel engine swap options](mods/diesel-engine-swap-options.md) |  | [Unverified] | 1 |
+| [Door removal and wiring modification](mods/door-removal-and-wiring-modification.md) |  | [Unverified] | 1 |
 | [Drivetrain doubler for extreme gearing](mods/drivetrain-doubler-for-extreme-gearing.md) |  | [Unverified] | 1 |
 | [Dual Battery Isolator Setups](mods/dual-battery-isolator-setups.md) |  | [Unverified] | 1 |
-| [Electric Power Steering Pump Install](mods/electric-power-steering-pump-install.md) |  | [Unverified] | 1 |
+| [Dual transfer case installation](mods/dual-transfer-case-installation.md) |  | [Unverified] | 1 |
+| [Electric cooling fan conversion](mods/electric-cooling-fan-conversion.md) |  | [Unverified] | 1 |
+| [Electric fan conversion with shroud optimization](mods/electric-fan-conversion-with-shroud-optimization.md) |  | [Unverified] | 1 |
+| [Electric Power Steering Pump Install](mods/electric-power-steering-pump-install.md) |  | [Unverified] | 2 |
+| [Electrical faults, grounds and battery drain](mods/electrical-faults-grounds-and-battery-drain.md) |  | [Unverified] | 1 |
 | [Engine driven A/C compressor swap](mods/engine-driven-a-c-compressor-swap.md) |  | [Unverified] | 1 |
 | [Engine rebuild and modifications](mods/engine-rebuild-and-modifications.md) |  | [Unverified] | 1 |
 | [Engine swap feasibility and prep](mods/engine-swap-feasibility-and-prep.md) |  | [Unverified] | 1 |
@@ -256,6 +415,9 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Engine swap: KA24DE to QD3.2ETi](mods/engine-swap-ka24de-to-qd3-2eti.md) |  | [Unverified] | 1 |
 | [Euro camshaft installation](mods/euro-camshaft-installation.md) |  | [Unverified] | 1 |
 | [Exhaust manifold replacement studs](mods/exhaust-manifold-replacement-studs.md) |  | [Unverified] | 1 |
+| [Exhaust routing and corner exit modifications](mods/exhaust-routing-and-corner-exit-modifications.md) |  | [Unverified] | 1 |
+| [Exhaust system modifications and cat removal](mods/exhaust-system-modifications-and-cat-removal.md) |  | [Unverified] | 1 |
+| [Extended Diff Breather Tube on 2004?](mods/extended-diff-breather-tube-on-2004.md) |  | [Unverified] | 1 |
 | [External Transmission Cooler Addition](mods/external-transmission-cooler-addition.md) |  | [Unverified] | 1 |
 | [Foam bed liner installation and storage](mods/foam-bed-liner-installation-and-storage.md) |  | [Unverified] | 1 |
 | [Fog light bulb upgrades](mods/fog-light-bulb-upgrades.md) |  | [Unverified] | 1 |
@@ -265,86 +427,112 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Front differential swap to R200a](mods/front-differential-swap-to-r200a.md) |  | [Unverified] | 1 |
 | [Front driveshaft and suspension clearance solutions](mods/front-driveshaft-and-suspension-clearance-solutions.md) |  | [Unverified] | 1 |
 | [Front speaker replacement and fitment](mods/front-speaker-replacement-and-fitment.md) |  | [Unverified] | 1 |
+| [Front splash guard removal and modification](mods/front-splash-guard-removal-and-modification.md) |  | [Unverified] | 1 |
 | [Front steering linkage and pitman arm upgrade](mods/front-steering-linkage-and-pitman-arm-upgrade.md) |  | [Unverified] | 1 |
+| [Front wheel trim delete](mods/front-wheel-trim-delete.md) |  | [Unverified] | 1 |
 | [Fuel injection system choices for TDI swap](mods/fuel-injection-system-choices-for-tdi-swap.md) |  | [Unverified] | 1 |
 | [Headlight lens restoration and clarity](mods/headlight-lens-restoration-and-clarity.md) |  | [Unverified] | 1 |
+| [Headliner bedliner application and removal](mods/headliner-bedliner-application-and-removal.md) |  | [Unverified] | 1 |
+| [Headliner paint job using bedliner and spray patterns](mods/headliner-paint-job-using-bedliner-and-spray-patterns.md) |  | [Unverified] | 1 |
 | [Hood Riser Installation](mods/hood-riser-installation.md) |  | [Unverified] | 1 |
 | [Hood struts installation](mods/hood-struts-installation.md) |  | [Unverified] | 1 |
 | [Intake and cooling system upgrades](mods/intake-and-cooling-system-upgrades.md) |  | [Unverified] | 1 |
-| [Intake, exhaust and tuning](mods/performance-mods.md) |  | community-consensus | 8 |
+| [Intake filter box modification](mods/intake-filter-box-modification.md) |  | [Unverified] | 1 |
+| [Intake, exhaust and tuning](mods/performance-mods.md) |  | [Unverified] | 24 |
 | [Interior audio and speaker upgrades](mods/interior-audio-and-speaker-upgrades.md) |  | [Unverified] | 1 |
+| [Interior bedlining modifications](mods/interior-bedlining-modifications.md) |  | [Unverified] | 1 |
+| [Interior storage and accessory mounting](mods/interior-storage-and-accessory-mounting.md) |  | [Unverified] | 1 |
 | [JDM VG33E Engine Swap](mods/jdm-vg33e-engine-swap.md) |  | [Unverified] | 1 |
-| [Leaf spring and shackle repair](mods/leaf-spring-and-shackle-repair.md) |  | [Unverified] | 1 |
+| [Leaf spring and shackle repair](mods/leaf-spring-and-shackle-repair.md) |  | [Unverified] | 4 |
 | [Leather shop professional rework](mods/leather-shop-professional-rework.md) |  | [Unverified] | 1 |
 | [Leather treatment and repair options](mods/leather-treatment-and-repair-options.md) |  | [Unverified] | 1 |
 | [LED DRL Ring Headlights and Blinkers](mods/led-drl-ring-headlights-and-blinkers.md) |  | [Unverified] | 1 |
-| [Lift kits, torsion bar cranks and body lifts](mods/lift-kits.md) | [Guide](vehicle/guides/lift-kits.md) | community-consensus | 9 |
-| [Lighting and auxiliary wiring](mods/lighting-aux-power.md) |  | community-consensus | 14 |
-| [Lockers and traction aids](mods/lockers-traction.md) |  | community-consensus | 5 |
+| [Lift kits, torsion bar cranks and body lifts](mods/lift-kits.md) | [Guide](vehicle/guides/lift-kits.md) | community-consensus | 48 |
+| [Lighting and auxiliary wiring](mods/lighting-aux-power.md) |  | community-consensus | 52 |
+| [Lockers and traction aids](mods/lockers-traction.md) |  | [Unverified] | 14 |
 | [Lockers and traction aids (Independent Wiring)](mods/lockers-and-traction-aids-independent-wiring.md) |  | [Unverified] | 1 |
 | [LSD Super Pack Modification](mods/lsd-super-pack-modification.md) |  | [Unverified] | 1 |
-| [Mods](mods/mods.md) |  | [Unverified] | 1 |
 | [O2 sensor replacement with spark plug non-foulers](mods/o2-sensor-replacement-with-spark-plug-non-foulers.md) |  | [Unverified] | 1 |
 | [OBA (On Board Air) compressor wiring setup](mods/oba-on-board-air-compressor-wiring-setup.md) |  | [Unverified] | 1 |
 | [Overdrive button relocation](mods/overdrive-button-relocation.md) |  | [Unverified] | 1 |
+| [Overhead console and map light installation](mods/overhead-console-and-map-light-installation.md) |  | [Unverified] | 1 |
 | [Overhead console swap and modification](mods/overhead-console-swap-and-modification.md) |  | [Unverified] | 1 |
-| [Plasti Dip application and repair](mods/plasti-dip-application-and-repair.md) |  | community-consensus | 2 |
+| [Painting plastic components and rock sliders](mods/painting-plastic-components-and-rock-sliders.md) |  | [Unverified] | 1 |
+| [Plasti Dip application and repair](mods/plasti-dip-application-and-repair.md) |  | [Unverified] | 2 |
 | [Plasti-Dip vs Bedliner comparison](mods/plasti-dip-vs-bedliner-comparison.md) |  | [Unverified] | 1 |
 | [Power steering bypass and pump removal](mods/power-steering-bypass-and-pump-removal.md) |  | [Unverified] | 1 |
+| [Powertank mounting ideas](mods/powertank-mounting-ideas.md) |  | [Unverified] | 1 |
 | [R34 Nissan Skyline radiator swap](mods/r34-nissan-skyline-radiator-swap.md) |  | [Unverified] | 1 |
 | [R34 Radiator Cooling Performance](mods/r34-radiator-cooling-performance.md) |  | [Unverified] | 1 |
 | [Radiator fan shroud compatibility check](mods/radiator-fan-shroud-compatibility-check.md) |  | [Unverified] | 1 |
+| [Radiator upgrade from standard to Sport Classic unit](mods/radiator-upgrade-from-standard-to-sport-classic-unit.md) |  | [Unverified] | 1 |
 | [Radiator upgrades and airflow mods](mods/radiator-upgrades-and-airflow-mods.md) |  | [Unverified] | 1 |
-| Re-gearing ratios by tire size |  | not-started | 0 |
+| [Re-gearing ratios by tire size](mods/regearing.md) |  | [Unverified] | 6 |
 | [Rear brake conversion from drums to discs](mods/rear-brake-conversion-from-drums-to-discs.md) |  | [Unverified] | 1 |
 | [Rear bumper hitch integration for spare tires](mods/rear-bumper-hitch-integration-for-spare-tires.md) |  | [Unverified] | 1 |
 | [Rear bumper lighting options](mods/rear-bumper-lighting-options.md) |  | [Unverified] | 1 |
 | [Rear differential breather extension](mods/rear-differential-breather-extension.md) |  | [Unverified] | 1 |
 | [Rear disc brake conversion (WD22)](mods/rear-disc-brake-conversion-wd22.md) |  | [Unverified] | 1 |
+| [Rear hatch buckle replacement for longer cargo](mods/rear-hatch-buckle-replacement-for-longer-cargo.md) |  | [Unverified] | 1 |
 | [Rear hatch closing behavior adjustment](mods/rear-hatch-closing-behavior-adjustment.md) |  | [Unverified] | 1 |
 | [Rear hatch lift angle modification](mods/rear-hatch-lift-angle-modification.md) |  | [Unverified] | 1 |
 | [Rear hatch strut swap procedure](mods/rear-hatch-strut-swap-procedure.md) |  | [Unverified] | 1 |
 | [Rear leaf spring and shackle relocation for lift](mods/rear-leaf-spring-and-shackle-relocation-for-lift.md) |  | [Unverified] | 1 |
+| [Rear leaf spring hanger modification for clearance](mods/rear-leaf-spring-hanger-modification-for-clearance.md) |  | [Unverified] | 1 |
 | [Rear leaf spring lift kits](mods/rear-leaf-spring-lift-kits.md) |  | [Unverified] | 1 |
 | [Rear leaf spring over axle conversion](mods/rear-leaf-spring-over-axle-conversion.md) |  | [Unverified] | 1 |
 | [Rear seat removal for cargo space](mods/rear-seat-removal-for-cargo-space.md) |  | [Unverified] | 1 |
 | [Rear sway bar removal and installation](mods/rear-sway-bar-removal-and-installation.md) |  | [Unverified] | 1 |
 | [Remote oil filter or cooler addition](mods/remote-oil-filter-or-cooler-addition.md) |  | [Unverified] | 1 |
 | [Resonator delete modification](mods/resonator-delete-modification.md) |  | [Unverified] | 1 |
-| [Roof racks and storage](mods/roof-racks.md) |  | community-consensus | 4 |
+| [Roof racks and storage](mods/roof-racks.md) |  | community-consensus | 10 |
 | [Roof supports and headliner repair](mods/roof-supports-and-headliner-repair.md) |  | [Unverified] | 1 |
 | [Sealing holes in Plasti Dip with paint](mods/sealing-holes-in-plasti-dip-with-paint.md) |  | [Unverified] | 1 |
+| [Seat options](mods/seat-options.md) |  | [Unverified] | 1 |
 | [Seat swap from second to first generation](mods/seat-swap-from-second-to-first-generation.md) |  | [Unverified] | 1 |
 | [Sew-on steering wheel covers](mods/sew-on-steering-wheel-covers.md) |  | [Unverified] | 1 |
 | [Shifter knob modifications](mods/shifter-knob-modifications.md) |  | [Unverified] | 1 |
 | [Shifter knob replacement and removal](mods/shifter-knob-replacement-and-removal.md) |  | [Unverified] | 1 |
 | [Shifter length adjustment](mods/shifter-length-adjustment.md) |  | [Unverified] | 1 |
-| [Shocks and bump stops](mods/shocks-and-bump-stops.md) |  | [Unverified] | 1 |
-| [Solid axle swap (SAS)](mods/solid-axle-swap.md) | [Guide](vehicle/guides/solid-axle-swap.md) | community-consensus | 12 |
+| [Shocks and bump stops](mods/shocks-and-bump-stops.md) |  | community-consensus | 7 |
+| [Snorkel installation and bracket fabrication](mods/snorkel-installation-and-bracket-fabrication.md) |  | [Unverified] | 1 |
+| [Snorkel installation and fitment considerations](mods/snorkel-installation-and-fitment-considerations.md) |  | [Unverified] | 1 |
+| [Solid axle swap (SAS)](mods/solid-axle-swap.md) | [Guide](vehicle/guides/solid-axle-swap.md) | [Unverified] | 29 |
 | [Spot patching damaged Plasti Dip](mods/spot-patching-damaged-plasti-dip.md) |  | [Unverified] | 1 |
+| [Starter and alternator](mods/starter-and-alternator.md) |  | [Unverified] | 1 |
 | [Steering box swap for durability](mods/steering-box-swap-for-durability.md) |  | [Unverified] | 1 |
+| [Steering linkage modifications](mods/steering-linkage-modifications.md) |  | [Unverified] | 1 |
+| [Steering system modifications](mods/steering-system-modifications.md) |  | [Unverified] | 1 |
 | [Steering upgrades for larger tires](mods/steering-upgrades-for-larger-tires.md) |  | [Unverified] | 1 |
 | [Steering upgrades for off-road use](mods/steering-upgrades-for-off-road-use.md) |  | [Unverified] | 1 |
+| [Steering wheel audio controls installation](mods/steering-wheel-audio-controls-installation.md) |  | [Unverified] | 1 |
 | [Steering wheel interchange options](mods/steering-wheel-interchange-options.md) |  | [Unverified] | 1 |
 | [Steering wheel swap with aftermarket units](mods/steering-wheel-swap-with-aftermarket-units.md) |  | [Unverified] | 1 |
-| [Supercharger (factory and aftermarket)](mods/supercharger.md) | [Guide](vehicle/guides/supercharger.md) | community-consensus | 3 |
+| [Supercharger (factory and aftermarket)](mods/supercharger.md) | [Guide](vehicle/guides/supercharger.md) | [Unverified] | 4 |
 | [Supercharger rebuild and pulleys](mods/supercharger-rebuild-and-pulleys.md) |  | [Unverified] | 1 |
 | [Swap supercharger pulley for boost adjustment](mods/swap-supercharger-pulley-for-boost-adjustment.md) |  | [Unverified] | 1 |
 | [Swing arm mounting for heavy-duty spindles](mods/swing-arm-mounting-for-heavy-duty-spindles.md) |  | [Unverified] | 1 |
+| [T-Case shift knob replacement](mods/t-case-shift-knob-replacement.md) |  | [Unverified] | 1 |
+| [Tablet mounting solution](mods/tablet-mounting-solution.md) |  | [Unverified] | 1 |
 | [Thermostat replacement for cooling efficiency](mods/thermostat-replacement-for-cooling-efficiency.md) |  | [Unverified] | 1 |
 | [Tire carrier hinge placement and weight distribution](mods/tire-carrier-hinge-placement-and-weight-distribution.md) |  | [Unverified] | 1 |
-| [Tires, wheels and fitment](mods/tires-wheels.md) |  | community-consensus | 12 |
+| [Tires, wheels and fitment](mods/tires-wheels.md) |  | community-consensus | 66 |
 | [TJM Snorkel Installation Guide](mods/tjm-snorkel-installation-guide.md) |  | [Unverified] | 1 |
 | [Torsion bar re-indexing for ride height](mods/torsion-bar-re-indexing-for-ride-height.md) |  | [Unverified] | 1 |
 | [Torsion bar replacement and spring rates](mods/torsion-bar-replacement-and-spring-rates.md) |  | [Unverified] | 1 |
+| [Torsion bars and front ride height](mods/torsion-bars-and-front-ride-height.md) |  | [Unverified] | 2 |
+| [Tow hooks and recovery points](mods/tow-hooks-and-recovery-points.md) |  | [Unverified] | 1 |
 | [Transfer case gear swap for crawl ratio](mods/transfer-case-gear-swap-for-crawl-ratio.md) |  | [Unverified] | 1 |
-| [Trim guide (XE, SE and S/C)](mods/trim-guide.md) |  | community-consensus | 9 |
+| [Transmission coolers and filters](mods/transmission-coolers-and-filters.md) |  | [Unverified] | 1 |
+| [Trim guide (XE, SE and S/C)](mods/trim-guide.md) |  | [Unverified] | 10 |
+| [Under-floor cargo storage modification](mods/under-floor-cargo-storage-modification.md) |  | [Unverified] | 1 |
 | [Use Lucas Stop Leak additive for power steering](mods/use-lucas-stop-leak-additive-for-power-steering.md) |  | [Unverified] | 1 |
 | [V8 engine swap (VK56)](mods/v8-engine-swap-vk56.md) |  | [Unverified] | 1 |
 | [V8 swap (Vendor Calmini)](mods/v8-swap-vendor-calmini.md) |  | [Unverified] | 1 |
 | [VQ35 swap from Pathfinder](mods/vq35-swap-from-pathfinder.md) |  | [Unverified] | 1 |
 | [Wheel fitment and bolt pattern adaptation](mods/wheel-fitment-and-bolt-pattern-adaptation.md) |  | [Unverified] | 1 |
-| Winches and recovery gear |  | not-started | 0 |
+| [Winches and recovery gear](mods/winch-recovery.md) |  | [Unverified] | 4 |
+| [Wiring harness and hitch installation](mods/wiring-harness-and-hitch-installation.md) |  | [Unverified] | 1 |
 
 ### Community specifications and fitment
 
@@ -354,13 +542,17 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [#74 bulb dead spot location and fix](reference/74-bulb-dead-spot-location-and-fix.md) |  | [Unverified] | 1 |
 | [194 bulb upgrade for dash clusters](reference/194-bulb-upgrade-for-dash-clusters.md) |  | [Unverified] | 1 |
 | [4WD Indicator Light Testing Procedure](reference/4wd-indicator-light-testing-procedure.md) |  | [Unverified] | 1 |
-| [[mods] Bumpers, sliders and skid plates](reference/mods-bumpers-sliders-and-skid-plates.md) |  | [Unverified] | 1 |
-| [[mods] Intake, exhaust and tuning](reference/mods-intake-exhaust-and-tuning.md) |  | [Unverified] | 1 |
-| [[mods] Lift kits, torsion bar cranks and body lifts](reference/mods-lift-kits-torsion-bar-cranks-and-body-lifts.md) |  | [Unverified] | 1 |
-| [[mods] Lighting and auxiliary wiring](reference/mods-lighting-and-auxiliary-wiring.md) |  | [Unverified] | 1 |
-| [[mods] Lockers and traction aids](reference/mods-lockers-and-traction-aids.md) |  | [Unverified] | 1 |
-| [[mods] Tires, wheels and fitment](reference/mods-tires-wheels-and-fitment.md) |  | [Unverified] | 1 |
-| [[mods] Transmission and transfer case problems](reference/mods-transmission-and-transfer-case-problems.md) |  | community-consensus | 2 |
+| [[diagnostics] Engine trouble codes (KA24DE and VG33E)](reference/diagnostics-engine-trouble-codes-ka24de-and-vg33e.md) |  | [Unverified] | 1 |
+| [[diagnostics] EVAP system faults](reference/diagnostics-evap-system-faults.md) |  | [Unverified] | 4 |
+| [[diagnostics] Ignition, distributor and misfires](reference/diagnostics-ignition-distributor-and-misfires.md) |  | [Unverified] | 1 |
+| [[diagnostics] Sensor replacement (cam, crank, O2, MAF)](reference/diagnostics-sensor-replacement-cam-crank-o2-maf.md) |  | [Unverified] | 1 |
+| [[mods] Bumpers, sliders and skid plates](reference/mods-bumpers-sliders-and-skid-plates.md) |  | [Unverified] | 4 |
+| [[mods] Intake, exhaust and tuning](reference/mods-intake-exhaust-and-tuning.md) |  | [Unverified] | 2 |
+| [[mods] Lift kits, torsion bar cranks and body lifts](reference/mods-lift-kits-torsion-bar-cranks-and-body-lifts.md) |  | [Unverified] | 4 |
+| [[mods] Lighting and auxiliary wiring](reference/mods-lighting-and-auxiliary-wiring.md) |  | [Unverified] | 5 |
+| [[mods] Lockers and traction aids](reference/mods-lockers-and-traction-aids.md) |  | [Unverified] | 2 |
+| [[mods] Tires, wheels and fitment](reference/mods-tires-wheels-and-fitment.md) |  | [Unverified] | 20 |
+| [[mods] Transmission and transfer case problems](reference/mods-transmission-and-transfer-case-problems.md) |  | [Unverified] | 4 |
 | [[reference] Air locker actuation systems](reference/reference-air-locker-actuation-systems.md) |  | [Unverified] | 1 |
 | [[reference] Axle types (Dana 44)](reference/reference-axle-types-dana-44.md) |  | [Unverified] | 1 |
 | [[reference] Body lift bolt grades and finishes](reference/reference-body-lift-bolt-grades-and-finishes.md) |  | [Unverified] | 1 |
@@ -372,15 +564,15 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [[reference] Engine dimensions (Ford 4.6L)](reference/reference-engine-dimensions-ford-4-6l.md) |  | [Unverified] | 1 |
 | [[reference] Exterior light bulb inventory and sources](reference/reference-exterior-light-bulb-inventory-and-sources.md) |  | [Unverified] | 1 |
 | [[reference] Fluid capacities and specs (Ford 4.6L)](reference/reference-fluid-capacities-and-specs-ford-4-6l.md) |  | [Unverified] | 1 |
-| [[reference] Fluids and capacities](reference/reference-fluids-and-capacities.md) |  | community-consensus | 5 |
+| [[reference] Fluids and capacities](reference/reference-fluids-and-capacities.md) |  | [Unverified] | 5 |
 | [[reference] Fuel economy and tire fitment](reference/reference-fuel-economy-and-tire-fitment.md) |  | [Unverified] | 1 |
 | [[reference] Fuel tank capacity and fuel economy](reference/reference-fuel-tank-capacity-and-fuel-economy.md) |  | [Unverified] | 1 |
 | [[reference] Headlight bulb fitment and depth considerations](reference/reference-headlight-bulb-fitment-and-depth-considerations.md) |  | [Unverified] | 1 |
 | [[reference] Interior and dash lighting configurations](reference/reference-interior-and-dash-lighting-configurations.md) |  | [Unverified] | 1 |
 | [[reference] License plate light circuit troubleshooting](reference/reference-license-plate-light-circuit-troubleshooting.md) |  | [Unverified] | 1 |
 | [[reference] Light bulb sizes by location](reference/reference-light-bulb-sizes-by-location.md) |  | [Unverified] | 1 |
-| [[reference] Part sources and vendors](reference/reference-part-sources-and-vendors.md) |  | [Unverified] | 1 |
-| [[reference] Parts diagrams](reference/reference-parts-diagrams.md) |  | community-consensus | 2 |
+| [[reference] Part sources and vendors](reference/reference-part-sources-and-vendors.md) |  | [Unverified] | 2 |
+| [[reference] Parts diagrams](reference/reference-parts-diagrams.md) |  | [Unverified] | 4 |
 | [[reference] Rear and 3rd brake light bulb styles](reference/reference-rear-and-3rd-brake-light-bulb-styles.md) |  | [Unverified] | 1 |
 | [[reference] Rear axle gear capacity (H233b)](reference/reference-rear-axle-gear-capacity-h233b.md) |  | [Unverified] | 1 |
 | [[reference] Solid axle component comparisons](reference/reference-solid-axle-component-comparisons.md) |  | [Unverified] | 1 |
@@ -399,42 +591,58 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Automatic vs manual transfer case input](reference/automatic-vs-manual-transfer-case-input.md) |  | [Unverified] | 1 |
 | [Axle locker options for Ford swaps](reference/axle-locker-options-for-ford-swaps.md) |  | [Unverified] | 1 |
 | [Axle shaft spline counts](reference/axle-shaft-spline-counts.md) |  | [Unverified] | 1 |
+| [Ball joints, tie rods and steering linkage](reference/ball-joints-tie-rods-and-steering-linkage.md) |  | [Unverified] | 1 |
+| [Battery selection for high-draw accessories](reference/battery-selection-for-high-draw-accessories.md) |  | [Unverified] | 1 |
+| [Battery specifications and options](reference/battery-specifications-and-options.md) |  | [Unverified] | 1 |
 | [Body lift kit pricing and sourcing](reference/body-lift-kit-pricing-and-sourcing.md) |  | [Unverified] | 1 |
+| [Brake booster vacuum hose replacement](reference/brake-booster-vacuum-hose-replacement.md) |  | [Unverified] | 1 |
 | [Bump stop selection and suspension clearance](reference/bump-stop-selection-and-suspension-clearance.md) |  | [Unverified] | 1 |
 | [Bumper fitment clearance guidelines](reference/bumper-fitment-clearance-guidelines.md) |  | [Unverified] | 1 |
 | [Catalytic converter configuration by model year](reference/catalytic-converter-configuration-by-model-year.md) |  | [Unverified] | 1 |
-| [Clutch and transmission specs](reference/clutch-and-transmission-specs.md) |  | [Unverified] | 1 |
+| [Clutch and transmission specs](reference/clutch-and-transmission-specs.md) |  | [Unverified] | 2 |
 | [Clutch component interchangeability](reference/clutch-component-interchangeability.md) |  | [Unverified] | 1 |
 | [Clutch longevity examples](reference/clutch-longevity-examples.md) |  | [Unverified] | 1 |
 | [Clutch pedal mounting challenges](reference/clutch-pedal-mounting-challenges.md) |  | [Unverified] | 1 |
 | [Clutch wear symptoms](reference/clutch-wear-symptoms.md) |  | [Unverified] | 1 |
 | [Coaxial cable routing and connector types](reference/coaxial-cable-routing-and-connector-types.md) |  | [Unverified] | 1 |
 | [Connector M59 and M58 Wiring Locations](reference/connector-m59-and-m58-wiring-locations.md) |  | [Unverified] | 1 |
+| [Control arms and bushings](reference/control-arms-and-bushings.md) |  | [Unverified] | 1 |
 | [Coolant capacity and mixing ratios](reference/coolant-capacity-and-mixing-ratios.md) |  | [Unverified] | 1 |
 | [Coolant line routing details](reference/coolant-line-routing-details.md) |  | [Unverified] | 1 |
 | [Coolant temperature expectations (VG33E)](reference/coolant-temperature-expectations-vg33e.md) |  | [Unverified] | 1 |
+| [Crankcase ventilation elbows and hose repair](reference/crankcase-ventilation-elbows-and-hose-repair.md) |  | [Unverified] | 1 |
+| [CV axles and U-joints](reference/cv-axles-and-u-joints.md) |  | [Unverified] | 1 |
 | [Diagnostics](reference/diagnostics.md) |  | [Unverified] | 1 |
 | [Donor Vehicle Requirements for Conversion](reference/donor-vehicle-requirements-for-conversion.md) |  | [Unverified] | 1 |
+| [Door wiring pinout specifications](reference/door-wiring-pinout-specifications.md) |  | [Unverified] | 1 |
+| [Door, window and lock electrical faults](reference/door-window-and-lock-electrical-faults.md) |  | [Unverified] | 4 |
+| [Driveline and wheel bearing noises](reference/driveline-and-wheel-bearing-noises.md) |  | [Unverified] | 1 |
 | [Driveshaft U-joint removal and installation methods](reference/driveshaft-u-joint-removal-and-installation-methods.md) |  | [Unverified] | 1 |
 | [eBay G1 steering wheel swap source](reference/ebay-g1-steering-wheel-swap-source.md) |  | [Unverified] | 1 |
+| [ECU location and protection during bodywork](reference/ecu-location-and-protection-during-bodywork.md) |  | [Unverified] | 1 |
+| [Electrical faults, grounds and battery drain](reference/electrical-faults-grounds-and-battery-drain.md) |  | [Unverified] | 4 |
 | [Engine bore size specifications](reference/engine-bore-size-specifications.md) |  | [Unverified] | 1 |
+| [Engine Oil Testing Services](reference/engine-oil-testing-services.md) |  | [Unverified] | 1 |
 | [Engine power and torque considerations for swaps](reference/engine-power-and-torque-considerations-for-swaps.md) |  | [Unverified] | 1 |
 | [Engine swap considerations for SAS](reference/engine-swap-considerations-for-sas.md) |  | [Unverified] | 1 |
 | [Exhaust sound and power characteristics after cat removal](reference/exhaust-sound-and-power-characteristics-after-cat-removal.md) |  | [Unverified] | 1 |
 | [Factory Gear Ratios by Transmission Type](reference/factory-gear-ratios-by-transmission-type.md) |  | [Unverified] | 1 |
 | [Factory leather steering wheel availability](reference/factory-leather-steering-wheel-availability.md) |  | [Unverified] | 1 |
-| [Factory Service Manuals](reference/factory-service-manuals.md) |  | community-consensus | 3 |
+| [Factory Service Manuals](reference/factory-service-manuals.md) |  | [Unverified] | 3 |
 | [Fan shroud design and material selection](reference/fan-shroud-design-and-material-selection.md) |  | [Unverified] | 1 |
 | [Fan shroud design prototype creation](reference/fan-shroud-design-prototype-creation.md) |  | [Unverified] | 1 |
 | [Fan shroud mounting location](reference/fan-shroud-mounting-location.md) |  | [Unverified] | 1 |
-| [Fluids and capacities](reference/fluid-capacities.md) |  | community-consensus | 3 |
+| [Fluids and capacities](reference/fluid-capacities.md) |  | [Unverified] | 6 |
 | [Fluids and capacities (Coolant)](reference/fluids-and-capacities-coolant.md) |  | [Unverified] | 1 |
 | [Fog light bulb compatibility notes](reference/fog-light-bulb-compatibility-notes.md) |  | [Unverified] | 1 |
 | [Ford vs. Chevy spindle and hub differences](reference/ford-vs-chevy-spindle-and-hub-differences.md) |  | [Unverified] | 1 |
+| [Front and rear differential fluid change](reference/front-and-rear-differential-fluid-change.md) |  | [Unverified] | 1 |
 | [Front axle brake types and knuckle styles](reference/front-axle-brake-types-and-knuckle-styles.md) |  | [Unverified] | 1 |
 | [Front Axle/CV assembly Replacement](reference/front-axle-cv-assembly-replacement.md) |  | [Unverified] | 1 |
+| [Front bumper bolt size](reference/front-bumper-bolt-size.md) |  | [Unverified] | 1 |
 | [Front differential cross-member bolt specs](reference/front-differential-cross-member-bolt-specs.md) |  | [Unverified] | 1 |
 | [Front differential fluid capacity and fill specs](reference/front-differential-fluid-capacity-and-fill-specs.md) |  | [Unverified] | 1 |
+| [Front differential mounts / Bushings](reference/front-differential-mounts-bushings.md) |  | [Unverified] | 1 |
 | [Front door speaker size and type specs](reference/front-door-speaker-size-and-type-specs.md) |  | [Unverified] | 1 |
 | [Front door tweeter location by generation](reference/front-door-tweeter-location-by-generation.md) |  | [Unverified] | 1 |
 | [Front ride height adjustment after bumper install](reference/front-ride-height-adjustment-after-bumper-install.md) |  | [Unverified] | 1 |
@@ -444,21 +652,27 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Frontier Transmission Crossmember Source](reference/frontier-transmission-crossmember-source.md) |  | [Unverified] | 1 |
 | [Fuel Pump relay location for 2000 models](reference/fuel-pump-relay-location-for-2000-models.md) |  | [Unverified] | 1 |
 | [Fuel sending unit recall details](reference/fuel-sending-unit-recall-details.md) |  | [Unverified] | 1 |
-| [Gear ratios and tire sizes](reference/gear-ratios-tire-sizes.md) |  | community-consensus | 5 |
+| [Fuse and relay maps](reference/fuse-and-relay-maps.md) |  | [Unverified] | 2 |
+| [Gear ratios and tire sizes](reference/gear-ratios-tire-sizes.md) |  | [Unverified] | 11 |
 | [Gear shift knob replacement options](reference/gear-shift-knob-replacement-options.md) |  | [Unverified] | 1 |
 | [Gearing recommendations for large tires](reference/gearing-recommendations-for-large-tires.md) |  | [Unverified] | 1 |
 | [Hardware list for a 1-inch body lift](reference/hardware-list-for-a-1-inch-body-lift.md) |  | [Unverified] | 1 |
 | [Header installation hardware and gaskets](reference/header-installation-hardware-and-gaskets.md) |  | [Unverified] | 1 |
-| [Heater core and A/C problems](reference/heater-core-and-a-c-problems.md) |  | [Unverified] | 1 |
+| [Heater core and A/C problems](reference/heater-core-and-a-c-problems.md) |  | [Unverified] | 2 |
 | [Identifying sliding rail differences between generations](reference/identifying-sliding-rail-differences-between-generations.md) |  | [Unverified] | 1 |
 | [Instrument Cluster 4WD Indicator Wiring Fix](reference/instrument-cluster-4wd-indicator-wiring-fix.md) |  | [Unverified] | 1 |
 | [JDM VG33E Engine Identification](reference/jdm-vg33e-engine-identification.md) |  | [Unverified] | 1 |
+| [Leaf spring and shackle repair](reference/leaf-spring-and-shackle-repair.md) |  | [Unverified] | 1 |
 | [Leaf spring mounting orientation](reference/leaf-spring-mounting-orientation.md) |  | [Unverified] | 1 |
+| [Lifted Alignment Specifications](reference/lifted-alignment-specifications.md) |  | [Unverified] | 2 |
 | [List of states requiring specific fuel pump terminal remedies](reference/list-of-states-requiring-specific-fuel-pump-terminal-remedie.md) |  | [Unverified] | 1 |
+| [Locking hubs and part-time 4WD operation](reference/locking-hubs-and-part-time-4wd-operation.md) |  | [Unverified] | 1 |
 | [Nissan Front Crossmember Part Source](reference/nissan-front-crossmember-part-source.md) |  | [Unverified] | 1 |
 | [Nissan Skyline radiator interchangeability](reference/nissan-skyline-radiator-interchangeability.md) |  | [Unverified] | 1 |
-| [Part sources and vendors](reference/part-sources.md) |  | [Unverified] | 2 |
-| [Parts diagrams](reference/parts-diagrams.md) |  | community-consensus | 3 |
+| [Oil pan gasket replacement](reference/oil-pan-gasket-replacement.md) |  | [Unverified] | 1 |
+| [Overhead console and map light installation](reference/overhead-console-and-map-light-installation.md) |  | [Unverified] | 1 |
+| [Part sources and vendors](reference/part-sources.md) |  | [Unverified] | 10 |
+| [Parts diagrams](reference/parts-diagrams.md) |  | community-consensus | 18 |
 | [Parts diagrams (Engine Bay)](reference/parts-diagrams-engine-bay.md) |  | [Unverified] | 1 |
 | [Parts diagrams and locations](reference/parts-diagrams-and-locations.md) |  | [Unverified] | 1 |
 | [Plasti-Dip part sources and vendors](reference/plasti-dip-part-sources-and-vendors.md) |  | [Unverified] | 1 |
@@ -477,17 +691,18 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Radiator mounting configuration](reference/radiator-mounting-configuration.md) |  | [Unverified] | 1 |
 | [Radiator width comparison (Stock vs. R34)](reference/radiator-width-comparison-stock-vs-r34.md) |  | [Unverified] | 1 |
 | [Rear axle width considerations for SAS builds](reference/rear-axle-width-considerations-for-sas-builds.md) |  | [Unverified] | 1 |
+| [Rear differential specifications](reference/rear-differential-specifications.md) |  | [Unverified] | 1 |
 | [Rear gear ratios and tire fitment advice](reference/rear-gear-ratios-and-tire-fitment-advice.md) |  | [Unverified] | 1 |
 | [Rear shackle upgrade for suspension travel](reference/rear-shackle-upgrade-for-suspension-travel.md) |  | [Unverified] | 1 |
 | [Rear shock mounting locations for SAS](reference/rear-shock-mounting-locations-for-sas.md) |  | [Unverified] | 1 |
 | [Rear suspension geometry notes for SAS builds](reference/rear-suspension-geometry-notes-for-sas-builds.md) |  | [Unverified] | 1 |
 | [Recall dates and potential unit counts for 2000-2003 Xterra models](reference/recall-dates-and-potential-unit-counts-for-2000-2003-xterra.md) |  | [Unverified] | 1 |
 | [Recovering existing 1st gen leather with new foam](reference/recovering-existing-1st-gen-leather-with-new-foam.md) |  | [Unverified] | 1 |
-| [Reference](reference/reference.md) |  | community-consensus | 10 |
-| [Reference Axle types and gear compatibility](reference/reference-axle-types-and-gear-compatibility.md) |  | community-consensus | 2 |
+| [Reference](reference/reference.md) |  | [Unverified] | 10 |
+| [Reference Axle types and gear compatibility](reference/reference-axle-types-and-gear-compatibility.md) |  | [Unverified] | 2 |
 | [Reference Cost of re-gearing components](reference/reference-cost-of-re-gearing-components.md) |  | [Unverified] | 1 |
 | [Reference Engine noise diagnosis (V6 vs I4)](reference/reference-engine-noise-diagnosis-v6-vs-i4.md) |  | [Unverified] | 1 |
-| [Reference Gear ratios by tire size (General)](reference/reference-gear-ratios-by-tire-size-general.md) |  | community-consensus | 2 |
+| [Reference Gear ratios by tire size (General)](reference/reference-gear-ratios-by-tire-size-general.md) |  | [Unverified] | 3 |
 | [Reference Speedometer correction for tire size changes](reference/reference-speedometer-correction-for-tire-size-changes.md) |  | [Unverified] | 1 |
 | [Reference Stock gear ratios by model year/trim](reference/reference-stock-gear-ratios-by-model-year-trim.md) |  | [Unverified] | 1 |
 | [Reference Torque increase from ring and pinion swap](reference/reference-torque-increase-from-ring-and-pinion-swap.md) |  | [Unverified] | 1 |
@@ -509,10 +724,13 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Rockford Fosgate R165S speaker specs](reference/rockford-fosgate-r165s-speaker-specs.md) |  | [Unverified] | 1 |
 | [Saddle soap application method](reference/saddle-soap-application-method.md) |  | [Unverified] | 1 |
 | [Seat and dash deep conditioning technique](reference/seat-and-dash-deep-conditioning-technique.md) |  | [Unverified] | 1 |
+| [Shocks and bump stops](reference/shocks-and-bump-stops.md) |  | [Unverified] | 1 |
 | [Solid axle height variations and tire fitment](reference/solid-axle-height-variations-and-tire-fitment.md) |  | [Unverified] | 1 |
 | [Solid axle operating rules and quirks](reference/solid-axle-operating-rules-and-quirks.md) |  | [Unverified] | 1 |
+| [Solid axle swap (SAS)](reference/solid-axle-swap-sas.md) |  | [Unverified] | 2 |
 | [Solid axle width specifications](reference/solid-axle-width-specifications.md) |  | [Unverified] | 1 |
-| Specifications by model year |  | not-started | 0 |
+| [Spark plugs and wires](reference/spark-plugs-and-wires.md) |  | [Unverified] | 1 |
+| [Specifications by model year](reference/specs-by-year.md) |  | [Unverified] | 20 |
 | [Steering component locations and functions](reference/steering-component-locations-and-functions.md) |  | [Unverified] | 1 |
 | [Steering system options: Individual vs. Complete Kit](reference/steering-system-options-individual-vs-complete-kit.md) |  | [Unverified] | 1 |
 | [Steering wheel and gear shift leather condition symptoms](reference/steering-wheel-and-gear-shift-leather-condition-symptoms.md) |  | [Unverified] | 1 |
@@ -522,6 +740,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [SWR meter accuracy and tuning expectations](reference/swr-meter-accuracy-and-tuning-expectations.md) |  | [Unverified] | 1 |
 | [Testing fit seats at a local junkyard first](reference/testing-fit-seats-at-a-local-junkyard-first.md) |  | [Unverified] | 1 |
 | [Thermostat gasket specifications](reference/thermostat-gasket-specifications.md) |  | [Unverified] | 1 |
+| [Timing belt and water pump (VG33E)](reference/timing-belt-and-water-pump-vg33e.md) |  | [Unverified] | 4 |
 | [Timing belt kit price comparison and vendors](reference/timing-belt-kit-price-comparison-and-vendors.md) |  | [Unverified] | 1 |
 | [Tire carrier swing arm wall thickness specs](reference/tire-carrier-swing-arm-wall-thickness-specs.md) |  | [Unverified] | 1 |
 | [Tire pressure impact on ride quality](reference/tire-pressure-impact-on-ride-quality.md) |  | [Unverified] | 1 |
@@ -530,7 +749,7 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Tire sizes and fitment considerations](reference/tire-sizes-and-fitment-considerations.md) |  | [Unverified] | 1 |
 | [Tire weight and rolling resistance impact](reference/tire-weight-and-rolling-resistance-impact.md) |  | [Unverified] | 1 |
 | [Tire width and sidewall benefits](reference/tire-width-and-sidewall-benefits.md) |  | [Unverified] | 1 |
-| [Torque specifications](reference/torque-specs.md) |  | community-consensus | 9 |
+| [Torque specifications](reference/torque-specs.md) |  | [Unverified] | 11 |
 | [Torque specifications (Coolant System Pressure)](reference/torque-specifications-coolant-system-pressure.md) |  | [Unverified] | 1 |
 | [Torque specifications (Crankshaft Oil Seal)](reference/torque-specifications-crankshaft-oil-seal.md) |  | [Unverified] | 1 |
 | [Torque specifications (Oil Pan Lip)](reference/torque-specifications-oil-pan-lip.md) |  | [Unverified] | 1 |
@@ -543,17 +762,22 @@ Also in this section: [pending verification](pending_verification.md) (safety va
 | [Torsion bar adjustment hardware part numbers](reference/torsion-bar-adjustment-hardware-part-numbers.md) |  | [Unverified] | 1 |
 | [Torsion bar arm and anchor component names](reference/torsion-bar-arm-and-anchor-component-names.md) |  | [Unverified] | 1 |
 | [Torsion Bar Considerations for 4WD Swap](reference/torsion-bar-considerations-for-4wd-swap.md) |  | [Unverified] | 1 |
-| [Torsion bars and front ride height](reference/torsion-bars-and-front-ride-height.md) |  | [Unverified] | 1 |
+| [Torsion bars and front ride height](reference/torsion-bars-and-front-ride-height.md) |  | [Unverified] | 4 |
 | [Towing capacity notes](reference/towing-capacity-notes.md) |  | [Unverified] | 1 |
+| [Trail spares list for D44 front axle](reference/trail-spares-list-for-d44-front-axle.md) |  | [Unverified] | 1 |
+| [Trailer wiring option for 1st gen](reference/trailer-wiring-option-for-1st-gen.md) |  | [Unverified] | 1 |
 | [Transfer case differences by engine type](reference/transfer-case-differences-by-engine-type.md) |  | [Unverified] | 1 |
 | [Transfer case models and spline counts](reference/transfer-case-models-and-spline-counts.md) |  | [Unverified] | 1 |
 | [Transfer case sensor and linkage differences](reference/transfer-case-sensor-and-linkage-differences.md) |  | [Unverified] | 1 |
 | [Transfer Case Wiring Harness Details](reference/transfer-case-wiring-harness-details.md) |  | [Unverified] | 1 |
 | [Transmission cooler setup for automatics](reference/transmission-cooler-setup-for-automatics.md) |  | [Unverified] | 1 |
+| [Transmission coolers and filters](reference/transmission-coolers-and-filters.md) |  | [Unverified] | 1 |
 | [Upper radiator hose sizing for body lift](reference/upper-radiator-hose-sizing-for-body-lift.md) |  | [Unverified] | 1 |
 | [Using early and mid 2000s Altima seats as alternatives](reference/using-early-and-mid-2000s-altima-seats-as-alternatives.md) |  | [Unverified] | 1 |
 | [Using Maxima seats as alternative options](reference/using-maxima-seats-as-alternative-options.md) |  | [Unverified] | 1 |
 | [Valve cover bolt torque specification](reference/valve-cover-bolt-torque-specification.md) |  | [Unverified] | 1 |
+| [Wheel stud and thread engagement specifications](reference/wheel-stud-and-thread-engagement-specifications.md) |  | [Unverified] | 1 |
 | [Wheelskins.com leather wheel covers](reference/wheelskins-com-leather-wheel-covers.md) |  | [Unverified] | 1 |
 | [Wider chain transfer case sourcing](reference/wider-chain-transfer-case-sourcing.md) |  | [Unverified] | 1 |
-| [Xterra and Frontier parts interchange](reference/interchange.md) |  | community-consensus | 4 |
+| [Wiring harness location and connector type](reference/wiring-harness-location-and-connector-type.md) |  | [Unverified] | 1 |
+| [Xterra and Frontier parts interchange](reference/interchange.md) |  | [Unverified] | 33 |

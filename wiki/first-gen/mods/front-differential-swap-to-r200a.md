@@ -55,5 +55,5 @@ verification:
 
 ## Source attributions
 
-- **t2055**: HPONJUICE, "Front diff swap R180 to R200a, whats needed", 2014-03-01. https://www.xterranation.org/index.php?threads/front-diff-swap-r180-to-r200a-whats-needed.4885/
+- **t2055**: "Front diff swap R180 to R200a, whats needed", 2014-03-01. https://www.xterranation.org/index.php?threads/front-diff-swap-r180-to-r200a-whats-needed.4885/
 

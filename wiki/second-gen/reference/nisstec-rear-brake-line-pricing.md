@@ -17,13 +17,15 @@ tools: []
 parts:
 - name: Nisstec brake line
   oem_part_no: ''
+- name: Nisstec brake line
+  oem_part_no: ''
 sources:
 - t3097
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -41,6 +43,8 @@ verification:
 
 Buy extended Nisstec lines for $89 per pair. [t3097]
 
+Buy extended Nisstec lines for $89 per pair. [t3097]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -49,11 +53,20 @@ Buy extended Nisstec lines for $89 per pair. [t3097]
 
 _Procedure reported by [t3097]._
 
+<details><summary>Alternate procedure [t3097] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Buy extended Nisstec lines for $89 per pair.
+
+</details>
+
 ## Parts
 
+- Nisstec brake line: Rear [t3097]
 - Nisstec brake line: Rear [t3097]
 
 ## Source attributions
 
-- **t3097**: coatimundi01, "Suggestions for new rear brake lines", 2014-03-10. https://www.xterranation.org/index.php?threads/suggestions-for-new-rear-brake-lines.4936/
+- **t3097**: "Suggestions for new rear brake lines", 2014-03-10. https://www.xterranation.org/index.php?threads/suggestions-for-new-rear-brake-lines.4936/
 

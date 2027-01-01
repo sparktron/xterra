@@ -5,10 +5,11 @@ title: '[reference] Parts diagrams'
 generation: first-gen
 category: reference
 applies_to:
-  years: []
-  trims:
+  years:
+  - 2004
+  trims: []
+  engine:
   - Supercharged
-  engine: []
   drivetrain: []
 shared_platform: []
 difficulty: null
@@ -17,20 +18,25 @@ tools: []
 parts: []
 sources:
 - t1089
+- t1167
+- t1394
 - t1419
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
-  partial_fields: []
+  partial_items: 5
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
 
 # [reference] Parts diagrams
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -39,6 +45,10 @@ verification:
 View photos of the RLC bumper mounted on a truck. [t1419]
 
 Refer to the visual guide for a 2004 Xterra with DT headers and custom dual straight pipes. [t1089]
+
+Lists terminal voltages and wire colors for the premium audio system found in the Nissan service manual, distinguishing between speaker inputs and power supply ranges. [t1167]
+
+[Partial] Trace varying wire colors for the 2001 Xterra's front and rear speaker wiring harnesses before cutting. [t1394]
 
 ## Procedure
 
@@ -50,12 +60,33 @@ _Procedure reported by [t1419]._
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Refer to the visual guide for a 2004 Xterra with DT headers and custom dual straight pipes.
 
 </details>
 
+## Specifications
+
+- **Front and Rear Speaker Input Voltage**: 5V-7.5V [t1167] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Ignition Switch and Battery Input Voltage**: 10.8V-15.6V [t1167] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+
+## Tips & gotchas
+
+- Wire colors may vary even within the same model year; trace wires before cutting. [t1394]
+- Harness #1 covers power and front speakers while Harness #2 covers rear speakers. [t1394]
+
+## Diagrams (links only)
+
+- http://i1125.photobucket.com/albums/l589/Off2ski/AV16_Voltagetable.jpg [t1167]
+- http://i1125.photobucket.com/albums/l589/Off2ski/Diagram_WITHAUDIOAMP.jpg [t1167]
+
 ## Source attributions
 
-- **t1089**: KChurch86, "1st Gen. Exhaust options", 2012-01-15. https://www.xterranation.org/index.php?threads/1st-gen-exhaust-options.755/
-- **t1419**: Pancake81, "RLC Bumper Questions", 2014-06-10. https://www.xterranation.org/index.php?threads/rlc-bumper-questions.5481/
+- **t1089**: "1st Gen. Exhaust options", 2012-01-15. https://www.xterranation.org/index.php?threads/1st-gen-exhaust-options.755/
+- **t1167**: "04. Rockford Fosgate amplifier input voltage range.", 2015-01-29. https://www.xterranation.org/index.php?threads/04-rockford-fosgate-amplifier-input-voltage-range.6441/
+- **t1394**: "Radio help", 2021-01-07. https://www.xterranation.org/index.php?threads/radio-help.9864/
+- **t1419**: "RLC Bumper Questions", 2014-06-10. https://www.xterranation.org/index.php?threads/rlc-bumper-questions.5481/
 

@@ -51,5 +51,5 @@ _Procedure reported by [t479]._
 
 ## Source attributions
 
-- **t479**: xyoverland, "How To: Rago Fab Ditch Light Bracket Install - 2nd Gen Xterra", 2021-02-20. https://www.xterranation.org/index.php?threads/how-to-rago-fab-ditch-light-bracket-install-2nd-gen-xterra.9917/
+- **t479**: "How To: Rago Fab Ditch Light Bracket Install - 2nd Gen Xterra", 2021-02-20. https://www.xterranation.org/index.php?threads/how-to-rago-fab-ditch-light-bracket-install-2nd-gen-xterra.9917/
 

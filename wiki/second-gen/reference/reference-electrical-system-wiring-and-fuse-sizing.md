@@ -24,7 +24,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -45,12 +45,6 @@ Calculate current and resistance, then select wire gauge and fuses to limit volt
 
 ## Specifications
 
-- **Current draw for two 55W lamps**: ~10A [t4] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Equivalent size for four wires of 14AWG**: 8AWG [t4] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Main fuse rating (example)**: 60A [t4] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Target voltage drop**: 1 volt or less [t4] ([Unverified] single report)
   - Comparison: owner-reported value.
 

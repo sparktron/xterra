@@ -53,5 +53,5 @@ _Procedure reported by [t1419]._
 
 ## Source attributions
 
-- **t1419**: Pancake81, "RLC Bumper Questions", 2014-06-10. https://www.xterranation.org/index.php?threads/rlc-bumper-questions.5481/
+- **t1419**: "RLC Bumper Questions", 2014-06-10. https://www.xterranation.org/index.php?threads/rlc-bumper-questions.5481/
 

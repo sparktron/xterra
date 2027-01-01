@@ -23,7 +23,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -49,5 +49,5 @@ _Procedure reported by [t1144]._
 
 ## Source attributions
 
-- **t1144**: Nd4SpdSe, "How To: 00-04 Xterra P/S Bypass + Electric P/S Install", 2018-06-21. https://www.xterranation.org/index.php?threads/how-to-00-04-xterra-p-s-bypass-electric-p-s-install.8466/
+- **t1144**: "How To: 00-04 Xterra P/S Bypass + Electric P/S Install", 2018-06-21. https://www.xterranation.org/index.php?threads/how-to-00-04-xterra-p-s-bypass-electric-p-s-install.8466/
 

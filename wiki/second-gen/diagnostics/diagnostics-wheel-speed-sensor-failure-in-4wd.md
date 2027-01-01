@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -54,7 +54,7 @@ _Procedure reported by [t274]. Photos of this job are in the source: <https://ww
 ## Diagrams (links only)
 
 - https://www.xterranation.org/data/attachments/10/10563-ac434625f0bf340111666d566f733e91.jpg [t274]
-- https://www.xterranation.org/data/attachments/10/10564-b16cf857ffd5238de4d17d2ab0b1fee0.jpg [t274]
+- [Partial] https://www.xterranation.org/data/attachments/10/10564-b16cf857ffd5238de4d17d2ab0b1fee0.jpg [t274]
 
 ## Source attributions
 

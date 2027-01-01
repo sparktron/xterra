@@ -23,7 +23,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -47,12 +47,7 @@ verification:
 
 _Procedure reported by [t706]._
 
-## Diagrams (links only)
-
-- https://www.xterranation.org/data/attachments/14/14003-c1c90d5026c33fb842228584d746ce70.jpg [t706]
-- https://www.xterranation.org/data/attachments/14/14004-add278d68d340972ff06e2537d2c3ee0.jpg [t706]
-
 ## Source attributions
 
-- **t706**: xyoverland, "Puddle Lights/rock Lights Install Locations", 2020-07-29. https://www.xterranation.org/index.php?threads/puddle-lights-rock-lights-install-locations.9619/
+- **t706**: "Puddle Lights/rock Lights Install Locations", 2020-07-29. https://www.xterranation.org/index.php?threads/puddle-lights-rock-lights-install-locations.9619/
 

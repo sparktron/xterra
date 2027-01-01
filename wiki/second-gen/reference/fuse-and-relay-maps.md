@@ -6,7 +6,8 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims: []
+  trims:
+  - X
   engine: []
   drivetrain: []
 shared_platform: []
@@ -16,14 +17,26 @@ tools: []
 parts:
 - name: Fuse
   oem_part_no: ''
+- name: Fuse No. 1
+  oem_part_no: ''
+- name: Fuse No. 18
+  oem_part_no: ''
+- name: Fuse No. 25
+  oem_part_no: ''
+- name: Fuse No. 4
+  oem_part_no: ''
+- name: Fusible link g
+  oem_part_no: ''
 sources:
 - t274
+- t718
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 7
-  partial_fields: []
+  partial_items: 13
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -48,6 +61,8 @@ verification:
 
 [Partial] Remove the wheel speed sensor fuse and drive to see if the 4WD light stays on. [t274]
 
+Lists the specific fuses, fusible links, and their amperage that supply power to the dome light system under different ignition switch positions. [t718]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -59,12 +74,16 @@ _Procedure reported by [t274]._
 
 <details><summary>Alternate procedure [t274] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the specified wheel speed sensor fuse.
 2. [Partial] Drive the vehicle for approximately 10 miles to allow system codes to trigger.
 
 </details>
 
 <details><summary>Alternate procedure [t274] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the wheel speed sensor fuse.
 2. [Partial] Drive normally to observe cluster behavior changes.
@@ -73,12 +92,16 @@ _Procedure reported by [t274]._
 
 <details><summary>Alternate procedure [t274] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the wheel speed sensor fuse.
 2. [Partial] Observe brake light behavior while driving.
 
 </details>
 
 <details><summary>Alternate procedure [t274] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the wheel speed sensor fuse.
 2. Drive to observe cluster lighting changes.
@@ -88,6 +111,11 @@ _Procedure reported by [t274]._
 ## Parts
 
 - Fuse [t274]
+- Fuse No. 1 [t718]
+- Fuse No. 18 [t718]
+- Fuse No. 25 [t718]
+- Fuse No. 4 [t718]
+- Fusible link g [t718]
 
 ## Specifications
 
@@ -104,8 +132,12 @@ _Procedure reported by [t274]._
 - Look for a 4WD display in the cluster that disappears when fused out. [t274]
 - The brake light may remain illuminated continuously when running without the fuse in place. [t274]
 - The 4WD light will stay on while driving without the fuse installed. [t274]
+- Power is supplied at all times through Fuse No. 25, Fuse No. 18, and Fusible link g. [t718]
+- With ignition in ACC or ON position, power is supplied through Fuse No. 4. [t718]
+- With ignition in ON or START position, power is supplied through Fuse No. 1. [t718]
 
 ## Source attributions
 
-- **t274**: maillet282, "How To: 4x4 with faulty Wheel speed sensor", 2019-10-28. https://www.xterranation.org/index.php?threads/how-to-4x4-with-faulty-wheel-speed-sensor.9171/
+- **t274**: "How To: 4x4 with faulty Wheel speed sensor", 2019-10-28. https://www.xterranation.org/index.php?threads/how-to-4x4-with-faulty-wheel-speed-sensor.9171/
+- **t718**: "Dome Light Issue", 2019-12-06. https://www.xterranation.org/index.php?threads/dome-light-issue.9244/
 

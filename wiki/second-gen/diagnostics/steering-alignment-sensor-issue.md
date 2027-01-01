@@ -23,7 +23,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -48,5 +48,5 @@ _Procedure reported by [t297]._
 
 ## Source attributions
 
-- **t297**: xterradad, "Vdc and slip light", 2012-08-29. https://www.xterranation.org/index.php?threads/vdc-and-slip-light.2172/
+- **t297**: "Vdc and slip light", 2012-08-29. https://www.xterranation.org/index.php?threads/vdc-and-slip-light.2172/
 

@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - S
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -24,7 +23,7 @@ verification:
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -54,5 +53,5 @@ _Procedure reported by [t559]._
 
 ## Source attributions
 
-- **t559**: TerryD, "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t559**: "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
 

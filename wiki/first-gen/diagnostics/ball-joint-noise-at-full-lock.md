@@ -6,10 +6,10 @@ generation: first-gen
 category: diagnostics
 applies_to:
   years: []
-  trims:
-  - 4x4
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform: []
 difficulty: null
 est_time: null
@@ -22,8 +22,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 1
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
   pending_safety_values: 0
@@ -54,5 +53,5 @@ _Procedure reported by [t2019]._
 
 ## Source attributions
 
-- **t2019**: XTP_Dyer, "What is this? CV Joint?", 2015-03-11. https://www.xterranation.org/index.php?threads/what-is-this-cv-joint.6593/
+- **t2019**: "What is this? CV Joint?", 2015-03-11. https://www.xterranation.org/index.php?threads/what-is-this-cv-joint.6593/
 

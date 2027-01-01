@@ -6,10 +6,10 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - 4x4
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform: []
 difficulty: null
 est_time: null
@@ -22,10 +22,9 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
   pending_safety_values: 0
@@ -56,9 +55,9 @@ _Procedure reported by [t1907]._
 
 ## Tips & gotchas
 
-- Be prepared to remove the entire dash if standard mounting proves difficult. [t1907]
+- Hanging the clutch pedal assembly is a major job, and the poster doubts it can be done without pulling the dash. [t1907]
 
 ## Source attributions
 
-- **t1907**: Dirthouse, "Auto to manual swap?", 2014-08-16. https://www.xterranation.org/index.php?threads/auto-to-manual-swap.5800/
+- **t1907**: "Auto to manual swap?", 2014-08-16. https://www.xterranation.org/index.php?threads/auto-to-manual-swap.5800/
 

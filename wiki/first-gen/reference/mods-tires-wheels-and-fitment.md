@@ -5,25 +5,58 @@ title: '[mods] Tires, wheels and fitment'
 generation: first-gen
 category: reference
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2000
+  - 2002
+  - 2004
+  trims:
+  - S
+  - SE
+  - X
   engine: []
   drivetrain: []
-shared_platform: []
+shared_platform:
+- Frontier
+- Titan
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: Dick Cepek DC-2 Wheels
+  oem_part_no: ''
+- name: Stock tire size
+  oem_part_no: 265/65R17
 sources:
+- t1201
+- t1207
+- t1422
+- t1431
+- t1433
+- t1579
 - t1619
+- t1640
+- t1642
+- t1648
+- t1655
+- t1823
+- t1828
+- t1978
+- t1985
+- t1987
+- t1989
+- t1992
+- t1994
+- t2117
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
-  partial_fields: []
-  unconfirmed_safety_values: 0
-  withheld_items: 3
+  partial_items: 53
+  partial_fields:
+  - applies_to
+  - shared_platform
+  unconfirmed_safety_values: 5
+  withheld_items: 67
   pending_safety_values: 0
 ---
 -->
@@ -32,17 +65,284 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
+
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
 [Partial] Trim the corner around the wheel well to accommodate wider tire clearance. [t1619]
 
+[Partial] First-gen Xterra stock rims feature 5.5" backspacing and +40mm offset, whereas 5.75" backspacing may cause fitment issues. [t1433]
+
+[Partial] Minimum recommended backspacing for first-gen Xterra is 4.25" to prevent inner tire shoulder rubbing on the front fender. [t1433]
+
+[Partial] Select a lug centric wheel spacer sized between 1¼" and 1½", bolt it onto factory studs, apply red loctite to inner nuts, and reduce effective backspacing. [t1433]
+
+Switching from 17-inch to 15-inch rims offers cheaper rubber, more sidewall for airing down, and no significant negative effects on mileage. [t1433]
+
+[Partial] Explains the calculation method for converting rim width and offset into backspacing values to determine tire clearance. [t1994]
+
+Compares the metal cutting needs when switching between 15 and 16-inch rims based on available backspacing options. [t1994]
+
+Identifies alternative wheel dimensions from Ultra Wheel to assess compatibility with larger tires without metal modification. [t1994]
+
+The Cooper Discoverer ST/Maxx LT265/75R16-E tire has an actual diameter specification of 32 inches. [t1640]
+
+Stock wheel backspacing specification for Xterra indicates that wheels with less backspacing than stock require more trimming of the wheel well for larger tires. [t1655]
+
+Add approximately 3/4 inch to the stated tire size when calculating clearance for MTR Kevlar tires. [t1655]
+
+[Partial] Factory wheel specifications for the first-generation Nissan Xterra include a 7-inch width and 5.5-inch backspacing, where less backspacing yields a wider stance. [t1828]
+
+[Partial] Stock height vehicles have a maximum backspacing of 4.75 inches, while those with body lifts and trimmed metal can accommodate lower backspacing like 4 inches. [t1828]
+
+[Partial] Stock 15x7 rims feature 5.5-inch backspacing and a 100mm center bore, while heavier steel wheels offer similar functionality to aluminum. [t1823]
+
+MT tires excel off-road but wear quickly, while AT tires like Goodyear DuraTrac offer better longevity for mixed use. [t1823]
+
+Guidelines suggest a -12mm offset for an 8-inch wide Xterra rim, noting that positive offset narrows stance while negative widens it. [t1823]
+
+[Partial] Steel wheels weigh 31 lbs while Pathy Lego aluminum wheels weigh 21 lbs, with spacers offering an alternative to new rims. [t1823]
+
+This page compares 33-inch tire options and pricing, noting Cooper durability and Duratrac balance while listing prices from $167 to $182. [t1978]
+
+[Partial] Reported durability issues with Dick Cepek DC-2 rims suggest reviewing supplier feedback before purchasing to avoid structural failures. [t1985]
+
+[Partial] Identifies the specific bolt pattern for the first-generation Xterra to determine compatibility with other Nissan vehicles and aftermarket wheels. [t1648]
+
+[Partial] The 2004 Xterra SE stock tire size is 265/65R17 with a 30.5" inch height, noting that backspacing impacts maximum tire size and 2000-2001 models have more restrictive fenders. [t1987]
+
+[Partial] Recommended street tire pressures for 32-33 inch tires on stock rims are 30 lbs for MTR MK2 and 32 lbs for Duratracs. [t1207]
+
+[Partial] The equivalent metric tire size for standard inch-sized 32x11.50x15 tires, with a width of 11.5 inches or about 285 mm, is 285/75/15. [t2117]
+
+[Partial] Center bore measurement for wheel compatibility involves using hubcentric rings if the wheel center bore is larger than the vehicle requirement. [t1201]
+
+This potential fit configuration features 33X12.5R15LT Wrangler MT/R with Kevlar tires on Black Steel Daytona wheels measuring 15 in. x 8 in. with a 6 x 5.5 in. bolt pattern and 4.75 in. backspacing. [t1201]
+
+[Partial] Factory wheels have 5.5 inches backspacing, while those exceeding 5 inches require plastic trimming to prevent rubbing with stock 265/70r16 tires. [t1431]
+
+[Partial] A 16x8 wheel with 0 offset, 6 by 4.5bs bolt pattern, and 106mm center bore requires trimming for an aggressive look. [t1431]
+
+## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Select a lug centric wheel spacer typically sized between 1¼" and 1½".
+2. Bolt the spacer onto the factory lug studs to provide new mounting points further out.
+3. Apply red loctite to the inner lug nuts to prevent them from loosening.
+
+_Procedure reported by [t1433]._
+
+## Parts
+
+- Dick Cepek DC-2 Wheels [t1985]
+- Stock tire size (265/65R17) [t1987]
+
+## Specifications
+
+- **Alternative center bore measurement**: 100.3 [t1201] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing (Stock)**: 5.5" [t1433] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Backspacing for 8-inch Rim at 0 Offset**: 4.5" of BS [t1994] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Black Rock steel wheel weight**: 37 lbs a piece [t1989] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Bolt Pattern**: 6-5.5 [t1994] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Center Bore**: 4.280 [t1994] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Center bore diameter**: 100mm [t1201] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Center bore diameter**: 106mm [t1431] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Center bore size**: 100mm [t1823] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Conversion Factor**: 25.4 mm = 1" [t1994] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Conversion factor for inches to millimeters**: 25.4mm per inch [t1823] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Curb Weight (2004 Xterra)**: 4,075 pounds [t1207] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Dunlop Radial Mud Rover price**: $174 (TireRack.com) [t1978] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Effective Backspacing Reduction Example**: 4.25" [t1433] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Equivalent metric tire size**: 285/75/15 [t2117] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Factory wheel backspacing**: 5.5 inches [t1828, t1431] ([Unverified] not independently corroborated)
+  - Comparison: owner-reported value.
+- **Factory wheel width**: 7 inches [t1828] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Gear alloy wheel weight**: 30 lbs a piece [t1989] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **General Grabber Extreme Traction price**: $167 (Treadepot.com) [t1978] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Goodyear Wrangler Duratrac price**: $175 (TireRack.com) [t1978] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Gross Vehicle Weight Rating**: 5,200 pounds [t1207] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Kumho Road Venture MT price**: $182 (Tirerack.com) [t1978] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Load Index**: 108 [t1207] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Load Range**: C2 [t1207] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Max Pressure**: 35 PSI [t1207] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Maximum backspacing for stock height**: 4.75 inches [t1828] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Minimum Backspacing**: 4.25" [t1433] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Offset**: 13 mm [t1994] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Offset**: 10 mm [t1994] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Offset equivalent for 15x8 rim with 4.75 backspacing**: +6 mm [t1823] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended backspacing for 15x8 rims**: 4.75 inches [t1823] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended inflation pressure for Load Range E**: 35psi [t1992] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended Street Pressure (Duratracs)**: 32 lbs [t1207] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Recommended Street Pressure (MTR MK2)**: 30 lbs [t1207] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spacer Thickness Range**: 1¼" to 1½" [t1433] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Stock 15-inch Nissan wheel weight**: 22 lbs each [t1989] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Stock backspacing**: 5.5 inches [t1823] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Stock Rim Backspacing Limitation**: 4.5 inch backspace [t1994] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Stock tire height equivalent**: 30.5" inches [t1987] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Load Capacity per Tire**: 2205 pounds @ 35 PSI [t1207] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire size and ply rating option**: 285/75/16 [t1992] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire Size Example (17-inch)**: 265/70/17 [t1433] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire width conversion**: 11.5" is about 285 mm [t2117] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Total Physical Width of 16x8 Rim**: 9" wide [t1994] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Weight of 15x8 steel wheel**: 31 lbs [t1823] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Wheel Offset (Stock)**: +40mm [t1433] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+
+## Tips & gotchas
+
+- [Partial] Backspacing of 5.75" is considered too high and may cause fitment issues compared to the stock 5.5". [t1433]
+- Lower backspacing pushes wheels outboard, while higher backspacing tucks them under the wheel well. [t1433]
+- Backspacing below 4.25" is generally not recommended due to potential rubbing issues. [t1433]
+- Lower backspacing causes the inside edge of the tire to stick out further. [t1433]
+- Wheel spacers reduce the effective backspacing of the wheel, pushing the rim outward. [t1433]
+- Using a lower backspacing wheel can compensate for the addition of a spacer to avoid rubbing issues. [t1433]
+- Pathfinder and Titan rims may not fit over the front hubs of the Xterra, especially if Warn hubs are installed. [t1433]
+- Using wheel spacers can allow Pathfinder or Titan rims to fit on vehicles with automatic locking hubs. [t1433]
+- Switching from 17-inch to 15-inch rims offers cheaper rubber and more sidewall for airing down. [t1433]
+- There are no significant negative effects on mileage when running 15-inch over 17-inch rims. [t1433]
+- A positive offset moves the hub face to the curb side, increasing backspacing and tucking the tire further into the fender. [t1994]
+- Less backspacing causes rims to stick out more, requiring tires to swing through a wider arc which may hit obstacles. [t1994]
+- Backspacing is measured from the outside of the flange to the hub face. [t1994]
+- Offset is measured from the center of the rim's width. [t1994]
+- Moving the hub face to the curb side increases backspacing and results in positive offset. [t1994]
+- Switching from 16-inch to 15-inch rims does not inherently require cutting metal if the total tire height remains constant. [t1994]
+- The difference in rim diameter can be compensated by adding sidewall rubber on the tire. [t1994]
+- [Partial] Wheels with less than 5-inch backspacing may require metal cutting to fit 285/75/16 tires compared to stock 4.5-inch setups. [t1994]
+- The Cooper Discoverer ST/Maxx in LT265/75R16-E size has a diameter of 32 inches. [t1640]
+- [Partial] Wheels with less backspacing than stock require more trimming of the wheel well for larger tires. [t1655]
+- Add approximately 3/4 inch to the stated tire size when calculating clearance for MTR Kevlar tires. [t1655]
+- Less backspacing results in a wider stance. [t1828]
+- Wider wheels increase overall track width by half the extra wheel width, assuming the same offset. [t1828]
+- Vehicles with body lifts and trimmed metal can accommodate lower backspacing, such as 4 inches. [t1828]
+- Increasing track width significantly with stock tires often requires fender trimming. [t1828]
+- Wider wheels allow for wider-looking tires but may limit air-down capabilities for off-roading. [t1828]
+- Steel wheels are heavier than aluminum but offer similar functionality. [t1823]
+- [Partial] Stock backspacing of 5.5 inches minimizes the need for trimming metal or plastic to prevent rubbing. [t1823]
+- [Partial] A 15-inch rim offers a larger selection of tires and lower costs compared to 16-inch metric sizes. [t1823]
+- [Partial] Mud Terrain (MT) tires are excellent off-road but wear quickly and can be loud on highways. [t1823]
+- [Partial] All-Terrain (AT) tires like Goodyear DuraTrac or BF Goodrich All-Terrain T/A offer better longevity for mixed highway and light off-road use. [t1823]
+- MTR tires perform well in snow depths over 3 inches but may struggle with only 1 inch of snow. [t1823]
+- Backspacing measures the distance from the mounting surface to the back lip, while offset measures from the center of the wheel. [t1823]
+- Positive offset narrows the stance; negative offset widens it. [t1823]
+- For an 8-inch wide rim on an Xterra, a -12mm offset is suggested for a wider stance. [t1823]
+- Steel wheels add significant weight compared to aluminum, which may result in noticeable power loss. [t1823]
+- Wheel spacers can be used as an alternative to new rims but require quality construction to avoid issues. [t1823]
+- Cooper tires are noted for durability and traction, though they may be slightly louder. [t1978]
+- Duratracs offer a balance of quiet road noise, smooth ride, and long tread life. [t1978]
+- [Partial] Review supplier feedback before purchasing Dick Cepek DC-2 wheels for wheeling applications. [t1985]
+- Titan wheels share the same bolt pattern but may have a center bore that is too small for Xterra hubs. [t1648]
+- Most 6-lug Chevrolet and Toyota wheels are compatible with the first-generation Xterra. [t1648]
+- [Partial] 2000 and 2001 models have different, more restrictive fenders compared to later years. [t1987]
+- Backspacing significantly impacts maximum tire size; factory rims vary in this specification. [t1987]
+- [Unverified value] Calculated optimal street pressure based on load ratio suggests approximately 21 PSI. [t1207]
+- [Partial] [Unverified value] Pressures below 30 PSI may cause excessive bouncing on street surfaces. [t1207]
+- Softer tires like Duratracs may require slightly higher pressure than MTRs for flat contact. [t1207]
+- Load Range C may be sufficient for the Xterra's weight, offering better flexibility compared to heavier sidewalls. [t1992]
+- Over-inflation should be avoided when using Load Range E tires. [t1992]
+- Reinforced beads on Load Range E tires can make seating difficult and require careful handling during installation. [t1992]
+- Metric tires are manufactured for rims measured in inches, such as 15", 16", and 17". [t2117]
+- [Partial] Standard inch-sized tires like 32x11.5/15 are readily available on the market. [t2117]
+- Use hubcentric rings if the wheel center bore is larger than the vehicle requirement. [t1201]
+- Modifying wheels with a smaller center bore requires significant work and may not be practical. [t1201]
+- This configuration is noted as a potential fit for the vehicle. [t1201]
+- [Partial] Wheels with backspacing greater than 5 inches typically require plastic trimming to prevent rubbing. [t1431]
+- Increasing tire or wheel size beyond stock dimensions increases the amount of cutting required. [t1431]
+- Tight clearance may indicate aged leaf springs that have sagged over time. [t1579]
+- Options for restoring height include replacing all components, adding a leaf upgrade or PML, or having springs re-arched. [t1579]
+- Verify the seat angle specification in addition to thread size. [t1642]
+- Avoid purchasing Toyota lug nuts due to differing thread pitch. [t1642]
+- Steel wheels offer greater durability against trail rocks and allow for on-trail dent repairs. [t1989]
+- Alloy wheels are lighter, which benefits fuel economy (MPGs), but they are more prone to cracking under impact. [t1989]
+
+## Common mistakes
+
+- [Partial] Selecting rims with 5.75" backspacing instead of 5.5" can lead to rubbing or fitment problems. [t1433]
+- Using wheels with backspacing lower than 4.25" can result in the inner shoulder of the tire rubbing on the front fender at full lock. [t1433]
+- Assuming 0 mm offset on an 8-inch rim equals 4 inches of backspacing; it actually equals 4.5 inches due to flange width. [t1994]
+- [Partial] Confusing rim width labeling (distance between flanges) with total physical width including flanges. [t1994]
+- Choosing 16-inch rims may limit tire selection and increase costs due to metric sizing pricing. [t1823]
+- Selecting MTR tires primarily for highway driving results in reduced tire life and increased noise. [t1823]
+- Confusing backspacing and offset can lead to incorrect wheel fitment predictions without visual aids or calculations. [t1823]
+- Selecting these rims without checking reviews may lead to structural failures where they come apart. [t1985]
+- Selecting a tire with excessive load capacity for the vehicle weight, which can result in reduced flexibility and increased cost without proportional benefit. [t1992]
+- [Partial] Over-inflating Load Range E tires, potentially compromising ride comfort. [t1992]
+
 ## Diagrams (links only)
 
+- [Partial] http://lib.store.yahoo.net/lib/yhst-95799402655866/backspacing-chart2.gif [t1823]
+- [Partial] http://www.treadepot.com/prodimg/drmr.jpg [t1978]
+- [Partial] http://www.treadepot.com/prodimg/grxt.jpg [t1978]
+- [Partial] http://www.treadepot.com/prodimg/rvmt.jpg [t1978]
+- [Partial] http://www.treadepot.com/prodimg/wdtr.jpg [t1978]
 - https://farm8.staticflickr.com/7449/13899364057_33230288ef_c.jpg [t1619]
 
 ## Source attributions
 
-- **t1619**: Xterraforce, "RLC Welding and Fabrication", 2011-10-31. https://www.xterranation.org/index.php?threads/rlc-welding-and-fabrication.140/
+- **t1201**: "Junkyard wheel shopping", 2022-10-15. https://www.xterranation.org/index.php?threads/junkyard-wheel-shopping.10754/
+- **t1207**: "33x12.50 R15 On 15 X 7 Stock Rim - Tire Pressure Question", 2020-05-18. https://www.xterranation.org/index.php?threads/33x12-50-r15-on-15-x-7-stock-rim-tire-pressure-question.9529/
+- **t1422**: "OK Who has?", 2018-11-08. https://www.xterranation.org/index.php?threads/ok-who-has.8601/
+- **t1431**: "rim and backspacing question", 2016-08-11. https://www.xterranation.org/index.php?threads/rim-and-backspacing-question.7748/
+- **t1433**: "Buying new rims - tire shop says 5.75 back spacing...?", 2016-04-04. https://www.xterranation.org/index.php?threads/buying-new-rims-tire-shop-says-5-75-back-spacing.7609/
+- **t1579**: "Adopt-a-noob", 2018-11-29. https://www.xterranation.org/index.php?threads/adopt-a-noob.8615/
+- **t1619**: "RLC Welding and Fabrication", 2011-10-31. https://www.xterranation.org/index.php?threads/rlc-welding-and-fabrication.140/
+- **t1640**: "Goodyear Duratracs vs Cooper discoverer STT vs Cooper discoverer S/T maxx?", 2015-02-09. https://www.xterranation.org/index.php?threads/goodyear-duratracs-vs-cooper-discoverer-stt-vs-cooper-discoverer-s-t-maxx.6478/
+- **t1642**: "Lug nuts?", 2014-12-24. https://www.xterranation.org/index.php?threads/lug-nuts.6286/
+- **t1648**: "what wheels will fit", 2014-08-11. https://www.xterranation.org/index.php?threads/what-wheels-will-fit.5776/
+- **t1655**: "Trim to fit", 2014-03-07. https://www.xterranation.org/index.php?threads/trim-to-fit.4919/
+- **t1823**: "Picking Rims and Tires", 2014-02-17. https://www.xterranation.org/index.php?threads/picking-rims-and-tires.4835/
+- **t1828**: "Wider over higher.", 2013-04-09. https://www.xterranation.org/index.php?threads/wider-over-higher.3250/
+- **t1978**: "Advice on Rim Dimensions", 2011-11-17. https://www.xterranation.org/index.php?threads/advice-on-rim-dimensions.370/
+- **t1985**: "back spacing question", 2012-02-28. https://www.xterranation.org/index.php?threads/back-spacing-question.1089/
+- **t1987**: "33's on stock 04 X - in progress", 2012-03-19. https://www.xterranation.org/index.php?threads/33s-on-stock-04-x-in-progress.1253/
+- **t1989**: "Steelies vs alloys (which way to go)", 2012-03-05. https://www.xterranation.org/index.php?threads/steelies-vs-alloys-which-way-to-go.1137/
+- **t1992**: "Load Range 'E'", 2012-02-17. https://www.xterranation.org/index.php?threads/load-range-e.1028/
+- **t1994**: "Black Rock Rims???", 2012-01-09. https://www.xterranation.org/index.php?threads/black-rock-rims.722/
+- **t2117**: "Converting Metric Tire sizes to Inches.", 2011-10-28. https://www.xterranation.org/index.php?threads/converting-metric-tire-sizes-to-inches.52/
 

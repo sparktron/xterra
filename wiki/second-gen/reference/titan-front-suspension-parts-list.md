@@ -22,12 +22,12 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -53,8 +53,6 @@ _Procedure reported by [t247]._
 
 ## Specifications
 
-- **Brake Booster Type**: 2004-2006 Titan with VDC [t247] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Front Knuckle Source**: Infiniti QX56 [t247] ([Unverified] single report)
   - Comparison: owner-reported value.
 

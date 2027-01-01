@@ -25,7 +25,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -74,5 +74,5 @@ _Procedure reported by [t337]._
 
 ## Source attributions
 
-- **t337**: Drew, "Oil Catch Can Install!!", 2020-08-10. https://www.xterranation.org/index.php?threads/oil-catch-can-install.9640/
+- **t337**: "Oil Catch Can Install!!", 2020-08-10. https://www.xterranation.org/index.php?threads/oil-catch-can-install.9640/
 

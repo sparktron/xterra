@@ -5,30 +5,78 @@ title: Torsion bars and front ride height
 generation: first-gen
 category: repair
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2001
+  - 2002
+  trims:
+  - X
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform: []
-difficulty: null
+difficulty: 4
 est_time: null
-tools: []
+tools:
+- Jackstands
+- Wrenches
+- Angle finder
+- Angle finder
+- Wrenches
+- Jackstands
+- Wrenches
+- Angle finder
+- Jackstands
+- Wrenches
+- Angle finder
+- Jackstands
+- Wrenches
+- Angle finder
+- Jackstands
+- Wrenches
+- Angle finder
+- Jackstands
+- Wrenches
+- Angle finder
+- Jackstands
+- Wrenches
+- Angle finder
+- Jackstands
+- Wrenches
+- Angle finder
+- Jackstands
+- Wrenches
+- Angle finder
+- Jackstands
+- Wrenches
+- Angle finder
 parts:
 - name: Shocks (Original Length)
   oem_part_no: ''
 - name: Stock Upper Control Arms
   oem_part_no: ''
+- name: Torsion bars (OEM or aftermarket)
+  oem_part_no: ''
 sources:
 - t1138
+- t1593
 - t1849
-confidence: community-consensus
+- t2005
+- t2012
+- t2090
+- t2092
+- t2202
+- t2206
+- t2208
+- t2305
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 8
-  partial_fields: []
+  partial_items: 40
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 33
   pending_safety_values: 0
 ---
 -->
@@ -36,6 +84,8 @@ verification:
 # Torsion bars and front ride height
 
 > **Guide for this job:** [Torsion bars and front ride height](../vehicle/guides/torsion-bars.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -45,26 +95,157 @@ verification:
 
 [Partial] Crawl under the vehicle to locate and adjust torsion bars for front ride height. [t1138]
 
+Removes torsion bars from lower control arms and adjuster anchors to apply anti-seize compound on splines and threads. This procedure ensures full insertion of splined ends and facilitates future adjustments. [t2206]
+
+Describes the re-indexing procedure for torsion bars, used when the adjuster lever is bottomed out or hanging too low relative to the cross member. This process rotates the bar within its anchor to optimize adjustment range. [t2305]
+
+[Partial] Raises the front end by adjusting torsion bar preload to level the vehicle, resulting in improved handling over bumps and potholes. [t2012]
+
+[Partial] Re-index torsion bars using jackstands and wrenches to restore factory tension while ensuring a 1/2" gap on the upper bump stop. [t2092]
+
+[Partial] Set torsion bar adjusters to 40 degrees during re-indexing using an angle finder and wrenches, with the cross member flat surface as 0 degrees. [t2092]
+
+[Partial] Re-index torsion bars using jackstands, wrenches, and an angle finder to verify 1/2" protrusion from the front nut. [t2092]
+
+Re-index torsion bar adjusters using jackstands, wrenches, and an angle finder to achieve a 40° wing angle relative to the cross member. [t2092]
+
+[Partial] Detailed steps for torsion bar re-indexing and lift adjustment use a 0-degree reference point on the cross member flat surface to prevent bottoming out. [t2092]
+
+[Partial] Execute torsion bar re-indexing by setting T-bar adjusters at 40° and verifying a 1/2" gap on the upper bump stop. [t2092]
+
+Re-indexing torsion bars involves holding the adjuster at 40° relative to the cross member's 0° surface while locking the bar into splines without pressure. [t2092]
+
+[Partial] Re-index torsion bars using an angle finder to restore factory tension by setting adjuster wings at 40° and checking for a 1/2" gap on upper bump stops. [t2092]
+
+[Partial] Re-index torsion bars using jackstands, wrenches, and an angle finder set at 40° with a 1/2" upper bump stop gap. [t2092]
+
+[Partial] Re-index torsion bars to reset factory tension by setting adjusters at 40° and maintaining a 1/2" gap on the upper bump stop. [t2092]
+
+[Partial] Re-index torsion bars by setting adjusters at 40° and ensuring a 1/2" gap on the upper bump stop while supporting the truck with jackstands. [t2092]
+
+[Partial] Verify front-to-rear step height exceeds 1.5 inches and rotate torsion bars to correct excessive front sag. [t2208]
+
+[Partial] Re-index torsion bars to align angles and restore lift by positioning the anchor arm above the cross member and keeping Lower Control Arms at the same angle. [t2005]
+
+## Symptoms / When you need this
+
+- Torsion bars lose rotational resistance and sag over time [t2092]
+- Adjuster bottoms out on the cross member preventing further tightening [t2092]
+- Need to reset torsion bars to factory tension before applying lift [t2092]
+- Torsion bars sag and adjusters bottom out [t2092]
+- [Partial] Insufficient protrusion of torsion bar past front nut [t2092]
+- Adjusters bottom out on cross member [t2092]
+- Loss of rotational resistance in torsion bars [t2092]
+- Torsion bars sag over time [t2092]
+- Adjusters cannot be tightened further due to bottoming out [t2092]
+- Torsion bars lose tension and sag [t2092]
+- Adjusters reach maximum tightening limit [t2092]
+- Torsion bars sag and lose rotational resistance [t2092]
+- Adjusters bottom out preventing further lift [t2092]
+- Torsion bars sag over time [t2092]
+- Adjusters bottom out on cross member [t2092]
+- Torsion bars lose rotational resistance [t2092]
+- [Partial] Adjusters cannot be tightened further [t2092]
+- Torsion bars sag and lose tension [t2092]
+- Adjusters bottom out on cross member [t2092]
+- Torsion bars lose rotational resistance over time [t2092]
+- Adjusters bottom out preventing further tightening [t2092]
+- Torsion bars at different angles [t2005]
+- Passenger side adjuster maxed out [t2005]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Spray all under-vehicle components with PB Blaster at least one week before starting the job.
+2. Repeat spraying daily or every other day to dissolve rust welds on splined and threaded parts.
+3. Remove torsion bars from both the lower control arm (LCA) and adjuster anchors.
+4. Apply anti-seize compound generously to the splined ends of the bars.
+5. Apply anti-seize compound to the threads of the adjuster bolts.
+6. Mark each bar with a sharpie to indicate front/rear orientation and driver/passenger side origin.
+7. Reinstall the bars ensuring splined ends are fully inserted into their respective anchors.
+8. Rotate the bar using the adjuster anchor located in the cross member under the front seats to raise ride height.
+
+_Procedure reported by [t2206]._
+
+<details><summary>Alternate procedure [t2305] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Remove the adjuster bolt.
+2. [Partial] Remove the torsion bar from at least one of the anchors.
+3. [Partial] Rotate the bar's position in the anchor either direction by typically 1-4 splines.
+4. [Partial] Reinstall the torsion bar and adjuster bolt.
+
+</details>
+
+<details><summary>Alternate procedure [t1849] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Ensure you can use your stock upper control arms for the procedure.
 2. Note that using original length shocks may limit suspension travel.
 
-_Procedure reported by [t1849]._
+</details>
 
 <details><summary>Alternate procedure [t1138] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Crawl under the vehicle to locate a long bolt sticking upward toward the body on each side of the crossmember.
 2. [Partial] Loosen the lock nut while lifting the front of the truck to prevent stripping the adjustment bolt.
 
 </details>
 
+## Tools
+
+- Jackstands [t2092]
+- Wrenches [t2092]
+- Angle finder [t2092]
+- Angle finder [t2092]
+- Wrenches [t2092]
+- Jackstands [t2092]
+- Wrenches [t2092]
+- Angle finder [t2092]
+- Jackstands [t2092]
+- Wrenches [t2092]
+- Angle finder [t2092]
+- Jackstands [t2092]
+- Wrenches [t2092]
+- Angle finder [t2092]
+- Jackstands [t2092]
+- Wrenches [t2092]
+- Angle finder [t2092]
+- Jackstands [t2092]
+- Wrenches [t2092]
+- Angle finder [t2092]
+- Jackstands [t2092]
+- Wrenches [t2092]
+- Angle finder [t2092]
+- Jackstands [t2092]
+- Wrenches [t2092]
+- Angle finder [t2092]
+- Jackstands [t2092]
+- Wrenches [t2092]
+- Angle finder [t2092]
+- Jackstands [t2092]
+- Wrenches [t2092]
+- Angle finder [t2092]
+
 ## Parts
 
 - [Partial] Shocks, Original Length: Usable but may limit travel [t1849]
 - [Partial] Stock Upper Control Arms: Optional but usable [t1849]
+- Torsion bars, OEM or aftermarket [t2005]
+
+## Specifications
+
+- **Alternative UCA gap for low profile stops**: 1 inch [t2202] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Bump stop gap for factory stops**: 1/2 inch [t2202] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Maximum acceptable rake**: 1 - 1.5" [t2208] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -73,13 +254,72 @@ _Procedure reported by [t1849]._
 - [Partial] Lift the vehicle off the ground before adjusting so you can check height easily by setting it back down repeatedly. [t1138]
 - Apply oil and use a wire brush on rusted bolts beforehand for easier movement. [t1138]
 - Use an air or cordless ratchet to remove the bolt if necessary, but switch to a breaker bar when tightening. [t1138]
+- The torsion bar acts as a twisting spring that supports the truck's front end weight. [t2206]
+- Rotating the bar pushes the lower control arm down, raising the vehicle without increasing load pressure. [t2206]
+- Proper preparation with PB Blaster can reduce installation time from an all-day job to approximately 1.5 hours. [t2206]
+- [Partial] If bars are unmarked, inspect ends for stamped arrows or tape decals indicating direction of twist. [t2206]
+- Use re-indexing when the gap is greater than 0.5 inches and the adjuster lever cannot go further due to cross member depth. [t2305]
+- [Partial] With low profile bump stops, a gap smaller than the standard recommendation is acceptable but may affect camber. [t2202]
+- Lowering the rear suspension will pivot the front nose upward due to lever action. [t2202]
+- Adjusting preload changes the suspension's down travel and up travel characteristics. [t2012]
+- [Partial] Gabriel brand shocks are noted as a viable option for this application. [t2012]
+- Avoid heating the anchors as high temperatures weaken the steel and can lead to future failure. [t2090]
+- Corrosion significantly increases the difficulty of separating splined components with low tolerances. [t2090]
+- Ensure 1/2" of gap remains on the upper bump stop to allow for suspension down travel. [t2092]
+- Actual lift height may vary; a full 1 1/2" lift is not guaranteed after re-indexing. [t2092]
+- The flat surface of the cross member is considered 0 degrees. [t2092]
+- Tightening the bolt lifts the adjuster, creating rotational force on the lower control arm. [t2092]
+- Re-indexing sets bars back to factory tension relative to splines. [t2092]
+- [Partial] Check for 1/2" protrusion from the front nut as an indicator of bar position. [t2092]
+- The wing of the adjuster should be at a 40Â° angle relative to the cross member. [t2092]
+- Maintain no pressure on the adjuster while locking the bar into splines. [t2092]
+- The cross member flat surface is the 0-degree reference point. [t2092]
+- Tightening the bolt transfers downward force to lift the truck. [t2092]
+- Set T-bar adjusters at 40Â° when starting threads to return to factory settings. [t2092]
+- Verify 1/2" gap on upper bump stop for suspension down travel. [t2092]
+- Hold adjuster at 40Â° relative to the cross member's 0Â° surface. [t2092]
+- Ensure no pressure on the adjuster while locking bar into splines. [t2092]
+- Set adjuster wing at 40Â° relative to the cross member. [t2092]
+- [Partial] Check for 1/2" gap on upper bump stop after adjustment. [t2092]
+- Use angle finder to set adjuster at 40Â° inside the cross member slot. [t2092]
+- Ensure 1/2" gap on upper bump stop for suspension travel. [t2092]
+- Set adjuster at 40Â° relative to the cross member's flat surface. [t2092]
+- Maintain 1/2" gap on upper bump stop for down travel. [t2092]
+- Set T-bar adjusters at 40Â° when starting threads. [t2092]
+- Ensure 1/2" gap on upper bump stop for suspension down travel. [t2092]
+- The X trim features built-in adjusters specifically for torsion bar height adjustment. [t2208]
+- Rear sag on a 2001 model may require additional solutions like Add-A-Leaf or longer rear shackles, as no adjuster exists for the rear. [t2208]
+- The stamped end must face forward, not toward the rear cross member anchor. [t1593]
+- Ensure the anchor arm is positioned above the cross member to prevent bending from contact. [t2005]
+- Keep Lower Control Arms (LCAs) at the same angle on both sides to ensure the truck sits evenly. [t2005]
 
 ## Common mistakes
 
 - [Partial] Stripping the long adjustment bolt by using too much impact force without lifting the vehicle first, [t1138]
+- [Partial] Failing to mark bar orientation before removal can lead to incorrect reinstallation and handling issues. [t2206]
+- Skipping the pre-treatment with PB Blaster may result in stripped bolts and difficult rust weld breakage. [t2206]
+- Leaving adjuster ends buried or sticking out incorrectly requires disassembly and rework. [t2206]
+- Failing to rotate the bar can prevent the adjuster from reaching desired ride heights if it is bottomed out or hanging below the cross member. [t2305]
+- Setting the torsion bar gap too small (e.g., 1/2 inch) when using low profile bump stops, leading to positive camber and tire edge wear. [t2202]
+- Failing to account for the difference in height between OEM and aftermarket bump stops when setting reference points. [t2202]
+- Heating the torsion bar anchors red hot, which compromises structural integrity. [t2090]
+- Failing to prop the truck on jackstands before removing torsion bars, as nothing holds the vehicle up once bars are removed. [t2092]
+- [Partial] Not verifying bolt protrusion before deciding to re-index. [t2092]
+- [Partial] Not propping truck on jackstands before removing torsion bars. [t2092]
+- [Partial] Installing bars backwards with marks facing the rear anchor results in incorrect alignment direction. [t1593]
+- [Partial] Allowing the anchor arm to hit components below the cross member, causing bends. [t2005]
 
 ## Source attributions
 
-- **t1138**: Huskerguy84, "Leaning body question", 2025-03-26. https://www.xterranation.org/index.php?threads/leaning-body-question.11329/
-- **t1849**: robcarync, "How To:  Re-Index Your Torsion Bars", 2013-01-14. https://www.xterranation.org/index.php?threads/how-to-re-index-your-torsion-bars.2813/
+- **t1138**: "Leaning body question", 2025-03-26. https://www.xterranation.org/index.php?threads/leaning-body-question.11329/
+- **t1593**: Gen X, "Torsion Bars", 2018-10-28. https://www.xterranation.org/index.php?threads/torsion-bars.8592/
+- **t1849**: "How To:  Re-Index Your Torsion Bars", 2013-01-14. https://www.xterranation.org/index.php?threads/how-to-re-index-your-torsion-bars.2813/
+- **t2005**: "T bars worn out???", 2016-03-28. https://www.xterranation.org/index.php?threads/t-bars-worn-out.7598/
+- **t2012**: "PML improves ride ?", 2016-01-25. https://www.xterranation.org/index.php?threads/pml-improves-ride.7468/
+- **t2090**: "Rear torsion bar anchor removal", 2015-08-12. https://www.xterranation.org/index.php?threads/rear-torsion-bar-anchor-removal.7119/
+- **t2092**: "Pml. Can I still?", 2015-08-11. https://www.xterranation.org/index.php?threads/pml-can-i-still.7117/
+- **t2202**: "Removing leafs", 2015-05-23. https://www.xterranation.org/index.php?threads/removing-leafs.6893/
+- **t2206**: "3 leaf AAL question", 2015-04-28. https://www.xterranation.org/index.php?threads/3-leaf-aal-question.6804/
+- **t2208**: "TBar newbie", 2015-04-24. https://www.xterranation.org/index.php?threads/tbar-newbie.6786/
+- **t2305**: ".5" bump stop gap at stock ride height", 2014-12-22. https://www.xterranation.org/index.php?threads/5-bump-stop-gap-at-stock-ride-height.6279/
 

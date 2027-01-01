@@ -17,19 +17,21 @@ parts: []
 sources:
 - t69
 - t923
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
 
 # Reference Part sources and vendors
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -51,11 +53,9 @@ _Procedure reported by [t69]._
 
 - **Denso Part Number**: 234-9038 [t69] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Rough Country Warranty duration**: 3 year [t923] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 
-- **t69**: mantiss, "Annoying P0133 O2 Sensor (B1S1) Circuit Slow Response Code", 2024-02-23. https://www.xterranation.org/index.php?threads/annoying-p0133-o2-sensor-b1s1-circuit-slow-response-code.11136/
-- **t923**: RioDeColumbia, "LED cube light difference?", 2015-07-26. https://www.xterranation.org/index.php?threads/led-cube-light-difference.7070/
+- **t69**: "Annoying P0133 O2 Sensor (B1S1) Circuit Slow Response Code", 2024-02-23. https://www.xterranation.org/index.php?threads/annoying-p0133-o2-sensor-b1s1-circuit-slow-response-code.11136/
+- **t923**: "LED cube light difference?", 2015-07-26. https://www.xterranation.org/index.php?threads/led-cube-light-difference.7070/
 

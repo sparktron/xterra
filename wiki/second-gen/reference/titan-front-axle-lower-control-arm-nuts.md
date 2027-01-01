@@ -27,7 +27,7 @@ verification:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -51,13 +51,6 @@ Secure the upper control arms with specific hex nuts using part number 08918-644
 1. [Partial] Fasten the lower control arms using specific washers and nuts.
 
 _Procedure reported by [t247]._
-
-## Specifications
-
-- **Lower Arm Washer Part Number**: 54559-1Z600 [t247] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Upper Arm Nut Part Number**: 08918-6441A [t247] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 

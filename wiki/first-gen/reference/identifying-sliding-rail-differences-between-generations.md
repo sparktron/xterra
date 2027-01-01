@@ -10,8 +10,7 @@ applies_to:
   trims: []
   engine: []
   drivetrain: []
-shared_platform:
-- Frontier
+shared_platform: []
 difficulty: null
 est_time: null
 tools: []
@@ -25,7 +24,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -50,5 +49,5 @@ _Procedure reported by [t1222]._
 
 ## Source attributions
 
-- **t1222**: Ddog346, "2nd Gen seat swap to Gen 1", 2014-04-17. https://www.xterranation.org/index.php?threads/2nd-gen-seat-swap-to-gen-1.5171/
+- **t1222**: "2nd Gen seat swap to Gen 1", 2014-04-17. https://www.xterranation.org/index.php?threads/2nd-gen-seat-swap-to-gen-1.5171/
 

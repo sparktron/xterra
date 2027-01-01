@@ -42,5 +42,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t374**: Maxxpags, "Nisstec lift kit", 2022-05-15. https://www.xterranation.org/index.php?threads/nisstec-lift-kit.10622/
+- **t374**: "Nisstec lift kit", 2022-05-15. https://www.xterranation.org/index.php?threads/nisstec-lift-kit.10622/
 

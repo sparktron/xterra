@@ -6,10 +6,10 @@ generation: first-gen
 category: maintenance
 applies_to:
   years: []
-  trims:
-  - 4x4
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform:
 - Frontier
 difficulty: null
@@ -61,5 +61,5 @@ _Procedure reported by [t2019]._
 
 ## Source attributions
 
-- **t2019**: XTP_Dyer, "What is this? CV Joint?", 2015-03-11. https://www.xterranation.org/index.php?threads/what-is-this-cv-joint.6593/
+- **t2019**: "What is this? CV Joint?", 2015-03-11. https://www.xterranation.org/index.php?threads/what-is-this-cv-joint.6593/
 

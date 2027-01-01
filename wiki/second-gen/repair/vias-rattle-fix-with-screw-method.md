@@ -26,7 +26,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -51,5 +51,5 @@ Fix the VIAS rattle using a screw and epoxy. [t30]
 
 ## Source attributions
 
-- **t30**: Fresh Prince, "How-to: VIAS Rattle Fix", 2015-02-15. https://www.thenewx.org/threads/how-to-vias-rattle-fix.181130/
+- **t30**: "How-to: VIAS Rattle Fix", 2015-02-15. https://www.thenewx.org/threads/how-to-vias-rattle-fix.181130/
 

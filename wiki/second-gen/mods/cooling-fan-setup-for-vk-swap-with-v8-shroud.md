@@ -6,8 +6,7 @@ generation: second-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -27,8 +26,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
   pending_safety_values: 0

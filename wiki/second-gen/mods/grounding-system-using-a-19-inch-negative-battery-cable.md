@@ -14,8 +14,6 @@ difficulty: null
 est_time: null
 tools: []
 parts:
-- name: 19" Negative Battery Cable
-  oem_part_no: ''
 - name: Self-Tapping Screw
   oem_part_no: ''
 sources:
@@ -24,10 +22,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -53,10 +51,9 @@ _Procedure reported by [t4]._
 
 ## Parts
 
-- [Partial] 19" Negative Battery Cable [t4]
 - [Partial] Self-Tapping Screw [t4]
 
 ## Source attributions
 
-- **t4**: XJ-TERRA, "-How-to: From the Battery to the Roof Lights and In-between - PBR", 2010-12-26. https://www.thenewx.org/threads/how-to-from-the-battery-to-the-roof-lights-and-in-between-pbr.37578/
+- **t4**: "-How-to: From the Battery to the Roof Lights and In-between - PBR", 2010-12-26. https://www.thenewx.org/threads/how-to-from-the-battery-to-the-roof-lights-and-in-between-pbr.37578/
 

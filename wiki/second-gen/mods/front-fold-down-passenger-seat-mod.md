@@ -54,5 +54,5 @@ _Procedure reported by [t453]._
 
 ## Source attributions
 
-- **t453**: FaroutX, "Front Fold-Down Passenger Seat Mod", 2012-06-28. https://www.xterranation.org/index.php?threads/front-fold-down-passenger-seat-mod.1882/
+- **t453**: "Front Fold-Down Passenger Seat Mod", 2012-06-28. https://www.xterranation.org/index.php?threads/front-fold-down-passenger-seat-mod.1882/
 

@@ -21,11 +21,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 8
   pending_safety_values: 0
 ---
 -->
@@ -57,17 +57,7 @@ _Procedure reported by [t859]._
 
 - Bedline the louver to prevent a shiny appearance. [t859]
 
-## Diagrams (links only)
-
-- http://tapatalk.imageshack.com/v2/14/12/07/5092f39879610072ce70c69fd4403497.jpg [t859]
-- http://tapatalk.imageshack.com/v2/14/12/07/63859fc1028a22519a1b681f5a353b73.jpg [t859]
-- http://tapatalk.imageshack.com/v2/14/12/07/8b6ce4d5e700fde024c0a75844fb9d3f.jpg [t859]
-- http://tapatalk.imageshack.com/v2/14/12/07/a70485948e66e112b64a80269937e946.jpg [t859]
-- http://tapatalk.imageshack.com/v2/14/12/07/cfdd86f41dd2e48887fc659eb49ea1d9.jpg [t859]
-- http://tapatalk.imageshack.com/v2/14/12/07/dd6f273f62b27f809c57ff1bbeb84b91.jpg [t859]
-- http://tapatalk.imageshack.com/v2/14/12/07/f6e69a34f58e6a0b93a165a8ac388e6f.jpg [t859]
-
 ## Source attributions
 
-- **t859**: NoahSki, "Poison Spyder Hood Louver", 2014-12-07. https://www.xterranation.org/index.php?threads/poison-spyder-hood-louver.6224/
+- **t859**: "Poison Spyder Hood Louver", 2014-12-07. https://www.xterranation.org/index.php?threads/poison-spyder-hood-louver.6224/
 

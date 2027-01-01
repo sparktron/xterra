@@ -6,31 +6,40 @@ generation: second-gen
 category: repair
 applies_to:
   years:
-  - 2006
-  trims:
-  - OR
+  - 2014
+  - 2015
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
 difficulty: 3
 est_time: null
-tools: []
+tools:
+- Drilling tools for non-fouler installation
 parts:
 - name: Aftermarket washer fluid kit
+  oem_part_no: ''
+- name: Coolant temp sensor
+  oem_part_no: ''
+- name: Sensor extensions or spark plug non-foulers
   oem_part_no: ''
 sources:
 - t69
 - t77
 - t327
-confidence: community-consensus
+- t496
+- t523
+- t2944
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 6
+  partial_items: 19
   partial_fields:
+  - applies_to
   - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 9
   pending_safety_values: 0
 ---
 -->
@@ -38,6 +47,8 @@ verification:
 # Sensor replacement (cam, crank, O2, MAF)
 
 > **Guide for this job:** [Sensor replacement (cam, crank, O2, MAF)](../vehicle/guides/sensors.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -51,6 +62,21 @@ Replace the rock-hard PCV blowby hose. [t69]
 
 [Partial] Locate, remove, and replace both cam position sensors on the valve covers. [t327]
 
+[Partial] Installs new cam position sensors for both engine banks to address potential timing or performance issues. [t496]
+
+[Partial] Replaces the air/fuel sensor located upstream on engine bank 2 to ensure accurate fuel mixture monitoring. [t496]
+
+[Partial] Replaces the valve assembly solenoids to maintain engine performance and timing accuracy. [t496]
+
+[Partial] Installs new crank angle sensors to improve engine timing and performance monitoring. [t496]
+
+[Partial] A repair procedure involving the extension of oxygen sensor tubes or the installation of spark plug non-foulers inline to prevent premature exposure to exhaust gases and clear P0420/P0430 codes. [t2944]
+
+## Symptoms / When you need this
+
+- Temperature gauge enters hot zone while cruising on highway [t523]
+- Gauge drops at lower speeds with higher RPMs [t523]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -62,12 +88,16 @@ _Procedure reported by [t69]._
 
 <details><summary>Alternate procedure [t77] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Dismantle the entire reservoir unit to access internal components.
 2. [Partial] Check if the float is stuck inside.
 
 </details>
 
 <details><summary>Alternate procedure [t327] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Locate the cam position sensors on the valve covers.
 2. [Partial] Remove and replace both sensors as preventative maintenance while other parts are off.
@@ -76,22 +106,38 @@ _Procedure reported by [t69]._
 
 <details><summary>Alternate procedure [t69] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Replace the rock-hard PCV blowby hose to ensure proper airflow and prevent pressure issues.
 
 </details>
 
+## Tools
+
+- [Partial] Drilling tools for non-fouler installation [t2944]
+
 ## Parts
 
 - [Partial] Aftermarket washer fluid kit [t77]
+- Coolant temp sensor [t523]
+- Sensor extensions or spark plug non-foulers [t2944]
 
 ## Tips & gotchas
 
 - Note that standalone sensors are rare; kits often include the reservoir, pump, and sensor. [t77]
 - Check for small leaks at the back of the passenger side where these sit. [t327]
+- [Partial] Ensure extensions are made of stainless steel for durability if possible. [t2944]
+
+## Common mistakes
+
+- [Partial] Attempting to disconnect the wire without first addressing the lack of hand room around the engine [t523]
 
 ## Source attributions
 
-- **t69**: mantiss, "Annoying P0133 O2 Sensor (B1S1) Circuit Slow Response Code", 2024-02-23. https://www.xterranation.org/index.php?threads/annoying-p0133-o2-sensor-b1s1-circuit-slow-response-code.11136/
-- **t77**: westslope, "Windshield washer fluid level sensor", 2025-04-12. https://www.xterranation.org/index.php?threads/windshield-washer-fluid-level-sensor.11336/
-- **t327**: outback97, "P0301 came back, could use some advice please", 2022-03-21. https://www.xterranation.org/index.php?threads/p0301-came-back-could-use-some-advice-please.10556/
+- **t69**: "Annoying P0133 O2 Sensor (B1S1) Circuit Slow Response Code", 2024-02-23. https://www.xterranation.org/index.php?threads/annoying-p0133-o2-sensor-b1s1-circuit-slow-response-code.11136/
+- **t77**: "Windshield washer fluid level sensor", 2025-04-12. https://www.xterranation.org/index.php?threads/windshield-washer-fluid-level-sensor.11336/
+- **t327**: "P0301 came back, could use some advice please", 2022-03-21. https://www.xterranation.org/index.php?threads/p0301-came-back-could-use-some-advice-please.10556/
+- **t496**: XterraPA, "Evolution Of The Beast", 2020-05-04. https://www.xterranation.org/index.php?threads/evolution-of-the-beast.9504/
+- **t523**: "Temp gauge bouncing", 2017-10-09. https://www.xterranation.org/index.php?threads/temp-gauge-bouncing.8236/
+- **t2944**: "New to me '05, need guru advice", 2016-07-15. https://www.xterranation.org/index.php?threads/new-to-me-05-need-guru-advice.7721/
 

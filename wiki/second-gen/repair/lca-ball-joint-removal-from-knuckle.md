@@ -45,5 +45,5 @@ verification:
 
 ## Source attributions
 
-- **t856**: Rook, "How-to: Siezed Cam Bolt (and LCA) Removal and Reinstallation", 2012-03-14. https://www.xterranation.org/index.php?threads/how-to-siezed-cam-bolt-and-lca-removal-and-reinstallation.1214/
+- **t856**: maillet282, "How-to: Siezed Cam Bolt (and LCA) Removal and Reinstallation", 2012-03-14. https://www.xterranation.org/index.php?threads/how-to-siezed-cam-bolt-and-lca-removal-and-reinstallation.1214/
 

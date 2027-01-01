@@ -5,8 +5,7 @@ title: Rear shock upper bushing lubrication points
 generation: second-gen
 category: reference
 applies_to:
-  years:
-  - 2013
+  years: []
   trims: []
   engine: []
   drivetrain: []
@@ -20,11 +19,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -54,5 +53,5 @@ _Procedure reported by [t141]._
 
 ## Source attributions
 
-- **t141**: Plucky, "This problem is making me crazy...", 2024-08-28. https://www.xterranation.org/index.php?threads/this-problem-is-making-me-crazy.11249/
+- **t141**: "This problem is making me crazy...", 2024-08-28. https://www.xterranation.org/index.php?threads/this-problem-is-making-me-crazy.11249/
 

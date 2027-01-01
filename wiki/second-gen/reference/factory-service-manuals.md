@@ -52,5 +52,5 @@ _Procedure reported by [t74]._
 
 ## Source attributions
 
-- **t74**: JeffPro4x, "Factory Service Manuals", 2020-01-04. https://www.xterranation.org/index.php?threads/factory-service-manuals.9308/
+- **t74**: "Factory Service Manuals", 2020-01-04. https://www.xterranation.org/index.php?threads/factory-service-manuals.9308/
 

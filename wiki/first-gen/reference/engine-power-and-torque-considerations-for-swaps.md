@@ -26,7 +26,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -41,13 +41,6 @@ verification:
 
 Consider that the KA24DE in a 2WD Xterra weighs around 3,500 lbs with a manual transmission. [t1907]
 
-## Specifications
-
-- **KA24DE horsepower**: ~145hp [t1907] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **VG33E horsepower (Gen 1.5)**: 180hp [t1907] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - Consider that the KA24DE in a 2WD Xterra weighs around 3,500 lbs with a manual transmission. [t1907]
@@ -55,5 +48,5 @@ Consider that the KA24DE in a 2WD Xterra weighs around 3,500 lbs with a manual t
 
 ## Source attributions
 
-- **t1907**: Dirthouse, "Auto to manual swap?", 2014-08-16. https://www.xterranation.org/index.php?threads/auto-to-manual-swap.5800/
+- **t1907**: "Auto to manual swap?", 2014-08-16. https://www.xterranation.org/index.php?threads/auto-to-manual-swap.5800/
 

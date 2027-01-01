@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -54,5 +54,5 @@ _Procedure reported by [t261]._
 
 ## Source attributions
 
-- **t261**: Brunnie, "Can It Really Be This Simple?", 2020-01-30. https://www.xterranation.org/index.php?threads/can-it-really-be-this-simple.9359/
+- **t261**: "Can It Really Be This Simple?", 2020-01-30. https://www.xterranation.org/index.php?threads/can-it-really-be-this-simple.9359/
 

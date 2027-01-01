@@ -5,9 +5,9 @@ title: Heater core and A/C problems
 generation: second-gen
 category: repair
 applies_to:
-  years: []
-  trims:
-  - Z1 Offroad
+  years:
+  - 2014
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -18,8 +18,11 @@ tools:
 - Pliers
 - Channellocks
 - File
+- Tire valve core tool
+- Refill bottle with gauge
+- Pliers
 parts:
-- name: 90° PEX Hose (optional)
+- name: Billet short inlet with bleeder valve
   oem_part_no: ''
 - name: Premolded 90-degree hose
   oem_part_no: Dayco 80416
@@ -27,15 +30,18 @@ parts:
   oem_part_no: ''
 sources:
 - t468
+- t480
+- t503
+- t520
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 19
+  partial_items: 26
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 11
   pending_safety_values: 0
 ---
 -->
@@ -51,6 +57,12 @@ verification:
 Remove the plastic tee from the heater hose line closest to the IPDM. [t468]
 
 Install a Z1 Offroad bleeder tee into the heater line assembly. [t468]
+
+[Partial] Replace brittle plastic heater hose ends with Dorman brass fittings using pliers, installing a Billet short inlet with bleeder valve. [t480]
+
+## Symptoms / When you need this
+
+- Brittle plastic heater hose ends [t480]
 
 ## Procedure
 
@@ -79,7 +91,20 @@ Install a Z1 Offroad bleeder tee into the heater line assembly. [t468]
 
 _Procedure reported by [t468]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-replace-plastic-tees-in-heater-lines.8884/>_
 
+<details><summary>Alternate procedure [t520] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Turn the Temp Control Knob to adjust the temperature setting.
+2. Listen for the sound of the blend door actuator moving slightly.
+3. Identify any irregular sounds indicating the mechanism is getting stuck and retrying.
+4. Check if the sound resembles a small, stripped gear.
+
+</details>
+
 <details><summary>Alternate procedure [t468] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a Z1 Offroad bleeder tee into the heater line assembly.
 2. Ensure the plastic clamp on the new tee is secure and not broken.
@@ -92,10 +117,13 @@ _Procedure reported by [t468]. Photos of this job are in the source: <https://ww
 - [Partial] Pliers [t468]
 - [Partial] Channellocks [t468]
 - [Partial] File [t468]
+- Tire valve core tool [t503]
+- Refill bottle with gauge [t503]
+- [Partial] Pliers [t480]
 
 ## Parts
 
-- [Partial] 90° PEX Hose, optional: Usually stocked at auto parts stores for 5/8" lines [t468]
+- [Partial] Billet short inlet with bleeder valve [t480]
 - Premolded 90-degree hose (Dayco 80416) [t468]
 - [Partial] Z1 Offroad Bleeder Tee: Replaces original proprietary piece [t468]
 
@@ -107,9 +135,15 @@ _Procedure reported by [t468]. Photos of this job are in the source: <https://ww
 - [Partial] Draining the system before removing this first piece is optional; expect to lose less than two cups of antifreeze. [t468]
 - Trim the premolded hose so there is enough length on the short end to fit up over the tee's lower fitting and reach back toward the pipe behind the engine. [t468]
 - [Partial] Apply petroleum jelly to fittings during installation for easier seating. [t468]
+- [Partial] Use petroleum jelly on fittings during installation for easier seating. [t468]
 - [Partial] Consider using a vacuum rig to help fill the cooling system if you encounter issues later. [t468]
 - Use a refrigeration flare and swage kit ($30) instead of a double flare kit if needed. [t468]
 - File the fitting to get the proper shape before installation. [t468]
+- A loose valve core can cause a slow leak that is difficult to locate elsewhere in the system. [t503]
+- [Partial] This repair has proven effective for maintaining system performance over long periods. [t503]
+- [Partial] Record a video of the actuator operation to capture the specific sounds for later review or sharing. [t520]
+- Clamp installer tools are difficult to use against the firewall; pliers work well in this space. [t480]
+- A billet short inlet with a bleeder valve simplifies removing air from the cooling system. [t480]
 
 ## Common mistakes
 
@@ -117,16 +151,18 @@ _Procedure reported by [t468]. Photos of this job are in the source: <https://ww
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/8/8775-d2ae0e9ff4122b7753803271a337ed41.jpg] [t468]
-- [image: https://www.xterranation.org/data/attachments/8/8776-f65c0ebb991ae9900ac2e8b63cc76826.jpg] [t468]
-- [image: https://www.xterranation.org/data/attachments/8/8777-a9f79d9f14d2a0ea1c4e07404579fe08.jpg] [t468]
-- [image: https://www.xterranation.org/data/attachments/8/8781-3be215393a986f637c1b7e85e798fe8f.jpg] [t468]
-- [image: https://www.xterranation.org/data/attachments/8/8782-fbacbed406f65509673d53185d506f3f.jpg] [t468]
-- [image: https://www.xterranation.org/data/attachments/8/8785-a01d7e9d56e90564caba0b84aeb4c8bc.jpg] [t468]
-- [image: https://www.xterranation.org/data/attachments/8/8786-2b69c45bde4151b69c8f8204b347a480.jpg] [t468]
-- https://www.xterranation.org/data/attachments/18/18388-66ecaec1689b662ba5e30f8d01905b92.jpg [t468]
+- https://www.xterranation.org/data/attachments/8/8775-d2ae0e9ff4122b7753803271a337ed41.jpg [t468]
+- https://www.xterranation.org/data/attachments/8/8776-f65c0ebb991ae9900ac2e8b63cc76826.jpg [t468]
+- https://www.xterranation.org/data/attachments/8/8777-a9f79d9f14d2a0ea1c4e07404579fe08.jpg [t468]
+- https://www.xterranation.org/data/attachments/8/8781-3be215393a986f637c1b7e85e798fe8f.jpg [t468]
+- https://www.xterranation.org/data/attachments/8/8782-fbacbed406f65509673d53185d506f3f.jpg [t468]
+- https://www.xterranation.org/data/attachments/8/8785-a01d7e9d56e90564caba0b84aeb4c8bc.jpg [t468]
+- https://www.xterranation.org/data/attachments/8/8786-2b69c45bde4151b69c8f8204b347a480.jpg [t468]
 
 ## Source attributions
 
 - **t468**: TerryD, "How To: Replace Plastic Tees in Heater Lines", 2019-08-02. https://www.xterranation.org/index.php?threads/how-to-replace-plastic-tees-in-heater-lines.8884/
+- **t480**: "Brittle plastic heater hose ends", 2021-02-23. https://www.xterranation.org/index.php?threads/brittle-plastic-heater-hose-ends.9922/
+- **t503**: "Half @$$ cold AC", 2019-08-27. https://www.xterranation.org/index.php?threads/half-cold-ac.9030/
+- **t520**: "Heater blows either Hot or Cold, but nothing in between.", 2019-08-27. https://www.xterranation.org/index.php?threads/heater-blows-either-hot-or-cold-but-nothing-in-between.9027/
 

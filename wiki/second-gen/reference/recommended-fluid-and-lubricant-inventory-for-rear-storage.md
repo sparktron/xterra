@@ -25,7 +25,7 @@ verification:
   partial_items: 0
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -33,8 +33,6 @@ verification:
 # Recommended fluid and lubricant inventory for rear storage
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
-
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 ## Summary
 
@@ -47,5 +45,5 @@ Fill an 8-gallon Action Packer #1 with various fluids and lubricants for rear st
 
 ## Source attributions
 
-- **t225**: JeffPro4x, "Rear Storage Area, Tools and Spares", 2021-07-21. https://www.xterranation.org/index.php?threads/rear-storage-area-tools-and-spares.10180/
+- **t225**: "Rear Storage Area, Tools and Spares", 2021-07-21. https://www.xterranation.org/index.php?threads/rear-storage-area-tools-and-spares.10180/
 

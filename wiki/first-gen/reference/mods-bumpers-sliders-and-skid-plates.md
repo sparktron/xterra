@@ -13,17 +13,24 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: Lock washers and flat washers
+  oem_part_no: ''
+- name: Mounting bolts
+  oem_part_no: ''
 sources:
 - t1619
+- t1801
+- t1820
+- t1969
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 19
+  partial_items: 29
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 8
+  withheld_items: 12
   pending_safety_values: 0
 ---
 -->
@@ -56,6 +63,12 @@ Apply a bed liner coating to the bumper for protection. [t1619]
 
 [Partial] Install a front bumper with custom side touches and ensure it fits stock markers. [t1619]
 
+[Partial] Defines the specific bolt grade and metric size required for securing heavy-duty front bumpers to the Xterra frame horns. [t1801]
+
+[Partial] Replace step rail slider mounting bolts with twelve new M10 x 1.25 30mm long Metric Grade 8.8 or 10.9 bolts. [t1969]
+
+[Partial] Mounting hardware specifications for custom skids involve verifying existing hole thread sizes and using U-bolts on the front side of the engine skid. [t1820]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -66,11 +79,15 @@ _Procedure reported by [t1619]._
 
 <details><summary>Alternate procedure [t1619] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a rear bumper designed to match the front's aggressive style.
 
 </details>
 
 <details><summary>Alternate procedure [t1619] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a rear tire carrier system on the bumper.
 
@@ -78,11 +95,15 @@ _Procedure reported by [t1619]._
 
 <details><summary>Alternate procedure [t1619] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Apply a powder coat finish to the bumper for durability.
 
 </details>
 
 <details><summary>Alternate procedure [t1619] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a winch plate as part of the lower mount assembly.
 
@@ -90,15 +111,24 @@ _Procedure reported by [t1619]._
 
 <details><summary>Alternate procedure [t1619] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount a front bumper with integrated light tabs for auxiliary lighting.
 
 </details>
 
 <details><summary>Alternate procedure [t1619] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Apply a bed liner coating to the bumper for protection.
 
 </details>
+
+## Parts
+
+- Lock washers and flat washers: Required for installation [t1969]
+- Mounting bolts: M10 x 1.25 thread pitch, 30mm length [t1969]
 
 ## Tips & gotchas
 
@@ -122,6 +152,12 @@ _Procedure reported by [t1619]._
 - [Partial] Roll the product on instead of brushing it to achieve a smoother, more uniform finish. [t1619]
 - [Partial] Ensure the design accommodates stock side marker lights without modification. [t1619]
 - [Partial] Look for an aggressive look that features holes cut at the front of the bumper. [t1619]
+- Grade 8 bolts correspond to a metric 10.8 fine pitch specification. [t1801]
+- Stock setups may not include all necessary bolts; additional fully threaded grade 8 bolts are often required. [t1801]
+- Always replace with new bolts rather than reusing old ones. [t1969]
+- Metric Grade 8.8 is comparable to SAE Grade 5, while Metric 10.9 is closer to SAE Grade 8. [t1969]
+- [Partial] Verify existing hole thread sizes before drilling new holes. [t1820]
+- Use U-bolts on the front side of the engine skid to secure it to the cross member. [t1820]
 
 ## Diagrams (links only)
 
@@ -129,5 +165,8 @@ _Procedure reported by [t1619]._
 
 ## Source attributions
 
-- **t1619**: Xterraforce, "RLC Welding and Fabrication", 2011-10-31. https://www.xterranation.org/index.php?threads/rlc-welding-and-fabrication.140/
+- **t1619**: "RLC Welding and Fabrication", 2011-10-31. https://www.xterranation.org/index.php?threads/rlc-welding-and-fabrication.140/
+- **t1801**: "Front bumper questions", 2013-11-14. https://www.xterranation.org/index.php?threads/front-bumper-questions.4376/
+- **t1820**: "GEN1 Skids", 2012-06-24. https://www.xterranation.org/index.php?threads/gen1-skids.1857/
+- **t1969**: "Slider bolts", 2012-03-15. https://www.xterranation.org/index.php?threads/slider-bolts.1224/
 

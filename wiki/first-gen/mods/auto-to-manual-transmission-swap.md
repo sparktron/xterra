@@ -35,7 +35,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields:
   - applies_to
@@ -72,5 +72,5 @@ verification:
 
 ## Source attributions
 
-- **t1907**: Dirthouse, "Auto to manual swap?", 2014-08-16. https://www.xterranation.org/index.php?threads/auto-to-manual-swap.5800/
+- **t1907**: "Auto to manual swap?", 2014-08-16. https://www.xterranation.org/index.php?threads/auto-to-manual-swap.5800/
 

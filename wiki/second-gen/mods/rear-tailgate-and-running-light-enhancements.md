@@ -58,5 +58,5 @@ _Procedure reported by [t905]._
 
 ## Source attributions
 
-- **t905**: emtmark, "The big light up", 2015-09-15. https://www.xterranation.org/index.php?threads/the-big-light-up.7187/
+- **t905**: "The big light up", 2015-09-15. https://www.xterranation.org/index.php?threads/the-big-light-up.7187/
 

@@ -64,5 +64,5 @@ _Procedure reported by [t879]._
 
 ## Source attributions
 
-- **t879**: gorillamel, "Posi-traction", 2012-06-14. https://www.xterranation.org/index.php?threads/posi-traction.1798/
+- **t879**: "Posi-traction", 2012-06-14. https://www.xterranation.org/index.php?threads/posi-traction.1798/
 

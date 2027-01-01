@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -53,5 +53,5 @@ _Procedure reported by [t2125]._
 
 ## Source attributions
 
-- **t2125**: robcarync, "How To:  Lokk and Drop Your Front Diff (Front Lokka and Diff Drop Bushings Install)", 2014-01-22. https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/
+- **t2125**: "How To:  Lokk and Drop Your Front Diff (Front Lokka and Diff Drop Bushings Install)", 2014-01-22. https://www.xterranation.org/index.php?threads/how-to-lokk-and-drop-your-front-diff-front-lokka-and-diff-drop-bushings-install.4679/
 

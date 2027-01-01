@@ -6,26 +6,26 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - 4x4
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform: []
 difficulty: null
 est_time: null
 tools: []
 parts: []
 sources:
+- t1748
 - t1997
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
-  partial_fields:
-  - applies_to
+  partial_items: 3
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 6
   pending_safety_values: 0
 ---
 -->
@@ -40,16 +40,16 @@ verification:
 
 [Partial] The Z31 transmission, from an early 90s 300ZX, offers a towing capacity 500 lb lower than the auto. [t1997]
 
-## Specifications
-
-- **Transmission origin**: Z31 (early 90s 300ZX) [t1997] ([Unverified] single report)
-  - Comparison: owner-reported value.
+[Partial] Identifies specific OEM part numbers for the pressure plate, disc, pilot bearing, and release bearing sourced from the Nissan Z32 300ZX twin turbo model. These parts offer slightly higher holding power than the standard Xterra clutch. [t1748]
 
 ## Tips & gotchas
 
 - The Z31 transmission was available in a Twin Turbo spec. [t1997]
+- [Partial] The Z32 twin turbo OEM kit is rated slightly higher than the standard Xterra clutch. [t1748]
+- Third-party options like Spec and Centerforce exist but may have mixed results in Japanese vehicles. [t1748]
 
 ## Source attributions
 
-- **t1997**: mantree, "Clutch change", 2016-07-02. https://www.xterranation.org/index.php?threads/clutch-change.7702/
+- **t1748**: "Clutches", 2015-06-10. https://www.xterranation.org/index.php?threads/clutches.6943/
+- **t1997**: "Clutch change", 2016-07-02. https://www.xterranation.org/index.php?threads/clutch-change.7702/
 

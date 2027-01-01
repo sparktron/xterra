@@ -61,5 +61,5 @@ _Procedure reported by [t1471]._
 
 ## Source attributions
 
-- **t1471**: Roninjiro, "Why so much lift with an SAS", 2012-07-07. https://www.xterranation.org/index.php?threads/why-so-much-lift-with-an-sas.1933/
+- **t1471**: "Why so much lift with an SAS", 2012-07-07. https://www.xterranation.org/index.php?threads/why-so-much-lift-with-an-sas.1933/
 

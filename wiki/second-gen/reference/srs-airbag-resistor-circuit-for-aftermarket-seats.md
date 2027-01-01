@@ -49,5 +49,5 @@ _Procedure reported by [t442]._
 
 ## Source attributions
 
-- **t442**: 05x4x4, "2nd Gen seat brackets", 2014-05-09. https://www.xterranation.org/index.php?threads/2nd-gen-seat-brackets.5299/
+- **t442**: "2nd Gen seat brackets", 2014-05-09. https://www.xterranation.org/index.php?threads/2nd-gen-seat-brackets.5299/
 

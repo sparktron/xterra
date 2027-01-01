@@ -24,21 +24,23 @@ parts: []
 sources:
 - t353
 - t669
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 13
+  partial_items: 14
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 1
-  withheld_items: 4
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
 
 # Rear Differential Types and Gear Ratios
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
@@ -63,6 +65,8 @@ _Procedure reported by [t353]._
 
 <details><summary>Alternate procedure [t353] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Identify the specific gear ratio of your current rear differential.
 
 </details>
@@ -83,8 +87,6 @@ _Procedure reported by [t353]._
   - Comparison: owner-reported value.
 - **Pro-4X Auto M226 ratio**: 3.36 [t353] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Pro-4X Manual M226 ratio**: 3.69 [t353] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -102,6 +104,6 @@ _Procedure reported by [t353]._
 
 ## Source attributions
 
-- **t353**: Stingingfork, "Need Advice on Next Mod - Switching Out a C200K with a M226 Axle Assy.", 2021-02-26. https://www.xterranation.org/index.php?threads/need-advice-on-next-mod-switching-out-a-c200k-with-a-m226-axle-assy.9925/
-- **t669**: jhill15, "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
+- **t353**: "Need Advice on Next Mod - Switching Out a C200K with a M226 Axle Assy.", 2021-02-26. https://www.xterranation.org/index.php?threads/need-advice-on-next-mod-switching-out-a-c200k-with-a-m226-axle-assy.9925/
+- **t669**: "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
 

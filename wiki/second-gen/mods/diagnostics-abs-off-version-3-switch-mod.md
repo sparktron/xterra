@@ -65,5 +65,5 @@ _Procedure reported by [t38]._
 
 ## Source attributions
 
-- **t38**: PhullD, "How-to: ABS Off Version 3", 2015-08-10. https://www.thenewx.org/threads/how-to-abs-off-version-3.231530/
+- **t38**: "How-to: ABS Off Version 3", 2015-08-10. https://www.thenewx.org/threads/how-to-abs-off-version-3.231530/
 

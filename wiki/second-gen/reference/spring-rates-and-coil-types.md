@@ -26,7 +26,7 @@ verification:
   - difficulty
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -39,12 +39,10 @@ verification:
 
 ## Summary
 
-Understand linear springs compress at a constant rate and use 2.5-inch or remote reservoir Titan-length coils for T-swap applications. [t553]
+_No verified summary yet._
 
 ## Specifications
 
-- **Heavy load coil rate (OME)**: ~530 lb/in [t553] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Stock Bilstein spring rate**: ~600 lb/in [t553] ([Unverified] single report)
   - Comparison: owner-reported value.
 
@@ -54,5 +52,5 @@ Understand linear springs compress at a constant rate and use 2.5-inch or remote
 
 ## Source attributions
 
-- **t553**: scoyoc, "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t553**: "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
 

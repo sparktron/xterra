@@ -49,5 +49,5 @@ Screw the clamp onto the roof rack mounting point to secure it. [t940]
 
 ## Source attributions
 
-- **t940**: Macland, "Mini how to: Quick Fists on roof rack", 2013-03-03. https://www.xterranation.org/index.php?threads/mini-how-to-quick-fists-on-roof-rack.3081/
+- **t940**: "Mini how to: Quick Fists on roof rack", 2013-03-03. https://www.xterranation.org/index.php?threads/mini-how-to-quick-fists-on-roof-rack.3081/
 

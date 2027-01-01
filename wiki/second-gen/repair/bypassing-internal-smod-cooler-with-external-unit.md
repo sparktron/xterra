@@ -49,5 +49,5 @@ _Procedure reported by [t648]._
 
 ## Source attributions
 
-- **t648**: X4Life, "differences in radiators in automatic or manual xterra", 2016-03-07. https://www.xterranation.org/index.php?threads/differences-in-radiators-in-automatic-or-manual-xterra.7553/
+- **t648**: "differences in radiators in automatic or manual xterra", 2016-03-07. https://www.xterranation.org/index.php?threads/differences-in-radiators-in-automatic-or-manual-xterra.7553/
 

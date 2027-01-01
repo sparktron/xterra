@@ -6,12 +6,10 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - Frontier
+  trims: []
   engine: []
   drivetrain: []
-shared_platform:
-- Frontier
+shared_platform: []
 difficulty: null
 est_time: null
 tools: []
@@ -25,12 +23,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 5
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -62,5 +59,5 @@ verification:
 
 ## Source attributions
 
-- **t1844**: granitex, "u-joint replacement", 2012-01-20. https://www.xterranation.org/index.php?threads/u-joint-replacement.792/
+- **t1844**: "u-joint replacement", 2012-01-20. https://www.xterranation.org/index.php?threads/u-joint-replacement.792/
 

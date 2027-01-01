@@ -7,8 +7,7 @@ category: diagnostics
 applies_to:
   years:
   - 2011
-  trims:
-  - '55'
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -22,9 +21,8 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_items: 3
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -52,9 +50,9 @@ _Procedure reported by [t667]._
 
 ## Diagrams (links only)
 
-- http://uploads.tapatalk-cdn.com/20170104/58b265342b08d0beed3d6e7983605f9f.png [t667]
+- [Partial] http://uploads.tapatalk-cdn.com/20170104/58b265342b08d0beed3d6e7983605f9f.png [t667]
 
 ## Source attributions
 
-- **t667**: Mungus50, "4WD question", 2017-01-02. https://www.xterranation.org/index.php?threads/4wd-question.7931/
+- **t667**: "4WD question", 2017-01-02. https://www.xterranation.org/index.php?threads/4wd-question.7931/
 

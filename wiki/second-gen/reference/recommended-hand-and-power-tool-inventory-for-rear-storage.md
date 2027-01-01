@@ -24,8 +24,6 @@ parts:
   oem_part_no: ''
 - name: Sawzall
   oem_part_no: ''
-- name: Tool Boxes
-  oem_part_no: ''
 sources:
 - t225
 confidence: '[Unverified]'
@@ -35,7 +33,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -63,7 +61,6 @@ verification:
 - Milwaukee High Torque Impact [t225]
 - Milwaukee Mid Torque Impact [t225]
 - Sawzall [t225]
-- Tool Boxes: Three 22" Rigid boxes [t225]
 
 ## Tips & gotchas
 
@@ -71,5 +68,5 @@ verification:
 
 ## Source attributions
 
-- **t225**: JeffPro4x, "Rear Storage Area, Tools and Spares", 2021-07-21. https://www.xterranation.org/index.php?threads/rear-storage-area-tools-and-spares.10180/
+- **t225**: "Rear Storage Area, Tools and Spares", 2021-07-21. https://www.xterranation.org/index.php?threads/rear-storage-area-tools-and-spares.10180/
 

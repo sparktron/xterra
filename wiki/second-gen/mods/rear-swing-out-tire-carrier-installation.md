@@ -63,5 +63,5 @@ _Procedure reported by [t213]._
 
 ## Source attributions
 
-- **t213**: MC2011S, "Swing out tire carrier", 2023-01-26. https://www.xterranation.org/index.php?threads/swing-out-tire-carrier.10844/
+- **t213**: "Swing out tire carrier", 2023-01-26. https://www.xterranation.org/index.php?threads/swing-out-tire-carrier.10844/
 

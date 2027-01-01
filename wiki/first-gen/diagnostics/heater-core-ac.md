@@ -5,8 +5,11 @@ title: Heater core and A/C problems
 generation: first-gen
 category: diagnostics
 applies_to:
-  years: []
+  years:
+  - 2002
+  - 2003
   trims:
+  - SE
   - XE
   engine: []
   drivetrain: []
@@ -21,20 +24,26 @@ parts:
 sources:
 - t1485
 - t1517
+- t1712
 - t1880
-confidence: community-consensus
+- t1881
+- t2152
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 8
-  partial_fields: []
+  partial_items: 13
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
 
 # Heater core and A/C problems
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -46,16 +55,31 @@ verification:
 
 Start the engine and run the vehicle to check if the thermostat's temperature needle returns. [t1517]
 
+[Partial] Check coolant level, burp the cooling system, and rev the engine between 1500 and 2000 RPM while stopped to diagnose overheating at idle with A/C engaged. [t1712]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Check the coolant level in the radiator.
+2. [Partial] Burp the cooling system to remove air pockets.
+3. Rev the engine to between 1500 and 2000 RPM while the vehicle is stopped.
+4. [Partial] Observe if the temperature gauge decreases during the revving test.
+
+_Procedure reported by [t1712]._
+
+<details><summary>Alternate procedure [t1485] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the glove box.
 2. Extract the storage box located behind the glove box by squeezing it out.
 
-_Procedure reported by [t1485]._
+</details>
 
 <details><summary>Alternate procedure [t1880] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Turn on the cabin heater to full blast.
 2. Monitor the engine temperature gauge while driving at highway speeds.
@@ -63,6 +87,8 @@ _Procedure reported by [t1485]._
 </details>
 
 <details><summary>Alternate procedure [t1517] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Start the engine after replacing the thermostat.
 2. [Partial] Run the vehicle for a while to allow it to warm up.
@@ -85,6 +111,11 @@ _Procedure reported by [t1485]._
 - [Partial] If the gauge rises slowly but drops quickly once heat is applied, suspect restricted coolant flow or a failing fan clutch. [t1880]
 - Check if the temperature needle returns to its original position. [t1517]
 - Verify that cabin heat feels hotter after installation. [t1517]
+- The blower resistor is located behind the glove box near the bottom of the blower assembly. [t1881]
+- Renting a gauge set from an auto parts store can be more cost-effective than purchasing one for troubleshooting. [t2152]
+- The dual pressure switch is located on the high side of the system and requires opening the refrigerant circuit to replace. [t2152]
+- If the temperature does not drop when revving, the fan clutch may be faulty. [t1712]
+- The A/C system will shut down automatically to prevent engine overwork if temperatures get too high. [t1712]
 
 ## Common mistakes
 
@@ -92,11 +123,14 @@ _Procedure reported by [t1485]._
 
 ## Diagrams (links only)
 
-- [image: http://ww2.justanswer.com/uploads/fordguy4u/2010-04-01_162329_A1.jpg] [t1517]
+- http://ww2.justanswer.com/uploads/fordguy4u/2010-04-01_162329_A1.jpg [t1517]
 
 ## Source attributions
 
-- **t1485**: SnickerDoodle, "DIY- Replace heater core", 2012-01-10. https://www.xterranation.org/index.php?threads/diy-replace-heater-core.731/
-- **t1517**: AbuseTheElderly, ">>SOLVED<< P1126 Throttle Control Motor Relay Open", 2011-12-23. https://www.xterranation.org/index.php?threads/solved-p1126-throttle-control-motor-relay-open.617/
-- **t1880**: TheRenderJunkie, "Engine heating up at 65+", 2015-04-13. https://www.xterranation.org/index.php?threads/engine-heating-up-at-65.6738/
+- **t1485**: "DIY- Replace heater core", 2012-01-10. https://www.xterranation.org/index.php?threads/diy-replace-heater-core.731/
+- **t1517**: ">>SOLVED<< P1126 Throttle Control Motor Relay Open", 2011-12-23. https://www.xterranation.org/index.php?threads/solved-p1126-throttle-control-motor-relay-open.617/
+- **t1712**: "A/C Condenser or missing condenser fan?", 2017-03-29. https://www.xterranation.org/index.php?threads/a-c-condenser-or-missing-condenser-fan.8070/
+- **t1880**: "Engine heating up at 65+", 2015-04-13. https://www.xterranation.org/index.php?threads/engine-heating-up-at-65.6738/
+- **t1881**: "AC control. Please help", 2015-08-08. https://www.xterranation.org/index.php?threads/ac-control-please-help.7109/
+- **t2152**: "A/C Dual Pressure Switch?", 2014-07-16. https://www.xterranation.org/index.php?threads/a-c-dual-pressure-switch.5671/
 

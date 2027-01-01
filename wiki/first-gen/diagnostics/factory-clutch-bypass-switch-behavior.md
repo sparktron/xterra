@@ -6,8 +6,7 @@ generation: first-gen
 category: diagnostics
 applies_to:
   years: []
-  trims:
-  - 5spd
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -22,8 +21,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
   pending_safety_values: 0
@@ -46,5 +44,5 @@ verification:
 
 ## Source attributions
 
-- **t1907**: Dirthouse, "Auto to manual swap?", 2014-08-16. https://www.xterranation.org/index.php?threads/auto-to-manual-swap.5800/
+- **t1907**: "Auto to manual swap?", 2014-08-16. https://www.xterranation.org/index.php?threads/auto-to-manual-swap.5800/
 

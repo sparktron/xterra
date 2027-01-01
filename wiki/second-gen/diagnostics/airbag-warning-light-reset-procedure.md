@@ -21,7 +21,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 2
   partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0

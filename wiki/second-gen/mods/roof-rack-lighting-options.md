@@ -26,7 +26,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -41,12 +41,7 @@ verification:
 
 [Partial] Identify if the roof rack has factory pop-up lights or is missing them. [t976]
 
-## Diagrams (links only)
-
-- https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/t31.0-8/1487882_10152344209341596_4007361957954080302_o.jpg [t976]
-- https://www.xterranation.org/data/attachments/2/2370-0e6231437dc18919063e162b4fe3dc63.jpg [t976]
-
 ## Source attributions
 
-- **t976**: Sixety8, "Which lights are in the roof rack?", 2015-03-19. https://www.xterranation.org/index.php?threads/which-lights-are-in-the-roof-rack.6624/
+- **t976**: "Which lights are in the roof rack?", 2015-03-19. https://www.xterranation.org/index.php?threads/which-lights-are-in-the-roof-rack.6624/
 

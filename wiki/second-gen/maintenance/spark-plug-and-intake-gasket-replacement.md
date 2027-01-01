@@ -19,8 +19,6 @@ tools:
 - Flat head screwdriver
 - 12mm box wrench
 - 10mm box wrench
-- 3/8" socket wrench with extensions
-- 5/8" spark plug socket (or 16mm deepwell)
 - Needle-nose pliers
 - Allen wrench
 - Flexible bristle bottle brush
@@ -42,12 +40,12 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 2
-  partial_items: 14
+  partial_items: 13
   partial_fields:
   - applies_to
   - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 4
+  withheld_items: 6
   pending_safety_values: 0
 ---
 -->
@@ -82,8 +80,6 @@ _Procedure reported by [t67]._
 - Flat head screwdriver [t67]
 - 12mm box wrench [t67]
 - [Partial] 10mm box wrench [t67]
-- 3/8" socket wrench with extensions [t67]
-- [Partial] 5/8" spark plug socket (or 16mm deepwell) [t67]
 - Needle-nose pliers [t67]
 - Allen wrench [t67]
 - Flexible bristle bottle brush [t67]
@@ -122,7 +118,7 @@ _Procedure reported by [t67]._
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/17/17103-e66a3fd3dbe44e8397a17598c85b403a.jpg] [t67]
+- https://www.xterranation.org/data/attachments/17/17103-e66a3fd3dbe44e8397a17598c85b403a.jpg [t67]
 
 ## Source attributions
 

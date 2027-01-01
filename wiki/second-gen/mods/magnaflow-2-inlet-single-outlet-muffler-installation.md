@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -49,16 +49,14 @@ _Procedure reported by [t657]._
 
 ## Specifications
 
-- **Inlet configuration**: 2 inlets, 1 outlet [t657] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Magnaflow part number**: PN 12580 [t657] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 
-- http://www.clubxterra.org/forums/showthread.php?t=67337 [t657]
+- [Partial] http://www.clubxterra.org/forums/showthread.php?t=67337 [t657]
 
 ## Source attributions
 
-- **t657**: RioDeColumbia, "Good aftermarket muffler?", 2015-02-10. https://www.xterranation.org/index.php?threads/good-aftermarket-muffler.6481/
+- **t657**: "Good aftermarket muffler?", 2015-02-10. https://www.xterranation.org/index.php?threads/good-aftermarket-muffler.6481/
 

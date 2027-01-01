@@ -5,12 +5,16 @@ title: '[reference] Parts diagrams'
 generation: second-gen
 category: reference
 applies_to:
-  years: []
+  years:
+  - 2005
+  - 2007
+  - 2011
+  - 2015
   trims:
   - OR
+  - PRO-4X
   - Pro-4x
   - X
-  - Xterra
   engine: []
   drivetrain: []
 shared_platform:
@@ -36,17 +40,24 @@ parts:
   oem_part_no: ''
 - name: Heavy Duty Spring
   oem_part_no: ''
+- name: Lower Spherical bearing
+  oem_part_no: COM10T
 - name: Midland 1001LWX
   oem_part_no: ''
+- name: OEM Timing Chain Kit
+  oem_part_no: 13047-8U70A
 - name: Radiator cap assembly (standard)
   oem_part_no: '21430'
 - name: Radiator cap assembly (with T)
   oem_part_no: 21430A
 - name: Stud Mount with Nylon Insulation
   oem_part_no: ''
+- name: Valve Cover Gasket
+  oem_part_no: 13205-8U70A
 sources:
 - t2
 - t11
+- t155
 - t179
 - t287
 - t411
@@ -55,20 +66,25 @@ sources:
 - t866
 - t964
 - t1033
-confidence: community-consensus
+- t6796
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 2
-  partial_items: 32
+  reviewed_items: 3
+  partial_items: 53
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 0
-  withheld_items: 18
+  unconfirmed_safety_values: 1
+  withheld_items: 30
   pending_safety_values: 0
 ---
 -->
 
 # [reference] Parts diagrams
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
+
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -114,6 +130,10 @@ Explore the Magtec rear differential cover options on 4x4Parts. [t411]
 
 Lift the front of the truck by the cross member to check for coil bucket interference. [t559]
 
+Details the components included in the Nissan OEM timing chain kit and identifies necessary replacement gaskets for valve covers and intake manifolds. [t6796]
+
+[Partial] Lists part numbers and dimensional specifications for Radflo rear shocks designed for second-generation Xterra 2-inch and 3-4 inch lift applications. [t155]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -125,12 +145,16 @@ _Procedure reported by [t179]._
 
 <details><summary>Alternate procedure [t287] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Locate the specific code number on your vehicle's diagnostic display.
 2. Cross-reference that number with the provided image to find the full descriptive name of the trouble code.
 
 </details>
 
 <details><summary>Alternate procedure [t866] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Locate the factory wiring harness plug situated under the dash.
 2. Position your hand just to the right of the steering column.
@@ -139,11 +163,15 @@ _Procedure reported by [t179]._
 
 <details><summary>Alternate procedure [t11] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Identify the relay's internal electromagnet switch that handles high current.
 
 </details>
 
 <details><summary>Alternate procedure [t1033] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. View the stock off-road light housing to see how it is held in place by three screws.
 
@@ -151,11 +179,15 @@ _Procedure reported by [t179]._
 
 <details><summary>Alternate procedure [t964] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Choose a stud mount that features an electrically insulated top half to allow the bottom half to ground effectively.
 
 </details>
 
 <details><summary>Alternate procedure [t964] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Select a radio unit that fits the desired dashboard space, such as one fitting under the console in front of the shifter.
 
@@ -163,11 +195,15 @@ _Procedure reported by [t179]._
 
 <details><summary>Alternate procedure [t964] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Purchase a 'Fire Ring' style coaxial cable if standard connectors are not desired, though standard is acceptable.
 
 </details>
 
 <details><summary>Alternate procedure [t964] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a dedicated ground wire running from the bottom of the mounting bracket to a sheet metal screw in the steel body.
 
@@ -175,11 +211,15 @@ _Procedure reported by [t179]._
 
 <details><summary>Alternate procedure [t411] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. View the Ballistic Fabrication Nissan C200 diff cover page for visual reference.
 
 </details>
 
 <details><summary>Alternate procedure [t411] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Access the 4x4Parts search results for Nissan differential skids.
 
@@ -187,11 +227,15 @@ _Procedure reported by [t179]._
 
 <details><summary>Alternate procedure [t411] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Visit the Rocky Road Outfitters page for Titan diff guard details.
 
 </details>
 
 <details><summary>Alternate procedure [t411] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Check the PRG Products shop for M226 specific diff covers.
 
@@ -199,11 +243,15 @@ _Procedure reported by [t179]._
 
 <details><summary>Alternate procedure [t411] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Explore the Magtec rear differential cover options on 4x4Parts.
 
 </details>
 
 <details><summary>Alternate procedure [t559] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Lift the front of the truck by the cross member to check for coil bucket interference.
 
@@ -226,24 +274,27 @@ _Procedure reported by [t179]._
 - Diamond KC400-3/8C [t964]
 - [Partial] Firestik Fire Ring Cable [t964]
 - [Partial] Heavy Duty Spring [t964]
+- Lower Spherical bearing (COM10T) [t155]
 - Midland 1001LWX [t964]
+- OEM Timing Chain Kit (13047-8U70A) [t6796]
 - [Partial] Radiator cap assembly, standard (21430) [t788]
 - [Partial] Radiator cap assembly, with T (21430A) [t788]
 - [Partial] Stud Mount with Nylon Insulation [t964]
+- Valve Cover Gasket (13205-8U70A) [t6796]
 
 ## Specifications
 
-- **Antenna Height (Optimal)**: 4 feet [t964] ([Partial] [Unverified] single report)
+- **Compressed Length**: 15 1/8" inches [t155] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Antenna Size (Recommended)**: 2 to 4 feet [t964] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Coaxial Cable Length**: 18 feet [t964] ([Partial] [Unverified] single report)
+- **Extended Length**: 21 7/8" inches [t155] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Ground Wire Length (Custom)**: 6 inches [t964] (Claude-reviewed)
   - Comparison: owner-reported value.
 - **Hose inner diameter for bleeding**: 5/16 [t788] (Claude-reviewed)
   - Comparison: owner-reported value.
-- **Radio Power Output (Standard)**: 4 watts [t964] ([Unverified] single report)
+- **Oil Capacity**: 10oz ounces [t155] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Travel**: 6 3/4" inches [t155] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -254,11 +305,10 @@ _Procedure reported by [t179]._
 - Check if hole dimensions include a specific diameter or just an approximate size (~4"). [t179]
 - [Partial] Ignore page numbers in any accompanying Factory Service Manual if using these images instead, as they may not match your specific year's EC chapter exactly. [t287]
 - Use cardboard templates to map out the hole shape before cutting metal [t1033]
-- Use a heavy-duty spring if mounting a shorter (2ft) antenna to handle impact tension. [t964]
 - Ensure the mounting bracket connects to metal for grounding; use extra wire with ring terminals if the connection isn't clean. [t964]
 - Consider a remote mount radio if dashboard space is tight or clutter reduction is desired. [t964]
 - Use a flat surface underneath the mount to act as a 'ground plane' for signal reflection. [t964]
-- This ground wire connection is often cited as the single biggest improvement to reception and range. [t964]
+- One poster found that adding a dedicated ground wire from the mount bracket to the bumper steel gave his biggest gain in reception and range. [t964]
 - Look behind a small rubber pad that prevents keys from scratching the dash plastic; this is where you will find the plug. [t866]
 - Note that the end of the harness plugs into a specific connector shape. [t866]
 - Use this link to compare skull positions and bolt patterns on different covers. [t411]
@@ -266,6 +316,8 @@ _Procedure reported by [t179]._
 - [Partial] This specific guard is recommended as the best option for bottom protection on M226 axles. [t411]
 - [Partial] PRG offers a version specifically designed for the M226 differential size. [t411]
 - [Partial] Magtec covers are noted for cooling efficiency but may require careful installation to handle impacts. [t411]
+- Kit includes dual timing chains, two hydraulic tensioners, and six nylon guide rails. [t6796]
+- [Partial] Contact Radflo directly for assistance with refresh or specific build requirements. [t155]
 
 ## Common mistakes
 
@@ -274,28 +326,26 @@ _Procedure reported by [t179]._
 
 ## Diagrams (links only)
 
-- [image: http://farm4.static.flickr.com/3279/4561961392_5b596ff36c_o.gif] [t11]
-- [image: http://image.made-in-china.com/2f0j00GIaTEntRzpQZ/Automotive-Relay-NRA04-.jpg] [t11]
-- http://i275.photobucket.com/albums/jj299/cyclemut/07xcode1.jpg [t287]
-- http://i275.photobucket.com/albums/jj299/cyclemut/07xcode2.jpg [t287]
-- http://i275.photobucket.com/albums/jj299/cyclemut/07xcode3.jpg [t287]
-- http://i275.photobucket.com/albums/jj299/cyclemut/07xcode4.jpg [t287]
+- http://farm4.static.flickr.com/3279/4561961392_5b596ff36c_o.gif [t11]
 - http://i99.photobucket.com/albums/l311/evolucion7/Mobile%20Uploads/brake%20controller%20harness_zpscvt2dtme.png [t866]
-- http://img.photobucket.com/albums/v243/gorillamel/MELs%20Xterra/photo1-2.jpg [t788]
-- http://img.photobucket.com/albums/v243/gorillamel/MELs%20Xterra/photo3.jpg [t788]
-- http://www.universal-radio.com/catalog/hamantm/0978.html [t964]
+- http://image.made-in-china.com/2f0j00GIaTEntRzpQZ/Automotive-Relay-NRA04-.jpg [t11]
+- [Partial] http://img.photobucket.com/albums/v243/gorillamel/MELs%20Xterra/photo1-2.jpg [t788]
+- [Partial] http://img.photobucket.com/albums/v243/gorillamel/MELs%20Xterra/photo3.jpg [t788]
+- [Partial] http://www.universal-radio.com/catalog/hamantm/0978.html [t964]
 - http://www.walcottradio.com/images/K4A_1.jpg [t964]
 
 ## Source attributions
 
-- **t2**: Xterra1102, "2005-2010 Xterra Wiring Diagrams", 2009-04-03. https://www.thenewx.org/threads/2005-2010-xterra-wiring-diagrams.36904/
-- **t11**: alkeli, "Wiring Explained: Relays, Fuses, Breakers and Lights (PIC HEAVY)", 2009-07-22. https://www.thenewx.org/threads/wiring-explained-relays-fuses-breakers-and-lights-pic-heavy.28282/
-- **t179**: GPD605X, "2nd Gen Skid Plans", 2013-09-04. https://www.xterranation.org/index.php?threads/2nd-gen-skid-plans.4029/
+- **t2**: "2005-2010 Xterra Wiring Diagrams", 2009-04-03. https://www.thenewx.org/threads/2005-2010-xterra-wiring-diagrams.36904/
+- **t11**: "Wiring Explained: Relays, Fuses, Breakers and Lights (PIC HEAVY)", 2009-07-22. https://www.thenewx.org/threads/wiring-explained-relays-fuses-breakers-and-lights-pic-heavy.28282/
+- **t155**: "Radflo Rear Shock Thread", 2021-07-15. https://www.xterranation.org/index.php?threads/radflo-rear-shock-thread.10170/
+- **t179**: "2nd Gen Skid Plans", 2013-09-04. https://www.xterranation.org/index.php?threads/2nd-gen-skid-plans.4029/
 - **t287**: Cyclemut, "'05 CEL Codes w/titles", 2011-11-27. https://www.xterranation.org/index.php?threads/05-cel-codes-w-titles.434/
-- **t411**: Macland, "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
-- **t559**: TerryD, "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
-- **t788**: gorillamel, "Coolant leak", 2011-11-03. https://www.xterranation.org/index.php?threads/coolant-leak.222/
-- **t866**: elcid79, "2014 Xterra Pro-4x Trailer wiring harness plug snapped.", 2015-04-01. https://www.xterranation.org/index.php?threads/2014-xterra-pro-4x-trailer-wiring-harness-plug-snapped.6687/
-- **t964**: Jay Arr Ell, "Overwhelmed with CB info", 2015-07-14. https://www.xterranation.org/index.php?threads/overwhelmed-with-cb-info.7033/
-- **t1033**: maillet282, "OR/P4X light upgrade to LED?", 2013-10-30. https://www.xterranation.org/index.php?threads/or-p4x-light-upgrade-to-led.4296/
+- **t411**: "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
+- **t559**: "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t788**: "Coolant leak", 2011-11-03. https://www.xterranation.org/index.php?threads/coolant-leak.222/
+- **t866**: "2014 Xterra Pro-4x Trailer wiring harness plug snapped.", 2015-04-01. https://www.xterranation.org/index.php?threads/2014-xterra-pro-4x-trailer-wiring-harness-plug-snapped.6687/
+- **t964**: "Overwhelmed with CB info", 2015-07-14. https://www.xterranation.org/index.php?threads/overwhelmed-with-cb-info.7033/
+- **t1033**: "OR/P4X light upgrade to LED?", 2013-10-30. https://www.xterranation.org/index.php?threads/or-p4x-light-upgrade-to-led.4296/
+- **t6796**: "VQ40DE Timing Chain Service Interval - The New X Forum". https://www.thenewx.org/forums/thread-vq40de-timing-chain-service/
 

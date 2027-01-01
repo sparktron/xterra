@@ -62,5 +62,5 @@ _Procedure reported by [t1662]._
 
 ## Source attributions
 
-- **t1662**: CrazySteve911, "Shifter change.", 2013-07-25. https://www.xterranation.org/index.php?threads/shifter-change.3838/
+- **t1662**: "Shifter change.", 2013-07-25. https://www.xterranation.org/index.php?threads/shifter-change.3838/
 

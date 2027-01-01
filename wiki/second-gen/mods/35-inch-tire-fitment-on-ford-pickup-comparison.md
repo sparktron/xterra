@@ -39,5 +39,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t618**: jconway23, "Need Tires Soon", 2014-02-06. https://www.xterranation.org/index.php?threads/need-tires-soon.4767/
+- **t618**: "Need Tires Soon", 2014-02-06. https://www.xterranation.org/index.php?threads/need-tires-soon.4767/
 

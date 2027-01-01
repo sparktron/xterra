@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -50,10 +50,10 @@ _Procedure reported by [t228]._
 
 - **Pad length**: 78" [t228] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Pad width**: 25" [t228] ([Unverified] single report)
+- **Pad width**: 25" [t228] (Claude-reviewed)
   - Comparison: owner-reported value.
 
 ## Source attributions
 
-- **t228**: outback97, "Sleeping in the Xterra (2nd Gen) interior dimensions", 2023-03-24. https://www.xterranation.org/index.php?threads/sleeping-in-the-xterra-2nd-gen-interior-dimensions.10901/
+- **t228**: "Sleeping in the Xterra (2nd Gen) interior dimensions", 2023-03-24. https://www.xterranation.org/index.php?threads/sleeping-in-the-xterra-2nd-gen-interior-dimensions.10901/
 

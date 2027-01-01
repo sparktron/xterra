@@ -27,7 +27,7 @@ verification:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -54,6 +54,8 @@ _Procedure reported by [t247]._
 
 <details><summary>Alternate procedure [t247] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Secure the front CV shafts with specific Nissan bolts and outer nuts.
 
 </details>
@@ -63,8 +65,6 @@ _Procedure reported by [t247]._
 - **CV Shaft Bolt Count**: 12 [t247] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Front Diff Bolt Count**: 3 [t247] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Outer Nut Part Number**: 40262-2Y000 [t247] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Upper Control Arm Bolts Count**: 4 [t247] ([Unverified] single report)
   - Comparison: owner-reported value.

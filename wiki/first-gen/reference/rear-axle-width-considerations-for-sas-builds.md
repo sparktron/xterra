@@ -6,9 +6,9 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
+  trims: []
+  engine:
   - Supercharged
-  engine: []
   drivetrain: []
 shared_platform: []
 difficulty: null
@@ -52,5 +52,5 @@ verification:
 
 ## Source attributions
 
-- **t1471**: Roninjiro, "Why so much lift with an SAS", 2012-07-07. https://www.xterranation.org/index.php?threads/why-so-much-lift-with-an-sas.1933/
+- **t1471**: "Why so much lift with an SAS", 2012-07-07. https://www.xterranation.org/index.php?threads/why-so-much-lift-with-an-sas.1933/
 

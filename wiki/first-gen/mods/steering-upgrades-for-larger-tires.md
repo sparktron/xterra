@@ -65,5 +65,5 @@ _Procedure reported by [t2303]._
 
 ## Source attributions
 
-- **t2303**: 01XterraPhilly, "Steering upgrades to turn and handle 33s", 2015-02-13. https://www.xterranation.org/index.php?threads/steering-upgrades-to-turn-and-handle-33s.6496/
+- **t2303**: "Steering upgrades to turn and handle 33s", 2015-02-13. https://www.xterranation.org/index.php?threads/steering-upgrades-to-turn-and-handle-33s.6496/
 

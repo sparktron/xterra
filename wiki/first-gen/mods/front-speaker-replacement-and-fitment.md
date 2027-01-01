@@ -28,7 +28,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -77,5 +77,5 @@ _Procedure reported by [t1858]._
 
 ## Source attributions
 
-- **t1858**: AZhiAZiAM, "How To Front Speaker replacement (6.5)", 2012-08-27. https://www.xterranation.org/index.php?threads/how-to-front-speaker-replacement-6-5.2165/
+- **t1858**: "How To Front Speaker replacement (6.5)", 2012-08-27. https://www.xterranation.org/index.php?threads/how-to-front-speaker-replacement-6-5.2165/
 

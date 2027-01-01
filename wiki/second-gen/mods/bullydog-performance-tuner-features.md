@@ -25,7 +25,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -53,12 +53,7 @@ _Procedure reported by [t849]._
 
 - Bullydog tuner [t849]
 
-## Specifications
-
-- **Fuel economy gain (Economy mode)**: 1-2 mpg [t849] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Source attributions
 
-- **t849**: Manchi, "Bullydog - which you have earned profits and features after installation?", 2016-12-25. https://www.xterranation.org/index.php?threads/bullydog-which-you-have-earned-profits-and-features-after-installation.7887/
+- **t849**: "Bullydog - which you have earned profits and features after installation?", 2016-12-25. https://www.xterranation.org/index.php?threads/bullydog-which-you-have-earned-profits-and-features-after-installation.7887/
 

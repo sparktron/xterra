@@ -26,7 +26,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -50,11 +50,6 @@ verification:
 
 _Procedure reported by [t140]._
 
-## Specifications
-
-- **Lift Height (approximate)**: 1.5 to 2 inches [t140] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - Add a 2-degree shim under the centering pin if needed. [t140]
@@ -66,5 +61,5 @@ _Procedure reported by [t140]._
 
 ## Source attributions
 
-- **t140**: xyoverland, "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
+- **t140**: "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
 

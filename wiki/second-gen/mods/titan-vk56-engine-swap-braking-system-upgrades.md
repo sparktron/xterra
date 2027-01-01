@@ -6,8 +6,7 @@ generation: second-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - Silver
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -23,8 +22,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 2
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -51,5 +49,5 @@ _Procedure reported by [t246]._
 
 ## Source attributions
 
-- **t246**: sleeper00, "Titan Swap Registry", 2011-12-20. https://www.xterranation.org/index.php?threads/titan-swap-registry.599/
+- **t246**: Beard, "Titan Swap Registry", 2011-12-20. https://www.xterranation.org/index.php?threads/titan-swap-registry.599/
 

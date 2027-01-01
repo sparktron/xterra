@@ -56,5 +56,5 @@ _Procedure reported by [t228]._
 
 ## Source attributions
 
-- **t228**: outback97, "Sleeping in the Xterra (2nd Gen) interior dimensions", 2023-03-24. https://www.xterranation.org/index.php?threads/sleeping-in-the-xterra-2nd-gen-interior-dimensions.10901/
+- **t228**: "Sleeping in the Xterra (2nd Gen) interior dimensions", 2023-03-24. https://www.xterranation.org/index.php?threads/sleeping-in-the-xterra-2nd-gen-interior-dimensions.10901/
 

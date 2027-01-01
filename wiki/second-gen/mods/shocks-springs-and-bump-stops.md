@@ -5,7 +5,8 @@ title: Shocks, springs and bump stops
 generation: second-gen
 category: mods
 applies_to:
-  years: []
+  years:
+  - 2010
   trims: []
   engine: []
   drivetrain: []
@@ -14,17 +15,59 @@ difficulty: null
 est_time: null
 tools:
 - Stands
-parts: []
+parts:
+- name: Additional leaf
+  oem_part_no: ''
+- name: Adjustable lift shackles
+  oem_part_no: ''
+- name: Air bags
+  oem_part_no: ''
+- name: Airlift air bag kit
+  oem_part_no: ''
+- name: Alcan leaf pack
+  oem_part_no: ''
+- name: Alcan replacement pack
+  oem_part_no: ''
+- name: Bilstein 4600 shocks (PRO-4X)
+  oem_part_no: ''
+- name: Bilstein 5100 shocks
+  oem_part_no: ''
+- name: Firestone Sport-Rite Air Bag Helper Springs (NO-DRILL) [REAR] (2409)
+  oem_part_no: ''
+- name: General springs replacement pack
+  oem_part_no: ''
+- name: Helper springs
+  oem_part_no: ''
+- name: Helwig EZ550 helper springs
+  oem_part_no: ''
+- name: KYB gas-adjust model
+  oem_part_no: ''
+- name: Longer shocks
+  oem_part_no: ''
+- name: Old Man Emu (OME) leaf pack
+  oem_part_no: ''
+- name: Timbren bump stops
+  oem_part_no: ''
+- name: Timbren bump stops
+  oem_part_no: ''
+- name: Timbren rubber helper springs
+  oem_part_no: ''
 sources:
 - t553
+- t637
+- t822
+- t884
+- t890
+- t1012
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
-  partial_fields: []
+  partial_items: 27
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 15
   pending_safety_values: 0
 ---
 -->
@@ -33,11 +76,47 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
+
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
 Raise the vehicle, loosen the upper ball joint bolt, then unbolt. [t553]
+
+[Partial] Configures Bilstein 5100 front shocks to a one-inch setting to level the vehicle height while maintaining OEM rear suspension. [t637]
+
+[Partial] Utilizes Alcan helper springs to achieve significant rear lift and load support when combined with a suspension lift. [t637]
+
+[Partial] Recommends Bilstein 5100 or 4600 shocks to improve damping and rebound control when towing boats or carrying motorcycle hitch loads. Suggests these as an upgrade over stock units that fail to manage load effectively. [t822]
+
+[Partial] Suggests installing helper springs such as Helwig EZ550 or Timbren rubber units to assist leaf packs under tongue weight. Notes that these can replace bump stops and stiffen compression after the first inch of travel. [t822]
+
+[Partial] Recommends Firestone Sport-Rite or Airlift air bags as a cost-effective modification for towing. Notes that these systems maintain pressure well with minimal loss over time. [t822]
+
+Compares rear shock performance characteristics to guide selection between stiffer off-road handling and compliant road comfort. [t890]
+
+[Partial] Adds Timbren bump stops to the rear suspension to dampen impact noise and prevent bottoming under load. This modification is noted for its simple installation process. [t1012]
+
+[Partial] Installs adjustable lift shackles to lower cost while softening the ride quality. This modification increases suspension articulation compared to other stiffening options. [t1012]
+
+[Partial] Replaces the entire rear leaf spring pack with units from manufacturers like Old Man Emu or Alcan. This route provides a robust solution for weight capacity and ride quality. [t1012]
+
+[Partial] Recommends installing longer shocks when combining multiple rear suspension modifications. This ensures proper geometry and function across the upgraded system. [t1012]
+
+[Partial] Outlines four distinct modification paths to address soft rear suspension: helper springs, Timbren bump stops, adding a leaf, or replacing the entire leaf pack. [t884]
+
+## Symptoms / When you need this
+
+- Vehicle bottoms out more than preferred [t1012]
+- Need for increased suspension strength [t1012]
+- [Partial] Need for increased towing capability [t1012]
+- Vehicle bottoms out under load [t1012]
+- Need for increased towing capability [t1012]
+- [Partial] Vehicle bottoms out under load [t1012]
+- Vehicle bottoms out under load even with AAL [t1012]
+- [Partial] Need for long-term suspension improvement [t1012]
+- Mushy stock leaf springs [t884]
 
 ## Procedure
 
@@ -48,20 +127,96 @@ Raise the vehicle, loosen the upper ball joint bolt, then unbolt. [t553]
 
 _Procedure reported by [t553]._
 
+<details><summary>Alternate procedure [t822] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Keep a small bike pump in the glovebox to inflate air bags as needed.
+2. [Partial] [Unverified value] Check pressure regularly, noting that loss is typically less than 1 psi per month.
+
+</details>
+
 ## Tools
 
 - Stands [t553]
+
+## Parts
+
+- Additional leaf: Adds both lift and weight capacity. [t884]
+- [Partial] Adjustable lift shackles [t1012]
+- Air bags [t1012]
+- [Partial] Airlift air bag kit [t822]
+- Alcan leaf pack [t1012]
+- Alcan replacement pack: Recommended when seeking lift and articulation. [t884]
+- Bilstein 4600 shocks, PRO-4X [t822]
+- Bilstein 5100 shocks [t822]
+- Firestone Sport-Rite Air Bag Helper Springs, NO-DRILL [REAR], 2409 [t822]
+- General springs replacement pack: Available in stock and heavy-duty versions for general replacement. [t884]
+- Helper springs: Adds load capacity without adding lift. [t884]
+- Helwig EZ550 helper springs [t822]
+- KYB gas-adjust model [t822]
+- Longer shocks [t1012]
+- Old Man Emu, OME leaf pack [t1012]
+- Timbren bump stops [t1012]
+- Timbren bump stops: Reduces harshness but does not add lift or capacity. [t884]
+- Timbren rubber helper springs [t822]
+
+## Specifications
+
+- **Alcan helper spring**: +500lb +3" [t637] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Alcan leaf spring pack**: 600lbs [t890] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Alcan leaf spring pack**: 450# [t890] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Bilstein 5100 front shock setting**: 1" [t637] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - Note that the driver's side rear UCA bolt is often pinned by the steering shaft. [t553]
 - [Partial] If a pin interferes, cut it and insert a new one from behind. [t553]
+- Shocks dampen bounciness and limit flex but do not provide lift on their own. [t637]
+- Consider new spring packs or adding a leaf for actual rear lift requirements. [t637]
+- Helwig EZ550 helpers paired with Bilstein 4600 shocks can control helper springs effectively if original springs are in good shape. [t637]
+- Bilstein 5100 and 4600 share similar valving, but the 5100 allows for a mild lift addition. [t822]
+- KYB shocks are noted for good reviews and lower cost compared to Bilstein. [t822]
+- Helper springs are effective if shocks alone do not provide desired control. [t822]
+- [Partial] Timbren units replace bump stops and maintain clearance on uneven terrain with hitch carriers. [t822]
+- [Partial] Stock leaf packs may sag or break leaves over time, even without visible sag. [t822]
+- Air bags are considered the best modification for towing, offering better value than full suspension setups. [t822]
+- Firestone model 2409 is discontinued but may be available from various vendors. [t822]
+- [Partial] Radflo Emulsion shocks are described as stiffer with a more composed ride and less bounce during wheeling. [t890]
+- Bilstein 5100 extended travel shocks are described as bouncier and more comfortable on roads but may fail under extreme wheeling conditions. [t890]
+- Bump stops dull the sound of bottoming out but may not fully eliminate it. [t1012]
+- Consider longer shocks if combining this with other suspension options. [t1012]
+- Longer shackles soften the ride and add articulation, contrasting with AAL which stiffens the ride. [t1012]
+- Consider longer shocks if combining this with other suspension options. [t1012]
+- AAL stiffens the ride which may hurt articulation. [t1012]
+- [Partial] Installation requires U-bolts and possibly shims. [t1012]
+- Consider longer shocks if combining this with other suspension options. [t1012]
+- AAL is a good short-term solution but may not suffice for long-term heavy use. [t1012]
+- Air bags are adjustable for varying weight loads. [t1012]
+- Consider longer shocks if combining this with other suspension options. [t1012]
+- Recommended for towing alongside full leaf pack replacement. [t1012]
+- Full leaf pack replacement is recommended for long-term towing needs. [t1012]
+- [Partial] Consider replacing shackles alongside the leaf pack replacement. [t1012]
+- [Partial] Rancho and Bilstein are suggested brands for shock replacements. [t884]
+- General springs offers both stock and heavy-duty replacement packs. [t884]
 
 ## Common mistakes
 
 - [Partial] Failing to remove tension on the upper ball joint before unbolting. [t553]
+- Stock shocks may not control load effectively even if springs show no excessive sag. [t822]
+- Installing Timbren springs on a stock setup without lift may result in constant compression due to lack of room. [t822]
+- Verify fitment of Airlift kits on 2wd versions before purchase as support information may be limited. [t822]
 
 ## Source attributions
 
-- **t553**: scoyoc, "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t553**: "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t637**: "Bilstein 5100 users", 2019-09-10. https://www.xterranation.org/index.php?threads/bilstein-5100-users.9075/
+- **t822**: "Rear shock suggestions for a fair amount of tongue weight????", 2019-07-23. https://www.xterranation.org/index.php?threads/rear-shock-suggestions-for-a-fair-amount-of-tongue-weight.8810/
+- **t884**: "S suspension bottoming out - need suggestions", 2018-12-20. https://www.xterranation.org/index.php?threads/s-suspension-bottoming-out-need-suggestions.8640/
+- **t890**: "Rear Radflow Emulsion vs. Bilstein 5100 ext travel", 2016-09-13. https://www.xterranation.org/index.php?threads/rear-radflow-emulsion-vs-bilstein-5100-ext-travel.7786/
+- **t1012**: "Rear suspension help", 2014-10-07. https://www.xterranation.org/index.php?threads/rear-suspension-help.6001/
 

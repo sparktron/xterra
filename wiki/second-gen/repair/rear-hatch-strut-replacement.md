@@ -89,8 +89,8 @@ _Procedure reported by [t9]; 2 steps reworded by a reviewer. Photos of this job 
 
 ## Diagrams (links only)
 
-- [image: http://www.thenewx.org/forum/picture.php?albumid=1314&pictureid=22538] [t9]
-- [image: http://www.thenewx.org/forum/picture.php?albumid=1314&pictureid=22570] [t9]
+- http://www.thenewx.org/forum/picture.php?albumid=1314&pictureid=22538 [t9]
+- http://www.thenewx.org/forum/picture.php?albumid=1314&pictureid=22570 [t9]
 
 ## Source attributions
 

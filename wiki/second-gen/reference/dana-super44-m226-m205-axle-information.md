@@ -9,11 +9,8 @@ applies_to:
   trims:
   - LE
   - OR
-  - PLATINUM
   - PRO-4X
   - SE
-  - SL
-  - V8
   engine: []
   drivetrain: []
 shared_platform:
@@ -27,13 +24,13 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 14
+  reviewed_items: 2
+  partial_items: 18
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -70,17 +67,15 @@ _Procedure reported by [t130]._
 
 <details><summary>Alternate procedure [t130] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Verify if your SE level trim (specifically 2008) has the correct gearing for its application.
 
 </details>
 
 <details><summary>Alternate procedure [t130] [Partial]</summary>
 
-1. Check for the 3.36 gear ratio on higher-end trims like Platinum.
-
-</details>
-
-<details><summary>Alternate procedure [t130] [Partial]</summary>
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Compare your current gear ratio against the stock 2.93:1 found on Pro-4X models.
 
@@ -88,11 +83,15 @@ _Procedure reported by [t130]._
 
 <details><summary>Alternate procedure [t130] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Confirm the gear ratio on SL models, as they represent a mix of configurations.
 
 </details>
 
 <details><summary>Alternate procedure [t130] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Verify the year of your V8, as the M205 became standard in 2006.
 
@@ -121,5 +120,5 @@ _Procedure reported by [t130]._
 
 ## Source attributions
 
-- **t130**: TheFauxFox, "Dana Super44/M226 & M205 Axle Information", 2015-10-05. https://www.xterranation.org/index.php?threads/dana-super44-m226-m205-axle-information.7246/
+- **t130**: "Dana Super44/M226 & M205 Axle Information", 2015-10-05. https://www.xterranation.org/index.php?threads/dana-super44-m226-m205-axle-information.7246/
 

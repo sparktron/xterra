@@ -5,7 +5,8 @@ title: '[reference] Part sources and vendors'
 generation: first-gen
 category: reference
 applies_to:
-  years: []
+  years:
+  - 2004
   trims: []
   engine: []
   drivetrain: []
@@ -16,12 +17,14 @@ tools: []
 parts: []
 sources:
 - t1619
+- t1707
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
-  partial_fields: []
+  partial_items: 4
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -38,6 +41,8 @@ verification:
 
 [Partial] Contact the fabricator via phone to ask about light tabs or consider powder coating bumpers. [t1619]
 
+[Partial] Provides cost estimates for original equipment catalytic converters, labor, and long tube header alternatives including Doug Thorley products. [t1707]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -50,8 +55,12 @@ _Procedure reported by [t1619]._
 
 - Ask to have light tabs welded on after lights are installed if mounting variations exist, as this allows a best-guess fitment. [t1619]
 - [Partial] Consider powder coating bumpers and sliders together for a matching finish; note that powder coat can be slippery when wet. [t1619]
+- Original equipment primary catalytic converters are quoted at $500 each plus an additional $500 for basic labor. [t1707]
+- Doug Thorley long tube headers cost approximately $450, which is less than one OE catalytic converter. [t1707]
+- Total project costs including parts and tools can be around $650 when using aftermarket eBay components. [t1707]
 
 ## Source attributions
 
-- **t1619**: Xterraforce, "RLC Welding and Fabrication", 2011-10-31. https://www.xterranation.org/index.php?threads/rlc-welding-and-fabrication.140/
+- **t1619**: "RLC Welding and Fabrication", 2011-10-31. https://www.xterranation.org/index.php?threads/rlc-welding-and-fabrication.140/
+- **t1707**: "P0420", 2018-02-25. https://www.xterranation.org/index.php?threads/p0420.8350/
 

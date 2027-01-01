@@ -26,7 +26,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -53,12 +53,7 @@ verification:
 
 - Make the vinyl cut a little bigger from now on if the original rubber surround is missing. [t1003]
 
-## Diagrams (links only)
-
-- http://graveyardgraphics.com/pics/3rd2.JPG [t1003]
-- http://graveyardgraphics.com/pics/3rd3.JPG [t1003]
-
 ## Source attributions
 
-- **t1003**: Macguyvermedic, "How To: 3rd Brake Light Overlay", 2012-03-30. https://www.xterranation.org/index.php?threads/how-to-3rd-brake-light-overlay.1334/
+- **t1003**: "How To: 3rd Brake Light Overlay", 2012-03-30. https://www.xterranation.org/index.php?threads/how-to-3rd-brake-light-overlay.1334/
 

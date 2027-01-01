@@ -54,5 +54,5 @@ _Procedure reported by [t514]._
 
 ## Source attributions
 
-- **t514**: Taylor Spaulding, "Need Help Diagnosing At Rattle/clank", 2020-01-23. https://www.xterranation.org/index.php?threads/need-help-diagnosing-at-rattle-clank.9340/
+- **t514**: "Need Help Diagnosing At Rattle/clank", 2020-01-23. https://www.xterranation.org/index.php?threads/need-help-diagnosing-at-rattle-clank.9340/
 

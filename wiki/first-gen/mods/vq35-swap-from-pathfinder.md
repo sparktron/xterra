@@ -8,8 +8,7 @@ applies_to:
   years:
   - 2003
   - 2004
-  trims:
-  - Gen 1
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -44,5 +43,5 @@ verification:
 
 ## Source attributions
 
-- **t2165**: diablo3662, "motor swaps ?", 2015-04-27. https://www.xterranation.org/index.php?threads/motor-swaps.6794/
+- **t2165**: "motor swaps ?", 2015-04-27. https://www.xterranation.org/index.php?threads/motor-swaps.6794/
 

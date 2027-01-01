@@ -63,5 +63,5 @@ _Procedure reported by [t1030]._
 
 ## Source attributions
 
-- **t1030**: RioDeColumbia, "A-Pillar Switch Mount", 2014-12-03. https://www.xterranation.org/index.php?threads/a-pillar-switch-mount.6208/
+- **t1030**: "A-Pillar Switch Mount", 2014-12-03. https://www.xterranation.org/index.php?threads/a-pillar-switch-mount.6208/
 

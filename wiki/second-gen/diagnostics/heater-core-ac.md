@@ -16,14 +16,29 @@ applies_to:
   - X
   engine: []
   drivetrain: []
-shared_platform: []
+shared_platform:
+- Frontier
 difficulty: null
 est_time: null
 tools:
 - Socket set for 5.5mm or 7/32 inch bolts
 - Video player
 - Hood
-parts: []
+parts:
+- name: Blend door actuator
+  oem_part_no: ''
+- name: Blower motor
+  oem_part_no: ''
+- name: Electric helper fan
+  oem_part_no: ''
+- name: Fan clutch
+  oem_part_no: ''
+- name: Fan clutch
+  oem_part_no: ''
+- name: Resistor card
+  oem_part_no: ''
+- name: Upper radiator hose
+  oem_part_no: ''
 sources:
 - t7
 - t66
@@ -31,19 +46,26 @@ sources:
 - t93
 - t104
 - t107
+- t169
 - t301
+- t321
+- t503
+- t520
+- t523
 - t632
 - t655
+- t774
 - t840
-confidence: community-consensus
+- t2945
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 13
+  reviewed_items: 3
+  partial_items: 44
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 5
+  withheld_items: 27
   pending_safety_values: 0
 ---
 -->
@@ -51,6 +73,8 @@ verification:
 # Heater core and A/C problems
 
 > **Guide for this job:** [Heater core and A/C problems](../vehicle/guides/heater-core-ac.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -60,7 +84,7 @@ verification:
 
 Remove lower glove box, trim corner pieces, disconnect wiring harness, unbolt three 5.5mm bolts, and extract old blower motor. [t66]
 
-Check AC or heater speeds and watch a video guide to replace the blower motor resistor card. [t632]
+When some AC/heater fan speeds stop working, replacing the blower motor resistor card is a simple fix (a video is linked), but a dirty fan motor or debris in the squirrel cage can make the new card fail again. [t632]
 
 [Partial] Verify fan speeds, confirm button operations, then focus diagnosis on the temperature gauge. [t840]
 
@@ -70,11 +94,44 @@ Check engine temperature gauge while driving at highway speeds in cold weather t
 
 Inspect the area around the heater tees for signs of weeping or green buildup. [t79]
 
-Inspect the hose near the firewall on the passenger side to look for a nipple that has broken away. [t655]
+In this case the nipple had broken off a hose near the firewall on the passenger side, which a reply suggested may be the heater core nipple. [t655]
 
 Warm up the engine, raise the hood while someone else raises RPM to around 2000, then check for issues. [t93]
 
 Check the resistor located under the dash if the compressor cuts in and out intermittently. [t107]
+
+Determine if the AC compressor is functioning correctly by visually inspecting whether the pulley face rotates with the belt when engaged or remains stationary when disengaged. [t503]
+
+[Partial] Assess the amount of R-134a refrigerant in the system by observing how frequently the compressor cycles on and off under load. [t503]
+
+[Partial] Identifies fan clutch or electric helper fan failure when the temperature gauge spikes to hot while accelerating but returns to normal at idle, often accompanied by warm air from the A/C system. [t523]
+
+Addresses a condition where the temperature gauge rises to hot only after 45 minutes of driving while idling, then drops when cruising speed is reached, despite full fluid levels. [t523]
+
+[Partial] Blower fan failure from water intrusion in vent housing occurs as water accumulates in the blower housing when winter ice melts into the exterior vent. [t774]
+
+Identifies air pockets in the cooling system or a failing fan clutch as causes for engine overheating when stopped with the AC running. [t2945]
+
+[Partial] Identifies a failing blend door actuator that prevents intermediate temperatures, resulting in air blowing either fully hot or fully cold. This diagnosis applies when the coolant system is leak-free and levels are correct. [t520]
+
+## Symptoms / When you need this
+
+- Temperature gauge jumps to hot zone during acceleration [t523]
+- [Partial] Gauge returns to normal while cruising or idling at traffic lights [t523]
+- A/C blows warm air specifically when accelerating [t523]
+- Temperature gauge rises after driving for at least 45 minutes [t523]
+- [Partial] Gauge spikes specifically while at an idle [t523]
+- Gauge returns to normal upon reaching cruising speed [t523]
+- Fan does not run when vehicle starts until it warms up [t774]
+- Engine temperature rises to near red zone after stopping for more than 2 minutes with AC on [t2945]
+- Heater and A/C controls are dark and not responding [t169]
+- Blower fan runs at approximately half speed [t169]
+- Blower blows hot air [t169]
+- No heat output despite temperature gauge reaching normal operating range [t321]
+- [Partial] Gurgling sound heard for a few seconds when shutting off to restart [t321]
+- Heater blows only hot air at maximum setting [t520]
+- [Partial] Heater blows only cold air at any setting below maximum [t520]
+- No intermediate temperature mixing occurs between settings [t520]
 
 ## Procedure
 
@@ -88,7 +145,19 @@ Check the resistor located under the dash if the compressor cuts in and out inte
 
 _Procedure reported by [t66]._
 
+<details><summary>Alternate procedure [t503] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Run the vehicle with the AC set to maximum cooling.
+2. Monitor the pressure gauge on a refill bottle or diagnostic tool while the system cycles.
+3. Observe the duration of the compressor on and off periods.
+
+</details>
+
 <details><summary>Alternate procedure [t7] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Run the fan without AC for 5 minutes with windows down to cool the system.
 2. [Partial] Turn on the AC and keep windows down for another 5 minutes.
@@ -97,19 +166,16 @@ _Procedure reported by [t66]._
 
 <details><summary>Alternate procedure [t632] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Check if all AC or heater speeds are functioning correctly.
 2. Watch the video guide to replace the blower motor resistor card.
 
 </details>
 
-<details><summary>Alternate procedure [t840] [Partial]</summary>
-
-1. Verify the fan speed settings are functioning correctly.
-2. Confirm that all directional buttons and defrost functions operate as expected.
-
-</details>
-
 <details><summary>Alternate procedure [t104] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Check engine temperature gauge while driving at highway speeds in cold weather.
 2. [Partial] Verify if the needle stays just above 'cold' instead of reaching normal operating range.
@@ -118,12 +184,16 @@ _Procedure reported by [t66]._
 
 <details><summary>Alternate procedure [t301] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the cap from the heater core tee located at the firewall.
 2. Start the engine with the heater turned on to pressurize the system.
 
 </details>
 
 <details><summary>Alternate procedure [t655] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Inspect the hose near the firewall on the passenger side.
 2. Look for a nipple that has broken away from its connection point.
@@ -132,12 +202,16 @@ _Procedure reported by [t66]._
 
 <details><summary>Alternate procedure [t93] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Warm up the engine to operating temperature.
 2. [Partial] Raise the hood while someone else raises the RPM to around 2000.
 
 </details>
 
 <details><summary>Alternate procedure [t79] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Inspect the area around the heater tees for signs of weeping or green buildup.
 
@@ -148,6 +222,16 @@ _Procedure reported by [t66]._
 - [Partial] Socket set for 5.5mm or 7/32 inch bolts [t66]
 - Video player [t632]
 - [Partial] Hood [t93]
+
+## Parts
+
+- Blend door actuator: Replacement part ordered from nissanpartsdeal.com [t520]
+- [Partial] Blower motor: New model used as a fix for water accumulation and rust issues [t774]
+- Electric helper fan [t523]
+- Fan clutch [t523]
+- Fan clutch [t2945]
+- [Partial] Resistor card: Located under dash by glove box firewall, secured with two bolts, approx. 5mm [t169]
+- Upper radiator hose [t2945]
 
 ## Tips & gotchas
 
@@ -163,34 +247,52 @@ _Procedure reported by [t66]._
 - [Partial] Check if hoses are sucking shut when speed increases. [t93]
 - [Partial] Verify if previous owner used a stop leak additive. [t93]
 - Check the resistor located under the dash if the compressor cuts in and out intermittently. [t107]
+- The compressor should cycle on and off if it is operating properly. [t503]
+- If refrigerant is slightly low, the compressor will cycle every 2-5 minutes depending on ambient temperature. [t503]
+- If refrigerant is very low, the compressor will cycle every 10-15 seconds. [t503]
+- The compressor is controlled by high and low pressure sensors to maintain a specific pressure range. [t503]
+- Engine overheating conditions will cause the A/C system to run warm. [t523]
+- [Partial] Check both the mechanical fan clutch and the electric helper fan as primary suspects. [t523]
+- [Partial] Note that replacing the radiator may not resolve this specific issue if symptoms persist. [t523]
+- Water accumulates in the blower housing when winter ice melts into the exterior vent of the windshield. [t774]
+- [Partial] Check if temperature drops when driving and accelerating to isolate fan clutch issues. [t2945]
+- Multiple burping cycles may be required to fully remove air from the system. [t2945]
+- [Partial] Check if the blower works on few settings but not all to confirm resistor failure. [t169]
+- [Partial] Consider replacing the thermostat as it is a common failure point and relatively inexpensive. [t321]
+- [Partial] The issue may be related to an electric sensor if heat returns instantly after a key cycle. [t321]
+- Listen for the actuator moving slightly when turning the Temp Control Knob. [t520]
+- [Partial] Watch for sounds indicating a stuck mechanism or stripped gear. [t520]
 
 ## Common mistakes
 
 - Ordering the wrong resistor if equipped with 'climate control' instead of numbered fan settings. [t7]
 - [Partial] Using an incorrect type of pressure cap on either the radiator or expansion tank. [t301]
+- [Partial] Do not assume the system is working solely based on air temperature without verifying mechanical engagement. [t503]
+- [Partial] Do not rely solely on a static gauge reading; watch the needle movement over several minutes as the system cycles. [t503]
 
 ## Diagrams (links only)
 
-- https://thumbs2.sendvid.com/a0/f5/je1oslru.jpg [t301]
+- [Partial] https://thumbs2.sendvid.com/a0/f5/je1oslru.jpg [t301]
 - https://www.carparts.com/details/Nissan/Xterra/JC_Whitney/Blower_Motor_Resistor/2011/PRO-4X/6_Cyl_4-dot-0L/JRN19180003.html [t7]
-- https://www.xterranation.org/data/attachments/32/32259-5116f5761ff6aed846c5d4a82b009669.jpg [t66]
-- https://www.xterranation.org/data/attachments/32/32260-97251434da3b6a55016b545996776295.jpg [t66]
-- https://www.xterranation.org/data/attachments/32/32263-331821f957c7aa7b211729e909dd3ac3.jpg [t66]
-- https://www.xterranation.org/data/attachments/32/32264-b7f866073cbbb21119fb11ded9d96645.jpg [t66]
-- https://www.xterranation.org/data/attachments/32/32265-45fb71f04d0209922d311bf203aad181.jpg [t66]
-- https://www.xterranation.org/data/attachments/32/32266-2596387d82ebd72ed494fadcb237143b.jpg [t66]
-- https://www.youtube.com/watch?v=UnBrK0pTN3k [t632]
+- [Partial] https://www.xterranation.org/index.php?threads/blower-fan-repair.9316/#post-500795 [t169]
 
 ## Source attributions
 
-- **t7**: jedge99, "How-to: Air Conditioner Fix - PBR", 2013-12-22. https://www.thenewx.org/threads/how-to-air-conditioner-fix-pbr.30207/
-- **t66**: Prime, "Evicting My Squirrels (Replacing the Blower Motor)", 2024-04-21. https://www.xterranation.org/index.php?threads/evicting-my-squirrels-replacing-the-blower-motor.11170/
-- **t79**: Brunnie, "Electric cooling fan", 2025-05-09. https://www.xterranation.org/index.php?threads/electric-cooling-fan.11346/
-- **t93**: MisterH, "coolant leak.", 2023-10-02. https://www.xterranation.org/index.php?threads/coolant-leak.11037/
-- **t104**: Shane_Anigans, "Engine cooling system -  working too well?", 2022-12-27. https://www.xterranation.org/index.php?threads/engine-cooling-system-working-too-well.10809/
-- **t107**: truckmen, "A/C compresssor cutting in and out...", 2022-05-31. https://www.xterranation.org/index.php?threads/a-c-compresssor-cutting-in-and-out.10635/
-- **t301**: MisterH, "Overheating long drive on highway not in town", 2022-12-23. https://www.xterranation.org/index.php?threads/overheating-long-drive-on-highway-not-in-town.10806/
-- **t632**: bigjim247365, "How To: Blower Motor Resistor", 2019-08-26. https://www.xterranation.org/index.php?threads/how-to-blower-motor-resistor.9022/
-- **t655**: Gavin Samson, "2005 Xterra SE Nipple Break in Hose", 2014-08-29. https://www.xterranation.org/index.php?threads/2005-xterra-se-nipple-break-in-hose.5856/
+- **t7**: "How-to: Air Conditioner Fix - PBR", 2013-12-22. https://www.thenewx.org/threads/how-to-air-conditioner-fix-pbr.30207/
+- **t66**: "Evicting My Squirrels (Replacing the Blower Motor)", 2024-04-21. https://www.xterranation.org/index.php?threads/evicting-my-squirrels-replacing-the-blower-motor.11170/
+- **t79**: "Electric cooling fan", 2025-05-09. https://www.xterranation.org/index.php?threads/electric-cooling-fan.11346/
+- **t93**: "coolant leak.", 2023-10-02. https://www.xterranation.org/index.php?threads/coolant-leak.11037/
+- **t104**: "Engine cooling system -  working too well?", 2022-12-27. https://www.xterranation.org/index.php?threads/engine-cooling-system-working-too-well.10809/
+- **t107**: "A/C compresssor cutting in and out...", 2022-05-31. https://www.xterranation.org/index.php?threads/a-c-compresssor-cutting-in-and-out.10635/
+- **t169**: "Heater-A/C Controls dead?", 2023-11-12. https://www.xterranation.org/index.php?threads/heater-a-c-controls-dead.11065/
+- **t301**: "Overheating long drive on highway not in town", 2022-12-23. https://www.xterranation.org/index.php?threads/overheating-long-drive-on-highway-not-in-town.10806/
+- **t321**: "Strange heating issues", 2022-12-26. https://www.xterranation.org/index.php?threads/strange-heating-issues.10808/
+- **t503**: "Half @$$ cold AC", 2019-08-27. https://www.xterranation.org/index.php?threads/half-cold-ac.9030/
+- **t520**: "Heater blows either Hot or Cold, but nothing in between.", 2019-08-27. https://www.xterranation.org/index.php?threads/heater-blows-either-hot-or-cold-but-nothing-in-between.9027/
+- **t523**: "Temp gauge bouncing", 2017-10-09. https://www.xterranation.org/index.php?threads/temp-gauge-bouncing.8236/
+- **t632**: "How To: Blower Motor Resistor", 2019-08-26. https://www.xterranation.org/index.php?threads/how-to-blower-motor-resistor.9022/
+- **t655**: "2005 Xterra SE Nipple Break in Hose", 2014-08-29. https://www.xterranation.org/index.php?threads/2005-xterra-se-nipple-break-in-hose.5856/
+- **t774**: "2013 Xterra Pro 4X Blower fan failure", 2014-03-03. https://www.xterranation.org/index.php?threads/2013-xterra-pro-4x-blower-fan-failure.4896/
 - **t840**: Magger, "Climate Control Issue - A/C Spontaneously Changes to Heat", 2019-05-01. https://www.xterranation.org/index.php?threads/climate-control-issue-a-c-spontaneously-changes-to-heat.8750/
+- **t2945**: "Overheating with AC on", 2016-06-28. https://www.xterranation.org/index.php?threads/overheating-with-ac-on.7695/
 

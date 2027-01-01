@@ -60,5 +60,5 @@ _Procedure reported by [t3100]._
 
 ## Source attributions
 
-- **t3100**: rolling rock, "gas mileage tips", 2014-01-11. https://www.xterranation.org/index.php?threads/gas-mileage-tips.4620/
+- **t3100**: "gas mileage tips", 2014-01-11. https://www.xterranation.org/index.php?threads/gas-mileage-tips.4620/
 

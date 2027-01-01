@@ -26,7 +26,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 2
   partial_items: 5
   partial_fields:
   - shared_platform
@@ -78,5 +78,5 @@ _Procedure reported by [t1048]._
 
 ## Source attributions
 
-- **t1048**: NismoFire, "Write-up requests", 2011-12-17. https://www.xterranation.org/index.php?threads/write-up-requests.570/
+- **t1048**: "Write-up requests", 2011-12-17. https://www.xterranation.org/index.php?threads/write-up-requests.570/
 

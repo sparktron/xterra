@@ -24,7 +24,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields:
   - applies_to
@@ -42,7 +42,7 @@ verification:
 
 ## Summary
 
-Bypass the cooler and replace the failing transmission. [t804]
+A cooler bypass is done beforehand as prevention; once the radiator's internal cooler fails and the fluids mix, the transmission almost always has to be replaced. [t804]
 
 ## Procedure
 
@@ -64,5 +64,5 @@ _Procedure reported by [t804]._
 
 ## Source attributions
 
-- **t804**: Dutch169, "Latest Victim", 2013-07-08. https://www.xterranation.org/index.php?threads/latest-victim.3751/
+- **t804**: "Latest Victim", 2013-07-08. https://www.xterranation.org/index.php?threads/latest-victim.3751/
 

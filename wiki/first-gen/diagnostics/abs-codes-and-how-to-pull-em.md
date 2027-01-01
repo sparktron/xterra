@@ -24,11 +24,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 7
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -70,7 +70,7 @@ _Procedure reported by [t1280]. Photos of this job are in the source: <https://w
 
 ## Tips & gotchas
 
-- Note that if one or more wheels spin on a rough road for 40 seconds, the ABS lamp illuminates but does not necessarily indicate a malfunction. [t1278]
+- When one or more wheels spin for at least 40 seconds on a rough or slippery surface the ABS warning lamp comes on, and this is not a fault. [t1278]
 - If using short-circuit codes (25, 21, 31, and 35), ensure the warning lamp goes out while driving after repair. [t1278]
 - Connect the battery positive terminal first to minimize sparking. [t1280]
 - Ensure all connectors are securely connected and wiring is complete. [t1280]
@@ -79,11 +79,6 @@ _Procedure reported by [t1280]. Photos of this job are in the source: <https://w
 
 - [Partial] Replacing the ABS control unit immediately when code '57' appears due to low voltage instead of checking power supply first. [t1278]
 - [Partial] Ignoring a potential bad ground on the ABS motor if trouble code '61' is present. [t1278]
-
-## Diagrams (links only)
-
-- [image: http://i275.photobucket.com/albums/jj299/cyclemut/airbag1.jpg] [t1280]
-- [image: http://i275.photobucket.com/albums/jj299/cyclemut/airbag2.jpg] [t1280]
 
 ## Source attributions
 

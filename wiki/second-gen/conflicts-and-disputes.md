@@ -10,7 +10,7 @@ Counts cover published values. Source disputes can overlap another comparison st
 | matches manual | 0 |
 | conflicts with manual | 0 |
 | not in manual | 0 |
-| owner-reported value | 677 |
+| owner-reported value | 565 |
 | sources disagree | 0 |
 
 _No factory conflicts or same-application source disputes._

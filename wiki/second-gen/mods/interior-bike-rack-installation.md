@@ -30,8 +30,6 @@ parts:
   oem_part_no: ''
 - name: Nylon Washers
   oem_part_no: ''
-- name: Size 8 M Bolts (approx. 1 to 1-1/4 inches long, Grade 8)
-  oem_part_no: ''
 - name: Twisty knob (5/16 thread)
   oem_part_no: ''
 - name: Universal Bolt Knobs
@@ -43,19 +41,21 @@ parts:
 sources:
 - t474
 - t942
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 19
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
 
 # Interior bike rack installation
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -87,6 +87,8 @@ _Procedure reported by [t474]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t942] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Measure and mark the mounting locations on the cargo bed, ideally 2-1/8 inches from each edge of a steel track.
 2. Drill holes using progressively larger bits or self-tapping screws to create clean openings for the hardware.
 3. Assemble the Yakima Block Head mounts onto the bolts with washers and knobs before securing them to the rack system.
@@ -110,7 +112,6 @@ _Procedure reported by [t474]. Photos of this job are in the source: <https://ww
 - [Partial] Fork mount [t474]
 - [Partial] Large Flat Washers [t942]
 - Nylon Washers [t942]
-- [Partial] Size 8 M Bolts, approx. 1 to 1-1/4 inches long, Grade 8 [t942]
 - Twisty knob, 5/16 thread [t474]
 - Universal Bolt Knobs [t942]
 - Utili-Track Tie Downs [t942]
@@ -139,5 +140,5 @@ _Procedure reported by [t474]. Photos of this job are in the source: <https://ww
 ## Source attributions
 
 - **t474**: AlbatrossCafe, "How to: Extra simple & CHEAP interior bike rack", 2021-05-14. https://www.xterranation.org/index.php?threads/how-to-extra-simple-cheap-interior-bike-rack.10048/
-- **t942**: civicjoe, "Interior Bike Rack", 2011-10-30. https://www.xterranation.org/index.php?threads/interior-bike-rack.106/
+- **t942**: "Interior Bike Rack", 2011-10-30. https://www.xterranation.org/index.php?threads/interior-bike-rack.106/
 

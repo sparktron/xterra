@@ -44,5 +44,5 @@ Swap the standard coil buckets for hoop-style designs. [t731]
 
 ## Source attributions
 
-- **t731**: BigMeanTam, "Control Arm Skids - are they Unobtanium for the X?", 2012-03-19. https://www.xterranation.org/index.php?threads/control-arm-skids-are-they-unobtanium-for-the-x.1249/
+- **t731**: "Control Arm Skids - are they Unobtanium for the X?", 2012-03-19. https://www.xterranation.org/index.php?threads/control-arm-skids-are-they-unobtanium-for-the-x.1249/
 

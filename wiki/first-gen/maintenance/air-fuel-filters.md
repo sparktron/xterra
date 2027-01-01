@@ -5,8 +5,10 @@ title: Air, cabin and fuel filters
 generation: first-gen
 category: maintenance
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2004
+  trims:
+  - XE
   engine: []
   drivetrain: []
 shared_platform: []
@@ -16,23 +18,29 @@ tools:
 - Vacuum pump
 - 2' breaker bar
 - Instant read thermometer
-- Piecing type tap
 - Freon canister
 parts:
 - name: Freon (R-134a)
   oem_part_no: ''
 - name: Freon canister
   oem_part_no: ''
+- name: Higher octane fuel
+  oem_part_no: ''
+- name: Seafoam cleaner
+  oem_part_no: ''
 sources:
 - t1052
+- t1339
+- t2149
+- t2171
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 7
+  partial_items: 15
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 18
   pending_safety_values: 0
 ---
 -->
@@ -55,6 +63,14 @@ Inspect the low port tap for a piecing type seal. [t1052]
 
 [Partial] Fill the air, cabin and fuel filter system from the low port using a Freon canister. [t1052]
 
+[Partial] Clean the Mass Air Flow sensor with contact cleaner or air filter cleaning spray and use higher octane fuel to address sputtering in RPMs and loss of power. [t2149]
+
+## Symptoms / When you need this
+
+- Sputtering in RPMs and loss of power [t2149]
+- [Partial] Engine smoking heavily [t2171]
+- Misfire codes present [t2171]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -66,6 +82,8 @@ _Procedure reported by [t1052]._
 
 <details><summary>Alternate procedure [t1052] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Keep the freon can in ice water while filling.
 2. [Partial] Try turning the can upside down if flow is sluggish.
 
@@ -73,11 +91,15 @@ _Procedure reported by [t1052]._
 
 <details><summary>Alternate procedure [t1052] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Inspect the low port tap for a piecing type seal.
 
 </details>
 
 <details><summary>Alternate procedure [t1052] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Fill the system from the low port only.
 
@@ -88,26 +110,29 @@ _Procedure reported by [t1052]._
 - Vacuum pump [t1052]
 - 2' breaker bar [t1052]
 - Instant read thermometer [t1052]
-- Piecing type tap [t1052]
 - Freon canister [t1052]
 
 ## Parts
 
 - [Partial] Freon, R-134a [t1052]
 - Freon canister [t1052]
+- Higher octane fuel [t2149]
+- Seafoam cleaner [t2171]
 
-## Specifications
+## Tips & gotchas
 
-- **Can size needed**: 2 x 12 oz [t1052] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Freon type**: R-134a [t1052] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Target cabin temperature**: 46.8 degrees F [t1052] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Vacuum holding time**: 29" of vacuum for 2 hours [t1052] ([Unverified] single report)
-  - Comparison: owner-reported value.
+- [Partial] Use fuel system cleaner if suspecting contamination from a previous tank of gas. [t2149]
+- [Partial] Cleaning the MAF sensor may resolve RPM surges and high idle issues, especially if previously cleaned during a resonator delete. [t1339]
+- Spray the Seafoam slowly into the intake rather than dumping to prevent engine stalling. [t2171]
+
+## Common mistakes
+
+- [Partial] Dumping the cleaner all at once which causes the engine to stall. [t2171]
 
 ## Source attributions
 
-- **t1052**: Peacemkr45, "Finally got the AC compressor replaced.", 2025-09-03. https://www.xterranation.org/index.php?threads/finally-got-the-ac-compressor-replaced.11391/
+- **t1052**: "Finally got the AC compressor replaced.", 2025-09-03. https://www.xterranation.org/index.php?threads/finally-got-the-ac-compressor-replaced.11391/
+- **t1339**: "RPMs drop and surge when decelerating", 2016-12-27. https://www.xterranation.org/index.php?threads/rpms-drop-and-surge-when-decelerating.7890/
+- **t2149**: "Power issues", 2014-08-08. https://www.xterranation.org/index.php?threads/power-issues.5769/
+- **t2171**: "P0302 to P0300, now low compression in Cyl. #2.... please help", 2015-03-04. https://www.xterranation.org/index.php?threads/p0302-to-p0300-now-low-compression-in-cyl-2-please-help.6570/
 

@@ -25,7 +25,7 @@ verification:
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -47,13 +47,6 @@ verification:
 1. Secure the new front differential using specific Titan bolts and nuts.
 
 _Procedure reported by [t247]._
-
-## Specifications
-
-- **Front Diff Nut Part Number**: 08918-6441A [t247] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Lower Control Arm Bolt Part Number**: 54580-7S000 [t247] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 

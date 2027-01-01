@@ -22,10 +22,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -40,20 +40,11 @@ verification:
 
 [Partial] Torque down all lug nuts in sequence after removing the wheel to inspect rotor movement. [t1018]
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Remove the wheel to inspect rotor movement on the studs.
-2. [Partial] Torque down all lug nuts in sequence.
-
-_Procedure reported by [t1018]._
-
 ## Tips & gotchas
 
 - [Partial] Watch for excessive play where the rotor rotates independently of the hub or stud before tightening lugs. [t1018]
 
 ## Source attributions
 
-- **t1018**: JeffPro4x, "Clunk/Click from front suspension", 2014-08-12. https://www.xterranation.org/index.php?threads/clunk-click-from-front-suspension.5782/
+- **t1018**: "Clunk/Click from front suspension", 2014-08-12. https://www.xterranation.org/index.php?threads/clunk-click-from-front-suspension.5782/
 

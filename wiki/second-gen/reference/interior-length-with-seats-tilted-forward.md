@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -36,7 +36,7 @@ verification:
 
 ## Summary
 
-Measure interior length with seats tilted forward from hatch to front seat backs. [t228]
+The owner's sleeping layout has the rear seat bottoms removed and the front seats slid and tilted forward, and he gives the usable length measured forward from the rear hatch in that setup. [t228]
 
 ## Procedure
 
@@ -54,5 +54,5 @@ _Procedure reported by [t228]._
 
 ## Source attributions
 
-- **t228**: outback97, "Sleeping in the Xterra (2nd Gen) interior dimensions", 2023-03-24. https://www.xterranation.org/index.php?threads/sleeping-in-the-xterra-2nd-gen-interior-dimensions.10901/
+- **t228**: "Sleeping in the Xterra (2nd Gen) interior dimensions", 2023-03-24. https://www.xterranation.org/index.php?threads/sleeping-in-the-xterra-2nd-gen-interior-dimensions.10901/
 

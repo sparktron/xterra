@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -45,11 +45,6 @@ Add uprights and use aluminum angle quick fists to make a paddle carrier mounted
 1. [Partial] Add uprights to keep the canoe solidly in place on a 48 inch crossbar.
 
 _Procedure reported by [t271]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-strut-channel-cross-bars-roof-rack.9099/>_
-
-## Specifications
-
-- **Crossbar length for canoe**: 48" [t271] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

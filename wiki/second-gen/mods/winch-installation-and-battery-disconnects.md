@@ -24,11 +24,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 1
+  reviewed_items: 0
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -56,10 +56,6 @@ verification:
 
 - **Heavy duty switch depth**: 3-3/8" [t396] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Heavy duty switch diameter**: 5-1/4 square inches [t396] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Switch continuous amperage (single switch)**: 140a [t396] (Claude-reviewed)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -68,10 +64,10 @@ verification:
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/19/19995-06a390be0107176d88b72f4f10b3e61f.jpg] [t396]
-- [image: https://www.xterranation.org/data/attachments/20/20004-092724a8f371e471ef9a407f29bf44ec.jpg] [t396]
+- https://www.xterranation.org/data/attachments/19/19995-06a390be0107176d88b72f4f10b3e61f.jpg [t396]
+- https://www.xterranation.org/data/attachments/20/20004-092724a8f371e471ef9a407f29bf44ec.jpg [t396]
 
 ## Source attributions
 
-- **t396**: xyoverland, "Winch Installation - Battery Disconnect or Direct Wire?", 2021-12-28. https://www.xterranation.org/index.php?threads/winch-installation-battery-disconnect-or-direct-wire.10439/
+- **t396**: "Winch Installation - Battery Disconnect or Direct Wire?", 2021-12-28. https://www.xterranation.org/index.php?threads/winch-installation-battery-disconnect-or-direct-wire.10439/
 

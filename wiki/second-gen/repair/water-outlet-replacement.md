@@ -6,8 +6,7 @@ generation: second-gen
 category: repair
 applies_to:
   years: []
-  trims:
-  - N50
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -22,12 +21,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 4
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -40,7 +38,7 @@ verification:
 
 ## Summary
 
-Drop the transmission to access the area, then use wobble extensions and dual U-joints if necessary. [t924]
+The water outlet is very hard to reach: one Pathfinder owner needed the transmission dropped, and the poster wonders whether wobble extensions and dual U-joints could reach it without doing that. [t924]
 
 ## Procedure
 
@@ -59,10 +57,6 @@ _Procedure reported by [t924]._
 ## Tips & gotchas
 
 - [Partial] Check manual pointers before starting. [t924]
-
-## Diagrams (links only)
-
-- http://www.thenewx.org/forum/images/smilies/icon_scratch.gif [t924]
 
 ## Source attributions
 

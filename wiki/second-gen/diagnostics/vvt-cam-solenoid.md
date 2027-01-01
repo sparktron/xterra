@@ -20,14 +20,14 @@ parts:
 sources:
 - t22
 - t30
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 2
-  partial_items: 10
+  partial_items: 8
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 8
+  withheld_items: 13
   pending_safety_values: 0
 ---
 -->
@@ -35,6 +35,8 @@ verification:
 # VVT and cam solenoid issues
 
 > **Guide for this job:** [VVT and cam solenoid issues](../vehicle/guides/vvt-cam-solenoid.md) is a hand-written guide that cites every step and number. This page collects what forum threads add.
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -50,31 +52,12 @@ verification:
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
-1. Ensure battery voltage is more than 12.9V at idle.
-2. Confirm engine coolant temperature is between 70°C and 100°C (158°F - 212°F).
-3. Set the PNP switch to ON position.
-4. [Partial] Turn off any electric loads like air conditioner, headlamps, or rear window defogger.
-5. Ensure steering wheel is in a neutral straight-ahead position.
-6. Verify vehicle speed is stopped and transmission is warmed up (or drive for 10 minutes if no CONSULT-II).
-7. [Partial] Perform Accelerator Pedal Released Position Learning first.
-8. [Partial] Perform Throttle Valve Closed Position Learning next.
-9. Start the engine and warm it to normal operating temperature.
-10. Turn ignition switch OFF and wait at least 10 seconds.
-11. Confirm accelerator pedal is fully released, then turn ignition ON and wait 3 seconds.
-12. Repeat quickly five times within a 5-second window: fully depress accelerator, then fully release it.
-13. Wait 7 seconds, then fully depress the accelerator pedal and hold for approximately 20 seconds until MIL blinks solid.
-14. Fully release the accelerator pedal within 3 seconds after the MIL turns ON.
-
-_Procedure reported by [t22]._
-
-<details><summary>Alternate procedure [t22] [Partial]</summary>
-
 1. Check that the accelerator pedal is fully released.
 2. Turn the ignition switch ON and wait at least 2 seconds.
 3. Turn the ignition switch OFF and wait at least 10 seconds.
 4. [Partial] Turn the ignition switch ON again and wait at least 2 seconds.
 
-</details>
+_Procedure reported by [t22]._
 
 ## Tools
 
@@ -97,6 +80,6 @@ _Procedure reported by [t22]._
 
 ## Source attributions
 
-- **t22**: Shiny, "Throttle Bottle Idle Air Re-learn", 2009-01-01. https://www.thenewx.org/threads/throttle-bottle-idle-air-re-learn.14334/
-- **t30**: Fresh Prince, "How-to: VIAS Rattle Fix", 2015-02-15. https://www.thenewx.org/threads/how-to-vias-rattle-fix.181130/
+- **t22**: "Throttle Bottle Idle Air Re-learn", 2009-01-01. https://www.thenewx.org/threads/throttle-bottle-idle-air-re-learn.14334/
+- **t30**: "How-to: VIAS Rattle Fix", 2015-02-15. https://www.thenewx.org/threads/how-to-vias-rattle-fix.181130/
 

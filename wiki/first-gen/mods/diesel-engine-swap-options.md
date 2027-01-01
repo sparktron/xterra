@@ -22,7 +22,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 4
@@ -46,9 +46,9 @@ _No verified summary yet._
 
 ## Diagrams (links only)
 
-- http://www.thenewx.org/forum/30-xterra-projects/164506-xterra-tdi-swap.html [t1573]
+- [Partial] http://www.thenewx.org/forum/30-xterra-projects/164506-xterra-tdi-swap.html [t1573]
 
 ## Source attributions
 
-- **t1573**: mantree, "Tdi swap?", 2016-07-09. https://www.xterranation.org/index.php?threads/tdi-swap.7712/
+- **t1573**: "Tdi swap?", 2016-07-09. https://www.xterranation.org/index.php?threads/tdi-swap.7712/
 

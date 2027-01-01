@@ -13,9 +13,7 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts:
-- name: Sheet metal
-  oem_part_no: ''
+parts: []
 sources:
 - t179
 confidence: '[Unverified]'
@@ -25,7 +23,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -48,15 +46,11 @@ Bend the engine front section of a custom 3/16 sheet metal skid. [t179]
 
 _Procedure reported by [t179]._
 
-## Parts
-
-- Sheet metal: Thickness: 3/16 inch [t179]
-
 ## Tips & gotchas
 
 - Factory plans may suggest a 15-degree bend, but fabricators often use nearly 35 degrees for better coverage. [t179]
 
 ## Source attributions
 
-- **t179**: GPD605X, "2nd Gen Skid Plans", 2013-09-04. https://www.xterranation.org/index.php?threads/2nd-gen-skid-plans.4029/
+- **t179**: "2nd Gen Skid Plans", 2013-09-04. https://www.xterranation.org/index.php?threads/2nd-gen-skid-plans.4029/
 

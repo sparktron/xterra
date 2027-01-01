@@ -62,5 +62,5 @@ _Procedure reported by [t1029]._
 
 ## Source attributions
 
-- **t1029**: RioDeColumbia, "LED 40" Light bar mounted on roof?", 2014-11-27. https://www.xterranation.org/index.php?threads/led-40-light-bar-mounted-on-roof.6185/
+- **t1029**: "LED 40" Light bar mounted on roof?", 2014-11-27. https://www.xterranation.org/index.php?threads/led-40-light-bar-mounted-on-roof.6185/
 

@@ -52,5 +52,5 @@ verification:
 
 ## Source attributions
 
-- **t1195**: drbandkgb, "Rating tires Gen-1", 2011-10-27. https://www.xterranation.org/index.php?threads/rating-tires-gen-1.35/
+- **t1195**: "Rating tires Gen-1", 2011-10-27. https://www.xterranation.org/index.php?threads/rating-tires-gen-1.35/
 

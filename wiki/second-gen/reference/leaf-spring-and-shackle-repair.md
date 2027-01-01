@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 3
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
@@ -52,6 +52,8 @@ _Procedure reported by [t693]._
 
 <details><summary>Alternate procedure [t693] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Cut the swaybar brackets off to avoid interference with the leaf plate.
 
 </details>
@@ -68,5 +70,5 @@ _Procedure reported by [t693]._
 
 ## Source attributions
 
-- **t693**: xyoverland, "Ado Launches Recessed U-bolt Plates For 2nd Gen X", 2020-08-25. https://www.xterranation.org/index.php?threads/ado-launches-recessed-u-bolt-plates-for-2nd-gen-x.9657/
+- **t693**: "Ado Launches Recessed U-bolt Plates For 2nd Gen X", 2020-08-25. https://www.xterranation.org/index.php?threads/ado-launches-recessed-u-bolt-plates-for-2nd-gen-x.9657/
 

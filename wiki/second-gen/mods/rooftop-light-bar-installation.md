@@ -27,7 +27,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -53,5 +53,5 @@ verification:
 
 ## Source attributions
 
-- **t905**: emtmark, "The big light up", 2015-09-15. https://www.xterranation.org/index.php?threads/the-big-light-up.7187/
+- **t905**: "The big light up", 2015-09-15. https://www.xterranation.org/index.php?threads/the-big-light-up.7187/
 

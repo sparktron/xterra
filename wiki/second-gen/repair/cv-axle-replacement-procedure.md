@@ -6,8 +6,7 @@ generation: second-gen
 category: repair
 applies_to:
   years: []
-  trims:
-  - Titan Swap
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -19,7 +18,6 @@ tools:
 - Jack and jack stands
 - Bottle jack
 - 32mm socket
-- 17, 19, and 21mm wrenches/sockets
 - Breaker bar
 - PB Blaster or penetrant oil
 - Ball joint separator (pickle fork)
@@ -30,10 +28,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 11
+  partial_items: 13
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -89,6 +87,8 @@ _Procedure reported by [t867]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t867] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the UCA if necessary to create space for insertion.
 2. [Partial] Shove the new CV axle into place, using a second person to fan-angle components as needed.
 
@@ -100,7 +100,6 @@ _Procedure reported by [t867]. Photos of this job are in the source: <https://ww
 - Jack and jack stands [t867]
 - Bottle jack [t867]
 - 32mm socket [t867]
-- 17, 19, and 21mm wrenches/sockets [t867]
 - Breaker bar [t867]
 - PB Blaster or penetrant oil [t867]
 - Ball joint separator (pickle fork) [t867]

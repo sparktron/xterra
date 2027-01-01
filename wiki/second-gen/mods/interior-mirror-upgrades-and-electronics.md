@@ -29,10 +29,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 9
+  partial_items: 10
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -90,7 +90,7 @@ _Procedure reported by [t625]. Photos of this job are in the source: <https://ww
 - https://i.imgur.com/1WZZiJf.jpg [t625]
 - https://i.imgur.com/ETvIeR1.jpg [t625]
 - https://i.imgur.com/KQvb3Ej.jpg [t625]
-- https://i.imgur.com/LpIBsg8.jpg [t625]
+- [Partial] https://i.imgur.com/LpIBsg8.jpg [t625]
 - https://i.imgur.com/Nc8KNCg.jpg [t625]
 - https://i.imgur.com/Rt0Qmng.jpg [t625]
 - https://i.imgur.com/hGCBFEb.jpg [t625]

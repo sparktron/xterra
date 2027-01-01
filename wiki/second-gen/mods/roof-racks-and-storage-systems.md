@@ -85,12 +85,12 @@ _Procedure reported by [t940]. Photos of this job are in the source: <https://ww
 
 ## Diagrams (links only)
 
-- [image: http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/2013-03-03_17-29-19_151_zps9411256f.jpg] [t940]
-- [image: http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/2013-03-03_17-32-49_907_zps6b5c52fb.jpg] [t940]
-- [image: http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/2013-03-03_17-50-04_271_zpsf06d00b3.jpg] [t940]
-- [image: http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/2013-03-03_17-58-22_489_zps9fffa7b7.jpg] [t940]
-- [image: http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/2013-03-03_18-15-13_495_zps3714717e.jpg] [t940]
-- [image: http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/2013-03-03_18-17-17_425_zps0e3bb341.jpg] [t940]
+- http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/2013-03-03_17-29-19_151_zps9411256f.jpg [t940]
+- http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/2013-03-03_17-32-49_907_zps6b5c52fb.jpg [t940]
+- http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/2013-03-03_17-50-04_271_zpsf06d00b3.jpg [t940]
+- http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/2013-03-03_17-58-22_489_zps9fffa7b7.jpg [t940]
+- http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/2013-03-03_18-15-13_495_zps3714717e.jpg [t940]
+- http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/2013-03-03_18-17-17_425_zps0e3bb341.jpg [t940]
 
 ## Source attributions
 

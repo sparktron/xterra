@@ -27,11 +27,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 3
   partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -75,14 +75,9 @@ _Procedure reported by [t464]._
 ## Tips & gotchas
 
 - Utilize the existing grooves in the lid for organization. [t464]
-- Note that the soft plastic of the lid makes drilling very easy and quick. [t464]
-
-## Diagrams (links only)
-
-- https://lh3.googleusercontent.com/007ZSbl24i3WpwFydlxcsL3po8-eqSkPJM6-8YcdH_FmT3S35ZI7x5Jmg9WUUhEKMqCbnvJ7K_hMb5kM4o21GXFIXhAj-6PLmwez6d_vsXBZ83yQ0JH4Ku_Egece9RUuiyIqnjzkfvs=w2400 [t464]
-- https://lh3.googleusercontent.com/lQQZAVaFIj0Nw0jLSFMX0GPNX0YEvax7REWK0n0KBQE0-wOuIJyIEtX65MTWWHzlLTZwpaZSh-UBkuV8aI3xaD7lYzHrQWUbqQn3sb0DpHZVmOQMOORbnyMxAtF6tPoJveculTrsUko=w2400 [t464]
+- Because the tote lid is fairly soft plastic, drilling the holes for the cord is easy. [t464]
 
 ## Source attributions
 
-- **t464**: outback97, "Action Packer Mod - More useful storage", 2021-12-17. https://www.xterranation.org/index.php?threads/action-packer-mod-more-useful-storage.10420/
+- **t464**: "Action Packer Mod - More useful storage", 2021-12-17. https://www.xterranation.org/index.php?threads/action-packer-mod-more-useful-storage.10420/
 

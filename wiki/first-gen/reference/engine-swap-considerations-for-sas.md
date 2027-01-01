@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -31,8 +31,6 @@ verification:
 # Engine swap considerations for SAS
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
-
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -51,9 +49,8 @@ _Procedure reported by [t1481]._
 ## Tips & gotchas
 
 - A 302 or 351C V8 is preferred for its front-sump design and weight distribution. [t1481]
-- [Partial] [Unverified value] GM engines (like a 5.3L) are rear sumped, requiring careful clearance checks. [t1481]
 
 ## Source attributions
 
-- **t1481**: Edodrian, "SAS Questions. Axles and SAS Kits", 2012-11-27. https://www.xterranation.org/index.php?threads/sas-questions-axles-and-sas-kits.2535/
+- **t1481**: "SAS Questions. Axles and SAS Kits", 2012-11-27. https://www.xterranation.org/index.php?threads/sas-questions-axles-and-sas-kits.2535/
 

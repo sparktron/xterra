@@ -16,8 +16,6 @@ tools: []
 parts:
 - name: C200 Nissan Rear End Bolts
   oem_part_no: ''
-- name: D44 Rear End Bolts
-  oem_part_no: ''
 sources:
 - t592
 confidence: '[Unverified]'
@@ -27,7 +25,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -53,7 +51,6 @@ _Procedure reported by [t592]._
 ## Parts
 
 - C200 Nissan Rear End Bolts: 6 – M10 30mm x 1.25 [t592]
-- D44 Rear End Bolts: 8 - 5/16"x1" [t592]
 
 ## Tips & gotchas
 
@@ -61,5 +58,5 @@ _Procedure reported by [t592]._
 
 ## Source attributions
 
-- **t592**: gorillamel, "Shrockworks Skid hardware", 2013-08-18. https://www.xterranation.org/index.php?threads/shrockworks-skid-hardware.3941/
+- **t592**: "Shrockworks Skid hardware", 2013-08-18. https://www.xterranation.org/index.php?threads/shrockworks-skid-hardware.3941/
 

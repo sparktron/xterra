@@ -204,3 +204,30 @@ def disputed(values: dict[SpecKey, set[tuple[str, str]]]) -> set[SpecKey]:
                 if any(not equivalent(x, y) for x in values[a] for y in values[b] if x != y):
                     result.update({a, b})
     return result
+
+
+_GEAR_OIL = re.compile(r"\bGL-?[45]\b|\bgear (?:oil|lube)\b", re.I)
+_ATF = re.compile(r"\bATF\b|\bautomatic transmission fluid\b|\bmatic[ -]?[DJKS]\b|\bdexron\b|\bmercon\b", re.I)
+_TRANSFER_CASE = re.compile(r"\b(?:transfer|t)[ -]?case\b", re.I)
+_OTHER_GEARBOX = re.compile(r"\b(?:differentials?|diffs?|axles?|transmissions?|transaxle|gearbox)\b", re.I)
+_WARNING = re.compile(r"\b(?:not|never|avoid|without|instead|rather)\b|n't\b", re.I)
+
+
+def _fluid_family(text: str) -> str:
+    """"gear oil" or "ATF" when the text names exactly one of the two, else ""."""
+    gear, atf = bool(_GEAR_OIL.search(text)), bool(_ATF.search(text))
+    return "" if gear == atf else "gear oil" if gear else "ATF"
+
+
+def fluid_differs(text: str, subject: str, manual: Iterable[ManualFact]) -> list[ManualFact]:
+    """The factory's transfer-case fluids, if `text` puts a fluid of another family (gear oil or ATF) in the transfer
+    case. `subject` is the page title, which says what a line is about when the line does not. A line or title that also
+    names another gearbox, a warning, and a line naming both families are left alone. This is a caution and not a
+    `compare` result: it never claims the cited manual covers the report's model years."""
+    about = text if _TRANSFER_CASE.search(text) else f"{subject} {text}"
+    family = _fluid_family(text)
+    if not family or not _TRANSFER_CASE.search(about) or _WARNING.search(text) \
+            or _OTHER_GEARBOX.search(_ATF.sub("", about)):
+        return []
+    return [f for f in manual if f.component == "Transfer case" and f.measure == "fluid-type"
+            and _fluid_family(f.value) not in ("", family)]

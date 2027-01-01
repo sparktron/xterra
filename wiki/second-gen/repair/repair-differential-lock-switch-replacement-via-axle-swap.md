@@ -21,7 +21,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -50,9 +50,9 @@ _Procedure reported by [t294]._
 
 ## Diagrams (links only)
 
-- http://www.thenewx.org/forum/9-general-xterra/61777-first-issue-new-rear-axle-ordered.html [t294]
+- [Partial] http://www.thenewx.org/forum/9-general-xterra/61777-first-issue-new-rear-axle-ordered.html [t294]
 
 ## Source attributions
 
-- **t294**: maillet282, "C1187 : diff Lock sensor and abs/VDC/diff lock lights on", 2016-05-02. https://www.xterranation.org/index.php?threads/c1187-diff-lock-sensor-and-abs-vdc-diff-lock-lights-on.7638/
+- **t294**: "C1187 : diff Lock sensor and abs/VDC/diff lock lights on", 2016-05-02. https://www.xterranation.org/index.php?threads/c1187-diff-lock-sensor-and-abs-vdc-diff-lock-lights-on.7638/
 

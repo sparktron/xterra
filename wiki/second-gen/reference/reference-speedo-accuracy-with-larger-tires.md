@@ -51,5 +51,5 @@ verification:
 
 ## Source attributions
 
-- **t606**: RioDeColumbia, "Adjust speedometer for tire size?", 2015-07-21. https://www.xterranation.org/index.php?threads/adjust-speedometer-for-tire-size.7052/
+- **t606**: "Adjust speedometer for tire size?", 2015-07-21. https://www.xterranation.org/index.php?threads/adjust-speedometer-for-tire-size.7052/
 

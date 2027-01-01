@@ -23,7 +23,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -46,12 +46,7 @@ Estimate hose run between the adapter and cooler using a 3/8" hose of 6 to 10 fe
 
 _Procedure reported by [t786]._
 
-## Specifications
-
-- **Estimated 3/8" hose length**: 6-10 feet [t786] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Source attributions
 
-- **t786**: Killswitch, "Transmission cooler and the bypass...Question", 2012-06-12. https://www.xterranation.org/index.php?threads/transmission-cooler-and-the-bypass-question.1783/
+- **t786**: "Transmission cooler and the bypass...Question", 2012-06-12. https://www.xterranation.org/index.php?threads/transmission-cooler-and-the-bypass-question.1783/
 

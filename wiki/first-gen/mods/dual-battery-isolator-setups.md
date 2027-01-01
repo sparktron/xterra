@@ -34,7 +34,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 6
+  partial_items: 9
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
@@ -65,6 +65,8 @@ verification:
 _Procedure reported by [t2163]._
 
 <details><summary>Alternate procedure [t2163] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a 200-amp solenoid to separate the two batteries when the truck is off.
 2. [Partial] Connect the solenoid trigger wire to a feed that stays hot only while the motor runs, avoiding power during cranking.
@@ -97,9 +99,9 @@ _Procedure reported by [t2163]._
 
 ## Diagrams (links only)
 
-- [image: http://img88.imageshack.us/img88/5572/dualbatterynd4spdse.png] [t2163]
+- [Partial] http://img88.imageshack.us/img88/5572/dualbatterynd4spdse.png [t2163]
 
 ## Source attributions
 
-- **t2163**: TKDx00, "Dual Battery isolator setup", 2011-12-24. https://www.xterranation.org/index.php?threads/dual-battery-isolator-setup.625/
+- **t2163**: "Dual Battery isolator setup", 2011-12-24. https://www.xterranation.org/index.php?threads/dual-battery-isolator-setup.625/
 

@@ -19,7 +19,7 @@ parts:
 sources:
 - t236
 - t938
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
@@ -32,6 +32,8 @@ verification:
 -->
 
 # Wiring routing paths through interior
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -61,6 +63,6 @@ _Procedure reported by [t938]._
 
 ## Source attributions
 
-- **t236**: BrettX, "Auto-Dim Mirror Install", 2019-08-21. https://www.xterranation.org/index.php?threads/auto-dim-mirror-install.9008/
-- **t938**: mudchet, "Question: How to remove headliner?", 2013-09-10. https://www.xterranation.org/index.php?threads/question-how-to-remove-headliner.4055/
+- **t236**: "Auto-Dim Mirror Install", 2019-08-21. https://www.xterranation.org/index.php?threads/auto-dim-mirror-install.9008/
+- **t938**: "Question: How to remove headliner?", 2013-09-10. https://www.xterranation.org/index.php?threads/question-how-to-remove-headliner.4055/
 

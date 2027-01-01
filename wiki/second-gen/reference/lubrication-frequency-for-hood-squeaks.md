@@ -38,5 +38,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t36**: scorpio, "How-to: Stop Hood Squeak - PBR", 2013-05-11. https://www.thenewx.org/threads/how-to-stop-hood-squeak-pbr.63948/
+- **t36**: "How-to: Stop Hood Squeak - PBR", 2013-05-11. https://www.thenewx.org/threads/how-to-stop-hood-squeak-pbr.63948/
 

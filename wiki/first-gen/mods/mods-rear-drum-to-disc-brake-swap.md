@@ -7,10 +7,10 @@ category: mods
 applies_to:
   years: []
   trims:
-  - 4x4
   - X
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform:
 - Frontier
 difficulty: null
@@ -22,7 +22,6 @@ tools:
 - Breaker bar
 - Flat head screwdriver and hammer
 - 13/64 drill bit
-- 6mm x 1.0 tap
 - ABS ring puller tool
 - Shop press or heavy-duty vise
 - Flat steel bar
@@ -39,8 +38,6 @@ parts:
   oem_part_no: ''
 - name: New outer bearings and seals
   oem_part_no: ''
-- name: Outer wheel bearing race
-  oem_part_no: ''
 - name: Parking brake kit (e.g., 300ZX or Pathfinder)
   oem_part_no: ''
 - name: Pathfinder disc brake backing plates
@@ -56,13 +53,13 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 10
+  reviewed_items: 2
+  partial_items: 12
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 7
+  withheld_items: 9
   pending_safety_values: 0
 ---
 -->
@@ -77,7 +74,7 @@ verification:
 
 [Partial] Source an 88-95 Pathfinder rear axle assembly and swap it onto Xterra front or rear axle shafts. [t1134]
 
-Swap rear drum brakes to disc by removing the ABS ring and installing new axle studs. [t1134]
+Xterra axle shafts come apart like the Pathfinder ones except that the ABS ring must be pulled off first and discarded, since new rings will be installed. [t1134]
 
 ## Procedure
 
@@ -102,7 +99,6 @@ _Procedure reported by [t1134]._
 - Breaker bar [t1134]
 - Flat head screwdriver and hammer [t1134]
 - 13/64 drill bit [t1134]
-- 6mm x 1.0 tap [t1134]
 - ABS ring puller tool [t1134]
 - Shop press or heavy-duty vise [t1134]
 - [Partial] Flat steel bar [t1134]
@@ -116,7 +112,6 @@ _Procedure reported by [t1134]._
 - Grease seal and anti-seize compound [t1134]
 - Inner roller bearings [t1134]
 - New outer bearings and seals [t1134]
-- Outer wheel bearing race [t1134]
 - [Partial] Parking brake kit, e.g., 300ZX or Pathfinder [t1134]
 - Pathfinder disc brake backing plates [t1134]
 - [Partial] Pathfinder rear axle assembly, with calipers: From an 88-95 Pathfinder with H233 axles and coil springs. [t1134]
@@ -136,8 +131,8 @@ _Procedure reported by [t1134]._
 
 ## Diagrams (links only)
 
-- [image: http://images.tapatalk-cdn.com/15/10/28/e021eb7aea69b2ae541ac74e1f536b0f.jpg] [t1134]
-- [image: http://uploads.tapatalk-cdn.com/20160312/c6319c1eede560d63abed5926e3d5edb.jpg] [t1134]
+- [Partial] http://images.tapatalk-cdn.com/15/10/28/e021eb7aea69b2ae541ac74e1f536b0f.jpg [t1134]
+- [Partial] http://uploads.tapatalk-cdn.com/20160312/c6319c1eede560d63abed5926e3d5edb.jpg [t1134]
 
 ## Source attributions
 

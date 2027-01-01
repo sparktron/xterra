@@ -49,5 +49,5 @@ _Procedure reported by [t685]._
 
 ## Source attributions
 
-- **t685**: Taylor Spaulding, "How to not bind my CVs with SPC UCAs", 2021-01-21. https://www.xterranation.org/index.php?threads/how-to-not-bind-my-cvs-with-spc-ucas.9887/
+- **t685**: "How to not bind my CVs with SPC UCAs", 2021-01-21. https://www.xterranation.org/index.php?threads/how-to-not-bind-my-cvs-with-spc-ucas.9887/
 

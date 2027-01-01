@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - PRO-2X
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -20,28 +19,35 @@ parts:
   oem_part_no: ''
 - name: Bump stops
   oem_part_no: ''
+- name: Lift kit
+  oem_part_no: ''
 - name: Lower control arms
   oem_part_no: ''
 sources:
+- t152
 - t467
 - t553
+- t555
+- t700
+- t949
 - t962
 - t1020
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 15
+  reviewed_items: 1
+  partial_items: 42
   partial_fields:
-  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 7
   pending_safety_values: 0
 ---
 -->
 
 # Lift kits and suspension lifts
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -97,6 +103,18 @@ Use a 2-inch to 4-inch lift range for the rear Radflo shock setup. [t553]
 
 Use a 600 lb/in spring rate for setups with lighter bumpers or winches. [t553]
 
+[Partial] Use a 650 lb/in spring rate for setups with heavier bumpers or winches. [t553]
+
+Explains that a body lift spaces the body higher from the frame without altering frame height or ground clearance, serving primarily to create room for larger tires. [t949]
+
+Details how suspension lifts increase frame height while larger tires increase both differential and frame clearance, distinguishing their specific contributions to total ground clearance. [t949]
+
+Top hat spacers move the shock physically down from the mounting point, while preload spacers sit between the coil spring and seats to increase coil preload. [t152]
+
+Installing Hellwig 550# helper springs on Alcan leaf springs provides a measurable increase in rear ride height, improving vehicle levelness under load. [t555]
+
+[Partial] Explains that second-generation lift kits typically offer 2.5-inch or 5-inch options with drop brackets, skipping intermediate heights due to control arm travel limits. [t700]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -108,12 +126,16 @@ _Procedure reported by [t962]._
 
 <details><summary>Alternate procedure [t962] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a PRG PML 2-inch lift kit.
 2. [Partial] Keep the factory leaf springs in place.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Set the front ride height about one inch lower than the rear initially.
 2. Allow time for the rear suspension to settle under load before leveling.
@@ -122,6 +144,8 @@ _Procedure reported by [t962]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the front sway bar to maximize droop and flex.
 2. [Partial] Reinstall it later if desired, or discard entirely for maximum off-road capability.
 
@@ -129,11 +153,15 @@ _Procedure reported by [t962]._
 
 <details><summary>Alternate procedure [t467] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install new Upper Control Arms (UCAs) to fix CBC issues.
 
 </details>
 
 <details><summary>Alternate procedure [t467] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Chop old lower control arms into pieces if necessary for fitment.
 
@@ -141,11 +169,15 @@ _Procedure reported by [t962]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install QX56 CV axles if running a Titan swap setup.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Ensure the rear leaf springs retain stock pinion angle alignment.
 
@@ -153,11 +185,15 @@ _Procedure reported by [t962]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Verify that the rear leaf springs do not require shimming, though this is not guaranteed.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Use a 600 lb/in spring rate for lighter setups or bumpers.
 
@@ -165,11 +201,15 @@ _Procedure reported by [t962]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Use a 650 lb/in spring rate for heavier setups with steel bumpers or winches.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Aim for a minimum of 2 inches of front droop to prevent binding ball joints.
 
@@ -177,11 +217,15 @@ _Procedure reported by [t962]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Target a total front lift of 2.5 to 2.75 inches for balanced performance.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Expect the rear to settle over time, requiring initial front leveling adjustments.
 
@@ -189,11 +233,15 @@ _Procedure reported by [t962]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Ensure the rear remains level while towing, even if it sags under normal load.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Consider using a 1-inch spacer on top of the front coil overs to increase lift.
 
@@ -201,11 +249,15 @@ _Procedure reported by [t962]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Use a 0.5-inch thick spacer on top of the front coil overs to gain approximately one inch of lift.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Consider a 650 lb/in spring option for setups with heavier components.
 
@@ -213,11 +265,15 @@ _Procedure reported by [t962]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Use a 2.5-inch extended length coil over for the front Radflo setup.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Use a 2-inch to 2.5-inch lift range for the rear Alcan leaf springs.
 
@@ -225,17 +281,23 @@ _Procedure reported by [t962]._
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Use a 2-inch to 4-inch lift range for the rear Radflo shock setup.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Use a 600 lb/in spring rate for setups with lighter bumpers or winches.
 
 </details>
 
 <details><summary>Alternate procedure [t553] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Use a 650 lb/in spring rate for setups with heavier bumpers or winches.
 
@@ -245,24 +307,49 @@ _Procedure reported by [t962]._
 
 - [Partial] Adjustable cam bolts, for later years: Required for lifts to adjust geometry [t467]
 - [Partial] Bump stops: Required on the Lower Control Arm if using a UCA [t467]
+- Lift kit: Available in 2.5 inch and 5 inch configurations [t700]
 - [Partial] Lower control arms: Often needed when lifting without adjustable cams or if old ones need chopping [t467]
+
+## Specifications
+
+- **Tire-to-fender measurement after installation**: 8 3/8" [t555] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire-to-fender measurement before installation**: 7 7/8" [t555] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - [Partial] Consider that front suspension upgrades often require a chain reaction of parts. [t467]
-- For lifts over 2 inches, Control Arm Bushing Cracks (CBC) may occur. [t467]
+- With more than 2 inches of lift you may get CBC, which new upper control arms can fix, though those arms then call for a larger bump stop on the lower control arm. [t467]
 - Stock shackles are inexpensive and may be worth replacing rather than sanding down to fit. [t467]
 - Look up part numbers specifically for parts recommended to never be re-used. [t467]
 - Check the stock shackle price, which is noted as being very low ($14). [t467]
+- A body lift does not push the frame down or raise it; the frame remains stationary while the body moves up. [t949]
+- Body lifts are best viewed as an alternative to fender trimming for fitting larger tires rather than a traditional suspension lift. [t949]
+- [Partial] For vehicles with tire sizes under approximately 35 inches, a body lift may be unnecessary if a suspension lift is already installed. [t949]
+- A suspension lift raises the frame and increases frame clearance directly. [t949]
+- Larger tires increase differential and frame height by an amount equal to the tire radius increase. [t949]
+- For rock crawling, a higher suspension lift is preferred for obstacle clearance, while larger tires assist in rolling over obstacles. [t949]
+- Top hat spacers physically lower the entire shock from its mounting point. [t152]
+- Preload spacers increase the load on the coil spring by sitting between the spring and its seats. [t152]
+- Control arm travel limitations influence the jump from 2.5-inch to 5-inch lift kits. [t700]
+
+## Common mistakes
+
+- Confusing the benefits of a suspension lift with those of a body lift when evaluating frame clearance improvements. [t949]
 
 ## Diagrams (links only)
 
-- http://www.prgproducts.com/shop/product/prg-2xe31mk-x/ [t962]
+- [Partial] http://www.prgproducts.com/shop/product/prg-2xe31mk-x/ [t962]
 
 ## Source attributions
 
+- **t152**: "Sway Bar and impact on suspension travel", 2023-02-03. https://www.xterranation.org/index.php?threads/sway-bar-and-impact-on-suspension-travel.10850/
 - **t467**: xyoverland, "Idea for a "you may also need to consider..." by common upgrades", 2021-10-21. https://www.xterranation.org/index.php?threads/idea-for-a-you-may-also-need-to-consider-by-common-upgrades.10326/
-- **t553**: scoyoc, "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
-- **t962**: RioDeColumbia, "Best way to start lifting X?", 2015-05-02. https://www.xterranation.org/index.php?threads/best-way-to-start-lifting-x.6817/
-- **t1020**: Kyle, "Selecting a Lift?", 2014-08-10. https://www.xterranation.org/index.php?threads/selecting-a-lift.5775/
+- **t553**: "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t555**: "Alcans + helper springs possible?", 2021-06-20. https://www.xterranation.org/index.php?threads/alcans-helper-springs-possible.10116/
+- **t700**: "Cv Angles", 2020-05-24. https://www.xterranation.org/index.php?threads/cv-angles.9538/
+- **t949**: "Is a 2" BL worth getting?", 2015-07-27. https://www.xterranation.org/index.php?threads/is-a-2-bl-worth-getting.7072/
+- **t962**: "Best way to start lifting X?", 2015-05-02. https://www.xterranation.org/index.php?threads/best-way-to-start-lifting-x.6817/
+- **t1020**: "Selecting a Lift?", 2014-08-10. https://www.xterranation.org/index.php?threads/selecting-a-lift.5775/
 

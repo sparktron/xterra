@@ -60,5 +60,5 @@ _Procedure reported by [t782]._
 
 ## Source attributions
 
-- **t782**: smplone, "How to get colder air in airbox?", 2013-09-12. https://www.xterranation.org/index.php?threads/how-to-get-colder-air-in-airbox.4070/
+- **t782**: "How to get colder air in airbox?", 2013-09-12. https://www.xterranation.org/index.php?threads/how-to-get-colder-air-in-airbox.4070/
 

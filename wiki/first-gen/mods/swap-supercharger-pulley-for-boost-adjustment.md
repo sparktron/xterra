@@ -40,5 +40,5 @@ verification:
 
 ## Source attributions
 
-- **t2031**: Phillip Klingensmith, "supercharger rebuild", 2014-04-08. https://www.xterranation.org/index.php?threads/supercharger-rebuild.5132/
+- **t2031**: "supercharger rebuild", 2014-04-08. https://www.xterranation.org/index.php?threads/supercharger-rebuild.5132/
 

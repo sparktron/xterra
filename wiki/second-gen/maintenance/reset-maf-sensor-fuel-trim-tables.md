@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -55,5 +55,5 @@ _Procedure reported by [t338]._
 
 ## Source attributions
 
-- **t338**: MARSHBUSTER, "Sensors", 2021-05-15. https://www.xterranation.org/index.php?threads/sensors.10051/
+- **t338**: "Sensors", 2021-05-15. https://www.xterranation.org/index.php?threads/sensors.10051/
 

@@ -58,5 +58,5 @@ _Procedure reported by [t214]._
 
 ## Source attributions
 
-- **t214**: snoborderphx, "Wheel Spacers Overview: Hub/Lug/Wheel-Centric", 2015-04-07. https://www.xterranation.org/index.php?threads/wheel-spacers-overview-hub-lug-wheel-centric.6706/
+- **t214**: "Wheel Spacers Overview: Hub/Lug/Wheel-Centric", 2015-04-07. https://www.xterranation.org/index.php?threads/wheel-spacers-overview-hub-lug-wheel-centric.6706/
 

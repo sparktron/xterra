@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -46,18 +46,11 @@ verification:
 
 _Procedure reported by [t140]._
 
-## Specifications
-
-- **Part number**: #660 (or Niss047BXterra) [t140] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Price per pair**: $330 each set [t140] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Diagrams (links only)
 
-- [image: https://www.ironman4x4.com/products/rear-leaf-spring-2-lift-heavy-load-660-lbs-gvm-nissan-xterra-2005-2015-niss047bxterra/] [t140]
+- https://www.ironman4x4.com/products/rear-leaf-spring-2-lift-heavy-load-660-lbs-gvm-nissan-xterra-2005-2015-niss047bxterra/ [t140]
 
 ## Source attributions
 
-- **t140**: xyoverland, "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
+- **t140**: "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
 

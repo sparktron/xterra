@@ -38,5 +38,5 @@ Matic J uses a synthetic blend while Matic S utilizes a full synthetic. [t648]
 
 ## Source attributions
 
-- **t648**: X4Life, "differences in radiators in automatic or manual xterra", 2016-03-07. https://www.xterranation.org/index.php?threads/differences-in-radiators-in-automatic-or-manual-xterra.7553/
+- **t648**: "differences in radiators in automatic or manual xterra", 2016-03-07. https://www.xterranation.org/index.php?threads/differences-in-radiators-in-automatic-or-manual-xterra.7553/
 

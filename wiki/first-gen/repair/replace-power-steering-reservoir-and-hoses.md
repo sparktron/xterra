@@ -8,7 +8,8 @@ applies_to:
   years:
   - 2000
   - 2004
-  trims: []
+  trims:
+  - X
   engine: []
   drivetrain: []
 shared_platform: []
@@ -18,19 +19,22 @@ tools: []
 parts:
 - name: Hose
   oem_part_no: ''
+- name: New style power steering high-pressure hose with integrated sensor
+  oem_part_no: ''
 - name: Reservoir Assembly
   oem_part_no: ''
 sources:
+- t1493
 - t2289
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 4
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -45,6 +49,12 @@ verification:
 
 Replace power steering reservoir and hoses [t2289]
 
+[Partial] Replaces a broken pressure sensor on early 2000 Xterra models by installing a newer style high-pressure hose that accommodates the modern sensor design. [t1493]
+
+## Symptoms / When you need this
+
+- Pressure sensor wires broken off at the base [t1493]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -57,14 +67,24 @@ _Procedure reported by [t2289]._
 ## Parts
 
 - Hose: Molded OEM or custom hydraulic shop hose [t2289]
+- [Partial] New style power steering high-pressure hose with integrated sensor [t1493]
 - [Partial] Reservoir Assembly: OEM molded shape preferred [t2289]
 
 ## Tips & gotchas
 
 - The return line is the suction hose that can suck up air if leaking. [t2289]
 - OEM molded hoses are cheap but prone to cracking near exhaust manifolds. [t2289]
+- Vehicles produced prior to June 30, 2000 utilize an older hose design incompatible with newer sensors. [t1493]
+- Newer sensors feature a smaller thread that does not fit the original banjo fitting on early production hoses. [t1493]
+
+## Diagrams (links only)
+
+- https://scontent-ort2-1.xx.fbcdn.net/v/t1.15752-9/p1080x2048/102384229_281224299593825_7296599568420962304_n.jpg?_nc_cat=103&_nc_sid=b96e70&_nc_oc=AQkOg2axTRzqCkSk9hOtW6E9Ri-mGNU6LJUFa74rw2q6Xc_3WcCO7QceyPUPzK7pFGA&_nc_ht=scontent-ort2-1.xx&_nc_tp=6&oh=e9540e94f82a92195f86c0d7455e539e&oe=5F0EC250 [t1493]
+- https://www.rockauto.com/info/903/1S5835__ra_p.jpg [t1493]
+- https://www.rockauto.com/info/925/50-1270-1__ra_p.jpg [t1493]
 
 ## Source attributions
 
-- **t2289**: AZhiAZiAM, "Power Steering.", 2012-12-05. https://www.xterranation.org/index.php?threads/power-steering.2581/
+- **t1493**: "Power Steering Pressure Sensor", 2020-06-15. https://www.xterranation.org/index.php?threads/power-steering-pressure-sensor.9565/
+- **t2289**: "Power Steering.", 2012-12-05. https://www.xterranation.org/index.php?threads/power-steering.2581/
 

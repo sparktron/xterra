@@ -20,11 +20,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 3
+  reviewed_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -39,15 +39,6 @@ verification:
 
 [Partial] Ensure the radiator uses a lever-style cap without a spring while confirming the expansion tank has a standard cap with a spring. [t335]
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Ensure the radiator uses a lever-style cap without a spring.
-2. [Partial] Confirm the coolant expansion tank on the fender has a standard cap with a spring.
-
-_Procedure reported by [t335]._
-
 ## Tools
 
 - [Partial] Radiator caps [t335]
@@ -58,5 +49,5 @@ _Procedure reported by [t335]._
 
 ## Source attributions
 
-- **t335**: Ishmillion27, "Overheating", 2021-07-18. https://www.xterranation.org/index.php?threads/overheating.10179/
+- **t335**: "Overheating", 2021-07-18. https://www.xterranation.org/index.php?threads/overheating.10179/
 

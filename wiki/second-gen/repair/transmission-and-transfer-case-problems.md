@@ -6,8 +6,7 @@ generation: second-gen
 category: repair
 applies_to:
   years: []
-  trims:
-  - C200K
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -29,16 +28,16 @@ parts:
   oem_part_no: ''
 sources:
 - t35
+- t676
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 22
-  partial_items: 3
+  reviewed_items: 21
+  partial_items: 5
   partial_fields:
-  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 10
+  withheld_items: 11
   pending_safety_values: 0
 ---
 -->
@@ -53,7 +52,20 @@ verification:
 
 ## Summary
 
-_No verified summary yet._
+[Partial] Pull the passenger side half shaft to inspect its end entering the differential without removing the entire differential assembly. [t676]
+
+## Symptoms / When you need this
+
+- Passenger side half shaft appears pulled loose or broken inside the differential [t676]
+
+## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Pull the half shaft from its position.
+2. Inspect the end of the half shaft that enters the differential.
+
+_Procedure reported by [t676]._
 
 ## Tools
 
@@ -72,8 +84,6 @@ _No verified summary yet._
 
 - **Lock nut for band servo anchor**: 34ft-lb [t35] (Claude-reviewed)
   - Comparison: owner-reported value.
-- **Oil pump bolt torque (with RTV)**: 35ft*lb [t35] (Claude-reviewed)
-  - Comparison: owner-reported value.
 - **Original 2WD gear ratio**: 2.93 [t35] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Rear extension assembly bolt count**: 10 [t35] ([Unverified] single report)
@@ -86,8 +96,10 @@ _No verified summary yet._
 - Turn the crankshaft clockwise when viewing it from the front of the vehicle. [t35]
 - Use petroleum jelly on new seal rings for easier installation. [t35]
 - [Partial] Source ring and pinion sets from a Frontier vehicle for interchangeability. [t35]
+- The half shaft can be inspected without dropping or removing the entire differential assembly. [t676]
 
 ## Source attributions
 
 - **t35**: USMMA11NC, "How-to: Convert 2wd to 4x4", 2012-01-31. https://www.thenewx.org/threads/how-to-convert-2wd-to-4x4.50752/
+- **t676**: "Not transferring power to the front axle", 2015-03-05. https://www.xterranation.org/index.php?threads/not-transferring-power-to-the-front-axle.6574/
 

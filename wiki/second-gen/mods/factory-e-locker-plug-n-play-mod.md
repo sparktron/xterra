@@ -24,8 +24,8 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 1
+  reviewed_items: 2
+  partial_items: 2
   partial_fields:
   - applies_to
   - difficulty
@@ -67,10 +67,10 @@ _Procedure reported by [t117]._
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/13/13063-2eb9a1a812fe5aea9c9eadf964c3671f.jpg] [t117]
-- [image: https://www.xterranation.org/data/attachments/13/13473-1cd3543dca5753bef503e3561882ceca.jpg] [t117]
+- [Partial] https://www.xterranation.org/data/attachments/13/13063-2eb9a1a812fe5aea9c9eadf964c3671f.jpg [t117]
+- https://www.xterranation.org/data/attachments/13/13473-1cd3543dca5753bef503e3561882ceca.jpg [t117]
 
 ## Source attributions
 
-- **t117**: RM975, "M226 Factory E-locker Plug N Play Mod", 2020-05-09. https://www.xterranation.org/index.php?threads/m226-factory-e-locker-plug-n-play-mod.9513/
+- **t117**: "M226 Factory E-locker Plug N Play Mod", 2020-05-09. https://www.xterranation.org/index.php?threads/m226-factory-e-locker-plug-n-play-mod.9513/
 

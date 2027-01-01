@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -49,12 +49,9 @@ _Procedure reported by [t232]._
 
 ## Diagrams (links only)
 
-- https://amzn.to/2ZGDPb0 [t232]
-- https://amzn.to/3lsix8H [t232]
-- https://www.amazon.com/dp/B07QFG6N3X?ref=ppx_yo2_dt_b_product_details&th=1 [t232]
-- https://www.youtube.com/watch?v=C39vZzSJLwE [t232]
+- [Partial] https://www.youtube.com/watch?v=C39vZzSJLwE [t232]
 
 ## Source attributions
 
-- **t232**: Sturmovik, "Looking for seat covers", 2021-12-01. https://www.xterranation.org/index.php?threads/looking-for-seat-covers.10403/
+- **t232**: "Looking for seat covers", 2021-12-01. https://www.xterranation.org/index.php?threads/looking-for-seat-covers.10403/
 

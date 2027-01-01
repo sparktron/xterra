@@ -7,8 +7,7 @@ category: mods
 applies_to:
   years:
   - 2005
-  trims:
-  - Silver
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []

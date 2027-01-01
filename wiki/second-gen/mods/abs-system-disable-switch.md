@@ -26,10 +26,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 2
-  partial_items: 3
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 9
+  withheld_items: 10
   pending_safety_values: 0
 ---
 -->
@@ -58,8 +58,7 @@ Pop off drink holder molding, locate plug with four wires, and connect snipped b
 
 ## Diagrams (links only)
 
-- https://i.imgur.com/qfTPObn.jpg [t38]
-- https://i.imgur.com/tYZ7z3A.png [t38]
+- [Partial] https://i.imgur.com/tYZ7z3A.png [t38]
 
 ## Source attributions
 

@@ -5,32 +5,61 @@ title: Thermostat, radiator and cooling fan
 generation: first-gen
 category: repair
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2002
+  - 2003
+  - 2004
+  trims:
+  - SE
   engine: []
   drivetrain: []
 shared_platform: []
 difficulty: null
 est_time: null
-tools: []
-parts: []
+tools:
+- Knife for cutting hoses
+- Hose clamp pliers
+- Utility knife or sharp blade
+- Hose clamp pliers
+- Utility knife or sharp blade
+parts:
+- name: Heater Hoses and Clamps
+  oem_part_no: ''
+- name: Straight bypass hose
+  oem_part_no: ''
+- name: Thermostat Housing
+  oem_part_no: ''
+- name: Upper and Lower Heater Hoses with Clamps
+  oem_part_no: ''
+- name: Upper heater core inlet and outlet hoses
+  oem_part_no: ''
 sources:
+- t1305
+- t1323
+- t1712
+- t1733
+- t1862
+- t1878
 - t2017
-confidence: '[Unverified]'
+- t2033
+- t2047
+- t2132
+- t2264
+- t2268
+confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
-  partial_fields: []
+  partial_items: 27
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 15
   pending_safety_values: 0
 ---
 -->
 
 # Thermostat, radiator and cooling fan
-
-> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -38,16 +67,109 @@ verification:
 
 [Partial] Pop off the cylinder heads to install new head gaskets. [t2017]
 
+[Partial] Replaces the standard radiator with a thicker-core unit from supercharged models to enhance engine cooling capacity. [t2033]
+
+[Partial] Locate the single-wire sensor on the metal tube, inspect its tab, check coolant levels, and confirm it corresponds to the dash gauge before replacement. [t1878]
+
+[Partial] Upgrade to a supercharged radiator with a thicker core to drop engine temperature by 10*. [t2264]
+
+[Partial] Replace upper heater core inlet and outlet hoses by cutting them like a banana if difficult to remove. [t1305]
+
+[Partial] Upgrading to a double row supercharged engine radiator replaces a cracked radiator neck with a unit featuring increased cooling surface area. [t1862]
+
+[Partial] Replace the factory mechanical fan due to cracking at the clutch mounting points, inspecting these areas during harmonic balancer replacement. [t2132]
+
+[Partial] Visually inspect the 2002 SE condenser area for fluid leaks and check the mounting location for a missing bolt. [t1712]
+
+[Partial] Replace upper and lower heater hoses with clamps using hose clamp pliers and a utility knife to address coolant leaking from the top heater hose's lower fitting. [t2047]
+
+[Partial] Use hose clamp pliers and a utility knife or sharp blade to remove heater hoses and clamps without breaking core nipples. [t2047]
+
+## Symptoms / When you need this
+
+- Engine rebuild included thermostat housing replacement [t1323]
+- Coolant leak appearing behind the oil pan in front of the transmission after driving under load [t1305]
+- Leak drips onto the passenger side of the exhaust [t1305]
+- [Partial] Cracked radiator neck [t1862]
+- Factory fan cracking all around its mounting points to the clutch [t2132]
+- Coolant leaking from the lower fitting of the top heater hose [t2047]
+- Need to replace heater hoses while avoiding dash removal [t2047]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Locate the metal tube with two sensors by following the top radiator hose.
+2. Identify the sensor closer to the front of the truck which has a single wire.
+3. Inspect the metal tab on the sensor to ensure it is well attached.
+4. [Partial] Check coolant levels before replacing the sensor.
+
+_Procedure reported by [t1878]._
+
+<details><summary>Alternate procedure [t2017] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Pop off the cylinder heads.
 2. [Partial] Install new head gaskets.
 
-_Procedure reported by [t2017]._
+</details>
+
+## Tools
+
+- [Partial] Knife for cutting hoses [t1305]
+- [Partial] Hose clamp pliers [t2047]
+- [Partial] Utility knife or sharp blade [t2047]
+- [Partial] Hose clamp pliers [t2047]
+- [Partial] Utility knife or sharp blade [t2047]
+
+## Parts
+
+- Heater Hoses and Clamps [t2047]
+- Straight bypass hose [t1305]
+- Thermostat Housing [t1323]
+- [Partial] Upper and Lower Heater Hoses with Clamps [t2047]
+- [Partial] Upper heater core inlet and outlet hoses [t1305]
+
+## Tips & gotchas
+
+- Select the radiator designated for 2002-2004 Supercharged models to ensure compatibility. [t2033]
+- The supercharged radiator core is thicker than the naturally aspirated version. [t2033]
+- The heater core fluid circuit is located on the engine side of the thermostat, allowing heat generation before the radiator-side sensors respond. [t1878]
+- The temperature gauge may remain static until the vehicle is driven and the thermostat opens to allow flow to the radiator side. [t1878]
+- The supercharged radiator core is thicker than the naturally aspirated version. [t2264]
+- Upgrading to the supercharged unit can drop engine temperature by 10*. [t2264]
+- Search for 'inlet and outlet heater hoses' rather than 'heater core hoses' to find the correct parts. [t1305]
+- [Partial] Cutting the hoses off like a banana is recommended if they are difficult to remove. [t1305]
+- [Partial] The supercharger radiator features a two-row design that offers increased cooling capacity compared to standard units. [t1733]
+- The supercharged engine radiator features a double row design for increased cooling surface area and efficiency compared to the stock single row. [t1862]
+- [Partial] This upgrade is recommended when replacing a cracked radiator neck. [t1862]
+- Some Xterra models were not equipped with a factory condenser fan. [t1712]
+- [Partial] A missing fan can cause overheating specifically when the A/C is running at idle. [t1712]
+
+## Common mistakes
+
+- Confusing these components with radiator hoses during part searches [t1305]
+- Overlooking the water pump as a potential cause of overheating if it has not been previously replaced. [t1733]
+
+## Diagrams (links only)
+
+- [Partial] http://img.tapatalk.com/d/14/05/09/3era9u6y.jpg [t2264]
+- http://img.tapatalk.com/d/14/05/09/vytybu8a.jpg [t2264]
+- [Partial] https://www.xterranation.org/data/attachments/2/2682-6b5028221f2597919c0f8ab741217ae1.jpg [t2047]
 
 ## Source attributions
 
-- **t2017**: ddddddd, "Leaking Coolant, drips off bell housing", 2015-07-01. https://www.xterranation.org/index.php?threads/leaking-coolant-drips-off-bell-housing.7003/
+- **t1305**: "Coolant leak 02 3.3 NA", 2021-10-30. https://www.xterranation.org/index.php?threads/coolant-leak-02-3-3-na.10345/
+- **t1323**: "Diagnosing 3.3L VG33E issues - running out of ideas & $$ fast - SOS!", 2021-07-27. https://www.xterranation.org/index.php?threads/diagnosing-3-3l-vg33e-issues-running-out-of-ideas-fast-sos.10192/
+- **t1712**: "A/C Condenser or missing condenser fan?", 2017-03-29. https://www.xterranation.org/index.php?threads/a-c-condenser-or-missing-condenser-fan.8070/
+- **t1733**: "Transcooler w/fan + e-fan overheating at high speeds", 2017-06-03. https://www.xterranation.org/index.php?threads/transcooler-w-fan-e-fan-overheating-at-high-speeds.8139/
+- **t1862**: "Spark plugs", 2016-10-28. https://www.xterranation.org/index.php?threads/spark-plugs.7822/
+- **t1878**: "Temp gauge takes a long while to react.", 2015-11-05. https://www.xterranation.org/index.php?threads/temp-gauge-takes-a-long-while-to-react.7318/
+- **t2017**: emtmark, "Leaking Coolant, drips off bell housing", 2015-07-01. https://www.xterranation.org/index.php?threads/leaking-coolant-drips-off-bell-housing.7003/
+- **t2033**: "Where to purchase a new radiator", 2015-01-01. https://www.xterranation.org/index.php?threads/where-to-purchase-a-new-radiator.6327/
+- **t2047**: "Coolant hose leaking", 2015-08-23. https://www.xterranation.org/index.php?threads/coolant-hose-leaking.7146/
+- **t2132**: ellisfamilyokc, "Efan", 2015-02-25. https://www.xterranation.org/index.php?threads/efan.6544/
+- **t2264**: "Out of commission", 2014-05-07. https://www.xterranation.org/index.php?threads/out-of-commission.5283/
+- **t2268**: "body lift radiator hoses --- I know it has been mentioned but can't find it...", 2014-03-26. https://www.xterranation.org/index.php?threads/body-lift-radiator-hoses-i-know-it-has-been-mentioned-but-cant-find-it.5054/
 

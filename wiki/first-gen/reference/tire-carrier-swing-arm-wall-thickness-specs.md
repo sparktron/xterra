@@ -42,5 +42,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1638**: Lucky_lefty, "Rear Bumpers", 2011-11-30. https://www.xterranation.org/index.php?threads/rear-bumpers.458/
+- **t1638**: "Rear Bumpers", 2011-11-30. https://www.xterranation.org/index.php?threads/rear-bumpers.458/
 

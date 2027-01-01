@@ -52,5 +52,5 @@ _Procedure reported by [t77]._
 
 ## Source attributions
 
-- **t77**: westslope, "Windshield washer fluid level sensor", 2025-04-12. https://www.xterranation.org/index.php?threads/windshield-washer-fluid-level-sensor.11336/
+- **t77**: "Windshield washer fluid level sensor", 2025-04-12. https://www.xterranation.org/index.php?threads/windshield-washer-fluid-level-sensor.11336/
 

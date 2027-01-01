@@ -21,10 +21,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 1
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -39,16 +39,7 @@ verification:
 
 ## Summary
 
-[Partial] Mount +4 inch Alcan springs and add 800 lbs of additional spring capacity. [t247]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Mount +4 inch Alcan springs to the rear axle.
-2. [Partial] Add 800 lbs of additional spring capacity.
-
-_Procedure reported by [t247]._
+_No verified summary yet._
 
 ## Specifications
 

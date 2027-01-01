@@ -24,7 +24,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -52,11 +52,7 @@ _Procedure reported by [t1048]._
 
 - [Partial] Rod end removal tool [t1048]
 
-## Tips & gotchas
-
-- Perform a wheel alignment after installation as it is required immediately. [t1048]
-
 ## Source attributions
 
-- **t1048**: NismoFire, "Write-up requests", 2011-12-17. https://www.xterranation.org/index.php?threads/write-up-requests.570/
+- **t1048**: "Write-up requests", 2011-12-17. https://www.xterranation.org/index.php?threads/write-up-requests.570/
 

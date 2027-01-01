@@ -5,16 +5,20 @@ title: '[mods] Intake, exhaust and tuning'
 generation: first-gen
 category: repair
 applies_to:
-  years: []
+  years:
+  - 2001
   trims:
   - X
   engine: []
   drivetrain: []
-shared_platform: []
-difficulty: null
+shared_platform:
+- Frontier
+difficulty: 5
 est_time: null
 tools:
 - E10 / External Torx socket
+- E10 external torx driver
+- Cutting tools
 parts:
 - name: Exhaust nuts
   oem_part_no: ''
@@ -22,19 +26,29 @@ parts:
   oem_part_no: ''
 - name: Flat collector cat gasket
   oem_part_no: ''
+- name: Flexible intake hose section
+  oem_part_no: ''
+- name: Mass Air Flow (MAF) sensor
+  oem_part_no: ''
 - name: OEM exhaust studs
   oem_part_no: ''
 sources:
 - t1089
+- t1274
+- t1864
+- t2044
+- t2126
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 15
   partial_fields:
   - applies_to
+  - difficulty
+  - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 9
   pending_safety_values: 0
 ---
 -->
@@ -51,6 +65,22 @@ verification:
 
 Install FelPro gaskets between headers and cylinder head, place a flat gasket at the collector-to-cat junction, then use a round crush gasket on the cat's Y-pipe connection. [t1089]
 
+[Partial] Remove stock manifolds and install headers using an E10 external torx driver, cutting tools, jack stands, a body lift, two studs and nuts per cylinder, front driveshaft removal, and cutting old secondary catalytic converters. [t2044]
+
+This procedure installs a custom intake by removing stock components, modifying tubes from 2.5" to 3", and fitting couplers with MAF sensors. [t1274]
+
+[Partial] Identifies a common cause of poor running and power loss by locating wear-induced holes in the flexible section of the air intake tube. [t1864]
+
+[Partial] Prevents poor engine performance by ensuring the Mass Air Flow (MAF) sensor is not snapped or damaged when modifying the air intake box. [t1864]
+
+## Symptoms / When you need this
+
+- [Partial] Cracked factory manifolds [t2044]
+- [Partial] Failed primary catalytic converters [t2044]
+- [Partial] Truck runs poorly with symptoms similar to fuel or ignition issues [t1864]
+- Issues often manifest during steep inclines [t1864]
+- Truck runs very poorly following air box modification work [t1864]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -62,6 +92,8 @@ _Procedure reported by [t1089]._
 
 <details><summary>Alternate procedure [t1089] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install FelPro gaskets between the headers and cylinder head.
 2. Place a flat gasket at the collector-to-cat junction.
 
@@ -70,20 +102,41 @@ _Procedure reported by [t1089]._
 ## Tools
 
 - E10 / External Torx socket [t1089]
+- E10 external torx driver [t2044]
+- [Partial] Cutting tools [t2044]
 
 ## Parts
 
 - [Partial] Exhaust nuts [t1089]
 - FelPro header-to-head gaskets [t1089]
 - Flat collector cat gasket [t1089]
+- Flexible intake hose section: Holes typically form on the bottom of the tube due to normal wear over time. [t1864]
+- Mass Air Flow, MAF sensor: Replacement cost noted as $102. [t1864]
 - OEM exhaust studs: Short length preferred for headers [t1089]
 
 ## Tips & gotchas
 
 - Stock manifolds use both long and short studs, but DT headers require only the short ones. [t1089]
 - Watch out for stock studs breaking when trying to loosen old nuts. [t1089]
+- Use a body lift to access 90% of the installation through the wheel well. [t2044]
+- Ensure you have two studs and nuts per cylinder available for replacement. [t2044]
+- Ensure the modified tube is on the driver side, not the passenger side connecting to the air cleaner. [t1274]
+- A new intake hose from a local dealership costs approximately $50. [t2126]
+- Visual inspection from the top may not reveal holes located on the underside of the flexible tube. [t1864]
+- [Partial] This is a standard wear item that cannot be fully prevented but requires periodic checking. [t1864]
+- [Partial] Handle the MAF sensor with care during air box modifications to avoid snapping it off. [t1864]
+- [Partial] A damaged MAF can mimic fuel or ignition system failures. [t1864]
+
+## Common mistakes
+
+- [Partial] Overlooking the need to cut old secondary catalytic converters into pieces for removal. [t2044]
+- Snapping off the MAF sensor while modifying the air box [t1864]
 
 ## Source attributions
 
-- **t1089**: KChurch86, "1st Gen. Exhaust options", 2012-01-15. https://www.xterranation.org/index.php?threads/1st-gen-exhaust-options.755/
+- **t1089**: "1st Gen. Exhaust options", 2012-01-15. https://www.xterranation.org/index.php?threads/1st-gen-exhaust-options.755/
+- **t1274**: "2.4L Intake Mod", 2021-03-21. https://www.xterranation.org/index.php?threads/2-4l-intake-mod.9952/
+- **t1864**: "intermittent power lose, weird", 2016-10-05. https://www.xterranation.org/index.php?threads/intermittent-power-lose-weird.7806/
+- **t2044**: "DT headers", 2015-09-21. https://www.xterranation.org/index.php?threads/dt-headers.7199/
+- **t2126**: "Bucking Under Heavy Load?", 2015-07-14. https://www.xterranation.org/index.php?threads/bucking-under-heavy-load.7035/
 

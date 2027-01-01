@@ -7,6 +7,7 @@ category: mods
 applies_to:
   years:
   - 2005
+  - 2011
   trims:
   - Off-Road
   - PRO-4X
@@ -33,16 +34,14 @@ tools:
 - Sharpie marker
 - Speed square
 - 1/4-inch drill bit
+- Drill
 - Dremel with sanding tip and horizontal rotary cutters
 - Metal cutting tool
+- Welder
 - 10mm wrench
 - 10, 12, and 14mm sockets and ratchet
-- 3/8" Drill
-- 1/8", 1/4", 5/16", & 7/16" Drill Bits
 - Center Punch and Hammer
 - Air Impact Wrench (optional)
-- 3/4", 16mm, 19mm Wrenches
-- 9/16" Socket and Ratchet
 - '"C" Clamps'
 - 2 Axle Stands
 - Bottle Jack
@@ -50,6 +49,7 @@ tools:
 - Tube bender
 - SM000 hole saw kit (or regular holesaw)
 - Slow hand drill, slow-speed drill press, or mag-base drill
+- Welder
 - Pin
 - Hinges
 - Fabrication tools
@@ -63,9 +63,10 @@ tools:
 - Pipe bender
 - Angle grinder with 4.5 inch cut-off wheel
 - Welding equipment
+- Drill press
+- Jigsaw with metal cutting blades (U-shank or T-shank)
+- Reciprocating saw
 parts:
-- name: .120 x 1.75 tubing
-  oem_part_no: ''
 - name: 1/2-inch x 2-inch bolts, lock washers, and flat washers
   oem_part_no: ''
 - name: 1/2-inch x 4-inch bolts with flat washers
@@ -78,17 +79,21 @@ parts:
   oem_part_no: ''
 - name: 12 ga sheet metal
   oem_part_no: ''
+- name: 17mm socket
+  oem_part_no: ''
+- name: 19mm socket
+  oem_part_no: ''
 - name: 3/8-inch x 1-inch thread-cutting bolts
   oem_part_no: ''
 - name: Angle iron
   oem_part_no: ''
+- name: ARB Skid Plates
+  oem_part_no: ''
 - name: Black Widow Rear Bumper Kit (DIY)
   oem_part_no: ''
-- name: Calmini Tube Bumper
+- name: Calmini pre-runner bumper
   oem_part_no: ''
 - name: Carbon Fiber
-  oem_part_no: ''
-- name: Chrome Front Bumper
   oem_part_no: ''
 - name: Chrome Side Sliders
   oem_part_no: ''
@@ -102,27 +107,47 @@ parts:
   oem_part_no: ''
 - name: Drop bracket (e.g., Calmini)
   oem_part_no: ''
+- name: Epoxy adhesive
+  oem_part_no: ''
+- name: Expedition One radiator skid
+  oem_part_no: ''
 - name: Fairlead
   oem_part_no: ''
 - name: Fairlead assembly
   oem_part_no: ''
 - name: First Aid Kit (original)
   oem_part_no: ''
+- name: Flat Metal
+  oem_part_no: ''
 - name: Flush-mounted Dually light (or SR series)
   oem_part_no: ''
+- name: Frame mounting bolts
+  oem_part_no: ''
 - name: Front Bumper
+  oem_part_no: ''
+- name: Front Bumper
+  oem_part_no: ''
+- name: Front Bumper
+  oem_part_no: ''
+- name: Full aluminum skid package
   oem_part_no: ''
 - name: Gasket
   oem_part_no: ''
 - name: Gussets
   oem_part_no: ''
+- name: Hard plastic skid plates
+  oem_part_no: ''
 - name: Hardcore Offroad Front Bumper Kit
+  oem_part_no: ''
+- name: Hefty Skid Plates (Steel)
   oem_part_no: ''
 - name: Hella FF Lights
   oem_part_no: ''
 - name: KEVLAR
   oem_part_no: ''
 - name: L-Bracket
+  oem_part_no: ''
+- name: LED license plate light strip
   oem_part_no: ''
 - name: Light bar
   oem_part_no: ''
@@ -140,9 +165,11 @@ parts:
   oem_part_no: ''
 - name: Nismo Rear Bumper
   oem_part_no: ''
+- name: Nisstec Side Sliders
+  oem_part_no: ''
 - name: Plate
   oem_part_no: ''
-- name: Plating
+- name: Plate
   oem_part_no: ''
 - name: PP Engineering Sliders
   oem_part_no: ''
@@ -160,6 +187,12 @@ parts:
   oem_part_no: ''
 - name: Sheet metal face plate
   oem_part_no: ''
+- name: Shrockworks engine skid
+  oem_part_no: ''
+- name: Shrockworks radiator skid
+  oem_part_no: ''
+- name: Shrockworks radiator skid plate
+  oem_part_no: ''
 - name: ShrockWorks Sliders
   oem_part_no: ''
 - name: Skid plate
@@ -170,9 +203,15 @@ parts:
   oem_part_no: ''
 - name: Smittybilt Axe
   oem_part_no: ''
+- name: Square Metal
+  oem_part_no: ''
 - name: Steel frame structure
   oem_part_no: ''
 - name: Steel plate
+  oem_part_no: ''
+- name: Step bars
+  oem_part_no: ''
+- name: Stock underbody covers
   oem_part_no: ''
 - name: Synthetic rope
   oem_part_no: ''
@@ -188,7 +227,13 @@ parts:
   oem_part_no: ''
 - name: Two mounting plates (welded)
   oem_part_no: ''
+- name: WAM hidden winch carrier bumper
+  oem_part_no: ''
 - name: White Knuckle Offroad Sliders
+  oem_part_no: ''
+- name: Winch
+  oem_part_no: ''
+- name: Winch
   oem_part_no: ''
 - name: Winch
   oem_part_no: ''
@@ -198,22 +243,30 @@ parts:
   oem_part_no: ''
 sources:
 - t29
+- t72
 - t179
 - t180
 - t181
 - t182
 - t184
 - t185
+- t187
+- t188
+- t189
+- t190
 - t192
+- t197
 - t200
 - t201
 - t283
+- t379
 - t406
 - t407
 - t409
 - t410
 - t411
 - t412
+- t413
 - t414
 - t418
 - t423
@@ -223,9 +276,12 @@ sources:
 - t585
 - t588
 - t594
+- t597
 - t599
 - t601
+- t602
 - t612
+- t634
 - t724
 - t725
 - t728
@@ -234,28 +290,29 @@ sources:
 - t733
 - t734
 - t735
+- t736
 - t737
 - t925
+- t931
 - t937
+- t954
 - t985
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 11
-  partial_items: 148
+  reviewed_items: 26
+  partial_items: 362
   partial_fields:
   - applies_to
   - difficulty
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 50
+  withheld_items: 108
   pending_safety_values: 0
 ---
 -->
 
 # Bumpers, sliders and skid plates
-
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -355,7 +412,7 @@ Install a winch mount between the upright tubes of an existing tube bumper. [t58
 
 Use 1/4-inch metal for a winch plate with adequate bracing behind it. [t588]
 
-Bake bends on both lines of tubing under the main tube to ensure alignment. [t588]
+On the wings below the main tube, make sure the bends on both sides line up in the same plane so a plate welded over them forms flat. [t588]
 
 [Partial] Install Nismo bumpers designed for 2nd-gen Xterra models featuring cutouts intended to fit around the grille dip. [t185]
 
@@ -383,6 +440,8 @@ Weld two mounting plates to roof rack rails and install a quick-release pin. [t7
 
 [Partial] Mount a tire carrier to the rear bumper and install a latch or lock on the drop-down arm. [t725]
 
+[Partial] Mount a tire carrier to the rear bumper and install bump stops on the drop-down arm. [t725]
+
 [Partial] Mount a tire carrier to the rear bumper and attach a jerry can holder near the drop-down arm. [t725]
 
 [Partial] Mount a tire carrier to the rear bumper with an install of a two-way industrial hinge. [t725]
@@ -392,6 +451,8 @@ Weld two mounting plates to roof rack rails and install a quick-release pin. [t7
 [Partial] Mount a tire carrier to the rear bumper and install pins on either side of the drop-down arm. [t725]
 
 [Partial] Mount a tire carrier to the rear bumper and extend the hinge past the bumper overhang. [t725]
+
+[Partial] Mount a tire carrier to the rear bumper then flip the swing-away assembly outward. [t725]
 
 [Partial] Mount a tire carrier to the rear bumper and install a cage on the back side of the tires. [t725]
 
@@ -449,59 +510,61 @@ Install the Titan M226 rear axle rock guard to protect the bottom of the differe
 
 [Partial] Install a Shrockworks front bumper to the vehicle. [t925]
 
+[Partial] Documents the construction of a custom rear bumper featuring a welded hitch receiver and shackle mounts, including initial load testing procedures. [t931]
+
+Install WAM winch carrier bumper with Shrockworks radiator skid by routing the bracket underneath and tightening bolts incrementally. [t189]
+
+Introduces a new full aluminum skid plate package from ADO in collaboration with ASFIR, compatible with the second-generation Xterra excluding potentially the fuel skid initially. [t190]
+
+[Partial] Enlarging Shrockworks radiator skid access holes facilitates sway bar service by improving bolt removal and preventing socket backing. [t197]
+
+[Partial] Replace ineffective stock running boards with rock sliders on body-lifted vehicles, as stock steps bend upon impact and offer minimal utility. [t379]
+
+[Partial] Combines two factory underbody covers with epoxy to create a protective barrier for the oil pan against desert rocks at a low cost. [t413]
+
+Utilizes hard plastic components originally designed for Ultra 4 race vehicles to provide lighter protection suitable for non-rock-crawling applications. [t413]
+
+[Partial] Proposes bolting a custom steel plate to the vehicle chassis using existing factory screw mounts as a cost-effective DIY solution. [t413]
+
+[Partial] Reviews the Nisstec side sliders installed by a shop using welding rather than bolting. The procedure involves taking the vehicle to a shop for welding, resulting in durable protection with sloped edges that fit snugly against the rocker panel. [t597]
+
+[Partial] Builds custom side rock sliders from scratch using welded square tubing and mounting brackets to protect the vehicle body and provide a step. This project involves cutting, bending, welding, and finishing with spray-on bed liner. [t602]
+
+[Partial] Discusses the introduction of ARB aluminum skid plates for the second-generation Xterra, highlighting their reduced weight compared to steel alternatives like Hefty and Shrockworks. [t736]
+
+[Partial] Adds a Calmini pre-runner bumper and light bars to the front end of the vehicle as part of the overall build. [t954]
+
+[Partial] Identifies Maxterra as a manufacturer of steel bumpers with integrated spare tire carriers for the second-generation Xterra. The product is available with no lead time. [t187]
+
+[Partial] Replaces bolt-on mounts with welded brackets to provide a more solid connection for rock sliders. This modification is recommended when bolt-on hardware wears out or requires higher load capacity. [t634]
+
+[Partial] Identifies specific frame holes suitable for mounting rock sliders without drilling. The front mount uses the cross member area while the rear mount is located in front of the spring hanger. [t634]
+
+[Partial] This procedure installs the Expedition One radiator skid beneath the Shrockworks engine skid by utilizing existing crossmember threaded nuts to secure both components without pinching. [t188]
+
+Adds side step bars sourced from a salvage yard to assist passenger entry and act as mud blockers to prevent up-splash from entering the cabin. [t72]
+
+## Symptoms / When you need this
+
+- Difficulty accessing lower sway bar bushing bolts due to small access slots on the Shrockworks radiator skid. [t197]
+- Socket backing against the skid plate prevents removal after loosening bolts. [t197]
+- Need for protection on overland trips without the budget for heavy steel aftermarket skids [t413]
+- Desire for a budget-friendly alternative to heavy steel skid plates [t413]
+- High cost of top-tier aftermarket skid plates compared to stock options [t413]
+- Difficulty lifting heavy steel radiator or engine skids alone [t736]
+- Bolt-on slider mounts wearing out over time [t634]
+- [Partial] Need to install rock sliders using existing frame holes [t634]
+- [Partial] Need for improved rear protection on engine skids compared to single-plate designs [t188]
+
 ## Procedure
 
 1. Cut the rear bumper sections that rest on the underside of the frame.
 
 _Procedure reported by [t612]._
 
-<details><summary>Alternate procedure [t29] [Partial]</summary>
-
-1. Prime and paint the two metal backing plates.
-2. Lay down a carpet on the ground to support the sliders during installation.
-3. Place old tackle boxes under the slider assembly to hold it in position.
-4. Screw the fine-thread bolt into the threaded hole in the frame.
-5. Let that bolt hold up the rear of the slider while you mark the hole.
-6. Slide a jack in from the opposite side and jack up the front.
-7. Install the front backing plate with its long bolt, tightening just enough to bend the metal slightly.
-8. Snug the second bolt at the bottom to secure the alignment.
-9. Position the slider so it is parallel to the rocker panel and level from front to rear.
-10. Mark the hole location on the frame through the aligned slider.
-11. Unless you have a bit of the right size to drill in place, take the slider off before drilling.
-12. Drill the marked hole to size with a step drill bit; a right-angle drill helps.
-13. Hose down the drilled area with rust converter to prevent internal corrosion.
-14. Reinstall all bolts loosely: starting with the rear, then front long, followed by front short.
-15. Install the final rear bolt that uses a flat wire loop to seat its nut inside the frame hole.
-16. Ease that bolt in and snug it lightly once it catches.
-17. Realign all components to ensure the sliders remain level and parallel before fully tightening everything.
-18. [Unverified value] Tighten all the bolts down, the wired bolt last; the author used 90 ft Lbs.
-19. Tuck the wire loop of the last rear bolt inside the frame to prevent vibration noise.
-20. Cut tread tape into shapes and round off all corners for a custom fit.
-21. Apply the cut tread tape along the slider edges where tire blast is expected.
-
-</details>
-
-<details><summary>Alternate procedure [t482] [Partial]</summary>
-
-1. [Partial] Clean the frame thoroughly to remove rust and dirt before installation.
-2. [Partial] Disconnect any plastic clips holding wire looms near the mounting area if necessary.
-3. Position axle stands or a bottle jack under the rocker panel with the slider resting on top.
-4. Align factory holes in the frame so 1/2-inch bolts pass through the mounting plates and frame.
-5. [Partial] Thread 1/2-inch x 4-inch bolts with flat washers through front center mounting plates, keeping nuts loose for adjustment.
-6. [Partial] Insert a 1/4-inch x 1-1/4-inch backing plate with a welded nut (nut facing away) into the rear slot of the frame bottom and start a 1/2-inch x 2-inch bolt with lock washer and flat washer.
-7. [Partial] Push an M12 x 30mm Grade 10.9 bolt through the bottom of the front mounting plate, beginning nuts loosely for adjustment.
-8. Adjust slider position front to rear ensuring L-mounting plates sit snug under the frame using a bottle jack if needed.
-9. Clamp mounting plates to the frame or tighten bolts in desired positions, positioning C-clamps high on vertical portions to eliminate gaps.
-10. Mark hole centers on the underside and face of the frame with a 7/16-inch drill bit by turning it back and forth by hand.
-11. Remove the rock slider from the stands to access the marked holes for drilling.
-12. Use a center punch and large hammer to pre-punch each mark made by the drill bit.
-13. [Partial] Drill pilot holes sequentially with 1/8-inch, then 1/4-inch, and finally 5/16-inch bits while keeping the drill perpendicular to ensure straight bolts.
-14. Apply lube during drilling to prevent overheating and breaking the bits.
-15. [Partial] Install supplied 3/8-inch x 1-inch thread-cutting bolts using a 9/16-inch socket or air impact wrench, applying significant pressure against the ratchet back.
-
-</details>
-
 <details><summary>Alternate procedure [t192] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Trace the front bash bar mounting plate to gather measurements.
 2. Export flat patterns for sheet metal parts and framework to a CNC plasma table.
@@ -521,6 +584,8 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t937] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Locate the rear hatch handle.
 2. Insert a hand into the hatch handle and pull it open.
 3. Find the First Aid Kit located on the driver's side of the opened hatch.
@@ -534,7 +599,26 @@ _Procedure reported by [t612]._
 
 </details>
 
+<details><summary>Alternate procedure [t931] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Remove the stock rear bumper assembly.
+2. [Partial] Weld a hole into the metal for the hitch receiver and sand the surface to remove rust.
+3. [Partial] Weld the hitch receiver into the prepared opening.
+4. [Partial] Weld angle irons onto the bumper structure to serve as shackle mounts.
+5. [Partial] Drill or weld holes in the angle irons for mounting hardware, noting that welding may be required if drilling is difficult.
+6. Prime the entire bare metal assembly.
+7. [Partial] Fabricate new bracket mounts using existing stock bumper hole locations.
+8. [Partial] Install an LED license plate light strip to verify fit and illumination coverage.
+9. [Partial] Perform a static load test by securing the vehicle in 4-low gear against a tree or anchor point.
+10. [Partial] Apply engine power up to 2500 RPM while under tension to validate structural integrity.
+
+</details>
+
 <details><summary>Alternate procedure [t733] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Design a front bumper with a top bar to support the grill in place.
 2. Incorporate two sets of Rigid LED fog lights (one amber, one white) into the design.
@@ -546,6 +630,8 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t283] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Cut a piece of metal to create the recovery point shape.
 2. [Partial] Weld the cut pieces together to form a single unit.
 3. [Partial] Install the welded assembly onto the rear frame.
@@ -554,13 +640,27 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t729] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mock up the main bar and posts.
 2. Tack weld the cut main bar to the tacked-on mounting posts.
 3. Trim the front tip of the slider if it is too tight against the fender.
 
 </details>
 
+<details><summary>Alternate procedure [t597] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Take the vehicle to a professional shop for installation.
+2. [Partial] Have the shop weld the Nisstec sliders onto the frame.
+3. [Partial] Collect the vehicle approximately two hours after drop-off.
+
+</details>
+
 <details><summary>Alternate procedure [t29] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the existing dampeners from the mounting points.
 2. [Partial] Drill new holes in the vehicle body to match the slider bolt placement.
@@ -569,12 +669,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install the aftermarket rear bumper to frame mounting locations.
 2. [Partial] Secure the one-piece unit where OEM bumper steps were located on the body.
 
 </details>
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the rear bumper to frame locations.
 2. [Partial] Attach a tire carrier designed for 35-inch tires.
@@ -583,12 +687,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t179] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Mount the front portion of the engine skid to protect the radiator area.
 2. Attach two custom brackets bolted to the frame horns where recovery hooks are located.
 
 </details>
 
 <details><summary>Alternate procedure [t937] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Spray the buckle buckles with PB Blaster to loosen them.
 2. Wait for the lubricant to sit, potentially overnight or spraying multiple times if dirt is present.
@@ -597,12 +705,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t728] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Decide whether to install a body lift before purchasing rock sliders.
 2. If installing after the fact, accept that increased distance between the slider and body may lead to more damage.
 
 </details>
 
 <details><summary>Alternate procedure [t406] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Sand the bare steel surface with 60 grit.
 2. [Partial] Apply Magnet Paints Chassis Saver primer to the sanded area.
@@ -611,19 +723,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t584] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Remove the tow hook from the frame rail.
 2. Pull down on the tow hook while unscrewing the bolt to extract it.
 
 </details>
 
-<details><summary>Alternate procedure [t601] [Partial]</summary>
-
-1. Remove the stock plastic bumper.
-2. [Partial] Cut away sections of the front grille as needed for clearance.
-
-</details>
-
 <details><summary>Alternate procedure [t588] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the winch to a separate plate welded directly to the frame rails rather than bolting it straight onto the bumper.
 2. [Partial] Attach only the fairlead assembly to the front tube of the custom bumper.
@@ -632,26 +741,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Use 10 ga metal for the main plate if sufficient bracing is behind it.
 2. Roll or form 12 ga metal for wing fillers to achieve the desired shape.
 
 </details>
 
-<details><summary>Alternate procedure [t588] [Partial]</summary>
-
-1. Use 1/4-inch metal for the winch plate.
-2. Ensure adequate bracing behind the winch plate to support it.
-
-</details>
-
-<details><summary>Alternate procedure [t588] [Partial]</summary>
-
-1. Bake bends on both lines of tubing under the main tube to ensure alignment.
-2. [Partial] Ensure bent tubes lie on the same 'plane' before plating them flat.
-
-</details>
-
 <details><summary>Alternate procedure [t733] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Cut approximately 3.5 inches off the fender.
 2. [Partial] Weld a 2x2 square tube into the cut section.
@@ -660,12 +759,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t410] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a chrome front bumper from brands like Shrock, Hefty, RLC, or ARB.
 2. [Partial] Add matching chrome side sliders to protect the rocker panels.
 
 </details>
 
 <details><summary>Alternate procedure [t732] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install the rear bumper onto the vehicle frame.
 2. [Partial] Connect the trailer wiring harness to power the tag light.
@@ -674,12 +777,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t725] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Weld two mounting plates to the roof rack rails.
 2. Install a quick-release pin through the welded plates.
 
 </details>
 
 <details><summary>Alternate procedure [t725] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount a tire carrier to the rear bumper.
 2. [Partial] Position the carrier so it swings away from the hatch rather than flipping down directly over it.
@@ -688,12 +795,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t725] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount a tire carrier to the rear bumper.
 2. Flip the swing-away mechanism so it swings out toward the outside instead of inward.
 
 </details>
 
 <details><summary>Alternate procedure [t725] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a drop-down tire carrier arm.
 2. [Partial] Add a crank mechanism to lower the arm without lifting the heavy tire.
@@ -702,12 +813,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t725] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount a tire carrier to the rear bumper.
 2. [Partial] Install a latch or lock on the drop-down arm.
 
 </details>
 
 <details><summary>Alternate procedure [t725] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount a tire carrier to the rear bumper.
 2. [Partial] Install bump stops on the drop-down arm.
@@ -716,12 +831,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t725] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Mount a tire carrier to the rear bumper.
 2. [Partial] Install a two-way industrial hinge allowing both swing-away and drop-down motion.
 
 </details>
 
 <details><summary>Alternate procedure [t725] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount a tire carrier to the rear bumper.
 2. Install pins on either side of the drop-down arm.
@@ -730,6 +849,8 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t725] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount a tire carrier to the rear bumper.
 2. [Partial] Extend the hinge past the bumper overhang.
 
@@ -737,12 +858,7 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t725] [Partial]</summary>
 
-1. [Partial] Mount a tire carrier to the rear bumper.
-2. Flip the entire swing-away assembly so it faces outward.
-
-</details>
-
-<details><summary>Alternate procedure [t725] [Partial]</summary>
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount a tire carrier to the rear bumper.
 2. [Partial] Install a cage on the back side of the tires.
@@ -751,12 +867,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t182] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount the Jeep Wrangler front bumper rock crawler winch plate onto the Xterra.
 2. Secure it using fabrication skills and tools to adapt mounting points.
 
 </details>
 
 <details><summary>Alternate procedure [t184] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the front bumper using self-tapping screws.
 2. [Partial] Alternatively, use tiny bolts with lock washers.
@@ -765,12 +885,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t585] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Select a heavy-duty front bumper from brands like ARB, Hefty, or Shrockworks.
 2. [Partial] Mount the new unit to replace the stock assembly for improved approach angles and protection.
 
 </details>
 
 <details><summary>Alternate procedure [t735] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install the front aluminum skid plate.
 2. Mount the transmission/transfer case skid.
@@ -779,12 +903,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t412] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Evaluate the need for front bumper protection against obstacles at hood level.
 2. Consider rear swing-away bumpers to store gear outside the cargo area instead of inside.
 
 </details>
 
 <details><summary>Alternate procedure [t414] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Decide between Shrockworks or Hefty Fabworks based on lead time preferences.
 2. Consider that Shrockworks typically has a 4+ month wait for delivery.
@@ -793,12 +921,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t734] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the full set of Hefty FabWorks skids.
 2. [Partial] Add front and rear armored bumpers if desired.
 
 </details>
 
 <details><summary>Alternate procedure [t200] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Consider purchasing from a local fabricator to minimize shipping costs.
 2. Look for custom-fabbed bumpers if you can lend your Xterra for testing.
@@ -807,12 +939,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t599] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Position the bottom of the radiator skid plate between the aftermarket drop bracket and the original factory mounting bracket.
 2. [Partial] Secure the assembly using two bolts that attach to the top of the drop bracket.
 
 </details>
 
 <details><summary>Alternate procedure [t724] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Replace the stock rear bumper with a custom tube-style unit.
 2. Weld 2x4 box tubing sections to form two main chunks for structure.
@@ -821,12 +957,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t737] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the Calmini tube bumper on a second-generation Xterra.
 2. Optionally paint the front plate black to reduce visual bulk.
 
 </details>
 
 <details><summary>Alternate procedure [t181] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount the slider assembly to the vehicle frame.
 2. [Partial] Drill holes into the frame if necessary for specific mounting points.
@@ -835,12 +975,16 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t411] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install the Titan M226 rear axle rock guard.
 2. Position it to protect the bottom of the differential housing from dragging over rocks.
 
 </details>
 
 <details><summary>Alternate procedure [t411] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install the PRG or Magtec rear differential cover for cooling.
 2. [Partial] Ensure it is seated correctly to handle impacts from backing up into rocks.
@@ -849,11 +993,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select a rear bumper brand such as MAXterra, Shrockworks, or TAG (Tactical Armor Group).
 
 </details>
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Add a gas strut for extension and retraction of the bumper.
 
@@ -861,11 +1009,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a Ham antenna mount.
 
 </details>
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Fit an LED work light.
 
@@ -873,11 +1025,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Attach recovery points with shackles.
 
 </details>
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a tow hitch with connections for trailer lights and brakes.
 
@@ -885,11 +1041,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount a rear license plate with an LED light.
 
 </details>
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Add a jerrycan mount.
 
@@ -897,11 +1057,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install provisions for lower LED rock lights in the gusset piece holes.
 
 </details>
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Run a heavy-duty gauge power cable to the rear winch.
 
@@ -909,11 +1073,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a heavy-duty terminal block for future power requirements.
 
 </details>
 
 <details><summary>Alternate procedure [t180] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount a spare tire carrier designed for 35-inch tires.
 
@@ -921,11 +1089,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Construct the bumper using 1-5/8 inch diameter DOM tubing.
 
 </details>
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Weld the front tube into the notch frame horns.
 
@@ -933,11 +1105,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a hoop on the top of the bumper to protect future auxiliary lights.
 
 </details>
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Add gussets to the mounting brackets for reinforcement.
 
@@ -945,11 +1121,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Weld clevis tabs to the bottom of the main vertical tubes.
 
 </details>
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Add flares to the bumper design.
 
@@ -957,11 +1137,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Create a longer swingarm on the rear bumper.
 
 </details>
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount Hella FF 75 lights on the bumper tubing.
 
@@ -969,11 +1153,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Attach a light bar to the roof rack using an L-bracket.
 
 </details>
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Weld a tube behind the main gusset.
 
@@ -981,11 +1169,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install a winch mount between the upright tubes of an existing tube bumper.
 
 </details>
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Add a hoop to the top of the bumper.
 
@@ -993,11 +1185,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Construct a hybrid bumper using both tube and dimpled plate.
 
 </details>
 
 <details><summary>Alternate procedure [t588] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount a winch to the frame via a plate rather than directly to the bumper.
 
@@ -1005,11 +1201,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t612] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Mount a front bumper to the vehicle.
 
 </details>
 
 <details><summary>Alternate procedure [t423] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove front mud flaps by unscrewing three screws per side.
 
@@ -1017,11 +1217,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t423] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Reinstall the front mud flaps to support inner fenders.
 
 </details>
 
 <details><summary>Alternate procedure [t423] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Apply a coating to the rock sliders before installation.
 
@@ -1029,11 +1233,15 @@ _Procedure reported by [t612]._
 
 <details><summary>Alternate procedure [t423] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Purchase a full-size tire for the spare carrier.
 
 </details>
 
 <details><summary>Alternate procedure [t925] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a Shrockworks front bumper to the vehicle.
 
@@ -1045,9 +1253,9 @@ _Procedure reported by [t612]._
 - [Partial] Rust converter (e.g., DuPont) [t29]
 - Jack or jack stand [t29]
 - [Partial] Flat wire nut [t29]
-- Drill [t29, t985]
+- Drill [t29]
 - Uni-bit [t29]
-- Welder [t179, t283, t725]
+- Welder [t179]
 - Angle grinder [t179]
 - PB Blaster [t937]
 - 1/2-inch wrench [t985]
@@ -1055,16 +1263,14 @@ _Procedure reported by [t612]._
 - Sharpie marker [t985]
 - Speed square [t985]
 - 1/4-inch drill bit [t985]
+- Drill [t985]
 - Dremel with sanding tip and horizontal rotary cutters [t985]
 - [Partial] Metal cutting tool [t283]
+- [Partial] Welder [t283]
 - [Partial] 10mm wrench [t479]
 - [Partial] 10, 12, and 14mm sockets and ratchet [t479]
-- 3/8" Drill [t482]
-- [Partial] 1/8", 1/4", 5/16", & 7/16" Drill Bits [t482]
 - Center Punch and Hammer [t482]
 - Air Impact Wrench (optional) [t482]
-- [Partial] 3/4", 16mm, 19mm Wrenches [t482]
-- 9/16" Socket and Ratchet [t482]
 - "C" Clamps [t482]
 - 2 Axle Stands [t482]
 - Bottle Jack [t482]
@@ -1072,6 +1278,7 @@ _Procedure reported by [t612]._
 - [Partial] Tube bender [t588]
 - [Partial] SM000 hole saw kit (or regular holesaw) [t588]
 - Slow hand drill, slow-speed drill press, or mag-base drill [t588]
+- Welder [t725]
 - [Partial] Pin [t725]
 - Hinges [t725]
 - Fabrication tools [t182]
@@ -1085,39 +1292,53 @@ _Procedure reported by [t612]._
 - [Partial] Pipe bender [t192]
 - Angle grinder with 4.5 inch cut-off wheel [t409]
 - [Partial] Welding equipment [t201]
+- Drill press [t197]
+- [Partial] Jigsaw with metal cutting blades (U-shank or T-shank) [t197]
+- Reciprocating saw [t197]
 
 ## Parts
 
-- [Partial] .120 x 1.75 tubing [t588]
 - 1/2-inch x 2-inch bolts, lock washers, and flat washers [t482]
 - 1/2-inch x 4-inch bolts with flat washers [t482]
 - [Partial] 1/4" sheet metal [t588]
 - 1/4-inch x 1-1/4-inch backing plate with welded nut [t482]
 - [Partial] 10 ga sheet metal [t588]
 - 12 ga sheet metal [t588]
+- 17mm socket [t197]
+- [Partial] 19mm socket [t197]
 - 3/8-inch x 1-inch thread-cutting bolts [t482]
 - Angle iron [t588]
+- ARB Skid Plates [t736]
 - [Partial] Black Widow Rear Bumper Kit, DIY: Includes raw metal bumper and jerry can holder [t201]
-- [Partial] Calmini Tube Bumper: 1.75 inch DOM tubing construction [t737]
+- [Partial] Calmini pre-runner bumper: Includes light bars. [t954]
 - Carbon Fiber: For total structural strength [t594]
-- Chrome Front Bumper: Brands include Shrock/Hefty/RLC/ARB [t410]
 - Chrome Side Sliders [t410]
 - [Partial] Clevis tabs: 2" from bottom [t588]
 - [Partial] Custom fabricated bumper [t200]
 - Dimpled plate [t588]
 - DOM Tubing: 1-5/8" OD [t588]
 - Drop bracket, e.g., Calmini: Aftermarket front bumper drop bracket [t599]
+- Epoxy adhesive: Used to bond the two stock covers together [t413]
+- Expedition One radiator skid [t188]
 - [Partial] Fairlead [t588]
 - [Partial] Fairlead assembly: Attached directly to bumper tube [t588]
 - [Partial] First Aid Kit, original [t937]
+- Flat Metal [t602]
 - [Partial] Flush-mounted Dually light, or SR series [t985]
-- Front Bumper: Options include ARB, lighter, Hefty, or Shrockworks, heavier/stronger.; Provides approach angle improvement and winch mounting capability; may require stronger front coils due to added weight. [t585, t412, t925]
+- [Partial] Frame mounting bolts: Utilizes larger oval-shaped through-holes on the frame [t634]
+- [Partial] Front Bumper: Options include ARB, lighter, Hefty, or Shrockworks, heavier/stronger. [t585]
+- Front Bumper: Provides approach angle improvement and winch mounting capability; may require stronger front coils due to added weight. [t412]
+- Front Bumper [t925]
+- [Partial] Full aluminum skid package [t190]
 - Gasket [t985]
 - Gussets [t588]
+- [Partial] Hard plastic skid plates: Sourced from Ultra 4 Juggernaut race car components [t413]
 - Hardcore Offroad Front Bumper Kit: Includes skid, scorpion liner, winch mount, and light guards [t418]
+- [Partial] Hefty Skid Plates, Steel [t736]
 - [Partial] Hella FF Lights: 75 series [t588]
 - [Partial] KEVLAR: To absorb impact forces [t594]
 - L-Bracket [t588]
+- LED license plate light strip [t931]
 - Light bar [t588]
 - Light template [t985]
 - Long thread bolt for front frame mount [t29]
@@ -1126,8 +1347,9 @@ _Procedure reported by [t612]._
 - Magtec Rear Differential Cover [t411]
 - Nismo Front Bumper: Approximately 105 lbs; weight falls between Hefty aluminum and steel options. [t185]
 - Nismo Rear Bumper: Designed mainly for mounting lights and recovery points with the hitch hanging underneath. [t185]
+- Nisstec Side Sliders [t597]
 - [Partial] Plate: welded to frame for winch support [t588]
-- Plating: .090 wall thickness, 10 gauge [t588]
+- [Partial] Plate [t588]
 - PP Engineering Sliders [t406]
 - PRG M226 Diff Cover [t411]
 - Quick-release pin [t725]
@@ -1136,29 +1358,36 @@ _Procedure reported by [t612]._
 - Rear Swing-Away Bumper: Allows carrying a 48" Hi-Lift jack, spare tire, CB antenna, and toolbox; offers better departure angle. [t412]
 - [Partial] Rigid LED fogs: Two sets: one amber, one white [t733]
 - Sheet metal face plate: 3/16" thick [t192]
+- Shrockworks engine skid [t188]
+- Shrockworks radiator skid [t189]
+- Shrockworks radiator skid plate [t197]
 - [Partial] ShrockWorks Sliders [t29]
 - Skid plate [t588]
 - Sliders, optional: Sold separately for $250 to protect the bumper corners. [t418]
 - SM000 hole saw kit [t588]
 - [Partial] Smittybilt Axe [t937]
+- Square Metal [t602]
 - Steel frame structure: 1/2" thick [t192]
 - [Partial] Steel plate: 1/2" thick for center and bottom support [t724]
+- Step bars [t72]
+- [Partial] Stock underbody covers: Two sets required to form a single plate [t413]
 - Synthetic rope [t588]
 - Tire Carrier, Optional: Often integrated; note that some designs lean back toward the hatch while others extend forward. Can be a standalone unit like from a Hummer H2. [t180]
 - Titan M226 Rear Axle Rock Guard [t411]
 - Tube [t588]
 - Tube, e.g., 2x4 box [t724]
-- [Partial] Tubing: 2" x .250 wall [t588]
+- Tubing [t602]
 - Two mounting plates, welded [t725]
+- WAM hidden winch carrier bumper [t189]
 - [Partial] White Knuckle Offroad Sliders [t482]
-- Winch: e.g., Engo 10,000lb; 10,000-pound capacity with synthetic line [t588, t733]
+- [Partial] Winch: e.g., Engo 10,000lb [t588]
+- Winch [t588]
+- Winch: 10,000-pound capacity with synthetic line [t733]
 - [Partial] Winch mount: Welded plate attached to frame [t588]
 - Zinc hardware kit with metal backing plates [t29]
 
 ## Specifications
 
-- **Bumper mounting bolt size**: M14x1.5 [t180] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Front Bumper Weight**: ~105 lbs [t185] ([Unverified] single report)
   - Comparison: owner-reported value.
 
@@ -1220,7 +1449,6 @@ _Procedure reported by [t612]._
 - [Partial] Use duct tape or super glue as a mounting alternative if standard hardware fails. [t184]
 - Consider zip ties for securing fog lights to the bumper. [t184]
 - Shrock and Hefty bumpers are noted as being heavier and stronger than the ARB. [t585]
-- ARB offers a better aesthetic look but may lack some functional heft compared to others. [t585]
 - [Partial] Use cardboard 'CAD' to fill gaps between the new bumper and factory plastics. [t192]
 - Consider adding mounting tabs down the road if only using front frame rail mounts. [t192]
 - Use a jig with clamps or tack welds to cut tubes at specific angles without a tube bender. [t729]
@@ -1236,6 +1464,37 @@ _Procedure reported by [t612]._
 - Use this guard to prevent deep gashes in the lower housing that cause leaks over time. [t411]
 - These covers are stronger than stock and help keep the rear diff cool. [t411]
 - Pair with PIA 750 headlights [t925]
+- [Partial] Consider reinforcing shackle mounts with solid D-ring mounts welded through the bumper for increased safety. [t931]
+- [Partial] Ensure gussets or bracing are added to the backside of the hitch mount if intended for heavy recovery loads. [t931]
+- [Partial] Plan for future tire carrier installation by positioning shackle mounts lower to avoid interference. [t931]
+- Installation is tight with no tolerance for error. [t189]
+- Tighten bolts incrementally by going around and doing a little at a time rather than fully tightening one bolt before moving to the next. [t189]
+- The ASFIR skids are 'combo' style, meaning a single front skid covers both engine and radiator areas compared to separate units from other brands. [t190]
+- Shipping costs for direct import from Israel are approximately $600, though ADO aims to reduce this cost. [t190]
+- [Partial] Consider using plastic plugs in enlarged holes to prevent debris entry. [t197]
+- Using a reciprocating saw for additional cuts after initial drilling can improve access. [t197]
+- Stock steps are often ineffective on body-lifted vehicles as they attach to the body and do not lower significantly. [t379]
+- Stock running boards can bend upon impact with rocks, causing damage to the vehicle side rather than absorbing the impact locally. [t379]
+- This solution is suitable for overland use but not recommended for serious rock crawling. [t413]
+- [Partial] The composite design offers protection against sharp desert rocks while keeping weight lower than steel options. [t413]
+- [Partial] Plastic options are significantly lighter than steel and cost less, making them ideal for overland trucks. [t413]
+- These plates have proven durable in high-stress racing environments like King of Hammers. [t413]
+- [Partial] Ensure the design accounts for varying component heights, such as the transfer case sitting lower than the transmission. [t413]
+- [Partial] Welding is preferred over bolting to avoid extensive drilling. [t597]
+- The sliders feature sloped edges for a snug fit against the Xterra rocker panel. [t597]
+- Some owners may prefer sliders that are 1-2 inches longer for increased edge coverage. [t597]
+- [Partial] Consider drilling additional holes in the mounts before welding them on to simplify assembly. [t602]
+- Use a plate on the opposite side of the frame for bolts to pass through, preventing direct contact with the frame. [t602]
+- [Partial] Aluminum skids may improve fuel economy compared to heavier steel options. [t736]
+- Wait times for custom builds can be around two months. [t736]
+- Contact Maxterra via Instagram handle @maxgear_armor or email maximumdesign@comcast.net for inquiries. [t187]
+- Welding the sliders directly to the frame is considered the superior method compared to bolt-on installations. [t634]
+- Use more than two bolts per side for adequate support. [t634]
+- Avoid using the bolt located near the gas tank due to insufficient clearance and potential nut interference with the tank. [t634]
+- Mounting the radiator skid on top is not feasible due to design constraints. [t188]
+- [Partial] Consider using a plastic bag trick for oil filter changes if dropping skids is difficult. [t188]
+- The Shrockworks engine skid features barrel spacers between it and the crossmember. [t188]
+- [Partial] Source step bars from a pick n' pull yard for cost savings. [t72]
 
 ## Common mistakes
 
@@ -1259,128 +1518,175 @@ _Procedure reported by [t612]._
 - [Partial] Applying auto body primer over still-drying metal primer, requiring acetone and re-priming to fix. [t729]
 - Buying from vendors like Iron Bull who may not include necessary nuts and bolts. [t200]
 - [Partial] Encountering alignment issues with bumpers that require a fab shop to fix mounting points (specifically noted for Iron Bull). [t200]
+- [Partial] Shackle mounts may be insufficient for heavy recovery use without additional reinforcement or gussets. [t931]
+- [Partial] Existing shackle mount placement can obstruct the installation of a swing-arm tire carrier. [t931]
+- [Partial] Failing to route the bumper bracket underneath the skid, which prevents proper fitment. [t189]
+- Rushing the cutting process may result in less precise work. [t197]
+- Cutting larger holes slightly compromises skid plate strength and allows more debris ingress. [t197]
+- Incorrect placement of window stickers can require removal and replacement. [t597]
+- [Partial] Drilling holes into mounts after welding can be difficult; pre-drilling is recommended. [t602]
+- Cutting bent tubing without proper equipment may mess up the angle required for welding against square tubing. [t602]
+- [Partial] Mounting sliders on a single point rather than spreading weight over a wider area may reduce effectiveness under heavy loads like rock impacts. [t634]
+- Attempting to mount the radiator skid on top of the engine skid will result in a lip that catches during forward travel. [t188]
+- [Partial] Mounting the Expedition One engine skid alone may cause hanging or shear force on bolts when backing up over rocks due to its elevated thick plate design. [t188]
 
 ## Diagrams (links only)
 
-- [image: http://dhyde.wtxrc.com/upgrades/driveway1.jpg] [t585]
-- [image: http://dhyde.wtxrc.com/upgrades/driveway2.jpg] [t585]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1245_zps020bb18b.jpg] [t937]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1246_zps572bc708.jpg] [t937]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1247_zps1a85be18.jpg] [t937]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1248_zpsf20453ae.jpg] [t937]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1249_zps4e4fe71f.jpg] [t937]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1250_zps69590b95.jpg] [t937]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1251_zps72b7a251.jpg] [t937]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1252_zpsb1f90485.jpg] [t937]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1253_zps3473855e.jpg] [t937]
-- [image: http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1255_zps12759cc0.jpg] [t937]
-- [image: http://i155.photobucket.com/albums/s296/tomtom63/Xterra/Tubebumper2.jpg] [t588]
-- [image: http://i573.photobucket.com/albums/ss176/ryandavenportzj/2011-06-06_12-05-40_926.jpg] [t732]
-- [image: http://i900.photobucket.com/albums/ac201/mudchet/photo1_zps9df2a81a.jpg] [t599]
-- [image: http://i900.photobucket.com/albums/ac201/mudchet/photo2_zps0d7d97a3.jpg] [t599]
-- [image: http://img.tapatalk.com/aefe755c-0189-d2dd.jpg] [t732]
-- [image: https://farm9.staticflickr.com/8699/16803139168_2c0456e428_b.jpg] [t410]
-- [image: https://i.imgur.com/1jVXo9V.png] [t192]
-- [image: https://i.imgur.com/9yT3W1l.png] [t192]
-- [image: https://i.imgur.com/R9ZIYW4.jpg] [t192]
-- [image: https://i.imgur.com/lKNhFfJ.jpg] [t192]
-- [image: https://i.imgur.com/p7MGh1G.jpg] [t192]
-- [image: https://rparts-sites.s3.amazonaws.com/995a4be1935d4e9aef1d2a2d6e06f601/favicon.ico?1727478542] [t185]
-- [image: https://www.4x4parts.com/nissan/images/_projects/58760bc6eac476c6549a87a3375acc2e.jpg] [t410]
-- [image: https://www.xterranation.org/data/attachments/1/1570-22fd2c4241a9fd3050e0ab49559924c3.jpg] [t418]
-- [image: https://www.xterranation.org/data/attachments/1/1571-e7261623d27db3ebd34f1162200284c7.jpg] [t418]
-- [image: https://www.xterranation.org/data/attachments/19/19082-6abe07cf4143fc0f111c12025c58fcd6.jpg] [t185]
 - http://a2.sphotos.ak.fbcdn.net/hphotos-ak-ash4/393701_10100168937424899_5806493_44578430_2146303513_n.jpg [t735]
-- http://a3.sphotos.ak.fbcdn.net/hphotos-ak-ash4/310556_10100168930244289_5806493_44578423_194243631_n.jpg [t601]
+- [Partial] http://a3.sphotos.ak.fbcdn.net/hphotos-ak-ash4/310556_10100168930244289_5806493_44578423_194243631_n.jpg [t601]
 - http://a3.sphotos.ak.fbcdn.net/hphotos-ak-ash4/317254_10100168937325099_5806493_44578428_614180721_n.jpg [t735]
 - http://a6.sphotos.ak.fbcdn.net/hphotos-ak-snc7/426036_318938364815094_123162537726012_839035_1768636882_n.jpg [t601]
 - http://a7.sphotos.ak.fbcdn.net/hphotos-ak-ash4/298791_10100168927908969_5806493_44578421_817345663_n.jpg [t735]
-- http://a8.sphotos.ak.fbcdn.net/hphotos-ak-ash4/382757_10100142630998189_5806493_44409865_1640162950_n.jpg [t601]
-- http://farm9.staticflickr.com/8019/7607188966_fbfedb384c_z.jpg [t601]
-- http://farm9.staticflickr.com/8294/7607188658_56630e3e34_z.jpg [t601]
+- [Partial] http://a8.sphotos.ak.fbcdn.net/hphotos-ak-ash4/382757_10100142630998189_5806493_44409865_1640162950_n.jpg [t601]
+- http://dhyde.wtxrc.com/upgrades/driveway1.jpg [t585]
+- [Partial] http://dhyde.wtxrc.com/upgrades/driveway2.jpg [t585]
+- [Partial] http://farm9.staticflickr.com/8019/7607188966_fbfedb384c_z.jpg [t601]
+- [Partial] http://farm9.staticflickr.com/8294/7607188658_56630e3e34_z.jpg [t601]
 - http://i1063.photobucket.com/albums/t503/childreth13/10934320_10152982638658926_1380505339_n_zpsvub68xao.jpg [t414]
-- http://i1198.photobucket.com/albums/aa445/Diadaga/IMAG0184.jpg [t601]
-- http://i1198.photobucket.com/albums/aa445/Diadaga/IMAG0185.jpg [t601]
-- http://i1198.photobucket.com/albums/aa445/Diadaga/IMAG0189_zpsc7d7371b.jpg [t601]
-- http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/STH72129.jpg [t601]
-- http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/STH72371.jpg [t601]
-- http://i155.photobucket.com/albums/s296/tomtom63/ECXC2K11/100_9856.jpg [t734]
-- http://i175.photobucket.com/albums/w148/L1feguard83/bumper2007.jpg [t725]
-- http://i339.photobucket.com/albums/n464/OKCanyon/Frontier/IMG_0366.jpg [t601]
-- http://i658.photobucket.com/albums/uu304/evilmidget/IMAG0112.jpg [t724]
-- http://i696.photobucket.com/albums/vv328/Redzoneallstar/2012-05-06_11-11-23_348.jpg [t601]
-- http://i696.photobucket.com/albums/vv328/Redzoneallstar/Resampled952012-05-069511-10-2495409.jpg [t601]
-- http://i696.photobucket.com/albums/vv328/Redzoneallstar/Resampled952012-05-069511-10-3795944.jpg [t601]
-- http://i71.photobucket.com/albums/i152/racerxxl/Sml/anim_beer.gif [t601]
+- [Partial] http://i1070.photobucket.com/albums/u497/importphd/162e9b13.jpg [t602]
+- [Partial] http://i1070.photobucket.com/albums/u497/importphd/280a81c3.jpg [t602]
+- [Partial] http://i1070.photobucket.com/albums/u497/importphd/4faca8a1.jpg [t602]
+- [Partial] http://i1070.photobucket.com/albums/u497/importphd/8518f864.jpg [t602]
+- [Partial] http://i1070.photobucket.com/albums/u497/importphd/bdaa4f2a.jpg [t602]
+- http://i1070.photobucket.com/albums/u497/importphd/ec0fee79.jpg [t602]
+- [Partial] http://i1070.photobucket.com/albums/u497/importphd/f4fbd715.jpg [t602]
+- [Partial] http://i1198.photobucket.com/albums/aa445/Diadaga/IMAG0184.jpg [t601]
+- [Partial] http://i1198.photobucket.com/albums/aa445/Diadaga/IMAG0185.jpg [t601]
+- [Partial] http://i1198.photobucket.com/albums/aa445/Diadaga/IMAG0189_zpsc7d7371b.jpg [t601]
+- http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1245_zps020bb18b.jpg [t937]
+- http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1246_zps572bc708.jpg [t937]
+- http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1247_zps1a85be18.jpg [t937]
+- http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1248_zpsf20453ae.jpg [t937]
+- http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1249_zps4e4fe71f.jpg [t937]
+- http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1250_zps69590b95.jpg [t937]
+- http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1251_zps72b7a251.jpg [t937]
+- http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1252_zpsb1f90485.jpg [t937]
+- http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1253_zps3473855e.jpg [t937]
+- http://i1203.photobucket.com/albums/bb394/Targetshooter84/2012%20Xterra%20Mods/Smittybilt/IMAG1255_zps12759cc0.jpg [t937]
+- [Partial] http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/STH72129.jpg [t601]
+- [Partial] http://i151.photobucket.com/albums/s123/macland06/Build%20Thread/STH72371.jpg [t601]
+- [Partial] http://i155.photobucket.com/albums/s296/tomtom63/ECXC2K11/100_9856.jpg [t734]
+- [Partial] http://i175.photobucket.com/albums/w148/L1feguard83/bumper2007.jpg [t725]
+- [Partial] http://i339.photobucket.com/albums/n464/OKCanyon/Frontier/IMG_0366.jpg [t601]
+- [Partial] http://i573.photobucket.com/albums/ss176/ryandavenportzj/2011-06-06_12-05-40_926.jpg [t732]
+- [Partial] http://i696.photobucket.com/albums/vv328/Redzoneallstar/2012-05-06_11-11-23_348.jpg [t601]
+- [Partial] http://i696.photobucket.com/albums/vv328/Redzoneallstar/Resampled952012-05-069511-10-2495409.jpg [t601]
+- [Partial] http://i696.photobucket.com/albums/vv328/Redzoneallstar/Resampled952012-05-069511-10-3795944.jpg [t601]
+- [Partial] http://i82.photobucket.com/albums/j276/snoborderphx/Smoky%20Mountains%20Trip/1607.jpg [t597]
+- [Partial] http://i82.photobucket.com/albums/j276/snoborderphx/Smoky%20Mountains%20Trip/1608.jpg [t597]
+- [Partial] http://i82.photobucket.com/albums/j276/snoborderphx/Smoky%20Mountains%20Trip/1609.jpg [t597]
+- [Partial] http://i82.photobucket.com/albums/j276/snoborderphx/Smoky%20Mountains%20Trip/1610.jpg [t597]
+- [Partial] http://i82.photobucket.com/albums/j276/snoborderphx/Smoky%20Mountains%20Trip/1614.jpg [t597]
 - http://i90.photobucket.com/albums/k259/admrl20/Xterra%20photos/GasTankSkidOriginal_zps691f4bd3.png [t179]
-- http://purenissan.com/Image 0002.jpg [t737]
-- http://purenissan.com/Image 0003.jpg [t737]
-- http://purenissan.com/Image 0006.jpg [t737]
-- http://purenissan.com/Image 0007.jpg [t737]
-- http://scoop.diamondgalleries.com/Image/NewsImage/4/68835/160085/1 [t937]
-- http://shop.blackwidowgear.com/Nissan-Xterra-Sec-Gen-Rear-Bumper-XterraRear.htm [t201]
-- http://www.julianwinter.com/xterra/BareSteel.jpg [t406]
-- http://www.julianwinter.com/xterra/Monstaliner.jpg [t406]
-- http://www.julianwinter.com/xterra/MonstalinerCloseUp.jpg [t406]
-- http://www.julianwinter.com/xterra/PrimedWithChassisSaver.jpg [t406]
-- http://www.julianwinter.com/xterra/ReadyToInstall.jpg [t406]
-- http://www.nilight.com/cdn/shop/files/JKU-Front-Bumper-Rock-Crawler-Winch-Plate-Nilight-41386546_1200x1200.png?v=1713756804 [t182]
-- https://c1.staticflickr.com/9/8768/17870881506_0ebf9330a8.jpg [t407]
+- [Partial] http://i900.photobucket.com/albums/ac201/mudchet/photo1_zps9df2a81a.jpg [t599]
+- [Partial] http://i900.photobucket.com/albums/ac201/mudchet/photo2_zps0d7d97a3.jpg [t599]
+- [Partial] http://img.tapatalk.com/aefe755c-0189-d2dd.jpg [t732]
+- [Partial] http://img.tapatalk.com/d/14/03/10/2azybyda.jpg [t931]
+- [Partial] http://img.tapatalk.com/d/14/03/10/3enynuje.jpg [t931]
+- [Partial] http://img.tapatalk.com/d/14/03/10/4anajeqa.jpg [t931]
+- [Partial] http://img.tapatalk.com/d/14/03/10/6uhusatu.jpg [t931]
+- [Partial] http://img.tapatalk.com/d/14/03/10/a8ubumy8.jpg [t931]
+- [Partial] http://img.tapatalk.com/d/14/03/10/betezuhy.jpg [t931]
+- [Partial] http://img.tapatalk.com/d/14/03/10/muna4y9u.jpg [t931]
+- [Partial] http://img.tapatalk.com/d/14/03/10/te7ere2a.jpg [t931]
+- [Partial] http://img.tapatalk.com/d/14/03/10/ugubyjym.jpg [t931]
+- [Partial] http://img.tapatalk.com/d/14/03/10/uqaqyqub.jpg [t931]
+- http://purenissan.com/Image%200002.jpg [t737]
+- http://purenissan.com/Image%200003.jpg [t737]
+- http://purenissan.com/Image%200006.jpg [t737]
+- http://purenissan.com/Image%200007.jpg [t737]
+- [Partial] http://www.julianwinter.com/xterra/BareSteel.jpg [t406]
+- [Partial] http://www.julianwinter.com/xterra/Monstaliner.jpg [t406]
+- [Partial] http://www.julianwinter.com/xterra/MonstalinerCloseUp.jpg [t406]
+- [Partial] http://www.julianwinter.com/xterra/PrimedWithChassisSaver.jpg [t406]
+- [Partial] http://www.julianwinter.com/xterra/ReadyToInstall.jpg [t406]
+- [Partial] https://c1.staticflickr.com/9/8768/17870881506_0ebf9330a8.jpg [t407]
 - https://c2.staticflickr.com/6/5452/17274639214_f27bda6f8f.jpg [t407]
 - https://c2.staticflickr.com/6/5466/17710971459_44ca199767.jpg [t407]
 - https://c4.staticflickr.com/8/7667/17329744953_e390db5d57.jpg [t407]
-- https://farm8.staticflickr.com/7146/6524216239_6d5412f15c_b.jpg [t412]
-- https://farm8.staticflickr.com/7153/6524215893_2c9ae01618_b.jpg [t412]
-- https://fbcdn-sphotos-a.akamaihd.net/hphotos-ak-snc7/295934_718460817004_40301227_35856055_1059905431_n.jpg [t734]
+- [Partial] https://farm8.staticflickr.com/7146/6524216239_6d5412f15c_b.jpg [t412]
 - https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/p480x480/10703590_685384128205932_7932502328843778135_n.jpg?oh=a6c221c70e86c801294872bbafbca3aa&oe=5537D22D&__gda__=1428956787_492dc7db20e02d433feaf8c4f2a18bd0 [t414]
-- https://miro.medium.com/v2/resize:fit:1100/format:webp/1*U_OrSHO0qr03YWuYxyr1Lg.jpeg [t184]
-- https://www.nilight.com/products/2007-2018-jeep-wrangler-jk-jku-front-bumper-rock-crawler-winch-plate/ [t182]
-- https://www.xterranation.org/data/attachments/0/256-3ddd6ae551ceb8d6e6595537711ff935.jpg [t724]
-- https://www.xterranation.org/data/attachments/4/4049-72432e329c29c63bf3210a9e417eda98.jpg [t184]
+- https://i.imgur.com/1jVXo9V.png [t192]
+- https://i.imgur.com/9yT3W1l.png [t192]
+- [Partial] https://i.imgur.com/R9ZIYW4.jpg [t192]
+- [Partial] https://i.imgur.com/lKNhFfJ.jpg [t192]
+- [Partial] https://i.imgur.com/p7MGh1G.jpg [t192]
+- [Partial] https://rparts-sites.s3.amazonaws.com/995a4be1935d4e9aef1d2a2d6e06f601/favicon.ico?1727478542 [t185]
+- [Partial] https://www.4x4parts.com/nissan/images/_projects/58760bc6eac476c6549a87a3375acc2e.jpg [t410]
+- https://www.xterranation.org/data/attachments/1/1570-22fd2c4241a9fd3050e0ab49559924c3.jpg [t418]
+- https://www.xterranation.org/data/attachments/1/1571-e7261623d27db3ebd34f1162200284c7.jpg [t418]
+- [Partial] https://www.xterranation.org/data/attachments/19/19082-6abe07cf4143fc0f111c12025c58fcd6.jpg [t185]
+- [Partial] https://www.xterranation.org/data/attachments/19/19862-7c1fda12261b22232f9c4ce9be191069.jpg [t189]
+- [Partial] https://www.xterranation.org/data/attachments/19/19863-1113850dba8daae5c53e2edcf074e58a.jpg [t189]
+- [Partial] https://www.xterranation.org/data/attachments/19/19864-9e6a0e53648f00e257e84f0cec31593d.jpg [t189]
+- [Partial] https://www.xterranation.org/data/attachments/25/25718-0e1221ebcffe2c5a0a1d332c1a63abe9.jpg [t188]
+- [Partial] https://www.xterranation.org/data/attachments/25/25719-c75f08c05c2b407f791ae1143b03bfb8.jpg [t188]
+- [Partial] https://www.xterranation.org/data/attachments/25/25720-a7daa5091c09f3649cfbd982ba26aedb.jpg [t188]
+- [Partial] https://www.xterranation.org/data/attachments/25/25721-a4d854f19ab34742d5aca97e94a7eb4f.jpg [t188]
+- [Partial] https://www.xterranation.org/data/attachments/25/25738-bc9a21fa805bc9f8cf617a16df33237f.jpg [t188]
+- [Partial] https://www.xterranation.org/data/attachments/25/25739-9709bead56e1ceebca5600caee105393.jpg [t188]
+- [Partial] https://www.xterranation.org/data/attachments/25/25740-796e7db379d8597cf0f7baaa63b1b13a.jpg [t188]
+- [Partial] https://www.xterranation.org/data/attachments/25/25741-f86d570b9a3c3d9458a51ccbd8bb4f62.jpg [t188]
+- [Partial] https://www.xterranation.org/data/attachments/25/25742-32741c4a61d25fc663be8ba1245926bc.jpg [t188]
+- [Partial] https://www.xterranation.org/data/attachments/25/25743-358546c2d26637726c3842e40713f170.jpg [t188]
 - https://www.xterranation.org/index.php?threads/building-rock-sliders.9372/ [t181]
-- https://www.youtube.com/watch?v=58K4qDzAIYk [t283]
+- [Partial] https://www.youtube.com/watch?v=58K4qDzAIYk [t283]
 
 ## Source attributions
 
 - **t29**: usmc xterra, "How-to: ShrockWorks Sliders Install - PBR", 2006-01-28. https://www.thenewx.org/threads/how-to-shrockworks-sliders-install-pbr.2743/
-- **t179**: GPD605X, "2nd Gen Skid Plans", 2013-09-04. https://www.xterranation.org/index.php?threads/2nd-gen-skid-plans.4029/
-- **t180**: gorillamel, "Aftermarket Rear Bumpers for 2nd Gens", 2011-11-02. https://www.xterranation.org/index.php?threads/aftermarket-rear-bumpers-for-2nd-gens.187/
-- **t181**: civicjoe, "Sliders Styles for 2nd Gens", 2011-11-03. https://www.xterranation.org/index.php?threads/sliders-styles-for-2nd-gens.229/
-- **t182**: leclerc16, "Will it fit?", 2024-05-01. https://www.xterranation.org/index.php?threads/will-it-fit.11174/
-- **t184**: JeffPro4x, "hardcore offroad", 2017-07-24. https://www.xterranation.org/index.php?threads/hardcore-offroad.8179/
-- **t185**: xyoverland, "Nismo releasing front and rear bumpers for the Xterra", 2021-09-25. https://www.xterranation.org/index.php?threads/nismo-releasing-front-and-rear-bumpers-for-the-xterra.10278/
-- **t192**: blakens, "Custom Front Bumper for my '05", 2019-08-06. https://www.xterranation.org/index.php?threads/custom-front-bumper-for-my-05.8938/
-- **t200**: Red River, "Front/rear bumpers", 2018-06-11. https://www.xterranation.org/index.php?threads/front-rear-bumpers.8453/
-- **t201**: njnewb, "Black widow rear bumper", 2017-02-10. https://www.xterranation.org/index.php?threads/black-widow-rear-bumper.8008/
+- **t72**: swampdodo, "Some add ons after 6 months", 2023-07-12. https://www.xterranation.org/index.php?threads/some-add-ons-after-6-months.10990/
+- **t179**: "2nd Gen Skid Plans", 2013-09-04. https://www.xterranation.org/index.php?threads/2nd-gen-skid-plans.4029/
+- **t180**: "Aftermarket Rear Bumpers for 2nd Gens", 2011-11-02. https://www.xterranation.org/index.php?threads/aftermarket-rear-bumpers-for-2nd-gens.187/
+- **t181**: "Sliders Styles for 2nd Gens", 2011-11-03. https://www.xterranation.org/index.php?threads/sliders-styles-for-2nd-gens.229/
+- **t182**: "Will it fit?", 2024-05-01. https://www.xterranation.org/index.php?threads/will-it-fit.11174/
+- **t184**: "hardcore offroad", 2017-07-24. https://www.xterranation.org/index.php?threads/hardcore-offroad.8179/
+- **t185**: "Nismo releasing front and rear bumpers for the Xterra", 2021-09-25. https://www.xterranation.org/index.php?threads/nismo-releasing-front-and-rear-bumpers-for-the-xterra.10278/
+- **t187**: "Bumper with spare tire carrier", 2023-03-21. https://www.xterranation.org/index.php?threads/bumper-with-spare-tire-carrier.10900/
+- **t188**: "Mating Expedition One Skids with Shrock/Hefty", 2023-01-17. https://www.xterranation.org/index.php?threads/mating-expedition-one-skids-with-shrock-hefty.10835/
+- **t189**: xyoverland, "WAM winch carrier bumper does work with Shrockworks radiator skid for 2nd Gen Xterra (pictures)", 2021-12-23. https://www.xterranation.org/index.php?threads/wam-winch-carrier-bumper-does-work-with-shrockworks-radiator-skid-for-2nd-gen-xterra-pictures.10428/
+- **t190**: xyoverland, "Aluminum Skids from ADO/ASFIR Coming Soon for Xterra", 2021-09-29. https://www.xterranation.org/index.php?threads/aluminum-skids-from-ado-asfir-coming-soon-for-xterra.10281/
+- **t192**: "Custom Front Bumper for my '05", 2019-08-06. https://www.xterranation.org/index.php?threads/custom-front-bumper-for-my-05.8938/
+- **t197**: "Modify Shrockworks Rad Skid For Easier Access / Removal?", 2019-12-23. https://www.xterranation.org/index.php?threads/modify-shrockworks-rad-skid-for-easier-access-removal.9278/
+- **t200**: "Front/rear bumpers", 2018-06-11. https://www.xterranation.org/index.php?threads/front-rear-bumpers.8453/
+- **t201**: "Black widow rear bumper", 2017-02-10. https://www.xterranation.org/index.php?threads/black-widow-rear-bumper.8008/
 - **t283**: Sturmovik, "DIY Rear Recovery Point", 2022-06-29. https://www.xterranation.org/index.php?threads/diy-rear-recovery-point.10655/
-- **t406**: 18elle81, "PP Engineering Slider Installation", 2015-09-07. https://www.xterranation.org/index.php?threads/pp-engineering-slider-installation.7174/
-- **t407**: evilmonkey, "New P&P Engineering Front Tube Winch Bumper", 2015-05-25. https://www.xterranation.org/index.php?threads/new-p-p-engineering-front-tube-winch-bumper.6899/
-- **t409**: jorge.alves.5015, "What's the rear bumper center piece made of?", 2015-04-21. https://www.xterranation.org/index.php?threads/whats-the-rear-bumper-center-piece-made-of.6781/
-- **t410**: J Everett, "A terrible idea!", 2012-03-12. https://www.xterranation.org/index.php?threads/a-terrible-idea.1199/
-- **t411**: Macland, "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
-- **t412**: TheFauxFox, "Priority: Front vs. Rear Bumper?", 2015-02-18. https://www.xterranation.org/index.php?threads/priority-front-vs-rear-bumper.6509/
-- **t414**: RioDeColumbia, "Shrockworks vs. Hefty Fabworks Front Bumper", 2015-02-12. https://www.xterranation.org/index.php?threads/shrockworks-vs-hefty-fabworks-front-bumper.6490/
-- **t418**: 2011XTERROR, "Hardcore Offroad bumpers", 2014-06-12. https://www.xterranation.org/index.php?threads/hardcore-offroad-bumpers.5500/
-- **t423**: Southpaw, "Very early take on my new setup", 2017-09-28. https://www.xterranation.org/index.php?threads/very-early-take-on-my-new-setup.8231/
+- **t379**: "Body Lift?", 2022-03-30. https://www.xterranation.org/index.php?threads/body-lift.10565/
+- **t406**: "PP Engineering Slider Installation", 2015-09-07. https://www.xterranation.org/index.php?threads/pp-engineering-slider-installation.7174/
+- **t407**: "New P&P Engineering Front Tube Winch Bumper", 2015-05-25. https://www.xterranation.org/index.php?threads/new-p-p-engineering-front-tube-winch-bumper.6899/
+- **t409**: "What's the rear bumper center piece made of?", 2015-04-21. https://www.xterranation.org/index.php?threads/whats-the-rear-bumper-center-piece-made-of.6781/
+- **t410**: "A terrible idea!", 2012-03-12. https://www.xterranation.org/index.php?threads/a-terrible-idea.1199/
+- **t411**: "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
+- **t412**: "Priority: Front vs. Rear Bumper?", 2015-02-18. https://www.xterranation.org/index.php?threads/priority-front-vs-rear-bumper.6509/
+- **t413**: "Cheaper Skid Plate Options", 2015-02-20. https://www.xterranation.org/index.php?threads/cheaper-skid-plate-options.6520/
+- **t414**: "Shrockworks vs. Hefty Fabworks Front Bumper", 2015-02-12. https://www.xterranation.org/index.php?threads/shrockworks-vs-hefty-fabworks-front-bumper.6490/
+- **t418**: "Hardcore Offroad bumpers", 2014-06-12. https://www.xterranation.org/index.php?threads/hardcore-offroad-bumpers.5500/
+- **t423**: "Very early take on my new setup", 2017-09-28. https://www.xterranation.org/index.php?threads/very-early-take-on-my-new-setup.8231/
 - **t479**: xyoverland, "How To: Rago Fab Ditch Light Bracket Install - 2nd Gen Xterra", 2021-02-20. https://www.xterranation.org/index.php?threads/how-to-rago-fab-ditch-light-bracket-install-2nd-gen-xterra.9917/
-- **t482**: xyoverland, "White Knuckle Offroad Sliders Instructions Annotated; Improved Images", 2021-01-08. https://www.xterranation.org/index.php?threads/white-knuckle-offroad-sliders-instructions-annotated-improved-images.9869/
-- **t584**: obi_krash, "Rad Skid Install - stuck", 2014-06-10. https://www.xterranation.org/index.php?threads/rad-skid-install-stuck.5479/
-- **t585**: Levi_Xterra, "Reasons to get an armored front bumper", 2014-05-21. https://www.xterranation.org/index.php?threads/reasons-to-get-an-armored-front-bumper.5384/
-- **t588**: TomsRedX, "Custom front bumpers", 2011-11-25. https://www.xterranation.org/index.php?threads/custom-front-bumpers.425/
+- **t482**: "White Knuckle Offroad Sliders Instructions Annotated; Improved Images", 2021-01-08. https://www.xterranation.org/index.php?threads/white-knuckle-offroad-sliders-instructions-annotated-improved-images.9869/
+- **t584**: "Rad Skid Install - stuck", 2014-06-10. https://www.xterranation.org/index.php?threads/rad-skid-install-stuck.5479/
+- **t585**: "Reasons to get an armored front bumper", 2014-05-21. https://www.xterranation.org/index.php?threads/reasons-to-get-an-armored-front-bumper.5384/
+- **t588**: "Custom front bumpers", 2011-11-25. https://www.xterranation.org/index.php?threads/custom-front-bumpers.425/
 - **t594**: Zombieitch, "Carbonfiber skids", 2013-06-26. https://www.xterranation.org/index.php?threads/carbonfiber-skids.3665/
-- **t599**: scottmen, "Front Bumper with Drop Bracket Question", 2013-02-22. https://www.xterranation.org/index.php?threads/front-bumper-with-drop-bracket-question.3019/
-- **t601**: Macland, "Hefty Fabworks bumpers", 2011-10-29. https://www.xterranation.org/index.php?threads/hefty-fabworks-bumpers.80/
-- **t612**: NoahSki, "Firestone Destination MT", 2014-08-18. https://www.xterranation.org/index.php?threads/firestone-destination-mt.5807/
-- **t724**: ymbhonk, "Hummer Tire Carrier", 2012-08-16. https://www.xterranation.org/index.php?threads/hummer-tire-carrier.2126/
-- **t725**: civicjoe, "Rear bumper Mock Up IDEA", 2011-12-14. https://www.xterranation.org/index.php?threads/rear-bumper-mock-up-idea.550/
-- **t728**: Le Loup, "Places to buy and have Rock Sliders installed", 2012-05-13. https://www.xterranation.org/index.php?threads/places-to-buy-and-have-rock-sliders-installed.1579/
-- **t729**: NOXIOUS007, "Custom Sliders 2007 Xterra IRONHIDE!", 2012-04-08. https://www.xterranation.org/index.php?threads/custom-sliders-2007-xterra-ironhide.1386/
-- **t732**: Matt2558, "TAG rear bumper", 2012-01-26. https://www.xterranation.org/index.php?threads/tag-rear-bumper.832/
-- **t733**: ryandavenport, "Ryan's Front Bumper Brain Storming Thread", 2011-12-04. https://www.xterranation.org/index.php?threads/ryans-front-bumper-brain-storming-thread.484/
-- **t734**: civicjoe, "Hefty FabWorks Skids", 2011-10-31. https://www.xterranation.org/index.php?threads/hefty-fabworks-skids.132/
-- **t735**: hoplesshumansrus, "ASFIR Aluminum Skids", 2011-11-18. https://www.xterranation.org/index.php?threads/asfir-aluminum-skids.383/
-- **t737**: civicjoe, "New Tube Bumper for 2nd Gens", 2012-01-07. https://www.xterranation.org/index.php?threads/new-tube-bumper-for-2nd-gens.712/
-- **t925**: HAIRY_XTERRY, "lots of New Parts", 2014-07-08. https://www.xterranation.org/index.php?threads/lots-of-new-parts.5636/
+- **t597**: "Nisstec Sliders Review", 2013-05-07. https://www.xterranation.org/index.php?threads/nisstec-sliders-review.3381/
+- **t599**: "Front Bumper with Drop Bracket Question", 2013-02-22. https://www.xterranation.org/index.php?threads/front-bumper-with-drop-bracket-question.3019/
+- **t601**: "Hefty Fabworks bumpers", 2011-10-29. https://www.xterranation.org/index.php?threads/hefty-fabworks-bumpers.80/
+- **t602**: "Slider Build: Custom", 2012-09-08. https://www.xterranation.org/index.php?threads/slider-build-custom.2214/
+- **t612**: "Firestone Destination MT", 2014-08-18. https://www.xterranation.org/index.php?threads/firestone-destination-mt.5807/
+- **t634**: "Building Rock Sliders", 2020-02-08. https://www.xterranation.org/index.php?threads/building-rock-sliders.9372/
+- **t724**: "Hummer Tire Carrier", 2012-08-16. https://www.xterranation.org/index.php?threads/hummer-tire-carrier.2126/
+- **t725**: "Rear bumper Mock Up IDEA", 2011-12-14. https://www.xterranation.org/index.php?threads/rear-bumper-mock-up-idea.550/
+- **t728**: "Places to buy and have Rock Sliders installed", 2012-05-13. https://www.xterranation.org/index.php?threads/places-to-buy-and-have-rock-sliders-installed.1579/
+- **t729**: "Custom Sliders 2007 Xterra IRONHIDE!", 2012-04-08. https://www.xterranation.org/index.php?threads/custom-sliders-2007-xterra-ironhide.1386/
+- **t732**: "TAG rear bumper", 2012-01-26. https://www.xterranation.org/index.php?threads/tag-rear-bumper.832/
+- **t733**: "Ryan's Front Bumper Brain Storming Thread", 2011-12-04. https://www.xterranation.org/index.php?threads/ryans-front-bumper-brain-storming-thread.484/
+- **t734**: "Hefty FabWorks Skids", 2011-10-31. https://www.xterranation.org/index.php?threads/hefty-fabworks-skids.132/
+- **t735**: "ASFIR Aluminum Skids", 2011-11-18. https://www.xterranation.org/index.php?threads/asfir-aluminum-skids.383/
+- **t736**: "arb skids?", 2011-12-29. https://www.xterranation.org/index.php?threads/arb-skids.663/
+- **t737**: "New Tube Bumper for 2nd Gens", 2012-01-07. https://www.xterranation.org/index.php?threads/new-tube-bumper-for-2nd-gens.712/
+- **t925**: "lots of New Parts", 2014-07-08. https://www.xterranation.org/index.php?threads/lots-of-new-parts.5636/
+- **t931**: "2011XTERROR's Rear Bumper Build", 2014-03-09. https://www.xterranation.org/index.php?threads/2011xterrors-rear-bumper-build.4932/
 - **t937**: TN4x4Xterra, "How to install Smittybilt Axe with First Aid Kit", 2013-02-12. https://www.xterranation.org/index.php?threads/how-to-install-smittybilt-axe-with-first-aid-kit.2977/
+- **t954**: "Building a pre-runner!!", 2015-05-31. https://www.xterranation.org/index.php?threads/building-a-pre-runner.6910/
 - **t985**: metzican, "How To: Rigid Dualy Flush Mounted in rear corner panels.", 2013-03-30. https://www.xterranation.org/index.php?threads/how-to-rigid-dualy-flush-mounted-in-rear-corner-panels.3193/
 

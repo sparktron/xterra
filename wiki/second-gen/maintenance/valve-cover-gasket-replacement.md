@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -52,7 +52,7 @@ _Procedure reported by [t313]._
 ## Tips & gotchas
 
 - Use a high-quality torque wrench capable of reading low values accurately to avoid breaking fasteners. [t313]
-- Apply RTV sealant around the pintles at the front of the heads where covers meet the phasing solenoids. [t313]
+- Per the poster, the service manual calls for RTV at the front of the heads where the valve covers wrap around the front cam journals near the phasing solenoids. [t313]
 
 ## Common mistakes
 
@@ -61,5 +61,5 @@ _Procedure reported by [t313]._
 
 ## Source attributions
 
-- **t313**: Survey20, "Spark plug seals", 2022-01-31. https://www.xterranation.org/index.php?threads/spark-plug-seals.10499/
+- **t313**: "Spark plug seals", 2022-01-31. https://www.xterranation.org/index.php?threads/spark-plug-seals.10499/
 

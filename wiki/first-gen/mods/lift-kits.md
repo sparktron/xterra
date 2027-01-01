@@ -8,6 +8,7 @@ applies_to:
   years:
   - 2000
   - 2001
+  - 2002
   - 2004
   trims:
   - SE
@@ -15,7 +16,7 @@ applies_to:
   engine: []
   drivetrain: []
 shared_platform: []
-difficulty: null
+difficulty: 3
 est_time: null
 tools:
 - Jack
@@ -26,11 +27,24 @@ tools:
 - Jack stands
 - Small floor jack or high-lift farm jack
 - Hammer and punch
-- Ratchet
 - Long extensions
+- Jack
 - Wooden block
+- Drill
+- MIG welder
+- Cutting tool
+- Paint (gray engine enamel)
+- 10mm socket or wrench
+- Air tools
+- Pickle fork
+- Ball peen hammer (BFH)
+- Air tools
+- Pickle fork
+- Ball peen hammer (BFH)
 parts:
 - name: 1.5 inch rear shackle
+  oem_part_no: ''
+- name: 1.5 inch shackle
   oem_part_no: ''
 - name: 12mm-1.25 10.9 Hex Bolts (M12)
   oem_part_no: ''
@@ -38,31 +52,127 @@ parts:
   oem_part_no: ''
 - name: 2-inch Body Lift Spacers
   oem_part_no: ''
+- name: 2-inch square tubing sections
+  oem_part_no: ''
 - name: 2x2 inch square steel
   oem_part_no: ''
-- name: 3/8 inch fuel vapor hose
+- name: 3" AC Adjustable Upper Control Arms
   oem_part_no: ''
 - name: 3/8" power steering hose
+  oem_part_no: ''
+- name: AC AAL with 2 of 3 leaves
+  oem_part_no: ''
+- name: AC Adjustable Rear Shackles (Middle Hole)
+  oem_part_no: ''
+- name: AC Adjustable Shackles
+  oem_part_no: ''
+- name: AC Adjustable Upper Control Arms
+  oem_part_no: ''
+- name: Add-a-leaf (AAL) kit
+  oem_part_no: ''
+- name: Add-a-leaf spring kit
   oem_part_no: ''
 - name: Adjustable lift shackle
   oem_part_no: ''
 - name: Adjustable rear leaf spring shackles
   oem_part_no: ''
+- name: ARB Bumper
+  oem_part_no: ''
 - name: Body lift kit (pucks/bolts)
+  oem_part_no: ''
+- name: Bottom Spring
+  oem_part_no: ''
+- name: Bumper relocation brackets
+  oem_part_no: ''
+- name: Camber Bolts
+  oem_part_no: ''
+- name: Coilover
+  oem_part_no: ''
+- name: Coilover Valves
+  oem_part_no: ''
+- name: Front cross member (flipped or square tube)
+  oem_part_no: ''
+- name: Full Leaf Spring Pack
+  oem_part_no: ''
+- name: Grade 8 Bolt
   oem_part_no: ''
 - name: Half inch drill bit
   oem_part_no: ''
 - name: Heavy Duty Rear Leaf Springs
   oem_part_no: ''
+- name: Idler arm brace
+  oem_part_no: ''
+- name: Idler Arm Brace
+  oem_part_no: ''
 - name: Included hardware bolts
+  oem_part_no: ''
+- name: Lift shackles
+  oem_part_no: ''
+- name: Longer bolts
   oem_part_no: ''
 - name: Longer radiator hose
   oem_part_no: ''
+- name: Longer uplinks for front sway bar
+  oem_part_no: ''
+- name: New mounting brackets (custom or RLC)
+  oem_part_no: ''
+- name: Offset bushings
+  oem_part_no: ''
+- name: Performance Accessories Body Lift Kit
+  oem_part_no: '40013'
+- name: Pipe and Grade 8 Bolts
+  oem_part_no: ''
+- name: Radiator drop down brackets
+  oem_part_no: ''
+- name: Radiator hose reference
+  oem_part_no: L-546
+- name: Rear adjustable shackles
+  oem_part_no: ''
+- name: Rear lift shackles
+  oem_part_no: ''
 - name: Rear Shackles
+  oem_part_no: ''
+- name: Shackles
+  oem_part_no: ''
+- name: Shocks
+  oem_part_no: ''
+- name: SLR kit (cross-member, front bracket, diff bushing)
+  oem_part_no: ''
+- name: Spacer
+  oem_part_no: ''
+- name: Stainless steel sleeves (Subaru timing belt tensioner)
+  oem_part_no: ''
+- name: Steering extender
+  oem_part_no: ''
+- name: Sway-Away Torsion Bars
+  oem_part_no: ''
+- name: Timbren SeS Bump Stops (Rear)
+  oem_part_no: ''
+- name: Top Spring
+  oem_part_no: ''
+- name: Torch
+  oem_part_no: ''
+- name: Torsion Bars (Sway-Away)
+  oem_part_no: ''
+- name: Total Chaos Coilover Conversion
   oem_part_no: ''
 - name: U-bolts
   oem_part_no: ''
+- name: Upgraded torsion bars
+  oem_part_no: ''
+- name: Upper Control Arm Cam Bolts
+  oem_part_no: ''
 - name: Upper Control Arms
+  oem_part_no: ''
+- name: Upper control arms (front)
+  oem_part_no: ''
+- name: Upper Control Arms (UCA)
+  oem_part_no: ''
+- name: Upper Control Arms (UCA)
+  oem_part_no: ''
+- name: Upper Control Arms (UCAs)
+  oem_part_no: ''
+- name: Upper radiator hose
   oem_part_no: ''
 - name: ZoneOffroad Pucks
   oem_part_no: ''
@@ -70,21 +180,61 @@ sources:
 - t1045
 - t1046
 - t1122
+- t1136
+- t1151
+- t1211
+- t1245
+- t1252
+- t1344
+- t1367
+- t1376
+- t1475
+- t1478
 - t1483
+- t1577
+- t1589
+- t1598
+- t1625
+- t1635
+- t1646
+- t1650
 - t1668
 - t1698
+- t1778
+- t1780
+- t1832
 - t1922
+- t1940
 - t1941
+- t2009
+- t2056
+- t2075
+- t2077
+- t2179
+- t2198
+- t2202
+- t2203
+- t2206
+- t2212
+- t2215
 - t2241
+- t2243
+- t2268
+- t2304
+- t2313
+- t2316
+- t2320
+- t2322
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 62
+  reviewed_items: 5
+  partial_items: 291
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 0
-  withheld_items: 23
+  - difficulty
+  unconfirmed_safety_values: 2
+  withheld_items: 148
   pending_safety_values: 0
 ---
 -->
@@ -116,8 +266,6 @@ Install and connect a homebrew or eBay snorkel tube to raise the air intake poin
 [Partial] Mount a roof rack or awning system to the vehicle frame and secure it. [t1045]
 
 [Partial] Install a custom garage door opener and wire it to control an external Homelink system. [t1045]
-
-Mount a power inverter and connect it for running auxiliary electronics. [t1045]
 
 Install a custom light bar and integrate running lights. [t1045]
 
@@ -171,49 +319,144 @@ Place a notched block of wood under the body to balance weight during jacking. [
 
 Stack the new lift pucks on top of the old ones. [t1698]
 
+Disconnect front sway bar end links to improve off-road performance, verifying center two bushings hold the bar up and out of the way. [t2320]
+
+[Partial] Drop pitman arms lower the drag link attachment point by a couple of inches to decrease steering angles on lifts exceeding stock height. [t2056]
+
+[Partial] Select Trail Gear drop pitman arms for Toyota, use a Dremel tool to remove large keys on arm splines, and modify parts to fit the Nissan steering box. [t2056]
+
+Identifies Upper Control Arms as the essential component for a 3-inch front lift to enable alignment at height, while noting that heavy-duty torsion bars are optional unless carrying extra weight. [t2212]
+
+Recommends installing an idler arm brace to support the steering system against increased stress caused by altered suspension geometry during a lift. [t2212]
+
+Specifies the initial adjuster angle required for Sway-Away heavy-duty torsion bars to achieve correct ride height on a 3-inch lift setup. [t2212]
+
+Advises applying anti-seize compound to moving parts during suspension component installation to prevent seizing on threads and splines. [t2212]
+
+Describes a strategy to minimize vehicle rake by combining 1.5-inch PML shackles in the rear with Upper Control Arms in the front. [t2212]
+
+Explains that removing the factory load leaf spring increases shock droop by raising the lower mount and reduces off-road snagging. [t2212]
+
+[Partial] Selects a 10-inch travel coilover to maximize suspension movement and prevent excessive ride height when installing the Calmini Solid Axle Swap kit. [t1245]
+
+Adjusts spring rates from 300/300 lbs to 300/350 lbs top/bottom to reduce sway and improve ride quality when adding a heavy Shrock bumper with winch. [t1245]
+
+[Partial] Identifies the recommended valving setting of 50/70 for King Coilovers used in the Calmini SAS setup to ensure proper damping characteristics. [t1245]
+
+Performs a Progressive Motion Lift by installing a 1.5-inch rear shackle to raise the vehicle height. [t1577]
+
+[Partial] Raises the vehicle body by 2 inches while ensuring rear tires do not rub against the frame due to wheel offset. [t1577]
+
+Installs a three-leaf auxiliary spring pack while removing the factory overload leaf to increase rear suspension droop by approximately one inch. This modification adds stiffness suitable for off-road use. [t2206]
+
+Evaluates the combination of a 3-inch AAL pack with adjustable shackles to achieve total rear lift. It highlights potential shock travel limitations when both components are maxed out. [t2206]
+
+Identifies the maximum achievable front suspension lift for first-generation Xterra vehicles before requiring a solid axle conversion. [t1367]
+
+Outlines the available methods for achieving a 3-inch rear lift, including new leaf packs, add-a-leaf systems, and extended shackles. [t1367]
+
+Lists the specific parts needed to achieve a complete 3-inch front suspension lift with improved spring rates. [t1367]
+
+[Partial] Details the specific hardware and components required to perform a 2-inch body lift on the first-generation Xterra. [t1367]
+
+[Partial] The Total Chaos Coilover Conversion offers an alternative to a Solid Axle Swap by maintaining on-road handling and allowing Fox coilovers. [t1646]
+
+[Partial] Select 2.5 inch rod diameter, 14 inch coilovers with 300 lower and 350 upper spring rates featuring medium compression and light to medium rebound valving. [t1478]
+
+[Partial] Modify ARB bumper mounting for a 2-inch body lift by trimming integral wings or fabricating new brackets to accommodate 33-inch tires. [t1625]
+
+[Partial] Determines when a body lift requires additional steering components based on the lift height for first-generation Xterra vehicles. [t1635]
+
+[Partial] Describes the achievable lift range using factory torsion bars and rear leaf spring shackles without aftermarket suspension components. [t1635]
+
+[Partial] Describes the significant rear lift achieved by installing a 3-pack Air Lift Assist (AAL) system with stock shackles. [t1635]
+
+[Partial] Upgrading to Sway-Away Torsion Bars firms up the front end by utilizing a stiffer material that results in a higher spring rate compared to original equipment. [t2009]
+
+[Partial] Compares the durability, rebuildability, and mounting requirements of Bilstein 5100 and 7100 series shocks for Xterra applications. [t2304]
+
+[Partial] Install AC Adjustable Shackles and 3" UCAs to achieve a maximum lift of 2 1/8", adjust for alignment, and verify a 0.5" bump stop gap. [t2316]
+
+[Partial] Max out rear lift with adjustable shackles and raise front suspension 1.5 inches lower than rear for stability. [t2316]
+
+Installing rear lift shackles raises the rear end, which transfers weight forward and compresses the front suspension. To restore level ride height and alignment, the front torsion bars must be adjusted (re-indexed) after the rear installation. [t1589]
+
+[Partial] Replacing upper control arms with units that include new ball joints is a recommended modification when performing suspension lifts or addressing worn components. [t1589]
+
+Body lift installation requires 3-inch diameter pucks, metric grade 10.9 bolts, longer bolts, and spacer fabrication. [t1650]
+
+[Partial] Outlines installation challenges regarding bushing orientation and discusses the trade-offs of removing axle c-clips to reduce stress during full droop. [t2179]
+
+Shortens the power steering reservoir bracket by 2 inches and welds it back together to prevent fluid sloshing and ensure fitment during a body lift installation. [t2215]
+
+[Partial] Removes the passenger front wheel and repositions the upper EVAP line upward by one section to clear the guard during a body lift. [t2215]
+
+[Partial] Removes the drive shaft safety loop and spaces it out 2 inches using custom stainless steel sleeves to accommodate increased suspension travel. [t2215]
+
+[Partial] Mounts 4-inch sections of 2-inch square tubing between the stamped metal bracket and bumper to raise the front bumper height during a body lift. [t2215]
+
+[Partial] Install a 1.5" torsion bar lift kit and add a 2" body lift to yield a total of 3.5" of lift. [t2243]
+
+[Partial] Install Upper Control Arms and perform an alignment check when the front lift height exceeds 1.5". [t2243]
+
+Combining front torsion bar adjustment with rear shackle installation creates a progressive multi-level (PML) lift setup. [t2322]
+
+[Partial] Defines the technical differences between a suspension-based lift and a frame-to-body spacer lift to guide modification choices for tire clearance. [t1211]
+
+[Partial] Extending the stock 38-inch rear driveshaft to a 39-40 inch range is required for solid axle lifts and 3-link coilover setups. [t1252]
+
+[Partial] Secure coil springs to buckets with attachments, limit straps, or containment tubes for SAS setups to prevent suspension damage. [t1475]
+
+[Partial] Achieves a 3-inch front lift using new upper control arms and matches it in the rear with either 1.5-inch shackles or an add-a-leaf kit, allowing alignment to factory specifications. [t2077]
+
+[Partial] Compares using an Add-A-Leaf (AAL) kit against replacing the entire leaf spring pack to achieve a 3-inch rear lift. [t2077]
+
+[Partial] Select, cut, and install an upper radiator hose from a 1990 Nissan Pickup with a 4-cylinder engine for body lift. [t2268]
+
+[Partial] Use Auto Zone part L-546 as a reference for radiator hose selection on first-generation Nissan Xterra lift kits. [t2268]
+
+[Partial] Remove the stock rear sway bar to accommodate lift height. Fabricate or source longer upper links for the front sway bar to reduce stress caused by increased ride height. [t2313]
+
+Install a 3-inch suspension lift using Upper Control Arms, shackles, and an idler arm brace while retaining stock torsion bars and leaf springs. [t1151]
+
+[Partial] Front axle drop using cross member modification or SLR kit addresses CV shaft binding with offset bushings, flipped members, and plates. [t1344]
+
+[Partial] Installs AC adjustable upper control arms and 2 1/8 inch adjustable rear shackles to achieve a suspension lift while maintaining factory geometry. This setup supports tires up to 32 inches without trimming or rubbing, provided mud gaps are removed. [t1598]
+
+[Partial] Modifies the rear suspension by using AC adjustable shackles in the middle hole and an AC AAL with only two of three leaves. This configuration removes the factory overload leaf to prevent excessive ride height while improving load carrying capacity. [t1598]
+
+[Partial] Required components for a 3-inch lift kit installation include Upper control arms, Lift shackles, Add-a-leaf kit, and Upgraded torsion bars. [t1778]
+
+[Partial] Replaces stock torsion bars with higher spring rate Heavy Duty units to reduce stiffness and improve comfort on modified vehicles. [t1780]
+
+[Partial] Confirms that installing a body lift kit does not alter the distance between the frame and axles, meaning existing shocks remain compatible without needing replacement. [t1940]
+
+[Partial] This modification raises the vehicle height by 1.5 inches without installing coil springs, utilizing rear shackle replacement and front torsion bar adjustment. [t1376]
+
+## Symptoms / When you need this
+
+- [Partial] Excessive lift with limited downward movement using larger coilovers [t1245]
+- [Partial] Excessive swaying and softness under load with stock or lighter spring rates [t1245]
+- ARB bumper wings prevent standard mounting when raising the body [t1625]
+- [Partial] Need to run larger tires such as 33 inches [t1625]
+- Rear lift causing front to drop [t1589]
+- [Partial] Vehicle rake or uneven stance [t1589]
+- [Partial] Worn ball joints requiring replacement [t1589]
+- [Partial] Need for improved down travel during torsion bar adjustments [t1589]
+- Desire to match front and rear ride height [t2077]
+- Rusted bolts [t2077]
+- Difficult ball joint removal [t2077]
+- [Partial] Sway bar misalignment on lifted first-generation vehicles [t1136]
+- CV shafts bind on dry pavement in full lock 4WD with a 3-inch lift [t1344]
+- [Partial] Need to mount larger tires (up to 32 inch) [t1598]
+- [Partial] Requirement to avoid tire rubbing and trimming [t1598]
+- Need for increased load carrying capacity [t1598]
+- Desire to maintain ride quality and suspension flex [t1598]
+- Requirement to avoid sitting too high [t1598]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Start a week or two in advance by spraying all bolts that will be removed with PB Blast.
-2. Remove the white plastic caps covering four bolt heads inside the truck using a small chisel and hammer.
-3. Spray the exposed bolt heads under those caps with PB Blast.
-4. [Partial] Lift up slightly on each side of the cab to remove the carpet partially, exposing the front mounts.
-5. Take off the plastic kick rails by removing their screws.
-6. [Partial] Remove the interior panel located near the front mounts.
-7. [Partial] Locate and identify the four exterior body mount positions: two under the front rocker panels, one between the doors on the rear rocker panel, and one in front of the rear wheels.
-8. Spray all identified body mount bolts thoroughly with PB Blast.
-9. Spray the steering shaft bolts at both the top and bottom locations with PB Blast.
-10. On lift day, spray all previously treated bolts again with fresh PB Blast.
-11. Remove the four main bumper mounting bolts located in front of the radiator.
-12. Take off the two smaller side bumper bolts situated behind the marker lights.
-13. Disconnect the cables for the marker lights while accessing them from inside the bumper area.
-14. [Partial] Slide out the rear bumper brackets and remove the six nuts holding the rear bumper on each side.
-15. [Partial] Twist and pull straight to remove the license plate light bulbs without breaking their wires.
-16. Tie off the steering wheel with rope so it cannot turn freely.
-17. Loosen but do not fully remove the bolts on the steering shaft to allow for extension during lifting.
-18. Undo the clip securing the heater core hoses inside the engine compartment.
-19. Remove the two bolts holding the drive shaft safety loop and slide the loop out of the way.
-20. [Partial] Slide the power steering reservoir out of its bracket by cutting 2 inches off a side and welding it back together if necessary.
-21. Loosen the hose clamps on the intake manifold.
-22. [Partial] Remove the screws securing the brake line bracket to the frame, relocating them if needed with a tap set.
-23. [Partial] Unclip and remove the lower half of the cooling fan shroud from behind the radiator.
-24. [Partial] Cut a notch in the transfer case shifter area to allow for full range of movement into 4LO.
-25. Spray all body mount bolts again generously with PB Blast just before removal.
-26. Lift one side of the vehicle using jacks placed on railroad ties under the body rather than the frame.
-27. Place lift pucks underneath each bolt location as the body rises to create clearance.
-28. Finger-tighten the removed bolts back into place, applying a bit of red lock tite before seating them.
-29. Lift and repeat the puck placement and finger-tightening process on the opposite side of the vehicle.
-30. Torque the passenger side (P) bolts in this specific order: P1, D3, P4, D1, P3, D5, P2, then finish with P5.
-31. [Partial] [Unverified value] Set the torque for positions 7 and 9 (P2 and P5) to between 14-18 ft.lbs.
-32. [Partial] [Unverified value] Torque position 6 (D5) to between 14-18 ft.lbs as well since it shares that spec group with P2, D3, etc. based on the guide's grouping logic for the remaining bolts.
-33. [Partial] [Unverified value] Set the torque for positions 2 and 4 (D3 and D1) to between 22-31 ft.lbs.
-34. [Partial] [Unverified value] Torque position 5 (P3) to between 22-31 ft.lbs as part of that middle group.
-35. [Partial] Finally, torque positions 8 and 10 (D4 and D2) using the remaining spec from the final pair listed in the guide's sequence.
-
-_Procedure reported by [t1698]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/diy-2-body-lift.328/>_
-
-<details><summary>Alternate procedure [t1698] [Partial]</summary>
 
 1. [Partial] Drain the radiator or loosen both upper and lower hose clamps to relieve pressure.
 2. [Partial] Loosen the hoses connecting to the heater core on the firewall, unclipping them from brackets if necessary.
@@ -228,9 +471,11 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 11. Slide the loose section of the steering shaft between its two bolts so both ends have maximum grip.
 12. [Partial] Reconnect all disconnected lines and secure any popped-out plastic clips with zip ties or new hose.
 
-</details>
+_Procedure reported by [t1698]._
 
-<details><summary>Alternate procedure [t1046] [Partial]</summary>
+<details><summary>Guide part 1 of 2 [t1046] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Find a flat surface and ensure all tires are properly inflated.
 2. Measure from the ground to the bottom of each door near its wheel well and write down the numbers.
@@ -246,7 +491,80 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 </details>
 
+<details><summary>Alternate procedure [t1478] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Select coilovers with a 2.5 inch rod diameter.
+2. [Partial] Choose a 14 inch length for the coilover assembly.
+3. [Partial] Specify a dual spring rate configuration of 300 lower and 350 upper.
+4. [Partial] Request medium compression valving from the supplier.
+5. [Partial] Request light to medium rebound valving from the supplier.
+
+</details>
+
+<details><summary>Alternate procedure [t2304] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Determine if remote reservoirs are needed based on driving conditions like long whoop de doo runs or racing.
+2. Select shocks with appropriate valving for rebound and compression to match vehicle weight and tire size.
+3. Install shock hoops welded to the frame or use stud-to-heim adapters for top mounting.
+4. Measure suspension travel under full droop, flex, and rest conditions to ensure proper fitment.
+5. Verify that upper and lower mount distances translate correctly if changing mount types later.
+
+</details>
+
+<details><summary>Alternate procedure [t2316] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Install AC Adjustable Shackles in the rear to achieve a maximum lift of 2 1/8".
+2. Install 3" AC Adjustable Upper Control Arms (UCAs) in the front suspension.
+3. Adjust the shackle height to match the installed UCAs for optimal alignment.
+4. Perform a wheel alignment using specifications designed for a Suspension Lift.
+5. Verify that there is a 0.5" gap between the stock bump stop and the aftermarket UCA.
+
+</details>
+
+<details><summary>Alternate procedure [t2215] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Remove the power steering bracket from the engine bay.
+2. Cut a 2-inch section out of the bracket to shorten its length.
+3. Weld the cut ends back together using multiple beads on either side for strength.
+4. Apply gray engine enamel paint to the modified bracket.
+5. Reinstall the bracket into the engine bay and slide the reservoir onto it.
+
+</details>
+
+<details><summary>Alternate procedure [t2203] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Rotate the torsion bar adjuster finger upward into the cross member.
+2. Measure the gap at the upper control arm bump stop to ensure it is between 1/2 and 3/4 inch.
+3. Determine that re-indexing is not required if the measured gap falls within the specified range.
+4. Proceed with re-indexing only if the adjuster finger is fully raised and the gap remains larger than the target range.
+5. Increase the target bump stop gap measurement to compensate for the added space created by low profile bump stops.
+
+</details>
+
+<details><summary>Alternate procedure [t2215] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Remove the passenger front wheel to access the EVAP hose under the guard.
+2. Remove the two 10mm bolts and nut securing the bracket.
+3. Pull the upper EVAP line off its bracket.
+4. Move every line up one section to gain clearance.
+
+</details>
+
 <details><summary>Alternate procedure [t1941] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the old rear leaf spring assembly from the truck.
 2. [Partial] Disassemble both the old set and the new heavy-duty SOA springs into individual leaves.
@@ -254,7 +572,19 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 </details>
 
+<details><summary>Alternate procedure [t2316] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Max out the rear lift using adjustable shackles.
+2. [Partial] Raise the front suspension until it is approximately 1.5" lower than the rear height.
+3. [Partial] Ensure the upper stop clearance is set to approximately 1/2".
+
+</details>
+
 <details><summary>Alternate procedure [t1045] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a set of spacers between the frame and leaf spring to raise vehicle height.
 2. [Partial] Secure the new body lift components in place.
@@ -263,12 +593,16 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1045] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Adjust the torsion bar nuts to change ride height.
 2. [Partial] Re-index the bars to align with new positions.
 
 </details>
 
 <details><summary>Alternate procedure [t1045] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the rear sway bar to increase wheel travel.
 2. [Partial] Reinstall or secure the bar in a modified position.
@@ -277,12 +611,16 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1045] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Extend the rear differential breather tube to prevent oil leaks.
 2. [Partial] Route the extended hose away from splash zones.
 
 </details>
 
 <details><summary>Alternate procedure [t1045] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a custom garage door opener unit inside the cabin.
 2. [Partial] Wire it to control an external Homelink system.
@@ -291,12 +629,16 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1045] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount a power inverter to the battery or fuse box.
 2. Connect it for running auxiliary electronics.
 
 </details>
 
 <details><summary>Alternate procedure [t1483] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Remove the drive shaft safety loop to prevent interference with raised components.
 2. [Partial] Install pucks onto the frame rails at designated mounting points.
@@ -305,19 +647,16 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1668] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Remove the rear lower seat cushions by pulling on their latches.
 2. Place a rolled foam mattress into the cargo area to create a flat sleeping surface.
 
 </details>
 
-<details><summary>Alternate procedure [t2241] [Partial]</summary>
-
-1. Mount the Nissan Navara snorkel onto the Gen 1 Xterra chassis.
-2. [Partial] Ensure proper fitment by adapting mounting points as necessary.
-
-</details>
-
 <details><summary>Alternate procedure [t1122] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a Brazilian-made Bilstein lift kit (BL) to raise the vehicle.
 2. Fit an Eezi-Awn rooftop tent for camping accommodation.
@@ -326,12 +665,16 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1483] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install 10 lift blocks that are 2 inches tall and 3 inches wide between the frame rails.
 2. Replace existing Grade 8 bolts with new ones to secure the body, as original fasteners may be too short.
 
 </details>
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Loosen the body mount bolts on one side but do not remove them completely.
 2. Place a block of wood under the frame to support the weight while jacking up that corner.
@@ -340,6 +683,8 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Drill holes into a piece of square steel to match the current front bumper mount locations.
 2. [Partial] Place this steel spacer between the body and the front bumper.
 
@@ -347,12 +692,43 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Drill holes with a half-inch bit on the rear bumper mount.
 2. Position these new holes exactly two inches lower than the original locations.
 
 </details>
 
+<details><summary>Alternate procedure [t2212] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Apply anti-seize compound liberally to moving parts' threads.
+2. Apply anti-seize compound to splines, anchors, and adjusters before installation.
+
+</details>
+
+<details><summary>Alternate procedure [t2313] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Remove the stock rear sway bar if it has not been replaced previously.
+2. Install longer upper links on the front sway bar to accommodate added ride height.
+
+</details>
+
+<details><summary>Alternate procedure [t2313] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Inspect brake lines and differential breather lines for adequate slack.
+2. [Partial] Verify line clearance at full suspension droop to prevent stress.
+
+</details>
+
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Insert two-inch spacers between the safety loop and the body to act as big washers.
 
@@ -360,11 +736,15 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Tighten the bolts on the steering shaft.
 
 </details>
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Replace the power steering reservoir if the bracket was modified.
 
@@ -372,11 +752,15 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Tighten the hose clamps on the intake.
 
 </details>
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Unclip the emission line from its top-most position on the frame.
 
@@ -384,11 +768,15 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Replace the dry-rotted emission hose with a new piece of three-eighths inch fuel vapor hose.
 
 </details>
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Move the two fuel lines up one clip space each to relieve tension.
 
@@ -396,11 +784,15 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Check all bolts for tightness after driving one hundred miles.
 
 </details>
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Lower the spare tire to allow the rear body portion to separate from the frame.
 
@@ -408,11 +800,15 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Connect the cable from the power steering reservoir bracket.
 
 </details>
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a longer upper coolant hose to prevent it from shearing off the plastic radiator fitting.
 
@@ -420,11 +816,15 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Place a notched block of wood under the body to balance weight during jacking.
 
 </details>
 
 <details><summary>Alternate procedure [t1698] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Stack the new lift pucks on top of the old ones.
 
@@ -432,7 +832,7 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 
 ## Tools
 
-- Jack [t1046, t1698]
+- Jack [t1046]
 - Open-end wrench (3/4 inch) [t1046]
 - Socket wrench [t1046]
 - Tape measure [t1046]
@@ -440,46 +840,208 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 - [Partial] Jack stands [t1046]
 - [Partial] Small floor jack or high-lift farm jack [t1046]
 - Hammer and punch [t1046]
-- Ratchet [t1698]
 - [Partial] Long extensions [t1698]
+- Jack [t1698]
 - Wooden block [t1698]
+- [Partial] Drill [t1625]
+- MIG welder [t2215]
+- [Partial] Cutting tool [t2215]
+- [Partial] Paint (gray engine enamel) [t2215]
+- [Partial] 10mm socket or wrench [t2215]
+- [Partial] Air tools [t2077]
+- Pickle fork [t2077]
+- Ball peen hammer (BFH) [t2077]
+- Air tools [t2077]
+- Pickle fork [t2077]
+- Ball peen hammer (BFH) [t2077]
 
 ## Parts
 
 - [Partial] 1.5 inch rear shackle [t1046]
+- 1.5 inch shackle [t1577]
 - 12mm-1.25 10.9 Hex Bolts, M12: Specific lengths vary by puck position and lift height; some require custom sourcing from Metric Specialties. [t1483]
 - [Partial] 2 inch spacer [t1698]
 - 2-inch Body Lift Spacers [t1045]
+- [Partial] 2-inch square tubing sections [t2215]
 - 2x2 inch square steel [t1698]
-- 3/8 inch fuel vapor hose [t1698]
+- 3" AC Adjustable Upper Control Arms [t2316]
 - 3/8" power steering hose: Slit and wrapped to protect brake lines [t1698]
+- AC AAL with 2 of 3 leaves [t1598]
+- AC Adjustable Rear Shackles, Middle Hole [t1598]
+- AC Adjustable Shackles [t2316]
+- AC Adjustable Upper Control Arms [t1598]
+- Add-a-leaf, AAL kit [t1778]
+- Add-a-leaf spring kit [t2198]
 - Adjustable lift shackle [t1046]
 - Adjustable rear leaf spring shackles [t1046]
+- ARB Bumper [t1625]
 - [Partial] Body lift kit, pucks/bolts [t1698]
+- [Partial] Bottom Spring: 12-inch length, 350 lbs rate recommended for bottom position with heavy bumpers [t1245]
+- Bumper relocation brackets [t2075]
+- [Partial] Camber Bolts: Used by 4x4parts to adjust alignment after lifting [t2322]
+- Coilover: 10-inch travel recommended; 2.0 size mentioned as alternative to 2.5 [t1245]
+- [Partial] Coilover Valves: King Coilovers with 50/70 valving recommended by Calmini [t1245]
+- [Partial] Front cross member, flipped or square tube [t1344]
+- [Partial] Full Leaf Spring Pack [t2077]
+- Grade 8 Bolt: Used with longer spacer to correct sway bar alignment [t1136]
 - Half inch drill bit [t1698]
 - Heavy Duty Rear Leaf Springs: SOA style, e.g., from 'HERE' or Calmini set [t1941]
+- Idler arm brace [t1589]
+- Idler Arm Brace [t1151]
 - Included hardware bolts [t1046]
+- Lift shackles [t1778]
+- Longer bolts [t2215]
 - [Partial] Longer radiator hose: Optional replacement for stock plastic fitting [t1698]
-- [Partial] Rear Shackles: 4x4parts revolver shackles providing an additional .75 to 1 inch of lift. [t1922]
+- Longer uplinks for front sway bar [t2313]
+- [Partial] New mounting brackets, custom or RLC [t1625]
+- Offset bushings [t1344]
+- Performance Accessories Body Lift Kit (40013) [t2075]
+- Pipe and Grade 8 Bolts [t2313]
+- Radiator drop down brackets [t2075]
+- Radiator hose reference (L-546) [t2268]
+- [Partial] Rear adjustable shackles [t2313]
+- Rear lift shackles [t1589]
+- Rear Shackles: Required to complete the PML lift setup alongside front torsion adjustments [t2322]
+- Shackles [t1151]
+- [Partial] Shocks [t2077]
+- SLR kit, cross-member, front bracket, diff bushing [t1344]
+- Spacer: Approximately 1.2 inches long, installed in the middle of the end link [t1136]
+- Stainless steel sleeves, Subaru timing belt tensioner [t2215]
+- Steering extender [t2075]
+- [Partial] Sway-Away Torsion Bars [t2009]
+- Timbren SeS Bump Stops, Rear [t1598]
+- [Partial] Top Spring: 8-inch length, 300 lbs rate recommended for top position [t1245]
+- [Partial] Torch [t1577]
+- Torsion Bars, Sway-Away [t2077]
+- [Partial] Total Chaos Coilover Conversion: Alternative to Solid Axle Swap, SAS [t1646]
 - U-bolts: New u-bolts for installation [t1941]
+- Upgraded torsion bars: Optional but suggested replacement [t1778]
+- Upper Control Arm Cam Bolts [t2316]
 - [Partial] Upper Control Arms: Options include Calmini, AC Articulator kit, or standard shackles. [t1922]
+- Upper control arms, front [t1778]
+- Upper Control Arms, UCA [t1151]
+- Upper Control Arms, UCA [t2198]
+- Upper Control Arms, UCAs [t2077]
+- Upper radiator hose [t2268]
 - ZoneOffroad Pucks: Recommended over generic eBay options for faster turnaround [t1483]
 
 ## Specifications
 
+- **Additional lift from 6-inch shackles**: 1.5 inches [t2206] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Adjustable shackle max height**: 2 1/8" [t1046] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Adjustable shackle tallest setting**: 2 1/8" [t2212] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Adjusted gap for low profile stops**: ~ 1" [t2203] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Alternative lift height with trimmed wings**: 1.25" inch [t1625] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Body lift height**: 2" inch [t1625] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Body lift height**: 2" [t2243] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Body lift height requiring steering extensions**: 3" [t1635] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Body lift height without steering mods**: 2" [t1635] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Body Lift Puck Diameter**: 3 inch [t1650] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Body Lift Puck Height**: 2 inch [t1650] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Bolt Grade**: metric grade 10.9 [t1650] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Bottom leaf thickness (overload)**: 1.5 inch [t1922] ([Unverified] single report)
   - Comparison: owner-reported value.
+- **Bottom Spring Length**: 12" inches [t1245] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Bottom Spring Rate (Heavy Bumper)**: 350lbs pounds [t1245] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Bump stop gap target**: 0.5-0.75 inches [t1046] ([Unverified] single report)
   - Comparison: owner-reported value.
+- **Coilover length**: 14 inch [t1478] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Coilover Travel Length**: 10" inches [t1245] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Coilover Valving Ratio**: 50/70 [t1245] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Drill hole offset on bumper**: 1.5" inch [t1625] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Drill hole offset on frame**: .5" inch [t1625] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Drop amount from offset bushings**: 1" or less [t1344] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Extended rear driveshaft length range**: 39-40" [t1252] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front lift achieved with PML**: 1.5" [t1635] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front lift capacity with UCAs**: 3 inches [t2206] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Front lift estimate**: ~1.5 inches [t1046] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Front Lift Height**: 3" inches [t2077] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Ground clearance reduction**: 2" less ground clearance [t1344] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Lift from add-a-leaf (AAL) packs**: 1.5 inches [t2206] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Lift from revolver shackles**: 0.75 inches [t2206] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Lift height**: 1.5" [t1376] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Maximum front suspension lift**: 3" [t1367] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Maximum lift without UCA for alignment**: 1.5" [t2243] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **PML lift range**: 1-2" [t1635] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Poor Man's Lift lift height**: roughly 1" inches [t1211] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Potential drop from cross member modification**: almost 2 inches [t1344] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Rear AAL Lift Height**: 2.5 inches [t1922] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Rear leaf spring lift (AAL)**: 2.5 inches [t1922] ([Unverified] single report)
   - Comparison: owner-reported value.
+- **Rear lift achieved with PML**: 1.75" [t1635] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear lift from 3-pack AAL**: 3" [t1635] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear lift from adjustable shackles alone**: 2+ inches [t2206] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear Lift Height (Shackles/AAL)**: 1.5" inches [t2077] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Rear shackle length (typical)**: ~1.5 inches [t1046] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Shock droop increase from load leaf removal**: ~ 1" [t2212] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Sleeve outside diameter**: 1" [t2179] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spring rate (lower)**: 300 [t1478] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spring rate (upper)**: 350 [t1478] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Stock rear driveshaft length**: 38" [t1252] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Stock torsion bar adjuster start angle**: 40Âº [t2212] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Suspension Lift Height**: 3" inches [t1151] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Sway-Away torsion bar adjuster start angle**: 20Âº [t2212] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Target rear lift height**: 3" [t1367] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Target upper bump stop gap**: ~ 1/2 - 3/4" [t2203] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Tire size target**: 33" inch [t1625] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Top Spring Length**: 8" inches [t1245] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Top Spring Rate**: 300lbs pounds [t1245] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Torsion bar lift height**: 1.5" [t2243] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Torsion Bar Stiffness (4x4parts vs Calmini)**: 30% stiffer [t2077] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Total rear lift potential (AAL + Shackle)**: 2.25 to 2.50 inches [t1922] ([Unverified] single report)
   - Comparison: owner-reported value.
@@ -514,11 +1076,135 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 - Use 3/8" power steering hose slit open to wrap around brake lines where they rub against other parts. [t1698]
 - [Partial] Zip tie popped-out plastic clips on wiring harnesses or rubbing brake lines. [t1698]
 - The heavy-duty springs provide a slight lift even on stock setups. [t1941]
-- Axle tube diameter helps balance the weight of rear bumpers and tire carriers. [t1941]
 - [Partial] Consider swapping rear shocks for longer travel Bilsteins (like 4600 or 7100 series) to handle increased flex. [t1922]
 - [Partial] Extend brake lines if using revolver shackles, though stock length may suffice in the front. [t1922]
 - Loosen opposite bolts first to prevent body shifting before removing hardware. [t1698]
 - Use a 2x2 square steel piece for the front bumper mount and drill holes to align with existing mounts. [t1698]
+- Removing the front sway bar improves off-road performance but may reduce road manners. [t2320]
+- Reinstalling the end links takes approximately 5 minutes if center bushings are intact. [t2320]
+- [Partial] Drop pitman arms lower the drag link attachment point by a couple of inches to decrease steering angles on lifts exceeding stock height. [t2056]
+- For radius arm setups, crossover steering with a flat pitman arm and angled taper hole can eliminate the need for a dropped track bar mount. [t2056]
+- [Partial] Modifying Toyota-specific parts allows them to fit the Nissan steering box without requiring custom fabrication of the entire arm. [t2056]
+- A T-style setup keeps the tie rod as one solid piece and prevents wheels from toeing in when the drag link lifts. [t2056]
+- Y-style setups attach the tie rod near the bottom of the drag link, which can cause toe-in issues during suspension travel. [t2056]
+- [Partial] Upper Control Arms (UCAs) are the only required component for a 3-inch front suspension lift to allow proper alignment. [t2212]
+- Heavy-duty torsion bars are not strictly necessary for the lift itself but provide higher spring rates for added load capacity and armor support. [t2212]
+- An idler arm brace is highly recommended as suspension geometry changes stress steering components. [t2212]
+- Sway-Away torsion bars have a higher spring rate than stock, requiring a lower starting angle to achieve flush alignment with the crossmember. [t2212]
+- Keeping PML shackles in the rear while adding UCAs to the front allows for fine-tuning rake without swapping components. [t2212]
+- Stock leaf springs may sag over time, which can affect bump stop gaps and overall lift height calculations. [t2212]
+- [Partial] The factory load leaf is primarily for heavy cargo; removing it improves wheel travel and reduces the risk of the spring acting as a road grader. [t2212]
+- Using 12-inch coilovers results in a super tall ride height and prevents maximizing the added 2 inches of travel. [t1245]
+- [Partial] Upgrading the bottom spring to 350 lbs is necessary when installing a heavy Shrock bumper with winch to prevent excessive sway. [t1245]
+- A 300/350 lb configuration provides a balanced ride that is neither too soft nor too hard on rough roads. [t1245]
+- A suspension lift provides better angles for half shafts compared to a body lift alone. [t1577]
+- Body lifts may cause future issues with cables and hoses. [t1577]
+- Use 1.5-inch spacers on the rear to prevent frame rub when tires are fully stuffed. [t1577]
+- A body lift moves the body and bumpers but does not raise the hitch. [t1577]
+- Removing the overload leaf raises the lower shock mount by about an inch, allowing more reach without additional travel. [t2206]
+- The AAL adds stiffness to the rear suspension, reducing the need for the overload leaf. [t2206]
+- Do not reuse old axle U-bolts; purchase new ones for the installation. [t2206]
+- Combining a 3-inch AAL with maxed adjustable shackles can result in approximately 5 inches of total rear lift. [t2206]
+- Revolver shackles provide significantly more flex than standard adjustable shackles and are recommended for off-road use. [t2206]
+- If retaining adjustable shackles for off-road, cut off the extra overhang to prevent interference with rocks and logs. [t2206]
+- Stock leaf springs paired with a tall adjustable shackle offer decent flex without the stiffness of lifting leaves. [t2206]
+- Consider the desired vehicle stance rather than aiming for equal lift front and rear. [t2206]
+- Adjustment is possible within the 3-inch range using the existing torsion bars. [t2206]
+- Rear lift options are plentiful and can be combined to control nose-down rake. [t2206]
+- Actual AAL lift varies based on rig weight and OEM leaf pack wear. [t2206]
+- All standard lift kits offer the same front configuration, with differences primarily located in the rear suspension setup. [t1367]
+- New leaf packs are considered the best method for lifting the rear, though extended shackles with an add-a-leaf (AAL) also work effectively. [t1367]
+- Alcan is recommended as a source for new leaf packs to achieve specific lift and weight capacity goals. [t1367]
+- [Partial] A complete 3-inch lift setup includes upper control arms (UCAs), shocks, and Sway-a-way torsion bars. [t1367]
+- Sway-a-way torsion bars offer a superior spring rate capable of handling additional front-end weight. [t1367]
+- Required components include a jack, a piece of wood (4x4), 10 bolts, plastic pucks, and an upper radiator hose. [t1367]
+- An experienced installer can complete the body lift in approximately 2 hours with tools ready. [t1367]
+- The Total Chaos kit maintains on-road handling and allows for the use of Fox coilovers. [t1646]
+- [Partial] While more expensive than a 3-inch lift with sway bar removal, it is generally less costly than a full Solid Axle Swap. [t1646]
+- Softer suspension coils allow for better articulation and smoother ride, while shocks should handle sway control. [t1478]
+- Avoid making coils too stiff as this reduces uptravel and causes the vehicle to ride hard over obstacles. [t1478]
+- Consider natural frequencies of springs and shocks together when selecting components for road speeds. [t1478]
+- Drilling new holes on the bumper itself may be insufficient for ARB bumpers due to integral 'wings' that brace the unit. [t1625]
+- [Partial] Consider fabricating a new bracket/brace that sleeves the frame horns to replace structural integrity lost by removing wings. [t1625]
+- Cutting off the existing wings and welding them back in a raised position is a viable alternative to drilling alone. [t1625]
+- RLC offers body lift-friendly bumpers with pre-drilled adjustment holes as an alternative to modifying ARB units. [t1625]
+- A body lift is primarily useful for clearing space for larger tires, such as 33s, without cutting. [t1635]
+- [Partial] Cranking torsion bars combined with lift shackles maintains factory rake. [t1635]
+- A 3-pack AAL system can cause the rear to sit very high, resulting in noticeable rake when paired with stock shackles. [t1635]
+- [Partial] Single pack AAL systems produce less lift and reduce the likelihood of excessive rake compared to 3-pack systems. [t1635]
+- The goal of this modification is to eliminate the stock nose-down rake and achieve a level stance. [t1832]
+- Start indexers at 20Â° for Sway-Away bars instead of the 40Â° required by OE bars. [t2009]
+- Adding significant weight to the rear reduces overall lift height. [t2202]
+- The front of a lifted truck should ideally sit approximately 1.5 inches lower than the rear for optimal handling and fuel economy. [t2202]
+- Make suspension changes one at a time to isolate variables and reduce trial and error. [t2202]
+- Monotube shocks have greater heat capacity than twin tube shocks and may not require reservoirs unless used for racing or extreme terrain. [t2304]
+- Metal heim joints in the front can cause chattering noise due to rigid force transmission; rubber bushings are an alternative. [t2304]
+- Bilstein 5100 series shocks are tough against over-extension and compression without needing reservoirs for most uses. [t2304]
+- Bilstein 7100 series shocks are rebuildable but require careful measurement to prevent damage from over-extension. [t2304]
+- Pairing maxed-out rear adjustable shackles with front UCAs allows for a more leveled ride height. [t2316]
+- This combination provides approximately 2" of added down travel in the front suspension. [t2316]
+- Consider adding an Idler Arm Brace and 3" Lift shocks as optional upgrades. [t2316]
+- A nose-down rake of about 1.5" mimics OEM geometry and improves vehicle stability on undulations. [t2316]
+- Using all available wheel travel to raise ride height reduces down-travel, causing the truck body to tip into depressions rather than staying level. [t2316]
+- [Partial] Rear lift shackles are stout and hold up well over time. [t1589]
+- [Partial] An add-a-leaf kit provides more rear lift than shackles but may require Upper Control Arms (UCAs) to maintain factory alignment specs. [t1589]
+- Do not crank torsion bars to maximum if retaining some down travel is desired. [t1589]
+- Adding a steering damper alongside an idler arm brace improves ride quality on washboard roads. [t1589]
+- Longer bolts are required to accommodate the body lift height. [t1650]
+- Fabrication of spacers may be necessary in addition to purchasing pucks and bolts. [t1650]
+- Vendors such as Rugged Rocks, Energy Suspension, and 4x4parts may sell only the bushings, requiring a machine shop to fabricate sleeves. [t2179]
+- SLR is identified as a supplier that manufactures complete kits including sleeves. [t2179]
+- Custom sleeves can be fabricated from tubing with matching ID and OD at a local steel shop for approximately $15.00. [t2179]
+- Removing the c-clip allows the axle to slide slightly inside the hub assembly, reducing stress on CV joints during full droop. [t2179]
+- A differential drop kit is recommended when using upper control arms (UCAs) to prevent binding and reduce CV joint wear angles. [t2179]
+- Leaving the bracket hanging with fluid sloshing is not recommended; modifying it while lines have slack is preferable. [t2215]
+- Sleeves from a Subaru timing belt tensioner can serve as effective 2-inch spacers for this application. [t2215]
+- [Partial] Consider using an aluminum pipe insert cut into the upper radiator hose if standard hoses do not fit. [t2215]
+- Adding 33" tires instead of 31" tires increases the total lift to 4.5". [t2243]
+- Upper Control Arms (UCA) are recommended but not required for a 1.5" PML setup. [t2243]
+- Most users do not add UCAs to a standard 1.5" PML as it remains within alignment range. [t2243]
+- UCAs are necessary if the PML is stretched beyond 1.5" height or to even out vehicle rake. [t2243]
+- [Partial] Perform a wheel alignment after cranking the torsion bars. [t2322]
+- [Partial] Retaining factory front and rear sway bars may limit suspension flexibility during extreme articulation. [t2322]
+- [Partial] A combination of a 3-inch lift and body lift can achieve significant height, though axle binding must be managed. [t2322]
+- A Poor Man's Lift increases ground clearance via suspension modifications. [t1211]
+- A Body Lift creates space between the frame and body for larger tires but does not increase ground clearance. [t1211]
+- Both lifts can be installed together or chosen individually based on needs. [t1211]
+- Extending the driveshaft to 40 inches may result in a shaft that is too long for some applications. [t1252]
+- Attach the top of the coil spring to the bucket to prevent suspension damage. [t1475]
+- [Partial] Use limit straps or a containment tube to allow more flex while preventing the spring from falling out of the bucket. [t1475]
+- Consider piecing together a 2-inch lift or purchasing a kit from Nisstec as an alternative to the 3-inch option. [t2075]
+- A combination of a 2-inch body lift and a 1.5-inch PML can achieve similar height without excessive body lift. [t2075]
+- New torsion bars are not required but strongly recommended. [t2077]
+- Longer shocks are needed for the rear, though upgrading both front and rear is better. [t2077]
+- 4x4parts UCAs allow alignment back to factory specs. [t2077]
+- Installation is straightforward for those with air tools and mechanical experience. [t2077]
+- Torsion bars are considered a significant challenge ('PITA') to replace. [t2077]
+- [Partial] A full 3-inch rear lift can be achieved with shackles and an AAL, or by installing completely new leaf springs. [t2077]
+- [Partial] All-inclusive kits may be more cost-effective than piecing together individual components. [t2077]
+- Install the body lift and shocks before waiting for the shackles if desired. [t2313]
+- [Partial] Consider beefing up steering components if Heavy Duty Tie Rod Arms (TRA) or Inner Axle Brackets (IAB) are not already present. [t2313]
+- Longer uplinks can be sourced from PepBoys or Home Depot using pipe and Grade 8 bolts. [t2313]
+- Apply PB Blaster spray daily until nuts are ready to be loosened. [t2313]
+- Using a grade 8 bolt with a longer spacer corrects sway bar geometry on lifted vehicles [t1136]
+- [Partial] Install a winch on the front bumper, which may necessitate stiffer shocks to compensate for added weight. [t1151]
+- [Partial] Flipping the front cross member upside down or replacing it with square tube using only the lower bolt can achieve a drop. [t1344]
+- Cutting a plate with two holes drilled like a short shackle for leaf springs and welding it in place allows use of original bushings. [t1344]
+- Removing OEM bushings is described as difficult. [t1344]
+- [Partial] Remove mud gaps to prevent rubbing with 32-inch tires [t1598]
+- Consider the Steering enhancement kit from AC during installation [t1598]
+- Prioritize down travel to maintain truck balance and avoid bearing wear [t1598]
+- Keep configuration close to factory settings to minimize component wear [t1598]
+- [Partial] Rear sway bar may not fit around Rancho 9000 shocks; consider removal if using these shocks [t1598]
+- Calmini upper control arms are noted as being more stout and over-engineered. [t1778]
+- Automotive Customizers (AC) offers better lift shackles and add-a-leaf kits. [t1778]
+- Re-indexing torsion bars may offer minor improvements, but upgrading to HD bars provides a significantly larger difference in ride quality. [t1780]
+- SAW bars sold by 4x4Parts are recommended for this upgrade. [t1780]
+- [Partial] This combination is suitable for achieving a 3-inch lift height. [t2198]
+- Maintaining the bump stop gap within range ensures the vehicle remains within wheel alignment specifications. [t2203]
+- Exceeding a 3-inch front lift can cause handling, braking, and tire wear issues due to alignment limits. [t2203]
+- This configuration is commonly referred to as a Poor Man's Lift or PML. [t1376]
+- Front lift is achieved by cranking the torsion bars, while the rear uses new shackles. [t1376]
 
 ## Common mistakes
 
@@ -529,6 +1215,41 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 - [Partial] Forgetting the heater core hoses and unclipping them from brackets before lifting. [t1698]
 - [Partial] Bolted down the airbox in its original position, making it hard to hook up the intake hose. [t1698]
 - [Partial] Yanking radiator shroud until broken instead of figuring out how to unclip it. [t1698]
+- [Partial] Leaving a rear sway bar on can limit suspension flex, though removing it is considered necessary by some. [t2320]
+- [Partial] Using a Y-link setup on single ball joint knuckles may not provide ideal geometry compared to a T-setup or crossover steering. [t2056]
+- [Partial] Assuming torsion bars are mandatory for achieving the lift height when UCAs alone can accomplish this. [t2212]
+- [Partial] Retaining the load leaf when not towing or carrying heavy loads can limit shock droop and increase off-road obstruction risks. [t2212]
+- [Partial] Selecting 14-inch or larger coilovers can result in too much lift with insufficient downward movement. [t1245]
+- Using 300 lbs springs for both top and bottom positions can result in a wobbly ride when the vehicle carries heavy front-end accessories. [t1245]
+- Skipping a differential drop modification may be advisable as it is often not worth the effort involved. [t1577]
+- Retaining the overload leaf can cause it to act like a road grader off-road and limit droop. [t2206]
+- Using standard length U-bolts with the overload leaf installed may result in insufficient length (needs an inch longer). [t2206]
+- Maxing out both AAL and adjustable shackles may exceed shock travel limits, causing shocks to bottom out or lack extension room. [t2206]
+- Failing to cut overhanging holes on adjustable shackles can lead to components getting caught on obstacles off-road. [t2206]
+- Do not assume a fixed 3-inch lift for both front and rear; plan the stance first. [t2206]
+- Selecting overly stiff coils can result in reduced suspension travel and a harsh ride quality. [t1478]
+- Relying solely on coil stiffness to control body sway may compromise the ability to follow terrain contours. [t1478]
+- [Partial] Attempting to raise the bumper solely by drilling new holes on the frame without addressing the ARB's integral wing structure may result in insufficient clearance or structural weakness. [t1625]
+- [Partial] Drilling holes directly on the edge of the bumper mount can be problematic and less ideal than trimming wings. [t1625]
+- [Partial] Modifying leaf springs immediately after installation without accounting for added cargo weight or spring settling. [t2202]
+- Using adapters adds a potential failure point and should be weighed against custom fabrication. [t2304]
+- Over-extension on 7100 series shocks without proper travel measurement can damage the shock internals. [t2304]
+- Using 7100 series shocks without verifying droop and compression limits can result in shock damage. [t2304]
+- [Partial] Lifting both ends equally by 3" may eliminate the desirable nose-down rake, causing handling issues on uneven terrain. [t2316]
+- Eliminating rake entirely by leveling the truck can reduce suspension effectiveness over uneven terrain. [t2316]
+- [Partial] Failing to adjust torsion bars after lifting the rear, which causes the front to drop and prevents proper leveling. [t1589]
+- [Partial] Attempting to level the vehicle with add-a-leaf kits without installing UCAs, resulting in misalignment outside factory specifications. [t1589]
+- Installing only bushings without sleeves may result in play within the assembly. [t2179]
+- [Partial] Removing c-clips in muddy or wet conditions may cause issues unless wheel bearings are repacked annually, as the process unseals the back side of the hub assembly. [t2179]
+- Stock sleeves often feature nubs molded into the bushing and may not be compatible without modification. [t2179]
+- [Partial] Skipping UCA installation when lift height exceeds 1.5" may prevent proper alignment adjustments. [t2243]
+- Allowing the spring to fall too far without support can lead to potential damage. [t1475]
+- [Partial] Overlooking the need to extend brake lines and hoses when installing a 3-inch kit on later model years. [t2075]
+- Some users must cut out upper ball joints rather than removing them intact. [t2077]
+- [Partial] Rusted bolts can cause minor installation delays. [t2077]
+- Avoid cutting out bushings if the resulting drop is only 7/8 inch, as this may not be sufficient. [t1344]
+- [Partial] Installing the third short AAL leaf can cause the vehicle to sit too high [t1598]
+- [Partial] Unnecessarily replacing shocks when performing a body lift installation. [t1940]
 
 ## Diagrams (links only)
 
@@ -536,74 +1257,131 @@ _Procedure reported by [t1698]. Photos of this job are in the source: <https://w
 - http://i1003.photobucket.com/albums/af154/caseycamby2/B73A6EF7-A1C8-415F-8F9A-FF2F686D35C2_zpsyhj8nsfv.jpg [t1941]
 - http://i1064.photobucket.com/albums/u365/Sean_McAfee/Terra%20build/5D35FB03-1A25-4E69-B05D-88FBB9683ACA-12629-00000EBB3CE29ABD_zpsdaf9fff3.jpg [t1922]
 - http://i1114.photobucket.com/albums/k526/xterra9171/unnamed2_zps6a2bf721.jpg [t1922]
+- [Partial] http://i16.photobucket.com/albums/b41/garrisonk/Mobile%20Uploads/20140726_162509.jpg [t2322]
+- [Partial] http://i16.photobucket.com/albums/b41/garrisonk/Mobile%20Uploads/20140726_162608.jpg [t2322]
+- [Partial] http://i16.photobucket.com/albums/b41/garrisonk/Mobile%20Uploads/20140726_163247.jpg [t2322]
+- [Partial] http://i16.photobucket.com/albums/b41/garrisonk/Mobile%20Uploads/20140726_163353.jpg [t2322]
+- [Partial] http://i16.photobucket.com/albums/b41/garrisonk/Mobile%20Uploads/20150309_123638.jpg [t2215]
+- [Partial] http://i16.photobucket.com/albums/b41/garrisonk/Mobile%20Uploads/20150309_124015.jpg [t2215]
 - http://i242.photobucket.com/albums/ff217/drbandkgb/XterraNAtion/Screenshot2011-10-27at44723PM.png [t1483]
-- http://www.clubxterra.org/forums/showthread.php?t=2191&page=34 [t1698]
-- http://www.clubxterra.org/forums/showthread.php?t=34175 [t1922]
-- http://www.higherground4x4.com/xterra_body_lift_install.htm [t1698]
-- http://www.xterranation.org/showthread.php?1614-How-To-Homebrew-X-Awning [t1045]
+- [Partial] http://i275.photobucket.com/albums/jj299/cyclemut/BackYardBeauties001.jpg [t2056]
+- [Partial] http://i58.tinypic.com/2rpz6ky.jpg [t1475]
+- [Partial] http://i921.photobucket.com/albums/ad57/escuec/Xterra/null_zps254de1d1.jpg [t1625]
+- [Partial] http://nissteclifts.com/index.php?p...tegory_id=180&option=com_virtuemart&Itemid=72 [t2075]
+- [Partial] http://www.4x4parts.com [t1778]
+- http://www.4x4parts.com/i-18915782-...eaf-add-a-leaf-pack-5100-bilstein-shocks.html [t2077]
+- [Partial] http://www.4x4parts.com/i-18981138-xterra-front-suspension-lift.html [t2077]
+- [Partial] http://www.4x4parts.com/i-18981157-xterra-suspension-lift.html [t2077]
+- [Partial] http://www.clubxterra.org/forums/showthread.php?t=34175 [t1922]
+- [Partial] http://www.higherground4x4.com/xterra_body_lift_install.htm [t1698]
+- [Partial] http://www.nissteclifts.com [t1778]
+- [Partial] http://www.purenissan.com [t1778]
 - http://www.xterranation.org/showthread.php?180-Power-Inverter-Install [t1045]
-- http://www.xterranation.org/showthread.php?192-Gen-1-Hitch-Flip-with-Stock-Bumper [t1045]
-- http://www.xterranation.org/showthread.php?21-DIY-Body-lift-parts [t1045]
-- http://www.xterranation.org/showthread.php?2500-ebay-snorkel-mod [t1045]
-- http://www.xterranation.org/showthread.php?2628-How-to-Extend-your-rear-diff-breather [t1045]
-- http://www.xterranation.org/showthread.php?2814-How-To-Remove-Rear-Sway-Bar [t1045]
-- http://www.xterranation.org/showthread.php?328-DIY-2-quot-Body-Lift [t1045]
-- http://xterranation.org/showthread....Nissan-Navara-snorkel-onto-a-first-gen-Xterra [t2241]
-- https://www.xterranation.org/data/attachments/7/7257-3920291fbd5c2664b9279e7570e17b38.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7259-a9de036a9f8aaa572df5e7c19eced432.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7274-fa7a27cc500d8b58e17768bfb6f331f7.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7275-3c9aa63b4f9970a1aaf50eae30592850.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7276-172fb56030b067a11ed13a44052f4880.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7282-7c9e37aa1b10902234fbd6143e5523c4.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7283-b8577ed1efd98d48fd1ebec2ea1dc98e.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7284-8f52ed29a7a6be35e7eb29e74a350ee7.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7285-cf5b51a09092da260985506d24f8498f.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7287-a8064e110677c2b7ca8e2e1d05ca3313.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7291-07c9af977cf8d721bb0f9e37efe8b01e.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7292-9e9633d0b16efa532005eb4431bd69f8.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7348-b88cd07078ad1038a33b00dd95d835e0.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7349-d336bf7f340b5ae9ae0bd31133d1d301.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7350-6b8673b73341b77f1c41fac7fff60066.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7351-16f4fd968f38982f390379d82cc390ec.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7378-1e2854191312968768059e0b98abd148.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7379-e036e127d44d6cf6c412ca9ea15478e9.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7405-5c811f12b0b0a54658e4ec88a36be2da.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7406-a51a105dab7fae2d14c5054ef33a13bc.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7434-ea8bf10e23905f16ae93fc0bb2f7d8e7.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7435-1847a9243ee0665c47685d49edf4af35.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7457-41acc44acec09f713abab87ece4db4ac.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7486-16ab9a561f9bf61384986c8dc35eddad.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7487-712d8340dbdc7eb5797d9ca05becb365.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7549-ae0f9f2515cfef0cb9769e9a0288cd32.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7550-66a965383f253f0e4d235cc23ba92953.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7551-946c4815ba59d5d380c4da176826d6dd.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7571-79a6b51fdc691937c337b8168251bb65.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7572-71c0c727310f944be2509a12b05f8b79.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7614-01bc12fe95a3201e139ca417ea394b85.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7615-cd83c1f93615d4f6584e33c7d3785535.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7890-44ab85c4fecebd4e3db4d086e3cb1aa2.jpg [t1122]
-- https://www.xterranation.org/data/attachments/7/7891-31a355bc55bc7e55679faeebfa71c9de.jpg [t1122]
-- https://www.xterranation.org/data/attachments/8/8099-5bfa4f00a25868a12746a117b3a08e02.jpg [t1122]
+- [Partial] http://www.xterranation.org/showthread.php?192-Gen-1-Hitch-Flip-with-Stock-Bumper [t1045]
+- [Partial] http://www.xterranation.org/showthread.php?2500-ebay-snorkel-mod [t1045]
+- [Partial] http://www.xterranation.org/showthread.php?2628-How-to-Extend-your-rear-diff-breather [t1045]
+- [Partial] http://www.xterranation.org/showthread.php?2814-How-To-Remove-Rear-Sway-Bar [t1045]
+- [Partial] http://www.xterranation.org/showthread.php?328-DIY-2-quot-Body-Lift [t1045]
+- [Partial] https://www.xterranation.org/data/attachments/1/1384-f72b3f16124df173b0c454df0512ee93.jpg [t1625]
+- [Partial] https://www.xterranation.org/data/attachments/1/1385-8e59c065b817a551209ee6c10bb3211c.jpg [t1625]
+- https://www.xterranation.org/data/attachments/1/1997-f09b3690d4ed368032e856b07f5c0e08.jpg [t2313]
+- https://www.xterranation.org/data/attachments/1/1998-0b2e4f84ee784e9c1b531ae48a08d32f.jpg [t2313]
+- https://www.xterranation.org/data/attachments/1/1999-14e0981de1dddd1972673627eae50dd9.jpg [t2313]
+- https://www.xterranation.org/data/attachments/2/2000-e2ca5f217d506e2ec8bf029a10858ca2.jpg [t2313]
+- [Partial] https://www.xterranation.org/data/attachments/2/2491-36dcd4a130de94f08771d6d7d6eaaf77.jpg [t2206]
+- [Partial] https://www.xterranation.org/data/attachments/7/7257-3920291fbd5c2664b9279e7570e17b38.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7259-a9de036a9f8aaa572df5e7c19eced432.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7274-fa7a27cc500d8b58e17768bfb6f331f7.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7275-3c9aa63b4f9970a1aaf50eae30592850.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7276-172fb56030b067a11ed13a44052f4880.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7282-7c9e37aa1b10902234fbd6143e5523c4.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7283-b8577ed1efd98d48fd1ebec2ea1dc98e.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7284-8f52ed29a7a6be35e7eb29e74a350ee7.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7285-cf5b51a09092da260985506d24f8498f.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7287-a8064e110677c2b7ca8e2e1d05ca3313.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7291-07c9af977cf8d721bb0f9e37efe8b01e.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7292-9e9633d0b16efa532005eb4431bd69f8.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7348-b88cd07078ad1038a33b00dd95d835e0.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7349-d336bf7f340b5ae9ae0bd31133d1d301.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7350-6b8673b73341b77f1c41fac7fff60066.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7351-16f4fd968f38982f390379d82cc390ec.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7378-1e2854191312968768059e0b98abd148.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7379-e036e127d44d6cf6c412ca9ea15478e9.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7405-5c811f12b0b0a54658e4ec88a36be2da.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7406-a51a105dab7fae2d14c5054ef33a13bc.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7435-1847a9243ee0665c47685d49edf4af35.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7457-41acc44acec09f713abab87ece4db4ac.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7486-16ab9a561f9bf61384986c8dc35eddad.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7487-712d8340dbdc7eb5797d9ca05becb365.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7549-ae0f9f2515cfef0cb9769e9a0288cd32.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7550-66a965383f253f0e4d235cc23ba92953.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7551-946c4815ba59d5d380c4da176826d6dd.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7571-79a6b51fdc691937c337b8168251bb65.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7572-71c0c727310f944be2509a12b05f8b79.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7614-01bc12fe95a3201e139ca417ea394b85.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7615-cd83c1f93615d4f6584e33c7d3785535.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7890-44ab85c4fecebd4e3db4d086e3cb1aa2.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/7/7891-31a355bc55bc7e55679faeebfa71c9de.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/8/8099-5bfa4f00a25868a12746a117b3a08e02.jpg [t1122]
 - https://www.xterranation.org/data/attachments/8/8100-3e538a8230287b63f4675988f2b7999f.jpg [t1122]
-- https://www.xterranation.org/data/attachments/8/8101-00bdd12f1abf28f80c412ea9dd0d65ab.jpg [t1122]
-- https://www.xterranation.org/data/attachments/8/8102-71276db1b212c83e8989814288651ce8.jpg [t1122]
-- https://www.xterranation.org/data/attachments/8/8103-64d27c08f599f931796d466f4833a51c.jpg [t1122]
-- https://www.xterranation.org/data/attachments/8/8104-b3aeb5d3175a14a48eb16d53d11547dd.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/8/8101-00bdd12f1abf28f80c412ea9dd0d65ab.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/8/8102-71276db1b212c83e8989814288651ce8.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/8/8103-64d27c08f599f931796d466f4833a51c.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/8/8104-b3aeb5d3175a14a48eb16d53d11547dd.jpg [t1122]
 - https://www.xterranation.org/data/attachments/8/8105-da29fe56cda1d9f79ec301d7750a9004.jpg [t1122]
-- https://www.xterranation.org/data/attachments/8/8106-1749b2c60fbce1e31fa1baec39e84050.jpg [t1122]
-- https://www.xterranation.org/data/attachments/8/8107-5294d2f8106169e8e0c1df7ab4e975c9.jpg [t1122]
-- https://www.xterranation.org/data/attachments/8/8108-0fa26776089192ef2386984cc3ec6975.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/8/8106-1749b2c60fbce1e31fa1baec39e84050.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/8/8107-5294d2f8106169e8e0c1df7ab4e975c9.jpg [t1122]
+- [Partial] https://www.xterranation.org/data/attachments/8/8108-0fa26776089192ef2386984cc3ec6975.jpg [t1122]
 - https://www.xterranation.org/data/attachments/8/8109-f64f07167b78030b57477d6256f4d25c.jpg [t1122]
 
 ## Source attributions
 
 - **t1045**: Hugetanker, "List of DIY's 2000-2004", 2011-11-08. https://www.xterranation.org/index.php?threads/list-of-diys-2000-2004.293/
 - **t1046**: robcarync, "How To:  PML Fully Explained!", 2013-01-14. https://www.xterranation.org/index.php?threads/how-to-pml-fully-explained.2812/
-- **t1122**: E6V6I6L, "Diesel Overland Xterra Build", 2018-12-16. https://www.xterranation.org/index.php?threads/diesel-overland-xterra-build.8636/
-- **t1483**: drbandkgb, "DIY Body lift parts", 2011-10-27. https://www.xterranation.org/index.php?threads/diy-body-lift-parts.21/
-- **t1668**: CrazySteve911, "How To Foam Bed", 2013-03-25. https://www.xterranation.org/index.php?threads/how-to-foam-bed.3173/
+- **t1122**: "Diesel Overland Xterra Build", 2018-12-16. https://www.xterranation.org/index.php?threads/diesel-overland-xterra-build.8636/
+- **t1136**: Pauly, "1st Gen front sway bar end links - Polyurethane, Rounded.", 2025-11-22. https://www.xterranation.org/index.php?threads/1st-gen-front-sway-bar-end-links-polyurethane-rounded.11414/
+- **t1151**: UncleA, "Rancho 9000 vs Bilstein 5100", 2021-12-02. https://www.xterranation.org/index.php?threads/rancho-9000-vs-bilstein-5100.10405/
+- **t1211**: "Pml Vs Bl", 2019-12-27. https://www.xterranation.org/index.php?threads/pml-vs-bl.9290/
+- **t1245**: "Coilovers for Calmini Kit", 2015-12-28. https://www.xterranation.org/index.php?threads/coilovers-for-calmini-kit.7415/
+- **t1252**: "Drive shaft length after SOA for the rear", 2016-08-14. https://www.xterranation.org/index.php?threads/drive-shaft-length-after-soa-for-the-rear.7755/
+- **t1344**: "Front Axle Drop Options", 2019-11-27. https://www.xterranation.org/index.php?threads/front-axle-drop-options.9226/
+- **t1367**: "4x4parts lift kits: which one?", 2021-08-04. https://www.xterranation.org/index.php?threads/4x4parts-lift-kits-which-one.10203/
+- **t1376**: "Help", 2021-04-13. https://www.xterranation.org/index.php?threads/help.10008/
+- **t1475**: "Coil Spring setup", 2014-03-10. https://www.xterranation.org/index.php?threads/coil-spring-setup.4940/
+- **t1478**: "coilovers", 2013-10-20. https://www.xterranation.org/index.php?threads/coilovers.4253/
+- **t1483**: "DIY Body lift parts", 2011-10-27. https://www.xterranation.org/index.php?threads/diy-body-lift-parts.21/
+- **t1577**: "sick of my open axles", 2015-11-08. https://www.xterranation.org/index.php?threads/sick-of-my-open-axles.7323/
+- **t1589**: "New to me Xterra - Is it PML already?", 2019-01-23. https://www.xterranation.org/index.php?threads/new-to-me-xterra-is-it-pml-already.8669/
+- **t1598**: "2002 Xterra xe 2” BL vs 2 1/8” suspension lift", 2018-09-18. https://www.xterranation.org/index.php?threads/2002-xterra-xe-2%E2%80%9D-bl-vs-2-1-8%E2%80%9D-suspension-lift.8555/
+- **t1625**: "2" BL with ARB Bumper?", 2014-04-10. https://www.xterranation.org/index.php?threads/2-bl-with-arb-bumper.5143/
+- **t1635**: "If you had the choice...", 2014-01-14. https://www.xterranation.org/index.php?threads/if-you-had-the-choice.4636/
+- **t1646**: "Liam's 35"-centric Phase II", 2014-08-01. https://www.xterranation.org/index.php?threads/liams-35-centric-phase-ii.5740/
+- **t1650**: "New rims, tires, and 2"BL/3"SL", 2014-06-25. https://www.xterranation.org/index.php?threads/new-rims-tires-and-2-bl-3-sl.5560/
+- **t1668**: "How To Foam Bed", 2013-03-25. https://www.xterranation.org/index.php?threads/how-to-foam-bed.3173/
 - **t1698**: Hugetanker, "DIY 2" Body Lift", 2011-11-12. https://www.xterranation.org/index.php?threads/diy-2-body-lift.328/
-- **t1922**: ShockBlue_Scott, "4X4parts.com 3" lift articulation package", 2014-02-09. https://www.xterranation.org/index.php?threads/4x4parts-com-3-lift-articulation-package.4786/
-- **t1941**: caseycamby, "Rear Spring Replacement Options...", 2016-02-25. https://www.xterranation.org/index.php?threads/rear-spring-replacement-options.7530/
+- **t1778**: "Looking for a 3"lift kit", 2017-08-05. https://www.xterranation.org/index.php?threads/looking-for-a-3-lift-kit.8189/
+- **t1780**: "Maxxed out torsion bars - Ride quality", 2017-07-22. https://www.xterranation.org/index.php?threads/maxxed-out-torsion-bars-ride-quality.8174/
+- **t1832**: "Granite4x2's 2004 build", 2013-04-02. https://www.xterranation.org/index.php?threads/granite4x2s-2004-build.3211/
+- **t1922**: "4X4parts.com 3" lift articulation package", 2014-02-09. https://www.xterranation.org/index.php?threads/4x4parts-com-3-lift-articulation-package.4786/
+- **t1940**: "Body lift?", 2016-05-04. https://www.xterranation.org/index.php?threads/body-lift.7641/
+- **t1941**: "Rear Spring Replacement Options...", 2016-02-25. https://www.xterranation.org/index.php?threads/rear-spring-replacement-options.7530/
+- **t2009**: "Does cranking up front torsion bars stiffen ride?", 2016-02-29. https://www.xterranation.org/index.php?threads/does-cranking-up-front-torsion-bars-stiffen-ride.7536/
+- **t2056**: "Drop pitman arms", 2014-01-07. https://www.xterranation.org/index.php?threads/drop-pitman-arms.4604/
+- **t2075**: "Performance accessories 3in body lift", 2016-03-25. https://www.xterranation.org/index.php?threads/performance-accessories-3in-body-lift.7594/
+- **t2077**: "Lift Questions", 2016-02-10. https://www.xterranation.org/index.php?threads/lift-questions.7506/
+- **t2179**: "where can i get a differential drop kit from?", 2013-03-12. https://www.xterranation.org/index.php?threads/where-can-i-get-a-differential-drop-kit-from.3112/
+- **t2198**: "new ucas ans add a leaf question", 2015-07-22. https://www.xterranation.org/index.php?threads/new-ucas-ans-add-a-leaf-question.7060/
+- **t2202**: "Removing leafs", 2015-05-23. https://www.xterranation.org/index.php?threads/removing-leafs.6893/
+- **t2203**: "Trying to clarify on T bars", 2015-05-17. https://www.xterranation.org/index.php?threads/trying-to-clarify-on-t-bars.6875/
+- **t2206**: "3 leaf AAL question", 2015-04-28. https://www.xterranation.org/index.php?threads/3-leaf-aal-question.6804/
+- **t2212**: "3" SL Setup Questions", 2015-03-02. https://www.xterranation.org/index.php?threads/3-sl-setup-questions.6558/
+- **t2215**: "Go Puck urself!!!!", 2015-03-06. https://www.xterranation.org/index.php?threads/go-puck-urself.6582/
 - **t2241**: Boogieman, "Installing Nissan Navara snorkel onto the Gen 1 Xterra", 2014-11-23. https://www.xterranation.org/index.php?threads/installing-nissan-navara-snorkel-onto-the-gen-1-xterra.6171/
+- **t2243**: "Cheap lifts for my se xterra", 2014-11-19. https://www.xterranation.org/index.php?threads/cheap-lifts-for-my-se-xterra.6157/
+- **t2268**: "body lift radiator hoses --- I know it has been mentioned but can't find it...", 2014-03-26. https://www.xterranation.org/index.php?threads/body-lift-radiator-hoses-i-know-it-has-been-mentioned-but-cant-find-it.5054/
+- **t2304**: "remote reservior shocks in front?", 2015-02-05. https://www.xterranation.org/index.php?threads/remote-reservior-shocks-in-front.6465/
+- **t2313**: "Noob question", 2014-11-23. https://www.xterranation.org/index.php?threads/noob-question.6167/
+- **t2316**: "Should i get new UCAs", 2014-10-16. https://www.xterranation.org/index.php?threads/should-i-get-new-ucas.6035/
+- **t2320**: "Funky Steering", 2014-09-08. https://www.xterranation.org/index.php?threads/funky-steering.5896/
+- **t2322**: "Hey guys and gals! just here to fantasize about gettn a lift!", 2014-07-29. https://www.xterranation.org/index.php?threads/hey-guys-and-gals-just-here-to-fantasize-about-gettn-a-lift.5731/
 

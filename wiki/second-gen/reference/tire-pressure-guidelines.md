@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 4
+  partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
@@ -60,9 +60,9 @@ _Procedure reported by [t212]._
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/27/27649-7fd69905821ce8f490dfb0a5c42b97a8.jpg] [t212]
+- [Partial] https://www.xterranation.org/data/attachments/27/27649-7fd69905821ce8f490dfb0a5c42b97a8.jpg [t212]
 
 ## Source attributions
 
-- **t212**: FuzzyHutch, "Tire Pressure Patagonia MT-02 in LT265/75R16", 2023-05-07. https://www.xterranation.org/index.php?threads/tire-pressure-patagonia-mt-02-in-lt265-75r16.10930/
+- **t212**: "Tire Pressure Patagonia MT-02 in LT265/75R16", 2023-05-07. https://www.xterranation.org/index.php?threads/tire-pressure-patagonia-mt-02-in-lt265-75r16.10930/
 

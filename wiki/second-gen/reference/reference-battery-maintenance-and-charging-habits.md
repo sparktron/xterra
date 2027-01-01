@@ -48,5 +48,5 @@ _Procedure reported by [t165]._
 
 ## Source attributions
 
-- **t165**: outback97, "Seeking AGM battery recommendations.  What's good in 2024? Edit - got another Odyssey", 2024-05-31. https://www.xterranation.org/index.php?threads/seeking-agm-battery-recommendations-whats-good-in-2024-edit-got-another-odyssey.11188/
+- **t165**: "Seeking AGM battery recommendations.  What's good in 2024? Edit - got another Odyssey", 2024-05-31. https://www.xterranation.org/index.php?threads/seeking-agm-battery-recommendations-whats-good-in-2024-edit-got-another-odyssey.11188/
 

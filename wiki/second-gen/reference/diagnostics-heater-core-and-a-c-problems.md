@@ -22,11 +22,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 5
+  partial_items: 4
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 9
+  withheld_items: 10
   pending_safety_values: 0
 ---
 -->
@@ -43,8 +43,6 @@ verification:
 
 [Unverified value] Connect pressure gauges and observe high-side stabilization around 551.0 psi with expected variance. [t16]
 
-[Partial] [Unverified value] Monitor high-side gauge while engine runs and recognize safety cut-off at 398 psi causing compressor cycle off. [t16]
-
 ## Tools
 
 - [Partial] Pressure gauges [t16]
@@ -59,5 +57,5 @@ verification:
 
 ## Source attributions
 
-- **t16**: XterraPA, "Air Conditoning Information", 2007-03-02. https://www.thenewx.org/threads/air-conditoning-information.65352/
+- **t16**: "Air Conditoning Information", 2007-03-02. https://www.thenewx.org/threads/air-conditoning-information.65352/
 

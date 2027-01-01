@@ -6,8 +6,7 @@ generation: second-gen
 category: repair
 applies_to:
   years: []
-  trims:
-  - MK84
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -32,10 +31,9 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 2
   partial_items: 12
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
   pending_safety_values: 0

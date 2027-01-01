@@ -23,7 +23,7 @@ parts:
 sources:
 - t67
 - t3212
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
@@ -37,6 +37,8 @@ verification:
 -->
 
 # Spark plug part numbers and types
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -65,6 +67,6 @@ _Procedure reported by [t3212]._
 
 ## Source attributions
 
-- **t67**: TheFauxFox, "How-to: DIY Spark Plug and Intake Plenum Gasket Replacement", 2017-08-12. https://www.xterranation.org/index.php?threads/how-to-diy-spark-plug-and-intake-plenum-gasket-replacement.8203/
-- **t3212**: Bluegrassen, "2nd Gen Spark plug change", 2012-03-15. https://www.xterranation.org/index.php?threads/2nd-gen-spark-plug-change.1220/
+- **t67**: westslope, "How-to: DIY Spark Plug and Intake Plenum Gasket Replacement", 2017-08-12. https://www.xterranation.org/index.php?threads/how-to-diy-spark-plug-and-intake-plenum-gasket-replacement.8203/
+- **t3212**: "2nd Gen Spark plug change", 2012-03-15. https://www.xterranation.org/index.php?threads/2nd-gen-spark-plug-change.1220/
 

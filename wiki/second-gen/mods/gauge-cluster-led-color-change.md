@@ -27,8 +27,6 @@ tools:
 parts:
 - name: 1206 SMD Cool Clear White LED's
   oem_part_no: ''
-- name: Transparent colored vinyl
-  oem_part_no: ''
 - name: Vinyl transparent sheets
   oem_part_no: ''
 sources:
@@ -36,12 +34,12 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 5
+  reviewed_items: 4
+  partial_items: 6
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 6
   pending_safety_values: 0
 ---
 -->
@@ -74,7 +72,6 @@ verification:
 ## Parts
 
 - 1206 SMD Cool Clear White LED's: Quantity of 50, sourced from Lighthouse LEDs [t765]
-- Transparent colored vinyl: 3 sheets of 8x12 inch adhesive coated vinyl [t765]
 - Vinyl transparent sheets: 3 sheets for coloring overlays [t765]
 
 ## Tips & gotchas
@@ -90,7 +87,7 @@ verification:
 
 ## Diagrams (links only)
 
-- https://www.ebay.com/itm/Any-Color-Transparent-Vinyl-3-sheets-of-8-x-12-inch-Adhesive-Coated-Vinyl/130549592874?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649 [t765]
+- [Partial] https://www.ebay.com/itm/Any-Color-Transparent-Vinyl-3-sheets-of-8-x-12-inch-Adhesive-Coated-Vinyl/130549592874?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649 [t765]
 
 ## Source attributions
 

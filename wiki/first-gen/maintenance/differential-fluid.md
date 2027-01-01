@@ -5,8 +5,10 @@ title: Front and rear differential fluid change
 generation: first-gen
 category: maintenance
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2001
+  trims:
+  - SE
   engine: []
   drivetrain: []
 shared_platform: []
@@ -14,17 +16,24 @@ difficulty: null
 est_time: null
 tools:
 - Drain plugs
-parts: []
+parts:
+- name: Rear differential fluid
+  oem_part_no: ''
+- name: Solid differential cover
+  oem_part_no: ''
 sources:
 - t1077
+- t1531
+- t1567
+- t1903
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 4
+  reviewed_items: 1
+  partial_items: 12
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 11
   pending_safety_values: 0
 ---
 -->
@@ -39,15 +48,45 @@ verification:
 
 [Partial] Raise the vehicle, shift neutral, and drain old fluid from both front and rear differentials before refilling with gear oil. [t1077]
 
+[Partial] Change rear differential fluid to address persistent low-speed vibration at 25 mph during acceleration and deceleration. [t1567]
+
+[Partial] Upgrades the front differential by replacing the stock cover with a new solid cover during an oil change. [t1903]
+
+[Partial] Add an LSD additive friction modifier to the rear differential fluid if it has a Limited Slip Differential. [t1531]
+
+## Symptoms / When you need this
+
+- Vibration persists at 25 mph even after U-joint replacement [t1567]
+- Symptoms occur during both acceleration and deceleration [t1567]
+
+## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Identify if the rear differential has a Limited Slip Differential (LSD) by checking for an 'LSD Oil Only' sticker.
+2. Verify that the selected gear oil is API-GL5 or GL-4 compliant but marked as 'For LSD, top off only'.
+3. [Partial] Purchase a bottle of LSD additive friction modifier.
+4. [Partial] Add the LSD additive to the rear differential fluid.
+
+_Procedure reported by [t1531]._
+
 ## Tools
 
 - [Partial] Drain plugs [t1077]
+
+## Parts
+
+- Rear differential fluid [t1567]
+- Solid differential cover [t1903]
 
 ## Tips & gotchas
 
 - [Partial] Check if you have a limited slip differential; add friction modifier if unsure. [t1077]
 - Look for a metal tag on the back of the rear diff to confirm LSD status. [t1077]
-- If uncertain about fluid type, 75W-90 is considered standard. [t1077]
+- [Partial] Consider changing rear differential fluid if vibration remains after U-joint replacement. [t1567]
+- Check for loose or detached weights on rear drum brakes as a secondary cause. [t1567]
+- [Partial] Regular GL-5 compliant fluid without an additive is suitable for conventional hypoid differentials but requires a friction modifier for Limited Slip Differentials. [t1531]
+- [Partial] The front differential may not require the specific LSD additive if it does not have limited slip features. [t1531]
 
 ## Common mistakes
 
@@ -55,5 +94,8 @@ verification:
 
 ## Source attributions
 
-- **t1077**: Bagsy, "Differential fluid change", 2024-07-18. https://www.xterranation.org/index.php?threads/differential-fluid-change.11228/
+- **t1077**: "Differential fluid change", 2024-07-18. https://www.xterranation.org/index.php?threads/differential-fluid-change.11228/
+- **t1531**: "Umm...didn't see the fine print - Differential Gear Oil", 2019-07-02. https://www.xterranation.org/index.php?threads/umm-didnt-see-the-fine-print-differential-gear-oil.8797/
+- **t1567**: "Vibration in seat...", 2011-11-04. https://www.xterranation.org/index.php?threads/vibration-in-seat.237/
+- **t1903**: "Clicking sound on drive train", 2014-12-07. https://www.xterranation.org/index.php?threads/clicking-sound-on-drive-train.6225/
 

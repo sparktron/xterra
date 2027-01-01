@@ -57,5 +57,5 @@ _Procedure reported by [t73]._
 ## Source attributions
 
 - **t28**: "Torque Specs | Second Generation Nissan Xterra Forums". https://www.thenewx.org/threads/torque-specs.1407/
-- **t73**: Just a Hunter, "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
+- **t73**: "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
 

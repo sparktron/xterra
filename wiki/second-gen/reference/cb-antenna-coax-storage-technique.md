@@ -53,5 +53,5 @@ _Procedure reported by [t964]._
 
 ## Source attributions
 
-- **t964**: Jay Arr Ell, "Overwhelmed with CB info", 2015-07-14. https://www.xterranation.org/index.php?threads/overwhelmed-with-cb-info.7033/
+- **t964**: "Overwhelmed with CB info", 2015-07-14. https://www.xterranation.org/index.php?threads/overwhelmed-with-cb-info.7033/
 

@@ -5,27 +5,76 @@ title: '[diagnostics] EVAP system faults'
 generation: first-gen
 category: diagnostics
 applies_to:
-  years: []
+  years:
+  - 2000
+  - 2002
+  - 2004
   trims:
-  - Cali
-  engine: []
+  - SE
+  engine:
+  - S/C
   drivetrain: []
 shared_platform: []
-difficulty: null
+difficulty: 2
 est_time: null
-tools: []
-parts: []
+tools:
+- CarMD tool or similar OBDII scanner
+- Spray bottle with FSU solution (soapy water)
+- Smoke test equipment
+- Cleaner spray
+- WD-40 or similar lubricant
+- 12V power source (UPS battery or vehicle battery)
+- Clip leads
+- 12V power source
+- Clip leads
+- Smoke machine
+- Drill
+- Hose cutter or knife
+parts:
+- name: Charcoal Canister
+  oem_part_no: ''
+- name: EVAP Canister Line
+  oem_part_no: ''
+- name: EVAP Purge Valve
+  oem_part_no: ''
+- name: EVAP purge valve
+  oem_part_no: ''
+- name: Filler neck
+  oem_part_no: ''
+- name: FSU O-ring
+  oem_part_no: ''
+- name: Genuine Nissan Gas Cap
+  oem_part_no: ''
+- name: Vapor Canister Purge Valve (Courtesy Parts)
+  oem_part_no: 14933-0Z80A
+- name: Vapor Canister Purge Valve (Dorman)
+  oem_part_no: 911-510
+- name: Vapor Canister Purge Valve (Green Connector)
+  oem_part_no: 2M1259
 sources:
+- t1262
+- t1286
+- t1328
+- t1504
+- t1513
+- t1515
+- t1516
+- t1537
+- t1557
+- t1707
+- t1883
 - t1917
+- t2144
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 36
   partial_fields:
   - applies_to
+  - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 27
   pending_safety_values: 0
 ---
 -->
@@ -40,7 +89,141 @@ verification:
 
 [Partial] Install a bung into the post-cat O2 port and weld in an O2 cheater. [t1917]
 
+[Partial] Identifies the function of upstream and downstream oxygen sensors in monitoring catalytic converter efficiency for code P0430. Explains that the second catalyst lacks direct monitoring, leading to potential false positives or missed diagnostics. [t1262]
+
+[Partial] Diagnoses P0455 and P0456 codes by inspecting the Fuel Sending Unit (FSU) O-ring for leaks using a bubble test, often caused by corrosion or missed recall repairs. [t1286]
+
+[Partial] Investigates intermittent P0171 Fuel Trim Lean (Bank 1) codes, focusing on vacuum leaks behind the MAF sensor and potential low fuel pressure issues. [t1286]
+
+Identifies P0420 code as upstream catalytic converter inefficiency when O2 sensors are functional, distinguishing between manifold-integrated and downstream cats. [t2144]
+
+[Partial] Diagnose P1447 code as an EVAP valve issue under the hood using a 12V power source and clip leads. [t1504]
+
+[Partial] Test EVAP valve function by applying 12V and checking airflow to address P1447 trouble code using clip leads. [t1504]
+
+[Partial] Locates the leaking Vapor Canister Purge Valve on the passenger side rear above the frame rail to resolve P0456 and P0442 trouble codes. [t1883]
+
+[Partial] Check harness connectors for P1464 fuel level sensor ground signal using a multimeter and service manual with pinout diagrams. [t1328]
+
+[Partial] Addresses P0420 codes by prioritizing oxygen sensor replacement before inspecting catalytic converters or exhaust manifolds. This approach reduces unnecessary labor costs if sensors are the root cause. [t1707]
+
+[Partial] Investigates causes for premature fuel nozzle shutoff and difficult engine cranking following refueling, pointing to restricted air escape or vacuum buildup in the tank. [t1537]
+
+[Partial] Interpret P0420, P0455, and P1448 trouble codes for V6 engines by beginning diagnosis with the cheapest and easiest components. [t1557]
+
+## Symptoms / When you need this
+
+- P0455 EVAP Gross Leak code [t1286]
+- P0456 EVAP Very Small Leak code [t1286]
+- Whistling sound from passenger rear wheel well [t1286]
+- P0171 Fuel Trim Lean (Bank 1) code [t1286]
+- Intermittent SES light activation [t1286]
+- Check Engine Light (CEL) illuminated with code 1447 [t1513]
+- Stuck purge valve causing monitoring issues [t1513]
+- Check Engine Light (CEL) with P0420 code [t2144]
+- Catalyst efficiency loss of just 5% triggers the sensor [t2144]
+- P1447 trouble code present [t1504]
+- Potential concurrent P0325 code (Knock Sensor) [t1504]
+- P1447 trouble code present [t1504]
+- Trouble codes P0456 and P0442 [t1883]
+- Leak detected via smoke machine on passenger side rear component [t1883]
+- Code P1464 Fuel level sensor circuit ground signal present after sending unit replacement [t1328]
+- Gas nozzle clicks off constantly unless fueling very slowly [t1537]
+- Takes 2-3 cranks to start engine after fueling [t1537]
+- Fuel tank appears to be creating a vacuum [t1537]
+
+## Tools
+
+- CarMD tool or similar OBDII scanner [t1516]
+- [Partial] Spray bottle with FSU solution (soapy water) [t1286]
+- [Partial] Smoke test equipment [t1286]
+- [Partial] Cleaner spray [t1513]
+- [Partial] WD-40 or similar lubricant [t1513]
+- 12V power source (UPS battery or vehicle battery) [t1504]
+- Clip leads [t1504]
+- 12V power source [t1504]
+- Clip leads [t1504]
+- Smoke machine [t1883]
+- Drill [t1883]
+- [Partial] Hose cutter or knife [t1883]
+
+## Parts
+
+- Charcoal Canister: Replace if internal charcoal bits are found in solenoid lines [t1516]
+- EVAP Canister Line [t1513]
+- EVAP Purge Valve [t1513]
+- [Partial] EVAP purge valve: Potential cause for restricted air escape and vacuum issues [t1537]
+- [Partial] Filler neck: Suspected issue if fuel drips when filling too fast or requires specific nozzle angle [t1537]
+- FSU O-ring [t1286]
+- Genuine Nissan Gas Cap: Aftermarket caps may cause recurring codes [t1516]
+- Vapor Canister Purge Valve, Courtesy Parts (14933-0Z80A) [t1883]
+- Vapor Canister Purge Valve, Dorman (911-510) [t1883]
+- Vapor Canister Purge Valve, Green Connector (2M1259) [t1883]
+
+## Specifications
+
+- **Drive cycle distance to clear light**: 100 miles [t1516] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+
+## Tips & gotchas
+
+- The first oxygen sensor monitors the engine and makes fuel adjustments. [t1262]
+- The second oxygen sensor monitors the catalytic converter efficiency. [t1262]
+- There is no monitoring for the second catalytic converter located after the last sensor. [t1262]
+- Stop fueling immediately when the pump handle stops to avoid overfilling [t1516]
+- Inspect the seal around the gas cap before replacing the unit [t1516]
+- The leak may be located under the back seat inspection cover area. [t1286]
+- Air entering behind the mass air sensor is considered a vacuum leak. [t1286]
+- [Partial] Cracked intake hoses around the resonator delete plug can trigger lean codes. [t1286]
+- Hoses dry out over time, and even pinhole leaks can cause issues. [t1286]
+- [Partial] The P0420 code on bank one indicates an issue with the upstream catalytic converter integrated into the manifold, not the downstream units. [t2144]
+- Downstream cats can be removed without triggering codes if no sensors exist after them. [t2144]
+- [Partial] P1447 is an EVAP system issue related to the valve under the hood, not an O2 sensor. [t1504]
+- A 12V UPS battery from a retailer like Batteries Plus can serve as a portable power source. [t1504]
+- [Partial] Use a 12V UPS battery or the vehicle's existing 12V source located nearby. [t1504]
+- [Partial] Verify if the vehicle is covered under a manufacturer recall for the fuel sender before performing extensive diagnostics. [t1328]
+- [Partial] Multiple EVAP codes may be resolved by addressing the gas cap. [t1515]
+- Oxygen sensors are available for approximately $25 each on Amazon. [t1707]
+- Replacing sensors is recommended even if the catalytic converter is suspected, as they will need replacement during cat removal anyway. [t1707]
+- Begin diagnosis with the cheapest and easiest components before proceeding to more complex issues. [t1557]
+- [Partial] Recognize that initial problems often lead to secondary or primary underlying faults. [t1557]
+
+## Common mistakes
+
+- [Partial] Assuming both catalytic converters are actively monitored by sensors when only the first system has full coverage. [t1262]
+- [Partial] Using aftermarket gas caps which may trigger additional codes [t1516]
+- [Partial] Overfilling the tank beyond the automatic shut-off point [t1516]
+- [Partial] Failing to replace the O-ring during previous recall repairs can lead to recurring leaks. [t1286]
+- Introducing corrosion, dirt, or gunk into the fuel tank during replacement is a risk. [t1286]
+- [Partial] Overlooking small vacuum leaks in dried-out hoses that are difficult to locate visually. [t1286]
+- [Partial] Assuming universal cats fit supercharged models without verifying exhaust differences [t2144]
+- [Partial] Misidentifying P1447 as an oxygen sensor fault before checking the EVAP valve. [t1504]
+- [Partial] Replacing the sending unit without first checking harness connectors and ground circuits. [t1328]
+- [Partial] Misinterpreting ECM pinout diagrams when troubleshooting circuit grounds. [t1328]
+
+## Diagrams (links only)
+
+- [Partial] http://i58.tinypic.com/2vaim8w.jpg [t1883]
+- http://images.tapatalk-cdn.com/15/09/06/0e0c2c16379af2397e260944072ecfb8.jpg [t1883]
+- http://images.tapatalk-cdn.com/15/09/06/590273d2aa535486359970117838e608.jpg [t1883]
+- http://images.tapatalk-cdn.com/15/09/06/b5b5e2dc12132844039677c02bfe2fd8.jpg [t1883]
+- http://images.tapatalk-cdn.com/15/09/06/fecbfb852b9bfd94cf2dc3793a5a4e6c.jpg [t1883]
+- http://photos.oradat.com/xmaint/evapsolenoids.png [t1883]
+- https://www.clubxterra.org/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://www.clubxterra.org/attachments/screen-shot-2021-05-25-at-11-48-47-am-png.77105/ [t1328]
+
 ## Source attributions
 
-- **t1917**: Cameron23, "Straight Pipe... What do people need to know?", 2014-04-05. https://www.xterranation.org/index.php?threads/straight-pipe-what-do-people-need-to-know.5109/
+- **t1262**: "Code P0430 catalytic converter.", 2016-06-19. https://www.xterranation.org/index.php?threads/code-p0430-catalytic-converter.7682/
+- **t1286**: "p0171, p0455, p0456", 2014-12-21. https://www.xterranation.org/index.php?threads/p0171-p0455-p0456.6273/
+- **t1328**: "need help with P1464", 2021-05-25. https://www.xterranation.org/index.php?threads/need-help-with-p1464.10074/
+- **t1504**: "p1447", 2012-08-20. https://www.xterranation.org/index.php?threads/p1447.2139/
+- **t1513**: "Cel code 1447 - evap purge control / monitoring", 2012-07-01. https://www.xterranation.org/index.php?threads/cel-code-1447-evap-purge-control-monitoring.1894/
+- **t1515**: "Codes", 2012-04-28. https://www.xterranation.org/index.php?threads/codes.1508/
+- **t1516**: "2002 Nissan Xterra Code PO456", 2012-04-22. https://www.xterranation.org/index.php?threads/2002-nissan-xterra-code-po456.1483/
+- **t1537**: "Gas nozzle clicking off", 2018-10-10. https://www.xterranation.org/index.php?threads/gas-nozzle-clicking-off.8574/
+- **t1557**: "Got Codes...", 2019-02-07. https://www.xterranation.org/index.php?threads/got-codes.8683/
+- **t1707**: "P0420", 2018-02-25. https://www.xterranation.org/index.php?threads/p0420.8350/
+- **t1883**: "Help ID'ing EVAP Component", 2015-09-06. https://www.xterranation.org/index.php?threads/help-iding-evap-component.7172/
+- **t1917**: "Straight Pipe... What do people need to know?", 2014-04-05. https://www.xterranation.org/index.php?threads/straight-pipe-what-do-people-need-to-know.5109/
+- **t2144**: "Cat options...", 2014-10-20. https://www.xterranation.org/index.php?threads/cat-options.6044/
 

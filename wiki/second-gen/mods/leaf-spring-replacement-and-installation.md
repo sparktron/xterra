@@ -34,10 +34,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 7
+  partial_items: 14
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -98,16 +98,15 @@ _Procedure reported by [t770]._
 
 ## Diagrams (links only)
 
-- [image: https://i.imgur.com/0tkVOF9.jpg] [t770]
-- [image: https://i.imgur.com/BVy1QYp.jpg] [t770]
-- [image: https://i.imgur.com/J0zoIDb.jpg] [t770]
-- [image: https://i.imgur.com/KRHbxcg.jpg] [t770]
-- [image: https://i.imgur.com/lIjGCga.jpg] [t770]
-- [image: https://i.imgur.com/rAtQxdh.jpg] [t770]
-- [image: https://i.imgur.com/uglcAT6.jpg] [t770]
-- [image: https://i.imgur.com/vKv0Ila.jpg] [t770]
+- [Partial] https://i.imgur.com/0tkVOF9.jpg [t770]
+- [Partial] https://i.imgur.com/BVy1QYp.jpg [t770]
+- [Partial] https://i.imgur.com/KRHbxcg.jpg [t770]
+- [Partial] https://i.imgur.com/lIjGCga.jpg [t770]
+- [Partial] https://i.imgur.com/rAtQxdh.jpg [t770]
+- [Partial] https://i.imgur.com/uglcAT6.jpg [t770]
+- [Partial] https://i.imgur.com/vKv0Ila.jpg [t770]
 
 ## Source attributions
 
-- **t770**: civicjoe, "2nd Gen OME Leaf Spring Install", 2012-10-27. https://www.xterranation.org/index.php?threads/2nd-gen-ome-leaf-spring-install.2391/
+- **t770**: "2nd Gen OME Leaf Spring Install", 2012-10-27. https://www.xterranation.org/index.php?threads/2nd-gen-ome-leaf-spring-install.2391/
 

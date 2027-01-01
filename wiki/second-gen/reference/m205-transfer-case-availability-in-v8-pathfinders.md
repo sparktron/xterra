@@ -43,5 +43,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t263**: obi_krash, "M205 Sourcing", 2016-06-10. https://www.xterranation.org/index.php?threads/m205-sourcing.7672/
+- **t263**: "M205 Sourcing", 2016-06-10. https://www.xterranation.org/index.php?threads/m205-sourcing.7672/
 

@@ -27,11 +27,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 8
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -45,17 +45,6 @@ verification:
 ## Summary
 
 [Partial] Swap dash illumination LEDs and change color by sanding gauge faces to remove blue tinting. [t2218]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. [Partial] Remove the speedometer cluster by snapping it apart.
-2. Use a fork to gently pry the needles straight up from their seats.
-3. Sand the back of the gauge faces with 220 grit sandpaper to remove blue tinting caused by incandescent light reflection.
-4. Install new LEDs into the lighting circuit, ensuring wires are soldered directly for power.
-
-_Procedure reported by [t2218]._
 
 ## Tools
 
@@ -90,10 +79,10 @@ _Procedure reported by [t2218]._
 
 ## Diagrams (links only)
 
-- [image: http://img.tapatalk.com/d/14/10/22/ne3umaqy.jpg] [t2218]
-- [image: http://img.tapatalk.com/d/14/10/22/y5uryne2.jpg] [t2218]
+- [Partial] http://img.tapatalk.com/d/14/10/22/ne3umaqy.jpg [t2218]
+- http://img.tapatalk.com/d/14/10/22/y5uryne2.jpg [t2218]
 
 ## Source attributions
 
-- **t2218**: Prime, "Dash illumination. LED swap and color change.", 2014-10-21. https://www.xterranation.org/index.php?threads/dash-illumination-led-swap-and-color-change.6051/
+- **t2218**: "Dash illumination. LED swap and color change.", 2014-10-21. https://www.xterranation.org/index.php?threads/dash-illumination-led-swap-and-color-change.6051/
 

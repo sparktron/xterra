@@ -6,8 +6,9 @@ generation: second-gen
 category: mods
 applies_to:
   years: []
-  trims:
+  year_ranges:
   - Pre-'08
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -21,9 +22,8 @@ tools:
 - Clamps
 - Tape measure
 - Dremel or cutoff tool
+- Drill
 parts:
-- name: 1/4 inch x 40-inch stainless steel piece (specialty bolt)
-  oem_part_no: ''
 - name: Bolts and nuts of various sizes
   oem_part_no: ''
 sources:
@@ -31,12 +31,12 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 12
+  reviewed_items: 1
+  partial_items: 16
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 4
+  withheld_items: 7
   pending_safety_values: 0
 ---
 -->
@@ -74,6 +74,8 @@ _Procedure reported by [t451]._
 
 <details><summary>Alternate procedure [t451] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Bend the stainless steel bar to create a five-inch curve for clearance.
 2. Mark exactly half an inch off the tip of the bent bar and drill.
 
@@ -81,11 +83,15 @@ _Procedure reported by [t451]._
 
 <details><summary>Alternate procedure [t451] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Pull the headlamp assembly out by releasing its clip.
 
 </details>
 
 <details><summary>Alternate procedure [t451] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Drill through the cross-member in the ceiling.
 
@@ -93,11 +99,15 @@ _Procedure reported by [t451]._
 
 <details><summary>Alternate procedure [t451] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Place the specific CB radio mount on top of the drilled hole.
 
 </details>
 
 <details><summary>Alternate procedure [t451] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Run wire through the headliner down to a pillar.
 
@@ -112,19 +122,15 @@ _Procedure reported by [t451]._
 - Clamps [t451]
 - Tape measure [t451]
 - Dremel or cutoff tool [t451]
+- Drill [t451]
 
 ## Parts
 
-- 1/4 inch x 40-inch stainless steel piece, specialty bolt [t451]
 - [Partial] Bolts and nuts of various sizes [t451]
 
 ## Specifications
 
-- **Bar diameter (approximate)**: 1/4 inch [t451] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Stainless steel bar length**: 40 inch [t451] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tip drill offset from end**: 1/2 inch [t451] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -137,7 +143,6 @@ _Procedure reported by [t451]._
 - Use clamps to press the bar in further if needed after installation. [t451]
 - Wedge an inch off the tip of the bar to create a cretin lip that matches the interior curve. [t451]
 - Do test fits and tweak the shape to your liking before finalizing. [t451]
-- Tap into the stock fuse box at the end of the run. [t451]
 - Use a mini-fuse for connection points. [t451]
 
 ## Common mistakes
@@ -149,5 +154,5 @@ _Procedure reported by [t451]._
 
 ## Source attributions
 
-- **t451**: Trexx, "Alternate Cb Radio Mount: Ceiling", 2013-01-22. https://www.xterranation.org/index.php?threads/alternate-cb-radio-mount-ceiling.2867/
+- **t451**: "Alternate Cb Radio Mount: Ceiling", 2013-01-22. https://www.xterranation.org/index.php?threads/alternate-cb-radio-mount-ceiling.2867/
 

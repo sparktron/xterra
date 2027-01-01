@@ -19,11 +19,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -48,5 +48,5 @@ _Procedure reported by [t220]._
 
 ## Source attributions
 
-- **t220**: gta6198, "BFG KO2 T/A or Toyo Open Country AT3?", 2021-01-20. https://www.xterranation.org/index.php?threads/bfg-ko2-t-a-or-toyo-open-country-at3.9885/
+- **t220**: "BFG KO2 T/A or Toyo Open Country AT3?", 2021-01-20. https://www.xterranation.org/index.php?threads/bfg-ko2-t-a-or-toyo-open-country-at3.9885/
 

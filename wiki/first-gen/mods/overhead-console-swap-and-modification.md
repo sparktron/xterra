@@ -22,7 +22,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -65,5 +65,5 @@ _Procedure reported by [t1236]._
 
 ## Source attributions
 
-- **t1236**: Toyofast, "Overhead console swap?", 2013-07-20. https://www.xterranation.org/index.php?threads/overhead-console-swap.3809/
+- **t1236**: "Overhead console swap?", 2013-07-20. https://www.xterranation.org/index.php?threads/overhead-console-swap.3809/
 

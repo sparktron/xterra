@@ -21,7 +21,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 0
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 3
@@ -32,6 +32,8 @@ verification:
 # Diagnostics: Engine idle and stalling issues
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
+
+> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
@@ -44,10 +46,10 @@ The owner replaced the crank position sensor after the scanner showed spark adva
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/20/20598-9db3e9ba3246bc56c2f8c6d1f50ab0a6.jpg] [t1303]
-- [image: https://www.xterranation.org/data/attachments/20/20599-8a1bac0f6e9edbfa19ac82f68d49d635.jpg] [t1303]
+- [Partial] https://www.xterranation.org/data/attachments/20/20598-9db3e9ba3246bc56c2f8c6d1f50ab0a6.jpg [t1303]
+- https://www.xterranation.org/data/attachments/20/20599-8a1bac0f6e9edbfa19ac82f68d49d635.jpg [t1303]
 
 ## Source attributions
 
-- **t1303**: XGrrl, "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
+- **t1303**: Xtre, "Rough idle/stalling at low speed", 2015-06-05. https://www.xterranation.org/index.php?threads/rough-idle-stalling-at-low-speed.6921/
 

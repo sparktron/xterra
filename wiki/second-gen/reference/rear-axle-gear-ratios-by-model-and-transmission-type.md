@@ -53,5 +53,5 @@ The manual transmission versions of the S and X models have a gearing setup that
 
 ## Source attributions
 
-- **t800**: BigTim55, "Difference between 4x4 and 4x2 transmission", 2013-06-20. https://www.xterranation.org/index.php?threads/difference-between-4x4-and-4x2-transmission.3613/
+- **t800**: "Difference between 4x4 and 4x2 transmission", 2013-06-20. https://www.xterranation.org/index.php?threads/difference-between-4x4-and-4x2-transmission.3613/
 

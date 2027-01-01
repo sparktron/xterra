@@ -7,6 +7,7 @@ category: reference
 applies_to:
   years:
   - 2005
+  - 2012
   trims:
   - S
   - X
@@ -19,35 +20,73 @@ tools:
 - Wire strippers
 - Electrical tape or butt connectors
 parts:
+- name: 9005 headlight bulbs
+  oem_part_no: ''
+- name: Alternator
+  oem_part_no: ''
 - name: Auxiliary Transmission Cooler
+  oem_part_no: ''
+- name: Ball joints (SPC)
+  oem_part_no: ''
+- name: Cam and crank sensors (full set)
+  oem_part_no: ''
+- name: CV axle
   oem_part_no: ''
 - name: Diode Dynamics C1R Hitch Light Kit
   oem_part_no: ''
+- name: Fuse Holder
+  oem_part_no: 24380-89914
+- name: Mean Green 200 Amp Alternator
+  oem_part_no: PPMA11105X
+- name: Mean Green 200 Amp Alternator
+  oem_part_no: PPMA11208X
 - name: Power Steering Cooler
   oem_part_no: ''
+- name: Radiator Drain Plug
+  oem_part_no: 21440-50Y00
+- name: Radiator Drain Plug
+  oem_part_no: '61137'
+- name: Rugged Rock Alternator
+  oem_part_no: ''
+- name: Serpentine belt
+  oem_part_no: ''
+- name: Starter
+  oem_part_no: ''
+- name: U joint front driveshaft
+  oem_part_no: '1310'
+- name: U joint rear (transmission out)
+  oem_part_no: '1330'
+- name: Wheel Hub Assembly
+  oem_part_no: SP450701
 sources:
 - t78
+- t85
 - t273
+- t309
+- t319
 - t443
 - t559
 - t726
 - t748
+- t981
 - t1022
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 18
+  reviewed_items: 1
+  partial_items: 46
   partial_fields:
   - applies_to
   - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 8
   pending_safety_values: 0
 ---
 -->
 
 # Parts diagrams
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -66,6 +105,22 @@ Front wheel width measures approximately 39 inches. [t748]
 [Partial] View engine skid plate diagram via PDF to identify parts. [t726]
 
 [Partial] View the specific console scratch location on a 2012 PRO-4X. [t443]
+
+[Partial] Identifies the specific bulb type used in the factory-installed roof lights, confirming compatibility with standard headlight replacements and HID upgrades. [t981]
+
+Identifies the specific Genuine Nissan fuse holder part number for trail readiness and provides a vendor source. [t309]
+
+[Partial] Recommends a specific TIMKEN wheel hub assembly part number based on experience with a 2006 vehicle. [t309]
+
+Distinguishes between the specific U-joint types used at the transmission output versus the front driveshaft. [t309]
+
+[Partial] Compiles a comprehensive list of recommended spares including belts, axles, sensors, and electrical components. [t309]
+
+[Partial] Lists available high-output alternator capacities from Rugged Rock, offering 170 amp and higher output options for owners seeking increased electrical capacity. [t319]
+
+[Partial] Notes the presence of a Powermaster brand aftermarket alternator in use by another forum member, suggesting it as a potential option for higher output needs. [t319]
+
+[Partial] Identifies the genuine Nissan and Dorman equivalent part numbers for the radiator drain plug on a 2012 model, distinguishing it from expansion tank bleeder screws. [t85]
 
 ## Procedure
 
@@ -92,11 +147,15 @@ _Procedure reported by [t273]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t78] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Identify the auxiliary transmission cooler as the larger component.
 
 </details>
 
 <details><summary>Alternate procedure [t1022] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Refer to the Nisstec catalog page for specific camber bolt dimensions and styles.
 
@@ -104,11 +163,15 @@ _Procedure reported by [t273]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t726] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] View the engine skid plate diagram.
 
 </details>
 
 <details><summary>Alternate procedure [t443] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] View the specific console scratch location on a 2012 PRO-4X.
 
@@ -121,9 +184,25 @@ _Procedure reported by [t273]. Photos of this job are in the source: <https://ww
 
 ## Parts
 
+- 9005 headlight bulbs: Standard replacement bulb for stock roof lights. [t981]
+- Alternator [t309]
 - Auxiliary Transmission Cooler: Described as the 'big one' in comparison to other components. [t78]
+- Ball joints, SPC [t309]
+- Cam and crank sensors, full set [t309]
+- CV axle [t309]
 - Diode Dynamics C1R Hitch Light Kit [t273]
+- Fuse Holder (24380-89914) [t309]
+- Mean Green 200 Amp Alternator (PPMA11105X) [t319]
+- Mean Green 200 Amp Alternator (PPMA11208X) [t319]
 - Power Steering Cooler: Identified as the smaller component requiring identification of line routing. [t78]
+- Radiator Drain Plug (21440-50Y00) [t85]
+- Radiator Drain Plug (61137) [t85]
+- Rugged Rock Alternator [t319]
+- Serpentine belt [t309]
+- Starter [t309]
+- U joint front driveshaft (1310) [t309]
+- U joint rear, transmission out (1330) [t309]
+- Wheel Hub Assembly (SP450701) [t309]
 
 ## Specifications
 
@@ -137,41 +216,57 @@ _Procedure reported by [t273]. Photos of this job are in the source: <https://ww
 - [Partial] Note that this wiring scheme is for a kit with six wires (running, brake, reverse) rather than four. [t273]
 - Align this view with your vehicle's wire colors to ensure correct matching. [t273]
 - [Partial] Soak in fluid to help identify where lines connect on the smaller unit if needed. [t78]
-- Use a specialized alignment tech method similar to what is found at local Goodyear tire stores. [t559]
+- The installer sends its front-end alignments to one particular technician who works at a local Goodyear tire store. [t559]
 - Access these diagrams via a PDF file hosted on The New Xterra forum if direct links fail due to size limits. [t726]
 - Use images of specific areas like the radiator, gas tank, transfer case, and transmission for visual identification. [t726]
+- [Partial] HID upgrades are available for approximately $50 per unit. [t981]
+- Carry a spare fusible link set in case one gets popped on the trail. [t309]
+- Consider bringing a spare wheel hub assembly if mileage is high. [t309]
+- [Partial] Inner U-joints are identical, while outer tie rods are unique per side. [t309]
+- [Partial] Replace outer tie rods with one for each side as they are unique per side. [t309]
+- Bring enough U-joints to replace all three if necessary. [t309]
+- [Partial] Verify part fitment with Nissan Parts Dept as online fitters may incorrectly reject parts for the 2012 model. [t85]
+
+## Common mistakes
+
+- [Partial] Confusing the radiator drain plug with the coolant reservoir expansion tank bleeder screw. [t85]
 
 ## Diagrams (links only)
 
-- http://i1313.photobucket.com/albums/t554/Mikeincalgary/6764028f4dfd4c7788b3d07a50078d09_zps0c58db2b.jpg [t443]
 - http://i90.photobucket.com/albums/k259/admrl20/Xterra%20photos/Engine_Skid_Plate-1.jpg [t726]
 - http://i90.photobucket.com/albums/k259/admrl20/Xterra%20photos/Gas_Tank_Skid-1.jpg [t726]
 - http://i90.photobucket.com/albums/k259/admrl20/Xterra%20photos/TransferCase_Skid.jpg [t726]
 - http://i90.photobucket.com/albums/k259/admrl20/Xterra%20photos/Transmisson_Skid.jpg [t726]
-- http://i95.photobucket.com/albums/l150/deltaphi216/Xterra pics/Titan wheels on the Xterra/265-70-r18front2.jpg [t748]
-- http://i95.photobucket.com/albums/l150/deltaphi216/Xterra pics/Titan wheels on the Xterra/265-75-r16fenders.jpg [t748]
-- http://i95.photobucket.com/albums/l150/deltaphi216/Xterra pics/Titan wheels on the Xterra/265-75-r16front.jpg [t748]
-- http://i95.photobucket.com/albums/l150/deltaphi216/Xterra pics/Titan wheels on the Xterra/265-75-r16rear.jpg [t748]
-- http://i95.photobucket.com/albums/l150/deltaphi216/Xterra pics/Titan wheels on the Xterra/285-65-r18fenders.jpg [t748]
-- http://i95.photobucket.com/albums/l150/deltaphi216/Xterra pics/Titan wheels on the Xterra/285-65-r18front.jpg [t748]
-- http://i95.photobucket.com/albums/l150/deltaphi216/Xterra pics/Titan wheels on the Xterra/285-65-r18front2.jpg [t748]
-- http://i95.photobucket.com/albums/l150/deltaphi216/Xterra pics/Titan wheels on the Xterra/285-65-r18rear.jpg [t748]
-- http://i95.photobucket.com/albums/l150/deltaphi216/Xterra pics/Titan wheels on the Xterra/285-65-r18rearlifted.jpg [t748]
-- http://i95.photobucket.com/albums/l150/deltaphi216/Xterra pics/Titan wheels on the Xterra/comparisonpic.jpg [t748]
+- [Partial] http://i95.photobucket.com/albums/l150/deltaphi216/Xterra%20pics/Titan%20wheels%20on%20the%20Xterra/265-70-r18front2.jpg [t748]
+- [Partial] http://i95.photobucket.com/albums/l150/deltaphi216/Xterra%20pics/Titan%20wheels%20on%20the%20Xterra/265-75-r16fenders.jpg [t748]
+- [Partial] http://i95.photobucket.com/albums/l150/deltaphi216/Xterra%20pics/Titan%20wheels%20on%20the%20Xterra/265-75-r16front.jpg [t748]
+- [Partial] http://i95.photobucket.com/albums/l150/deltaphi216/Xterra%20pics/Titan%20wheels%20on%20the%20Xterra/265-75-r16rear.jpg [t748]
+- [Partial] http://i95.photobucket.com/albums/l150/deltaphi216/Xterra%20pics/Titan%20wheels%20on%20the%20Xterra/285-65-r18fenders.jpg [t748]
+- [Partial] http://i95.photobucket.com/albums/l150/deltaphi216/Xterra%20pics/Titan%20wheels%20on%20the%20Xterra/285-65-r18front.jpg [t748]
+- [Partial] http://i95.photobucket.com/albums/l150/deltaphi216/Xterra%20pics/Titan%20wheels%20on%20the%20Xterra/285-65-r18front2.jpg [t748]
+- [Partial] http://i95.photobucket.com/albums/l150/deltaphi216/Xterra%20pics/Titan%20wheels%20on%20the%20Xterra/285-65-r18rear.jpg [t748]
+- [Partial] http://i95.photobucket.com/albums/l150/deltaphi216/Xterra%20pics/Titan%20wheels%20on%20the%20Xterra/285-65-r18rearlifted.jpg [t748]
+- [Partial] http://i95.photobucket.com/albums/l150/deltaphi216/Xterra%20pics/Titan%20wheels%20on%20the%20Xterra/comparisonpic.jpg [t748]
 - http://www.nissteclifts.com/index.p...tegory_id=173&option=com_virtuemart&Itemid=72 [t1022]
 - http://www.rockauto.com/catalog/moreinfo.php?pk=1057095&cc=1431467 [t1022]
+- https://www.4x4parts.com/images/F143857096.jpg [t319]
+- https://www.4x4parts.com/images/F143857102.jpg [t319]
 - https://www.xterranation.org/data/attachments/26/26418-e78cbdcf3f6c5aea3d98ea5692547e25.jpg [t273]
-- https://www.xterranation.org/data/attachments/26/26419-9d4c0e49da1e33ac04bd39cc22ce78ab.jpg [t273]
-- https://www.xterranation.org/data/attachments/37/37884-2f079fe82cc35b6e6c315128175a4563.jpg [t78]
-- https://www.xterranation.org/data/attachments/37/37885-de37a7c01b983764d04edea6aaefb97c.jpg [t78]
+- [Partial] https://www.xterranation.org/data/attachments/26/26419-9d4c0e49da1e33ac04bd39cc22ce78ab.jpg [t273]
+- [Partial] https://www.xterranation.org/data/attachments/37/37884-2f079fe82cc35b6e6c315128175a4563.jpg [t78]
+- [Partial] https://www.xterranation.org/data/attachments/37/37885-de37a7c01b983764d04edea6aaefb97c.jpg [t78]
 
 ## Source attributions
 
-- **t78**: Xterizona, "Hit a deer, not sure what needs replacing!", 2025-11-12. https://www.xterranation.org/index.php?threads/hit-a-deer-not-sure-what-needs-replacing.11409/
+- **t78**: "Hit a deer, not sure what needs replacing!", 2025-11-12. https://www.xterranation.org/index.php?threads/hit-a-deer-not-sure-what-needs-replacing.11409/
+- **t85**: "2012 Xterra Radiator Petcock (drain cock)", 2024-06-23. https://www.xterranation.org/index.php?threads/2012-xterra-radiator-petcock-drain-cock.11205/
 - **t273**: xyoverland, "How to: Install and Wire Diode Dynamics C1R Hitch Light", 2023-02-27. https://www.xterranation.org/index.php?threads/how-to-install-and-wire-diode-dynamics-c1r-hitch-light.10877/
-- **t443**: Mikeincalgary, "Scratched silver on dash", 2014-04-06. https://www.xterranation.org/index.php?threads/scratched-silver-on-dash.5117/
-- **t559**: TerryD, "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
-- **t726**: GPD605X, "2nd Gen Skid Plate Drawings/Files", 2012-06-13. https://www.xterranation.org/index.php?threads/2nd-gen-skid-plate-drawings-files.1793/
-- **t748**: Deltaphi216, "titan 6 spoke 18" wheels on a 2nd gen Xterra", 2011-12-12. https://www.xterranation.org/index.php?threads/titan-6-spoke-18-wheels-on-a-2nd-gen-xterra.531/
-- **t1022**: 2011XTERROR, "2" spacer lift", 2014-07-25. https://www.xterranation.org/index.php?threads/2-spacer-lift.5711/
+- **t309**: "What Spares?", 2022-05-17. https://www.xterranation.org/index.php?threads/what-spares.10625/
+- **t319**: "PARTS NEEDED", 2021-09-07. https://www.xterranation.org/index.php?threads/parts-needed.10251/
+- **t443**: "Scratched silver on dash", 2014-04-06. https://www.xterranation.org/index.php?threads/scratched-silver-on-dash.5117/
+- **t559**: "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t726**: "2nd Gen Skid Plate Drawings/Files", 2012-06-13. https://www.xterranation.org/index.php?threads/2nd-gen-skid-plate-drawings-files.1793/
+- **t748**: "titan 6 spoke 18" wheels on a 2nd gen Xterra", 2011-12-12. https://www.xterranation.org/index.php?threads/titan-6-spoke-18-wheels-on-a-2nd-gen-xterra.531/
+- **t981**: "Adding a Pro-x Air Dam with Lights to a Non Pro-x. Is it possible?", 2015-02-10. https://www.xterranation.org/index.php?threads/adding-a-pro-x-air-dam-with-lights-to-a-non-pro-x-is-it-possible.6480/
+- **t1022**: "2" spacer lift", 2014-07-25. https://www.xterranation.org/index.php?threads/2-spacer-lift.5711/
 

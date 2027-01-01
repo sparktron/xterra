@@ -43,5 +43,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1139**: kirk, "2003 Xterra Power Steering Pump Replacement", 2022-09-06. https://www.xterranation.org/index.php?threads/2003-xterra-power-steering-pump-replacement.10720/
+- **t1139**: "2003 Xterra Power Steering Pump Replacement", 2022-09-06. https://www.xterranation.org/index.php?threads/2003-xterra-power-steering-pump-replacement.10720/
 

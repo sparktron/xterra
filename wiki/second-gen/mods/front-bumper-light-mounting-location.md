@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 0
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
@@ -32,15 +32,17 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
+> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
+
 ## Summary
 
 Position the light next to the front body mount and align it for a snug fit. [t706]
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/14/14006-8e27a0c21e99be3436e2cd275cb9f6cc.jpg [t706]
+- [Partial] https://www.xterranation.org/data/attachments/14/14006-8e27a0c21e99be3436e2cd275cb9f6cc.jpg [t706]
 
 ## Source attributions
 
-- **t706**: xyoverland, "Puddle Lights/rock Lights Install Locations", 2020-07-29. https://www.xterranation.org/index.php?threads/puddle-lights-rock-lights-install-locations.9619/
+- **t706**: "Puddle Lights/rock Lights Install Locations", 2020-07-29. https://www.xterranation.org/index.php?threads/puddle-lights-rock-lights-install-locations.9619/
 

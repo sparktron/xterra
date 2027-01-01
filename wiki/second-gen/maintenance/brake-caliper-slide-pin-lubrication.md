@@ -58,5 +58,5 @@ _Procedure reported by [t216]._
 
 ## Source attributions
 
-- **t216**: Sturmovik, "Brake Calipers recommendation ?", 2021-12-04. https://www.xterranation.org/index.php?threads/brake-calipers-recommendation.10407/
+- **t216**: "Brake Calipers recommendation ?", 2021-12-04. https://www.xterranation.org/index.php?threads/brake-calipers-recommendation.10407/
 

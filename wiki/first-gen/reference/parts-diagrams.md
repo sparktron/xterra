@@ -5,32 +5,78 @@ title: Parts diagrams
 generation: first-gen
 category: reference
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2000
+  - 2002
+  - 2004
+  trims:
+  - SE
   engine: []
   drivetrain: []
-shared_platform: []
+shared_platform:
+- Frontier
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: AC Adjustable Lift Shackles
+  oem_part_no: ''
+- name: AC Idler Arm Brace
+  oem_part_no: ''
+- name: AC UCA for 4cyl 2wd
+  oem_part_no: ''
+- name: AC UCA for 6cyl 2wd
+  oem_part_no: ''
+- name: AC UCA for 6cyl 4wd
+  oem_part_no: ''
+- name: Cam Bolts
+  oem_part_no: ''
+- name: Lower Mounting Radiator
+  oem_part_no: '21508'
+- name: Metal ceiling hooks
+  oem_part_no: 79936-2Z603
+- name: TC Performance Idler Arm Gusset
+  oem_part_no: ''
+- name: Threaded adapter
+  oem_part_no: 20607-P6500
+- name: Upper Mounting Rubber Radiator
+  oem_part_no: 21560E
 sources:
+- t1075
+- t1093
+- t1123
+- t1502
+- t1574
+- t1578
 - t1665
+- t1799
+- t1908
 - t1912
+- t2073
+- t2108
+- t2150
+- t2206
 - t2226
+- t2245
+- t2316
+- t2331
 confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
-  partial_fields: []
-  unconfirmed_safety_values: 0
-  withheld_items: 1
+  partial_items: 21
+  partial_fields:
+  - applies_to
+  - shared_platform
+  unconfirmed_safety_values: 1
+  withheld_items: 31
   pending_safety_values: 0
 ---
 -->
 
 # Parts diagrams
+
+> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -38,9 +84,46 @@ verification:
 
 [Partial] Refer to the parts diagram for assembling a PL259 connector on coax cable. [t2226]
 
-View images of a female-to-female bulkhead connector for roof antenna applications. [t2226]
-
 Identify the scuff plate location on the rear passenger side pillar. [t1665]
+
+The Fixed Cam Assembly, now called a Thrust Washer (part number 40218-8B400), costs $83 with Nissan Lookup code 40256D. [t1574]
+
+The non-serviceable Auto Hub Assembly (part number 40260-1S700) integrates the Fixed Cam Assembly, with prices ranging from $323.39 to $160.46. [t1574]
+
+Clarifies that while some vendors list a single joint for both axles, Precision uses distinct part numbers and cross-section sizes for front versus rear drivelines. [t2073]
+
+[Partial] References specific part numbers for left and right torsion bars and describes factory markings such as stamped arrows or painted ends used to identify orientation. [t2206]
+
+Notes the approximate cost of revolver shackles and their superior flexibility compared to standard adjustable options. [t2206]
+
+[Partial] Provides the specific wire color combinations for Bank 1 and Bank 2, Sensor 1 and Sensor 2 to assist in identifying correct sensor placement. [t1502]
+
+[Partial] The recommended Scoshe Radio Wiring Harness is compatible with Nissan vehicles from 1995 and up. [t1799]
+
+Provides external resources containing basic wiring tips, crimping instructions, and installation suggestions for auxiliary fuse panels. [t2108]
+
+Nissan part number 79936-2Z603 identifies the metal ceiling cargo hooks. [t2245]
+
+Select the specific AC UCA part based on engine configuration (4-cylinder or 6-cylinder) and drivetrain (2WD or 4WD). [t2316]
+
+Source links for AC adjustable shackles providing a maximum lift of 2 1/8" and cam bolts. [t2316]
+
+AC and TC Performance offer idler arm brace options, including the AC Idler Arm Brace and TC Performance Idler Arm Gusset. [t2316]
+
+[Partial] Identifies specific OEM part numbers for replacement door hinge pins and complete hinge assemblies to address sagging doors on the driver's side. [t1075]
+
+[Partial] Nissan part number 20607-P6500 identifies the threaded adapter for first-generation Xterra O2 sensors. [t1093]
+
+[Partial] Identifies specific rubber mounting grommets for the radiator upper and lower brackets on 2000-2004 Xterra models. This reference helps owners locate replacement parts when original grommets are missing or damaged during radiator service. [t2150]
+
+Identifies the specific OEM part number for the manual transmission drain plug and specifies the required square socket size for installation. [t1123]
+
+Provides a measured outer diameter for the manual transmission fill plug threads to assist in sourcing compatible hardware. [t1123]
+
+## Symptoms / When you need this
+
+- Missing rubber grommets on radiator mounts [t2150]
+- [Partial] Gaps in lower bracket mounting [t2150]
 
 ## Procedure
 
@@ -52,37 +135,115 @@ _Procedure reported by [t2226]._
 
 <details><summary>Alternate procedure [t2226] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. View images of a female-to-female bulkhead connector for roof antenna applications.
 
 </details>
 
 <details><summary>Alternate procedure [t1665] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Identify the scuff plate location on the rear passenger side pillar.
 
 </details>
+
+## Parts
+
+- AC Adjustable Lift Shackles [t2316]
+- AC Idler Arm Brace [t2316]
+- AC UCA for 4cyl 2wd [t2316]
+- AC UCA for 6cyl 2wd [t2316]
+- AC UCA for 6cyl 4wd [t2316]
+- Cam Bolts [t2316]
+- Lower Mounting Radiator (21508) [t2150]
+- Metal ceiling hooks (79936-2Z603) [t2245]
+- TC Performance Idler Arm Gusset [t2316]
+- Threaded adapter (20607-P6500) [t1093]
+- Upper Mounting Rubber Radiator (21560E) [t2150]
 
 ## Specifications
 
 - **Connector part number**: PL259-59-4 [t2226] ([Unverified] single report)
   - Comparison: owner-reported value.
+- **Fill plug thread outer diameter**: about 26mm [t1123] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Fixed Cam Assembly (Thrust Washer)**: $83 [t1574] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Manual transmission drain plug**: 32103-U8410 [t1123] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Precision Front U-joint Part Number**: 369 [t2073] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Precision Rear U-joint Part Number**: 354 [t2073] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear Cross Section Size**: 3.620 inches [t2073] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Spicer Rear Equivalent**: 1330 [t2073] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Square socket size for drain plug**: 13mm [t1123] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - Note that 'Right' refers to the passenger side in diagrams. [t1665]
+- The Fixed Cam Assembly is now referred to as a Thrust Washer. [t1574]
+- [Partial] This serviceable part may be discontinued soon as the Auto Hub has been discontinued. [t1574]
+- The new assembly integrates the Fixed Cam Assembly, making it non-serviceable. [t1574]
+- Alignment of the new hub can be difficult to fit flush. [t1574]
+- Prices vary significantly: $323.39 online, $173.63 on Amazon, and $160.46 on eBay. [t1574]
+- Action Machine lists a single U-joint for both front and back drivelines, whereas RockAuto distinguishes between sizes. [t2073]
+- The bearing caps are the same size for front and rear, but the cross section is larger on the rear joint. [t2073]
+- Nissan utilized two different part numbers for left versus right torsion bars. [t2206]
+- Factory markings may include a small stamped arrow depicting the direction of twist. [t2206]
+- [Partial] Some Sway-A-Way (SAW) torsion bar ends are painted, such as green and red, to indicate orientation. [t2206]
+- The left side bar twists clockwise while the right side bar twists counter-clockwise relative to the LCA anchor. [t2206]
+- Revolver shackles are priced at approximately ~$240 or so. [t2206]
+- Revolver shackles add a lot more flex to the rear suspension compared to standard adjustable shackles. [t2206]
+- [Partial] Bank 1 is always located where cylinder 1 is, while Bank 2 refers to the opposite side of the engine. [t1502]
+- Sensor 1 is positioned in the exhaust manifold, and Sensor 2 is located after the first catalytic converter. [t1502]
+- The Scosche Radio Wiring Harness is compatible with Nissan vehicles from 1995 and up. [t1799]
+- Google Drive documents are available for wiring primers and installation suggestions. [t2108]
+- Select the specific UCA part based on engine configuration (4-cylinder vs 6-cylinder) and drivetrain (2WD vs 4WD). [t2316]
+- AC Adjustable Shackles provide a maximum lift of 2 1/8". [t2316]
+- An Idler Arm Brace is recommended as a 'Nice To Have' addition for suspension upgrades. [t2316]
+- [Partial] Consult detailed guides for PML procedures, UCA installation steps, and torsion bar re-indexing techniques. [t2316]
+- [Partial] New radiators may not include these specific rubber plugs or mounting grommets. [t2150]
+- The factory head unit features three plugs on the rear. [t2331]
+- The subwoofer in the rear utilizes a dual voice coil speaker with four wires. [t2331]
+- Genuine Nissan torque converters cost approximately $1500. [t1578]
+- [Partial] Aftermarket options are available from Makco Transmission Parts. [t1578]
+- The manual transmission drain plug is believed to be the same as the transfer case drain plug. [t1123]
+- [Partial] If a dedicated drain plug is unavailable, scavenging from a J/Y transfer case may be necessary. [t1123]
 
 ## Diagrams (links only)
 
 - http://i.ebayimg.com/00/s/MjY0WDMzNg==/$(KGrHqF,!osE9dH8uIEKBPkutGgz9Q~~60_35.JPG [t2226]
 - http://i.ebayimg.com/00/s/NjAwWDYwMA==/z/MXoAAOxykVNRxAaG/$T2eC16J,!yEE9s5jDZckBR)!,Gf-o!~~60_35.JPG [t2226]
+- [Partial] http://parts.nissanusa.com/nissanpa...eid=14&groupid=F&sectionid=311&partcode=31100 [t1578]
 - http://www.carid.com/images/arb/transmission-drivetrain/pdf/arbrd135-installation-instructions.pdf [t1912]
-- http://www.trademotion.com/parts/2002/NISSAN/XTERRA/?siteid=214857&vehicleid=1388156&section=BODY HARDWARE&group=PILLARS, ROCKER & FLOOR&subgroup=INTERIOR TRIM&component=Scuff plate [t1665]
+- [Partial] http://www.makcotransmissionparts.com/TC-DA31L.html [t1578]
 - http://www.walcottcb.com/images/PL259-59-4_2.jpg [t2226]
-- https://imgur.com/DvFXmVU.jpg [t1665]
+- [Partial] https://imgur.com/DvFXmVU.jpg [t1665]
 
 ## Source attributions
 
-- **t1665**: Jack Stilts, "Scuff plate replacement - is this the part?", 2013-05-06. https://www.xterranation.org/index.php?threads/scuff-plate-replacement-is-this-the-part.3374/
-- **t1912**: Intender, "parts to install rear locker", 2014-06-13. https://www.xterranation.org/index.php?threads/parts-to-install-rear-locker.5509/
-- **t2226**: Cruecible, "CB Installation Questions", 2014-07-07. https://www.xterranation.org/index.php?threads/cb-installation-questions.5632/
+- **t1075**: "Door hinge pins", 2024-10-01. https://www.xterranation.org/index.php?threads/door-hinge-pins.11265/
+- **t1093**: "Oxygen Sensor Question", 2026-02-08. https://www.xterranation.org/index.php?threads/oxygen-sensor-question.11491/
+- **t1123**: triangles, "Manual transmission drain plug, Where to buy?", 2023-08-03. https://www.xterranation.org/index.php?threads/manual-transmission-drain-plug-where-to-buy.11004/
+- **t1502**: "o2 sensor removal", 2013-11-04. https://www.xterranation.org/index.php?threads/o2-sensor-removal.4332/
+- **t1574**: "Auto hubs?", 2014-11-13. https://www.xterranation.org/index.php?threads/auto-hubs.6130/
+- **t1578**: Nissan3161, "Torque converter question", 2016-02-07. https://www.xterranation.org/index.php?threads/torque-converter-question.7499/
+- **t1665**: "Scuff plate replacement - is this the part?", 2013-05-06. https://www.xterranation.org/index.php?threads/scuff-plate-replacement-is-this-the-part.3374/
+- **t1799**: "Stereo wiring", 2016-09-06. https://www.xterranation.org/index.php?threads/stereo-wiring.7776/
+- **t1908**: "Crazy Noise from Lokked Front?", 2014-08-18. https://www.xterranation.org/index.php?threads/crazy-noise-from-lokked-front.5809/
+- **t1912**: "parts to install rear locker", 2014-06-13. https://www.xterranation.org/index.php?threads/parts-to-install-rear-locker.5509/
+- **t2073**: "Precision U-joint", 2012-08-13. https://www.xterranation.org/index.php?threads/precision-u-joint.2114/
+- **t2108**: "Addition Fuse Box", 2013-03-16. https://www.xterranation.org/index.php?threads/addition-fuse-box.3126/
+- **t2150**: "Radiator grommets?!  The little rubber things on the mounts", 2014-08-12. https://www.xterranation.org/index.php?threads/radiator-grommets-the-little-rubber-things-on-the-mounts.5781/
+- **t2206**: "3 leaf AAL question", 2015-04-28. https://www.xterranation.org/index.php?threads/3-leaf-aal-question.6804/
+- **t2226**: "CB Installation Questions", 2014-07-07. https://www.xterranation.org/index.php?threads/cb-installation-questions.5632/
+- **t2245**: xterror04, "DepHep Molle Panels from XERRA PERFORMANCE", 2014-10-16. https://www.xterranation.org/index.php?threads/dephep-molle-panels-from-xerra-performance.6036/
+- **t2316**: "Should i get new UCAs", 2014-10-16. https://www.xterranation.org/index.php?threads/should-i-get-new-ucas.6035/
+- **t2331**: "new headunit help--RF system with amp-- 04 sc/se", 2014-04-21. https://www.xterranation.org/index.php?threads/new-headunit-help-rf-system-with-amp-04-sc-se.5188/
 

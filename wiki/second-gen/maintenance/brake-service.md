@@ -5,7 +5,8 @@ title: Brake pads and rotors
 generation: second-gen
 category: maintenance
 applies_to:
-  years: []
+  years:
+  - 2011
   trims: []
   engine: []
   drivetrain: []
@@ -18,14 +19,15 @@ parts:
   oem_part_no: ''
 sources:
 - t216
+- t551
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -41,6 +43,8 @@ verification:
 ## Summary
 
 [Partial] Remove the caliper and take apart the assembly using Napa Sil-Glyde lubricant. [t216]
+
+[Partial] Pull brake components for inspection, then clean brake pads and slides to remove surface rust formed while sitting. [t551]
 
 ## Procedure
 
@@ -58,8 +62,10 @@ _Procedure reported by [t216]._
 ## Tips & gotchas
 
 - Use Napa brand Sil-Glyde instead of Permatex to avoid causing rubber boots to swell. [t216]
+- Moisture in the air can cause small amounts of rust to form on rotors overnight. [t551]
 
 ## Source attributions
 
-- **t216**: Sturmovik, "Brake Calipers recommendation ?", 2021-12-04. https://www.xterranation.org/index.php?threads/brake-calipers-recommendation.10407/
+- **t216**: "Brake Calipers recommendation ?", 2021-12-04. https://www.xterranation.org/index.php?threads/brake-calipers-recommendation.10407/
+- **t551**: "Slow roll squeak from front upon first movement in morning. 2011 Pro4X.", 2021-11-09. https://www.xterranation.org/index.php?threads/slow-roll-squeak-from-front-upon-first-movement-in-morning-2011-pro4x.10363/
 

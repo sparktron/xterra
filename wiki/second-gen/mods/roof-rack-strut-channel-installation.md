@@ -83,5 +83,5 @@ _Procedure reported by [t271]._
 
 ## Source attributions
 
-- **t271**: outback97, "How To - Strut Channel Cross Bars / Roof Rack", 2019-09-25. https://www.xterranation.org/index.php?threads/how-to-strut-channel-cross-bars-roof-rack.9099/
+- **t271**: "How To - Strut Channel Cross Bars / Roof Rack", 2019-09-25. https://www.xterranation.org/index.php?threads/how-to-strut-channel-cross-bars-roof-rack.9099/
 

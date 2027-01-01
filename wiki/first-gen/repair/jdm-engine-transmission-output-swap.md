@@ -57,5 +57,5 @@ _Procedure reported by [t1094]._
 
 ## Source attributions
 
-- **t1094**: OnceBitten, "JDM Engine SWAP", 2015-12-04. https://www.xterranation.org/index.php?threads/jdm-engine-swap.7368/
+- **t1094**: "JDM Engine SWAP", 2015-12-04. https://www.xterranation.org/index.php?threads/jdm-engine-swap.7368/
 

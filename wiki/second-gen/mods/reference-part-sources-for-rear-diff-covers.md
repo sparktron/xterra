@@ -6,8 +6,7 @@ generation: second-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - C200
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -34,7 +33,6 @@ verification:
   reviewed_items: 0
   partial_items: 5
   partial_fields:
-  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -71,10 +69,10 @@ _Procedure reported by [t411]._
 
 ## Diagrams (links only)
 
-- [image: http://i1073.photobucket.com/albums/w386/sscwickidoffroad/null_zpsae141fab.jpg] [t411]
-- [image: http://i87.photobucket.com/albums/k155/dsmboy1991/003-1.jpg] [t411]
+- http://i1073.photobucket.com/albums/w386/sscwickidoffroad/null_zpsae141fab.jpg [t411]
+- http://i87.photobucket.com/albums/k155/dsmboy1991/003-1.jpg [t411]
 
 ## Source attributions
 
-- **t411**: Macland, "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
+- **t411**: "Rear Diff Covers", 2014-05-14. https://www.xterranation.org/index.php?threads/rear-diff-covers.5338/
 

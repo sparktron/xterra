@@ -5,10 +5,8 @@ title: Integrating Driver Side Rocker Switch for Lightbar Control
 generation: second-gen
 category: mods
 applies_to:
-  years:
-  - 2010
-  trims:
-  - X
+  years: []
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -22,11 +20,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->

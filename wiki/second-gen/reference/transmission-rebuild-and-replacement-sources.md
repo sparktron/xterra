@@ -52,5 +52,5 @@ _Procedure reported by [t23]._
 
 ## Source attributions
 
-- **t23**: xmedicG, "Radiator/Trans Issues ... Collection of Salient Threads", 2010-11-08. https://www.thenewx.org/threads/radiator-trans-issues-collection-of-salient-threads.36132/
+- **t23**: "Radiator/Trans Issues ... Collection of Salient Threads", 2010-11-08. https://www.thenewx.org/threads/radiator-trans-issues-collection-of-salient-threads.36132/
 

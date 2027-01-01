@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -25,7 +24,6 @@ verification:
   reviewed_items: 0
   partial_items: 1
   partial_fields:
-  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
   withheld_items: 1
@@ -50,5 +48,5 @@ verification:
 
 ## Source attributions
 
-- **t525**: TerryD, "Driveshafts, Yokes, Flanges, Ect (thinking Outloud)", 2020-08-17. https://www.xterranation.org/index.php?threads/driveshafts-yokes-flanges-ect-thinking-outloud.9644/
+- **t525**: "Driveshafts, Yokes, Flanges, Ect (thinking Outloud)", 2020-08-17. https://www.xterranation.org/index.php?threads/driveshafts-yokes-flanges-ect-thinking-outloud.9644/
 

@@ -34,10 +34,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 8
+  partial_items: 14
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -93,20 +93,18 @@ _Procedure reported by [t267]. Photos of this job are in the source: <https://ww
 
 ## Specifications
 
-- **LED Bulb Type**: T10 W5W 194 168 [t267] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **License Plate Kit Part Number**: 00007153 [t267] ([Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Diagrams (links only)
 
-- https://i.imgur.com/06xGiOz.jpg?2 [t267]
-- https://i.imgur.com/1gWATkL.jpg?1 [t267]
-- https://i.imgur.com/C5ToCy3.jpg?1 [t267]
-- https://i.imgur.com/fJwe8hv.jpg?1 [t267]
-- https://i.imgur.com/okHiAiS.jpg?1 [t267]
-- https://i.imgur.com/xr9o75q.jpg?1 [t267]
-- https://i.imgur.com/zuVIeez.jpg?1 [t267]
+- [Partial] https://i.imgur.com/06xGiOz.jpg?2 [t267]
+- [Partial] https://i.imgur.com/1gWATkL.jpg?1 [t267]
+- [Partial] https://i.imgur.com/C5ToCy3.jpg?1 [t267]
+- [Partial] https://i.imgur.com/fJwe8hv.jpg?1 [t267]
+- [Partial] https://i.imgur.com/okHiAiS.jpg?1 [t267]
+- [Partial] https://i.imgur.com/xr9o75q.jpg?1 [t267]
+- [Partial] https://i.imgur.com/zuVIeez.jpg?1 [t267]
 
 ## Source attributions
 

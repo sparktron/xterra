@@ -13,17 +13,21 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: Tires
+  oem_part_no: ''
 sources:
+- t149
+- t2938
 - t3096
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 10
+  withheld_items: 18
   pending_safety_values: 0
 ---
 -->
@@ -36,18 +40,39 @@ verification:
 
 ## Summary
 
-_No verified summary yet._
+[Partial] A comprehensive service session covering wiper replacement, air and cabin filter service, brake system overhaul, fluid changes, and tire rotation to restore vehicle condition. [t2938]
 
-## Specifications
+## Symptoms / When you need this
 
-- **Front diff interval**: 30K [t3096] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Rear diff interval**: 30K [t3096] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Transfer case interval**: 40k [t3096] ([Unverified] single report)
-  - Comparison: owner-reported value.
+- [Partial] Installation of suspension lift components requiring geometry adjustment [t149]
+
+## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Install Trico beam wiper blades on the front windshield.
+2. Replace the rear wiper blade.
+3. Clean the dry flow air filter element.
+4. Replace the cabin filters and secure the filter door with a zip tie if the original clip is broken.
+5. Perform brake fluid flush and fill.
+6. Install new rear rotors and brake pads.
+7. Change synthetic engine oil.
+8. Rotate tires.
+
+_Procedure reported by [t2938]._
+
+## Parts
+
+- Tires [t149]
+
+## Tips & gotchas
+
+- Use a zip tie to secure the cabin filter door if the original retaining clip fails. [t2938]
+- [Partial] Consult alignment shops with specific experience in lifted trucks for optimal settings. [t149]
 
 ## Source attributions
 
-- **t3096**: rolling rock, "change intervals", 2014-03-13. https://www.xterranation.org/index.php?threads/change-intervals.4956/
+- **t149**: "Camber bolts 2011 P4X", 2023-09-13. https://www.xterranation.org/index.php?threads/camber-bolts-2011-p4x.11025/
+- **t2938**: rolling rock, "Xterra got some maintenance", 2018-01-20. https://www.xterranation.org/index.php?threads/xterra-got-some-maintenance.8312/
+- **t3096**: "change intervals", 2014-03-13. https://www.xterranation.org/index.php?threads/change-intervals.4956/
 

@@ -56,5 +56,5 @@ _Procedure reported by [t297]._
 
 ## Source attributions
 
-- **t297**: xterradad, "Vdc and slip light", 2012-08-29. https://www.xterranation.org/index.php?threads/vdc-and-slip-light.2172/
+- **t297**: "Vdc and slip light", 2012-08-29. https://www.xterranation.org/index.php?threads/vdc-and-slip-light.2172/
 

@@ -25,7 +25,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -48,10 +48,8 @@ verification:
 
 - **Beam pattern**: 160° MAX [t2218] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Diode count**: 3 diodes (one at end, two opposite on side) [t2218] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 
-- **t2218**: Prime, "Dash illumination. LED swap and color change.", 2014-10-21. https://www.xterranation.org/index.php?threads/dash-illumination-led-swap-and-color-change.6051/
+- **t2218**: "Dash illumination. LED swap and color change.", 2014-10-21. https://www.xterranation.org/index.php?threads/dash-illumination-led-swap-and-color-change.6051/
 

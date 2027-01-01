@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
@@ -49,9 +49,9 @@ Push LCA down to align grooved portion then install bolt ensuring end faces forw
 
 ## Diagrams (links only)
 
-- https://www.xterranation.org/data/attachments/4/4473-8adeeac19a060d153450919a33784f69.jpg [t856]
+- [Partial] https://www.xterranation.org/data/attachments/4/4473-8adeeac19a060d153450919a33784f69.jpg [t856]
 
 ## Source attributions
 
-- **t856**: Rook, "How-to: Siezed Cam Bolt (and LCA) Removal and Reinstallation", 2012-03-14. https://www.xterranation.org/index.php?threads/how-to-siezed-cam-bolt-and-lca-removal-and-reinstallation.1214/
+- **t856**: maillet282, "How-to: Siezed Cam Bolt (and LCA) Removal and Reinstallation", 2012-03-14. https://www.xterranation.org/index.php?threads/how-to-siezed-cam-bolt-and-lca-removal-and-reinstallation.1214/
 

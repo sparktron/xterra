@@ -5,8 +5,7 @@ title: M205 transfer case ribbed cover design by year
 generation: second-gen
 category: reference
 applies_to:
-  years:
-  - 2008
+  years: []
   trims: []
   engine: []
   drivetrain: []
@@ -26,7 +25,7 @@ verification:
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -43,5 +42,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t263**: obi_krash, "M205 Sourcing", 2016-06-10. https://www.xterranation.org/index.php?threads/m205-sourcing.7672/
+- **t263**: "M205 Sourcing", 2016-06-10. https://www.xterranation.org/index.php?threads/m205-sourcing.7672/
 

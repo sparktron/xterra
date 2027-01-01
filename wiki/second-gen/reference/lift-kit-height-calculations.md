@@ -50,5 +50,5 @@ _Procedure reported by [t423]._
 
 ## Source attributions
 
-- **t423**: Southpaw, "Very early take on my new setup", 2017-09-28. https://www.xterranation.org/index.php?threads/very-early-take-on-my-new-setup.8231/
+- **t423**: "Very early take on my new setup", 2017-09-28. https://www.xterranation.org/index.php?threads/very-early-take-on-my-new-setup.8231/
 

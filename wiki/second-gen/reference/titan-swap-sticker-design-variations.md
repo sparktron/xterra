@@ -40,5 +40,5 @@ verification:
 
 ## Source attributions
 
-- **t463**: Oz_X, "Titan Swap Sticker", 2012-05-14. https://www.xterranation.org/index.php?threads/titan-swap-sticker.1585/
+- **t463**: "Titan Swap Sticker", 2012-05-14. https://www.xterranation.org/index.php?threads/titan-swap-sticker.1585/
 

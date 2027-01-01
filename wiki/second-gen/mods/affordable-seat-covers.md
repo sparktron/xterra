@@ -13,10 +13,7 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts:
-- name: Universal PU Leather Breathable Car Interior Seat Cover Cushion Pad Front
-    Cover
-  oem_part_no: ''
+parts: []
 sources:
 - t233
 confidence: '[Unverified]'
@@ -26,7 +23,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -49,10 +46,6 @@ verification:
 
 _Procedure reported by [t233]._
 
-## Parts
-
-- Universal PU Leather Breathable Car Interior Seat Cover Cushion Pad Front Cover [t233]
-
 ## Tips & gotchas
 
 - [Partial] Look for options with extra openings to accommodate side airbags or adjusters if the vehicle has them. [t233]
@@ -63,5 +56,5 @@ _Procedure reported by [t233]._
 
 ## Source attributions
 
-- **t233**: jgillaspy, "Affordable seat covers", 2021-10-03. https://www.xterranation.org/index.php?threads/affordable-seat-covers.10292/
+- **t233**: "Affordable seat covers", 2021-10-03. https://www.xterranation.org/index.php?threads/affordable-seat-covers.10292/
 

@@ -22,8 +22,8 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 0
+  reviewed_items: 1
+  partial_items: 2
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
@@ -44,10 +44,10 @@ Identify the transfer case model as TX-15 for Gen II vehicles. [t803]
 
 ## Diagrams (links only)
 
-- http://www.courtesyparts.com/images/n50/n50_331-2.gif [t803]
-- http://www.infinitispares.ru/el_spare/series_MD151_num_26/category_PG1478.htm [t803]
+- [Partial] http://www.courtesyparts.com/images/n50/n50_331-2.gif [t803]
+- [Partial] http://www.infinitispares.ru/el_spare/series_MD151_num_26/category_PG1478.htm [t803]
 
 ## Source attributions
 
-- **t803**: gorillamel, "Gen I t-case vs. Gen II t-case", 2013-09-13. https://www.xterranation.org/index.php?threads/gen-i-t-case-vs-gen-ii-t-case.4074/
+- **t803**: "Gen I t-case vs. Gen II t-case", 2013-09-13. https://www.xterranation.org/index.php?threads/gen-i-t-case-vs-gen-ii-t-case.4074/
 

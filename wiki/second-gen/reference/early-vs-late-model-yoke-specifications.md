@@ -7,8 +7,7 @@ category: reference
 applies_to:
   years:
   - 2005
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -49,5 +48,5 @@ Early Titans use 1350 yokes that may appear unlabeled. [t525]
 
 ## Source attributions
 
-- **t525**: TerryD, "Driveshafts, Yokes, Flanges, Ect (thinking Outloud)", 2020-08-17. https://www.xterranation.org/index.php?threads/driveshafts-yokes-flanges-ect-thinking-outloud.9644/
+- **t525**: "Driveshafts, Yokes, Flanges, Ect (thinking Outloud)", 2020-08-17. https://www.xterranation.org/index.php?threads/driveshafts-yokes-flanges-ect-thinking-outloud.9644/
 

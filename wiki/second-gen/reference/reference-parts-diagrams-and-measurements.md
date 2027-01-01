@@ -20,7 +20,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 0
+  partial_items: 7
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -32,21 +32,23 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
+> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
+
 ## Summary
 
 _No verified summary yet._
 
 ## Diagrams (links only)
 
-- http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_17-51-30_914.jpg [t730]
-- http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_17-51-45_918.jpg [t730]
-- http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_17-52-03_733.jpg [t730]
-- http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_17-52-24_655.jpg [t730]
-- http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_17-52-44_494.jpg [t730]
-- http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_17-53-02_686.jpg [t730]
-- http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_18-44-48_154.jpg [t730]
+- [Partial] http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_17-51-30_914.jpg [t730]
+- [Partial] http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_17-51-45_918.jpg [t730]
+- [Partial] http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_17-52-03_733.jpg [t730]
+- [Partial] http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_17-52-24_655.jpg [t730]
+- [Partial] http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_17-52-44_494.jpg [t730]
+- [Partial] http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_17-53-02_686.jpg [t730]
+- [Partial] http://i573.photobucket.com/albums/ss176/ryandavenportzj/2012-03-19_18-44-48_154.jpg [t730]
 
 ## Source attributions
 
-- **t730**: ryandavenport, "Slider Detail Thread for Noxious007", 2012-03-19. https://www.xterranation.org/index.php?threads/slider-detail-thread-for-noxious007.1256/
+- **t730**: "Slider Detail Thread for Noxious007", 2012-03-19. https://www.xterranation.org/index.php?threads/slider-detail-thread-for-noxious007.1256/
 

@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 3
+  partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -57,10 +57,9 @@ _Procedure reported by [t13]._
 
 ## Diagrams (links only)
 
-- [image: http://www.nordstromsauto.com/CARPHOTOS/3/PG2257-3.jpg] [t13]
-- [image: http://www.sengpielaudio.com/FormulaWheelElectronics.gif] [t13]
+- [Partial] http://www.sengpielaudio.com/FormulaWheelElectronics.gif [t13]
 
 ## Source attributions
 
-- **t13**: Oz, "Calculating Amperage", 2007-10-27. https://www.thenewx.org/threads/calculating-amperage.24648/
+- **t13**: "Calculating Amperage", 2007-10-27. https://www.thenewx.org/threads/calculating-amperage.24648/
 

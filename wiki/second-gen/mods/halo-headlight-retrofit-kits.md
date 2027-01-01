@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -54,10 +54,9 @@ _Procedure reported by [t1036]._
 
 ## Diagrams (links only)
 
-- http://www.automotivelightstore.com/xterra.aspx [t1036]
-- https://www.superbrightleds.com/cat/led-headlight-accent-lights/ [t1036]
+- [Partial] http://www.automotivelightstore.com/xterra.aspx [t1036]
 
 ## Source attributions
 
-- **t1036**: RioDeColumbia, "Halo headlights", 2014-10-14. https://www.xterranation.org/index.php?threads/halo-headlights.6026/
+- **t1036**: "Halo headlights", 2014-10-14. https://www.xterranation.org/index.php?threads/halo-headlights.6026/
 

@@ -24,7 +24,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 1
@@ -54,9 +54,9 @@ verification:
 
 ## Diagrams (links only)
 
-- http://i142.photobucket.com/albums/r88/rangerguru/photo1.jpg [t441]
+- [Partial] http://i142.photobucket.com/albums/r88/rangerguru/photo1.jpg [t441]
 
 ## Source attributions
 
-- **t441**: Rangerguru, "GPS Docking Station", 2012-07-08. https://www.xterranation.org/index.php?threads/gps-docking-station.1942/
+- **t441**: "GPS Docking Station", 2012-07-08. https://www.xterranation.org/index.php?threads/gps-docking-station.1942/
 

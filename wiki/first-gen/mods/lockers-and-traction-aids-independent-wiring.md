@@ -6,8 +6,7 @@ generation: first-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - H233b
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -24,7 +23,7 @@ verification:
   partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -50,5 +49,5 @@ _Procedure reported by [t1240]._
 
 ## Source attributions
 
-- **t1240**: Bklyn.X, "Locked & locked?", 2018-10-13. https://www.xterranation.org/index.php?threads/locked-locked.8581/
+- **t1240**: "Locked & locked?", 2018-10-13. https://www.xterranation.org/index.php?threads/locked-locked.8581/
 

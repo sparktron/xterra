@@ -6,7 +6,10 @@ generation: first-gen
 category: maintenance
 applies_to:
   years:
+  - 2000
+  - 2001
   - 2002
+  - 2004
   trims: []
   engine: []
   drivetrain: []
@@ -18,23 +21,38 @@ tools:
 - 9-inch extension
 - Universal joint (u-joint)
 - Extensions
-parts: []
+- 12-inch extension
+- U-joint
+- 9-inch extension
+- Ratchet
+- Blowgun with long tube
+parts:
+- name: Distributor cap and rotor
+  oem_part_no: ''
+- name: Spark plugs and wires
+  oem_part_no: ''
 sources:
+- t1301
+- t1534
 - t1689
+- t1706
 - t2265
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 7
-  partial_fields: []
+  partial_items: 17
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
 
 # Spark plugs and wires
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -43,6 +61,18 @@ verification:
 [Partial] Clean spark plug holes with compressed air and consider NGK Iridium plugs. [t1689]
 
 [Partial] Remove spark plug wire from cylinder #6, attach a universal joint extension to your socket tool. [t2265]
+
+[Partial] Replace the distributor cap and rotor, check spark plugs and wires, and verify 1mm vertical distributor shaft play. [t1301]
+
+[Partial] Accessing cylinder 6 spark plug with extensions and U-joint involves using a ratchet, blowgun, and deflating front tires while cleaning debris. [t1706]
+
+[Partial] Assess spark plug #6 accessibility during pre-purchase inspection by verifying its condition, assuming it has not been changed previously. [t1534]
+
+## Symptoms / When you need this
+
+- Engine misfire [t1301]
+- [Partial] Rough idle [t1301]
+- Difficulty accessing the rear spark plug on cylinder 6 [t1706]
 
 ## Procedure
 
@@ -55,6 +85,8 @@ _Procedure reported by [t2265]._
 
 <details><summary>Alternate procedure [t1689] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Clean out the spark plug holes with compressed air to prevent debris from entering the cylinder.
 
 </details>
@@ -65,6 +97,21 @@ _Procedure reported by [t2265]._
 - 9-inch extension [t1689]
 - Universal joint (u-joint) [t2265]
 - Extensions [t2265]
+- 12-inch extension [t1706]
+- U-joint [t1706]
+- [Partial] 9-inch extension [t1706]
+- Ratchet [t1706]
+- Blowgun with long tube [t1706]
+
+## Parts
+
+- [Partial] Distributor cap and rotor [t1301]
+- [Partial] Spark plugs and wires [t1301]
+
+## Specifications
+
+- **Distributor shaft play (vertical)**: 1mm [t1301] ([Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -72,6 +119,11 @@ _Procedure reported by [t2265]._
 - Consider using NGK Iridium plugs for longevity. [t1689]
 - [Partial] Use extensions of 6 and 9 inches if needed. [t2265]
 - [Partial] This method avoids removing the intake manifold. [t2265]
+- Early Xterra models are known for distributor failure. [t1301]
+- [Partial] A tune-up including plugs, wires, cap, and rotor is a recommended starting point for ignition issues. [t1301]
+- Start with cylinder 6 to build muscle memory before moving to easier cylinders. [t1706]
+- Deflate front tires significantly to improve reach for the rear engine area. [t1706]
+- Spark plug #6 is located in an awkward position that often causes issues during removal. [t1534]
 
 ## Common mistakes
 
@@ -79,10 +131,13 @@ _Procedure reported by [t2265]._
 
 ## Diagrams (links only)
 
-- http://i1303.photobucket.com/albums/ag160/JackStilts/6THPLUG_zps13ae2c89.jpg [t2265]
+- [Partial] http://i1303.photobucket.com/albums/ag160/JackStilts/6THPLUG_zps13ae2c89.jpg [t2265]
 
 ## Source attributions
 
-- **t1689**: domindart, "what tools are needed to replace that rear sparkplug ??", 2017-09-04. https://www.xterranation.org/index.php?threads/what-tools-are-needed-to-replace-that-rear-sparkplug.8217/
-- **t2265**: FFPEAVES, "Spark plugs change .. Need help", 2014-04-28. https://www.xterranation.org/index.php?threads/spark-plugs-change-need-help.5218/
+- **t1301**: "What's missing??", 2013-11-01. https://www.xterranation.org/index.php?threads/whats-missing.4311/
+- **t1534**: "04 prebuy inspection questions", 2019-06-04. https://www.xterranation.org/index.php?threads/04-prebuy-inspection-questions.8775/
+- **t1689**: "what tools are needed to replace that rear sparkplug ??", 2017-09-04. https://www.xterranation.org/index.php?threads/what-tools-are-needed-to-replace-that-rear-sparkplug.8217/
+- **t1706**: "Spark Plugs", 2017-01-13. https://www.xterranation.org/index.php?threads/spark-plugs.7971/
+- **t2265**: "Spark plugs change .. Need help", 2014-04-28. https://www.xterranation.org/index.php?threads/spark-plugs-change-need-help.5218/
 

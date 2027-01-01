@@ -21,11 +21,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 2
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -51,13 +51,7 @@ _Procedure reported by [t248]._
 
 ## Specifications
 
-- **(12) M205 Halfshaft Flange bolts/nuts**: #39606-17V0A [t248] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **(2) new 32mm halfaxle/hub nuts**: #40262-A60001 [t248] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **(3) 19mm Diff/Frame Bolts (use new nuts for two)**: #54726-7S000 [t248] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **(8) 14mm front DS bolts/nuts**: #37120-4P00A [t248] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -67,5 +61,5 @@ _Procedure reported by [t248]._
 
 ## Source attributions
 
-- **t248**: metzican, "M205 Rebuild and Install", 2013-10-10. https://www.xterranation.org/index.php?threads/m205-rebuild-and-install.4197/
+- **t248**: "M205 Rebuild and Install", 2013-10-10. https://www.xterranation.org/index.php?threads/m205-rebuild-and-install.4197/
 

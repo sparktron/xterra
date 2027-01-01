@@ -6,8 +6,7 @@ generation: first-gen
 category: mods
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -31,12 +30,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 5
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 4
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -76,5 +74,5 @@ Disconnect parking brake cables, remove axle shafts with ABS sensors, replace in
 
 ## Source attributions
 
-- **t1134**: Prime, "Pathfinder Rear Disc Brake Swap", 2015-10-21. https://www.xterranation.org/index.php?threads/pathfinder-rear-disc-brake-swap.7284/
+- **t1134**: "Pathfinder Rear Disc Brake Swap", 2015-10-21. https://www.xterranation.org/index.php?threads/pathfinder-rear-disc-brake-swap.7284/
 

@@ -64,5 +64,5 @@ _Procedure reported by [t234]._
 
 ## Source attributions
 
-- **t234**: Snoopy13, "Fire extinguisher mount", 2018-04-26. https://www.xterranation.org/index.php?threads/fire-extinguisher-mount.8410/
+- **t234**: "Fire extinguisher mount", 2018-04-26. https://www.xterranation.org/index.php?threads/fire-extinguisher-mount.8410/
 

@@ -23,7 +23,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -55,9 +55,9 @@ verification:
 
 ## Diagrams (links only)
 
-- https://uploads.tapatalk-cdn.com/20170303/4993d9adad24584abea092e4eb58cb75.jpg [t2939]
+- [Partial] https://uploads.tapatalk-cdn.com/20170303/4993d9adad24584abea092e4eb58cb75.jpg [t2939]
 
 ## Source attributions
 
-- **t2939**: J Everett, "Rubber seal strip at the bottom of the roof rack wind fairing/air dam", 2017-03-01. https://www.xterranation.org/index.php?threads/rubber-seal-strip-at-the-bottom-of-the-roof-rack-wind-fairing-air-dam.8038/
+- **t2939**: "Rubber seal strip at the bottom of the roof rack wind fairing/air dam", 2017-03-01. https://www.xterranation.org/index.php?threads/rubber-seal-strip-at-the-bottom-of-the-roof-rack-wind-fairing-air-dam.8038/
 

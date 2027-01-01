@@ -21,8 +21,6 @@ parts:
   oem_part_no: ''
 - name: Swing arm hinge kit
   oem_part_no: ''
-- name: Washer and 1" bolt with locknut
-  oem_part_no: ''
 sources:
 - t199
 confidence: '[Unverified]'
@@ -32,7 +30,7 @@ verification:
   partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -67,7 +65,6 @@ _Procedure reported by [t199]._
 
 - Bushing with grease fitting [t199]
 - Swing arm hinge kit [t199]
-- Washer and 1" bolt with locknut [t199]
 
 ## Tips & gotchas
 
@@ -86,5 +83,5 @@ _Procedure reported by [t199]._
 
 ## Source attributions
 
-- **t199**: maillet282, "fixing Swing arm", 2018-01-26. https://www.xterranation.org/index.php?threads/fixing-swing-arm.8319/
+- **t199**: "fixing Swing arm", 2018-01-26. https://www.xterranation.org/index.php?threads/fixing-swing-arm.8319/
 

@@ -30,7 +30,7 @@ verification:
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -64,12 +64,7 @@ _Procedure reported by [t848]._
 - Check the wiring schematic to understand harness differences. [t848]
 - Verify compatibility of coolant and refrigerant line fittings between models. [t848]
 
-## Diagrams (links only)
-
-- http://s1262.photobucket.com/user/rhaas3/media/frontier climate control_zpsfokislmf.jpg.html [t848]
-- https://uploads.tapatalk-cdn.com/20170211/3ffd73d4fa1715160d1ce495003ef3a5.jpg [t848]
-
 ## Source attributions
 
-- **t848**: Rhaas, "Swap a Frontier climate controls into Xterra's?", 2017-02-07. https://www.xterranation.org/index.php?threads/swap-a-frontier-climate-controls-into-xterras.8001/
+- **t848**: "Swap a Frontier climate controls into Xterra's?", 2017-02-07. https://www.xterranation.org/index.php?threads/swap-a-frontier-climate-controls-into-xterras.8001/
 

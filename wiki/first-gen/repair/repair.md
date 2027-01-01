@@ -6,10 +6,10 @@ generation: first-gen
 category: repair
 applies_to:
   years: []
-  trims:
-  - 4WD
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4WD
 shared_platform: []
 difficulty: null
 est_time: null
@@ -22,8 +22,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 1
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -51,5 +50,5 @@ _Procedure reported by [t1131]._
 
 ## Source attributions
 
-- **t1131**: Halogen_03, "2002 swapping the open differential for a limited slip one.", 2021-03-29. https://www.xterranation.org/index.php?threads/2002-swapping-the-open-differential-for-a-limited-slip-one.9979/
+- **t1131**: "2002 swapping the open differential for a limited slip one.", 2021-03-29. https://www.xterranation.org/index.php?threads/2002-swapping-the-open-differential-for-a-limited-slip-one.9979/
 

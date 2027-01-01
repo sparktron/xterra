@@ -24,20 +24,22 @@ sources:
 - t1326
 - t1917
 - t2277
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 11
+  partial_items: 16
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 4
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
 
 # [reference] Fluids and capacities
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -69,11 +71,15 @@ _Procedure reported by [t1132]._
 
 <details><summary>Alternate procedure [t1326] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Drain the supercharger oil into a garage or shed to avoid strong odors.
 
 </details>
 
 <details><summary>Alternate procedure [t1917] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Consider expanding the pipe diameter to fit over existing muffler inlets if using a shop.
 
@@ -81,11 +87,15 @@ _Procedure reported by [t1132]._
 
 <details><summary>Alternate procedure [t1917] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Choose a pipe size one step up from stock for increased flow.
 
 </details>
 
 <details><summary>Alternate procedure [t1917] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Verify O2 sensor length compatibility if retaining sensors on a straight-piped setup.
 
@@ -114,14 +124,13 @@ _Procedure reported by [t1132]._
 
 ## Diagrams (links only)
 
-- http://www.fuelly.com/driver/ahefner/xterra [t2277]
-- https://lh5.googleusercontent.com/-aqLKLr6i_Fg/UCj9n9mFuGI/AAAAAAAAA7M/DKvfoWg_nRE/s640/mpg.JPG [t2277]
+- [Partial] https://lh5.googleusercontent.com/-aqLKLr6i_Fg/UCj9n9mFuGI/AAAAAAAAA7M/DKvfoWg_nRE/s640/mpg.JPG [t2277]
 
 ## Source attributions
 
-- **t1089**: KChurch86, "1st Gen. Exhaust options", 2012-01-15. https://www.xterranation.org/index.php?threads/1st-gen-exhaust-options.755/
-- **t1132**: Prime, "1st Gen Brake Upgrade Megathread", 2015-10-14. https://www.xterranation.org/index.php?threads/1st-gen-brake-upgrade-megathread.7270/
-- **t1326**: xEndlessfight503x, "Vg33e to Vg33er swap. Who has done it?", 2019-10-12. https://www.xterranation.org/index.php?threads/vg33e-to-vg33er-swap-who-has-done-it.9119/
-- **t1917**: Cameron23, "Straight Pipe... What do people need to know?", 2014-04-05. https://www.xterranation.org/index.php?threads/straight-pipe-what-do-people-need-to-know.5109/
-- **t2277**: drbandkgb, "Avg your mpg's", 2011-12-05. https://www.xterranation.org/index.php?threads/avg-your-mpgs.498/
+- **t1089**: "1st Gen. Exhaust options", 2012-01-15. https://www.xterranation.org/index.php?threads/1st-gen-exhaust-options.755/
+- **t1132**: "1st Gen Brake Upgrade Megathread", 2015-10-14. https://www.xterranation.org/index.php?threads/1st-gen-brake-upgrade-megathread.7270/
+- **t1326**: "Vg33e to Vg33er swap. Who has done it?", 2019-10-12. https://www.xterranation.org/index.php?threads/vg33e-to-vg33er-swap-who-has-done-it.9119/
+- **t1917**: "Straight Pipe... What do people need to know?", 2014-04-05. https://www.xterranation.org/index.php?threads/straight-pipe-what-do-people-need-to-know.5109/
+- **t2277**: "Avg your mpg's", 2011-12-05. https://www.xterranation.org/index.php?threads/avg-your-mpgs.498/
 

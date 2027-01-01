@@ -24,11 +24,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 10
+  reviewed_items: 1
+  partial_items: 11
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -59,6 +59,8 @@ Remove the rear sway bar links and secure or remove end brackets if they obstruc
 _Procedure reported by [t1260]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-remove-rear-sway-bar.2814/>_
 
 <details><summary>Alternate procedure [t1260] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Remove the rear sway bar links to detach the anti-roll bar from the chassis.
 2. Secure or remove the end brackets attached directly to the axle if they obstruct other parts.

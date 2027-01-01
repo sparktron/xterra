@@ -27,11 +27,9 @@ tools:
 - Reciprocating saw or hack saw
 - Cold chisel and hammer
 - Dead blow hammer or rubber mallet
-- 3/16" punch and hammer (or 3/16" drill bit)
 - Bench vise
 - Angle grinder
 - Hammer
-- 3/16" punch and hammer
 - Small hex wrench
 parts:
 - name: CV axle mounting bolts
@@ -51,11 +49,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 12
+  reviewed_items: 3
+  partial_items: 10
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
@@ -86,11 +84,9 @@ verification:
 - Reciprocating saw or hack saw [t2125]
 - Cold chisel and hammer [t2125]
 - Dead blow hammer or rubber mallet [t2125]
-- [Partial] 3/16" punch and hammer (or 3/16" drill bit) [t2125]
 - [Partial] Bench vise [t2125]
 - Angle grinder [t2125]
 - Hammer [t2125]
-- [Partial] 3/16" punch and hammer [t2125]
 - Small hex wrench [t2125]
 
 ## Parts

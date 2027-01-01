@@ -7,8 +7,7 @@ category: mods
 applies_to:
   years:
   - 2005
-  trims:
-  - Silver
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -27,8 +26,7 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 4
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0

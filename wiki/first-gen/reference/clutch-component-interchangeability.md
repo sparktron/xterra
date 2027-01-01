@@ -6,10 +6,10 @@ generation: first-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - 4x4
+  trims: []
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 4x4
 shared_platform: []
 difficulty: null
 est_time: null
@@ -22,10 +22,9 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 1
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -44,10 +43,6 @@ verification:
 
 - **Flywheel diameter**: Same as Z31 [t1997] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Input shaft compatibility**: Z31 spec [t1997] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Pilot bearing compatibility**: Z31 spec [t1997] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -55,5 +50,5 @@ verification:
 
 ## Source attributions
 
-- **t1997**: mantree, "Clutch change", 2016-07-02. https://www.xterranation.org/index.php?threads/clutch-change.7702/
+- **t1997**: "Clutch change", 2016-07-02. https://www.xterranation.org/index.php?threads/clutch-change.7702/
 

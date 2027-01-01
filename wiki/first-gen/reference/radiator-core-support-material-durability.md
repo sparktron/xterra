@@ -8,8 +8,7 @@ applies_to:
   years:
   - 2002
   - 2004
-  trims:
-  - NA
+  trims: []
   engine: []
   drivetrain: []
 shared_platform: []
@@ -24,7 +23,8 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 0
-  partial_fields: []
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
   withheld_items: 0
   pending_safety_values: 0
@@ -35,11 +35,13 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
+> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
+
 ## Summary
 
 _No verified summary yet._
 
 ## Source attributions
 
-- **t1720**: xterror04, "Replacement Radiator", 2016-05-30. https://www.xterranation.org/index.php?threads/replacement-radiator.7666/
+- **t1720**: "Replacement Radiator", 2016-05-30. https://www.xterranation.org/index.php?threads/replacement-radiator.7666/
 

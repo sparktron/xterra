@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -36,15 +36,7 @@ verification:
 
 ## Summary
 
-Choose between upgrading individual stock parts or installing a complete custom system. [t2303]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Choose between upgrading individual stock parts with heavy-duty versions or installing a complete custom system.
-
-_Procedure reported by [t2303]._
+_No verified summary yet._
 
 ## Tips & gotchas
 
@@ -53,5 +45,5 @@ _Procedure reported by [t2303]._
 
 ## Source attributions
 
-- **t2303**: 01XterraPhilly, "Steering upgrades to turn and handle 33s", 2015-02-13. https://www.xterranation.org/index.php?threads/steering-upgrades-to-turn-and-handle-33s.6496/
+- **t2303**: "Steering upgrades to turn and handle 33s", 2015-02-13. https://www.xterranation.org/index.php?threads/steering-upgrades-to-turn-and-handle-33s.6496/
 

@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -37,16 +37,6 @@ verification:
 ## Summary
 
 [Partial] Remove the heavy overload and shorter leaves from the topmost leaf to reduce stiffness. [t140]
-
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Identify the topmost leaf as number 1.
-2. Remove the heavy overload leaf (the thickest, straightest one) to reduce stiffness and prevent inversion under extreme load.
-3. Remove shorter leaves from the pack starting with #3 or #5 depending on desired ride height.
-
-_Procedure reported by [t140]._
 
 ## Specifications
 
@@ -64,5 +54,5 @@ _Procedure reported by [t140]._
 
 ## Source attributions
 
-- **t140**: xyoverland, "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
+- **t140**: "Ironman Leaf Springs", 2021-04-20. https://www.xterranation.org/index.php?threads/ironman-leaf-springs.10023/
 

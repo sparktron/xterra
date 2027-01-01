@@ -40,5 +40,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t80**: k12pilot, "07 X Fuel pump relay location.", 2025-01-31. https://www.xterranation.org/index.php?threads/07-x-fuel-pump-relay-location.11300/
+- **t80**: "07 X Fuel pump relay location.", 2025-01-31. https://www.xterranation.org/index.php?threads/07-x-fuel-pump-relay-location.11300/
 

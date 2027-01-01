@@ -44,5 +44,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1044**: Nesty, "Diy- 2wd to 4wd conversion (Pic Heavy)", 2013-10-04. https://www.xterranation.org/index.php?threads/diy-2wd-to-4wd-conversion-pic-heavy.4176/
+- **t1044**: "Diy- 2wd to 4wd conversion (Pic Heavy)", 2013-10-04. https://www.xterranation.org/index.php?threads/diy-2wd-to-4wd-conversion-pic-heavy.4176/
 

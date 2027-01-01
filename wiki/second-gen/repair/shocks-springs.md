@@ -5,7 +5,10 @@ title: Shocks, springs and bump stops
 generation: second-gen
 category: repair
 applies_to:
-  years: []
+  years:
+  - 2011
+  - 2013
+  - 2016
   trims: []
   engine: []
   drivetrain: []
@@ -13,21 +16,42 @@ shared_platform:
 - Frontier
 difficulty: null
 est_time: null
-tools: []
+tools:
+- Spring compressor
 parts:
 - name: Adjustable Shackle
   oem_part_no: ''
+- name: Bilstein 4600 shocks and struts
+  oem_part_no: ''
+- name: Front shocks with rubber lower bushings
+  oem_part_no: ''
+- name: Leaf spring isolator pads
+  oem_part_no: ''
+- name: Nisstec bump stops
+  oem_part_no: ''
+- name: Strut assemblies
+  oem_part_no: ''
+- name: Upper Control Arms (UCA)
+  oem_part_no: ''
 sources:
+- t137
+- t351
+- t496
+- t552
 - t559
+- t694
+- t1009
+- t1019
 - t1022
 confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
-  partial_fields: []
+  partial_items: 18
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 13
   pending_safety_values: 0
 ---
 -->
@@ -44,20 +68,95 @@ Install front upper control arm bushings or bump stops to cushion coil bucket co
 
 [Partial] Install adjustable shackles to level the rear suspension. [t559]
 
+[Partial] Addresses a snapped front coil spring identified during inspection as the source of abnormal exhaust sounds. Replacing strut assemblies resolves the suspension geometry issue. [t351]
+
+[Partial] Upgrades the rear suspension with Bilstein 5165 piggy-back shocks for improved ride quality. [t496]
+
+[Partial] Metal front shock lower bushings on lift kits lack rubber sleeves, causing noise, zero flex, and fitment issues with stock bottom mounts. [t1019]
+
+[Partial] Assesses whether standard-length bump stops are suitable when the upper control arm has a 3/4-inch gap at full droop to prevent ride quality issues. [t1009]
+
+[Partial] Replace leaking front struts and rear shocks with Bilstein 4600 units to fix steering shake. [t137]
+
+## Symptoms / When you need this
+
+- Exhaust sounds bad [t351]
+- [Partial] Rear suspension noises [t694]
+- Leaf pack shifting sounds [t694]
+- [Partial] Metal bushings on front shocks lack rubber sleeves causing potential noise and zero flex [t1019]
+- Lift kit shock metal bushings too wide for bottom mount [t1019]
+- Hole size mismatch between lift kit bushing and stock bolt [t1019]
+- Minor or occasional coil bind contact (CBC) [t1009]
+
 ## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Inspect the suspension visually for leaking struts.
+2. Replace the rear shocks with new units.
+3. Replace the front struts and coil springs with Bilstein 4600s.
+
+_Procedure reported by [t137]._
+
+<details><summary>Alternate procedure [t559] [Partial]</summary>
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install adjustable shackles to level the rear suspension.
 
-_Procedure reported by [t559]._
+</details>
+
+## Tools
+
+- Spring compressor [t1019]
 
 ## Parts
 
 - Adjustable Shackle: PRG or Nisstec brand recommended [t559]
+- [Partial] Bilstein 4600 shocks and struts [t137]
+- Front shocks with rubber lower bushings: Stock rubber bushings are not sold as separate replacement items by dealers or part shops [t1019]
+- [Partial] Leaf spring isolator pads: Replace when pads are long gone on Alcan leaf springs. [t694]
+- Nisstec bump stops [t1009]
+- [Partial] Strut assemblies: Replacement required for snapped coil spring. [t351]
+- Upper Control Arms, UCA: Potentially needed alongside strut replacement. [t351]
+
+## Specifications
+
+- **Nisstec bump stop length**: 2 1/4" inches [t1009] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Upper control arm gap at lowest point**: 3/4" inches [t1009] ([Unverified] single report)
+  - Comparison: owner-reported value.
+
+## Tips & gotchas
+
+- Pro-4X equipped vehicles use Bilstein shocks with unique valving that affects ride and handling compared to other trims. [t552]
+- Lift kits include longer Bilstein shocks designed for increased suspension travel; using stock-length shocks on a lifted vehicle can limit travel and cause poor ride quality or damage. [t552]
+- Check front body mounts for creaking issues. [t694]
+- [Partial] Verify that the noise is not originating from the vehicle body panels themselves. [t694]
+- [Partial] Metal bushings on coilovers provide zero deflection and have nothing to wear out [t1019]
+- Installing standard-length stops with a small gap may result in riding on the stops, which can negatively impact ride quality. [t1009]
+- [Partial] Shorter bump stop options should be sought if the existing gap is insufficient for standard lengths. [t1009]
+
+## Common mistakes
+
+- [Partial] Installing metal bushing shocks without checking width compatibility with the bottom mount and bolt hole size [t1019]
+
+## Diagrams (links only)
+
+- http://tapatalk.imageshack.com/v2/14/08/21/c10a8a94fa208c3679cd394fa3f33694.jpg [t1019]
+- [Partial] http://tapatalk.imageshack.com/v2/14/08/21/c31b21e3e4d9a2597f6465778763b135.jpg [t1019]
+- http://tapatalk.imageshack.com/v2/14/08/24/6f042fb8b17a9466ceee92d1c814e5a6.jpg [t1019]
+- http://tapatalk.imageshack.com/v2/14/08/24/7a0daac815fcaf55e0c0bc3509d80aa7.jpg [t1019]
 
 ## Source attributions
 
-- **t559**: TerryD, "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
-- **t1022**: 2011XTERROR, "2" spacer lift", 2014-07-25. https://www.xterranation.org/index.php?threads/2-spacer-lift.5711/
+- **t137**: "2013 Xterra Pro4x Auto Suspension Question", 2026-08-02. https://www.xterranation.org/index.php?threads/2013-xterra-pro4x-auto-suspension-question.11672/
+- **t351**: "2011 Pro4X xmas tree dash", 2021-08-29. https://www.xterranation.org/index.php?threads/2011-pro4x-xmas-tree-dash.10233/
+- **t496**: XterraPA, "Evolution Of The Beast", 2020-05-04. https://www.xterranation.org/index.php?threads/evolution-of-the-beast.9504/
+- **t552**: "Pro 4X shocks", 2021-09-16. https://www.xterranation.org/index.php?threads/pro-4x-shocks.10267/
+- **t559**: "Crabby's Mild Lift (ome Lift)", 2020-01-27. https://www.xterranation.org/index.php?threads/crabbys-mild-lift-ome-lift.9344/
+- **t694**: "Help Identifying Possible Suspension/steering Noises? (video)", 2020-08-31. https://www.xterranation.org/index.php?threads/help-identifying-possible-suspension-steering-noises-video.9669/
+- **t1009**: JeffPro4x, "Bump stop question", 2015-02-01. https://www.xterranation.org/index.php?threads/bump-stop-question.6448/
+- **t1019**: "Front bils with no bottom bushings?", 2014-08-21. https://www.xterranation.org/index.php?threads/front-bils-with-no-bottom-bushings.5822/
+- **t1022**: "2" spacer lift", 2014-07-25. https://www.xterranation.org/index.php?threads/2-spacer-lift.5711/
 

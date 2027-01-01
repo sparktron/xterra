@@ -21,11 +21,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 3
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -51,10 +51,9 @@ _Procedure reported by [t1024]._
 
 ## Diagrams (links only)
 
-- http://i1048.photobucket.com/albums/s372/ddmetz/2013-06-30185715_zpsf7658757.jpg [t1024]
-- http://www.rearviewsafety.com/picku...mera-system-backup-camera-trailer-rv-cam.html [t1024]
+- [Partial] http://i1048.photobucket.com/albums/s372/ddmetz/2013-06-30185715_zpsf7658757.jpg [t1024]
 
 ## Source attributions
 
-- **t1024**: TN4x4Xterra, "Rear View Camera Suggestions?", 2012-11-05. https://www.xterranation.org/index.php?threads/rear-view-camera-suggestions.2425/
+- **t1024**: "Rear View Camera Suggestions?", 2012-11-05. https://www.xterranation.org/index.php?threads/rear-view-camera-suggestions.2425/
 

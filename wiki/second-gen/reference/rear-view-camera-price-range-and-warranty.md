@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -36,7 +36,7 @@ verification:
 
 ## Summary
 
-Look for rear view camera systems priced between $100 and $300. [t1024]
+Rear view cameras costing anywhere from $100 to $300 performed about the same, with the warranty being the only difference the price made. [t1024]
 
 ## Procedure
 
@@ -48,5 +48,5 @@ _Procedure reported by [t1024]._
 
 ## Source attributions
 
-- **t1024**: TN4x4Xterra, "Rear View Camera Suggestions?", 2012-11-05. https://www.xterranation.org/index.php?threads/rear-view-camera-suggestions.2425/
+- **t1024**: "Rear View Camera Suggestions?", 2012-11-05. https://www.xterranation.org/index.php?threads/rear-view-camera-suggestions.2425/
 

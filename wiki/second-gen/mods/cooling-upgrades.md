@@ -18,19 +18,28 @@ parts:
   oem_part_no: ''
 - name: B&M Cooler
   oem_part_no: ''
+- name: Hayden kit
+  oem_part_no: ''
+- name: OTRATTW switch
+  oem_part_no: ''
+- name: Relay
+  oem_part_no: ''
+- name: Universal radiator fan
+  oem_part_no: ''
 - name: Z1 Transmission Cooler
   oem_part_no: ''
 sources:
 - t25
 - t98
+- t683
 confidence: community-consensus
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 7
+  partial_items: 9
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -47,6 +56,12 @@ Remove an existing secondary transmission cooler, install a larger B&M unit, the
 
 [Partial] Swap the stock auxiliary transmission cooler for a Z1 19-row stacked plate cooler and connect the return line using a 5/16-inch barbed connector. [t98]
 
+[Partial] Adds a secondary transmission cooler with an electric fan controlled by an in-cabin switch to improve cooling performance. [t683]
+
+## Symptoms / When you need this
+
+- [Partial] Need for additional transmission cooling capacity [t683]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -60,6 +75,10 @@ _Procedure reported by [t98]._
 
 - [Partial] 5/16-inch Barbed Connector: For the return line connection [t98]
 - B&M Cooler: Larger size from Summit Racing [t25]
+- Hayden kit [t683]
+- OTRATTW switch [t683]
+- Relay [t683]
+- Universal radiator fan [t683]
 - [Partial] Z1 Transmission Cooler: 19-row stacked plate design [t98]
 
 ## Tips & gotchas
@@ -67,9 +86,12 @@ _Procedure reported by [t98]._
 - [Partial] Mount a fan between the new cooler and the radiator. [t25]
 - [Partial] Attach the fan to the back side of the cooler so it sucks air through the core before pushing it into the radiator. [t25]
 - [Partial] Use a 5/16-inch barbed connector for the return line if it is easier than the stock method. [t98]
+- Ensure the fan blows towards the radiator and not the opposite direction when wiring. [t683]
+- Parts store coolers with attached auxiliary fans are often less expensive than pre-assembled kits from Summit Racing. [t683]
 
 ## Source attributions
 
-- **t25**: jeff_redx, "Thoughts and Observations on Engine and Auto Trans Cooling", 2008-12-28. https://www.thenewx.org/threads/thoughts-and-observations-on-engine-and-auto-trans-cooling.65980/
+- **t25**: Bliss_X, "Thoughts and Observations on Engine and Auto Trans Cooling", 2008-12-28. https://www.thenewx.org/threads/thoughts-and-observations-on-engine-and-auto-trans-cooling.65980/
 - **t98**: Brunnie, "Z1 Transmission Cooler Upgrade", 2026-05-04. https://www.xterranation.org/index.php?threads/z1-transmission-cooler-upgrade.11535/
+- **t683**: "External Trans Radiator fan question", 2014-08-06. https://www.xterranation.org/index.php?threads/external-trans-radiator-fan-question.5764/
 

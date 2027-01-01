@@ -21,10 +21,9 @@ verification:
   local_pass_required: true
   reviewed_items: 0
   partial_items: 0
-  partial_fields:
-  - applies_to
+  partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -33,13 +32,11 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
-> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
-
 ## Summary
 
 Install a V8 engine into the vehicle. [t2165]
 
 ## Source attributions
 
-- **t2165**: diablo3662, "motor swaps ?", 2015-04-27. https://www.xterranation.org/index.php?threads/motor-swaps.6794/
+- **t2165**: "motor swaps ?", 2015-04-27. https://www.xterranation.org/index.php?threads/motor-swaps.6794/
 

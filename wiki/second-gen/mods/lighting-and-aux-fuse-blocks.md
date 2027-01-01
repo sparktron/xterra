@@ -21,19 +21,21 @@ parts:
 sources:
 - t977
 - t1039
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 2
-  partial_items: 8
+  reviewed_items: 0
+  partial_items: 12
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 4
   pending_safety_values: 0
 ---
 -->
 
 # Lighting and Aux Fuse Blocks
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -60,6 +62,8 @@ _Procedure reported by [t1039]._
 
 <details><summary>Alternate procedure [t977] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Determine the total current draw for all lights to be installed.
 2. Select a wire gauge rated appropriately for that specific amperage.
 
@@ -70,25 +74,18 @@ _Procedure reported by [t1039]._
 - Daystar KU800 switch [t1039]
 - Wiring harness with diagram [t1039]
 
-## Specifications
-
-- **Main Fuse Size**: 80A (approximate) [t977] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Relay Size**: 2 x 30A relays [t977] (Claude-reviewed)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - Refer to the wiring diagram included in the harness pictures for connection details. [t1039]
 
 ## Diagrams (links only)
 
-- [image: http://i1166.photobucket.com/albums/q603/xterrapics/DSCN6030_zps2c48a4f4.jpg] [t977]
-- [image: http://i1166.photobucket.com/albums/q603/xterrapics/DSCN6031_zpsc5018a8c.jpg] [t977]
-- http://www.amazon.com/Road-Jeep-Light-Wiring-Harness/dp/B00D1CQVIY/ref=cm_cr_pr_product_top?ie=UTF8 [t1039]
+- [Partial] http://i1166.photobucket.com/albums/q603/xterrapics/DSCN6030_zps2c48a4f4.jpg [t977]
+- [Partial] http://i1166.photobucket.com/albums/q603/xterrapics/DSCN6031_zpsc5018a8c.jpg [t977]
+- [Partial] http://www.amazon.com/Road-Jeep-Light-Wiring-Harness/dp/B00D1CQVIY/ref=cm_cr_pr_product_top?ie=UTF8 [t1039]
 
 ## Source attributions
 
-- **t977**: Jlb377, "Roof Light Wiring", 2014-12-08. https://www.xterranation.org/index.php?threads/roof-light-wiring.6226/
+- **t977**: "Roof Light Wiring", 2014-12-08. https://www.xterranation.org/index.php?threads/roof-light-wiring.6226/
 - **t1039**: RioDeColumbia, "How to Install New Switch", 2014-09-05. https://www.xterranation.org/index.php?threads/how-to-install-new-switch.5888/
 

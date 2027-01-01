@@ -19,7 +19,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -36,7 +36,7 @@ verification:
 
 ## Summary
 
-Perform a cold start to check if the fan spins immediately and observe engagement. [t335]
+If the engine heats up at idle and low speed, listen on a cold morning start for whether the fan sounds like its clutch is engaged. [t335]
 
 ## Procedure
 
@@ -53,5 +53,5 @@ _Procedure reported by [t335]._
 
 ## Source attributions
 
-- **t335**: Ishmillion27, "Overheating", 2021-07-18. https://www.xterranation.org/index.php?threads/overheating.10179/
+- **t335**: "Overheating", 2021-07-18. https://www.xterranation.org/index.php?threads/overheating.10179/
 

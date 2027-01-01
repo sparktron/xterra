@@ -5,25 +5,35 @@ title: '[diagnostics] Fuse and relay maps'
 generation: second-gen
 category: diagnostics
 applies_to:
-  years: []
-  trims: []
+  years:
+  - 2005
+  - 2011
+  - 2012
+  - 2015
+  trims:
+  - S
   engine: []
   drivetrain: []
 shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts: []
+parts:
+- name: Fuse puller
+  oem_part_no: ''
 sources:
 - t11
+- t160
+- t844
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 1
-  partial_items: 3
-  partial_fields: []
+  partial_items: 9
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 4
+  withheld_items: 16
   pending_safety_values: 0
 ---
 -->
@@ -38,20 +48,51 @@ verification:
 
 [Partial] Locate the main inline fuse, ensure it is rated higher than downstream breakers, and connect a distribution box. [t11]
 
+[Partial] Open the Power Distribution Unit (PDU) in the engine bay's top left, inspect the lid diagram, and use a fuse puller to check fog light fuse F10. [t844]
+
+[Partial] Identifies the physical location of fuses numbered above 33 within the Intelligent Power Distribution Module (IPDM) situated at the rear of the glove box assembly. This procedure helps owners find specific fuses like #51 for backup lights that are not in the under-hood or front glove box sections. [t160]
+
+## Procedure
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. Open the Power Distribution Unit (PDU) located in the top left corner of the engine bay.
+2. Inspect the diagram printed on the inside of the PDU lid to identify fuse locations.
+3. Use a fuse puller found behind a panel in the lower glove box to remove and check fuse F10.
+
+_Procedure reported by [t844]._
+
+## Parts
+
+- Fuse puller [t844]
+
 ## Specifications
 
 - **Downstream circuit protection**: 30-AMP to 40-AMP [t11] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
+- **IPDM module label F21**: 51 [t160] ([Unverified] single report)
+  - Comparison: owner-reported value.
 - **Main battery fuse rating**: 60-AMPS [t11] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
+## Tips & gotchas
+
+- The PDU is a black box situated at the top left corner when viewing the engine. [t844]
+
 ## Diagrams (links only)
 
-- [image: http://farm4.static.flickr.com/3643/4563562269_e36b97b858_o.jpg] [t11]
-- [image: http://www.otrattw.com/breaker.jpg] [t11]
-- [image: http://www.sherco-auto.com/Merchant2/graphics/00000001/PCDB60X3.jpg] [t11]
+- [Partial] http://farm4.static.flickr.com/3643/4563562269_e36b97b858_o.jpg [t11]
+- http://www.otrattw.com/breaker.jpg [t11]
+- http://www.sherco-auto.com/Merchant2/graphics/00000001/PCDB60X3.jpg [t11]
+- https://fuse-box.info/wp-content/uploads/2019/07/Nissan-Xterra-N50-2005-2015_en1_10-fuse-box-diagram.jpg [t160]
+- https://fuse-box.info/wp-content/uploads/2019/07/Nissan-Xterra-N50-2005-2015_en_loc-fuse-box-location.jpg [t160]
+- https://lh3.googleusercontent.com/pw/AP1GczN-RKpJrjDIovdVgVZbbp-kTPNrv8O0CXGd-djCOQWIlWd2a0K9ciAObv7SNUUa4QPuAWMFPJHUWyekq_fuzMMjd-ldKSjV4KaJe7VseEF_Qjec9AymnZqL4bQKTStnkRlaCqATdStoGWv1CtCztT9h06hZd5aUVIaVqsejARcfdamlcf35q0wPGS1OMoGmjtWrRL63ek7s5KE2iH_O0NdwhjoK7iEy6v9k9tw6LSpS8HYffns2fkYZ5ZIBmgP_osooHB534guv-VasE1z-G7TLMz5nPM68OErIAqDNQGCGei9RPwV0hAz086EPKXS38BQAYMEWp92gUHGG51pZq6CJWbDN0E-2UwCEcpm2A8VrvO8OxTTzVVrFFaaOr5XykDVWLcRZ5Msv8v5gHBMr7GvNDehUz1ywUiSxPnTy2COpQhBEomYxyLV8SU40g67aXtkSEgEZD4J4o4qx6sJsgkhtlqvqq5SxUYphh-okdb3JqMzF0WBSp9OIIyKK4Sx5eZ2y6RCoKomFX6ii3hlgIaMjt3t4JFEDBHizNwiRT_dCmk4rSReAOsWimo79Mmj6OkNfPi0Qjn8BWIRI3b16MY7OYAHaTkEJ_e6ZQqieJkqjOG4uPRDO2E7e6BZqksayTUX7GalbLaTP5aEKJHnMdrHdoxKIL8I3MMv17h89zClLSHMjeD1zPkL3lOG8wuijkPVQWxzrjatH960rNL-K0phCvui2aElHhaj5niZNp_4kt6oW6luUi7ZKddNU_vpxZogysgffcBDB3f8XQ3ltMWgH3cIaHRFcILCkKRMSLIAI5OycdKpe0Uu9ByC8pBVLqdzVoEfjsH1xWDWBMT0Nqkaei58FHJM6oG3dBBxqI2qfsLdXDi2PXNhxJMMeJa_7ycmg-51J47FVgnUaO4Ai49n35OHdKep-WNAibiWKv24oaZhK1QijKn7Kd7VGstP4itY=w1104-h1460-s-no?authuser=0 [t160]
+- [Partial] https://static.wixstatic.com/media/7d7705_b5bf598a2f094ece9eb0a41f2264faec~mv2.jpeg/v1/fill/w_904,h_1204,al_c,q_85,usm_0.66_1.00_0.01/7d7705_b5bf598a2f094ece9eb0a41f2264faec~mv2.jpeg [t160]
+- [Partial] https://www.xterranation.org/data/attachments/3/3685-ff9459aecb8ee562f129c4477046d824.jpg [t844]
 
 ## Source attributions
 
-- **t11**: alkeli, "Wiring Explained: Relays, Fuses, Breakers and Lights (PIC HEAVY)", 2009-07-22. https://www.thenewx.org/threads/wiring-explained-relays-fuses-breakers-and-lights-pic-heavy.28282/
+- **t11**: "Wiring Explained: Relays, Fuses, Breakers and Lights (PIC HEAVY)", 2009-07-22. https://www.thenewx.org/threads/wiring-explained-relays-fuses-breakers-and-lights-pic-heavy.28282/
+- **t160**: "Where are high number fuses?", 2026-09-03. https://www.xterranation.org/index.php?threads/where-are-high-number-fuses.11718/
+- **t844**: "Need The Location Of Fog Light Fuse", 2017-06-19. https://www.xterranation.org/index.php?threads/need-the-location-of-fog-light-fuse.8150/
 

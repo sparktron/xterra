@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 1
+  partial_items: 2
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -47,16 +47,11 @@ Apply a silk-screened, two-color black and red decal to the vehicle exterior. [t
 
 _Procedure reported by [t463]._
 
-## Specifications
-
-- **Sticker construction type**: Silk-screened 2 color [t463] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Diagrams (links only)
 
-- http://www.semperx.com/images/gallery/TSsticker.jpg [t463]
+- [Partial] http://www.semperx.com/images/gallery/TSsticker.jpg [t463]
 
 ## Source attributions
 
-- **t463**: Oz_X, "Titan Swap Sticker", 2012-05-14. https://www.xterranation.org/index.php?threads/titan-swap-sticker.1585/
+- **t463**: "Titan Swap Sticker", 2012-05-14. https://www.xterranation.org/index.php?threads/titan-swap-sticker.1585/
 

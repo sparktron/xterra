@@ -23,19 +23,21 @@ parts:
 sources:
 - t95
 - t794
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 5
+  partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 1
-  withheld_items: 1
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
 
 # Rear differential fluid service and seal repair
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
@@ -44,8 +46,6 @@ verification:
 ## Summary
 
 [Partial] Pull the vent tube, fill with gear oil specified as 75/90 viscosity. [t794]
-
-[Unverified value] Drain the rear differential fluid, clean or replace plugs, then hand tighten before final torquing to 32 ft-lb. [t95]
 
 ## Procedure
 
@@ -57,6 +57,8 @@ verification:
 _Procedure reported by [t794]._
 
 <details><summary>Alternate procedure [t95] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Drain the rear differential fluid.
 2. [Partial] Clean or replace the drain plug and refill hole plugs.
@@ -72,8 +74,6 @@ _Procedure reported by [t794]._
 
 - **Drain and refill torque**: 32 ft-lb [t95] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Fluid type**: 75W-140 gear oil/diff lube [t95] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Gear oil viscosity**: 75/90 [t794] ([Unverified] single report)
   - Comparison: owner-reported value.
 
@@ -84,6 +84,6 @@ _Procedure reported by [t794]._
 
 ## Source attributions
 
-- **t95**: westslope, "Rear differential plugs and RTV gasket maker", 2023-06-16. https://www.xterranation.org/index.php?threads/rear-differential-plugs-and-rtv-gasket-maker.10963/
-- **t794**: Razzmaniac, "Rear Differential Whine", 2013-07-19. https://www.xterranation.org/index.php?threads/rear-differential-whine.3806/
+- **t95**: "Rear differential plugs and RTV gasket maker", 2023-06-16. https://www.xterranation.org/index.php?threads/rear-differential-plugs-and-rtv-gasket-maker.10963/
+- **t794**: "Rear Differential Whine", 2013-07-19. https://www.xterranation.org/index.php?threads/rear-differential-whine.3806/
 

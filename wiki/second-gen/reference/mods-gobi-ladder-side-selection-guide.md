@@ -20,10 +20,10 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -38,14 +38,6 @@ verification:
 
 Decide between passenger or driver side based on existing accessories. [t415]
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Decide between passenger or driver side based on existing accessories.
-
-_Procedure reported by [t415]._
-
 ## Tips & gotchas
 
 - Driver side is often occupied by tire carriers. [t415]
@@ -53,5 +45,5 @@ _Procedure reported by [t415]._
 
 ## Source attributions
 
-- **t415**: Jay Arr Ell, "Gobi Ladder or No Gobi Ladder", 2014-12-10. https://www.xterranation.org/index.php?threads/gobi-ladder-or-no-gobi-ladder.6236/
+- **t415**: "Gobi Ladder or No Gobi Ladder", 2014-12-10. https://www.xterranation.org/index.php?threads/gobi-ladder-or-no-gobi-ladder.6236/
 

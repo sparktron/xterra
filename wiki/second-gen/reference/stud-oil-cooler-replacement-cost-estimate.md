@@ -47,5 +47,5 @@ verification:
 
 ## Source attributions
 
-- **t91**: westslope, "Stud oil cooler:  replace or clean up the thread?  PROBLEM SOLVED", 2024-03-16. https://www.xterranation.org/index.php?threads/stud-oil-cooler-replace-or-clean-up-the-thread-problem-solved.11145/
+- **t91**: "Stud oil cooler:  replace or clean up the thread?  PROBLEM SOLVED", 2024-03-16. https://www.xterranation.org/index.php?threads/stud-oil-cooler-replace-or-clean-up-the-thread-problem-solved.11145/
 

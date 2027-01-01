@@ -64,10 +64,10 @@ _Procedure reported by [t1492]._
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/6/6182-7c22ca1696e722cc5ce0d90b6ca28fd0.jpg] [t1492]
-- [image: https://www.xterranation.org/data/attachments/6/6183-19656ce7928367977847c1558eabcf0a.jpg] [t1492]
+- https://www.xterranation.org/data/attachments/6/6182-7c22ca1696e722cc5ce0d90b6ca28fd0.jpg [t1492]
+- https://www.xterranation.org/data/attachments/6/6183-19656ce7928367977847c1558eabcf0a.jpg [t1492]
 
 ## Source attributions
 
-- **t1492**: Cptpackrat, "How to R34 Radiator!", 2016-08-06. https://www.xterranation.org/index.php?threads/how-to-r34-radiator.7741/
+- **t1492**: "How to R34 Radiator!", 2016-08-06. https://www.xterranation.org/index.php?threads/how-to-r34-radiator.7741/
 

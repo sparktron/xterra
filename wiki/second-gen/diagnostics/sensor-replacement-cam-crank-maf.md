@@ -63,5 +63,5 @@ _Procedure reported by [t338]._
 
 ## Source attributions
 
-- **t338**: MARSHBUSTER, "Sensors", 2021-05-15. https://www.xterranation.org/index.php?threads/sensors.10051/
+- **t338**: "Sensors", 2021-05-15. https://www.xterranation.org/index.php?threads/sensors.10051/
 

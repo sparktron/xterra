@@ -68,10 +68,10 @@ _Procedure reported by [t3213]._
 
 ## Diagrams (links only)
 
-- [image: http://img.tapatalk.com/d/12/12/09/navanuqu.jpg] [t3213]
-- [image: http://img.tapatalk.com/d/12/12/09/pu3ubaha.jpg] [t3213]
+- http://img.tapatalk.com/d/12/12/09/navanuqu.jpg [t3213]
+- http://img.tapatalk.com/d/12/12/09/pu3ubaha.jpg [t3213]
 
 ## Source attributions
 
-- **t3213**: gorillamel, "Front Sway Bar Endlinks", 2012-11-29. https://www.xterranation.org/index.php?threads/front-sway-bar-endlinks.2544/
+- **t3213**: "Front Sway Bar Endlinks", 2012-11-29. https://www.xterranation.org/index.php?threads/front-sway-bar-endlinks.2544/
 

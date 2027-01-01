@@ -45,5 +45,5 @@ verification:
 
 ## Source attributions
 
-- **t1476**: ChiXterra, "SAS'ing", 2012-03-26. https://www.xterranation.org/index.php?threads/sasing.1307/
+- **t1476**: "SAS'ing", 2012-03-26. https://www.xterranation.org/index.php?threads/sasing.1307/
 

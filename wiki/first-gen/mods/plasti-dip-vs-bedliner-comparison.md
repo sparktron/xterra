@@ -58,5 +58,5 @@ _Procedure reported by [t1272]._
 
 ## Source attributions
 
-- **t1272**: RCMIKE, "plasti dip, anyone use it", 2014-11-24. https://www.xterranation.org/index.php?threads/plasti-dip-anyone-use-it.6175/
+- **t1272**: "plasti dip, anyone use it", 2014-11-24. https://www.xterranation.org/index.php?threads/plasti-dip-anyone-use-it.6175/
 

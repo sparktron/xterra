@@ -38,5 +38,5 @@ Disconnect the battery, then reconnect it and start the engine. [t544]
 
 ## Source attributions
 
-- **t544**: XTERRA2FISH, "Rear end sag", 2021-09-04. https://www.xterranation.org/index.php?threads/rear-end-sag.10241/
+- **t544**: "Rear end sag", 2021-09-04. https://www.xterranation.org/index.php?threads/rear-end-sag.10241/
 

@@ -21,11 +21,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -47,11 +47,6 @@ Use specific member torque bolts to secure the front calipers. [t247]
 1. Use specific member torque bolts to secure the front calipers.
 
 _Procedure reported by [t247]._
-
-## Specifications
-
-- **Caliper Bracket Bolt Part Number**: 41014-7S010 [t247] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 

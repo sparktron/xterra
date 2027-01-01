@@ -61,5 +61,5 @@ _Procedure reported by [t2017]._
 
 ## Source attributions
 
-- **t2017**: ddddddd, "Leaking Coolant, drips off bell housing", 2015-07-01. https://www.xterranation.org/index.php?threads/leaking-coolant-drips-off-bell-housing.7003/
+- **t2017**: "Leaking Coolant, drips off bell housing", 2015-07-01. https://www.xterranation.org/index.php?threads/leaking-coolant-drips-off-bell-housing.7003/
 

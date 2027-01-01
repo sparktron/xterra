@@ -14,7 +14,6 @@ difficulty: 3
 est_time: null
 tools:
 - Welder or mask
-- Full metric socket set (8, 10, 12, 14, 17, and 19mm)
 - Socket extensions (1", 3", 4" or 6")
 - Floor jack
 - Pieces of wood for support
@@ -27,8 +26,6 @@ tools:
 parts:
 - name: AC 2" Body Lift Kit
   oem_part_no: ''
-- name: Coolant (approx. 2.75 gallons)
-  oem_part_no: ''
 - name: 'Napa Part #8978 extended rad hose'
   oem_part_no: ''
 sources:
@@ -37,11 +34,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 7
+  partial_items: 6
   partial_fields:
   - difficulty
   unconfirmed_safety_values: 0
-  withheld_items: 4
+  withheld_items: 6
   pending_safety_values: 0
 ---
 -->
@@ -49,8 +46,6 @@ verification:
 # 2-Inch Body Lift Installation
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
-
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -61,7 +56,6 @@ verification:
 ## Tools
 
 - Welder or mask [t755]
-- Full metric socket set (8, 10, 12, 14, 17, and 19mm) [t755]
 - Socket extensions (1", 3", 4" or 6") [t755]
 - Floor jack [t755]
 - Pieces of wood for support [t755]
@@ -75,7 +69,6 @@ verification:
 ## Parts
 
 - [Partial] AC 2" Body Lift Kit [t755]
-- [Partial] [Unverified value] Coolant, approx. 2.75 gallons [t755]
 - [Partial] Napa Part #8978 extended rad hose [t755]
 
 ## Tips & gotchas

@@ -14,20 +14,19 @@ difficulty: null
 est_time: null
 tools: []
 parts:
-- name: New IPDM
-  oem_part_no: ''
 - name: Volant C-Air Intake
   oem_part_no: ''
 sources:
 - t661
+- t983
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 4
+  partial_items: 7
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -48,6 +47,12 @@ Check if the intake box has a hole cut in it to accommodate factory horns. [t661
 
 [Partial] Confirm that the 2nd generation intake configuration remains consistent across all years. [t661]
 
+[Partial] Calculates actual fuel economy by multiplying the vehicle odometer reading by a new tire ratio and dividing by gallons filled, maintaining consistent accuracy. [t983]
+
+## Symptoms / When you need this
+
+- [Partial] Desire to track accurate MPG without additional hardware [t983]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -58,13 +63,14 @@ _Procedure reported by [t661]._
 
 <details><summary>Alternate procedure [t661] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Verify if the vehicle has a new IPDM installed under the hood.
 
 </details>
 
 ## Parts
 
-- New IPDM: A component Nissan introduced in 2009 that differs from earlier model years but maintains similar intake routing characteristics. [t661]
 - Volant C-Air Intake: Two designs exist: one with a sealed box and another, 09+ featuring a hole cut in the top to avoid relocating horns. [t661]
 
 ## Tips & gotchas
@@ -72,8 +78,10 @@ _Procedure reported by [t661]._
 - [Partial] This modification was made specifically so owners did not have to relocate their horn assembly. [t661]
 - Note that this design is considered 'rubbish' if a snorkel kit is desired later. [t661]
 - The text implies that despite minor changes, the '05-'08 style intake works identically in later model years. [t661]
+- The tire ratio remains constant for the calculation once determined. [t983]
 
 ## Source attributions
 
-- **t661**: J Everett, "PO171 (Lean condition, left cylinder bank)", 2013-03-21. https://www.xterranation.org/index.php?threads/po171-lean-condition-left-cylinder-bank.3160/
+- **t661**: "PO171 (Lean condition, left cylinder bank)", 2013-03-21. https://www.xterranation.org/index.php?threads/po171-lean-condition-left-cylinder-bank.3160/
+- **t983**: "Speedometer, Mileage, Odometer, trip, tracking alternatives with increased tire size?", 2015-02-04. https://www.xterranation.org/index.php?threads/speedometer-mileage-odometer-trip-tracking-alternatives-with-increased-tire-size.6457/
 

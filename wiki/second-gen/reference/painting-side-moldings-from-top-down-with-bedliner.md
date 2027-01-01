@@ -24,7 +24,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 4
   partial_fields:
   - applies_to
@@ -64,5 +64,5 @@ _Procedure reported by [t596]._
 
 ## Source attributions
 
-- **t596**: Kyle, "Side plastic pieces", 2013-06-20. https://www.xterranation.org/index.php?threads/side-plastic-pieces.3617/
+- **t596**: "Side plastic pieces", 2013-06-20. https://www.xterranation.org/index.php?threads/side-plastic-pieces.3617/
 

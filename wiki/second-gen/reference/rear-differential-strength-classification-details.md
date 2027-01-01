@@ -24,8 +24,8 @@ verification:
   partial_items: 2
   partial_fields:
   - applies_to
-  unconfirmed_safety_values: 2
-  withheld_items: 1
+  unconfirmed_safety_values: 0
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -33,8 +33,6 @@ verification:
 # Rear differential strength classification details
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
-
-> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -52,14 +50,7 @@ Determine if the rear axle is a D44 variant. [t669]
 
 _Procedure reported by [t669]._
 
-## Specifications
-
-- **Axle family classification**: D44 variant [t669] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Family classification**: D44 variant [t669] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Source attributions
 
-- **t669**: jhill15, "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
+- **t669**: "Rear diff question", 2015-08-11. https://www.xterranation.org/index.php?threads/rear-diff-question.7116/
 

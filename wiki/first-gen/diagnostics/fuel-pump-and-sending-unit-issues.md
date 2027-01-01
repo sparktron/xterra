@@ -18,15 +18,16 @@ tools: []
 parts: []
 sources:
 - t1256
+- t2023
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 0
+  partial_items: 1
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -41,7 +42,12 @@ verification:
 
 _No verified summary yet._
 
+## Tips & gotchas
+
+- [Partial] Consider replacing the fuel filter if the vehicle has high mileage and exhibits starting issues. [t2023]
+
 ## Source attributions
 
-- **t1256**: drbandkgb, "Full list of Recalls", 2011-10-27. https://www.xterranation.org/index.php?threads/full-list-of-recalls.6/
+- **t1256**: drbandkgb (2011-10-27) (part), "Full list of Recalls", 2011-10-27. https://www.xterranation.org/index.php?threads/full-list-of-recalls.6/
+- **t2023**: ellisfamilyokc, "Xterra died and is not restarting", 2015-03-24. https://www.xterranation.org/index.php?threads/xterra-died-and-is-not-restarting.6645/
 

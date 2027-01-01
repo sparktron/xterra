@@ -6,8 +6,7 @@ generation: second-gen
 category: reference
 applies_to:
   years: []
-  trims:
-  - Xterra
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -57,5 +56,5 @@ _Procedure reported by [t812]._
 
 ## Source attributions
 
-- **t812**: General_Tarfun, "Did Rock Auto send me the wrong inner tie rods twice?", 2019-09-21. https://www.xterranation.org/index.php?threads/did-rock-auto-send-me-the-wrong-inner-tie-rods-twice.9093/
+- **t812**: "Did Rock Auto send me the wrong inner tie rods twice?", 2019-09-21. https://www.xterranation.org/index.php?threads/did-rock-auto-send-me-the-wrong-inner-tie-rods-twice.9093/
 

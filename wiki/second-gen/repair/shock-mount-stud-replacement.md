@@ -61,5 +61,5 @@ _Procedure reported by [t547]._
 
 ## Source attributions
 
-- **t547**: Maxxpags, "Shock mount stud broke", 2022-03-12. https://www.xterranation.org/index.php?threads/shock-mount-stud-broke.10547/
+- **t547**: "Shock mount stud broke", 2022-03-12. https://www.xterranation.org/index.php?threads/shock-mount-stud-broke.10547/
 

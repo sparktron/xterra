@@ -53,5 +53,5 @@ _Procedure reported by [t2332]._
 
 ## Source attributions
 
-- **t2332**: NismoFire, "CBs & Antennas", 2011-11-16. https://www.xterranation.org/index.php?threads/cbs-antennas.368/
+- **t2332**: "CBs & Antennas", 2011-11-16. https://www.xterranation.org/index.php?threads/cbs-antennas.368/
 

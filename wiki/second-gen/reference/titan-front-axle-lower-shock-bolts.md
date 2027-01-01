@@ -22,12 +22,12 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 4
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -54,16 +54,11 @@ _Procedure reported by [t247]._
 
 <details><summary>Alternate procedure [t247] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Fasten the lower shock bolts with matching nuts.
 
 </details>
-
-## Specifications
-
-- **Lower Shock Bolt Part Number**: 01125-0047U [t247] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Lower Shock Nut Part Number**: 08918-3441A [t247] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Source attributions
 

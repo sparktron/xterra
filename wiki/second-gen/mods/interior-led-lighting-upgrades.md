@@ -25,7 +25,7 @@ verification:
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -63,11 +63,7 @@ _Procedure reported by [t764]._
 
 - [Partial] Plugging in components too early and seeing washed-out colors before final assembly. [t764]
 
-## Diagrams (links only)
-
-- https://i.imgur.com/GHDFPJF.jpg [t764]
-
 ## Source attributions
 
-- **t764**: General_Tarfun, "How-to: Change Color Of Passenger Airbag Light LED (05-08)", 2019-08-05. https://www.xterranation.org/index.php?threads/how-to-change-color-of-passenger-airbag-light-led-05-08.8918/
+- **t764**: "How-to: Change Color Of Passenger Airbag Light LED (05-08)", 2019-08-05. https://www.xterranation.org/index.php?threads/how-to-change-color-of-passenger-airbag-light-led-05-08.8918/
 

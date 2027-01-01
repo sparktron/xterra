@@ -20,7 +20,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -54,9 +54,9 @@ _Procedure reported by [t665]._
 ## Tips & gotchas
 
 - Look for specific resistance values (Ohms) to determine if a wire is damaged. [t665]
-- Check both the ABS line and individual wheel speed sensors. [t665]
+- Test the wheel speed sensors for damage, since one owner's identical problems all came from a bad sensor. [t665]
 
 ## Source attributions
 
-- **t665**: maillet282, "ABS/ VDC Off/ Slip light on and loss of 4x4 after river crossing", 2014-07-13. https://www.xterranation.org/index.php?threads/abs-vdc-off-slip-light-on-and-loss-of-4x4-after-river-crossing.5655/
+- **t665**: "ABS/ VDC Off/ Slip light on and loss of 4x4 after river crossing", 2014-07-13. https://www.xterranation.org/index.php?threads/abs-vdc-off-slip-light-on-and-loss-of-4x4-after-river-crossing.5655/
 

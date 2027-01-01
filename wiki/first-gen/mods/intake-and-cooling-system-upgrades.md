@@ -6,9 +6,9 @@ generation: first-gen
 category: mods
 applies_to:
   years: []
-  trims:
+  trims: []
+  engine:
   - S/C
-  engine: []
   drivetrain: []
 shared_platform: []
 difficulty: null
@@ -24,7 +24,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -39,16 +39,11 @@ verification:
 
 [Partial] Remove the existing radiator and install a supercharger (2-core) style radiator in its place. [t1720]
 
-## Specifications
-
-- **Radiator core count**: 2 cores [t1720] ([Unverified] single report)
-  - Comparison: owner-reported value.
-
 ## Tips & gotchas
 
 - Note that the 2-core unit is twice as thick as a standard single-row radiator. [t1720]
 
 ## Source attributions
 
-- **t1720**: xterror04, "Replacement Radiator", 2016-05-30. https://www.xterranation.org/index.php?threads/replacement-radiator.7666/
+- **t1720**: "Replacement Radiator", 2016-05-30. https://www.xterranation.org/index.php?threads/replacement-radiator.7666/
 

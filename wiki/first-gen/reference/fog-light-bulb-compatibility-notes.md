@@ -20,12 +20,12 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 1
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -39,11 +39,6 @@ verification:
 ## Summary
 
 Note that some models had a switchover in bulb types, with 2003 being the primary year for change but 2002s also having variations. [t1859]
-
-## Specifications
-
-- **Bulb type (Transition)**: H3 or 880/899 [t1859] ([Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 

@@ -56,8 +56,8 @@ verification:
 
 ## Diagrams (links only)
 
-- [image: https://i.imgur.com/Nm943H5.jpg] [t852]
-- [image: https://i.imgur.com/lsN0XGz.jpg] [t852]
+- https://i.imgur.com/Nm943H5.jpg [t852]
+- https://i.imgur.com/lsN0XGz.jpg [t852]
 
 ## Source attributions
 

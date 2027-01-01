@@ -23,19 +23,21 @@ parts:
 sources:
 - t17
 - t383
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 1
+  reviewed_items: 0
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 7
+  withheld_items: 10
   pending_safety_values: 0
 ---
 -->
 
 # [diagnostics] Fuse and relay maps
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -56,6 +58,8 @@ _Procedure reported by [t383]._
 
 <details><summary>Alternate procedure [t17] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Swap the IPDM unit from a donor vehicle to test compatibility.
 
 </details>
@@ -64,13 +68,6 @@ _Procedure reported by [t383]._
 
 - [Partial] 12 port fuse block [t383]
 - 4awg cable [t383]
-
-## Specifications
-
-- **Fuse block capacity**: 100A [t383] (Claude-reviewed)
-  - Comparison: owner-reported value.
-- **Fuse Number**: 1-53+ [t17] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -83,6 +80,6 @@ _Procedure reported by [t383]._
 
 ## Source attributions
 
-- **t17**: tnelson, "IPDM Fuse List", 2017-05-05. https://www.thenewx.org/threads/ipdm-fuse-list.266890/
-- **t383**: Sturmovik, "Need some tips and help with fuse/relay boxes", 2022-01-04. https://www.xterranation.org/index.php?threads/need-some-tips-and-help-with-fuse-relay-boxes.10449/
+- **t17**: "IPDM Fuse List", 2017-05-05. https://www.thenewx.org/threads/ipdm-fuse-list.266890/
+- **t383**: "Need some tips and help with fuse/relay boxes", 2022-01-04. https://www.xterranation.org/index.php?threads/need-some-tips-and-help-with-fuse-relay-boxes.10449/
 

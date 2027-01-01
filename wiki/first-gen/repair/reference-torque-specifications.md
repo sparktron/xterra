@@ -23,7 +23,7 @@ verification:
   partial_items: 0
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 64
+  withheld_items: 83
   pending_safety_values: 0
 ---
 -->
@@ -38,5 +38,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t1503**: KChurch86, "Multiple codes pulled tonight", 2013-08-07. https://www.xterranation.org/index.php?threads/multiple-codes-pulled-tonight.3897/
+- **t1503**: "Multiple codes pulled tonight", 2013-08-07. https://www.xterranation.org/index.php?threads/multiple-codes-pulled-tonight.3897/
 

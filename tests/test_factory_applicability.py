@@ -180,3 +180,27 @@ def test_the_repository_store_keeps_all_nineteen_checked_entries():
     # The committed notes file parses, and each note pins the input it judged.
     notes = load_notes(REPO)
     assert notes and all(len(key) == 64 for key in notes)
+
+
+def transfer_fluid(**over):
+    return manual.ManualFact(**{"component": "Transfer case", "variant": "TX15B", "measure": "fluid-type",
+                                "value": "Genuine NISSAN Matic D ATF", "unit": "", "generation": "second-gen",
+                                "year": 2013, "section": "MA", "page": 13, "status": "text-verified"} | over)
+
+
+def test_a_transfer_case_fluid_of_another_family_than_the_factorys_is_found():
+    """PR 33 review: one write-up fills the transfer case with gear oil; the factory fills it with ATF."""
+    store, title = [transfer_fluid()], "Transfer case fluid change"
+    differs = lambda text, subject="": spec_compare.fluid_differs(text, subject, store)
+    assert differs("Refill the transfer case with synthetic 75W-85 GL-5 gear oil") == store
+    assert differs("Fluid Type (Synthetic 75W-85 GL-5 Gear Oil)", title) == store
+    # the same family, no family, another component, a warning against gear oil, or both families: no finding
+    assert not differs("Fill the transfer case with Mobil 1 Synthetic ATF")
+    assert not differs("Fill the transfer case to the bottom of the hole")
+    assert not differs("Fill the rear differential with GL-5 gear oil", "Transfer case and differential fluids")
+    assert not differs("Fill with GL-5 gear oil", "Fluids and capacities")
+    assert not differs("Do not fill the transfer case with gear oil")
+    assert not differs("Fill the transfer case with ATF; it is not gear oil")
+    assert not spec_compare.fluid_differs("Fill the transfer case with gear oil", "", [])
+    assert not spec_compare.fluid_differs("Fill the transfer case with gear oil", "",
+                                          [transfer_fluid(measure="capacity", value="2-1/8", unit="US qt")])

@@ -23,7 +23,7 @@ verification:
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -49,9 +49,8 @@ _Procedure reported by [t1048]._
 ## Tips & gotchas
 
 - Ensure an accessible hose is available for all areas needing air, or make the OBA unit removable. [t1048]
-- Mounting in the front bumper may provide better accessibility. [t1048]
 
 ## Source attributions
 
-- **t1048**: NismoFire, "Write-up requests", 2011-12-17. https://www.xterranation.org/index.php?threads/write-up-requests.570/
+- **t1048**: "Write-up requests", 2011-12-17. https://www.xterranation.org/index.php?threads/write-up-requests.570/
 

@@ -15,8 +15,6 @@ difficulty: null
 est_time: null
 tools: []
 parts:
-- name: JDM VG33E Engine
-  oem_part_no: ''
 - name: Upper Intake Manifold Gasket
   oem_part_no: ''
 sources:
@@ -25,11 +23,11 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 8
+  partial_items: 7
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -59,7 +57,6 @@ _Procedure reported by [t1094]._
 
 ## Parts
 
-- [Partial] JDM VG33E Engine: Often found with 45K-70K miles [t1094]
 - [Partial] Upper Intake Manifold Gasket [t1094]
 
 ## Tips & gotchas
@@ -69,5 +66,5 @@ _Procedure reported by [t1094]._
 
 ## Source attributions
 
-- **t1094**: OnceBitten, "JDM Engine SWAP", 2015-12-04. https://www.xterranation.org/index.php?threads/jdm-engine-swap.7368/
+- **t1094**: "JDM Engine SWAP", 2015-12-04. https://www.xterranation.org/index.php?threads/jdm-engine-swap.7368/
 

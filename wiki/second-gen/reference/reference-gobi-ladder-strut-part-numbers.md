@@ -23,11 +23,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 1
+  reviewed_items: 0
   partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -59,8 +59,6 @@ _Procedure reported by [t415]._
 
 - **Ball Socket Size**: 10mm [t415] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Strut Quantity**: 2 ea. [t415] (Claude-reviewed)
-  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
@@ -68,5 +66,5 @@ _Procedure reported by [t415]._
 
 ## Source attributions
 
-- **t415**: Jay Arr Ell, "Gobi Ladder or No Gobi Ladder", 2014-12-10. https://www.xterranation.org/index.php?threads/gobi-ladder-or-no-gobi-ladder.6236/
+- **t415**: "Gobi Ladder or No Gobi Ladder", 2014-12-10. https://www.xterranation.org/index.php?threads/gobi-ladder-or-no-gobi-ladder.6236/
 

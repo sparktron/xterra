@@ -22,11 +22,11 @@ parts:
 sources:
 - t905
 - t1030
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 6
+  partial_items: 9
   partial_fields:
   - shared_platform
   unconfirmed_safety_values: 0
@@ -36,6 +36,8 @@ verification:
 -->
 
 # Lighting upgrades and auxiliary switches
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -58,12 +60,16 @@ _Procedure reported by [t905]._
 
 <details><summary>Alternate procedure [t1030] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Source a three-switch panel from a similar year Frontier equipped with heated seats.
 2. [Partial] Replace the existing stock switches on that panel to match the new additions for uniformity.
 
 </details>
 
 <details><summary>Alternate procedure [t905] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install a double pole, double throw switch to control the lighting circuit.
 
@@ -91,11 +97,11 @@ _Procedure reported by [t905]._
 
 ## Diagrams (links only)
 
-- [image: http://img.photobucket.com/albums/v126/notegbacks/Untitled2.jpg] [t1030]
+- [Partial] http://img.photobucket.com/albums/v126/notegbacks/Untitled2.jpg [t1030]
 - http://xterranation.org/showthread.php?784-Reverse-Lamp-wiring [t905]
 
 ## Source attributions
 
-- **t905**: emtmark, "The big light up", 2015-09-15. https://www.xterranation.org/index.php?threads/the-big-light-up.7187/
-- **t1030**: RioDeColumbia, "A-Pillar Switch Mount", 2014-12-03. https://www.xterranation.org/index.php?threads/a-pillar-switch-mount.6208/
+- **t905**: "The big light up", 2015-09-15. https://www.xterranation.org/index.php?threads/the-big-light-up.7187/
+- **t1030**: "A-Pillar Switch Mount", 2014-12-03. https://www.xterranation.org/index.php?threads/a-pillar-switch-mount.6208/
 

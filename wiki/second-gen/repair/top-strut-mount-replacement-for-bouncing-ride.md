@@ -22,12 +22,12 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 2
+  reviewed_items: 1
+  partial_items: 1
   partial_fields:
   - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -42,15 +42,6 @@ verification:
 
 Pull coil spring and top hat apart to inspect original top strut mounts for wear. [t553]
 
-## Procedure
-
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Pull the coil spring and top hat assembly apart.
-2. Inspect the original top hats/top strut mounts for wear or cracks.
-
-_Procedure reported by [t553]._
-
 ## Parts
 
 - [Partial] Top Strut Mount [t553]
@@ -61,5 +52,5 @@ _Procedure reported by [t553]._
 
 ## Source attributions
 
-- **t553**: scoyoc, "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
+- **t553**: "The Strengths (and Pitfalls) Of Bilstein 5100's", 2020-03-26. https://www.xterranation.org/index.php?threads/the-strengths-and-pitfalls-of-bilstein-5100s.9427/
 

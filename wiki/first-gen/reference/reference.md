@@ -8,13 +8,11 @@ applies_to:
   years:
   - 2004
   trims:
-  - 2WD
-  - 4WD
-  - Grassroots CL
-  - SAS
   - SE
   engine: []
-  drivetrain: []
+  drivetrain:
+  - 2WD
+  - 4WD
 shared_platform:
 - Frontier
 difficulty: null
@@ -46,21 +44,23 @@ sources:
 - t2114
 - t2269
 - t2337
-confidence: community-consensus
+confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 17
+  reviewed_items: 1
+  partial_items: 34
   partial_fields:
   - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 6
+  withheld_items: 12
   pending_safety_values: 0
 ---
 -->
 
 # Reference
+
+> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
@@ -119,12 +119,16 @@ _Procedure reported by [t2337]._
 
 <details><summary>Alternate procedure [t1566] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Inspect the fluid for a light shimmer, which is normal under heavy loads or after long intervals.
 2. Ensure spackles are small and not chunky like soup to confirm acceptable condition.
 
 </details>
 
 <details><summary>Alternate procedure [t1359] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Locate the magnet on the drain plug.
 2. [Partial] Inspect the magnet for damage or failure.
@@ -133,11 +137,15 @@ _Procedure reported by [t2337]._
 
 <details><summary>Alternate procedure [t1044] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Locate the ECU in a donor vehicle to see if it matches your current setup.
 
 </details>
 
 <details><summary>Alternate procedure [t1044] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Compare the wiring schematics in the Factory Service Manual (FSM) to identify specific wire feeds for the cluster.
 
@@ -145,11 +153,15 @@ _Procedure reported by [t2337]._
 
 <details><summary>Alternate procedure [t1044] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Identify which connectors correspond to the 4wd light circuit by cross-referencing diagrams.
 
 </details>
 
 <details><summary>Alternate procedure [t2337] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Identify the constant power wire (yellow) to turn on the unit.
 
@@ -157,11 +169,15 @@ _Procedure reported by [t2337]._
 
 <details><summary>Alternate procedure [t2337] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Connect the remote wire (Blue) to control functions.
 
 </details>
 
 <details><summary>Alternate procedure [t2337] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Create a new ground connection as the harness does not run through it.
 
@@ -169,11 +185,15 @@ _Procedure reported by [t2337]._
 
 <details><summary>Alternate procedure [t2337] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Connect RCA cables to carry audio signals for four channels (two front and two rear).
 
 </details>
 
 <details><summary>Alternate procedure [t2337] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install a PAC SWI-RC interface module if steering wheel buttons are to be used.
 
@@ -181,11 +201,15 @@ _Procedure reported by [t2337]._
 
 <details><summary>Alternate procedure [t2337] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Use a precut and wired harness kit available at audio stores.
 
 </details>
 
 <details><summary>Alternate procedure [t1131] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Locate the ABS wiring harness connector on the rear axle.
 
@@ -193,11 +217,15 @@ _Procedure reported by [t2337]._
 
 <details><summary>Alternate procedure [t1934] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Purchase commercial spherical bearings from McMaster-Carr.
 
 </details>
 
 <details><summary>Alternate procedure [t1934] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Select the COM10 size for a 5/8" inner diameter.
 
@@ -205,11 +233,15 @@ _Procedure reported by [t2337]._
 
 <details><summary>Alternate procedure [t1934] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Verify the material is commercial grade stainless steel.
 
 </details>
 
 <details><summary>Alternate procedure [t2114] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Identify the flasher unit type to ensure it is electronic rather than load-based.
 
@@ -231,7 +263,7 @@ _Procedure reported by [t2337]._
   - Comparison: owner-reported value.
 - **Bearing Inner Diameter**: 5/8" [t1934] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Bearing Size Designation**: COM10 [t1934] ([Unverified] single report)
+- **Bearing Size Designation**: COM10 [t1934] (Claude-reviewed)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -244,22 +276,19 @@ _Procedure reported by [t2337]._
 
 ## Diagrams (links only)
 
-- [image: http://i111.photobucket.com/albums/n150/RawkerStatus/Xterra%20Pics/20170119_180348_zpsmgbvk4xo.jpg] [t1566]
-- [image: http://i111.photobucket.com/albums/n150/RawkerStatus/Xterra%20Pics/20170119_180658_zpsfycdkqj8.jpg] [t1566]
+- [Partial] http://i111.photobucket.com/albums/n150/RawkerStatus/Xterra%20Pics/20170119_180658_zpsfycdkqj8.jpg [t1566]
 - http://www.crutchfield.com/p_541SWIRC/PAC-SWI-RC.html [t2337]
-- http://www.napaonline.com/Catalog/C...litary-Post-Terminal/_/R-NW_728222_0063685508 [t2100]
-- http://www.vteworld.com/content/termins/battterm/html/466Series/466Series.php [t2100]
 
 ## Source attributions
 
-- **t1044**: Nesty, "Diy- 2wd to 4wd conversion (Pic Heavy)", 2013-10-04. https://www.xterranation.org/index.php?threads/diy-2wd-to-4wd-conversion-pic-heavy.4176/
-- **t1131**: Halogen_03, "2002 swapping the open differential for a limited slip one.", 2021-03-29. https://www.xterranation.org/index.php?threads/2002-swapping-the-open-differential-for-a-limited-slip-one.9979/
-- **t1324**: retrobeast, "Looking for a Lighter Battery to Replace Current", 2021-11-21. https://www.xterranation.org/index.php?threads/looking-for-a-lighter-battery-to-replace-current.10381/
+- **t1044**: "Diy- 2wd to 4wd conversion (Pic Heavy)", 2013-10-04. https://www.xterranation.org/index.php?threads/diy-2wd-to-4wd-conversion-pic-heavy.4176/
+- **t1131**: "2002 swapping the open differential for a limited slip one.", 2021-03-29. https://www.xterranation.org/index.php?threads/2002-swapping-the-open-differential-for-a-limited-slip-one.9979/
+- **t1324**: "Looking for a Lighter Battery to Replace Current", 2021-11-21. https://www.xterranation.org/index.php?threads/looking-for-a-lighter-battery-to-replace-current.10381/
 - **t1359**: mantree, "Manual transmission drain plug replacement", 2017-12-30. https://www.xterranation.org/index.php?threads/manual-transmission-drain-plug-replacement.8299/
-- **t1566**: rawkerstatus, "14 bolt SF SOA fluid change", 2017-01-19. https://www.xterranation.org/index.php?threads/14-bolt-sf-soa-fluid-change.7978/
-- **t1934**: ellisfamilyokc, "Replacement Bearings for Grassroots CL?", 2016-11-13. https://www.xterranation.org/index.php?threads/replacement-bearings-for-grassroots-cl.7840/
-- **t2100**: USN X, "High quality replacement battery terminal", 2015-05-05. https://www.xterranation.org/index.php?threads/high-quality-replacement-battery-terminal.6828/
-- **t2114**: Prime, "LEDs. Lots of LEDs.", 2013-02-22. https://www.xterranation.org/index.php?threads/leds-lots-of-leds.3017/
-- **t2269**: xbassman, "2002 Xterra timing belt "sticker" found - was it changed?", 2014-03-17. https://www.xterranation.org/index.php?threads/2002-xterra-timing-belt-sticker-found-was-it-changed.4987/
-- **t2337**: GETRAYTARDID, "New head unit install", 2014-02-07. https://www.xterranation.org/index.php?threads/new-head-unit-install.4776/
+- **t1566**: "14 bolt SF SOA fluid change", 2017-01-19. https://www.xterranation.org/index.php?threads/14-bolt-sf-soa-fluid-change.7978/
+- **t1934**: "Replacement Bearings for Grassroots CL?", 2016-11-13. https://www.xterranation.org/index.php?threads/replacement-bearings-for-grassroots-cl.7840/
+- **t2100**: "High quality replacement battery terminal", 2015-05-05. https://www.xterranation.org/index.php?threads/high-quality-replacement-battery-terminal.6828/
+- **t2114**: "LEDs. Lots of LEDs.", 2013-02-22. https://www.xterranation.org/index.php?threads/leds-lots-of-leds.3017/
+- **t2269**: "2002 Xterra timing belt "sticker" found - was it changed?", 2014-03-17. https://www.xterranation.org/index.php?threads/2002-xterra-timing-belt-sticker-found-was-it-changed.4987/
+- **t2337**: "New head unit install", 2014-02-07. https://www.xterranation.org/index.php?threads/new-head-unit-install.4776/
 

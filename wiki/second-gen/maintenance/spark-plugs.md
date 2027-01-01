@@ -5,7 +5,8 @@ title: Spark plug replacement
 generation: second-gen
 category: maintenance
 applies_to:
-  years: []
+  years:
+  - 2010
   trims: []
   engine: []
   drivetrain: []
@@ -15,15 +16,16 @@ est_time: null
 tools: []
 parts: []
 sources:
+- t3087
 - t3212
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 3
+  partial_items: 6
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -40,6 +42,8 @@ verification:
 
 [Partial] Remove intake plenum, take out front passenger side coil pack bolt first for easier spark plug replacement. [t3212]
 
+[Partial] Remove and examine spark plugs to identify white haze, oil in threads, and black gunk at the ignition point as indicators of engine condition. [t3087]
+
 ## Procedure
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
@@ -52,13 +56,20 @@ _Procedure reported by [t3212]._
 ## Tips & gotchas
 
 - [Partial] Use a spark plug socket with a u-joint and extension bars for tight spaces. [t3212]
+- The vehicle uses coil-on-plug ignition, so spark plug wires are not required. [t3087]
+- [Partial] Oil residue on plugs and black deposits at the ignition point may indicate internal engine conditions requiring attention. [t3087]
 
 ## Common mistakes
 
 - Stripping or breaking the coil bolt by trying to screw it back in straight without removing the plenum. [t3212]
 - Forgetting that one of two washers might fall into the cylinder while working on the plug. [t3212]
 
+## Diagrams (links only)
+
+- [Partial] https://www.xterranation.org/data/attachments/1/1936-d6ca75e1ef772442f814f0d59531953e.jpg [t3087]
+
 ## Source attributions
 
-- **t3212**: Bluegrassen, "2nd Gen Spark plug change", 2012-03-15. https://www.xterranation.org/index.php?threads/2nd-gen-spark-plug-change.1220/
+- **t3087**: "Power loss", 2014-11-13. https://www.xterranation.org/index.php?threads/power-loss.6131/
+- **t3212**: "2nd Gen Spark plug change", 2012-03-15. https://www.xterranation.org/index.php?threads/2nd-gen-spark-plug-change.1220/
 

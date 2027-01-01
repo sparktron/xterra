@@ -11,7 +11,7 @@ applies_to:
   drivetrain: []
 shared_platform: []
 difficulty: null
-est_time: 10-11 hours including runs to the store.
+est_time: null
 tools:
 - Hose clamp pliers
 - Catch container
@@ -26,8 +26,6 @@ parts:
 - name: 1/4" x 3/4" bolts
   oem_part_no: ''
 - name: Battery box (hanging style)
-  oem_part_no: ''
-- name: Cabinet bracket
   oem_part_no: ''
 - name: Heavy duty post lug (5/16")
   oem_part_no: ''
@@ -44,11 +42,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 4
   partial_items: 12
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 7
+  withheld_items: 8
   pending_safety_values: 0
 ---
 -->
@@ -79,7 +77,6 @@ Relocate power steering reservoir and install dual battery system. [t762]
 
 - 1/4" x 3/4" bolts [t762]
 - [Partial] Battery box, hanging style [t762]
-- Cabinet bracket [t762]
 - [Partial] Heavy duty post lug, 5/16" [t762]
 - In-line MAX 130 amp fuse [t762]
 - [Partial] National Luna dual battery kit [t762]

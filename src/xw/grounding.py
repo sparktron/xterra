@@ -226,6 +226,9 @@ def _compact(s: str) -> str:
 
 
 def part_grounded(part_number: str, text: str) -> bool:
+    """A number holding "..." is a web address the forum shortened for display (PR 33 review), not a part number."""
+    if re.search(r"\.{2,}|\u2026", part_number):
+        return False
     pn = _compact(part_number)
     if len(pn) < 4:
         return False

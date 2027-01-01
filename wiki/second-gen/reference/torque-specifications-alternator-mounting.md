@@ -49,5 +49,5 @@ _No verified summary yet._
 
 ## Source attributions
 
-- **t974**: Macland, "Alternator issues 2nd Gen", 2014-10-01. https://www.xterranation.org/index.php?threads/alternator-issues-2nd-gen.5982/
+- **t974**: "Alternator issues 2nd Gen", 2014-10-01. https://www.xterranation.org/index.php?threads/alternator-issues-2nd-gen.5982/
 

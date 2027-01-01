@@ -40,5 +40,5 @@ verification:
 
 ## Source attributions
 
-- **t1008**: rolling rock, "Rough country basic 2.5" lift, thoughts?", 2014-01-19. https://www.xterranation.org/index.php?threads/rough-country-basic-2-5-lift-thoughts.4658/
+- **t1008**: "Rough country basic 2.5" lift, thoughts?", 2014-01-19. https://www.xterranation.org/index.php?threads/rough-country-basic-2-5-lift-thoughts.4658/
 

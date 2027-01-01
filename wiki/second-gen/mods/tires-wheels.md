@@ -15,7 +15,6 @@ applies_to:
   - Pro-4X
   - S
   - SE
-  - Stock
   - X
   engine: []
   drivetrain: []
@@ -36,8 +35,19 @@ tools:
 - heat gun
 - wood block
 - large hammer
+- heat gun
+- heat gun
+- heat gun
 parts:
-- name: BFGoodrich All-Terrain
+- name: 285/75R16 Tires (TrXus)
+  oem_part_no: ''
+- name: Air Lift RideControl kit
+  oem_part_no: '59562'
+- name: Alcan leaf springs
+  oem_part_no: ''
+- name: Alcan leaf springs
+  oem_part_no: ''
+- name: American Racing ATX Cornice wheels
   oem_part_no: ''
 - name: BFGoodrich All-Terrain KO2
   oem_part_no: ''
@@ -48,6 +58,8 @@ parts:
 - name: Body Lift Kit
   oem_part_no: ''
 - name: Bolts for spacers
+  oem_part_no: ''
+- name: Coil overs and shocks
   oem_part_no: ''
 - name: Cooper ATW
   oem_part_no: ''
@@ -63,7 +75,13 @@ parts:
   oem_part_no: ''
 - name: Dynapro MT
   oem_part_no: ''
+- name: Dynomax Exhaust System
+  oem_part_no: ''
+- name: Fiberglass front fenders
+  oem_part_no: ''
 - name: Firestone Destination AT
+  oem_part_no: ''
+- name: Flowmaster Super 40 Muffler
   oem_part_no: ''
 - name: Goodyear Duratrac
   oem_part_no: ''
@@ -73,9 +91,33 @@ parts:
   oem_part_no: ''
 - name: Level 8 MK6 wheel
   oem_part_no: ''
+- name: OEM Rims
+  oem_part_no: ''
 - name: P-Series Tire
   oem_part_no: ''
+- name: PRG Shackles
+  oem_part_no: ''
+- name: PRG Shackles
+  oem_part_no: ''
+- name: Rancho Xl9000 shock
+  oem_part_no: ''
 - name: Skinny, longer lug bolts
+  oem_part_no: ''
+- name: Stock tires
+  oem_part_no: ''
+- name: Tire size 315/75R16
+  oem_part_no: ''
+- name: Tires
+  oem_part_no: ''
+- name: Tires
+  oem_part_no: ''
+- name: Tires
+  oem_part_no: 305-75r16
+- name: Tires
+  oem_part_no: ''
+- name: Tires
+  oem_part_no: 285/75/16
+- name: Tires
   oem_part_no: ''
 - name: Tires
   oem_part_no: ''
@@ -95,9 +137,18 @@ parts:
   oem_part_no: ''
 - name: Wheel spacers
   oem_part_no: ''
+- name: Wheel spacers
+  oem_part_no: ''
+- name: Wheel spacers
+  oem_part_no: ''
+- name: Wheel well liner modification
+  oem_part_no: ''
+- name: Wheels
+  oem_part_no: ''
 - name: Wheels
   oem_part_no: ''
 sources:
+- t143
 - t202
 - t204
 - t207
@@ -106,11 +157,18 @@ sources:
 - t214
 - t220
 - t224
+- t360
+- t361
 - t423
+- t426
 - t429
+- t430
 - t431
+- t432
 - t433
 - t439
+- t496
+- t605
 - t608
 - t609
 - t612
@@ -126,20 +184,28 @@ sources:
 - t744
 - t745
 - t748
+- t825
 - t862
+- t903
+- t921
 - t925
+- t928
+- t948
+- t950
+- t954
 - t1001
+- t1013
 confidence: community-consensus
 verification:
   local_pass_required: true
-  reviewed_items: 6
-  partial_items: 92
+  reviewed_items: 18
+  partial_items: 212
   partial_fields:
   - applies_to
   - difficulty
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 43
+  withheld_items: 117
   pending_safety_values: 0
 ---
 -->
@@ -238,10 +304,6 @@ Select a stock-size all-terrain or preferred type, such as the 6-lb heavier BFGo
 
 Select a 265/70R16 baseline and consider upgrading to a 285/75R16 for an aggressive look. [t744]
 
-Install 33-inch tires on a stock 16-inch rim and apply the Melt Mod. [t207]
-
-[Partial] [Unverified value] Select a P-Series tire with C or higher load rating and run pressure at 30-35 PSI. [t208]
-
 [Partial] Install 285/75R16 tires on stock rims and apply the melt mod. [t423]
 
 Fit 305/70R16 tires on stock rims and perform metal trimming to clear the fenders. [t423]
@@ -266,11 +328,68 @@ Heat and press the front plastic wheel liner inward to shrink back a specific bu
 
 [Partial] Install 285/75R16 tires on stock wheels and perform a 'melt mod' to clear the front wheel well. [t204]
 
-Install 285/70R17 tires on stock wheels, then apply a melt mod to the front plastic wheel liner. [t204]
+[Partial] Install 285/70R17 tires on stock wheels, then apply a melt mod to the front plastic wheel liner. [t204]
 
 [Partial] Install 285/70R17 tires on stock wheels with no lift, then perform a melt mod to the front plastic liner. [t204]
 
+[Partial] Install 285/70R17 tires on stock wheels and apply a melt mod to the front plastic liner. [t204]
+
+[Partial] Install 285/70R17 tires on stock wheels, then apply a melt mod to the front plastic liner. [t204]
+
+Install 285/70R17 tires on stock wheels and apply a melt mod to the front plastic liner. [t204]
+
 [Partial] Mount BFGoodrich All-Terrain or Ko 33-inch tires onto XD wheels and trim fenders. [t925]
+
+Documents a configuration using 305-75R16 tires mounted on factory rims alongside a 3-inch leveling kit. [t143]
+
+[Partial] Describes running 285/75R16 tires (approximately 33 inches) on a stock Xterra suspension. Notes that while the setup works for tough trails, minor rubbing occurs during off-road turns and can be resolved with heat gun adjustments to inner wheel well plastic. [t360]
+
+[Partial] Achieves a natural look for 33-inch tires on stock suspension by heating and reforming wheel well liners, or adds a 2-3 inch lift to improve stance. [t825]
+
+[Partial] Installs an air bag helper system to level the vehicle and increase stiffness without a significant negative rake. This modification addresses rear sag under load during camping or tailgating. [t903]
+
+[Partial] Recommends selecting a Dynomax exhaust system over Flowmaster for vehicles operating in regions with heavy road salt and chemical treatments to prevent rust. [t921]
+
+Removes factory fenders to resolve wheel well interference after suspension damage, enabling the installation of larger off-road tires. [t928]
+
+Confirms that a combination of OEM rims, 5.5-inch backspacing, and 1.5-inch rear spacers allows 33x13.5/16 tires to fit without rear frame rail contact. [t950]
+
+[Partial] Adds fiberglass front fenders to provide extra clearance for wheel travel and tire coverage on pre-runner builds. [t954]
+
+Evaluates the use of 33-inch tires as a baseline option, with 35-inch tires requiring additional body lift and trimming. [t1013]
+
+[Partial] Describes a tire size increase from 265/70/17 to 285/70/17 on existing wheels, noting the width difference and potential for further upgrades with suspension modifications. [t426]
+
+[Partial] Confirms that upgrading to 16x9 inch wheels is feasible on a 2011 Xterra S model when retaining the original tire size, eliminating the need for additional suspension modifications. [t430]
+
+Installs 305/70R16 Falken Wildpeak AT2 tires on Level 8 wheels, requiring plastic melting and metal adjustment to prevent rubbing during city driving. [t432]
+
+[Partial] Adds a 3-inch spacer to the front suspension for increased lift while monitoring the constant velocity joint operating angles. [t948]
+
+[Partial] Discusses fitting 35-inch tires on a second-generation Xterra using Alcan leaf springs without a body lift, noting the need for fender cutting and rear suspension tuning. [t361]
+
+[Partial] Provides specific load ratings for Alcan springs and describes using PRG shackle holes to adjust vehicle rake and manage long-term sag. [t361]
+
+## Symptoms / When you need this
+
+- Tire rubbing when turning off-road [t360]
+- Desire to upgrade from stock suspension without a full lift initially [t360]
+- [Partial] Desire for larger tire size without major axle swaps [t825]
+- Stock vehicle sits lower visually with large tires [t825]
+- Rear end sags significantly when carrying loaded coolers or cargo [t903]
+- Need for leveling after installing front spacers [t903]
+- [Partial] Desire for a deeper sound compared to the stock muffler [t921]
+- [Partial] Exhaust systems failing due to rust and rot from salt and chemicals [t921]
+- Broken passenger bumpstop and blown Rancho Xl9000 shock from hard impacts [t928]
+- Tire shoved into fender causing wrinkles [t928]
+- Rub marks on upper wheel wells [t950]
+- Tire contact with wheel well only when vehicle is fully stuffed [t950]
+- [Partial] Requirement for plastic trimming in front [t950]
+- [Partial] Planning off-road upgrades on an Xterra [t1013]
+- [Partial] Desire to upgrade wheel appearance or width while maintaining vehicle ride height [t430]
+- Need to clear 35-inch tires in the rear [t361]
+- Potential tire contact with back doors during up-travel [t361]
+- [Partial] Vehicle rake management [t361]
 
 ## Procedure
 
@@ -287,6 +406,8 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t1001] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Wear safety glasses, earplugs, and gloves as per the power tool manufacturer's procedures.
 2. Clean all areas to be welded until they are free of paint, grease, and rust.
 3. Position the inner rings so their bottom surface is flush with the top lip on the wheel.
@@ -297,12 +418,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t433] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select a 265/75R16 Cooper Discoverer STT Maxx tire.
 2. [Partial] Mount the new tires on the vehicle wheels.
 
 </details>
 
 <details><summary>Alternate procedure [t202] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a tire size between 265/75R16 and 315/70R17 for the second-generation Xterra.
 2. [Partial] Ensure wheels have approximately 5.25 to 5.5 inches of backspacing, or use spacers if running wider tires on narrower rims.
@@ -311,12 +436,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t202] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install 285/75R16 tires on OE 16-inch O/R wheels with 5.5 inches of backspacing.
 2. [Partial] Apply a 'melt mod' to the wheel well if necessary, noting results vary by vehicle.
 
 </details>
 
 <details><summary>Alternate procedure [t202] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount 285/70R17 tires on Level 8 MK6 17x8 wheels with 4.5 inches of backspacing.
 2. Perform slight bending or melting of the rear fenders behind plastic to clear tire width.
@@ -325,12 +454,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t202] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Fit LT285/75R16 Cooper Discoverer AT3 tires on OE 16-inch 'S' Aluminum wheels.
 2. [Partial] Install a melt mod to the wheel well for clearance.
 
 </details>
 
 <details><summary>Alternate procedure [t202] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount 265/75R16 Goodyear Wrangler Authority tires on OE 16-inch O/R wheels.
 2. [Partial] Add 1.5-inch spacers if necessary, though they are not strictly required.
@@ -339,12 +472,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t202] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Mount 285/75R16 Nitto Terra Grappler tires on MB TKO wheels.
 2. Apply a melt mod to the wheel well for clearance.
 
 </details>
 
 <details><summary>Alternate procedure [t202] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Fit 265/75R16 Falken Wildpeak AT3W tires on OE 16-inch PRO-4X wheels.
 2. [Partial] Expect potential balancing issues and a slight shake at highway speeds (120kph).
@@ -353,12 +490,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t202] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install 285/70R16 Cooper STT Pro tires on OE 17-inch Titan wheels.
 2. Fit 1.5-inch conversion spacers to change the bolt pattern from 6x4.5 to 6x5.5.
 
 </details>
 
 <details><summary>Alternate procedure [t202] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount 265/75R16 Nitto Trail Grappler tires on OE 16-inch 'S' wheels.
 2. [Partial] Perform cutting and trimming of the front wheel wells, including rotating LCA forward.
@@ -367,26 +508,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t202] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Fit 315/70R16 Nitto Trail Grappler tires on OE 16-inch 'S' wheels.
 2. [Partial] Trim the back of front wheel wells or install a 2-inch body lift for clearance.
 
 </details>
 
-<details><summary>Alternate procedure [t202] [Partial]</summary>
-
-1. Mount 265/75R16 Firestone Destination A/T tires on OE 16-inch 'S' wheels.
-2. Verify backspacing is approximately 5.25 inches (equivalent to a 16x7 wheel with +30mm offset).
-
-</details>
-
-<details><summary>Alternate procedure [t202] [Partial]</summary>
-
-1. Fit 265/75R16 Firestone Destination A/T tires on OE 16-inch 'S' wheels.
-2. Verify backspacing is approximately 5.25 inches (equivalent to a 16x7 wheel with +30mm offset).
-
-</details>
-
 <details><summary>Alternate procedure [t742] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Select a tire size that matches the vehicle's stock dimensions to maintain speedometer accuracy.
 2. [Partial] Choose a Load Range C (6-ply) construction for a balance between on-road comfort and off-road capability.
@@ -395,12 +526,7 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t742] [Partial]</summary>
 
-1. [Partial] Select a tire size that matches the vehicle's stock dimensions to maintain speedometer accuracy.
-2. Choose an aggressive tread pattern suitable for mixed on-road and off-road use.
-
-</details>
-
-<details><summary>Alternate procedure [t742] [Partial]</summary>
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a tire size that matches the vehicle's stock dimensions to maintain speedometer accuracy.
 2. Choose an aggressive tread pattern suitable for mixed on-road and off-road use.
@@ -409,12 +535,25 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t742] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select a tire size that matches the vehicle's stock dimensions to maintain speedometer accuracy.
 2. Choose an aggressive tread pattern suitable for mixed on-road and off-road use.
 
 </details>
 
 <details><summary>Alternate procedure [t742] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
+1. [Partial] Select a tire size that matches the vehicle's stock dimensions to maintain speedometer accuracy.
+2. Choose an aggressive tread pattern suitable for mixed on-road and off-road use.
+
+</details>
+
+<details><summary>Alternate procedure [t742] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a tire size that matches the vehicle's stock dimensions to maintain speedometer accuracy.
 2. [Partial] Choose an aggressive tread pattern suitable for mixed on-road and off-road use.
@@ -423,12 +562,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t431] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Rotate the tires every 4,000 to 4,500 miles.
 2. Re-balance the tires consistently with rotation.
 
 </details>
 
 <details><summary>Alternate procedure [t623] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Tape off the fender area with painters tape to define cut lines.
 2. Cut segments out of the fender using an angle grinder and metal cutting wheels.
@@ -437,12 +580,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t623] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Dremel the cut lines to clean them up.
 2. Sand the edges with 200 grit sandpaper to finish.
 
 </details>
 
 <details><summary>Alternate procedure [t214] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a spacer type based on where the weight transfers: hub-to-hub for lug-centric setups, or wheel-to-wheel for hub/wheel-centric designs.
 2. [Partial] Ensure the inner edge of the spacer seats against the vehicle's hub to prevent excessive pressure on the stock Xterra lugs.
@@ -451,12 +598,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t619] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Mount five tires of the same dimensions on the vehicle.
 2. [Partial] Rotate all five tires in a pattern during every oil change to ensure even wear.
 
 </details>
 
 <details><summary>Alternate procedure [t209] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Unverified value] Air down the tires to 32 psi for trail use, measuring pressure on a hot tire.
 2. [Unverified value] Reinflate the tires back up to 39 psi when returning from trails to street conditions.
@@ -465,12 +616,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t743] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install wheel adapters to bridge the difference between Gen 2 Xterra hubs and larger Titan-style rims.
 2. Select skinny, longer lug bolts specifically designed for these adapters.
 
 </details>
 
 <details><summary>Alternate procedure [t743] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Swap the front differential from a V8 Titan/Pathfinder to handle wider tires without changing suspension geometry.
 2. Replace the half-shafts with those from a V8 Titan or Pathfinder.
@@ -479,12 +634,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t743] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a body lift to raise the chassis for taller tires.
 2. Alternatively, install drop brackets or cut fenders if more clearance is needed.
 
 </details>
 
 <details><summary>Alternate procedure [t745] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Select a tire size of 285 width or wider for the desired aggressive look.
 2. [Partial] Ensure rims are at least 16 inches in diameter to accommodate the larger tread.
@@ -493,6 +652,8 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t621] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select an all-terrain tire with a tread pattern designed for 90% pavement use.
 2. [Partial] Ensure the tire has enough edge sharpness to handle occasional off-pavement camping.
 
@@ -500,19 +661,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t744] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select a tire size of 265/70R16 as the stock baseline.
 2. Consider upgrading to 285/75R16 for an aggressive look without requiring a lift.
 
 </details>
 
-<details><summary>Alternate procedure [t207] [Partial]</summary>
-
-1. [Partial] Install 33-inch tires on a stock 16-inch rim.
-2. Apply the Melt Mod to accommodate the tire width.
-
-</details>
-
 <details><summary>Alternate procedure [t208] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Select a P-series tire instead of an LT-series for better handling on pavement.
 2. [Partial] Ensure the load rating is C or higher if carrying heavy loads, though D or E are acceptable.
@@ -521,12 +679,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t423] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install 285/75R16 tires on stock rims.
 2. Apply the melt mod to prevent rubbing.
 
 </details>
 
 <details><summary>Alternate procedure [t423] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Fit 305/70R16 tires on stock rims.
 2. [Partial] Perform metal trimming to clear the fenders.
@@ -535,12 +697,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t429] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Verify the vehicle has stock wheels or aftermarket wheels with matching backspacing.
 2. Confirm current tire size is 265/75/16 Rugged Trail.
 
 </details>
 
 <details><summary>Alternate procedure [t609] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Mount new Firestone Destination A/T tires on blackwall rims.
 2. Have the shop perform an alignment to ensure settings are correct.
@@ -549,12 +715,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t609] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Replace scratched factory rims with refinished gun metal grey one-piece wheels.
 2. [Partial] Install the new Firestone Destination A/T tires on these custom wheels.
 
 </details>
 
 <details><summary>Alternate procedure [t616] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Turn the front wheels to full lock position.
 2. [Partial] Observe how much clearance remains between the tire and the frame or fender.
@@ -563,12 +733,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t738] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Select 18-inch Rockstar black alloy wheels.
 2. [Partial] Mount a 33-inch tire on the wheel.
 
 </details>
 
 <details><summary>Alternate procedure [t204] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Heat the plastic wheel liner behind the front tire with a heat gun.
 2. Press the heated plastic inward using a piece of wood or large hammer to reshape it.
@@ -577,12 +751,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t204] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install 285/75R16 tires on stock wheels.
 2. Perform a 'melt mod' to clear the front wheel well.
 
 </details>
 
 <details><summary>Alternate procedure [t204] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install 285/70R17 tires on stock 17-inch wheels.
 2. [Partial] Apply a 'melt mod' to the front plastic wheel liner.
@@ -591,6 +769,8 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t204] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install 285/70R17 tires on stock wheels with no lift.
 2. [Partial] Perform a 'melt mod' to the front plastic liner.
 
@@ -598,12 +778,16 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t204] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install 285/70R17 tires on stock wheels.
 2. [Partial] Apply a 'melt mod' to the front plastic liner.
 
 </details>
 
 <details><summary>Alternate procedure [t204] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Install 285/70R17 tires on stock wheels.
 2. Apply a 'melt mod' to the front plastic liner.
@@ -612,6 +796,8 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t204] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install 285/70R17 tires on stock wheels.
 2. [Partial] Apply a 'melt mod' to the front plastic liner.
 
@@ -619,6 +805,8 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t204] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install 285/70R17 tires on stock wheels.
 2. [Partial] Apply a 'melt mod' to the front plastic liner.
 
@@ -626,6 +814,8 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t204] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install 285/70R17 tires on stock wheels.
 2. [Partial] Apply a 'melt mod' to the front plastic liner.
 
@@ -633,11 +823,15 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t612] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Mount the new tires on all four corners.
 
 </details>
 
 <details><summary>Alternate procedure [t612] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Install the wheel spacers to push tires outward.
 
@@ -645,11 +839,15 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t623] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Smash the pinch seam with a ball peen hammer to bend it back.
 
 </details>
 
 <details><summary>Alternate procedure [t623] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Paint the exposed metal on the fender.
 
@@ -657,11 +855,15 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t623] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Place weather stripping along the new fender line to clean up edges.
 
 </details>
 
 <details><summary>Alternate procedure [t209] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Select a 10-ply tire for maximum durability on sharp rocks and varied terrain.
 
@@ -669,11 +871,15 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t224] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Rotate tires every 7000 miles to ensure even wear.
 
 </details>
 
 <details><summary>Alternate procedure [t423] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. Heat the fender liner using a heat source.
 
@@ -681,17 +887,23 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 
 <details><summary>Alternate procedure [t439] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Select a 17-inch or 18-inch wheel based on desired sidewall height for off-pavement capability versus curb-rash resistance.
 
 </details>
 
 <details><summary>Alternate procedure [t609] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Install Firestone Destination A/T tires on blackwall rims for a distinct look.
 
 </details>
 
 <details><summary>Alternate procedure [t925] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Mount BFGoodrich All-Terrain/Ko 33-inch tires onto XD wheels.
 
@@ -711,15 +923,23 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 - heat gun [t204]
 - wood block [t204]
 - large hammer [t204]
+- heat gun [t204]
+- heat gun [t204]
+- [Partial] heat gun [t204]
 
 ## Parts
 
-- [Partial] BFGoodrich All-Terrain: 33x12.50R15, Load Range C [t742]
+- 285/75R16 Tires, TrXus [t360]
+- Air Lift RideControl kit (59562) [t903]
+- Alcan leaf springs [t361]
+- Alcan leaf springs [t361]
+- American Racing ATX Cornice wheels [t430]
 - [Partial] BFGoodrich All-Terrain KO2: Recommended for weight and grip; noted as a solid choice over the Duratracs in this specific thread context. [t621]
 - BFGoodrich All-Terrain T/A [t744]
 - BFGoodrich KO2 T/A [t220]
 - [Partial] Body Lift Kit [t743]
 - [Partial] Bolts for spacers [t1001]
+- Coil overs and shocks [t361]
 - Cooper ATW [t439]
 - [Partial] Cooper Discoverer AT3: Suggested by multiple users for road manners and price, including a 55k warranty. [t621]
 - [Partial] Drop Brackets [t743]
@@ -727,14 +947,29 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 - Duratrac: Alternative option noted for aggressive look and good wear, though availability was an issue. [t621]
 - Duratracs: Commercial traction tires with high load range [t613]
 - [Partial] Dynapro MT [t744]
+- [Partial] Dynomax Exhaust System [t921]
+- Fiberglass front fenders: Provides extra clearance for travel and tire coverage. [t954]
 - [Partial] Firestone Destination AT: Load Range P, 265/75R16 [t742]
+- Flowmaster Super 40 Muffler [t921]
 - [Partial] Goodyear Duratrac: Load Range C, 265/75R16 [t742]
 - [Partial] Hankook Dynapro AT: Suggested for those wanting to avoid the wear of smaller tires while keeping pavement focus. [t621]
 - [Partial] Kumho KM2: Load Range C, 265/75R16 [t742]
 - Level 8 MK6 wheel [t439]
+- OEM Rims [t950]
 - P-Series Tire: Preferred over LT for normal driving [t208]
+- PRG Shackles [t361]
+- PRG Shackles [t361]
+- Rancho Xl9000 shock [t928]
 - [Partial] Skinny, longer lug bolts [t743]
-- Tires: 285 width or wider, such as BFG KO's, Duratracs, Cooper AT3, Nitto Terra Grappler, or Toyo Open Country.; BFGoodrich All-Terrain/Ko [t745, t925]
+- Stock tires [t430]
+- Tire size 315/75R16 [t928]
+- [Partial] Tires: 285 width or wider, such as BFG KO's, Duratracs, Cooper AT3, Nitto Terra Grappler, or Toyo Open Country. [t745]
+- Tires: BFGoodrich All-Terrain/Ko [t925]
+- Tires (305-75r16) [t143]
+- Tires: 285/75/16 Duratracs [t605]
+- Tires (285/75/16) [t825]
+- Tires [t950]
+- Tires: 305/70R16 Falken Wildpeak AT2 [t432]
 - Titan/Pathfinder Half-Shafts [t743]
 - Touch up paint or bedliner [t623]
 - Toyo Open Country AT3 [t220]
@@ -743,13 +978,15 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 - Weld-on Beadlock Kit [t1001]
 - [Partial] Wheel Adapters [t743]
 - Wheel spacers: Types include Lug/Lug, Hub/Lug, most common, and Hub/Wheel centric [t214]
+- Wheel spacers [t950]
+- Wheel spacers [t950]
+- [Partial] Wheel well liner modification [t825]
 - Wheels [t925]
+- Wheels: Level 8 Wheels [t432]
 
 ## Specifications
 
 - **Adapter thickness**: 1.25" [t748] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Cooper Tire Size**: LT265/75R16 [t433] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Recommended PSI range (comfort)**: 25 lbs [t613] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
@@ -761,27 +998,19 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
   - Comparison: owner-reported value.
 - **Stock tire size (approximate diameter)**: 30.6" " [t744] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Target tire width for BFG AT KO2**: 285 [t429] ([Unverified] single report)
+- **Target tire size with suspension setup**: 315/70/17 [t426] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Tire Diameter**: 32 inches [t433] ([Unverified] single report)
+- **Target tire width**: 12.2" [t426] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Tire Size**: 265/75R16 [t202] (Claude-reviewed)
+- **Target tire width for BFG AT KO2**: 285 [t429] (Claude-reviewed)
   - Comparison: owner-reported value.
-- **Tire Size**: 285/75R16 [t202] (Claude-reviewed)
+- **Target wheel size**: 17"x9.5" [t426] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Tire size (factory stock)**: 265/75/16 [t613] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tire Size (LT)**: LT285/75R16 [t202] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Tire size (standard)**: 285/75/16 [t613] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Tire Size (Stock)**: 265/75/R16 [t208] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tire size for Cooper ATW on 17-inch rim**: 265/70R17 (31.7") [t439] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tire Size Range**: 265/75R16 - 315/70R17 [t202] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Tire weight difference (KO2 vs others)**: 6 lbs more per tire [t220] ([Unverified] single report)
   - Comparison: owner-reported value.
 - **Tire Width**: 265 [t612] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
@@ -793,25 +1022,11 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
   - Comparison: owner-reported value.
 - **Wheel Backspacing (Standard)**: ~5.25" to 5.5" [t202] ([Unverified] single report)
   - Comparison: owner-reported value.
-- **Wheel bolt pattern**: 6x5.5" [t748] ([Unverified] single report)
-  - Comparison: owner-reported value.
 - **Wheel diameter**: 18" [t738] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Wheel Offset Equivalent**: ~+30mm (+1.2") [t202] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 - **Wheel Width**: ~16" 'S' Aluminum Wheel [t202] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
-- **Wheel Width (Custom)**: ~17x8" MK6 Wheel [t202] ([Unverified] single report)
-  - Comparison: owner-reported value.
-- **Wheel Width (Custom)**: ~16x8.5" MB TKO Wheel [t202] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
 - **Wheel Width (OE)**: ~16" O/R Wheel [t202] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Wheel Width (PRO-4X)**: ~16" PRO-4X Wheel [t202] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Wheel Width (PRO-4X)**: ~16x8.5" MB TKO Wheel [t202] ([Partial] [Unverified] single report)
-  - Comparison: owner-reported value.
-- **Wheel Width (Titan)**: ~16x8.5" MB TKO Wheel [t202] ([Partial] [Unverified] single report)
   - Comparison: owner-reported value.
 
 ## Tips & gotchas
@@ -820,8 +1035,7 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 - Spray the area with ice water immediately after heating to speed up cooling and setting. [t862]
 - Use power tools and proper PPE including safety glasses, earplugs, and gloves. [t1001]
 - [Partial] Ensure inner rings are positioned to provide an excellent gap between metals for a good penetrating weld. [t1001]
-- Consider upgrading to Load Range E if frequent off-roading over obstacles like tree stumps is expected. [t742]
-- Be aware that heavier tires may slightly impact fuel economy compared to lighter options. [t742]
+- Heavier tires come with a ride and fuel-mileage penalty, which one owner weighed against whether he really needed them. [t742]
 - [Partial] Note that these tires may feel like a 'paddle wheel' in deep water or monsoon conditions. [t742]
 - They offer good performance in snow and mud while maintaining decent highway noise levels. [t742]
 - [Partial] Be prepared for a slightly softer ride compared to C-load tires due to the heavier sidewall. [t742]
@@ -830,7 +1044,6 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 - These tires are well-mannered on the road despite being Load Range E. [t742]
 - [Partial] They handle mud and snow exceptionally well. [t742]
 - [Unverified value] Maintain tire pressure at 35 psi for around-town driving and 38 psi for long Interstate runs to minimize noise. [t431]
-- [Unverified value] Air down the tires to 18 psi specifically for off-road use. [t431]
 - Expect a bit of howling noise from the mud-terrain tread pattern. [t612]
 - The wider tire and spacer combination will make the vehicle stance pop. [t612]
 - [Partial] Expect the ride to feel stiffer and bouncier due to commercial load range. [t613]
@@ -841,7 +1054,7 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 - [Partial] Use a sponge and touch-up paint or bedliner on exposed metal before painting. [t623]
 - Apply weather stripping along the new fender line for a clean look. [t623]
 - [Partial] Use a rubber or vinyl material with a glue/resin track that presses into place (also known as Trim Guard). [t623]
-- The front liner may need adjustment requiring more than the standard melt mod. [t748]
+- With the Titan wheels and either tire size discussed, the front fender liner needs more adjustment than the melt mod alone. [t748]
 - Larger wheels provide less sidewall flex but weigh less than steel alternatives. [t748]
 - Look for brands like Bora or Spidertrax that offer true hub/wheel-centric designs. [t214]
 - Note that 2-inch spacers are less common in the most desirable hub/wheel-centric style. [t214]
@@ -859,8 +1072,6 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 - A 33-inch tire usually fits fine, but a 35-inch requires about an extra inch of up-travel. [t743]
 - Note that adding drop brackets lowers the differential by roughly 2 inches relative to the frame. [t743]
 - [Partial] A 'melt mod' (fender trimming) is often needed for sizes 285 and up. [t745]
-- Tires can be stretched to fit as large as a 305 width without major modification, though some fender trimming may still be required. [t745]
-- [Partial] [Unverified value] Run tire pressure at 30-35 PSI for normal driving conditions. [t208]
 - Note that P-series tires have softer sidewalls which improve handling compared to LTs. [t208]
 - [Partial] Consider a 3-inch body lift if aiming for 35-inch tires instead. [t429]
 - Note that 305/70/16 is an alternative size that fits well. [t429]
@@ -877,6 +1088,30 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 - The bulge altered by this mod only makes contact while turning the wheel. [t204]
 - Tire width is often more to blame for rubbing than the increase in diameter. [t204]
 - [Partial] Trim fenders if running 33-inch tires with wheel spacers [t925]
+- [Partial] A two-inch lift combined with heat gun work on inner wheel well plastic can eliminate rubbing for 33-inch tires. [t360]
+- [Partial] The melt modification is recommended to ensure proper fitment on stock suspension. [t605]
+- 35-inch tires require a body lift, 2-3 inch suspension lift, and sheet metal trimming. [t825]
+- Automatic transmission models run 33-inch tires effectively without re-gearing. [t825]
+- Firestone Sport-Rite kits handle more weight (3,000lbs) and require no drilling but cost around $275 [t903]
+- [Partial] Air Lift system requires drilling into frame rails but offers better warranty and customer service at a lower price point [t903]
+- Exhaust shops can flange the pipe or use adapters to ensure fitment if direct compatibility is uncertain. [t921]
+- Expect some drone with this configuration, though it may not be excessive. [t921]
+- Flowmaster exhausts may not withstand northeast weather conditions effectively. [t921]
+- Dynomax offers a cost-effective alternative with superior resistance to corrosion. [t921]
+- [Partial] Consider building armored fenders mounted to the substructure rather than frame-mounted for load distribution. [t928]
+- [Partial] Rear-only installation is sufficient for minor rubbing during full load conditions. [t950]
+- [Partial] Front wheel trimming may be required if installing spacers on the front axle. [t950]
+- [Partial] Fiberglass fenders are available to support larger tires and increased suspension travel. [t954]
+- [Partial] A 3-inch suspension lift supports 33-inch tires; 35-inch tires require a combined suspension and body lift approach. [t1013]
+- Nitro filling was performed free of charge on the new Hankook AT/M tires. [t426]
+- A Mid-travel suspension setup is required to accommodate larger 315/70/17 tires on 17x9.5 wheels. [t426]
+- Maintaining stock tire sizing ensures the new wheels fit without requiring a lift kit, leveling kit, or spacers. [t430]
+- [Partial] Expect rubbing to occur during mild off-roading despite successful city street fitment. [t432]
+- [Partial] Consider cutting front fenders to accommodate 35-inch tires without a body lift. [t361]
+- Fine-tune bump stops and limit up-travel to prevent rear tire contact with back doors. [t361]
+- Adjust shackle position to manage rake; moving up one hole can compensate for sag. [t361]
+- Alcan springs rated at +800lbs have shown no sag over a year of use. [t361]
+- [Partial] Moving shackle holes upward can correct rake if spring sag occurs. [t361]
 
 ## Common mistakes
 
@@ -887,68 +1122,88 @@ _Procedure reported by [t862]. Photos of this job are in the source: <https://ww
 - [Partial] Choosing tires that are too wide (like 305s) without accounting for the extra protrusion into wheel wells. [t745]
 - [Partial] Expecting ice traction from all-terrain models like KM2s, which perform better on other surfaces. [t745]
 - Choosing tires that are too small for the wheel size, resulting in less effective airing-down capabilities. [t439]
+- [Partial] Failing to account for rear clearance may require cutting fenders or adding a body lift. [t361]
 
 ## Diagrams (links only)
 
-- [image: http://i1131.photobucket.com/albums/m548/jostr2/th_2012-04-02_16-48-37_151.jpg] [t623]
-- [image: http://tapatalk.imageshack.com/v2/14/08/18/be950b9f8db7748c387028ec3de0748e.jpg] [t612]
-- [image: http://tapatalk.imageshack.com/v2/14/08/18/f0dad3d940698b81e74ab8218a97ce26.jpg] [t612]
-- [image: https://i.imgur.com/FQxAHpF.png] [t214]
-- [image: https://i.imgur.com/I7VnBjb.png] [t214]
-- [image: https://i.imgur.com/xXLs2XU.png] [t214]
-- [image: https://www.xterranation.org/data/attachments/9/9420-6bec1db7819f2cf62121a7fb7600d1a0.jpg] [t202]
-- [image: https://www.xterranation.org/data/attachments/9/9421-df20f211c4f7b65440a2e070d9d374dd.jpg] [t202]
-- http://i614.photobucket.com/albums/tt228/thanks28/56839A0C-C4D3-477A-AE5F-8F639592CC0B-5820-00000537CE7F52D0.jpg [t738]
-- http://i90.photobucket.com/albums/k259/admrl20/IMAG0216-1.jpg [t743]
-- http://i900.photobucket.com/albums/ac201/mudchet/518092fe1f44477ccc63fef453f05b70_zpsce8208b9.jpg [t616]
-- http://i900.photobucket.com/albums/ac201/mudchet/d6afb9a0f8b1ce2a437b3e787efcaf5c_zps0d726efb.jpg [t616]
-- http://i900.photobucket.com/albums/ac201/mudchet/f6613698ae337e997de04182a73b7586_zps83841d38.jpg [t616]
-- http://img.tapatalk.com/d/13/12/24/ebezeje7.jpg [t619]
-- http://m.bfgoodrichtires.com/tire-selector/size/31/10.50/15/OE/BNW/mud-terrain-t-a-km2/tire-details [t608]
-- http://products.vividracing.com/hankook_dynapro_atm_rf10_tires_295_70_17_121r_sbl_1013829638.php [t621]
-- http://www.semperx.com/images/gallery/bl01.jpg [t1001]
-- http://www.semperx.com/images/gallery/bl02.jpg [t1001]
-- http://www.tirerack.com/tires/tires...875QR6FC&vehicleSearch=false&fromCompare1=yes [t618]
+- [Partial] http://i1131.photobucket.com/albums/m548/jostr2/th_2012-04-02_16-48-37_151.jpg [t623]
+- [Partial] http://i614.photobucket.com/albums/tt228/thanks28/56839A0C-C4D3-477A-AE5F-8F639592CC0B-5820-00000537CE7F52D0.jpg [t738]
+- http://i616.photobucket.com/albums/tt242/SeXterraPA/Xterra/Modifications/BFG%20KM2s/IMG_0219.jpg [t496]
+- [Partial] http://i90.photobucket.com/albums/k259/admrl20/IMAG0216-1.jpg [t743]
+- [Partial] http://i909.photobucket.com/albums/ac300/ssmith347/IMG_20170211_112812951_zpsrwlq1yre.jpg [t432]
+- [Partial] http://i909.photobucket.com/albums/ac300/ssmith347/IMG_20170211_121532478_zpsgmoyu8bt.jpg [t432]
+- [Partial] http://i909.photobucket.com/albums/ac300/ssmith347/IMG_20170211_155202456_zpsbk3qs9ti.jpg [t432]
+- [Partial] http://i909.photobucket.com/albums/ac300/ssmith347/IMG_20170211_155222135_zpsyzmot2da.jpg [t432]
+- [Partial] http://img.tapatalk.com/d/13/12/24/ebezeje7.jpg [t619]
+- [Partial] http://m.bfgoodrichtires.com/tire-selector/size/31/10.50/15/OE/BNW/mud-terrain-t-a-km2/tire-details [t608]
+- [Partial] http://products.vividracing.com/hankook_dynapro_atm_rf10_tires_295_70_17_121r_sbl_1013829638.php [t621]
+- http://tapatalk.imageshack.com/v2/14/08/18/be950b9f8db7748c387028ec3de0748e.jpg [t612]
+- http://tapatalk.imageshack.com/v2/14/08/18/f0dad3d940698b81e74ab8218a97ce26.jpg [t612]
+- [Partial] http://www.4x4parts.com/i-18980399-xterra-fiberglass-front-fenders.html [t954]
+- [Partial] http://www.semperx.com/images/gallery/bl01.jpg [t1001]
+- [Partial] http://www.semperx.com/images/gallery/bl02.jpg [t1001]
+- [Partial] http://www.tirerack.com/tires/tires...875QR6FC&vehicleSearch=false&fromCompare1=yes [t618]
+- [Partial] https://i.imgur.com/FQxAHpF.png [t214]
+- [Partial] https://i.imgur.com/I7VnBjb.png [t214]
+- [Partial] https://i.imgur.com/xXLs2XU.png [t214]
 - https://lh4.googleusercontent.com/-U9G9StCNucA/UzHvW8MnTFI/AAAAAAAAAXc/X-mMifqgqxI/s640/IMG_0144.JPG [t431]
-- https://lh4.googleusercontent.com/-X8TWIjfYCc8/UPnUMHKeU0I/AAAAAAAABMs/bYolA_Bq2EI/s800/IMG_3421_800x600.JPG [t742]
-- https://lh5.googleusercontent.com/-Q2xfioljiUI/UzHvE9DYnbI/AAAAAAAAAXM/GvduQiG_lto/s640/IMG_0139.JPG [t431]
-- https://lh5.googleusercontent.com/-V9GriiOd5hY/UzHvNJCfwaI/AAAAAAAAAXU/a8KYF4VkDJI/s640/IMG_0143.JPG [t433]
+- [Partial] https://lh4.googleusercontent.com/-X8TWIjfYCc8/UPnUMHKeU0I/AAAAAAAABMs/bYolA_Bq2EI/s800/IMG_3421_800x600.JPG [t742]
+- [Partial] https://lh5.googleusercontent.com/-Q2xfioljiUI/UzHvE9DYnbI/AAAAAAAAAXM/GvduQiG_lto/s640/IMG_0139.JPG [t431]
 - https://lh6.googleusercontent.com/-M5gIsxoKybw/UzHvf71NIpI/AAAAAAAAAXk/Wcjge9Ez3Ng/s640/IMG_0146.JPG [t431]
-- https://www.xterranation.org/data/attachments/11/11622-1573e07dd3218ecca27ff81e64d2552f.jpg [t224]
+- [Partial] https://www.xterranation.org/data/attachments/11/11622-1573e07dd3218ecca27ff81e64d2552f.jpg [t224]
 - https://www.xterranation.org/data/attachments/2/2199-7e5e6bcd0f85bc36f3d271af76e142b0.jpg [t609]
-- www.xterranation.org [t207]
+- [Partial] https://www.xterranation.org/data/attachments/9/9420-6bec1db7819f2cf62121a7fb7600d1a0.jpg [t202]
+- [Partial] https://www.xterranation.org/data/attachments/9/9421-df20f211c4f7b65440a2e070d9d374dd.jpg [t202]
+- [Partial] https://www.youtube.com/watch?v=1Rf7mr-YROE [t921]
+- [Partial] https://www.youtube.com/watch?v=Y1u1foHc_rU [t921]
 
 ## Source attributions
 
-- **t202**: Prime, "Ultimate Tire Fitment Guide", 2017-01-07. https://www.xterranation.org/index.php?threads/ultimate-tire-fitment-guide.7950/
-- **t204**: Macland, "Stock tires to 33s, everything you need to know", 2013-02-13. https://www.xterranation.org/index.php?threads/stock-tires-to-33s-everything-you-need-to-know.2980/
-- **t207**: kking74110, "Tire size", 2023-11-27. https://www.xterranation.org/index.php?threads/tire-size.11071/
-- **t208**: dogsRkids2, "Help with Tires for normal driving", 2023-11-21. https://www.xterranation.org/index.php?threads/help-with-tires-for-normal-driving.11070/
-- **t209**: Twisties, "Cooper Discoverer AT3 4S?", 2023-10-20. https://www.xterranation.org/index.php?threads/cooper-discoverer-at3-4s.11050/
-- **t214**: snoborderphx, "Wheel Spacers Overview: Hub/Lug/Wheel-Centric", 2015-04-07. https://www.xterranation.org/index.php?threads/wheel-spacers-overview-hub-lug-wheel-centric.6706/
-- **t220**: gta6198, "BFG KO2 T/A or Toyo Open Country AT3?", 2021-01-20. https://www.xterranation.org/index.php?threads/bfg-ko2-t-a-or-toyo-open-country-at3.9885/
-- **t224**: Jguru23, "Need tires...losing my mind", 2018-06-07. https://www.xterranation.org/index.php?threads/need-tires-losing-my-mind.8448/
-- **t423**: Southpaw, "Very early take on my new setup", 2017-09-28. https://www.xterranation.org/index.php?threads/very-early-take-on-my-new-setup.8231/
-- **t429**: RioDeColumbia, "BFG AT KO2 rubbing question.", 2015-03-16. https://www.xterranation.org/index.php?threads/bfg-at-ko2-rubbing-question.6611/
-- **t431**: Levi_Xterra, "Experience with Cooper Tires??", 2014-03-16. https://www.xterranation.org/index.php?threads/experience-with-cooper-tires.4977/
-- **t433**: Xterrian13, "Tire upgrade", 2016-12-17. https://www.xterranation.org/index.php?threads/tire-upgrade.7876/
-- **t439**: HammermillX07, "17" versus 18" wheels", 2015-10-05. https://www.xterranation.org/index.php?threads/17-versus-18-wheels.7249/
-- **t608**: Manchi, "BFGOODRICH 31x10,5Ã—15 KM2 - how to choose rims?", 2015-05-15. https://www.xterranation.org/index.php?threads/bfgoodrich-31x10-5%C3%83%E2%80%9415-km2-how-to-choose-rims.6864/
-- **t609**: rolling rock, "New shoes", 2014-12-14. https://www.xterranation.org/index.php?threads/new-shoes.6254/
-- **t612**: NoahSki, "Firestone Destination MT", 2014-08-18. https://www.xterranation.org/index.php?threads/firestone-destination-mt.5807/
-- **t613**: 2011XTERROR, "New Duratracs", 2014-07-15. https://www.xterranation.org/index.php?threads/new-duratracs.5668/
-- **t616**: sirulrik11, "Tire Fitment??", 2014-03-25. https://www.xterranation.org/index.php?threads/tire-fitment.5042/
-- **t618**: jconway23, "Need Tires Soon", 2014-02-06. https://www.xterranation.org/index.php?threads/need-tires-soon.4767/
-- **t619**: Macland, "The fifth wheel conundrum", 2013-01-19. https://www.xterranation.org/index.php?threads/the-fifth-wheel-conundrum.2851/
-- **t621**: TN4x4Xterra, "New tires soon.... :(", 2013-11-08. https://www.xterranation.org/index.php?threads/new-tires-soon.4346/
-- **t623**: sleeper00, "35's are a Go!", 2012-03-25. https://www.xterranation.org/index.php?threads/35s-are-a-go.1295/
-- **t738**: HkPlinker, "Rockstar wheels and 17in tires ? ?", 2013-08-18. https://www.xterranation.org/index.php?threads/rockstar-wheels-and-17in-tires.3948/
-- **t742**: Airmapper, "Tire Time", 2013-01-05. https://www.xterranation.org/index.php?threads/tire-time.2742/
-- **t743**: drbandkgb, "17" Titan rims "Desert Runner"", 2012-12-01. https://www.xterranation.org/index.php?threads/17-titan-rims-desert-runner.2562/
-- **t744**: gunna15, "Ordering new tires today.....", 2012-11-28. https://www.xterranation.org/index.php?threads/ordering-new-tires-today.2539/
-- **t745**: drbandkgb, "Looking for Tires", 2012-09-29. https://www.xterranation.org/index.php?threads/looking-for-tires.2281/
-- **t748**: Deltaphi216, "titan 6 spoke 18" wheels on a 2nd gen Xterra", 2011-12-12. https://www.xterranation.org/index.php?threads/titan-6-spoke-18-wheels-on-a-2nd-gen-xterra.531/
+- **t143**: "Raising my '06 Xterra", 2024-09-21. https://www.xterranation.org/index.php?threads/raising-my-06-xterra.11261/
+- **t202**: "Ultimate Tire Fitment Guide", 2017-01-07. https://www.xterranation.org/index.php?threads/ultimate-tire-fitment-guide.7950/
+- **t204**: "Stock tires to 33s, everything you need to know", 2013-02-13. https://www.xterranation.org/index.php?threads/stock-tires-to-33s-everything-you-need-to-know.2980/
+- **t207**: "Tire size", 2023-11-27. https://www.xterranation.org/index.php?threads/tire-size.11071/
+- **t208**: "Help with Tires for normal driving", 2023-11-21. https://www.xterranation.org/index.php?threads/help-with-tires-for-normal-driving.11070/
+- **t209**: "Cooper Discoverer AT3 4S?", 2023-10-20. https://www.xterranation.org/index.php?threads/cooper-discoverer-at3-4s.11050/
+- **t214**: "Wheel Spacers Overview: Hub/Lug/Wheel-Centric", 2015-04-07. https://www.xterranation.org/index.php?threads/wheel-spacers-overview-hub-lug-wheel-centric.6706/
+- **t220**: "BFG KO2 T/A or Toyo Open Country AT3?", 2021-01-20. https://www.xterranation.org/index.php?threads/bfg-ko2-t-a-or-toyo-open-country-at3.9885/
+- **t224**: "Need tires...losing my mind", 2018-06-07. https://www.xterranation.org/index.php?threads/need-tires-losing-my-mind.8448/
+- **t360**: "Suspension Advice", 2023-02-20. https://www.xterranation.org/index.php?threads/suspension-advice.10869/
+- **t361**: "Alcans", 2023-01-19. https://www.xterranation.org/index.php?threads/alcans.10837/
+- **t423**: "Very early take on my new setup", 2017-09-28. https://www.xterranation.org/index.php?threads/very-early-take-on-my-new-setup.8231/
+- **t426**: "New Hankooks AT/M", 2018-05-31. https://www.xterranation.org/index.php?threads/new-hankooks-at-m.8441/
+- **t429**: "BFG AT KO2 rubbing question.", 2015-03-16. https://www.xterranation.org/index.php?threads/bfg-at-ko2-rubbing-question.6611/
+- **t430**: "New wheels with stock tires", 2017-10-29. https://www.xterranation.org/index.php?threads/new-wheels-with-stock-tires.8249/
+- **t431**: "Experience with Cooper Tires??", 2014-03-16. https://www.xterranation.org/index.php?threads/experience-with-cooper-tires.4977/
+- **t432**: HightecRednec, "305/70/16 Falken Wildpeak AT2 on Level 8 Wheels", 2017-02-11. https://www.xterranation.org/index.php?threads/305-70-16-falken-wildpeak-at2-on-level-8-wheels.8009/
+- **t433**: "Tire upgrade", 2016-12-17. https://www.xterranation.org/index.php?threads/tire-upgrade.7876/
+- **t439**: "17" versus 18" wheels", 2015-10-05. https://www.xterranation.org/index.php?threads/17-versus-18-wheels.7249/
+- **t496**: XterraPA, "Evolution Of The Beast", 2020-05-04. https://www.xterranation.org/index.php?threads/evolution-of-the-beast.9504/
+- **t605**: "Will duratracs rub?", 2015-07-31. https://www.xterranation.org/index.php?threads/will-duratracs-rub.7080/
+- **t608**: "BFGOODRICH 31x10,5Ã—15 KM2 - how to choose rims?", 2015-05-15. https://www.xterranation.org/index.php?threads/bfgoodrich-31x10-5%C3%83%E2%80%9415-km2-how-to-choose-rims.6864/
+- **t609**: "New shoes", 2014-12-14. https://www.xterranation.org/index.php?threads/new-shoes.6254/
+- **t612**: "Firestone Destination MT", 2014-08-18. https://www.xterranation.org/index.php?threads/firestone-destination-mt.5807/
+- **t613**: "New Duratracs", 2014-07-15. https://www.xterranation.org/index.php?threads/new-duratracs.5668/
+- **t616**: "Tire Fitment??", 2014-03-25. https://www.xterranation.org/index.php?threads/tire-fitment.5042/
+- **t618**: "Need Tires Soon", 2014-02-06. https://www.xterranation.org/index.php?threads/need-tires-soon.4767/
+- **t619**: "The fifth wheel conundrum", 2013-01-19. https://www.xterranation.org/index.php?threads/the-fifth-wheel-conundrum.2851/
+- **t621**: "New tires soon.... :(", 2013-11-08. https://www.xterranation.org/index.php?threads/new-tires-soon.4346/
+- **t623**: "35's are a Go!", 2012-03-25. https://www.xterranation.org/index.php?threads/35s-are-a-go.1295/
+- **t738**: "Rockstar wheels and 17in tires ? ?", 2013-08-18. https://www.xterranation.org/index.php?threads/rockstar-wheels-and-17in-tires.3948/
+- **t742**: "Tire Time", 2013-01-05. https://www.xterranation.org/index.php?threads/tire-time.2742/
+- **t743**: "17" Titan rims "Desert Runner"", 2012-12-01. https://www.xterranation.org/index.php?threads/17-titan-rims-desert-runner.2562/
+- **t744**: "Ordering new tires today.....", 2012-11-28. https://www.xterranation.org/index.php?threads/ordering-new-tires-today.2539/
+- **t745**: "Looking for Tires", 2012-09-29. https://www.xterranation.org/index.php?threads/looking-for-tires.2281/
+- **t748**: "titan 6 spoke 18" wheels on a 2nd gen Xterra", 2011-12-12. https://www.xterranation.org/index.php?threads/titan-6-spoke-18-wheels-on-a-2nd-gen-xterra.531/
+- **t825**: "2011 lift options?", 2019-08-12. https://www.xterranation.org/index.php?threads/2011-lift-options.8977/
 - **t862**: Macland, "How To: The Melt Mod--33" tires on 2nd Gen", 2013-02-16. https://www.xterranation.org/index.php?threads/how-to-the-melt-mod-33-tires-on-2nd-gen.2992/
-- **t925**: HAIRY_XTERRY, "lots of New Parts", 2014-07-08. https://www.xterranation.org/index.php?threads/lots-of-new-parts.5636/
+- **t903**: "Ordered! Air Lift 59562 RideControl, ride control (not Firestone Sport-Rite)", 2015-09-24. https://www.xterranation.org/index.php?threads/ordered-air-lift-59562-ridecontrol-ride-control-not-firestone-sport-rite.7211/
+- **t921**: "Flowmaster super 40 size?", 2015-07-27. https://www.xterranation.org/index.php?threads/flowmaster-super-40-size.7073/
+- **t925**: "lots of New Parts", 2014-07-08. https://www.xterranation.org/index.php?threads/lots-of-new-parts.5636/
+- **t928**: "About to start some body modding", 2014-05-14. https://www.xterranation.org/index.php?threads/about-to-start-some-body-modding.5342/
+- **t948**: "Spacer question", 2015-08-07. https://www.xterranation.org/index.php?threads/spacer-question.7107/
+- **t950**: "Tire rub at full stuff?", 2015-07-23. https://www.xterranation.org/index.php?threads/tire-rub-at-full-stuff.7063/
+- **t954**: "Building a pre-runner!!", 2015-05-31. https://www.xterranation.org/index.php?threads/building-a-pre-runner.6910/
 - **t1001**: Oz_X, "How-to: DIY Beadlocks", 2012-03-20. https://www.xterranation.org/index.php?threads/how-to-diy-beadlocks.1261/
+- **t1013**: "First time lifting", 2014-09-20. https://www.xterranation.org/index.php?threads/first-time-lifting.5934/
 

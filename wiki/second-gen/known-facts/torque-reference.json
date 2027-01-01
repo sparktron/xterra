@@ -10,7 +10,7 @@
     "gid": 445285377,
     "context": "Swaybar Mounting Brackets: 96 ft-lbs [FSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "96",
@@ -21,6 +21,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A2"
   },
   {
@@ -41,8 +44,11 @@
         "variant": "VQ40DE"
       }
     ],
-    "status": "Candidate numeric agreement — applicability unverified",
+    "factory_comparison": "Candidate numeric agreement — applicability unverified",
     "diagram_candidates": [],
+    "drawing_comparison": "",
+    "label_note": "",
+    "status": "Candidate numeric agreement — applicability unverified",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=C2"
   },
   {
@@ -56,7 +62,7 @@
     "gid": 445285377,
     "context": "Swaybar Connecting Rod (Both Ends): 62 ft-lbs (Replace After Removal) [FSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "62",
@@ -67,6 +73,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A3"
   },
   {
@@ -80,7 +89,7 @@
     "gid": 445285377,
     "context": "LCA Bump Stop: 14 ft-lbs [FSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "14",
@@ -91,6 +100,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A4"
   },
   {
@@ -104,7 +116,7 @@
     "gid": 445285377,
     "context": "Fill Plug.....26 ft-lbs",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "26",
@@ -115,6 +127,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=C4"
   },
   {
@@ -128,7 +143,7 @@
     "gid": 445285377,
     "context": "LCA Cam Bolt: 100 ft-lbs [FSU-5]",
     "manual": [],
-    "status": "Rounded match (135 N·m) — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "99.6",
@@ -136,9 +151,13 @@
         "citation": "2006 FSM FSU-5",
         "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
         "status": "drawing — pending human review",
+        "basis": "2006 FSM FSU-5 states the cam bolt as 135 N·m; the drawing review's 99.6 ft-lb is that value converted, and the sheet's 100 ft-lb is 135.6 N·m. Carried over from torque_reference.report (93880cf, 2026-12-13)",
         "comparison": "Rounded match (135 N·m)"
       }
     ],
+    "drawing_comparison": "Rounded match (135 N·m) — human review pending",
+    "label_note": "",
+    "status": "Rounded match (135 N·m) — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A5"
   },
   {
@@ -152,7 +171,7 @@
     "gid": 445285377,
     "context": "Drain Plug.....26 ft-lbs",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "26",
@@ -163,6 +182,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=C5"
   },
   {
@@ -176,7 +198,7 @@
     "gid": 445285377,
     "context": "LCA Ball Joint Nut: 70 ft-lbs (Replace After Removal) [FSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "70",
@@ -187,6 +209,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A6"
   },
   {
@@ -200,7 +225,7 @@
     "gid": 445285377,
     "context": "UCA Mount Bolt: 94 ft-lbs [FSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "94",
@@ -211,6 +236,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A7"
   },
   {
@@ -224,7 +252,7 @@
     "gid": 445285377,
     "context": "Fill Plug.....25 ft-lbs",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -235,6 +263,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=C7"
   },
   {
@@ -248,7 +279,7 @@
     "gid": 445285377,
     "context": "UCA Ball Joint Nut: 58 ft-lbs (Replace Cotter Pin After Removal) [FSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "58",
@@ -259,6 +290,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A8"
   },
   {
@@ -272,7 +306,7 @@
     "gid": 445285377,
     "context": "Drain Plug.....25 ft-lbs",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -283,6 +317,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=C8"
   },
   {
@@ -296,7 +333,7 @@
     "gid": 445285377,
     "context": "Lower Shock Mount: 155 ft-lbs [FSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "155",
@@ -307,6 +344,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A9"
   },
   {
@@ -320,7 +360,7 @@
     "gid": 445285377,
     "context": "Upper Shock Mount Nuts: 22 ft-lbs (there are 3 nuts) [FSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "22",
@@ -331,6 +371,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A10"
   },
   {
@@ -344,7 +387,7 @@
     "gid": 445285377,
     "context": "Shock Upper Spring Seat Nut: 30 ft-lbs (Replace After Removal) [FSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "30",
@@ -355,6 +398,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A11"
   },
   {
@@ -368,7 +414,7 @@
     "gid": 445285377,
     "context": "Wheel Hub Mounting Bolts: 44 ft-lbs (there are 4 bolts) (Replace After Removal) [FAX-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "44",
@@ -379,6 +425,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A12"
   },
   {
@@ -392,7 +441,7 @@
     "gid": 445285377,
     "context": "Center Hub Nut: 101 ft-lbs (Replace Cotter Pin After Removal) [FSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "101",
@@ -403,6 +452,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A13"
   },
   {
@@ -416,7 +468,7 @@
     "gid": 445285377,
     "context": "Bump Stop: 14 ft-lbs [RSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "14",
@@ -435,6 +487,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A17"
   },
   {
@@ -448,7 +503,7 @@
     "gid": 445285377,
     "context": "Swaybar Mount: 36 ft-lbs [RSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "36",
@@ -467,6 +522,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A18"
   },
   {
@@ -480,7 +538,7 @@
     "gid": 445285377,
     "context": "Swaybar Connecting Rod Nuts: 32 ft-lbs (Replace After Removal) [RSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "32",
@@ -499,6 +557,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A19"
   },
   {
@@ -512,7 +573,7 @@
     "gid": 445285377,
     "context": "Upper Shock Mount Nut: 33 ft-lbs (Replace After Removal) [RSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "33",
@@ -531,6 +592,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A20"
   },
   {
@@ -544,7 +608,7 @@
     "gid": 445285377,
     "context": "Lower Shock Mount: 148 ft-lbs [RSU-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "148",
@@ -563,6 +627,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A21"
   },
   {
@@ -576,7 +643,7 @@
     "gid": 445285377,
     "context": "Spring Shackle: 77 ft-lbs (Both upper and lower) [RSU-5]",
     "manual": [],
-    "status": "Numeric match / Potential discrepancy — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "77",
@@ -595,6 +662,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Numeric match / Potential discrepancy — human review pending",
+    "label_note": "",
+    "status": "Numeric match / Potential discrepancy — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A22"
   },
   {
@@ -608,7 +678,7 @@
     "gid": 445285377,
     "context": "Front Leaf Spring Mount Bolt: 84 ft-lbs (Replace After Removal) [RSU-5]",
     "manual": [],
-    "status": "Numeric match / Potential discrepancy — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "84",
@@ -627,6 +697,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Numeric match / Potential discrepancy — human review pending",
+    "label_note": "",
+    "status": "Numeric match / Potential discrepancy — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A23"
   },
   {
@@ -640,7 +713,7 @@
     "gid": 445285377,
     "context": "Axle U-Bolt Nuts: 53 ft-lbs (Replace After Removal) [RSU-5]",
     "manual": [],
-    "status": "Numeric match / Potential discrepancy — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "53",
@@ -659,6 +732,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Numeric match / Potential discrepancy — human review pending",
+    "label_note": "",
+    "status": "Numeric match / Potential discrepancy — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A24"
   },
   {
@@ -672,7 +748,7 @@
     "gid": 445285377,
     "context": "Dynamic Dampener (weight): 14 ft-lbs",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "14",
@@ -683,6 +759,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A25"
   },
   {
@@ -696,7 +775,7 @@
     "gid": 445285377,
     "context": "Diff Mounting Bolts: 135 ft-lbs [FFD-14]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "135",
@@ -707,6 +786,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A29"
   },
   {
@@ -720,7 +802,7 @@
     "gid": 445285377,
     "context": "Crossmember Bolts: 96 ft-lbs [FFD-14]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "96",
@@ -731,6 +813,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A30"
   },
   {
@@ -744,7 +829,7 @@
     "gid": 445285377,
     "context": "Pinion Nut: 138-216 ft-lbs (Replace After Removal) [FFD-16]",
     "manual": [],
-    "status": "Numeric match / Potential discrepancy — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "138-216",
@@ -763,6 +848,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Numeric match / Potential discrepancy — human review pending",
+    "label_note": "",
+    "status": "Numeric match / Potential discrepancy — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A31"
   },
   {
@@ -776,7 +864,7 @@
     "gid": 445285377,
     "context": "Ring Gear Bolts: 43 ft-lbs [FFD-16]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "43",
@@ -787,6 +875,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A32"
   },
   {
@@ -800,7 +891,7 @@
     "gid": 445285377,
     "context": "Carrier Bearing Journal: 69 ft-lbs [FFD-16]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "69",
@@ -811,6 +902,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A33"
   },
   {
@@ -824,7 +918,7 @@
     "gid": 445285377,
     "context": "Diff Cover Bolts: 30 ft-lbs [FFD-16]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "30",
@@ -835,6 +929,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A34"
   },
   {
@@ -848,7 +945,7 @@
     "gid": 445285377,
     "context": "Pinion Nut: 107-238 ft-lbs (Replace After Removal) [RFD-15]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "107-238",
@@ -859,6 +956,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A38"
   },
   {
@@ -872,7 +972,7 @@
     "gid": 445285377,
     "context": "Ring Gear Bolts: 58 ft-lbs [RFD-15]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "58",
@@ -883,6 +983,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A39"
   },
   {
@@ -896,7 +999,7 @@
     "gid": 445285377,
     "context": "Carrier Bearing Journal: 69 ft-lbs [RFD-15]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "69",
@@ -907,6 +1010,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A40"
   },
   {
@@ -920,7 +1026,7 @@
     "gid": 445285377,
     "context": "Axle Bearing/Hub Nuts: 49 ft-lbs (there are 4 nuts) [RAX-7]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "49",
@@ -931,6 +1037,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A41"
   },
   {
@@ -944,7 +1053,7 @@
     "gid": 445285377,
     "context": "Diff Cover Bolts: 36 ft-lbs [RFD-15]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "36",
@@ -955,6 +1064,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A42"
   },
   {
@@ -968,7 +1080,7 @@
     "gid": 445285377,
     "context": "Pinion Nut: 220-500 ft-lbs (Replace After Removal) [RFD-50]",
     "manual": [],
-    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "220-500",
@@ -979,6 +1091,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A46"
   },
   {
@@ -992,7 +1107,7 @@
     "gid": 445285377,
     "context": "Ring Gear Bolts: 133 ft-lbs (Replace After Removal) [RFD-50]",
     "manual": [],
-    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "133",
@@ -1003,6 +1118,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A47"
   },
   {
@@ -1016,7 +1134,7 @@
     "gid": 445285377,
     "context": "Carrier Bearing Journal: 80 ft-lbs [RFD-50]",
     "manual": [],
-    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "80",
@@ -1027,6 +1145,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A48"
   },
   {
@@ -1040,7 +1161,7 @@
     "gid": 445285377,
     "context": "Axle Bearing/Hub Nuts: 89 ft-lbs (there are 4 nuts) [RFD-50]",
     "manual": [],
-    "status": "Potential discrepancy — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "41",
@@ -1051,6 +1172,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Potential discrepancy — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Potential discrepancy — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A49"
   },
   {
@@ -1064,7 +1188,7 @@
     "gid": 445285377,
     "context": "Diff Breather: 31 in-lbs [RFD-50]",
     "manual": [],
-    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "31",
@@ -1075,6 +1199,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A50"
   },
   {
@@ -1088,7 +1215,7 @@
     "gid": 445285377,
     "context": "Diff Cover Bolts: 31 ft-lbs",
     "manual": [],
-    "status": "Numeric match / Potential discrepancy — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "31",
@@ -1107,6 +1234,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Numeric match / Potential discrepancy — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Numeric match / Potential discrepancy — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A51"
   },
   {
@@ -1120,7 +1250,7 @@
     "gid": 445285377,
     "context": "Pinion Nut: 220-500 ft-lbs (Replace After Removal) [RFD-123]",
     "manual": [],
-    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "220-500",
@@ -1131,6 +1261,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A55"
   },
   {
@@ -1144,7 +1277,7 @@
     "gid": 445285377,
     "context": "Ring Gear Bolts: 135 ft-lbs (Replace After Removal) [RFD-123]",
     "manual": [],
-    "status": "Not specified — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "Not specified",
@@ -1155,6 +1288,9 @@
         "comparison": "Not specified"
       }
     ],
+    "drawing_comparison": "Not specified — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Not specified — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A56"
   },
   {
@@ -1168,7 +1304,7 @@
     "gid": 445285377,
     "context": "Carrier Bearing Journal: 80 ft-lbs [RFD-123]",
     "manual": [],
-    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "80",
@@ -1179,6 +1315,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A57"
   },
   {
@@ -1192,7 +1331,7 @@
     "gid": 445285377,
     "context": "Axle Bearing/Hub Nuts: 87 ft-lbs (there are 4 nuts) [RFD-123]",
     "manual": [],
-    "status": "Potential discrepancy — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "41",
@@ -1203,6 +1342,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Potential discrepancy — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Potential discrepancy — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A58"
   },
   {
@@ -1216,7 +1358,7 @@
     "gid": 445285377,
     "context": "Diff Breather: 31 in-lbs [RFD-123]",
     "manual": [],
-    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "31",
@@ -1227,6 +1369,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A59"
   },
   {
@@ -1240,7 +1385,7 @@
     "gid": 445285377,
     "context": "Locker Wire Harness: 89 in-lbs [RFD-123]",
     "manual": [],
-    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "89",
@@ -1251,6 +1396,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Numeric match — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A60"
   },
   {
@@ -1264,7 +1412,7 @@
     "gid": 445285377,
     "context": "Diff Cover Bolts: 31 ft-lbs [RFD-123]",
     "manual": [],
-    "status": "Potential discrepancy — human review pending; M225 label conflicts with M226 manual",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "26",
@@ -1283,6 +1431,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Potential discrepancy — human review pending",
+    "label_note": "M225 label conflicts with M226 manual",
+    "status": "Potential discrepancy — human review pending; M225 label conflicts with M226 manual",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A61"
   },
   {
@@ -1296,7 +1447,7 @@
     "gid": 445285377,
     "context": "Flange Nut: 44 ft-lbs (Replace After Removal) [PR-5]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "44",
@@ -1307,6 +1458,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A65"
   },
   {
@@ -1320,7 +1474,7 @@
     "gid": 445285377,
     "context": "Flange Nut: 71 ft-lbs (Replace After Removal) [PR-10]",
     "manual": [],
-    "status": "Potential discrepancy — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "77",
@@ -1331,6 +1485,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Potential discrepancy — human review pending",
+    "label_note": "",
+    "status": "Potential discrepancy — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A69"
   },
   {
@@ -1344,7 +1501,7 @@
     "gid": 445285377,
     "context": "Flange Nut: 41 ft-lbs (Replace After Removal) [PR-11]",
     "manual": [],
-    "status": "Potential discrepancy — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "44",
@@ -1355,6 +1512,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Potential discrepancy — human review pending",
+    "label_note": "",
+    "status": "Potential discrepancy — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A73"
   },
   {
@@ -1368,7 +1528,7 @@
     "gid": 445285377,
     "context": "Slide Pin Bolt: 32 ft-lbs [BR-22]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "32",
@@ -1379,6 +1539,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A77"
   },
   {
@@ -1392,7 +1555,7 @@
     "gid": 445285377,
     "context": "Torque Member Bolt: 136 ft-lbs [BR-22]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "136",
@@ -1403,6 +1566,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A78"
   },
   {
@@ -1416,7 +1582,7 @@
     "gid": 445285377,
     "context": "Union Bolt: 24 ft-lbs [BR-22]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "24",
@@ -1427,6 +1593,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A79"
   },
   {
@@ -1440,7 +1609,7 @@
     "gid": 445285377,
     "context": "Bleed Valve: 69 in-lbs [BR-22]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "69",
@@ -1451,6 +1620,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A80"
   },
   {
@@ -1464,7 +1636,7 @@
     "gid": 445285377,
     "context": "Slide Pin Bolt: 19 ft-lbs [BR-28]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "19",
@@ -1475,6 +1647,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A84"
   },
   {
@@ -1488,7 +1663,7 @@
     "gid": 445285377,
     "context": "Torque Member Bolt: 76 ft-lbs [BR-28]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "76",
@@ -1499,6 +1674,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A85"
   },
   {
@@ -1512,7 +1690,7 @@
     "gid": 445285377,
     "context": "Brake Line: 19 ft-lbs [BR-28]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "19",
@@ -1523,6 +1701,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A86"
   },
   {
@@ -1536,7 +1717,7 @@
     "gid": 445285377,
     "context": "Bleed Valve: 69 in-lbs [BR-22]",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "69",
@@ -1547,6 +1728,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A87"
   },
   {
@@ -1567,8 +1751,11 @@
         "variant": "VQ40DE"
       }
     ],
-    "status": "Candidate numeric agreement — applicability unverified",
+    "factory_comparison": "Candidate numeric agreement — applicability unverified",
     "diagram_candidates": [],
+    "drawing_comparison": "",
+    "label_note": "",
+    "status": "Candidate numeric agreement — applicability unverified",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A91"
   },
   {
@@ -1582,7 +1769,7 @@
     "gid": 445285377,
     "context": "Transfer Case Fill Plug: 26 ft-lbs (Replace Gasket)",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "26",
@@ -1593,6 +1780,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A93"
   },
   {
@@ -1606,7 +1796,7 @@
     "gid": 445285377,
     "context": "Transfer Case Drain Plug: 26 ft-lbs (Replace Gasket)",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "26",
@@ -1617,6 +1807,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A94"
   },
   {
@@ -1630,7 +1823,7 @@
     "gid": 445285377,
     "context": "Front Differential Fill Plug: 25 ft-lbs (Replace Gasket)",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -1641,6 +1834,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A96"
   },
   {
@@ -1654,7 +1850,7 @@
     "gid": 445285377,
     "context": "Front Differential Drain Plug: 25 ft-lbs (Replace Gasket)",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -1665,6 +1861,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A97"
   },
   {
@@ -1678,7 +1877,7 @@
     "gid": 445285377,
     "context": "Rear Differential Fill Plug (C200): 36 ft-lbs (Apply Silicon RTV or Equal)",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "36",
@@ -1689,6 +1888,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A99"
   },
   {
@@ -1702,7 +1904,7 @@
     "gid": 445285377,
     "context": "Rear Differential Drain Plug (C200): 36 ft-lbs (Replace Gasket)",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "36",
@@ -1713,6 +1915,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A100"
   },
   {
@@ -1726,7 +1931,7 @@
     "gid": 445285377,
     "context": "Rear Differential Fill Plug (M226) (with or without Locker): 25 ft-lbs (Apply Silicon RTV or Equal)",
     "manual": [],
-    "status": "Numeric match / Potential discrepancy — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -1745,6 +1950,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Numeric match / Potential discrepancy — human review pending",
+    "label_note": "",
+    "status": "Numeric match / Potential discrepancy — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A102"
   },
   {
@@ -1758,7 +1966,7 @@
     "gid": 445285377,
     "context": "Rear Differential Drain Plug (M226) (with or without Locker): 20 ft-lbs (Apply Silicon RTV or Equal)",
     "manual": [],
-    "status": "Numeric match / Potential discrepancy — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "20",
@@ -1777,6 +1985,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Numeric match / Potential discrepancy — human review pending",
+    "label_note": "",
+    "status": "Numeric match / Potential discrepancy — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A103"
   },
   {
@@ -1790,7 +2001,7 @@
     "gid": 445285377,
     "context": "Manual Transmission Fill Plug: 25 ft-lbs (Replace Gasket)",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -1801,6 +2012,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A105"
   },
   {
@@ -1814,7 +2028,7 @@
     "gid": 445285377,
     "context": "Manual Transmission Drain Plug: 25 ft-lbs (Replace Gasket)",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -1825,6 +2039,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A106"
   },
   {
@@ -1838,7 +2055,7 @@
     "gid": 445285377,
     "context": "Automatic Transmission Drain Plug: 25 ft-lbs (Replace Gasket) (both 2wd and 4wd models)",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -1849,6 +2066,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A108"
   },
   {
@@ -1862,7 +2082,7 @@
     "gid": 445285377,
     "context": "Intake Manifold: Bolts: First Pass: 5 ft-lb Second Pass: 21 ft-lb",
     "manual": [],
-    "status": "Potential discrepancy — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "65",
@@ -1873,6 +2093,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Potential discrepancy — human review pending",
+    "label_note": "",
+    "status": "Potential discrepancy — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A111"
   },
   {
@@ -1886,7 +2109,7 @@
     "gid": 445285377,
     "context": "Intake Manifold: Bolts: First Pass: 5 ft-lb Second Pass: 21 ft-lb",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "21",
@@ -1897,6 +2120,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A111"
   },
   {
@@ -1910,7 +2136,7 @@
     "gid": 445285377,
     "context": "Intake Manifold: Studs: 8 ft-lb (If removed from Engine Block)",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "8",
@@ -1921,6 +2147,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A112"
   },
   {
@@ -1941,8 +2170,11 @@
         "variant": "Original equipment wheels"
       }
     ],
-    "status": "Candidate numeric agreement — applicability unverified",
+    "factory_comparison": "Candidate numeric agreement — applicability unverified",
     "diagram_candidates": [],
+    "drawing_comparison": "",
+    "label_note": "",
+    "status": "Candidate numeric agreement — applicability unverified",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=445285377&range=A117"
   },
   {
@@ -1963,8 +2195,11 @@
         "variant": "Original equipment wheels"
       }
     ],
-    "status": "Candidate numeric agreement — applicability unverified (different model year)",
+    "factory_comparison": "Candidate numeric agreement — applicability unverified (different model year)",
     "diagram_candidates": [],
+    "drawing_comparison": "",
+    "label_note": "",
+    "status": "Candidate numeric agreement — applicability unverified (different model year)",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G7"
   },
   {
@@ -1985,8 +2220,11 @@
         "variant": "VQ40DE"
       }
     ],
-    "status": "Candidate numeric agreement — applicability unverified",
+    "factory_comparison": "Candidate numeric agreement — applicability unverified",
     "diagram_candidates": [],
+    "drawing_comparison": "",
+    "label_note": "",
+    "status": "Candidate numeric agreement — applicability unverified",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G12"
   },
   {
@@ -2000,7 +2238,7 @@
     "gid": 0,
     "context": "",
     "manual": [],
-    "status": "Numeric match / Potential discrepancy — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "20",
@@ -2019,6 +2257,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Numeric match / Potential discrepancy — human review pending",
+    "label_note": "",
+    "status": "Numeric match / Potential discrepancy — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G17"
   },
   {
@@ -2032,7 +2273,7 @@
     "gid": 0,
     "context": "",
     "manual": [],
-    "status": "Numeric match / Potential discrepancy — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -2051,6 +2292,9 @@
         "comparison": "Potential discrepancy"
       }
     ],
+    "drawing_comparison": "Numeric match / Potential discrepancy — human review pending",
+    "label_note": "",
+    "status": "Numeric match / Potential discrepancy — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G18"
   },
   {
@@ -2064,7 +2308,7 @@
     "gid": 0,
     "context": "",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "26",
@@ -2075,6 +2319,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G19"
   },
   {
@@ -2088,7 +2335,7 @@
     "gid": 0,
     "context": "",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "26",
@@ -2099,6 +2346,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G20"
   },
   {
@@ -2112,7 +2362,7 @@
     "gid": 0,
     "context": "",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -2123,6 +2373,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G21"
   },
   {
@@ -2136,7 +2389,7 @@
     "gid": 0,
     "context": "",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -2147,6 +2400,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G22"
   },
   {
@@ -2160,7 +2416,7 @@
     "gid": 0,
     "context": "",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -2171,6 +2427,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G23"
   },
   {
@@ -2184,7 +2443,7 @@
     "gid": 0,
     "context": "",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "25",
@@ -2195,6 +2454,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G24"
   },
   {
@@ -2208,7 +2470,7 @@
     "gid": 0,
     "context": "",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "33",
@@ -2227,6 +2489,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G34"
   },
   {
@@ -2240,7 +2505,7 @@
     "gid": 0,
     "context": "",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "148",
@@ -2259,6 +2524,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G36"
   },
   {
@@ -2272,7 +2540,7 @@
     "gid": 0,
     "context": "",
     "manual": [],
-    "status": "Rounded match (135 N·m) — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "99.6",
@@ -2280,9 +2548,13 @@
         "citation": "2006 FSM FSU-5",
         "variant": "Front suspension; cam bolt 135 N·m; observe replacement marks",
         "status": "drawing — pending human review",
+        "basis": "2006 FSM FSU-5 states the cam bolt as 135 N·m; the drawing review's 99.6 ft-lb is that value converted, and the sheet's 100 ft-lb is 135.6 N·m. Carried over from torque_reference.report (93880cf, 2026-12-13)",
         "comparison": "Rounded match (135 N·m)"
       }
     ],
+    "drawing_comparison": "Rounded match (135 N·m) — human review pending",
+    "label_note": "",
+    "status": "Rounded match (135 N·m) — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G37"
   },
   {
@@ -2296,7 +2568,7 @@
     "gid": 0,
     "context": "",
     "manual": [],
-    "status": "Numeric match — human review pending",
+    "factory_comparison": "Investigate — no mapped factory record",
     "diagram_candidates": [
       {
         "value": "58",
@@ -2307,6 +2579,9 @@
         "comparison": "Numeric match"
       }
     ],
+    "drawing_comparison": "Numeric match — human review pending",
+    "label_note": "",
+    "status": "Numeric match — human review pending",
     "url": "https://docs.google.com/spreadsheets/d/1MZGsuHa8YdX2FXb4kWo4sLrfkAQlzTVHghCWvHL5u9c/edit#gid=0&range=G38"
   }
 ]

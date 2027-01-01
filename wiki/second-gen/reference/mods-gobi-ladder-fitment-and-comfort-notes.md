@@ -23,7 +23,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -49,9 +49,8 @@ _Procedure reported by [t415]._
 ## Tips & gotchas
 
 - [Partial] Ladder rungs may be close to the hatch, causing only the front of large feet (size 11) to touch. [t415]
-- The ladder is particularly useful for accessing the rear side of roof racks and cleaning the top of the truck. [t415]
 
 ## Source attributions
 
-- **t415**: Jay Arr Ell, "Gobi Ladder or No Gobi Ladder", 2014-12-10. https://www.xterranation.org/index.php?threads/gobi-ladder-or-no-gobi-ladder.6236/
+- **t415**: "Gobi Ladder or No Gobi Ladder", 2014-12-10. https://www.xterranation.org/index.php?threads/gobi-ladder-or-no-gobi-ladder.6236/
 

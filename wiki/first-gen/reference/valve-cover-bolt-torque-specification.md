@@ -49,5 +49,5 @@ _Procedure reported by [t1549]._
 
 ## Source attributions
 
-- **t1549**: xterraminator, "Replacing valve cover gasket", 2015-06-29. https://www.xterranation.org/index.php?threads/replacing-valve-cover-gasket.6997/
+- **t1549**: "Replacing valve cover gasket", 2015-06-29. https://www.xterranation.org/index.php?threads/replacing-valve-cover-gasket.6997/
 

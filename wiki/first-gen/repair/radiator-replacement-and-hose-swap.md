@@ -63,5 +63,5 @@ _Procedure reported by [t1880]._
 
 ## Source attributions
 
-- **t1880**: TheRenderJunkie, "Engine heating up at 65+", 2015-04-13. https://www.xterranation.org/index.php?threads/engine-heating-up-at-65.6738/
+- **t1880**: "Engine heating up at 65+", 2015-04-13. https://www.xterranation.org/index.php?threads/engine-heating-up-at-65.6738/
 

@@ -61,5 +61,5 @@ verification:
 
 ## Source attributions
 
-- **t1264**: diabetiXtwo, "TJM Snorkel Install - Anyone have any experience?", 2022-01-28. https://www.xterranation.org/index.php?threads/tjm-snorkel-install-anyone-have-any-experience.10495/
+- **t1264**: "TJM Snorkel Install - Anyone have any experience?", 2022-01-28. https://www.xterranation.org/index.php?threads/tjm-snorkel-install-anyone-have-any-experience.10495/
 

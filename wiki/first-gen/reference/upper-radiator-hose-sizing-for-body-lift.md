@@ -13,19 +13,17 @@ shared_platform: []
 difficulty: null
 est_time: null
 tools: []
-parts:
-- name: Longer Upper Radiator Hose
-  oem_part_no: ''
+parts: []
 sources:
 - t1483
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 2
+  partial_items: 1
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 1
+  withheld_items: 2
   pending_safety_values: 0
 ---
 -->
@@ -40,15 +38,11 @@ verification:
 
 [Partial] Identify upper radiator hose length needed for body lift from higher frame rail to lower engine mount. [t1483]
 
-## Parts
-
-- [Partial] Longer Upper Radiator Hose: Approximately 13.25 inches or longer; standard options include an 11-inch and a 13.25-inch length. [t1483]
-
 ## Tips & gotchas
 
 - Ensure the hose is long enough to prevent tension that could lead to cracks, but not so short it requires excessive trimming. [t1483]
 
 ## Source attributions
 
-- **t1483**: drbandkgb, "DIY Body lift parts", 2011-10-27. https://www.xterranation.org/index.php?threads/diy-body-lift-parts.21/
+- **t1483**: "DIY Body lift parts", 2011-10-27. https://www.xterranation.org/index.php?threads/diy-body-lift-parts.21/
 

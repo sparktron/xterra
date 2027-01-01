@@ -57,5 +57,5 @@ _Procedure reported by [t495]._
 
 ## Source attributions
 
-- **t495**: jconway23, "Front End Noise", 2014-09-10. https://www.xterranation.org/index.php?threads/front-end-noise.5906/
+- **t495**: "Front End Noise", 2014-09-10. https://www.xterranation.org/index.php?threads/front-end-noise.5906/
 

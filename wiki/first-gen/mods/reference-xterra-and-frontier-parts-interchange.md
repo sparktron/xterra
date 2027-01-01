@@ -22,7 +22,7 @@ confidence: '[Unverified]'
 verification:
   local_pass_required: true
   reviewed_items: 0
-  partial_items: 6
+  partial_items: 11
   partial_fields:
   - applies_to
   - shared_platform
@@ -65,6 +65,8 @@ _Procedure reported by [t1132]._
 
 <details><summary>Alternate procedure [t1132] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Fit a Z32 brake assembly onto an Xterra using the stock 2000-2004 spindle.
 2. [Partial] Install a sleeve on the caliper bolts to accommodate the larger bore of the Z32 bolt compared to the standard spindle.
 
@@ -72,11 +74,15 @@ _Procedure reported by [t1132]._
 
 <details><summary>Alternate procedure [t1132] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. [Partial] Install a larger bore master cylinder from a '99 Dodge Ram 1500 to increase fluid volume and pedal push.
 
 </details>
 
 <details><summary>Alternate procedure [t1132] [Partial]</summary>
+
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
 1. [Partial] Adapt the front brake line by installing an M10x1.0 bubble flare to inverted flare adapter.
 
@@ -84,16 +90,19 @@ _Procedure reported by [t1132]._
 
 <details><summary>Alternate procedure [t1132] [Partial]</summary>
 
+> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
+
 1. Adapt the rear brake line by installing an M12x1.0 bubble flare to M10x1.0 inverted flare adapter.
 
 </details>
 
 ## Diagrams (links only)
 
-- [image: https://www.xterranation.org/data/attachments/37/37964-9084462df6a972a5acc7df3b34e28f9a.jpg] [t1132]
-- [image: https://www.xterranation.org/data/attachments/37/37965-de7cd110077626c559b035aa7b55c7a0.jpg] [t1132]
+- https://www.xterranation.org/data/attachments/37/37964-9084462df6a972a5acc7df3b34e28f9a.jpg [t1132]
+- https://www.xterranation.org/data/attachments/37/37965-de7cd110077626c559b035aa7b55c7a0.jpg [t1132]
+- [Partial] https://www.xterranation.org/data/attachments/37/37965-de7cd110077626c559b035aa7b55c7a0.jpg [t1132]
 
 ## Source attributions
 
-- **t1132**: Prime, "1st Gen Brake Upgrade Megathread", 2015-10-14. https://www.xterranation.org/index.php?threads/1st-gen-brake-upgrade-megathread.7270/
+- **t1132**: "1st Gen Brake Upgrade Megathread", 2015-10-14. https://www.xterranation.org/index.php?threads/1st-gen-brake-upgrade-megathread.7270/
 

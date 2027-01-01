@@ -5,7 +5,8 @@ title: '[repair] Leaf spring and shackle repair'
 generation: second-gen
 category: mods
 applies_to:
-  years: []
+  years:
+  - 2010
   trims: []
   engine: []
   drivetrain: []
@@ -19,6 +20,8 @@ tools:
 - Impact wrench or hammer
 - C-clamp
 parts:
+- name: 4x4parts adjustable lift shackles
+  oem_part_no: ''
 - name: Center C-brackets
   oem_part_no: ''
 - name: DEAVER Add-A-Leaf (AAL)
@@ -26,15 +29,18 @@ parts:
 - name: U-bolts
   oem_part_no: ''
 sources:
+- t637
+- t695
 - t932
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 10
-  partial_fields: []
+  reviewed_items: 2
+  partial_items: 19
+  partial_fields:
+  - applies_to
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -48,6 +54,12 @@ verification:
 ## Summary
 
 [Partial] Secure rear truck, remove sway bar and U-bolts, then jack axle away from springs to insert Add-A-Leaf. [t932]
+
+[Partial] Replaces worn rear leaf springs with Alan Spring units to add height and support heavy loads, improving ride quality even when unloaded. [t637]
+
+[Partial] Installs Hellwig LP-15 helper springs to increase rear load capacity and provide lift, offering a stiffer ride with less tightening required compared to the 550 model. [t637]
+
+[Partial] Reports on the installation of 4x4parts adjustable lift shackles, noting excellent fit without modification. This information assists owners selecting replacement rear suspension components. [t695]
 
 ## Procedure
 
@@ -73,20 +85,47 @@ _Procedure reported by [t932]._
 
 ## Parts
 
+- [Partial] 4x4parts adjustable lift shackles [t695]
 - Center C-brackets [t932]
 - [Partial] DEAVER Add-A-Leaf, AAL [t932]
 - U-bolts [t932]
+
+## Specifications
+
+- **Hellwig 550 helper spring**: 500 lbs extra capacity [t637] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Hellwig LP-15 helper spring**: 750 lbs extra capacity [t637] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Hellwig LP-15 helper spring**: 1.5" of lift [t637] ([Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear leaf spring pack**: 700# over stock [t637] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Rear leaf spring pack**: 1.5" lift [t637] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
 
 ## Tips & gotchas
 
 - Orient the AAL bolt so the longer side faces forward and aligns with the leaf pack. [t932]
 - Use a 6-inch C-clamp to compress leaves before tightening center bolts for easier installation. [t932]
+- Alan Spring units drive well even without heavy loads. [t637]
+- Consider Timbren Active Off-road bump stops as an additional upgrade. [t637]
+- Helper springs may be a temporary fix for daily driving bottoming out if original leaf springs are weak. [t637]
+- [Partial] OME greasable shackles are an alternative option, though bumper height may affect ride position. [t695]
 
 ## Common mistakes
 
 - [Partial] Over-tightening the center nut which can strip the threads on the AAL bolt. [t932]
+- Nisstec shackles often require bending during installation due to excessive width. [t695]
+- PRG u-bolt flip kits have reported availability and fulfillment issues. [t695]
+
+## Diagrams (links only)
+
+- [Partial] https://www.xterranation.org/data/attachments/14/14308-23167945fcaa307fc9f5f4234c3d4cbb.jpg [t695]
+- [Partial] https://www.xterranation.org/data/attachments/14/14309-b3e7b5686cb4feec57e004a9cb827503.jpg [t695]
 
 ## Source attributions
 
-- **t932**: tommyboy, "2" Lift, (Spacers and AAL)", 2011-10-27. https://www.xterranation.org/index.php?threads/2-lift-spacers-and-aal.29/
+- **t637**: "Bilstein 5100 users", 2019-09-10. https://www.xterranation.org/index.php?threads/bilstein-5100-users.9075/
+- **t695**: "Rear Shackles", 2020-09-01. https://www.xterranation.org/index.php?threads/rear-shackles.9670/
+- **t932**: "2" Lift, (Spacers and AAL)", 2011-10-27. https://www.xterranation.org/index.php?threads/2-lift-spacers-and-aal.29/
 

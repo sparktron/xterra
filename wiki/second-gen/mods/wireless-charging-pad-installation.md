@@ -25,11 +25,11 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
-  partial_items: 6
+  reviewed_items: 1
+  partial_items: 7
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -50,21 +50,10 @@ Adhere a wireless charging module and run a micro-USB cable from a fused 12-volt
 
 > **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
 
-1. [Partial] Gather a wireless charging module and run a micro-USB cable.
-2. Locate the fused 12-volt plug in the back of the center console.
-3. Connect one end of the micro-USB cable to the charged 12-volt plug.
-4. Adhere the wireless charging module to the bottom of the center console tray.
-5. Position your phone diagonally on top of the module if necessary for alignment.
-6. [Partial] Turn the keyswitch in the vehicle's ignition to the 'on' position.
-
-_Procedure reported by [t483]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-touch-of-modern-wireless-charging.9810/>_
-
-<details><summary>Alternate procedure [t483] [Partial]</summary>
-
 1. Run a cord with micro USB on one end and a standard 12 V plug on the other through the center console into the armrest area.
 2. [Partial] Plug the new adapter's micro USB connector into the existing 12 V socket.
 
-</details>
+_Procedure reported by [t483]._
 
 ## Parts
 
@@ -79,8 +68,8 @@ _Procedure reported by [t483]. Photos of this job are in the source: <https://ww
 
 ## Diagrams (links only)
 
-- https://www.ebay.com/itm/174365151706 [t483]
-- https://www.xterranation.org/data/attachments/15/15198-7ce56f8925cac8f53b0eb6957cfd74e9.jpg [t483]
+- [Partial] https://www.ebay.com/itm/174365151706 [t483]
+- [Partial] https://www.xterranation.org/data/attachments/15/15198-7ce56f8925cac8f53b0eb6957cfd74e9.jpg [t483]
 
 ## Source attributions
 

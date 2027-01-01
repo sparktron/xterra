@@ -7,8 +7,7 @@ category: mods
 applies_to:
   years:
   - 2005
-  trims:
-  - Silver
+  trims: []
   engine: []
   drivetrain: []
 shared_platform:
@@ -25,7 +24,6 @@ verification:
   reviewed_items: 0
   partial_items: 2
   partial_fields:
-  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
   withheld_items: 0
@@ -53,5 +51,5 @@ _Procedure reported by [t246]._
 
 ## Source attributions
 
-- **t246**: sleeper00, "Titan Swap Registry", 2011-12-20. https://www.xterranation.org/index.php?threads/titan-swap-registry.599/
+- **t246**: Beard, "Titan Swap Registry", 2011-12-20. https://www.xterranation.org/index.php?threads/titan-swap-registry.599/
 

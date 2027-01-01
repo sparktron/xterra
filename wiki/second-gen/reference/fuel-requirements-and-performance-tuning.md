@@ -23,7 +23,7 @@ verification:
   partial_items: 3
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 1
   pending_safety_values: 0
 ---
 -->
@@ -49,5 +49,5 @@ _Procedure reported by [t110]._
 
 ## Source attributions
 
-- **t110**: VanillaXT, "Premium gas makes it work better!?", 2023-02-28. https://www.xterranation.org/index.php?threads/premium-gas-makes-it-work-better.10878/
+- **t110**: "Premium gas makes it work better!?", 2023-02-28. https://www.xterranation.org/index.php?threads/premium-gas-makes-it-work-better.10878/
 

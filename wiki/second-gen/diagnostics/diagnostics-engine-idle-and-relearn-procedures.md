@@ -24,7 +24,7 @@ verification:
   partial_items: 5
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 2
+  withheld_items: 3
   pending_safety_values: 0
 ---
 -->
@@ -62,11 +62,7 @@ _Procedure reported by [t299]._
 
 - [Partial] Having a mechanic manually adjust the throttle control motor without using the computer relearn first. [t299]
 
-## Diagrams (links only)
-
-- page EC-89 [t299]
-
 ## Source attributions
 
-- **t299**: Xterradude05, "P0507- High Idle issues", 2012-04-14. https://www.xterranation.org/index.php?threads/p0507-high-idle-issues.1430/
+- **t299**: "P0507- High Idle issues", 2012-04-14. https://www.xterranation.org/index.php?threads/p0507-high-idle-issues.1430/
 

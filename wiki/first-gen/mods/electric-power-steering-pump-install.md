@@ -5,7 +5,8 @@ title: Electric Power Steering Pump Install
 generation: first-gen
 category: mods
 applies_to:
-  years: []
+  years:
+  - 2004
   trims: []
   engine: []
   drivetrain: []
@@ -16,26 +17,36 @@ est_time: null
 tools:
 - Custom mounting brackets
 - Hydraulic fittings (specifically for banjo connections)
+- Twine rope (for mounting support)
+- Primer and paint
 parts:
 - name: 24-inch Hydraulic Hose
   oem_part_no: ''
+- name: Custom Hydraulic Hoses
+  oem_part_no: ''
+- name: Electric Power Steering Pump
+  oem_part_no: ''
 - name: Holden Astra TS Electric Pump
   oem_part_no: ''
-- name: Ribbed Belt (approx 32.5 to 34 inches)
+- name: Ribbed Idler Pulley
+  oem_part_no: ''
+- name: Shorter Drive Belt
   oem_part_no: ''
 - name: Smaller Water Pump Pulley
   oem_part_no: ''
 sources:
 - t1144
+- t1936
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 10
   partial_fields:
+  - applies_to
   - shared_platform
   unconfirmed_safety_values: 0
-  withheld_items: 0
+  withheld_items: 7
   pending_safety_values: 0
 ---
 -->
@@ -48,51 +59,55 @@ verification:
 
 ## Summary
 
-Install an electric power steering pump with custom hydraulic hoses and wiring. [t1144]
+Swaps the engine-driven hydraulic pump for an electric unit to improve reliability and steering performance at low speeds, while allowing a shorter belt configuration. [t1936]
 
-## Procedure
+## Symptoms / When you need this
 
-> **[Partial]** Needs more work: the verifier could confirm only part of this procedure (the steps marked [Partial], or whether the list is complete). Steps or precautions may be wrong or missing; read the source thread before relying on it. Later runs fill it in as more sources are found.
-
-1. Measure the length of the existing belt using a piece of rope as a baseline.
-2. Order an A/C pulley designed for a non-SC Xterra.
-3. [Partial] Purchase a new ribbed belt sized at 34 inches in length.
-4. Visit an auto parts store to inspect their stock room and find a compatible pulley with extra ribs.
-5. [Partial] Select a second belt measuring exactly 33.75 inches long from the same order.
-6. Slide the selected A/C pulley onto the power steering shaft until it fits perfectly.
-7. Mount the new ribbed belt over the pulleys and crank the engine to apply proper tension.
-8. Verify there is sufficient clearance between the top of the belt and the coolant hose.
-9. Install the electric pump into its designated mounting location in front of the radiator.
-10. Take measurements for a custom hydraulic hose needed to connect the new pump system.
-11. [Partial] Visit a local hydraulic shop with the banjo bolt from the truck and an adapter from the pump.
-12. Consult another specialized steering component shop after receiving no clear solution at the first stop.
-13. Allow the specialist to cut off the valve end of the removed fitting and weld it into shape as a custom adapter.
-14. [Partial] Have the shop bore out the new adapter slightly before cutting a 24-inch hose to order for you.
-15. [Partial] Connect the red wire from the battery's front post directly to the pump's power input terminal.
-16. Attach the tan ground wire from the battery's front post to the pump's corresponding ground terminal.
-17. [Partial] Plug the connector into the harness containing a 12v ignition source with black and blue/white wires.
-18. Tie both the black and blue/white wires together at the connector to create an ignition switch function.
-
-_Procedure reported by [t1144]. Photos of this job are in the source: <https://www.xterranation.org/index.php?threads/how-to-00-04-xterra-p-s-bypass-electric-p-s-install.8466/>_
+- Reliability issues with the mechanical pump [t1936]
+- Desire for improved power steering performance at low speeds [t1936]
 
 ## Tools
 
 - [Partial] Custom mounting brackets [t1144]
 - [Partial] Hydraulic fittings (specifically for banjo connections) [t1144]
+- [Partial] Twine rope (for mounting support) [t1936]
+- [Partial] Primer and paint [t1936]
 
 ## Parts
 
 - 24-inch Hydraulic Hose [t1144]
+- Custom Hydraulic Hoses [t1936]
+- Electric Power Steering Pump [t1936]
 - Holden Astra TS Electric Pump [t1144]
-- [Partial] Ribbed Belt, approx 32.5 to 34 inches [t1144]
+- Ribbed Idler Pulley [t1936]
+- Shorter Drive Belt [t1936]
 - [Partial] Smaller Water Pump Pulley [t1144]
+
+## Specifications
+
+- **Bolt Size for Banjo Connection**: 17mm mm [t1936] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+- **Idler Pulley Inner Bearing Diameter**: 0.660 inches inches [t1936] ([Partial] [Unverified] single report)
+  - Comparison: owner-reported value.
+
+## Tips & gotchas
+
+- Use a piece of string to map the planned belt route and determine length before purchasing. [t1936]
+- [Partial] Verify that ribbed belts are not run on smooth pulleys to avoid premature wear. [t1936]
+- Consider using soft mounts for the electric pump to protect them during installation due to weight. [t1936]
+- [Partial] Ensure the old mechanical pump is removed entirely rather than just unplugged to maintain internal lubrication and prevent failure. [t1936]
+
+## Common mistakes
+
+- Running a ribbed belt on a smooth tensioner pulley causes issues as the ribbed side requires a grooved surface. [t1936]
+- Simply plugging the outlets of the old pump without removing it may lead to lack of internal lubrication and eventual failure. [t1936]
 
 ## Diagrams (links only)
 
-- [image: https://i.imgur.com/EXZIa0T.jpg] [t1144]
-- [image: https://i.imgur.com/lHkT05i.jpg] [t1144]
+- [Partial] http://i81.photobucket.com/albums/j228/jtrich1969/9db21790.jpg [t1936]
 
 ## Source attributions
 
 - **t1144**: Nd4SpdSe, "How To: 00-04 Xterra P/S Bypass + Electric P/S Install", 2018-06-21. https://www.xterranation.org/index.php?threads/how-to-00-04-xterra-p-s-bypass-electric-p-s-install.8466/
+- **t1936**: "Had Anyone Ran A Belt To Bypass The Power Steering Pump?", 2016-04-07. https://www.xterranation.org/index.php?threads/had-anyone-ran-a-belt-to-bypass-the-power-steering-pump.7611/
 

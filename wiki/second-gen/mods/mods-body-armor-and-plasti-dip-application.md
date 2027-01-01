@@ -24,7 +24,7 @@ sources:
 confidence: '[Unverified]'
 verification:
   local_pass_required: true
-  reviewed_items: 0
+  reviewed_items: 1
   partial_items: 7
   partial_fields: []
   unconfirmed_safety_values: 0
@@ -74,5 +74,5 @@ _Procedure reported by [t593]._
 
 ## Source attributions
 
-- **t593**: smplone, "Portable Body Armor", 2013-08-21. https://www.xterranation.org/index.php?threads/portable-body-armor.3965/
+- **t593**: "Portable Body Armor", 2013-08-21. https://www.xterranation.org/index.php?threads/portable-body-armor.3965/
 

@@ -23,7 +23,7 @@ verification:
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 3
+  withheld_items: 5
   pending_safety_values: 0
 ---
 -->
@@ -40,16 +40,13 @@ verification:
 
 [Partial] Torque the front diff fill plug, remove and torque the drain plug, then replace gaskets. [t73]
 
-[Partial] [Unverified value] Torque the rear diff fill plug, then remove and torque the drain plug to 36 ft-lbs. [t73]
-
-[Unverified value] Torque the rear diff fill plug to 25 ft-lbs, then remove and torque the drain plug to 20 ft-lbs. [t73]
-
 ## Tips & gotchas
 
 - [Partial] Replace gaskets [t73]
 - [Partial] Apply silicon RTV or equal [t73]
+- [Partial] Apply silicon RTV or equal [t73]
 
 ## Source attributions
 
-- **t73**: Just a Hunter, "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
+- **t73**: "TORQUE Specs", 2019-08-03. https://www.xterranation.org/index.php?threads/torque-specs.8902/
 

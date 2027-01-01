@@ -57,5 +57,5 @@ _Procedure reported by [t1573]._
 
 ## Source attributions
 
-- **t1573**: mantree, "Tdi swap?", 2016-07-09. https://www.xterranation.org/index.php?threads/tdi-swap.7712/
+- **t1573**: "Tdi swap?", 2016-07-09. https://www.xterranation.org/index.php?threads/tdi-swap.7712/
 
