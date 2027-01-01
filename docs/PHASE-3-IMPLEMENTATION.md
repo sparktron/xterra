@@ -10,7 +10,7 @@ tasks 15–21 in [PIPELINE-REVIEW-2026-12-15.md](PIPELINE-REVIEW-2026-12-15.md).
 | 15 Profiling, queues, deferral, single writer | done (this commit) |
 | 16 Generation context in prompts, guide fragments, DTC retry | done |
 | 17 One page per job | done behind `export.layout: jobs` (default stays `legacy` until Task 20) |
-| 18 Holdout evaluation | prepared 2027-01-01: sample, scoring sheet and scorer; the GPU runs need approval |
+| 18 Holdout evaluation | in progress: second development run scored 2027-01-01; the verifier's job check must be fixed before the holdout run |
 | 19 Staged manifest publishing | done |
 | 20 Shadow v2 rebuild / promotion | needs approval (full re-extraction, production rollout) |
 | 21 Collection expansion | needs approval (live crawling) and Task 09 |
@@ -253,7 +253,7 @@ Weaknesses these pages expose (recorded here, not fixed in Task 17):
 - **Most reports state no application.** Most cards sit under "Application not stated", so variants split pages less than the
   review hoped.
 
-## Task 18: holdout evaluation (prepared, not run)
+## Task 18: holdout evaluation (development run scored, holdout not run)
 
 - `scripts/holdout.py` froze 60 chunks from 60 unused threads (`scripts/holdout_sample.json`), 5 per stratum per generation. None
   comes from the 93 threads earlier pilots used. `extraction_fresh_pilot.py --holdout` runs it once, and only after
@@ -265,9 +265,14 @@ Weaknesses these pages expose (recorded here, not fixed in Task 17):
   Test: `test_an_outcome_is_not_bound_to_an_action_with_a_unit_the_cited_post_never_states`.
 - Development baseline, no model run: right job 102/131 (candidate) and 90/114 (guarded) against a 95% target; both publish 48 of 84
   expected items; the guarded arm publishes two unsupported successes. Extraction v2 is not ready for promotion.
-- Validation (2027-01-01): 409 tests passed.
+- Second guarded run on the 30 development chunks (2027-01-01, 35.9 GPU minutes): only 10 of 84 expected items publish, because the verifier
+  rejects 82 of 95 `job` claims, 66 of them right filings. In a diagnostic copy without that check, right job is 79/95 (83%) and 45 of 84 items
+  publish. Counts, hand reading and cost are in the scoring sheet.
+- The pilot script counted records deferred for having no job as missing work, so a complete run exited 1. Fixed.
+  Test: `test_a_record_deferred_for_having_no_job_is_not_missing_work`.
+- Validation (2027-01-01): 410 tests passed.
 
-**Not run:** any model call. The 60 holdout answers are not written. Production data and `wiki/` are unchanged.
+**Not done:** the job check fix, the 60 holdout answers and the holdout run. Production data and `wiki/` are unchanged.
 
 ## Task 19: staged manifest publishing (done)
 

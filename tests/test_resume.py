@@ -71,3 +71,20 @@ def test_resume_rejects_drift_and_partial_extraction_before_backup(cfg, tmp_path
     with pytest.raises(SystemExit, match="configuration"):
         pilot.resume(cfg, work, print)
     assert not list(work.glob("*.bak"))
+
+
+def test_a_record_deferred_for_having_no_job_is_not_missing_work(cfg, conn, monkeypatch):
+    from test_jobs import _fact, _first_gen
+    _fact(conn, _first_gen(cfg), "Snorkel plumbing for deep water", "mods")
+    conn.execute("DELETE FROM verdicts")
+    conn.execute("UPDATE chunks SET status='done'")
+    conn.commit()
+    monkeypatch.setattr(pilot, "CHUNKS", (1,))
+    monkeypatch.setattr(pilot, "validate", lambda *args: None)
+    path = cfg.db_path.with_name("guarded.sqlite")
+    with sqlite3.connect(path) as copy:
+        conn.backup(copy)
+    path.with_suffix(".calls.jsonl").touch()
+    seen = []
+    assert pilot.resume(cfg, path.parent, seen.append, check_only=True) and seen[-1].endswith(" 0 missing")
+    assert pilot.run_arm(cfg, path, None, print)

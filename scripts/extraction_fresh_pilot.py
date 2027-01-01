@@ -151,7 +151,7 @@ def run_arm(cfg, path, extractor, log):
         started = monotonic()
         with rec.client(cfg.llm.timeout_s) as client:
             verify_pending(cfg, conn, LLM(cfg, client=client), log=log)
-        progress = verification(conn, cfg.verify.consensus_runs)
+        progress = verification(conn, cfg.verify.consensus_runs, cfg=cfg)
         verify_s = monotonic() - started
         report = {"expected": progress["expected"], "missing": len(progress["missing"]), "arm": path.stem, "extract_seconds": round(extract_s, 1), "verify_seconds": round(verify_s, 1),
                   "chunk_status": statuses, "fill": fill_rates(conn), "decoys": decoy_stats(conn),
@@ -229,7 +229,7 @@ def resume(cfg, work, log, check_only=False, arm="guarded"):
         src.row_factory = sqlite3.Row
         src.execute("BEGIN")
         validate(cfg, work, path, src)
-        progress = verification(src, cfg.verify.consensus_runs)
+        progress = verification(src, cfg.verify.consensus_runs, cfg=cfg)
         log(f"{progress['expected']} expected, {len(progress['missing'])} missing")
         if check_only or progress["complete"]:
             return True

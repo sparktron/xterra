@@ -106,6 +106,58 @@ Both publish 48 of 84 items (57%, 47–67%).
 chunks gained further right jobs, both U-joint items accept "CV axles and U-joints", and one missing `worked` was added. The holdout key may
 not be changed this way.
 
+## Second guarded run (2027-01-01)
+
+Today's code on the same 30 chunks, scored with the same key and rules. 28 chunks gave 106 records, 2 were irrelevant. Every claim due
+was judged: 11 records with no job were deferred, and 0 of 246 decoys were accepted. Both layouts give the same counts and no `qa` violation.
+
+| | as run, 2nd gen | as run, 1st gen | without the job check, 2nd gen | without the job check, 1st gen |
+|---|---|---|---|---|
+| extracted | 38/42 | 34/42 | 38/42 | 34/42 |
+| routed | 4 | 6 | 28 | 28 |
+| verified | 4 | 6 | 26 | 26 |
+| published | 4 | 6 | 21 | 24 |
+| right job | 5/5 | 8/8 | 38/44 | 41/51 |
+| unassigned records | 46 | 47 | 7 | 4 |
+| codes: stated / any record / entry / page | 5 / 5 / 4 / 0 | 10 / 10 / 10 / 1 | 5 / 5 / 4 / 3 | 10 / 10 / 10 / 10 |
+
+**The left half is the result. The right half is a diagnostic**: a throwaway copy of the run with the verifier's 95 `job` verdicts deleted,
+so that it can be compared with December, whose arms never had that claim judged.
+
+- **The job check rejects nearly everything.** Since Task 08 the verifier judges whether each record is about its job, and a rejection
+  unfiles it. It rejected 82 of 95 filings, called 13 partial and supported none. By the answer key, 66 of the 82 rejected filings were
+  right and 16 wrong, so it discards 66 of 79 right filings. The claim quotes our page title, which the author never wrote, and
+  `prompts/verify.md` has no rule for it. As run, 10 of 84 items publish (12%, interval 7–21%), and 13/13 right jobs says
+  little. Extraction v2 cannot be promoted or sent to the holdout until this is fixed. Dropping the check is not the fix: it
+  also stopped all 16 wrong filings.
+- **Without that check, filing is still short of 95%:** 79/95 (83%, 74–89%), against December's 79%. 45 of 84 items publish
+  (54%, 43–64%), against 57%. The intervals overlap, so neither change is a shown gain or loss.
+- **The trouble-code retry works here.** 14 of 15 codes became entries, up from 5. December's filing of catalyst and oxygen sensor codes
+  under "EVAP system faults" does not recur. The 16 wrong filings now sit mainly under parts diagrams, electrical faults, specifications by year,
+  heater core and bumpers.
+
+| Cost | calls | GPU minutes | tokens in / out | published items per GPU-hour |
+|---|---|---|---|---|
+| extract + verify | 43 + 190 | 18.7 + 17.2 | 371,609 / 83,068 | 17 as run (75 without the job check) |
+
+**Read by hand** against the source: all 13 records the run published (9 chunks). Of the diagnostic copy, chunks 1371, 1355, 1436,
+1540, 1449, 1418, 2511 and 2022, part of 1651 and the extra records of 2440 were not read against the source, so its findings may be
+incomplete:
+
+- As run, one unsupported success: springs that gave about 1.5 inches of lift are marked `worked`, although nothing was being repaired.
+- As run, the trouble code table gives "replace the canister" as the fix for one code. The source has only the owner's plan to fit one
+  and a reply that it is no surprise.
+- As run, a leaking-injector case does not say that it happened on a different model (an R50 Pathfinder).
+- As run, a wheel spacer report cites 19 posts by 8 authors as one report with one `worked`, and leaves out their disagreement about
+  front spacers.
+- Only in the diagnostic copy, two more unsupported successes: the charged-battery start already seen in December, and loose gap guards
+  marked `worked` for a method that joins one person's plan with another's advice. The scorer flags only the first.
+- Only in the diagnostic copy, three wrong details: ball joint covers said to be replaced (the joints were), an extra fuse placed in
+  the IPDM (the owner had forgotten where it was), and a bump stop gap of 0.5 inch given as a camber value. The hidden overheating
+  correction seen in December recurs.
+
+Agreement between the hand reading and the verifier's verdicts was not counted for this run.
+
 ## Limits
 
 - One reader wrote the answers and knows the model's habits. A second reader has not checked them.
@@ -114,3 +166,4 @@ not be changed this way.
 - The development chunks were picked for difficulty. Do not extrapolate their rates.
 - The guarded arm predates Task 16's prompt and retry changes. A second guarded run on today's code therefore measures those
   changes and run-to-run variation together.
+- The December arms were never judged on the `job` claim, so their counts are not what today's code would publish.

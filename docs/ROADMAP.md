@@ -9,7 +9,7 @@ The ordered prompts and acceptance criteria are in [REBUILD_PROMPTS.md](REBUILD_
 | 3 | Manual facts store | Implemented locally |
 | 4 | Known-facts section | Implemented locally |
 | 5 | Canonical items, manual cross-check, visible disputes | Implemented and validated locally (2026-12-05) |
-| 6 | Extraction v2 and re-extraction | In progress · fresh-thread pilot favours the attribution prompt; verification grouping rejected. Empty and repeated-record guard added and verified on the 30-chunk sample; Task 18 holdout frozen and scorer ready (2027-01-01): both stored arms miss the 95% job target (78%, 79%); second guarded run next, needs approval |
+| 6 | Extraction v2 and re-extraction | In progress · fresh-thread pilot favours the attribution prompt; verification grouping rejected. Empty and repeated-record guard added and verified on the 30-chunk sample; Task 18 holdout frozen and scorer ready (2027-01-01): both stored arms miss the 95% job target (78%, 79%); second guarded run publishes 10 of 84 items because the verifier rejects most right job filings; fix that check before the holdout run |
 | 7 | Jobs and fix variants | Not started |
 | 8 | Trust calibration | Not started |
 | 9 | Site and search | Private static preview with search. Production integration pending |
