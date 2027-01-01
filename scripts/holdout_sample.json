@@ -1,0 +1,306 @@
+{
+ "sha256": "9a59c4f8e8182033780f4445b2c2cbbc52fcd6942f339b8398dbf82df7bccf2f",
+ "excluded_threads": 93,
+ "chunks": [
+  {
+   "chunk": 1009,
+   "generation": "first-gen",
+   "stratum": "conflicting replies"
+  },
+  {
+   "chunk": 1618,
+   "generation": "first-gen",
+   "stratum": "conflicting replies"
+  },
+  {
+   "chunk": 1648,
+   "generation": "first-gen",
+   "stratum": "conflicting replies"
+  },
+  {
+   "chunk": 1829,
+   "generation": "first-gen",
+   "stratum": "conflicting replies"
+  },
+  {
+   "chunk": 786,
+   "generation": "first-gen",
+   "stratum": "conflicting replies"
+  },
+  {
+   "chunk": 1795,
+   "generation": "first-gen",
+   "stratum": "values"
+  },
+  {
+   "chunk": 1687,
+   "generation": "first-gen",
+   "stratum": "values"
+  },
+  {
+   "chunk": 748,
+   "generation": "first-gen",
+   "stratum": "values"
+  },
+  {
+   "chunk": 1815,
+   "generation": "first-gen",
+   "stratum": "values"
+  },
+  {
+   "chunk": 2355,
+   "generation": "first-gen",
+   "stratum": "values"
+  },
+  {
+   "chunk": 2075,
+   "generation": "first-gen",
+   "stratum": "diagnostics"
+  },
+  {
+   "chunk": 2634,
+   "generation": "first-gen",
+   "stratum": "diagnostics"
+  },
+  {
+   "chunk": 2522,
+   "generation": "first-gen",
+   "stratum": "diagnostics"
+  },
+  {
+   "chunk": 2205,
+   "generation": "first-gen",
+   "stratum": "diagnostics"
+  },
+  {
+   "chunk": 2149,
+   "generation": "first-gen",
+   "stratum": "diagnostics"
+  },
+  {
+   "chunk": 722,
+   "generation": "first-gen",
+   "stratum": "guides"
+  },
+  {
+   "chunk": 812,
+   "generation": "first-gen",
+   "stratum": "guides"
+  },
+  {
+   "chunk": 863,
+   "generation": "first-gen",
+   "stratum": "guides"
+  },
+  {
+   "chunk": 769,
+   "generation": "first-gen",
+   "stratum": "guides"
+  },
+  {
+   "chunk": 788,
+   "generation": "first-gen",
+   "stratum": "guides"
+  },
+  {
+   "chunk": 2164,
+   "generation": "first-gen",
+   "stratum": "short answers"
+  },
+  {
+   "chunk": 2012,
+   "generation": "first-gen",
+   "stratum": "short answers"
+  },
+  {
+   "chunk": 2023,
+   "generation": "first-gen",
+   "stratum": "short answers"
+  },
+  {
+   "chunk": 2391,
+   "generation": "first-gen",
+   "stratum": "short answers"
+  },
+  {
+   "chunk": 1749,
+   "generation": "first-gen",
+   "stratum": "short answers"
+  },
+  {
+   "chunk": 2421,
+   "generation": "first-gen",
+   "stratum": "irrelevant controls"
+  },
+  {
+   "chunk": 2306,
+   "generation": "first-gen",
+   "stratum": "irrelevant controls"
+  },
+  {
+   "chunk": 2332,
+   "generation": "first-gen",
+   "stratum": "irrelevant controls"
+  },
+  {
+   "chunk": 1919,
+   "generation": "first-gen",
+   "stratum": "irrelevant controls"
+  },
+  {
+   "chunk": 2166,
+   "generation": "first-gen",
+   "stratum": "irrelevant controls"
+  },
+  {
+   "chunk": 552,
+   "generation": "second-gen",
+   "stratum": "conflicting replies"
+  },
+  {
+   "chunk": 278,
+   "generation": "second-gen",
+   "stratum": "conflicting replies"
+  },
+  {
+   "chunk": 438,
+   "generation": "second-gen",
+   "stratum": "conflicting replies"
+  },
+  {
+   "chunk": 174,
+   "generation": "second-gen",
+   "stratum": "conflicting replies"
+  },
+  {
+   "chunk": 484,
+   "generation": "second-gen",
+   "stratum": "conflicting replies"
+  },
+  {
+   "chunk": 132,
+   "generation": "second-gen",
+   "stratum": "values"
+  },
+  {
+   "chunk": 93,
+   "generation": "second-gen",
+   "stratum": "values"
+  },
+  {
+   "chunk": 337,
+   "generation": "second-gen",
+   "stratum": "values"
+  },
+  {
+   "chunk": 119,
+   "generation": "second-gen",
+   "stratum": "values"
+  },
+  {
+   "chunk": 368,
+   "generation": "second-gen",
+   "stratum": "values"
+  },
+  {
+   "chunk": 404,
+   "generation": "second-gen",
+   "stratum": "diagnostics"
+  },
+  {
+   "chunk": 570,
+   "generation": "second-gen",
+   "stratum": "diagnostics"
+  },
+  {
+   "chunk": 554,
+   "generation": "second-gen",
+   "stratum": "diagnostics"
+  },
+  {
+   "chunk": 402,
+   "generation": "second-gen",
+   "stratum": "diagnostics"
+  },
+  {
+   "chunk": 487,
+   "generation": "second-gen",
+   "stratum": "diagnostics"
+  },
+  {
+   "chunk": 307,
+   "generation": "second-gen",
+   "stratum": "guides"
+  },
+  {
+   "chunk": 224,
+   "generation": "second-gen",
+   "stratum": "guides"
+  },
+  {
+   "chunk": 126,
+   "generation": "second-gen",
+   "stratum": "guides"
+  },
+  {
+   "chunk": 343,
+   "generation": "second-gen",
+   "stratum": "guides"
+  },
+  {
+   "chunk": 302,
+   "generation": "second-gen",
+   "stratum": "guides"
+  },
+  {
+   "chunk": 1155,
+   "generation": "second-gen",
+   "stratum": "short answers"
+  },
+  {
+   "chunk": 1481,
+   "generation": "second-gen",
+   "stratum": "short answers"
+  },
+  {
+   "chunk": 1261,
+   "generation": "second-gen",
+   "stratum": "short answers"
+  },
+  {
+   "chunk": 242,
+   "generation": "second-gen",
+   "stratum": "short answers"
+  },
+  {
+   "chunk": 519,
+   "generation": "second-gen",
+   "stratum": "short answers"
+  },
+  {
+   "chunk": 1442,
+   "generation": "second-gen",
+   "stratum": "irrelevant controls"
+  },
+  {
+   "chunk": 1218,
+   "generation": "second-gen",
+   "stratum": "irrelevant controls"
+  },
+  {
+   "chunk": 1561,
+   "generation": "second-gen",
+   "stratum": "irrelevant controls"
+  },
+  {
+   "chunk": 548,
+   "generation": "second-gen",
+   "stratum": "irrelevant controls"
+  },
+  {
+   "chunk": 1289,
+   "generation": "second-gen",
+   "stratum": "irrelevant controls"
+  }
+ ]
+}
