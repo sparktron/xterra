@@ -56,11 +56,14 @@ def claims_for_fact(fact: Fact) -> list[tuple[str, str]]:
         out.append(("summary", fact.summary))
     if fact.kind:
         out.append(("kind", f"The source presents this information as {fact.kind}: {fact.summary or fact.topic}"))
-    out += [(f"condition:{i}", f"This report applies under these conditions: {condition}")
-            for i, condition in enumerate(fact.conditions)]
-    if fact.outcome and fact.outcome.status != "unknown":
-        duration = f" (follow-up: {fact.outcome.duration})" if fact.outcome.duration else ""
-        out.append(("outcome", f"The source reports that this fix {fact.outcome.status}{duration}."))
+    action = " Steps: " + " → ".join(fact.steps) if any(t.strip() for t in fact.steps) else ""
+    action = f"Action: {fact.summary}.{action}" if fact.summary.strip() else action.strip()
+    if action:
+        out += [(f"condition:{i}", f"The reported action applies under this condition: {condition}. {action}")
+                for i, condition in enumerate(fact.conditions)]
+        if fact.outcome and fact.outcome.status != "unknown":
+            duration = f" (follow-up: {fact.outcome.duration})" if fact.outcome.duration else ""
+            out.append(("outcome", f"The source reports that the action {fact.outcome.status}{duration}. {action}"))
     if fact.extraction_version >= 2 and fact.topic.strip():
         # the page a v2 fact lands on (Task 08); a rejected `job` claim sends the fact to the unrouted queue
         out.append(("job", f"This report is about the job \"{fact.topic.strip()}\": " + (fact.summary or "")))
@@ -255,6 +258,7 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
     existing facts). `redo` re-verifies everything. Returns the number of facts verified."""
     system = (cfg.root / "prompts" / "verify.md").read_text(encoding="utf-8")
     runs = int(cfg.verify.get("consensus_runs") or 1)
+    from . import corrections
     from .identity import identities, invalid
     if redo:
         # Commit invalidation before any calls, even if the process stops on the first one.
@@ -293,11 +297,12 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
         stored = [key for key, _ in claims_for_fact(fact)]
         if ("_none" in have[head["id"]] if not stored else all(key in have[head["id"]] for key in stored)):
             continue
-        row = conn.execute("SELECT f.id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id WHERE f.id=?",
+        row = conn.execute("SELECT f.id, f.fact_json, c.text, f.thread_id FROM facts f JOIN chunks c ON c.id=f.chunk_id WHERE f.id=?",
                            (head["id"],)).fetchone()
         if row is None or row["fact_json"] != head["fact_json"]:
             continue   # deleted or rewritten since the queue was read; the next run sees the current version
-        all_claims = shown_claims(fact, row["text"])
+        corrected, _ = corrections.apply(fact, row["thread_id"], row["text"], corrections.load_accepted(conn))
+        all_claims = corrections.local_claims(fact, corrected, row["text"])
         claims = [c for c in all_claims if c[0] not in have[row["id"]]]
         if not all_claims and "_none" not in have[row["id"]]:
             conn.execute("INSERT OR REPLACE INTO verdicts(fact_id, claim_key, by, verdict, created_at) VALUES(?,?,?,?,?)",
@@ -336,7 +341,7 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
         conn.executemany("INSERT OR REPLACE INTO verdict_runs(fact_id, claim_key, runs) VALUES(?,?,?)",
                          [(row["id"], key, runs) for key in verdicts])
         # Bind the snapshot actually sent, even if an editor changed it during inference.
-        hashes = identities(row["fact_json"], row["text"])
+        hashes = identities(fact, row["text"], claims=all_claims)
         conn.executemany("INSERT OR REPLACE INTO verdict_identity VALUES(?,?,?,?)",
                          [(row["id"], key, "local", hashes[key]) for key in verdicts])
         conn.execute("INSERT INTO decoy_checks(fact_id, calls, decoys, accepted, discarded, created_at) VALUES(?,?,?,?,?,?)",

@@ -66,13 +66,15 @@ def test_a_verdict_file_counts_only_for_the_batch_it_answers(cfg, conn, tmp_path
 
 
 def test_a_human_import_is_a_durable_decision_and_undo_removes_it(cfg, conn, tmp_path):
-    from xw.triage import reapply_decisions, triage_queue, undo
+    from xw.triage import reapply_decisions, undo
     batches = _queue_summary(cfg, conn, tmp_path)
     item = next(i for i in json.loads(batches[0].read_text())["items"] if i["id"].endswith(":summary"))
     old = int(item["id"][1:].split(":")[0])
     assert apply_reviews(cfg, conn, [_answer(batches[0], [{"id": item["id"], "verdict": "approve", "note": "read it"}])],
                          by="human")["applied"] == 1
-    assert conn.execute("SELECT verdict FROM human_decisions WHERE claim_kind='summary'").fetchone()[0] == "approve"
+    decision_id, verdict = conn.execute(
+        "SELECT id, verdict FROM human_decision_events WHERE claim_key='summary'").fetchone()
+    assert verdict == "approve"
 
     answers = [("83 ft-lb", {"relevant": True, "facts": [arm_fact(parts=[], diagram_links=[], specs=[])]})]
     conn.execute("DELETE FROM verdicts"); conn.execute("DELETE FROM facts"); conn.execute("UPDATE chunks SET status='pending', attempts=0")
@@ -87,7 +89,8 @@ def test_a_human_import_is_a_durable_decision_and_undo_removes_it(cfg, conn, tmp
     undo(conn, queued)
     reapply_decisions(conn)
     assert (new, "summary") not in _human(conn)
-    assert not conn.execute("SELECT 1 FROM human_decisions").fetchone()
+    events = conn.execute("SELECT supersedes_id, verdict FROM human_decision_events ORDER BY id").fetchall()
+    assert [tuple(event) for event in events] == [(None, "approve"), (decision_id, None)]
 
 
 def test_a_human_decision_on_a_corrected_claim_follows_a_reextraction(cfg, conn, tmp_path):

@@ -11,9 +11,8 @@ Claims Claude approved or rejected, claims you already decided, and claims the v
 shown, and nothing that fails the deterministic evidence checks (a number or part number that is not in the source,
 copied text) is ever shown: no answer from anyone can publish those.
 
-Decisions are kept by content (`human_decisions`: thread + claim kind + normalised claim text), not only by fact id,
-so after a re-extraction or a `verify --redo` the same claim in the same thread is decided again automatically
-(`reapply_decisions`, called by verify, export and triage). A changed claim text is a new, undecided claim.
+Decisions have an append-only history. They carry across re-extraction and `verify --redo` when the claim,
+evidence and applicability still match. Replacements and withdrawals link to the previous answer.
 
 Answers: `a` approve, `r` reject, `p` (completeness claims only) the steps are right but the list may be incomplete,
 so the procedure publishes marked [Partial]; anything typed after the letter is stored as your note. `s` skips,
@@ -33,8 +32,9 @@ from typing import Any, Callable
 
 from . import corrections
 from .config import Config
-from .corrections import claim_hash  # noqa: F401  (decisions and corrections share one content key)
+from .corrections import claim_hash  # noqa: F401  (kept for callers using the correction content key)
 from .db import now
+from .identity import decision_claims
 from .review import build_queue
 from .schemas import Fact
 from .topics import TopicIndex
@@ -43,10 +43,6 @@ Out = Callable[[str], None]
 PRIORITY_LABELS = {0: "Claude was unsure, a safety value awaits corroboration, or Claude's correction changes a number",
                    1: "verifier answered partial / could not be trusted, or a procedure is published as [Partial]"}
 WIDTH = 100
-
-
-def _kind(key: str) -> str:
-    return key.partition(":")[0]
 
 
 def _split(item_id: str) -> tuple[int, str]:
@@ -63,6 +59,11 @@ def triage_queue(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, k
         items = [i for i in items if i["kind"] in kinds]
     if page:
         items = [i for i in items if page.lower() in i["page"].lower()]
+    table = corrections.load_accepted(conn)
+    for item in items:
+        if item["kind"] != "correction":
+            entry = _decision_context(conn, item, table)
+            item["decision_signature"] = entry[2] if entry else ""
     # same page together, so the source context carries over from one claim to the next
     items.sort(key=lambda i: (i["priority"], i["page"], _split(i["id"])[0], _split(i["id"])[1]))
     return items
@@ -83,59 +84,98 @@ def summarize_queue(items: list[dict[str, Any]]) -> str:
 
 
 # ---- decisions --------------------------------------------------------------------------------------------
-def decide(conn: sqlite3.Connection, item: dict[str, Any], verdict: str, note: str = "") -> None:
+def _decision_context(conn, item, table):
+    fid, key = _split(item["id"])
+    row = conn.execute("SELECT f.fact_json, f.thread_id, c.text, c.revision_id FROM facts f "
+                       "JOIN chunks c ON c.id=f.chunk_id WHERE f.id=?", (fid,)).fetchone()
+    if row and row["thread_id"] == item["thread_id"]:
+        fact = Fact.model_validate_json(row["fact_json"])
+        claim, signature = decision_claims(fact, row["thread_id"], row["text"], row["revision_id"], table).get(key, ("", ""))
+        if signature and claim == item["claim"] and item.get("decision_signature", signature) == signature:
+            return fid, key, signature
+    return None
+
+
+def _append_event(conn, item, key, signature, verdict, note, created):
+    thread = item["thread_id"]
+    conn.execute(
+        "INSERT INTO human_decision_events(thread_id,claim_key,signature,claim_text,verdict,note,created_at,supersedes_id) "
+        "VALUES(?,?,?,?,?,?,?,(SELECT id FROM human_decision_events WHERE thread_id=? AND claim_key=? AND signature=? "
+        "ORDER BY id DESC LIMIT 1))",
+        (thread, key, signature, item["claim"], verdict, note, created, thread, key, signature))
+
+
+def _materialize(conn, fid, key, claim, signature, verdict, note, created):
+    if key == "complete":
+        corrections.record_judged_list(conn, fid, "human", claim)
+    conn.execute("INSERT OR REPLACE INTO verdicts(fact_id,claim_key,by,verdict,note,created_at) VALUES(?,?,'human',?,?,?)",
+                 (fid, key, verdict, note, created))
+    conn.execute("INSERT OR REPLACE INTO verdict_identity VALUES(?,?,'human',?)", (fid, key, signature))
+
+
+def decide(conn: sqlite3.Connection, item: dict[str, Any], verdict: str, note: str = "") -> bool:
     if item["kind"] == "correction":
         corrections.decide_pending(conn, item["thread_id"], item["claim_kind"], item["claim_hash"], verdict == "approve", note)
-        return
-    fid, key = _split(item["id"])
-    from .identity import bind
-    if key == "complete":   # remember the list judged: a later step correction voids this answer
-        corrections.record_judged_list(conn, fid, "human", item["claim"])
-    conn.execute("INSERT OR REPLACE INTO verdicts(fact_id, claim_key, by, verdict, note, created_at) VALUES(?,?,?,?,?,?)",
-                 (fid, key, "human", verdict, note[:500], now()))
-    bind(conn, fid, "human", [key])
-    conn.execute("INSERT OR REPLACE INTO human_decisions(thread_id, claim_kind, claim_hash, claim_text, verdict, note, created_at) "
-                 "VALUES(?,?,?,?,?,?,?)", (item["thread_id"], _kind(key), claim_hash(item["claim"]), item["claim"][:2000], verdict,
-                                           note[:500], now()))
-    conn.commit()
+        return True
+    with conn:
+        if not conn.in_transaction:
+            conn.execute("BEGIN IMMEDIATE")
+        entry = _decision_context(conn, item, corrections.load_accepted(conn))
+        if entry is None:
+            return False
+        fid, key, signature = entry
+        created, note = now(), note[:500]
+        _append_event(conn, item, key, signature, verdict, note, created)
+        _materialize(conn, fid, key, item["claim"], signature, verdict, note, created)
+    return True
 
 
 def undo(conn: sqlite3.Connection, item: dict[str, Any]) -> None:
     if item["kind"] == "correction":
         corrections.reopen(conn, item["thread_id"], item["claim_kind"], item["claim_hash"])
         return
-    fid, key = _split(item["id"])
-    conn.execute("DELETE FROM verdicts WHERE fact_id=? AND claim_key=? AND by='human'", (fid, key))
-    conn.execute("DELETE FROM human_decisions WHERE thread_id=? AND claim_kind=? AND claim_hash=?",
-                 (item["thread_id"], _kind(key), claim_hash(item["claim"])))
-    conn.commit()
+    with conn:
+        if not conn.in_transaction:
+            conn.execute("BEGIN IMMEDIATE")
+        entry = _decision_context(conn, item, corrections.load_accepted(conn))
+        if entry is None:
+            return
+        _, key, signature = entry
+        _append_event(conn, item, key, signature, None, "", now())
+        conn.execute("DELETE FROM verdicts WHERE by='human' AND claim_key=? AND fact_id IN "
+                     "(SELECT fact_id FROM verdict_identity WHERE by='human' AND claim_key=? AND signature=?)",
+                     (key, key, signature))
+        conn.execute("DELETE FROM verdict_identity WHERE by='human' AND claim_key=? AND signature=?", (key, signature))
 
 
 def reapply_decisions(conn: sqlite3.Connection) -> int:
-    """Copy stored human decisions onto facts that state the same claim in the same thread and have no human verdict
-    yet (a re-extraction creates new fact ids). "The same claim" is the text a person is shown: with an accepted
-    correction applied, the corrected wording (a decision on it follows the claim), and a decision on the old wording
-    no longer counts once a correction rewords what is shown. Returns how many verdicts were added."""
-    saved = {(r["thread_id"], r["claim_kind"], r["claim_hash"]): (r["verdict"], r["note"])
-             for r in conn.execute("SELECT thread_id, claim_kind, claim_hash, verdict, note FROM human_decisions")}
-    if not saved:
-        return 0
-    have = {(r["fact_id"], r["claim_key"]) for r in conn.execute("SELECT fact_id, claim_key FROM verdicts WHERE by='human'")}
-    added, table = 0, corrections.load_accepted(conn)
-    for row in conn.execute("SELECT f.id, f.thread_id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id").fetchall():
-        fact = Fact.model_validate_json(row["fact_json"])
-        if table:
-            fact, _ = corrections.apply(fact, row["thread_id"], row["text"], table)
-        for key, text in corrections.shown_claims(fact, row["text"]):
-            hit = saved.get((row["thread_id"], _kind(key), claim_hash(text)))
-            if hit and (row["id"], key) not in have:
-                conn.execute("INSERT INTO verdicts(fact_id, claim_key, by, verdict, note, created_at) VALUES(?,?,?,?,?,?)",
-                             (row["id"], key, "human", hit[0], (hit[1] or "carried over from an earlier decision")[:500], now()))
-                from .identity import bind
-                bind(conn, row["id"], "human", [key])
-                added += 1
-    conn.commit()
-    return added
+    """Materialize the latest active decision for each matching context."""
+    with conn:
+        if not conn.in_transaction:
+            conn.execute("BEGIN IMMEDIATE")
+        saved = {(thread, key, sig): (verdict, note, created)
+                 for thread, key, sig, verdict, note, created in conn.execute(
+                     "SELECT thread_id,claim_key,signature,verdict,note,created_at FROM human_decision_events e "
+                     "WHERE verdict IS NOT NULL AND NOT EXISTS "
+                     "(SELECT 1 FROM human_decision_events WHERE supersedes_id=e.id)")}
+        if not saved:
+            return 0
+        have = {(fid, key): (sig, verdict, note, created)
+                for fid, key, sig, verdict, note, created in conn.execute(
+                    "SELECT fact_id,claim_key,signature,verdict,note,created_at FROM verdicts "
+                    "JOIN verdict_identity USING(fact_id,claim_key,by) WHERE by='human'")}
+        added, table = 0, corrections.load_accepted(conn)
+        for fid, thread, raw, source, revision in conn.execute(
+                "SELECT f.id,f.thread_id,f.fact_json,c.text,c.revision_id FROM facts f "
+                "JOIN chunks c ON c.id=f.chunk_id WHERE f.thread_id IN "
+                "(SELECT thread_id FROM human_decision_events)"):
+            fact = Fact.model_validate_json(raw)
+            for key, (claim, sig) in decision_claims(fact, thread, source, revision, table).items():
+                hit = saved.get((thread, key, sig))
+                if hit and have.get((fid, key)) != (sig, *hit):
+                    _materialize(conn, fid, key, claim, sig, *hit)
+                    added += 1
+        return added
 
 
 # ---- the interactive loop -----------------------------------------------------------------------------------
@@ -192,7 +232,11 @@ def run_triage(cfg: Config, conn: sqlite3.Connection, topics: TopicIndex, *, kin
         cmd = cmd.lower()
         verdict = {"a": "approve", "r": "reject", "p": "needs_human" if item["kind"] == "complete" else ""}.get(cmd, "")
         if verdict:
-            decide(conn, item, verdict, note.strip())
+            if not decide(conn, item, verdict, note.strip()):
+                out("Claim or evidence changed. Reopen triage to review the current version.")
+                counts["skipped"] += 1
+                i += 1
+                continue
             done.append((item, verdict))
             counts[verdict] += 1
             i += 1

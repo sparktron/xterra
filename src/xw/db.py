@@ -8,6 +8,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from .decision_schema import DECISIONS
+
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS sources(
   id TEXT PRIMARY KEY,
@@ -246,7 +248,25 @@ ALTER TABLE chunks ADD COLUMN last_post INTEGER;
 ALTER TABLE posts ADD COLUMN excluded TEXT NOT NULL DEFAULT '';
 """
 
-MIGRATIONS = (SCHEMA, BINDINGS, JOBS, LEASES, COLLECTION, REVISIONS, SPANS)
+ARCHIVE = """
+ALTER TABLE page_snapshots ADD COLUMN archive_path TEXT NOT NULL DEFAULT '';
+"""
+
+ACQUISITIONS = """
+CREATE TABLE IF NOT EXISTS thread_acquisitions(
+  thread_id INTEGER PRIMARY KEY REFERENCES threads(id) ON DELETE CASCADE,
+  checked_at TEXT NOT NULL,
+  state TEXT NOT NULL CHECK(state IN ('queued','incomplete','failed','complete')),
+  error TEXT NOT NULL DEFAULT '',
+  replies INTEGER NOT NULL DEFAULT 0
+);
+"""
+
+RESUME = """
+ALTER TABLE thread_acquisitions ADD COLUMN validated_pages TEXT NOT NULL DEFAULT '[]';
+"""
+
+MIGRATIONS = (SCHEMA, BINDINGS, JOBS, LEASES, COLLECTION, REVISIONS, SPANS, DECISIONS, ARCHIVE, ACQUISITIONS, RESUME)
 
 
 def now() -> str:

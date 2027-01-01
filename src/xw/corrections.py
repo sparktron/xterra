@@ -107,6 +107,21 @@ def displayed_claims(conn: sqlite3.Connection, fact_id: int, table: Table | None
     return dict(shown_claims(fact, ctx[2]))
 
 
+def action_dependent(key: str) -> bool:
+    return kind_of(key) in ("condition", "outcome")
+
+
+def local_claims(fact: Fact, corrected: Fact, source: str) -> list[tuple[str, str]]:
+    """Verify outcome and conditions against the action as shown, including corrections."""
+    claims = dict(shown_claims(fact, source))
+    if (fact.summary, fact.steps) != (corrected.summary, corrected.steps):
+        dependent = {key: claim for key, claim in shown_claims(corrected, source) if action_dependent(key)}
+        claims = {key: (dependent[key] if action_dependent(key) else claim)
+                  for key, claim in claims.items() if not action_dependent(key) or key in dependent}
+        claims.update(dependent)
+    return list(claims.items())
+
+
 def store(conn: sqlite3.Connection, thread_id: int, key: str, original: str, corrected: str, by: str, note: str = "") -> str:
     """Record a correction; returns its status. Claude's that changes a number waits for a person (`pending`)."""
     status = "pending" if by == "claude" and changes_numbers(original, corrected) else "accepted"
