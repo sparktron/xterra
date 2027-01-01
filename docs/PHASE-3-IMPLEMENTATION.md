@@ -10,7 +10,7 @@ tasks 15–21 in [PIPELINE-REVIEW-2026-12-15.md](PIPELINE-REVIEW-2026-12-15.md).
 | 15 Profiling, queues, deferral, single writer | done (this commit) |
 | 16 Generation context in prompts, guide fragments, DTC retry | done |
 | 17 One page per job | done behind `export.layout: jobs` (default stays `legacy` until Task 20) |
-| 18 Holdout evaluation | needs approval (GPU run) and Tasks 16–17 |
+| 18 Holdout evaluation | prepared 2027-01-01: sample, scoring sheet and scorer; the GPU runs need approval |
 | 19 Staged manifest publishing | done |
 | 20 Shadow v2 rebuild / promotion | needs approval (full re-extraction, production rollout) |
 | 21 Collection expansion | needs approval (live crawling) and Task 09 |
@@ -252,6 +252,22 @@ Weaknesses these pages expose (recorded here, not fixed in Task 17):
   field.
 - **Most reports state no application.** Most cards sit under "Application not stated", so variants split pages less than the
   review hoped.
+
+## Task 18: holdout evaluation (prepared, not run)
+
+- `scripts/holdout.py` froze 60 chunks from 60 unused threads (`scripts/holdout_sample.json`), 5 per stratum per generation. None
+  comes from the 93 threads earlier pilots used. `extraction_fresh_pilot.py --holdout` runs it once, and only after
+  `reference.json` answers every chunk.
+- `scripts/score_stages.py` scores an arm through a real export and `qa` of a copy, and names the stage that lost each expected item.
+- [HOLDOUT-SCORING.md](HOLDOUT-SCORING.md) fixes the rules before the holdout is opened, and holds the development baseline.
+- Found while scoring: export could bind an outcome to an action whose unit the cited posts never give, which `qa` then refused
+  (facts 3554 and 3564 of the guarded arm). Export now withholds that outcome.
+  Test: `test_an_outcome_is_not_bound_to_an_action_with_a_unit_the_cited_post_never_states`.
+- Development baseline, no model run: right job 102/131 (candidate) and 90/114 (guarded) against a 95% target; both publish 48 of 84
+  expected items; the guarded arm publishes two unsupported successes. Extraction v2 is not ready for promotion.
+- Validation (2027-01-01): 409 tests passed.
+
+**Not run:** any model call. The 60 holdout answers are not written. Production data and `wiki/` are unchanged.
 
 ## Task 19: staged manifest publishing (done)
 

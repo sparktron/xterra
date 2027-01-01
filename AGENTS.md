@@ -202,7 +202,7 @@ The local model is not trusted. Each item names the guarding test, or says none 
   withholds the whole fact in `export.gate`, whoever approved it, and is never queued. A fact's author is the writer of
   its cited posts, or the one writer of its chunk; otherwise it is unknown ("") and never counts as an independent
   report. A condition or outcome publishes only with a valid citation, beside its published action (the summary) and
-  its post numbers; `qa` refuses one that is not. Tests: `tests/test_evidence.py`.
+  its post numbers, and never beside an action that states a safety value; `qa` refuses one that is not. Tests: `tests/test_evidence.py`.
 - **A review answer is bound to its batch, claim and evidence** (Task 13). `review.write_batch` gives each batch a
   never-reused `batch_id` (its file name) and each item `claim_sha256` and `revision`; `apply_reviews` ignores a verdict
   file whose batch is missing, renamed or edited, refuses ids not in the batch and ids answered twice, and counts a
