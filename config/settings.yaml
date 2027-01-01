@@ -34,6 +34,7 @@ crawl:
   max_fetches_primary: 400
   max_listing_fetches: 60     # listing pages per source per run; budgets count every request and reset each run
   listing_ttl_h: 24           # a cached forum listing expires after this long and is re-requested conditionally
+  thread_refresh_h: 168       # recheck harvested threads weekly, or sooner on new replies. 0 disables timed checks.
   negative_ttl_h: 168         # a cached 404/410 expires after this long
   max_attempts: 3             # tries per request after a timeout, 500/502/504 or 429/503
   retry_delay_s: 10           # first wait after a transient failure, doubled per try up to max_retry_delay_s

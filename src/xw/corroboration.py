@@ -27,4 +27,3 @@ def independent(reports) -> int:
         return False
 
     return sum(match(thread, set()) for thread in authors)
-
