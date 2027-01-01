@@ -63,7 +63,8 @@ def claims_for_fact(fact: Fact) -> list[tuple[str, str]]:
         out.append(("outcome", f"The source reports that this fix {fact.outcome.status}{duration}."))
     if fact.extraction_version >= 2 and fact.topic.strip():
         # the page a v2 fact lands on (Task 08); a rejected `job` claim sends the fact to the unrouted queue
-        out.append(("job", f"This report is about the job \"{fact.topic.strip()}\": " + (fact.summary or "")))
+        # the title is ours, so the claim asks where the report belongs, not whether the author used those words
+        out.append(("job", f"This report belongs on the wiki page \"{fact.topic.strip()}\": " + (fact.summary or "")))
     if fact.posts:
         out.append(("posts", "The supplied post bodies support this report: " + (fact.summary or fact.topic)))
     out += [(f"symptom:{i}", t) for i, t in enumerate(fact.symptoms)]
@@ -167,7 +168,9 @@ def _judge(llm: LLM, system: str, source_text: str, batch: list[tuple[str, str]]
            stats: dict[str, int]) -> tuple[dict[str, str], bool]:
     """One verifier call over `batch` plus planted decoys. Returns (verdicts for real claims, decoys all caught)."""
     rng = random.Random("\x1f".join([source_text, *(t for _, t in batch), str(attempt)]))
-    decoys = [make_decoy(rng.choice(batch)[1], source_text, rng) for _ in range(1 if len(batch) < 10 else 2)]
+    # a page title with one number changed is still a filing question, not a false statement about the source
+    real = [text for key, text in batch if key != "job"] or ["The source supports this report"]
+    decoys = [make_decoy(rng.choice(real), source_text, rng) for _ in range(1 if len(batch) < 10 else 2)]
     items: list[tuple[str | None, str]] = list(batch) + [(None, d) for d in decoys]
     rng.shuffle(items)
     listing = "\n".join(f"{n}. {text}" for n, (_, text) in enumerate(items, 1))

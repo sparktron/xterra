@@ -13,8 +13,10 @@ with whole-set validation and a withheld-text leak check (19). Details, tests an
 - Task 18: 60 holdout chunks are frozen, the scoring rules are fixed in
   [HOLDOUT-SCORING.md](HOLDOUT-SCORING.md), and the two stored pilot arms are scored as a baseline. They file 78% and 79% of
   records under a right job (target 95%) and publish 57% of the expected items. A second guarded run on today's code
-  (2027-01-01) publishes only 10 of 84 items: the verifier's check of each record's job rejects 82 of 95 filings, 66 of them right. Extraction v2 stays off in production. Not
-  done: fixing that check, the holdout answers and the holdout run. The suite passed 410 tests (2027-01-01).
+  (2027-01-01) publishes only 10 of 84 items: the verifier's check of each record's job rejects 82 of 95 filings, 66 of them right. With that
+  check fixed and the same filings judged again, 43 of 84 items publish and 88% of kept records are under a right job, still short
+  of 95%. Extraction v2 stays off in production. Not done: better filing at extraction, the holdout answers and the holdout run.
+  The suite passed 412 tests (2027-01-01).
 - The production database is at schema version 7 (migrated 2026-12-22 after a backup,
   `data/xw.sqlite.bak-pre-phase2-verify-2026-12-22`).
 - `xw verify` ran on production on 2026-12-22 (862 facts, two passes): no claim is missing, stale or failed. It judged the

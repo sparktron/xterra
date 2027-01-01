@@ -10,7 +10,7 @@ tasks 15–21 in [PIPELINE-REVIEW-2026-12-15.md](PIPELINE-REVIEW-2026-12-15.md).
 | 15 Profiling, queues, deferral, single writer | done (this commit) |
 | 16 Generation context in prompts, guide fragments, DTC retry | done |
 | 17 One page per job | done behind `export.layout: jobs` (default stays `legacy` until Task 20) |
-| 18 Holdout evaluation | in progress: second development run scored 2027-01-01; the verifier's job check must be fixed before the holdout run |
+| 18 Holdout evaluation | in progress: second development run scored 2027-01-01; the verifier's job check is fixed; filing at extraction must improve before the holdout run |
 | 19 Staged manifest publishing | done |
 | 20 Shadow v2 rebuild / promotion | needs approval (full re-extraction, production rollout) |
 | 21 Collection expansion | needs approval (live crawling) and Task 09 |
@@ -270,9 +270,14 @@ Weaknesses these pages expose (recorded here, not fixed in Task 17):
   publish. Counts, hand reading and cost are in the scoring sheet.
 - The pilot script counted records deferred for having no job as missing work, so a complete run exited 1. Fixed.
   Test: `test_a_record_deferred_for_having_no_job_is_not_missing_work`.
-- Validation (2027-01-01): 410 tests passed.
+- Job check fix (2027-01-01, 9.9 GPU minutes over two wordings): the claim asks where a report belongs, the verifier prompt and all four
+  copies of the reviewer instructions say how to judge it, and no decoy is made from a page title. By hand count it keeps 69 of 77 right filings (13 before)
+  and rejects 9 of 18 wrong ones (18 before). 43 of 84 items publish, and 69 of 78 kept records (88%) are under a right job, against a 95% target.
+  Tests: `test_the_job_claim_asks_where_a_report_belongs_and_never_becomes_a_decoy`,
+  `test_every_copy_of_the_reviewer_instructions_says_how_to_judge_a_filing`.
+- Validation (2027-01-01): 412 tests passed.
 
-**Not done:** the job check fix, the 60 holdout answers and the holdout run. Production data and `wiki/` are unchanged.
+**Not done:** better filing at extraction, the 60 holdout answers and the holdout run. Production data and `wiki/` are unchanged.
 
 ## Task 19: staged manifest publishing (done)
 

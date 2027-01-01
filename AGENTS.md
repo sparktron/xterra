@@ -178,6 +178,10 @@ The local model is not trusted. Each item names the guarding test, or says none 
   nowhere, so `verify` spends no calls on it and `census.verification(cfg=...)` does not expect it; nothing is stored, so
   adding its job to `topics.yaml` requeues it. It uses export's year grounding and routing; v1 facts are never deferred.
   Test: `test_verify_defers_v2_facts_with_no_job_and_requeues_them_when_the_job_appears`.
+- **The `job` claim asks where a report belongs, not what its source says.** The page title is ours, so `prompts/verify.md` and all four
+  copies of the reviewer instructions have a filing rule, and `verify._judge` never makes a decoy from a `job` claim. Tests:
+  `test_the_job_claim_asks_where_a_report_belongs_and_never_becomes_a_decoy`,
+  `test_every_copy_of_the_reviewer_instructions_says_how_to_judge_a_filing`.
 - **Speed-ups must give identical answers.** The resolver bound (`topics._reaches`) and the windowed sign check
   (`grounding._signed`) are checked against the original code by `tests/test_profile_queues.py`; the 2026-12-16 previews of
   the production and three pilot snapshots were byte-identical before and after.

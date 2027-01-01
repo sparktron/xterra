@@ -158,6 +158,29 @@ incomplete:
 
 Agreement between the hand reading and the verifier's verdicts was not counted for this run.
 
+## Job check fix (2027-01-01)
+
+The `job` claim now asks whether the report belongs on the wiki page, `prompts/verify.md` has a rule for judging that, and a planted
+decoy is never made from a page title. The 95 filings above were judged again on copies of the same run, twice, because the first
+wording had two faults: it refused trouble code records that describe a repair, and it called a side topic `partial`, which rejects nothing.
+
+| | before | first wording | second wording (kept) | no check |
+|---|---|---|---|---|
+| right filings kept | 13/77 | 71/77 | 69/77 | 77/77 |
+| wrong filings rejected | 18/18 | 7/18 | 9/18 | 0/18 |
+| kept records that are right | 13/13 | 71/82 (87%) | 69/78 (88%, 80–94%) | 77/95 (81%) |
+| expected items published | 10/84 | 44/84 | 43/84 (51%, 41–62%) | 45/84 |
+
+- **The check is usable again, and still misses the 95% target.** It halves the wrong filings for two lost items. 9 wrong filings stay:
+  3 called `supported`, 6 `partial`. Rejecting `partial` as well would also drop 18 right filings, so it does not.
+- **The two wordings are not shown to differ.** Two filings each way is within run-to-run variation. The second is kept for what it says.
+  Trouble code records are still refused too often: 5 of its 8 wrong refusals.
+- **These counts differ from the scorer's by two records.** The key accepts "Tires, wheels and fitment" for any record of chunk 1418 that
+  holds no listed item, so two speaker swaps filed there scored as right. All 95 filings were read again by title and summary, not
+  against the source, and only those two changed. The key is unchanged. By the scorer alone: 69/78 kept filings are right, from 79/95.
+- The rule was written after seeing these filings, so the numbers lean in its favour.
+- Cost: 190 calls and 4.9 to 5.0 GPU minutes per run. 0 of 190 new decoys were accepted in each, and `qa` found no violation in either layout.
+
 ## Limits
 
 - One reader wrote the answers and knows the model's habits. A second reader has not checked them.
