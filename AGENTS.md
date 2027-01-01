@@ -81,6 +81,8 @@ The local model is not trusted. Each item names the guarding test, or says none 
   A comma between two numbers of four or more digits separates a list ("PN-40410,40415"), never a decimal or a thousands
   group (`grounding._flat`). Tests: `test_a_comma_list_of_long_numbers_without_spaces_is_read_as_whole_numbers`,
   `test_a_comma_list_never_changes_decimals_or_thousands_or_lends_a_unit`.
+  A part number holding `...` is a web address the forum shortened, and is refused (`grounding.part_grounded`). Test:
+  `test_a_shortened_web_address_is_not_a_part_number`.
   `ground_fact` returns lists index-aligned with the fact's lists; a new list field on `Fact` needs a matching
   entry. `export.load_rows` recomputes grounding from chunk text on every export (`facts.grounding_json` is not read),
   so a tightened rule applies to old facts. Tests: `tests/test_grounding.py`.
@@ -216,6 +218,11 @@ The local model is not trusted. Each item names the guarding test, or says none 
   `facts/references/comparison-notes.json`, each with a `basis` and the `input_sha256` of what it judged; a changed
   item, sheet cell or drawing candidate drops the note. The torque sheet's store and drawing comparisons are separate
   fields and columns. Tests: `tests/test_factory_applicability.py`.
+  A published summary, step, part or spec that puts gear oil in a transfer case the factory fills with ATF (or the
+  reverse) carries `export.FLUID_MARK` under a banner citing the factory fluid (`spec_compare.fluid_differs`). It is a caution, not
+  a comparison: it never says the cited manual covers the source's years. Tests:
+  `test_a_transfer_case_fluid_of_another_family_than_the_factorys_is_found`,
+  `test_a_fluid_the_factory_does_not_use_publishes_beside_the_factory_fluid`.
 - **Secondary extraction calls stay inside the evidence and the generation** (Task 16). The guide-step and summary
   prompts name the source generation's `prompt_vehicle` (`extract.guide_system`, `summary_system`; `resummarize` too).
   A retry replaces only the first-run fact for the same job (`extract.job_key`: category, topic, title, kind, posts) and

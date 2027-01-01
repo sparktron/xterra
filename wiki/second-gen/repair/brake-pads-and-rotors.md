@@ -22,8 +22,6 @@ parts:
   oem_part_no: ''
 - name: Lower caliper pin rubber boots
   oem_part_no: ''
-- name: Lubricant for glide pins
-  oem_part_no: BK_...MIgMPdz9e27AIVxcDACh3EYw_DEAYYASABEgI5ofD_BwE
 - name: Syl-Glyde Silcone brake lubricant
   oem_part_no: ''
 sources:
@@ -38,7 +36,7 @@ verification:
   partial_items: 4
   partial_fields: []
   unconfirmed_safety_values: 0
-  withheld_items: 12
+  withheld_items: 13
   pending_safety_values: 0
 ---
 -->
@@ -70,7 +68,6 @@ Resolves a weird sound when turning left by adjusting the front driver-side dust
 - Caliper bracket, pins and boots [t2935]
 - CRC synthetic Brake & Caliper Grease [t500]
 - Lower caliper pin rubber boots [t2935]
-- Lubricant for glide pins (BK_...MIgMPdz9e27AIVxcDACh3EYw_DEAYYASABEgI5ofD_BwE) [t494]
 - Syl-Glyde Silcone brake lubricant [t500]
 
 ## Tips & gotchas

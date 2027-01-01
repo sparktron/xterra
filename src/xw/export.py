@@ -223,6 +223,8 @@ PARTIAL_NOTE = ("> **[Partial]** Needs more work: the verifier could confirm onl
                 "thread before relying on it. Later runs fill it in as more sources are found.")
 PAGE_PARTIAL_NOTE = ("> Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in "
                      "the review queue and are firmed up, corrected or removed as more sources come in.")
+# A published line puts another kind of fluid in a part than the factory does (`spec_compare.fluid_differs`)
+FLUID_MARK = "[Factory fluid differs]"
 SAFETY_NOTE = ("> **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they "
                "come from one source or are only partly supported. Verify against the factory service manual before use; "
                "later runs re-check them against new sources.")
@@ -390,6 +392,7 @@ class PageModel:
     field_notes: list[dict[str, Any]] = field(default_factory=list)
     variants: list[dict[str, Any]] = field(default_factory=list)   # jobs layout: reports by application and condition
     layout: str = "legacy"
+    fluid_cautions: list[dict[str, Any]] = field(default_factory=list)   # published lines naming a fluid the factory does not use
 
 
 @dataclass
@@ -873,10 +876,25 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
     if policy.layout == JOBS:
         variants = _variants(rows, contrib, policy, scope_years, other_gen, actions, warnings, field_notes,
                              {r.id: i for i, (r, _, _) in enumerate(proc)})
+    cautions = []
+    said = [(text, sids) for items in lists.values() for text, sids, _ in items]
+    said += [(step, [p["sid"]]) for p in procedures for step in p["steps"]]
+    said += [(_part_text(p), p["sids"]) for p in parts.values()]
+    said += [(f"{s['item']}: {s['display']}", s["sids"]) for s in specifications]
+    for text, sids in said:
+        if factory := spec_compare.fluid_differs(text, page.topic.title, manual):
+            cautions.append({"text": text, "sids": list(sids), "manual": [
+                {"value": f.value, "citation": f.citation, "variant": f.variant} for f in factory]})
     return PageModel(page.topic.title, guide, fm, lists, procedures, list(parts.values()), specifications,
                      sorted(set(diagrams)), sources, sorted(unconfirmed_values), list(page.dropped),
                      list(page.pending), list(page.unconfirmed), list(page.single_source_safety), metadata_provenance,
-                     metadata_withheld, field_notes, variants, policy.layout)
+                     metadata_withheld, field_notes, variants, policy.layout, cautions)
+
+
+def _part_text(part: dict[str, Any]) -> str:
+    pn = f" ({part['part_number']})" if part["part_number"] else ""
+    note = f": {'; '.join(_flat(n) for n in part['notes'])}" if part["notes"] else ""
+    return f"{_flat(part['name'])}{pn}{note}"
 
 
 def _variants(rows: list[FactRow], contrib: set[int], policy: Policy, scope_years: tuple[int, int], other_gen,
@@ -958,10 +976,12 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
     partial_fields = fm["verification"]["partial_fields"]
     unconfirmed_values = set(map(tuple, model.unconfirmed_values))
     proc, parts, diagrams = model.procedures, model.parts, model.diagrams
+    cautioned = {c["text"] for c in model.fluid_cautions}
 
     def mark(text: str, partial: bool) -> str:
         unverified = bool(safety_values(text) & unconfirmed_values)
-        return (f"{PARTIAL} " if partial else "") + (f"{UNVERIFIED_VALUE} " if unverified else "") + text
+        return ((f"{PARTIAL} " if partial else "") + (f"{UNVERIFIED_VALUE} " if unverified else "")
+                + (f"{FLUID_MARK} " if text in cautioned else "") + text)
 
     out = [GENERATED, *_metadata_comment(fm), "", f"# {model.title}", ""]
     if guide:
@@ -969,6 +989,13 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
                 "number. This page collects what forum threads add.", ""]
     if conf == "[Unverified]":
         out += ["> **[Unverified]** This page rests on a single community report. Cross-check before relying on it.", ""]
+    if model.fluid_cautions:
+        sids = sorted({s for c in model.fluid_cautions for s in c["sids"]}, key=lambda s: int(s[1:]))
+        factory = sorted({(f["value"], f["citation"], f["variant"]) for c in model.fluid_cautions for f in c["manual"]})
+        out += [f"> **Check the fluid before you fill.** Lines marked {FLUID_MARK} put a different kind of fluid in the "
+                f"transfer case than the factory manual does{_fmt_src(sids)}. Factory reference: "
+                + "; ".join(f"**{value}** · {citation} · {variant}" for value, citation, variant in factory)
+                + ". The cited manual covers its own model year; the source's other years were not compared.", ""]
     if model.single_source_safety or unconfirmed_values:
         out += [SAFETY_NOTE, ""]
     if fm["verification"]["partial_items"] or partial_fields:
@@ -1081,10 +1108,7 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
             return []
         out = ["## Parts", ""]
         for p in sorted(parts, key=lambda p: p["name"].lower()):
-            pn = f" ({p['part_number']})" if p["part_number"] else ""
-            note = f": {'; '.join(_flat(n) for n in p['notes'])}" if p["notes"] else ""
-            name = _flat(p["name"])
-            out.append(f"- {mark(f'{name}{pn}{note}', p['partial'])}{_fmt_src(p['sids'])}")
+            out.append(f"- {mark(_part_text(p), p['partial'])}{_fmt_src(p['sids'])}")
         return out + [""]
 
     def specifications() -> list[str]:

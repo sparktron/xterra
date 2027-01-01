@@ -56,13 +56,15 @@ verification:
 
 > **[Unverified]** This page rests on a single community report. Cross-check before relying on it.
 
+> **Check the fluid before you fill.** Lines marked [Factory fluid differs] put a different kind of fluid in the transfer case than the factory manual does [t6797]. Factory reference: **Genuine NISSAN Matic D ATF** · 2013 FSM MA-13 · TX15B. The cited manual covers its own model year; the source's other years were not compared.
+
 > **Some safety-critical values on this page are not confirmed** (marked [Unverified] or [Partial]): they come from one source or are only partly supported. Verify against the factory service manual before use; later runs re-check them against new sources.
 
 > Items marked **[Partial]** are only partly confirmed by the source and need more work. They stay in the review queue and are firmed up, corrected or removed as more sources come in.
 
 ## Summary
 
-[Partial] NL4 transfer case fluid service and inspection procedure involves draining, inspecting, and refilling with Synthetic 75W-85 GL-5 Gear Oil to address symptoms like stiff engagement or whining. [t6797]
+[Partial] [Factory fluid differs] NL4 transfer case fluid service and inspection procedure involves draining, inspecting, and refilling with Synthetic 75W-85 GL-5 Gear Oil to address symptoms like stiff engagement or whining. [t6797]
 
 ## Symptoms / When you need this
 
@@ -89,7 +91,7 @@ verification:
 
 - Drain plug washer (11428-3J10A) [t6797]
 - Drain plug washer (11428-3J10A) [t6797]
-- Fluid Type (Synthetic 75W-85 GL-5 Gear Oil) [t6797]
+- [Factory fluid differs] Fluid Type (Synthetic 75W-85 GL-5 Gear Oil) [t6797]
 
 ## Specifications
 

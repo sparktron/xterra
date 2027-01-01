@@ -72,8 +72,13 @@ with whole-set validation and a withheld-text leak check (19). Details, tests an
 - 65 thread procedures left the page they were on. 43 of those threads still show a procedure on another page; the other 22 are withheld or gone.
   40 facts are withheld because a reviewer reworded a step and no reviewer has judged the new list complete. Export gives
   their reason as "local verifier: not run", which is misleading: the local verdict exists but does not count for a corrected list.
-- Known fault on a published page: second-gen `repair/brake-pads-and-rotors.md` gives part of a web address (`BK_...`) as a
-  part number for a lubricant. It is in the source, so grounding accepts it.
+- **Two faults found in review of PR 33 are fixed, and the wiki was exported again** (2026-12-31). (1) Second-gen
+  `repair/brake-pads-and-rotors.md` gave part of a shortened web address (`BK_...`) as a lubricant's part number. A part number
+  holding `...` is now refused; of the 271 stored numbers only that one is, and the part is withheld. (2) Second-gen
+  `maintenance/transfer-case-fluid.md` put gear oil in the transfer case with no sign that the factory uses ATF. Such lines now carry
+  `[Factory fluid differs]` under a banner with the factory fluid and its citation (`spec_compare.fluid_differs`). It is not labelled a
+  manual conflict: the store covers 2013 and the source states 2005 and 2015. The source's "NL4" case name was not checked
+  `[Unverified]`. Only these two pages and the withheld report changed; 6,504 items are now withheld. `xw qa` and the full suite passed.
 - **Trouble codes are still never extracted**: no stored fact has a `dtcs` value, and all 97 targeted retries recovered nothing.
   The site review of 2026-11-04 found the same gap; `prompts/extract.md` has no rule for codes or engines.
 - Task 12 is the one change readers will see. A fact is credited to the writer of its posts, not the thread's opener.

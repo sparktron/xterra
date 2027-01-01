@@ -2756,6 +2756,7 @@ Claims the pipeline refused to publish, with the reason (evidence missing, verif
 - Ball joints and tie rods: summary: local verifier: unsupported (t371, f5591)
 - Ball joints and tie rods: completeness (procedure withheld): local verifier: unsupported (t371, f5591)
 - Brake pads and rotors: diagram: local verifier: unsupported (t2935, f5562)
+- Brake pads and rotors: part: part number/evidence not found in source (t494, f5706)
 - Brake pads and rotors: diagram: local verifier: unsupported (t494, f5706)
 - Brake pads and rotors: tip: local verifier: unsupported (t351, f4524)
 - Brake pads and rotors: step 4 (procedure withheld): local verifier: unsupported (t500, f5292)
