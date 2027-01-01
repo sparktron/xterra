@@ -32,8 +32,19 @@ def inspect_source(cfg, conn, sid, crawl_only=False):
     threads = dict(conn.execute("SELECT status,count(*) FROM threads WHERE source_id=? GROUP BY status", (sid,)))
     chunks = dict(conn.execute("SELECT c.status,count(*) FROM chunks c JOIN threads t ON c.thread_id=t.id "
                                "WHERE t.source_id=? GROUP BY c.status", (sid,)))
+    acquisitions = dict(conn.execute(
+        "SELECT COALESCE(a.state, 'incomplete') AS state, count(*) FROM threads t "
+        "LEFT JOIN thread_acquisitions a ON a.thread_id=t.id "
+        "LEFT JOIN thread_revisions r ON r.id=t.revision_id "
+        "WHERE t.source_id=? AND (a.state IN ('queued','incomplete','failed') OR "
+        "(a.thread_id IS NULL AND r.origin='fetch' AND r.complete=0)) GROUP BY state", (sid,)
+    ))
+    if acquisitions.get("incomplete"):
+        return StageResult(sid, State.INCOMPLETE, f"{acquisitions['incomplete']} incomplete thread acquisition(s)")
     if "error" in threads or "error" in chunks:
         return StageResult(sid, State.FAILED, "thread or chunk error")
+    if acquisitions.get("failed") or acquisitions.get("queued"):
+        return StageResult(sid, State.RETRY, "thread acquisitions await retry")
     if "revised" in threads:
         return StageResult(sid, State.INCOMPLETE, f"{threads['revised']} revised thread(s) await re-extraction")
     if "queued" in threads or "skipped" in threads:

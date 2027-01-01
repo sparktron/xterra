@@ -6,11 +6,12 @@ Rules enforced here (not left to the caller):
   * per-host delay with jitter; Retry-After / backoff on 429 and 503
   * a hard stop on 401/402/403 (configurable): the source is marked blocked and not retried
   * off-site redirects are refused (e.g. a bot-paywall redirect), never followed
+  * when supplied, the configured source site bounds the initial URL and every redirect
   * bot-challenge / interstitial pages (captcha, "just a moment", payment walls) are treated as blocks
   * per-source fetch budgets, per run, separate for listings and thread pages (Task 09)
   * every physical request (each redirect hop and each 429/503 retry) is throttled per host and counted
   * no network request without `crawl.contact` (the User-Agent must say who is asking)
-  * every successful response is cached on disk; a listing's copy expires after `crawl.listing_ttl_h` and a 404/410
+  * successful response text is cached by content hash; a listing's copy expires after `crawl.listing_ttl_h` and a 404/410
     after `crawl.negative_ttl_h`, then is re-requested conditionally (ETag / Last-Modified) where the site allows
 """
 from __future__ import annotations
@@ -22,6 +23,7 @@ import sqlite3
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 from typing import Callable, NamedTuple
 from urllib.parse import urljoin, urlparse
 from urllib.robotparser import RobotFileParser
@@ -93,6 +95,13 @@ def _retry_after(resp: httpx.Response) -> float:
         return 0.0
 
 
+def _web_url(url: str) -> httpx.URL:
+    parsed = httpx.URL(url)
+    if parsed.scheme not in ("http", "https") or not parsed.host or parsed.userinfo:
+        raise httpx.InvalidURL("expected an absolute HTTP(S) URL without credentials")
+    return parsed
+
+
 class Fetcher:
     def __init__(
         self,
@@ -114,10 +123,10 @@ class Fetcher:
             follow_redirects=False,
         )
         self._last: dict[str, float] = {}
-        self._robots: dict[str, RobotFileParser] = {}
+        self._robots: dict[tuple[str, bool], RobotFileParser] = {}
         self._consecutive: dict[str, int] = {}   # 429/503 in a row, per host
         self.requests: dict[str, int] = {}       # physical requests this run, per host
-        self._spent: dict[tuple[str, str], int] = {}   # (source, kind) -> logical fetches this run
+        self._spent: dict[tuple[str, str], int] = {}   # (source, kind) -> physical requests this run
 
     # -- politeness -------------------------------------------------------------------------
     def _throttle(self, host: str) -> None:
@@ -128,38 +137,53 @@ class Fetcher:
             self.sleep(delay - (now_t - last))
         self._last[host] = self.clock()
 
-    def _request(self, url: str, allow_cross_host: bool = False, source_id: str = "", kind: str = "thread",
-                 headers: dict[str, str] | None = None) -> tuple[httpx.Response, str]:
+    def _request(self, url: str, *, base_url: str, source_id: str = "", kind: str = "thread",
+                 budget: int | None = None, headers: dict[str, str] | None = None) -> tuple[httpx.Response, str]:
         """One logical fetch: every hop is throttled for its own host and counted as a request."""
-        start = url
+        if base_url and not same_site(base_url, url):
+            raise PolicyError(f"request URL {url!r} is outside the configured source site {base_url!r}")
+        key = (source_id, kind)
         for _ in range(6):
-            host = urlparse(url).netloc
+            spent = self._spent.get(key, 0)
+            if budget is not None and spent >= budget:
+                raise BudgetExceeded(f"{kind} fetch budget {budget} reached for {source_id} in this run")
+            host = _web_url(url).host
             self._throttle(host)
+            self._spent[key] = spent + 1
             self.requests[host] = self.requests.get(host, 0) + 1
             if source_id:
                 col = "listing_count" if kind == "listing" else "fetch_count"
                 self.conn.execute(f"UPDATE sources SET {col} = {col} + 1 WHERE id=?", (source_id,))
-            resp = self.client.get(url, headers=headers or None)
+            resp = self.client.get(url, headers=headers or None, follow_redirects=False)
             if resp.status_code in (301, 302, 303, 307, 308):
                 loc = resp.headers.get("location")
                 if not loc:
                     raise FetchError(f"redirect without Location from {url}")
-                nxt = urljoin(url, loc)
-                if not allow_cross_host and not same_site(start, nxt):
+                try:
+                    nxt = str(_web_url(urljoin(url, loc)))
+                except (ValueError, httpx.InvalidURL) as exc:
+                    raise Blocked(f"invalid redirect from {url} to {loc!r}", resp.status_code) from exc
+                if base_url and not same_site(base_url, nxt):
                     raise Blocked(f"redirected off-site to {nxt}", resp.status_code)
                 url = nxt
                 continue
             return resp, url
         raise FetchError("too many redirects")
 
-    def allowed(self, url: str) -> bool:
+    def allowed(self, url: str, *, base_url: str = "", source_id: str = "", kind: str = "thread",
+                budget: int | None = None) -> bool:
         p = urlparse(url)
-        key = f"{p.scheme}://{p.netloc}"
+        origin = f"{p.scheme}://{p.netloc}"
+        key = (origin, bool(base_url))
         rp = self._robots.get(key)
         if rp is None:
+            self._require_contact()
             rp = RobotFileParser()
             try:
-                resp, _ = self._request(f"{key}/robots.txt", allow_cross_host=True)
+                resp, _ = self._request(f"{origin}/robots.txt", base_url=base_url, source_id=source_id,
+                                        kind=kind, budget=budget)
+                if resp.status_code in self.c.stop_statuses:
+                    raise Blocked(f"HTTP {resp.status_code}: site refuses automated access", resp.status_code)
                 if resp.status_code == 200:
                     rp.parse(resp.text.splitlines())
                 elif resp.status_code >= 500:
@@ -168,13 +192,34 @@ class Fetcher:
                     rp.parse([])
             except (httpx.HTTPError, FetchError):
                 rp.disallow_all = True
+            finally:
+                if source_id:
+                    self.conn.commit()
             rp.modified()  # without this can_fetch() answers False after parse()
             self._robots[key] = rp
         return rp.can_fetch(self.ua, url)
 
+    def _require_contact(self) -> None:
+        if not self.c.contact:
+            raise PolicyError("crawl.contact is empty: set an email or URL in config/settings.local.yaml before "
+                              "collecting, so site admins can reach you")
+
     # -- cache ------------------------------------------------------------------------------
-    def _cache_path(self, url: str) -> Path:
-        return self.cfg.cache_dir / (hashlib.sha256(url.encode()).hexdigest()[:32] + ".html")
+    def _store_content(self, text: str) -> Path:
+        content = text.encode("utf-8")
+        path = self.cfg.cache_dir / (hashlib.sha256(content).hexdigest() + ".html")
+        if path.exists():
+            return path
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with NamedTemporaryFile(dir=path.parent) as temp:
+            temp.write(content)
+            temp.flush()
+            # Link only the complete file, and leave another writer's identical blob in place.
+            try:
+                path.hardlink_to(temp.name)
+            except FileExistsError:
+                pass
+        return path
 
     def _backoff(self, attempt: int) -> float:
         return float(min(self.c.retry_delay_s * (2 ** attempt), self.c.max_retry_delay_s))
@@ -190,30 +235,35 @@ class Fetcher:
         if not row["path"]:
             return ""
         path = Path(row["path"])
-        if not path.exists():
+        try:
+            return path.read_bytes().decode("utf-8", errors="replace")
+        except FileNotFoundError:
             return None
-        return path.read_text(encoding="utf-8", errors="replace")
 
     # -- main entry -------------------------------------------------------------------------
     def get(self, url: str, source_id: str, *, budget: int | None = None, refresh: bool = False,
-            kind: str = "thread", max_age: float | None = None) -> FetchResult:
+            kind: str = "thread", max_age: float | None = None, base_url: str | None = None) -> FetchResult:
         """`kind` is "listing" or "thread": each has its own per-run budget and counter. `max_age` (seconds) lets a
-        cached copy expire (listings); thread pages are kept until refreshed explicitly."""
+        cached copy expire (listings); thread pages are kept until refreshed explicitly. Pass the configured
+        `base_url` to constrain the initial URL and every hop to that site."""
+        try:
+            request_url = str(_web_url(url))
+            site = str(_web_url(base_url)) if base_url is not None else request_url
+        except httpx.InvalidURL as exc:
+            raise PolicyError(f"invalid request URL {url!r} or source base URL {base_url!r}: {exc}") from exc
+        if not same_site(site, request_url):
+            raise PolicyError(f"request URL {url!r} is outside the configured source site {base_url!r}")
+
         row = self.conn.execute("SELECT * FROM fetches WHERE url=?", (url,)).fetchone()
         if row and not refresh:
             text = self._cached(row, max_age)
             if text is not None:
                 return FetchResult(url, int(row["status"]), text, True)
 
-        if not self.c.contact:
-            raise PolicyError("crawl.contact is empty: set an email or URL in config/settings.local.yaml before "
-                              "collecting, so site admins can reach you")
-        if self.c.respect_robots and not self.allowed(url):
+        self._require_contact()
+        if self.c.respect_robots and not self.allowed(request_url, base_url=site if base_url is not None else "",
+                                                    source_id=source_id, kind=kind, budget=budget):
             raise Disallowed(f"robots.txt disallows {url}")
-        spent = self._spent.get((source_id, kind), 0)
-        if budget is not None and spent >= budget:
-            raise BudgetExceeded(f"{kind} fetch budget {budget} reached for {source_id} in this run")
-        self._spent[(source_id, kind)] = spent + 1
 
         conditional: dict[str, str] = {}
         if row and row["path"] and Path(row["path"]).exists() and int(row["status"]) == 200:
@@ -222,13 +272,13 @@ class Fetcher:
             if row["last_modified"]:
                 conditional["If-Modified-Since"] = row["last_modified"]
 
-        host = urlparse(url).netloc
         resp: httpx.Response | None = None
         tries = max(1, int(self.c.max_attempts))
         last = ""
         for attempt in range(tries):
             try:
-                resp, _final = self._request(url, source_id=source_id, kind=kind, headers=conditional)
+                resp, final = self._request(request_url, base_url=site, source_id=source_id, kind=kind,
+                                            budget=budget, headers=conditional)
             except httpx.TransportError as exc:     # timeout, reset, DNS: transient
                 last = f"{type(exc).__name__}: {exc}"
                 resp = None
@@ -238,6 +288,10 @@ class Fetcher:
             except httpx.HTTPError as exc:
                 self.conn.commit()
                 raise FetchError(f"{type(exc).__name__}: {exc}") from exc
+            except (Blocked, BudgetExceeded, FetchError):
+                self.conn.commit()
+                raise
+            host = _web_url(final).host
             status = resp.status_code
             if status in (500, 502, 504):
                 last = f"HTTP {status}"
@@ -267,7 +321,7 @@ class Fetcher:
         if status == 304 and conditional:
             self.conn.execute("UPDATE fetches SET fetched_at=?, kind=? WHERE url=?", (now(), kind, url))
             self.conn.commit()
-            return FetchResult(url, int(row["status"]), Path(row["path"]).read_text(encoding="utf-8", errors="replace"), True)
+            return FetchResult(url, int(row["status"]), Path(row["path"]).read_bytes().decode("utf-8", errors="replace"), True)
         if status in (404, 410):
             self._record(url, source_id, status, None, kind)
             return FetchResult(url, status, "", False)
@@ -279,9 +333,7 @@ class Fetcher:
         if looks_like_challenge(text):
             self.conn.commit()
             raise Blocked("bot-challenge or access-wall page returned", status)
-        path = self._cache_path(url)
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(text, encoding="utf-8")
+        path = self._store_content(text)
         self._record(url, source_id, status, str(path), kind, resp.headers.get("etag", ""),
                      resp.headers.get("last-modified", ""))
         return FetchResult(url, status, text, False)
