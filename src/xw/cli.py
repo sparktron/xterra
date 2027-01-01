@@ -265,6 +265,9 @@ def cmd_export(args: argparse.Namespace) -> int:
         cfg = projection(cfg, args.preview, create=True)
     elif (not cfg.verify.require_local_pass or not verification(conn, cfg.verify.consensus_runs, cfg=cfg)["complete"]
           or conn.execute("SELECT 1 FROM threads WHERE status IN ('queued','error','skipped','revised')").fetchone()
+          or conn.execute("SELECT 1 FROM threads t JOIN thread_revisions r ON t.revision_id=r.id "
+                          "WHERE r.complete=0 LIMIT 1").fetchone()
+          or conn.execute("SELECT 1 FROM thread_acquisitions WHERE state != 'complete' LIMIT 1").fetchone()
           or conn.execute("SELECT 1 FROM chunks WHERE status NOT IN ('done','irrelevant')").fetchone()
           or conn.execute("SELECT 1 FROM sources WHERE enabled AND status IN "
                           "('failed','blocked','zero-yield','incomplete','retryable','in-progress')").fetchone()):
@@ -290,7 +293,8 @@ def cmd_export(args: argparse.Namespace) -> int:
     with (_nothing() if getattr(args, "preview", None) else hold(conn, "export")), \
             (Profile(conn) if getattr(args, "profile", False) else _nothing()) as prof:
         try:
-            result = export_all(cfg, conn, TopicIndex(cfg.topics), validate=validate if args.cmd == "run" else None)
+            result = export_all(cfg, conn, TopicIndex(cfg.topics),
+                                validate=None if getattr(args, "preview", None) else validate)
         except PublishError as refused:
             for problem in refused.problems:
                 print(f"VIOLATION: {problem}")
@@ -422,6 +426,15 @@ def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="xw", description="Xterra wiki research pipeline (local LLM)")
     p.add_argument("--root", help="repo root (default: current directory, or $XW_ROOT)")
     sub = p.add_subparsers(dest="cmd", required=True)
+    from .coverage import add_coverage_parser
+    from .search import add_search_parser
+    add_coverage_parser(sub)
+    add_search_parser(sub)
+    from . import reconcile
+    audit = sub.add_parser("reconcile", help="compare legacy thread evidence with cached pages offline")
+    audit.add_argument("--source", help="restrict the audit to one source ID")
+    audit.add_argument("--detail", action="store_true", help="emit thread IDs, page hashes and results as JSON lines")
+    audit.set_defaults(fn=reconcile.command)
     from .census import command
     census = sub.add_parser("census", help="read-only JSON manifest of database and saved artifacts")
     census.add_argument("--calls", help="optional matching pilot call log")
