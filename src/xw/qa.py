@@ -35,7 +35,7 @@ from .generations import Generation, other_marker
 from .evidence import select
 from .schemas import Fact
 from .grounding import clean_field, link_grounded, dtc_grounded, factory_trim, part_grounded, safety_values, sort_applicability, spec_grounded, unit_grounded
-from .export import COMMENT_END, CURATED_DIR, GENERATED, PARTIAL, SAFETY_NOTE, UNVERIFIED_VALUE, is_safety
+from .export import COMMENT_END, CURATED_DIR, FLUID_MARK, GENERATED, PARTIAL, SAFETY_NOTE, UNVERIFIED_VALUE, is_safety
 
 SPEC_LINE = re.compile(r"^- \*\*(?P<item>.+?)\*\*: (?P<value>.+?) \[(?P<sids>t\d+(?:, t\d+)*)\] \((?P<tag>[^)]*)\)\s*$")
 PART_LINE = re.compile(r"^- (?P<name>.+?) \((?P<pn>[^)]+)\)(?::.*?)? \[(?P<sids>t\d+(?:, t\d+)*)\]\s*$")
@@ -46,7 +46,7 @@ SRC_DEF = re.compile(r"^- \[S(\d+)\] .*https?://\S+")
 _LOCAL_LINK = re.compile(r"\[(?P<text>[^\]]*)\]\((?!https?:)[^)]*\)")
 _YEAR_NAV = re.compile(r"(?:← )?(?:19|20)\d\d(?: →)?")   # "[2005](years/2005.md)", "[← 2008](2008.md)"
 _TABLE_RULE = re.compile(r"^\|?\s*:?-{3,}")
-_EMPTY_ITEM = re.compile(rf"^(?:-|\d+\.)(?:\s*(?:{re.escape(PARTIAL)}|{re.escape(UNVERIFIED_VALUE)}|\[t\d+(?:, t\d+)*\]))*\s*$")
+_EMPTY_ITEM = re.compile(rf"^(?:-|\d+\.)(?:\s*(?:{re.escape(PARTIAL)}|{re.escape(UNVERIFIED_VALUE)}|{re.escape(FLUID_MARK)}|\[t\d+(?:, t\d+)*\]))*\s*$")
 _LINK_TARGET = re.compile(r"\]\((?P<target>[^)\s]+)\)")
 
 

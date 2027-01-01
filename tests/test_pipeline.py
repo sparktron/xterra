@@ -2049,6 +2049,37 @@ def test_factory_axle_conflict_disputes_and_qa_warning(cfg, conn, tmp_path):
     assert any("rendered page differs" in issue for issue in check_wiki(cfg, conn))
 
 
+def test_a_fluid_the_factory_does_not_use_publishes_beside_the_factory_fluid(cfg, conn, tmp_path):
+    """PR 33 review: a report that fills the transfer case with gear oil stays visible, but never without the factory
+    fluid and its citation, on every line that repeats it."""
+    from xw.manual import ManualFact, _dump
+
+    store = cfg.root / "facts/manual/second-gen/driveline.yaml"
+    store.parent.mkdir(parents=True)
+    store.write_text(_dump([ManualFact(
+        component="Transfer case", variant="TX15B", measure="fluid-type", value="Genuine NISSAN Matic D ATF", unit="",
+        generation="second-gen", year=2013, section="MA", page=13, status="text-verified")]), encoding="utf-8")
+    text = ("Service the transfer case every two years. I always drain the case warm, then pump in fresh GL-5 gear oil "
+            "until it weeps from the upper hole. Bring a drain pan. ") * 4
+    add_notes(cfg, conn, tmp_path, [("a", "Report a: " + text, "a")])
+    extract_and_verify(cfg, conn, [("Report a", {"relevant": True, "facts": [arm_fact(
+        topic="Transfer case fluid change", category="maintenance", title="Transfer case fluid change",
+        summary="Refill the transfer case with GL-5 gear oil.", years=[], trims=[], difficulty=None, est_time="",
+        steps=["Empty the case while warm", "Pump GL-5 gear oil in until it spills"], tools=["Drain pan"],
+        parts=[{"name": "GL-5 gear oil", "part_number": "", "evidence": ""}], specs=[], tips=[], diagram_links=[])]})])
+    export(cfg, conn)
+    [path] = [p for p in gen2(cfg).glob("maintenance/*.md") if "GL-5 gear oil" in p.read_text()]
+    page = path.read_text()
+    body = page.partition("\n-->\n")[2]
+    assert "**Genuine NISSAN Matic D ATF** · 2013 FSM MA-13 · TX15B" in body.partition("## Summary")[0]
+    lines = [line for line in body.partition("## Summary")[2].splitlines() if "GL-5 gear oil" in line]
+    assert len(lines) == 3 and all("[Factory fluid differs]" in line for line in lines)
+    assert "[Factory fluid differs] Empty" not in body
+    assert check_wiki(cfg, conn) == []
+    path.write_text(page.replace("[Factory fluid differs] ", ""))
+    assert any("rendered page differs" in issue for issue in check_wiki(cfg, conn))
+
+
 def test_equivalent_units_and_unknown_context_keep_distinct_meanings():
     from xw.spec_compare import equivalent, identify
 

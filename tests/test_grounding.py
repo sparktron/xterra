@@ -227,3 +227,12 @@ def test_years_and_year_ranges_filed_as_trims_are_kept_only_when_the_source_stat
     assert sorted_years(["09+", "2013"], "### Post 1 by 09+ (2013-01-23)\nMine is fine") == ([], [])
     assert sorted_years(["02-04"], "bought 2013-02-04") == ([], [])
     assert sorted_years(["55", "285/75", "04-02", "K&N"], "55 285/75 04-02 K&N") == ([], [])
+
+
+def test_a_shortened_web_address_is_not_a_part_number():
+    """PR 33 review: the forum shortens a long link's text with "...", and a piece of a shop's tracking address
+    published as the part number of a brake lubricant."""
+    link = "Lube: https://shop.invalid/p/BK_7651?gclid=AbC...MIgMPdz9_EAYY"
+    assert not part_grounded("BK_...MIgMPdz9_EAYY", "buy it at shop.invalid/p/BK_...MIgMPdz9_EAYY")
+    assert not part_grounded("BK_\u2026MIgMPdz9_EAYY", "buy it at shop.invalid/p/BK_\u2026MIgMPdz9_EAYY")
+    assert part_grounded("BK_7651", link)   # a whole number inside a shop's address still counts
