@@ -853,7 +853,8 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
             continue
         posts_ok, posts_tag, _ = gate(r, "posts", policy)
         action, action_partial = actions.get(r.id, ("", False))
-        bound = posts_ok and action and not safety_values(action)
+        # `qa` refuses a note bound to an action the cited posts do not support, such as a unit they never state
+        bound = posts_ok and action and clean_field(action, r.text) and not safety_values(action)
         candidates = [("kind", f.kind, True), ("posts", f.posts, True)]
         candidates += [(f"condition:{i}", value, r.grounding["conditions"][i] and bound)
                        for i, value in enumerate(f.conditions)]

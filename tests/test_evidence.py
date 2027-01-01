@@ -116,6 +116,19 @@ def test_an_outcome_publishes_only_beside_its_action_and_supporting_posts(cfg, c
     assert not check_wiki(cfg, conn)
 
 
+def test_an_outcome_is_not_bound_to_an_action_with_a_unit_the_cited_post_never_states(cfg, conn):
+    """Task 18 baseline: the summary said 1.5" where the post said "1.5 spacers"; export bound the outcome, qa refused."""
+    from xw.export import export_all
+    from xw.qa import check_wiki
+    text = "### Post 1 by opener (2020-01-01)\nI put 1.5 spacers on the front and the rubbing stopped.\n"
+    for n, size in ((1, '1.5"'), (2, "1.5")):
+        tid, cid = _thread(conn, "opener", text, f"https://example.invalid/t/{n}")
+        _fact(conn, tid, cid, _v2(cfg, [1], summary=f"An owner cured tire contact with {size} spacers.", outcome={"status": "worked"}))
+        export_all(cfg, conn, TopicIndex(cfg.topics))
+        assert not check_wiki(cfg, conn)
+        assert ("Reported outcome" in _page(cfg)) == (size == "1.5")
+
+
 def test_an_invalid_or_ambiguous_citation_withholds_the_fact_and_is_never_queued(cfg, conn):
     """Its evidence is unknown: the old code cleared the citation and judged the claims against the whole chunk,
     so a fact could publish on another speaker's words. Now nothing from it publishes, even with every verdict
