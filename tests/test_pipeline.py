@@ -102,6 +102,9 @@ def site_handler(req):
         return httpx.Response(200, text=(fixtures / "xenforo_forum.html").read_text())
     if path == "/threads/how-to-replace-lower-control-arms.202/":
         return httpx.Response(200, text=(fixtures / "xenforo_thread.html").read_text())
+    if path == "/threads/how-to-replace-lower-control-arms.202/page-2":
+        return httpx.Response(200, text='<article class="message--post" data-author="reader">'
+                              '<div class="bbWrapper">Thank you!</div></article>')
     if path.startswith("/threads/"):
         return httpx.Response(200, text="<html><body><h1 class='p-title-value'>x</h1></body></html>")
     return httpx.Response(404)
@@ -204,7 +207,8 @@ def test_single_source_safety_value_is_withheld_until_reviewed(cfg, conn):
                {"name": "Made up", "part_number": "11111-ZZ999", "evidence": "part number 11111-ZZ999"}],
     )]})])
     result = export(cfg, conn)
-    assert result["pages"] == 1 and result["pending"] == 1
+    # Separate 2008 and 2010 reports require separate approvals.
+    assert result["pages"] == 1 and result["pending"] == 2
 
     page = page_text(cfg)
     assert "54500-EA000" in page and "Remove the pivot bolts" in page and "Final-tighten" in page   # verified prose + part published
@@ -224,7 +228,7 @@ def test_single_source_safety_value_is_withheld_until_reviewed(cfg, conn):
     export(cfg, conn)
     page = page_text(cfg)
     assert "**Inner pivot bolt torque**: 83 ft-lb" in page and "(Claude-reviewed)" in page
-    assert "pending_safety_values: 0" in page
+    assert "pending_safety_values: 1" in page
     assert check_wiki(cfg, conn) == []
 
     # a human rejection overrides Claude's approval
@@ -327,7 +331,7 @@ def test_review_queue_prioritises_and_measures_the_verifier(cfg, conn, tmp_path)
 def test_qa_catches_tampering(cfg, conn, tmp_path):
     add_notes(cfg, conn, tmp_path, [
         ("a", "Write-up a on a 2008 lower arm: torque the inner pivot bolt to 83 ft-lb on the lower arm. 54500-EA000 is the part. " * 5, "alice"),
-        ("b", "Write-up b on a 2009 lower arm: torque the inner pivot bolt to 83 ft-lb on the lower arm. " * 6, "bob"),
+        ("b", "Write-up b on a 2008 lower arm: torque the inner pivot bolt to 83 ft-lb on the lower arm. " * 6, "bob"),
     ])
     s = spec("83", "torque the inner pivot bolt to 83 ft-lb")
     extract_and_verify(cfg, conn, [("Write-up a", {"relevant": True, "facts": [arm_fact(specs=[s], diagram_links=[], parts=[{"name": "Arm", "part_number": "54500-EA000", "evidence": "54500-EA000 is the part"}])]}),
@@ -872,7 +876,7 @@ def test_verify_only_runs_missing_claims_and_redo_reruns(cfg, conn, tmp_path):
 def test_same_author_in_two_threads_is_not_consensus(cfg, conn, tmp_path):
     add_notes(cfg, conn, tmp_path, [
         ("a", "Write-up a on a 2008 lower arm: torque the inner pivot bolt to 83 ft-lb on the lower arm. " * 6, "alice"),
-        ("b", "Write-up b on a 2009 lower arm: torque the inner pivot bolt to 83 ft-lb on the lower arm. " * 6, "Alice"),
+        ("b", "Write-up b on a 2008 lower arm: torque the inner pivot bolt to 83 ft-lb on the lower arm. " * 6, "Alice"),
     ])
     s = spec("83", "torque the inner pivot bolt to 83 ft-lb")
     extract_and_verify(cfg, conn, [(w, {"relevant": True, "facts": [arm_fact(specs=[s], parts=[], diagram_links=[])]}) for w in ("Write-up a", "Write-up b")])
@@ -1258,10 +1262,11 @@ def _human(conn):
 
 
 def test_triage_queue_holds_only_claims_nobody_has_settled(cfg, conn, tmp_path):
-    from xw.triage import triage_queue
+    from xw.corrections import displayed_claims
+    from xw.triage import decide, triage_queue
 
     _triage_setup(cfg, conn, tmp_path)
-    fid = conn.execute("SELECT id FROM facts").fetchone()[0]
+    fid, thread_id = conn.execute("SELECT id, thread_id FROM facts").fetchone()
     topics = TopicIndex(cfg.topics)
 
     def put(key, by, verdict, note=""):
@@ -1270,7 +1275,9 @@ def test_triage_queue_holds_only_claims_nobody_has_settled(cfg, conn, tmp_path):
     put("step:0", "local", "partial"); put("step:0", "claude", "approve")           # Claude was confident: settled
     put("step:2", "local", "partial"); put("step:2", "claude", "reject")            # Claude was confident: settled
     put("tip:0", "claude", "needs_human", "the excerpt is ambiguous")                # Claude unsure: ask a human
-    put("summary", "local", "partial"); put("summary", "human", "approve")          # already decided by a human
+    put("summary", "local", "partial")
+    assert decide(conn, {"id": f"f{fid}:summary", "kind": "summary", "thread_id": thread_id,
+                         "claim": displayed_claims(conn, fid)["summary"]}, "approve")
     put("tool:0", "local", "supported")                                               # the verifier is happy: not low confidence
     put("tool:1", "local", "unsupported")                                             # judged false: not low confidence either
     conn.commit()
@@ -1302,7 +1309,10 @@ def test_triage_loop_approve_reject_partial_skip_and_undo(cfg, conn, tmp_path):
     run_triage(cfg, conn, TopicIndex(cfg.topics), input_fn=_answers("a", "a", "u", "r the fork is not in the thread", "done"), out=shown.append)
     h = _human(conn)
     assert h[(fid, "complete")][0] == "approve" and h[(fid, "step:1")] == ("reject", "the fork is not in the thread")
-    assert conn.execute("SELECT count(*) FROM human_decisions").fetchone()[0] == 2
+    events = conn.execute("SELECT claim_key, verdict FROM human_decision_events ORDER BY id").fetchall()
+    assert [tuple(event) for event in events] == [
+        ("complete", "approve"), ("step:1", "approve"), ("step:1", None), ("step:1", "reject"),
+    ]
     export(cfg, conn)
     assert "## Procedure" not in page_text(cfg)                                           # a rejected step withholds the procedure
     text = "\n".join(shown)
@@ -1670,7 +1680,7 @@ def test_a_partial_claim_publishes_flagged_and_loses_the_flag_once_confirmed(cfg
 def test_a_partial_safety_value_publishes_marked_and_a_partial_never_beats_a_firmer_no(cfg, conn, tmp_path):
     """Two independent threads agree on a torque value the verifier only partly supports: it publishes marked [Partial]
     under the warning banner and stays queued. A partial never overrides `unsupported` or a reviewer's reject."""
-    add_notes(cfg, conn, tmp_path, [("a", NOTE_A, "alice"), ("b", NOTE_A.replace("2008", "2010"), "bob")])
+    add_notes(cfg, conn, tmp_path, [("a", NOTE_A, "alice"), ("b", NOTE_A, "bob")])
     fact = arm_fact(parts=[], diagram_links=[], specs=[spec("83", "Torque the inner pivot bolts to 83 ft-lb")],
                     tips=["Final-tighten the pivot bolts with the truck's weight on the suspension", "Grease the bushings first"])
     extract_and_verify(cfg, conn, [("83 ft-lb", {"relevant": True, "facts": [fact]})],
@@ -1745,7 +1755,7 @@ def test_consensus_below_a_raised_safety_threshold_is_marked_unverified(cfg, con
     """Codex review of #9 (P1): with safety_min_threads 3, two independent reports took the community-consensus tag
     unmarked although the value was not confirmed, and qa took that tag as confirmed."""
     cfg.verify.as_dict()["safety_min_threads"] = 3
-    add_notes(cfg, conn, tmp_path, [("a", NOTE_A, "alice"), ("b", NOTE_A.replace("2008", "2010"), "bob")])
+    add_notes(cfg, conn, tmp_path, [("a", NOTE_A, "alice"), ("b", NOTE_A, "bob")])
     extract_and_verify(cfg, conn, [("83 ft-lb", {"relevant": True, "facts": [arm_fact(
         parts=[], diagram_links=[], specs=[spec("83", "Torque the inner pivot bolts to 83 ft-lb")])]})])
     export(cfg, conn)

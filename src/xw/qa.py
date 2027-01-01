@@ -33,6 +33,7 @@ from . import generations, known_facts
 from .config import DEFAULTS, Config
 from .generations import Generation, other_marker
 from .evidence import select
+from .corroboration import application, independent
 from .schemas import Fact
 from .grounding import clean_field, link_grounded, dtc_grounded, factory_trim, part_grounded, safety_values, sort_applicability, spec_grounded, unit_grounded
 from .export import COMMENT_END, CURATED_DIR, GENERATED, PARTIAL, SAFETY_NOTE, UNVERIFIED_VALUE, is_safety
@@ -552,6 +553,29 @@ def check_dtc_provenance(model: dict, conn: sqlite3.Connection, rel: Path) -> li
     return violations
 
 
+def _consensus_count(conn, spec):
+    """Reconstruct independent speakers and application from the cited database claims."""
+    reports = set()
+    applications = set()
+    for fid, key in spec.get("corroboration", spec.get("claims", [])):
+        row = conn.execute(
+            "SELECT f.thread_id, f.fact_json, c.text, t.author FROM facts f JOIN chunks c ON c.id=f.chunk_id "
+            "JOIN threads t ON t.id=f.thread_id WHERE f.id=?", (fid,)
+        ).fetchone()
+        if not row:
+            return 0
+        fact = Fact.model_validate_json(row["fact_json"])
+        match = re.fullmatch(r"spec:(\d+)", key)
+        if not match or int(match[1]) >= len(fact.specs):
+            return 0
+        evidence = select(row["text"], fact.posts, row["author"] or "")
+        for field, values in sort_applicability(fact, evidence.source).items():
+            setattr(fact, field, values)
+        applications.add(application(fact))
+        reports.add((row["thread_id"], evidence.author))
+    return independent(reports) if len(applications) == 1 else 0
+
+
 def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_min_threads: int = 2,
                        publish_unverified_safety: bool = True) -> list[str]:
     """Independently check model values against the cited threads, not rendered Markdown."""
@@ -621,6 +645,8 @@ def check_model_values(model: dict, conn: sqlite3.Connection, rel: Path, safety_
                 consensus = re.match(r"community-consensus, (\d+) threads", tag)
                 if consensus and int(consensus[1]) < safety_min_threads:
                     violations.append(f"{rel}: model consensus below safety threshold: {spec['item']}: {display}")
+                if consensus and _consensus_count(conn, spec) < max(2, safety_min_threads):
+                    violations.append(f"{rel}: incompatible or dependent consensus reports: {spec['item']}")
                 if not confirmed and not marked:
                     violations.append(f"{rel}: model safety value without confirmation or mark: {spec['item']}: {display}")
                 if not confirmed and marked and not (model.get("single_source_safety") or model.get("unconfirmed_values")):

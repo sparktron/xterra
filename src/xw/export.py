@@ -37,13 +37,16 @@ from collections import Counter, defaultdict
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 import yaml
 
 from . import corrections
 from .config import Config
 from .crawl import is_guide_chunk
-from .evidence import CITED, select
+from .evidence import ABSENT, CITED, HEADER, select
+from .parse.base import same_site
+from .corroboration import application, independent
 from .grounding import clean_field, component_evidence, component_match, ground_fact, canonical_trim, link_address, safety_values, sort_applicability, unit_grounded
 from .schemas import Fact
 from .topics import DEFAULT_GENERATION, Topic, TopicIndex, slugify
@@ -109,6 +112,7 @@ class FactRow:
     citation: str = "absent"   # evidence.ABSENT | CITED | INVALID | AMBIGUOUS
     labelled: str = ""   # the same evidence with its post headers, for a reviewer
     guide: tuple[int, int, int] | None = None   # (part k, of n parts, steps the whole guide numbers) for a guide chunk
+    cited_posts: list[dict[str, Any]] = field(default_factory=list)
 
     @property
     def sid(self) -> str:
@@ -255,6 +259,21 @@ def guide_parts(conn: sqlite3.Connection) -> dict[int, tuple[int, int, int]]:
     return out
 
 
+def _post_permalink(thread_url: str, permalink: str) -> str:
+    """Use only a stored, Markdown-safe post destination on the thread's site."""
+    if re.search(r"[\s<>()\\\x00-\x1f\x7f]", permalink):
+        return ""
+    try:
+        post, thread = urlsplit(permalink), urlsplit(thread_url)
+        if (post.scheme in ("http", "https") and post.hostname and post.username is None
+                and same_site(permalink, thread_url)
+                and (post.path.rstrip("/"), post.query, post.fragment) != (thread.path.rstrip("/"), thread.query, "")):
+            return permalink
+    except ValueError:
+        pass
+    return ""
+
+
 def load_rows(conn: sqlite3.Connection, runs: int = 1) -> list[FactRow]:
     from .identity import invalid
     expired = invalid(conn, runs)
@@ -264,12 +283,14 @@ def load_rows(conn: sqlite3.Connection, runs: int = 1) -> list[FactRow]:
             continue
         verdicts[v["fact_id"]][v["claim_key"]][v["by"]] = v["verdict"]
     q = """SELECT f.id, f.thread_id, f.fact_json, f.chunk_id, c.text AS chunk_text, t.url, t.title, t.author, t.posted,
-                  s.id AS sid, s.type AS stype, s.trust
+                  rev.id AS revision_id, s.id AS sid, s.type AS stype, s.trust
            FROM facts f JOIN chunks c ON c.id=f.chunk_id JOIN threads t ON t.id=f.thread_id JOIN sources s ON s.id=t.source_id
+           LEFT JOIN thread_revisions rev ON rev.id=c.revision_id AND rev.thread_id=t.id
            ORDER BY f.id"""
     fixes = corrections.load_accepted(conn)
     judged = {(r["fact_id"], r["by"]): r["list_hash"] for r in conn.execute("SELECT fact_id, by, list_hash FROM complete_lists")}
     guides = guide_parts(conn)
+    revision_posts: dict[tuple[int, int], sqlite3.Row | None] = {}
     rows = []
     for r in conn.execute(q):
         fact, done = corrections.apply(Fact.model_validate_json(r["fact_json"]), r["thread_id"], r["chunk_text"], fixes)
@@ -288,10 +309,40 @@ def load_rows(conn: sqlite3.Connection, runs: int = 1) -> list[FactRow]:
         # grounding is recomputed (not read from facts.grounding_json) so tightened rules reach older facts, and corrections
         # the author is whoever wrote the evidence (a reply's writer, not the thread's opener); "" when unknown,
         # and an unknown author never counts as an independent report
+        posted = (r["posted"] or "")[:10] if ev.status == ABSENT and not ev.selected else ""
+        cited_posts = []
+        if ev.attributed or (ev.status == ABSENT and ev.author):
+            # A split post can contribute several evidence fragments but has only one citation.
+            seen_posts = set()
+            dates = set()
+            for post in ev.selected:
+                if post.number in seen_posts:
+                    continue
+                seen_posts.add(post.number)
+                header = HEADER.fullmatch(post.header)
+                date = (header["date"] or "") if header else ""
+                dates.add(date)
+                if not ev.attributed:
+                    continue
+                author = post.author or ((r["author"] or "").strip() if post.number == 1 else "")
+                permalink = ""
+                if r["revision_id"] is not None:
+                    key = (r["revision_id"], post.number)
+                    if key not in revision_posts:
+                        revision_posts[key] = conn.execute(
+                            "SELECT author, posted, permalink FROM posts WHERE revision_id=? AND ordinal=?", key,
+                        ).fetchone()
+                    stored = revision_posts[key]
+                    if stored and stored["author"].strip() == post.author and stored["posted"][:10] == date:
+                        permalink = _post_permalink(r["url"], stored["permalink"])
+                cited_posts.append({"number": post.number, "author": author, "posted": date, "permalink": permalink})
+            if len(dates) == 1:
+                posted = dates.pop()
         rows.append(FactRow(r["id"], r["thread_id"], r["sid"], r["stype"], r["trust"], r["url"], r["title"], ev.author,
-                            r["posted"], fact, ground_fact(fact, source), v,
+                            posted, fact, ground_fact(fact, source), v,
                             source.count("[image:") if is_guide_chunk(r["chunk_text"]) else 0, done, source,
-                            citation=ev.status, labelled=ev.labelled, guide=guides.get(r["chunk_id"])))
+                            citation=ev.status, labelled=ev.labelled, guide=guides.get(r["chunk_id"]),
+                            cited_posts=cited_posts))
     return rows
 
 
@@ -340,9 +391,10 @@ def confidence_for(page: Page, contributing: list[FactRow] | None = None) -> str
         return "disputed"
     if any(r.source_type == "manufacturer" for r in rows):
         return "confirmed"
-    threads = {r.thread_id for r in rows}
-    authors = {r.author.strip().lower() for r in rows if r.author.strip()}
-    if len(threads) >= 2 and len(authors) >= 2:
+    groups = defaultdict(set)
+    for row in rows:
+        groups[application(row.fact)].add((row.thread_id, row.author))
+    if any(independent(group) >= 2 for group in groups.values()):
         return "community-consensus"
     return "[Unverified]"
 
@@ -417,7 +469,8 @@ def specification_context(rows: list[FactRow], policy: Policy, manual: tuple[Man
                 if not ok or tag == PARTIAL:
                     proposal = None
             proposed = (proposal.component, proposal.measure, proposal.variant) if proposal else None
-            key = spec_compare.identify(spec.item, spec.evidence, row.text, years, row.fact.engines, manual, proposed)
+            key = spec_compare.identify(spec.item, spec.evidence, row.text, years, row.fact.engines, manual,
+                                        proposed, conditions=row.fact.conditions)
             status, citations = spec_compare.compare(key, spec.value, spec.unit, manual)
             entries[(row.id, i)] = key, status, citations
             if key:
@@ -491,15 +544,16 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                 continue
             key, status, citations = context.entries[(r.id, i)]
             observation = not key and spec_compare.owner_report(s.item, s.evidence, r.text)
-            scope = key or (_norm(s.item), _norm_value(s.value, s.unit), r.thread_id if observation else None)
+            scope = (key or _norm(s.item), application(f), r.id if observation else None)
             slot = specs.setdefault(scope, {"item": s.item, "values": {}, "safety": False, "key": key})
             v = slot["values"].setdefault(_norm_value(s.value, s.unit), {
                 "display": f"{s.value} {s.unit}".strip(), "sids": [], "threads": set(), "authors": set(), "reviewed": "",
-                "manufacturer": False, "url": r.url, "rids": set(), "keys": [], "partial": True,
+                "manufacturer": False, "url": r.url, "rids": set(), "keys": [], "partial": True, "reports": set(),
                 "raw": (s.value, s.unit), "comparison": status, "manual": citations})
             if sid not in v["sids"]:
                 v["sids"].append(sid)
             v["threads"].add(r.thread_id)
+            v["reports"].add((r.thread_id, r.author, tag == PARTIAL))
             if r.author.strip():
                 v["authors"].add(r.author.strip().lower())
             v["rids"].add(r.id)
@@ -532,7 +586,9 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
             peers = [p for p in vals if p is v or spec_compare.equivalent(v["raw"], p["raw"])]
             threads = set().union(*(p["threads"] for p in peers))
             authors = set().union(*(p["authors"] for p in peers))
-            n, n_ind = len(threads), min(len(threads), len(authors))
+            n = len(threads)
+            reports = set().union(*(p["reports"] for p in peers))
+            n_ind = independent((tid, name) for tid, name, partial in reports if not partial or v["partial"])
             matching = v["comparison"] == "matches manual" and not v["partial"]
             conflict = v["comparison"] == "conflicts with manual"
             flagged = conflict or disputed
@@ -578,7 +634,8 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
             canonical = asdict(slot["key"]) if slot["key"] else None
             specifications.append({"item": slot["item"], "display": v["display"], "sids": v["sids"], "tag": tag,
                                    "canonical": canonical, "comparison": v["comparison"], "manual": v["manual"],
-                                   "disputed": disputed, "claims": v["keys"]})
+                                   "disputed": disputed, "claims": v["keys"],
+                                   "corroboration": [claim for peer in peers for claim in peer["keys"]]})
 
     def loose(text: str, row: FactRow) -> str:
         """Why `text` may not publish: it states a torque/capacity/pressure value that is not a published spec here.
@@ -791,9 +848,20 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                          "withheld_items": len(page.dropped), "pending_safety_values": len(page.pending)},
     }
 
-    source_rows = {r.thread_id: r for r in reversed(sorted(rows, key=lambda r: r.thread_id))}
-    sources = [{"sid": r.sid, "author": r.author, "posted": r.posted, "thread_title": r.thread_title, "url": r.url}
-               for _, r in sorted(source_rows.items())]
+    source_rows: dict[int, dict[str, Any]] = {}
+    attributions: dict[int, dict[tuple, dict[str, Any]]] = defaultdict(dict)
+    for r in rows:
+        source_rows.setdefault(r.thread_id, {"sid": r.sid, "thread_title": r.thread_title, "url": r.url})
+        if r.id not in contrib:
+            continue
+        if r.citation == CITED and gate(r, "posts", policy)[0]:
+            for post in r.cited_posts:
+                key = (post["number"], post["author"], post["posted"], post["permalink"])
+                attributions[r.thread_id][key] = post
+        elif r.citation == ABSENT and r.author:
+            attributions[r.thread_id][(0, r.author, r.posted, "")] = {"author": r.author, "posted": r.posted}
+    sources = [{**source, "reports": [post for _, post in sorted(attributions[tid].items())]}
+               for tid, source in sorted(source_rows.items())]
     metadata_provenance = []
     for field, values, candidates, attr, claim in (
         ("years", years, applies, "years", "applies"),
@@ -866,6 +934,8 @@ def build_page_model(page: Page, scope_years: tuple[int, int], policy: Policy,
                 if key == "outcome" or key.startswith("condition:"):
                     note["partial"] = tag == PARTIAL or posts_tag == PARTIAL or action_partial
                     note |= {"action": action, "posts": list(f.posts)}
+                if key == "posts" or note.get("posts"):
+                    note["post_links"] = {str(p["number"]): p["permalink"] for p in r.cited_posts if p["permalink"]}
                 field_notes.append(note)
                 page.partial_items += note["partial"]
     fm["verification"]["partial_items"] = page.partial_items
@@ -892,9 +962,10 @@ def _variants(rows: list[FactRow], contrib: set[int], policy: Policy, scope_year
         notes = [n for n in field_notes if n["fact_id"] == r.id]
         outcome = next(({"text": n["value"], "partial": n["partial"]} for n in notes if n["key"] == "outcome"), None)
         action, action_partial = actions.get(r.id, ("", False))
+        citation = next((n for n in notes if n["key"] == "posts"), {})
         card = {"fact_id": r.id, "sid": r.sid, "action": action, "action_partial": action_partial,
                 "kind": next((n["value"] for n in notes if n["key"] == "kind"), ""),
-                "posts": next((list(n["value"]) for n in notes if n["key"] == "posts"), []),
+                "posts": list(citation.get("value", [])), "post_links": citation.get("post_links", {}),
                 "procedure": procedure_of.get(r.id), "outcome": outcome, "warnings": list(warnings.get(r.id, []))}
         if not (action or card["procedure"] is not None or outcome or card["warnings"]):
             continue
@@ -963,6 +1034,14 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
         unverified = bool(safety_values(text) & unconfirmed_values)
         return (f"{PARTIAL} " if partial else "") + (f"{UNVERIFIED_VALUE} " if unverified else "") + text
 
+    def post_refs(posts: list[int], links: dict[str, str]) -> str:
+        labels = []
+        for number in posts:
+            label = f"#{number}"
+            link = links.get(str(number))
+            labels.append(f"[{label}]({link})" if link else label)
+        return ("posts " if len(posts) > 1 else "post ") + ", ".join(labels)
+
     out = [GENERATED, *_metadata_comment(fm), "", f"# {model.title}", ""]
     if guide:
         out += [f"> **Guide for this job:** [{model.title}]({guide}) is a hand-written guide that cites every step and "
@@ -1008,14 +1087,14 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
         out = ["## Report details", ""]
         for note in model.field_notes:
             key, value = note["key"], note["value"]
+            links = note.get("post_links", {})
             if key == "posts":
-                text = "Forum post" + ("s " if len(value) > 1 else " ") + ", ".join(f"#{post}" for post in value)
+                text = f"Forum {post_refs(value, links)}"
             else:
                 label = {"kind": "Report type", "condition": "Applies when", "outcome": "Reported outcome"}[key.split(":")[0]]
                 text = f"{label}: {value}"
                 if note.get("action"):
-                    posts = note["posts"]
-                    text += f", for: {note['action']} (post{'s' if len(posts) > 1 else ''} " + ", ".join(f"#{n}" for n in posts) + ")"
+                    text += f", for: {note['action']} ({post_refs(note['posts'], links)})"
             out.append(f"- {mark(text, note['partial'])}{_fmt_src([note['sid']])}")
         return out + [""]
 
@@ -1030,7 +1109,7 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
             for card in v["cards"]:
                 posts = card["posts"]
                 cite = (f"{card['kind']} report, " if card["kind"] else "") + \
-                    (f"post{'s' if len(posts) > 1 else ''} " + ", ".join(f"#{n}" for n in posts) if posts else "")
+                    (post_refs(posts, card.get("post_links", {})) if posts else "")
                 details = []
                 if card["procedure"] is not None:
                     which = "the procedure above" if card["procedure"] == 0 else "an alternate procedure above"
@@ -1126,9 +1205,16 @@ def render_model(model: PageModel) -> tuple[str, dict[str, Any]]:
     out += [line for section in sections for line in section]
     out += ["## Source attributions", ""]
     for source in model.sources:
-        who = f"{source['author']}, " if source['author'] else ""
-        when = f", {source['posted'][:10]}" if source['posted'] else ""
+        who = f"{source['author']}, " if source.get("author") else ""
+        when = f", {source['posted'][:10]}" if source.get("posted") else ""
         out.append(f"- **{source['sid']}**: {who}\"{source['thread_title']}\"{when}. {source['url']}")
+        for report in source.get("reports", []):
+            citation = []
+            if "number" in report:
+                number = report["number"]
+                citation.append(post_refs([number], {str(number): report["permalink"]}))
+            citation.extend(value for value in (report["author"], report["posted"]) if value)
+            out.append(f"  - {', '.join(citation)}")
     out.append("")
     return "\n".join(out), {"confidence": conf, "n_threads": len(model.sources), "years": fm["applies_to"]["years"]}
 

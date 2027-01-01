@@ -32,6 +32,9 @@ _OBSERVATION = re.compile(
     r"i (?:used|measured|torqued|got)|my (?:build|setup)|owner measurement)\b", re.I
 )
 _AXLE = re.compile(r"\b(R180A?|C200K?|M226)\b", re.I)
+_INSTALLATION = re.compile(
+    r"\b(?:lubricated|oiled|greased|dry threads?|anti seize|threadlocker|thread lock|reused|new bolts?)\b"
+)
 _ALIASES = {
     "front differential": "Front differential",
     "rear differential": "Rear differential",
@@ -58,16 +61,28 @@ def owner_report(item: str, evidence: str, source: str) -> bool:
 
 def identify(item: str, evidence: str, source: str, years: tuple[int, ...],
              engines: list[str], manual: Iterable[ManualFact],
-             proposed: tuple[str, str, str] | None = None) -> SpecKey | None:
+             proposed: tuple[str, str, str] | None = None, *, conditions: Iterable[str] = ()) -> SpecKey | None:
     label = words(item)
     evidence = evidence if evidence and words(evidence) in words(source) else ""
     if not years or _OBSERVATION.search(f"{label} {evidence}"):
+        return None
+    # The current factory store has no installation-condition field. A qualified
+    # value cannot inherit an unqualified torque match.
+    if _INSTALLATION.search(words(" ".join([item, evidence, *conditions]))):
+        return None
+    named = {canonical for alias, canonical in _ALIASES.items()
+             if re.search(rf"\b{alias}\b", re.sub(r"\bdiff\b", "differential", label))}
+    if len(named) > 1:
         return None
     key = _identify_label(label, evidence, source, years, engines)
     if key is not None:
         return key
     if proposed:
         component, metric, variant = proposed
+        if named and component not in named:
+            return None
+        if _MEASURE.search(label) and metric not in _MEASURE.findall(label):
+            return None
         if (component, metric, variant) in {(f.component, f.measure, f.variant) for f in manual}:
             identifier = words(variant.split(",", 1)[0])
             context = f" {words(f'{item} {evidence}')} "
