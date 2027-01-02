@@ -1,6 +1,6 @@
 # Project status
 
-**Updated** 2026-12-31 · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 merged to `master` in PR 26, the Task 17 applicability follow-ups (factory trims only, years filed as trims) in PR 27; the production database is migrated and fully verified; `wiki/` was regenerated from it on 2026-12-31
+**Updated** 2027-01-02 · Task 18: development runs scored, holdout not run · Phase 2 Tasks 08–14 and Phase 3 Tasks 15, 16, 17 and 19 merged to `master` in PR 26, the Task 17 applicability follow-ups (factory trims only, years filed as trims) in PR 27; the production database is migrated and fully verified; `wiki/` was regenerated from it on 2026-12-31
 
 Phase 2 is implemented: closed-list job identity (08), one collection policy (09), source revisions and normalized
 posts (10), post-boundary chunks that keep evidence (11), one evidence selector with real attribution (12), review
@@ -10,6 +10,15 @@ one page per approved job behind `export.layout: jobs` (17; the default stays `l
 with whole-set validation and a withheld-text leak check (19). Details, tests and measurements are in
 [PHASE-2-IMPLEMENTATION.md](PHASE-2-IMPLEMENTATION.md) and [PHASE-3-IMPLEMENTATION.md](PHASE-3-IMPLEMENTATION.md).
 
+- Task 18: 60 holdout chunks are frozen, the scoring rules are fixed in
+  [HOLDOUT-SCORING.md](HOLDOUT-SCORING.md), and the two stored pilot arms are scored as a baseline. They file 78% and 79% of
+  records under a right job (target 95%) and publish 57% of the expected items. A second guarded run on today's code
+  (2027-01-01) publishes only 10 of 84 items: the verifier's check of each record's job rejects 82 of 95 filings, 66 of them right. With that
+  check fixed and the same filings judged again, 43 of 84 items publish and 88% of kept records are under a right job, still short
+  of 95%. With better filing at extraction (v2 only) a new run reaches 94% (81 of 86) and publishes 47 of 84 items. With each page's
+  scope also shown to the verifier, the same run publishes 60 of 84 items and keeps 103 of 112 right filings, but also 9 of 18 wrong
+  ones: 92% of kept records are right, still short of 95%. Extraction v2 stays off in production. Not done: the holdout answers and
+  the holdout run. The suite passed 415 tests (2027-01-02).
 - The production database is at schema version 7 (migrated 2026-12-22 after a backup,
   `data/xw.sqlite.bak-pre-phase2-verify-2026-12-22`).
 - `xw verify` ran on production on 2026-12-22 (862 facts, two passes): no claim is missing, stale or failed. It judged the

@@ -130,6 +130,64 @@ def test_a_rejected_job_claim_quarantines_the_fact(cfg, conn):
     assert "job assignment" in dict((r.id, w) for r, w in unrouted)[fid]
 
 
+def test_the_job_claim_asks_where_a_report_belongs_and_never_becomes_a_decoy(cfg):
+    from xw.schemas import Fact
+    from xw.verify import claims_for_fact, verify_claims
+    title = "Engine trouble codes (KA24DE and VG33E)"
+    fact = Fact(extraction_version=2, category="diagnostics", topic=title, title="t", summary="A code came back after a reset.")
+    job = dict(claims_for_fact(fact))["job"]
+    assert title in job and fact.summary in job and "belongs on the wiki page" in job
+    assert "belongs on a wiki page" in (cfg.root / "prompts" / "verify.md").read_text()   # the verifier is told how to judge it
+    seen = []
+
+    class Judge:
+        def chat_json(self, system, user, schema=None):
+            claims = user.split("CLAIMS:\n")[1].splitlines()
+            seen.extend(c for c in claims if "ft-lb" in c or c.split(". ", 1)[1] != job)
+            return {"verdicts": [{"id": n, "verdict": "supported" if c.endswith(job) else "unsupported"}
+                                 for n, c in enumerate(claims, 1)]}
+
+    # judged alone (an old verdict expired): "KA29DE" would be a filing question too, not a false statement about the source
+    assert verify_claims(Judge(), "", "The code came back.", [("job", job)], runs=2) == {"job": "supported"}
+    assert len(seen) == 2 and all("ft-lb" in d and "Engine trouble codes" not in d for d in seen)
+
+
+def test_the_verifier_sees_what_the_page_covers_but_the_claim_stays_the_same(cfg, conn):
+    from test_pipeline import FakeVerifier
+    from xw.verify import claims_for_fact, verify_pending
+    from xw.schemas import Fact
+    src = _first_gen(cfg)
+    fid = _fact(conn, src, "Tires, wheels and fitment", "mods")
+    v1 = _fact(conn, src, "Tires, wheels and fitment", "mods", {"extraction_version": 1})
+    conn.execute("DELETE FROM verdicts")
+    conn.commit()
+    sent = []
+
+    class Spy(FakeVerifier):
+        def chat_json(self, system, user, schema=None):
+            sent.extend(c for c in user.split("CLAIMS:\n")[1].splitlines())
+            return super().chat_json(system, user, schema)
+
+    verify_pending(cfg, conn, Spy(cfg), log=lambda m: None)
+    filed = [c for c in sent if "belongs on the wiki page" in c]
+    assert filed and all("also covers: " in c and "lug nuts" in c and "backspacing" in c for c in filed)
+    assert sum("also covers: " in c for c in sent) == len(filed)
+    stored = Fact.model_validate_json(conn.execute("SELECT fact_json FROM facts WHERE id=?", (fid,)).fetchone()[0])
+    assert "also covers" not in dict(claims_for_fact(stored))["job"]   # covers is our page description, not part of the claim
+    assert "the claim says the page also covers" in (cfg.root / "prompts" / "verify.md").read_text()
+    assert v1
+
+
+def test_every_copy_of_the_reviewer_instructions_says_how_to_judge_a_filing():
+    from pathlib import Path
+    from xw.review import INSTRUCTIONS
+    repo = Path(__file__).resolve().parents[1]
+    for text in (INSTRUCTIONS, *((repo / p).read_text() for p in (
+            ".claude/agents/wiki-reviewer.md", ".codex/agents/wiki-reviewer.toml",
+            ".agents/skills/source-command-review-wiki/SKILL.md"))):
+        assert "belongs on a wiki page" in text and "title is ours" in text
+
+
 def test_v1_facts_keep_legacy_fuzzy_routing(cfg, conn):
     src = _first_gen(cfg)
     fid = _fact(conn, src, "oil change how to", "maintenance", {"extraction_version": 1, "title": "Oil change"})

@@ -152,7 +152,8 @@ def inline_refs(schema: dict[str, Any]) -> dict[str, Any]:
     return walk(schema)
 
 
-def extraction_schema(version: int = 1) -> dict[str, Any]:
+def extraction_schema(version: int = 1, titles: list[str] | None = None) -> dict[str, Any]:
+    """The reply schema. With `titles`, a v2 record can only be filed under one of them or "none of these"."""
     schema = inline_refs(Extraction.model_json_schema())
     facts = schema["properties"]["facts"]
     facts["maxItems"] = MAX_FACTS
@@ -164,7 +165,11 @@ def extraction_schema(version: int = 1) -> dict[str, Any]:
             item["properties"].pop(field)
         return schema
     item["properties"].pop("title")
-    item["required"].remove("title")
-    item["required"].extend(("kind", "posts"))
     item["properties"]["kind"]["enum"].remove("")
+    # constrained decoding writes fields in this order, so a record is described before a page is chosen for it
+    first = ("posts", "kind", "summary", "topic", "category")
+    item["properties"] = {name: item["properties"][name] for name in (*first, *(p for p in item["properties"] if p not in first))}
+    item["required"] = list(first)
+    if titles:
+        item["properties"]["topic"]["enum"] = [*titles, "none of these"]
     return schema

@@ -118,3 +118,31 @@ def test_a_repeat_with_a_different_number_or_more_content_is_kept():
     assert not is_repeat(Fact(**{**a.model_dump(), "summary": "Torque the bolt to 90 ft-lb."}), [a])
     assert not is_repeat(Fact(**{**a.model_dump(), "tips": ["Use a new bolt"]}), [a])
     assert not is_repeat(Fact(**{**a.model_dump(), "posts": [2]}), [a])
+
+
+def test_v2_files_a_record_after_describing_it_and_only_under_a_listed_title(cfg):
+    topics = TopicIndex({
+        "first-gen": {"categories": {"repair": {"title": "Repair", "topics": [{"slug": "timing", "title": "Timing belt"}]}}},
+        "second-gen": {"categories": {"repair": {"title": "Repair", "topics": [
+            {"slug": "arms", "title": "Control arms", "aliases": ["upper control arm"], "covers": ["wheel alignment"]},
+            {"slug": "starter", "title": "Starter"}]}}},
+    })
+    item = extraction_schema(2, topics.titles("second-gen"))["properties"]["facts"]["items"]
+    # a constrained server writes the required fields first, in schema order: describe the record, then choose its page
+    order = [name for name in item["properties"] if name in item["required"]]
+    assert order[:5] == ["posts", "kind", "summary", "topic", "category"] and item["required"][:5] == order[:5]
+    assert item["properties"]["topic"]["enum"] == ["Control arms", "Starter", "none of these"]
+    assert "enum" not in extraction_schema(1)["properties"]["facts"]["items"]["properties"]["topic"]
+
+    hinted = topics.titles_for_prompt("second-gen", hints=True)
+    assert hinted == "- [repair] Control arms — covers: upper control arm; wheel alignment\n- [repair] Starter"
+    assert topics.titles_for_prompt("second-gen") == "- [repair] Control arms\n- [repair] Starter"   # v1 is unchanged
+    assert topics.resolve("wheel alignment", "repair").title != "Control arms"                       # so is its matching
+
+
+def test_only_the_v2_prompt_carries_the_scope_hints(cfg):
+    from xw.extract import build_system_prompt
+    topics = TopicIndex(cfg.topics)
+    assert " — covers: " not in build_system_prompt(cfg, topics)
+    cfg.raw["extract"]["version"] = 2
+    assert " — covers: " in build_system_prompt(cfg, topics)

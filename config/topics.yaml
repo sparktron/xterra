@@ -1,6 +1,7 @@
 # Seed page tree. The extractor is shown these titles and reuses them when content fits;
 # new topics discovered in sources are added automatically at export time.
 # `aliases` help fuzzy-match model-proposed titles to a seed topic.
+# `covers` adds subjects the title does not name; extraction v2 and the verifier show it (and the aliases) to the model, nothing matches on it.
 # One tree per model generation. The two generations share almost nothing, so their topics never match each other;
 # a topic that exists in both (oil change) is two separate pages.
 
@@ -16,7 +17,7 @@ generations:
           - {slug: frame-rust, title: "Frame and spring hanger rust", aliases: ["frame rot", "frame recall"]}
           - {slug: evap-system, title: "EVAP system faults", aliases: ["evap leak", "gas cap code"]}
           - {slug: heater-core-ac, title: "Heater core and A/C problems", aliases: ["no heat", "ac not cold", "blend door"]}
-          - {slug: electrical-faults, title: "Electrical faults, grounds and battery drain", aliases: ["parasitic drain", "ground strap"]}
+          - {slug: electrical-faults, title: "Electrical faults, grounds and battery drain", aliases: ["parasitic drain", "ground strap"], covers: ["stereo and audio wiring", "ECU"]}
           - {slug: fuse-relay-map, title: "Fuse and relay maps", aliases: ["fuse box"]}
           - {slug: door-window-electrical, title: "Door, window and lock electrical faults", aliases: ["power window", "door lock"]}
           - {slug: transmission-transfer-case-issues, title: "Transmission and transfer case problems", aliases: ["shifting problems", "transfer case"]}
@@ -35,13 +36,13 @@ generations:
           - {slug: spark-plugs, title: "Spark plugs and wires", aliases: ["plugs", "plug wires"]}
           - {slug: drive-belts, title: "Drive belts and tensioners", aliases: ["belt routing", "serpentine belt", "fan belt"]}
           - {slug: air-fuel-filters, title: "Air, cabin and fuel filters", aliases: ["air filter", "fuel filter"]}
-          - {slug: brake-service, title: "Brake pads, rotors and drums", aliases: ["brake job", "calipers", "rear drums"]}
+          - {slug: brake-service, title: "Brake pads, rotors and drums", aliases: ["brake job", "calipers", "rear drums"], covers: ["ABS", "stuck caliper"]}
           - {slug: wheel-bearing-service, title: "Wheel bearings and hubs", aliases: ["hub bearing", "repack bearings", "locking hubs"]}
           - {slug: maintenance-schedule, title: "Maintenance schedule (normal and severe use)", aliases: ["service intervals"]}
       repair:
         title: Repair Procedures
         topics:
-          - {slug: control-arms-bushings, title: "Control arms and bushings", aliases: ["upper control arm", "lower control arm"]}
+          - {slug: control-arms-bushings, title: "Control arms and bushings", aliases: ["upper control arm", "lower control arm"], covers: ["wheel alignment", "camber and caster", "cam bolts"]}
           - {slug: ball-joints-tie-rods, title: "Ball joints, tie rods and steering linkage", aliases: ["idler arm", "steering linkage"]}
           - {slug: torsion-bars, title: "Torsion bars and front ride height", aliases: ["torsion bar crank", "torsion key"]}
           - {slug: shocks-springs, title: "Shocks and bump stops", aliases: ["struts"]}
@@ -65,7 +66,7 @@ generations:
           - {slug: winch-recovery, title: "Winches and recovery gear", aliases: ["recovery points"]}
           - {slug: roof-racks, title: "Roof racks and storage", aliases: ["roof basket"]}
           - {slug: lighting-aux-power, title: "Lighting and auxiliary wiring", aliases: ["light bar", "fog lights"]}
-          - {slug: tires-wheels, title: "Tires, wheels and fitment", aliases: ["backspacing", "offset", "trimming"]}
+          - {slug: tires-wheels, title: "Tires, wheels and fitment", aliases: ["backspacing", "offset", "trimming"], covers: ["lug nuts", "wheel spacers"]}
           - {slug: regearing, title: "Re-gearing ratios by tire size", aliases: ["gear ratio"]}
           - {slug: lockers-traction, title: "Lockers and traction aids", aliases: ["rear locker"]}
           - {slug: performance-mods, title: "Intake, exhaust and tuning", aliases: ["cold air intake"]}
@@ -96,7 +97,7 @@ generations:
           - {slug: torque-converter-shudder, title: "Torque converter shudder", aliases: ["transmission shudder"]}
           - {slug: evap-system, title: "EVAP system faults", aliases: ["evap leak", "gas cap code"]}
           - {slug: heater-core-ac, title: "Heater core and A/C problems", aliases: ["no heat", "ac not cold", "blend door"]}
-          - {slug: electrical-faults, title: "Electrical faults, grounds and battery drain", aliases: ["parasitic drain", "ground strap"]}
+          - {slug: electrical-faults, title: "Electrical faults, grounds and battery drain", aliases: ["parasitic drain", "ground strap"], covers: ["stereo and audio wiring", "ECU"]}
           - {slug: fuse-relay-map, title: "Fuse and relay maps", aliases: ["fuse box", "IPDM"]}
           - {slug: door-window-electrical, title: "Door, window and lock electrical faults", aliases: ["power window", "door lock"]}
           - {slug: transmission-transfer-case-issues, title: "Transmission and transfer case problems", aliases: ["RE5R05A", "6-speed manual", "shifting problems", "transfer case"]}
@@ -114,13 +115,13 @@ generations:
           - {slug: spark-plugs, title: "Spark plug replacement", aliases: ["plugs"]}
           - {slug: serpentine-belt, title: "Serpentine belt and tensioner", aliases: ["belt routing", "drive belt"]}
           - {slug: air-fuel-filters, title: "Air, cabin and fuel filters", aliases: ["air filter", "cabin filter", "fuel filter"]}
-          - {slug: brake-service, title: "Brake pads and rotors", aliases: ["brake job", "calipers"]}
+          - {slug: brake-service, title: "Brake pads and rotors", aliases: ["brake job", "calipers"], covers: ["ABS", "stuck caliper"]}
           - {slug: wheel-bearing-service, title: "Wheel bearing service", aliases: ["hub bearing"]}
           - {slug: maintenance-schedule, title: "Maintenance schedule (normal and severe use)", aliases: ["service intervals", "off-road maintenance"]}
       repair:
         title: Repair Procedures
         topics:
-          - {slug: control-arms-bushings, title: "Control arms and bushings", aliases: ["upper control arm", "lower control arm"]}
+          - {slug: control-arms-bushings, title: "Control arms and bushings", aliases: ["upper control arm", "lower control arm"], covers: ["wheel alignment", "camber and caster", "cam bolts"]}
           - {slug: ball-joints-tie-rods, title: "Ball joints and tie rods", aliases: ["steering linkage"]}
           - {slug: sway-bar-links, title: "Sway bar links and bushings", aliases: ["stabilizer bar"]}
           - {slug: shocks-springs, title: "Shocks, springs and bump stops", aliases: ["struts", "coil springs"]}
@@ -144,7 +145,7 @@ generations:
           - {slug: winch-recovery, title: "Winches and recovery gear", aliases: ["recovery points"]}
           - {slug: roof-racks, title: "Roof racks, snorkels and storage", aliases: ["overland rack", "snorkel"]}
           - {slug: lighting-aux-power, title: "Lighting, aux fuse blocks and dual batteries", aliases: ["light bar", "dual battery"]}
-          - {slug: tires-wheels, title: "Tires, wheels and fitment", aliases: ["backspacing", "offset", "trimming"]}
+          - {slug: tires-wheels, title: "Tires, wheels and fitment", aliases: ["backspacing", "offset", "trimming"], covers: ["lug nuts", "wheel spacers"]}
           - {slug: regearing, title: "Re-gearing ratios by tire size", aliases: ["gear ratio"]}
           - {slug: lockers-traction, title: "Lockers and traction control", aliases: ["rear locker", "ETS"]}
           - {slug: cooling-upgrades, title: "Cooling upgrades", aliases: ["transmission cooler", "radiator upgrade"]}

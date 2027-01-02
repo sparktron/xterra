@@ -16,6 +16,11 @@ Some claims are about the claims themselves:
 - A claim about how hard a job is or how long it takes is "supported" only if the source says so.
 - A report type must fit what the author provides. An owner's past actions are an experience unless the source actually teaches the reader how to do the job.
 - A condition must limit when the advice applies. A reported outcome must describe an observed result, and any follow-up duration must be stated. A predicted result or an instruction to check the result does not count.
+- A claim that a report belongs on a wiki page asks only where to file it. The page title is ours, so the source need not use its words, and a detail the source lacks is judged in the other claims, not here. For this claim only, use ordinary knowledge of what the title covers. If the claim says the page also covers other subjects, each of them counts as named by the title. Ask what the report is mainly about: the part, system, symptom or task it describes.
+  - "supported": that subject is what the title names, or one of the things it lists, so a reader of that page would expect this report there.
+  - "partial": the report covers two subjects about equally and the title names only one of them.
+  - "unsupported": the report is mainly about a different part, system or task, even if it mentions the page's subject or a part near it.
+  - A title about trouble codes covers what a code means, its causes and its fixes, but not a report that names no code. A title about specifications or parts diagrams covers only a report that mainly gives those, not advice or a repair.
 - For a claim about the supplied post bodies, check that those bodies support the report.
 
 Reply with one JSON object: {"verdicts": [{"id": 1, "verdict": "supported"}, ...]} with exactly one entry per claim id. No commentary.

@@ -10,7 +10,7 @@ tasks 15–21 in [PIPELINE-REVIEW-2026-12-15.md](PIPELINE-REVIEW-2026-12-15.md).
 | 15 Profiling, queues, deferral, single writer | done (this commit) |
 | 16 Generation context in prompts, guide fragments, DTC retry | done |
 | 17 One page per job | done behind `export.layout: jobs` (default stays `legacy` until Task 20) |
-| 18 Holdout evaluation | needs approval (GPU run) and Tasks 16–17 |
+| 18 Holdout evaluation | in progress: development runs scored 2027-01-02; 92% of kept records are under a right job (target 95%) and 60 of 84 items publish; the holdout has not been run |
 | 19 Staged manifest publishing | done |
 | 20 Shadow v2 rebuild / promotion | needs approval (full re-extraction, production rollout) |
 | 21 Collection expansion | needs approval (live crawling) and Task 09 |
@@ -252,6 +252,40 @@ Weaknesses these pages expose (recorded here, not fixed in Task 17):
   field.
 - **Most reports state no application.** Most cards sit under "Application not stated", so variants split pages less than the
   review hoped.
+
+## Task 18: holdout evaluation (development run scored, holdout not run)
+
+- `scripts/holdout.py` froze 60 chunks from 60 unused threads (`scripts/holdout_sample.json`), 5 per stratum per generation. None
+  comes from the 93 threads earlier pilots used. `extraction_fresh_pilot.py --holdout` runs it once, and only after
+  `reference.json` answers every chunk.
+- `scripts/score_stages.py` scores an arm through a real export and `qa` of a copy, and names the stage that lost each expected item.
+- [HOLDOUT-SCORING.md](HOLDOUT-SCORING.md) fixes the rules before the holdout is opened, and holds the development baseline.
+- Found while scoring: export could bind an outcome to an action whose unit the cited posts never give, which `qa` then refused
+  (facts 3554 and 3564 of the guarded arm). Export now withholds that outcome.
+  Test: `test_an_outcome_is_not_bound_to_an_action_with_a_unit_the_cited_post_never_states`.
+- Development baseline, no model run: right job 102/131 (candidate) and 90/114 (guarded) against a 95% target; both publish 48 of 84
+  expected items; the guarded arm publishes two unsupported successes. Extraction v2 is not ready for promotion.
+- Second guarded run on the 30 development chunks (2027-01-01, 35.9 GPU minutes): only 10 of 84 expected items publish, because the verifier
+  rejects 82 of 95 `job` claims, 66 of them right filings. In a diagnostic copy without that check, right job is 79/95 (83%) and 45 of 84 items
+  publish. Counts, hand reading and cost are in the scoring sheet.
+- The pilot script counted records deferred for having no job as missing work, so a complete run exited 1. Fixed.
+  Test: `test_a_record_deferred_for_having_no_job_is_not_missing_work`.
+- Job check fix (2027-01-01, 9.9 GPU minutes over two wordings): the claim asks where a report belongs, the verifier prompt and all four
+  copies of the reviewer instructions say how to judge it, and no decoy is made from a page title. By hand count it keeps 69 of 77 right filings (13 before)
+  and rejects 9 of 18 wrong ones (18 before). 43 of 84 items publish, and 69 of 78 kept records (88%) are under a right job, against a 95% target.
+  Tests: `test_the_job_claim_asks_where_a_report_belongs_and_never_becomes_a_decoy`,
+  `test_every_copy_of_the_reviewer_instructions_says_how_to_judge_a_filing`.
+- **Filing at extraction (v2 only).** The record is written before its page is chosen, the page is a closed list, and the prompt shows each
+  title's scope (`covers` in `topics.yaml`, never used for matching). On a new 30-chunk run 81 of 86 kept records are under a right job (94%)
+  and 47 of 84 items publish; the job check rejects 31 right filings. Details: [HOLDOUT-SCORING.md](HOLDOUT-SCORING.md). Tests:
+  `test_v2_files_a_record_after_describing_it_and_only_under_a_listed_title`, `test_only_the_v2_prompt_carries_the_scope_hints`.
+- **Page scope for the verifier (2027-01-02, 7.1 GPU minutes).** The verifier sees the same scope beside the `job` claim; the stored claim is
+  unchanged. Judging the same 130 filings again keeps 103 of 112 right ones (81 before) and rejects 9 of 18 wrong ones (13 before). 60 of 84
+  items publish, and 103 of 112 kept records (92%) are under a right job.
+  Test: `test_the_verifier_sees_what_the_page_covers_but_the_claim_stays_the_same`.
+- Validation (2027-01-02): 415 tests passed.
+
+**Not done:** the 60 holdout answers and the holdout run. Production data and `wiki/` are unchanged.
 
 ## Task 19: staged manifest publishing (done)
 

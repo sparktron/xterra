@@ -24,6 +24,7 @@ from .evidence import select
 from .grounding import sort_applicability, spec_grounded
 from .llm import LLM, LLMError
 from .schemas import Fact
+from .topics import DEFAULT_GENERATION, TopicIndex
 
 Log = Callable[[str], None]
 
@@ -63,7 +64,8 @@ def claims_for_fact(fact: Fact) -> list[tuple[str, str]]:
         out.append(("outcome", f"The source reports that this fix {fact.outcome.status}{duration}."))
     if fact.extraction_version >= 2 and fact.topic.strip():
         # the page a v2 fact lands on (Task 08); a rejected `job` claim sends the fact to the unrouted queue
-        out.append(("job", f"This report is about the job \"{fact.topic.strip()}\": " + (fact.summary or "")))
+        # the title is ours, so the claim asks where the report belongs, not whether the author used those words
+        out.append(("job", f"This report belongs on the wiki page \"{fact.topic.strip()}\": " + (fact.summary or "")))
     if fact.posts:
         out.append(("posts", "The supplied post bodies support this report: " + (fact.summary or fact.topic)))
     out += [(f"symptom:{i}", t) for i, t in enumerate(fact.symptoms)]
@@ -135,6 +137,15 @@ def _dtc_claim(d) -> str:
     return _one_line(claim)
 
 
+def _with_scope(claims: list[tuple[str, str]], topic: str, index: TopicIndex, generation: str) -> list[tuple[str, str]]:
+    """The claims as sent to the verifier: the `job` claim also says what its page covers, as the extractor was told.
+    Our page description is not part of the claim, so it is never stored and does not change a verdict's identity."""
+    title = topic.strip()
+    scope = next((t.scope for t in index.topics_for(generation) if t.title == title), "")
+    return [(k, c.replace(f'"{title}":', f'"{title}" (which also covers: {scope}):', 1) if k == "job" and scope else c)
+            for k, c in claims]
+
+
 # ---- decoys ---------------------------------------------------------------------------------------
 def _fresh_number(tok: str, source_text: str, rng: random.Random) -> str:
     """A number near `tok`, in the same format, that does not appear anywhere in the source."""
@@ -167,7 +178,9 @@ def _judge(llm: LLM, system: str, source_text: str, batch: list[tuple[str, str]]
            stats: dict[str, int]) -> tuple[dict[str, str], bool]:
     """One verifier call over `batch` plus planted decoys. Returns (verdicts for real claims, decoys all caught)."""
     rng = random.Random("\x1f".join([source_text, *(t for _, t in batch), str(attempt)]))
-    decoys = [make_decoy(rng.choice(batch)[1], source_text, rng) for _ in range(1 if len(batch) < 10 else 2)]
+    # a page title with one number changed is still a filing question, not a false statement about the source
+    real = [text for key, text in batch if key != "job"] or ["The source supports this report"]
+    decoys = [make_decoy(rng.choice(real), source_text, rng) for _ in range(1 if len(batch) < 10 else 2)]
     items: list[tuple[str | None, str]] = list(batch) + [(None, d) for d in decoys]
     rng.shuffle(items)
     listing = "\n".join(f"{n}. {text}" for n, (_, text) in enumerate(items, 1))
@@ -255,7 +268,9 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
     existing facts). `redo` re-verifies everything. Returns the number of facts verified."""
     system = (cfg.root / "prompts" / "verify.md").read_text(encoding="utf-8")
     runs = int(cfg.verify.get("consensus_runs") or 1)
+    from .generations import source_generation
     from .identity import identities, invalid
+    index = TopicIndex(cfg.topics)
     if redo:
         # Commit invalidation before any calls, even if the process stops on the first one.
         conn.execute("DELETE FROM verdict_identity WHERE by='local' AND (? IS NULL OR fact_id IN "
@@ -293,8 +308,8 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
         stored = [key for key, _ in claims_for_fact(fact)]
         if ("_none" in have[head["id"]] if not stored else all(key in have[head["id"]] for key in stored)):
             continue
-        row = conn.execute("SELECT f.id, f.fact_json, c.text FROM facts f JOIN chunks c ON c.id=f.chunk_id WHERE f.id=?",
-                           (head["id"],)).fetchone()
+        row = conn.execute("SELECT f.id, f.fact_json, c.text, t.source_id FROM facts f JOIN chunks c ON c.id=f.chunk_id "
+                           "JOIN threads t ON t.id=f.thread_id WHERE f.id=?", (head["id"],)).fetchone()
         if row is None or row["fact_json"] != head["fact_json"]:
             continue   # deleted or rewritten since the queue was read; the next run sees the current version
         all_claims = shown_claims(fact, row["text"])
@@ -316,6 +331,7 @@ def verify_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, *, limit: in
             unattributed = bool(fact.posts) and not ev.attributed
             if unattributed:
                 claims = [(key, claim) for key, claim in claims if key != "posts"]
+            claims = _with_scope(claims, fact.topic, index, source_generation(cfg, row["source_id"]) or DEFAULT_GENERATION)
             verdicts = verify_claims(llm, system, ev.labelled, claims, stats, runs=runs) if claims else {}
             if unattributed and "posts" not in have[row["id"]]:
                 verdicts["posts"] = "unsupported"

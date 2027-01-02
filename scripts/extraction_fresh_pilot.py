@@ -9,6 +9,9 @@ is kept so verification benchmarks can re-run on the same extracted facts.
 
 With --guarded, only the attribution prompt runs, into guarded.sqlite, to measure the extract guard
 (empty spec records and repeated records dropped) against the frozen sample.
+
+With --holdout, the guarded arm runs once on the Task 18 holdout (scripts/holdout.py) instead of the development sample,
+into data/task18-holdout/run. It refuses to start before reference.json answers every chunk.
 """
 
 import argparse
@@ -40,6 +43,8 @@ from xw.verify import decoy_stats, verify_pending
 CHUNKS = (1299, 1158, 1371, 1355, 1436, 1337, 1540, 1449, 1405, 1353, 1425, 1125, 1418, 1188, 1143,
           2511, 1939, 2022, 2440, 2114, 2370, 1753, 2113, 2210, 2121, 1651, 1978, 1911, 2081, 1696)
 MODEL = "huihui-qwen3.5-27b-abliterated"
+HOLDOUT = Path(__file__).with_name("holdout_sample.json")
+HOLDOUT_DIR = "task18-holdout"
 ATTRIBUTION_START = "\n\nSOURCE ATTRIBUTION CHECK\n"
 ATTRIBUTION_END = "\nEND SOURCE ATTRIBUTION CHECK"
 
@@ -94,7 +99,8 @@ def seed(source_path, destination):
     with sqlite3.connect(f"{source_path.as_uri()}?mode=ro", uri=True) as source, connect(destination) as target:
         source.backup(target)
         target.execute("DELETE FROM facts")
-        for table in ("verdicts", "verdict_runs", "decoy_checks"):   # old rows would count in the arm's report
+        # old rows would count in the arm's report, and old review work would change what it exports
+        for table in ("verdicts", "verdict_runs", "decoy_checks", "corrections", "complete_lists", "human_decisions"):
             target.execute(f"DELETE FROM {table}")
         target.execute(f"DELETE FROM chunks WHERE id NOT IN ({','.join('?' * len(CHUNKS))})", CHUNKS)
         target.execute("UPDATE chunks SET status='pending', attempts=0, error=''")
@@ -145,7 +151,7 @@ def run_arm(cfg, path, extractor, log):
         started = monotonic()
         with rec.client(cfg.llm.timeout_s) as client:
             verify_pending(cfg, conn, LLM(cfg, client=client), log=log)
-        progress = verification(conn, cfg.verify.consensus_runs)
+        progress = verification(conn, cfg.verify.consensus_runs, cfg=cfg)
         verify_s = monotonic() - started
         report = {"expected": progress["expected"], "missing": len(progress["missing"]), "arm": path.stem, "extract_seconds": round(extract_s, 1), "verify_seconds": round(verify_s, 1),
                   "chunk_status": statuses, "fill": fill_rates(conn), "decoys": decoy_stats(conn),
@@ -167,10 +173,10 @@ def fingerprint(cfg):
                    tree(cfg.root / "prompts"), tree(Path(__file__).resolve().parents[1] / "src/xw", "*.py")])
 
 
-def freeze(cfg, work, signature, arms):
+def freeze(cfg, work, signature, arms, reference=None):
     with (work / "sample.json").open("x") as f:
         json.dump(dict(chunks=CHUNKS, sha256=signature, model=MODEL, run_id=uuid4().hex,
-                       config=fingerprint(cfg), arms=arms), f)
+                       config=fingerprint(cfg), arms=arms, reference=reference), f)
 
 
 def fact_hash(c):
@@ -223,7 +229,7 @@ def resume(cfg, work, log, check_only=False, arm="guarded"):
         src.row_factory = sqlite3.Row
         src.execute("BEGIN")
         validate(cfg, work, path, src)
-        progress = verification(src, cfg.verify.consensus_runs)
+        progress = verification(src, cfg.verify.consensus_runs, cfg=cfg)
         log(f"{progress['expected']} expected, {len(progress['missing'])} missing")
         if check_only or progress["complete"]:
             return True
@@ -234,16 +240,37 @@ def resume(cfg, work, log, check_only=False, arm="guarded"):
     return run_arm(cfg, path, None, log)
 
 
+def require_reference(work: Path, sample: list[dict]) -> str:
+    """SHA-256 of the reference answers, which must exist for every chunk before the model sees the holdout."""
+    path = work / "reference.json"
+    if not path.is_file():
+        raise SystemExit(f"Write the reference answers first: {path}")
+    missing = {s["chunk"] for s in sample} - {r["chunk"] for r in json.loads(path.read_text())}
+    if missing:
+        raise SystemExit(f"No reference answer for chunk(s) {sorted(missing)}")
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
 def main():
+    global CHUNKS
     parser = argparse.ArgumentParser()
     parser.add_argument("work", nargs="?", type=Path)
     parser.add_argument("--guarded", action="store_true")
+    parser.add_argument("--holdout", action="store_true", help="run the guarded arm on the Task 18 holdout, once")
     parser.add_argument("--resume-verify", action="store_true")
     parser.add_argument("--arm", choices=("guarded", "control", "candidate"), default="guarded")
     parser.add_argument("--check-only", action="store_true")
     args = parser.parse_args()
     cfg = settings(Config.load())
     log = lambda m: print(m, flush=True)
+    source, expected, reference = cfg.db_path, "df34342d91ea58559a0d712176b5fa1f0167d64b47652fecd8f742661030808d", None
+    if args.holdout:
+        if args.work:
+            parser.error("--holdout has one fixed directory, so it cannot be run twice by accident")
+        frozen, home = json.loads(HOLDOUT.read_text()), cfg.data_dir / HOLDOUT_DIR
+        CHUNKS = tuple(s["chunk"] for s in frozen["chunks"])
+        source, expected, reference = home / "seed.sqlite", frozen["sha256"], require_reference(home, frozen["chunks"])
+        args.work, args.guarded = home / "run", True
     if args.resume_verify:
         return int(not resume(cfg, args.work or cfg.data_dir / "step6-fresh", log, args.check_only, args.arm))
     if args.check_only:
@@ -259,10 +286,10 @@ def main():
     work.mkdir(parents=True)
     arms = {"guarded": LLM} if args.guarded else {"control": ControlExtractor, "candidate": LLM}
     first = work / (next(iter(arms)) + ".sqlite")
-    signature = seed(cfg.db_path, first)
-    if signature != "df34342d91ea58559a0d712176b5fa1f0167d64b47652fecd8f742661030808d":
+    signature = seed(source.resolve(), first)
+    if signature != expected:
         raise SystemExit("Sample changed")
-    freeze(cfg, work, signature, list(arms))
+    freeze(cfg, work, signature, list(arms), reference)
     if not args.guarded:
         with connect(first) as src, connect(work / "candidate.sqlite") as dst:
             src.backup(dst)

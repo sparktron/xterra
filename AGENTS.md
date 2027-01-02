@@ -178,6 +178,15 @@ The local model is not trusted. Each item names the guarding test, or says none 
   nowhere, so `verify` spends no calls on it and `census.verification(cfg=...)` does not expect it; nothing is stored, so
   adding its job to `topics.yaml` requeues it. It uses export's year grounding and routing; v1 facts are never deferred.
   Test: `test_verify_defers_v2_facts_with_no_job_and_requeues_them_when_the_job_appears`.
+- **The `job` claim asks where a report belongs, not what its source says.** The page title is ours, so `prompts/verify.md` and all four
+  copies of the reviewer instructions have a filing rule, and `verify._judge` never makes a decoy from a `job` claim. Tests:
+  `test_the_job_claim_asks_where_a_report_belongs_and_never_becomes_a_decoy`,
+  `test_every_copy_of_the_reviewer_instructions_says_how_to_judge_a_filing`.
+- **Topic scope hints never match anything.** `covers` in `topics.yaml` (with the aliases) is shown only to extraction v2 and, beside the
+  `job` claim, to the verifier; the fuzzy resolver and `JobRegistry` ignore it. The verifier's copy is added as the claim is sent
+  (`verify._with_scope`), never stored, so changing `covers` does not expire a `job` verdict and reviewers do not see it. v2's schema puts the summary before the topic and lists the allowed titles; v1's is unchanged. Tests:
+  `test_v2_files_a_record_after_describing_it_and_only_under_a_listed_title`, `test_only_the_v2_prompt_carries_the_scope_hints`,
+  `test_the_verifier_sees_what_the_page_covers_but_the_claim_stays_the_same`.
 - **Speed-ups must give identical answers.** The resolver bound (`topics._reaches`) and the windowed sign check
   (`grounding._signed`) are checked against the original code by `tests/test_profile_queues.py`; the 2026-12-16 previews of
   the production and three pilot snapshots were byte-identical before and after.
@@ -202,7 +211,7 @@ The local model is not trusted. Each item names the guarding test, or says none 
   withholds the whole fact in `export.gate`, whoever approved it, and is never queued. A fact's author is the writer of
   its cited posts, or the one writer of its chunk; otherwise it is unknown ("") and never counts as an independent
   report. A condition or outcome publishes only with a valid citation, beside its published action (the summary) and
-  its post numbers; `qa` refuses one that is not. Tests: `tests/test_evidence.py`.
+  its post numbers, and never beside an action that states a safety value; `qa` refuses one that is not. Tests: `tests/test_evidence.py`.
 - **A review answer is bound to its batch, claim and evidence** (Task 13). `review.write_batch` gives each batch a
   never-reused `batch_id` (its file name) and each item `claim_sha256` and `revision`; `apply_reviews` ignores a verdict
   file whose batch is missing, renamed or edited, refuses ids not in the batch and ids answered twice, and counts a

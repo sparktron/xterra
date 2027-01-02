@@ -90,6 +90,11 @@ class Topic:
     aliases: list[str] = field(default_factory=list)
     seeded: bool = True
     generation: str = DEFAULT_GENERATION
+    covers: list[str] = field(default_factory=list)   # scope hints for the v2 prompt and the verifier; never used for matching
+
+    @property
+    def scope(self) -> str:
+        return "; ".join(self.aliases + self.covers)
 
 
 class TopicIndex:
@@ -109,7 +114,8 @@ class TopicIndex:
             for cat, cbody in (body.get("categories") or {}).items():
                 cats[cat] = cbody.get("title", cat)
                 for t in cbody.get("topics", []):
-                    self.topics.append(Topic(cat, t["slug"], t["title"], list(t.get("aliases", [])), generation=gen))
+                    self.topics.append(Topic(cat, t["slug"], t["title"], list(t.get("aliases", [])), generation=gen,
+                                             covers=list(t.get("covers", []))))
 
     @property
     def generations(self) -> list[str]:
@@ -125,8 +131,12 @@ class TopicIndex:
     def topics_for(self, generation: str = DEFAULT_GENERATION) -> list[Topic]:
         return [t for t in self.topics if t.generation == generation]
 
-    def titles_for_prompt(self, generation: str = DEFAULT_GENERATION) -> str:
-        return "\n".join(f"- [{t.category}] {t.title}" for t in self.topics_for(generation) if t.seeded)
+    def titles(self, generation: str = DEFAULT_GENERATION) -> list[str]:
+        return list(dict.fromkeys(t.title for t in self.topics_for(generation) if t.seeded))
+
+    def titles_for_prompt(self, generation: str = DEFAULT_GENERATION, hints: bool = False) -> str:
+        return "\n".join(f"- [{t.category}] {t.title}" + (f" — covers: {t.scope}" if hints and t.scope else "")
+                         for t in self.topics_for(generation) if t.seeded)
 
     def seeded_topic(self, title: str, category: str, generation: str) -> Topic | None:
         return next((t for t in self.topics_for(generation)
