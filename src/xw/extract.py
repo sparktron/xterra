@@ -36,7 +36,7 @@ def build_system_prompt(cfg: Config, topics: TopicIndex, generation: str = DEFAU
     if vocabulary:
         base += "\nFactory mapping vocabulary (component, measure, variant):\n" + "\n".join(
             " | ".join(entry) for entry in vocabulary)
-    return f"{base}\nKNOWN TOPICS (use the exact title when the content fits):\n{topics.titles_for_prompt(generation)}\n"
+    return f"{base}\nKNOWN TOPICS (use the exact title when the content fits):\n{topics.titles_for_prompt(generation, hints=prompt == 'extract_v2.md')}\n"
 
 
 def _user_message(source_name: str, thread_title: str, text: str, note: str = "") -> str:
@@ -379,9 +379,9 @@ def merge_literals(best: Extraction, again: Extraction, codes: list[str], engine
 def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: TopicIndex, *, source_id: str | None = None,
                     limit: int | None = None, log: Log = print) -> int:
     """Process pending chunks (highest-priority threads first). Returns the number of chunks processed."""
+    schemas: dict[str, dict] = {}
     prompts: dict[str, str] = {}   # one per generation: a first-gen source's chunks get the first-gen prompt and topics
     version = cfg.extract.get("version", 1)
-    schema = extraction_schema(version)
     where, args = "c.status='pending'", []
     if source_id:
         where += " AND t.source_id=?"
@@ -405,7 +405,8 @@ def extract_pending(cfg: Config, conn: sqlite3.Connection, llm: LLM, topics: Top
         gen = generations.source_generation(cfg, row["sid"]) or DEFAULT_GENERATION
         if gen not in prompts:
             prompts[gen] = build_system_prompt(cfg, topics, gen)
-        system = prompts[gen]
+            schemas[gen] = extraction_schema(version, topics.titles(gen))
+        system, schema = prompts[gen], schemas[gen]
         vehicle = generations.by_id(cfg)[gen].prompt_vehicle
         try:
             result = extract_chunk(llm, system, schema, row["sname"], row["title"], row["text"])

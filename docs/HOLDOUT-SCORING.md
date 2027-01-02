@@ -181,6 +181,43 @@ wording had two faults: it refused trouble code records that describe a repair, 
 - The rule was written after seeing these filings, so the numbers lean in its favour.
 - Cost: 190 calls and 4.9 to 5.0 GPU minutes per run. 0 of 190 new decoys were accepted in each, and `qa` found no violation in either layout.
 
+## Filing at extraction (2027-01-01)
+
+Extraction v2 now writes a record's summary before it picks the page, can only answer with a listed title or "none of these", and sees
+for each title the aliases and a few `covers` subjects from `config/topics.yaml` (wheel alignment, lug nuts, stereo wiring, ABS and
+others). Rule 6 of the prompt says what the reference and fault pages are for. v1's prompt, schema and fuzzy matching are unchanged.
+One full run on the same 30 chunks, with the fixed job check:
+
+| | before (fixed check) | now |
+|---|---|---|
+| records / filed by the model | 106 / 95 | 130 / 130 |
+| right page, as the model filed it | 77/95 (81%, 72–88%) | 112/130 (86%, 79–91%) |
+| the same without chunks 1418 and 1978, by key | 66/79 (84%) | 81/87 (93%, 86–97%) |
+| right filings kept by the check | 69/77 | 81/112 |
+| wrong filings rejected by the check | 9/18 | 13/18 |
+| **kept records that are right** | 69/78 (88%, 80–94%) | **81/86 (94%, 87–97%)**: 36/38 second gen, 45/48 first gen |
+| expected items published | 43/84 (51%) | 47/84 (56%, 45–66%) |
+| items published if the check is removed | 45/84 | 60/84 (71%, 61–80%) |
+| codes: entry / page, of 15 | 14 / 11 | 11 / 11 |
+
+- **Filing improved, and the result is just under the 95% target.** Most intervals overlap the old ones, and the hints were chosen after
+  seeing these chunks, so the gain is flattered. Only the holdout can confirm it.
+- **The job check is now the largest loss.** It rejects 31 right filings, and 13 expected items with them. 16 of the 31 are on subjects
+  only the new hints connect to the page (10 stereo, 2 alignment, 2 lug nut, 2 caliper), and 8 are trouble code records. The `job` claim
+  shows the verifier the title alone, so it has never seen those hints. That this causes the rejections is likely, not tested.
+- **The model never answers "none of these" now.** The 4 roof rattle records, rightly unfiled before, went to the door and window page;
+  the check rejected all 4.
+- **More records, partly repetition.** Chunk 1418 gave 19 records (5 before) and 1978 gave 24 (11), including one pair and one triple of
+  near-copies. Two copies of the pair publish.
+- **Counted by hand from titles and summaries.** Three records of chunk 1978 differ from the scorer: a headlight repair under lighting
+  counts as right, and two records (injector sourcing, misfire codes) under the fuel pump as wrong. The scorer alone gives 113/130 and 80/86.
+- **Published outcomes read against the cited posts** (17 records, all marked `worked`; long posts were read in part,
+  except where the ending decided the outcome). Two claims of success are unsupported: the charged-battery start seen in every run, and new plugs and wires "for
+  reliability" on a truck that later failed a smog test for P0300 (published twice). One wrong detail: a fuel tank said to be replaced was
+  cleaned. The other published records were not read against the source.
+- Cost: 45 + 260 calls, 24.5 + 23.7 GPU minutes (about 36 expected; there are more records). 0 of 324 decoys accepted, no `qa` violation in
+  either layout.
+
 ## Limits
 
 - One reader wrote the answers and knows the model's habits. A second reader has not checked them.

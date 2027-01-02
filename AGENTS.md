@@ -182,6 +182,9 @@ The local model is not trusted. Each item names the guarding test, or says none 
   copies of the reviewer instructions have a filing rule, and `verify._judge` never makes a decoy from a `job` claim. Tests:
   `test_the_job_claim_asks_where_a_report_belongs_and_never_becomes_a_decoy`,
   `test_every_copy_of_the_reviewer_instructions_says_how_to_judge_a_filing`.
+- **Topic scope hints never match anything.** `covers` in `topics.yaml` (with the aliases) is shown only to extraction v2; the fuzzy
+  resolver and `JobRegistry` ignore it. v2's schema puts the summary before the topic and lists the allowed titles; v1's is unchanged. Tests:
+  `test_v2_files_a_record_after_describing_it_and_only_under_a_listed_title`, `test_only_the_v2_prompt_carries_the_scope_hints`.
 - **Speed-ups must give identical answers.** The resolver bound (`topics._reaches`) and the windowed sign check
   (`grounding._signed`) are checked against the original code by `tests/test_profile_queues.py`; the 2026-12-16 previews of
   the production and three pilot snapshots were byte-identical before and after.

@@ -10,7 +10,7 @@ tasks 15–21 in [PIPELINE-REVIEW-2026-12-15.md](PIPELINE-REVIEW-2026-12-15.md).
 | 15 Profiling, queues, deferral, single writer | done (this commit) |
 | 16 Generation context in prompts, guide fragments, DTC retry | done |
 | 17 One page per job | done behind `export.layout: jobs` (default stays `legacy` until Task 20) |
-| 18 Holdout evaluation | in progress: second development run scored 2027-01-01; the verifier's job check is fixed; filing at extraction must improve before the holdout run |
+| 18 Holdout evaluation | in progress: second development run scored 2027-01-01; the job check is fixed and filing improved (94% of kept records right); the check still rejects 31 right filings |
 | 19 Staged manifest publishing | done |
 | 20 Shadow v2 rebuild / promotion | needs approval (full re-extraction, production rollout) |
 | 21 Collection expansion | needs approval (live crawling) and Task 09 |
@@ -275,9 +275,13 @@ Weaknesses these pages expose (recorded here, not fixed in Task 17):
   and rejects 9 of 18 wrong ones (18 before). 43 of 84 items publish, and 69 of 78 kept records (88%) are under a right job, against a 95% target.
   Tests: `test_the_job_claim_asks_where_a_report_belongs_and_never_becomes_a_decoy`,
   `test_every_copy_of_the_reviewer_instructions_says_how_to_judge_a_filing`.
-- Validation (2027-01-01): 412 tests passed.
+- **Filing at extraction (v2 only).** The record is written before its page is chosen, the page is a closed list, and the prompt shows each
+  title's scope (`covers` in `topics.yaml`, never used for matching). On a new 30-chunk run 81 of 86 kept records are under a right job (94%)
+  and 47 of 84 items publish; the job check rejects 31 right filings. Details: [HOLDOUT-SCORING.md](HOLDOUT-SCORING.md). Tests:
+  `test_v2_files_a_record_after_describing_it_and_only_under_a_listed_title`, `test_only_the_v2_prompt_carries_the_scope_hints`.
+- Validation (2027-01-01): 414 tests passed.
 
-**Not done:** better filing at extraction, the 60 holdout answers and the holdout run. Production data and `wiki/` are unchanged.
+**Not done:** showing the verifier each page's scope, the 60 holdout answers and the holdout run. Production data and `wiki/` are unchanged.
 
 ## Task 19: staged manifest publishing (done)
 
