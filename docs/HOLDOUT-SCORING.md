@@ -218,6 +218,33 @@ One full run on the same 30 chunks, with the fixed job check:
 - Cost: 45 + 260 calls, 24.5 + 23.7 GPU minutes (about 36 expected; there are more records). 0 of 324 decoys accepted, no `qa` violation in
   either layout.
 
+## Page scope shown to the verifier (2027-01-02)
+
+The `job` claim now reaches the verifier with the page's aliases and `covers` subjects beside its title, and `prompts/verify.md` says each
+of them counts as named by the title. The scope is added as the claim is sent and is not stored. Only the 130 `job` claims of the run above
+were judged again, on a copy; the records and every other verdict are the same.
+
+| | title alone | with the scope |
+|---|---|---|
+| right filings kept | 81/112 | 103/112 |
+| wrong filings rejected | 13/18 | 9/18 |
+| **kept records that are right** | 81/86 (94%, 87–97%) | **103/112 (92%, 85–96%)**: 53/55 second gen, 50/57 first gen |
+| the same without chunks 1418 and 1978 | 65/67 (97%) | 75/77 (97%, 91–99%) |
+| expected items published | 47/84 (56%) | 60/84 (71%, 61–80%) |
+| codes: entry / page, of 15 | 11 / 11 | 11 / 13 |
+
+- **The missing scope was the main cause of the lost filings.** 25 of the 31 right filings rejected before are kept, and 3 kept before are
+  now rejected. 60 items is what the run publishes with the check removed, so the check no longer costs an expected item.
+- **It also lets more wrong filings through, and the result is still short of 95%.** 4 wrong filings rejected before are now kept: two
+  about injectors under the fuel pump, two about a headliner under the trim guide. 6 of the 9 kept wrong records come from chunk 1978 alone.
+- 9 right filings are still rejected, 4 of them trouble code records.
+- **The 7 newly published outcomes were read against their cited posts.** 6 are supported. One is not: lights that seized and were
+  returned are marked `worked`, which was true of the lights bought instead. With the two claims found above, three unsupported
+  successes publish. The other newly published records were not read against the source.
+- The hints were chosen after seeing these chunks, so the numbers lean in their favour. More tuning here would only flatter them further.
+- Reviewers see the title without the scope.
+- Cost: 260 calls and 7.1 GPU minutes. 0 of 260 new decoys were accepted, and `qa` found no violation in either layout.
+
 ## Limits
 
 - One reader wrote the answers and knows the model's habits. A second reader has not checked them.

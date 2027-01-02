@@ -1,7 +1,7 @@
 # Seed page tree. The extractor is shown these titles and reuses them when content fits;
 # new topics discovered in sources are added automatically at export time.
 # `aliases` help fuzzy-match model-proposed titles to a seed topic.
-# `covers` adds subjects the title does not name; extraction v2 shows it (and the aliases) to the model, nothing matches on it.
+# `covers` adds subjects the title does not name; extraction v2 and the verifier show it (and the aliases) to the model, nothing matches on it.
 # One tree per model generation. The two generations share almost nothing, so their topics never match each other;
 # a topic that exists in both (oil change) is two separate pages.
 

@@ -90,7 +90,11 @@ class Topic:
     aliases: list[str] = field(default_factory=list)
     seeded: bool = True
     generation: str = DEFAULT_GENERATION
-    covers: list[str] = field(default_factory=list)   # scope hints for the v2 prompt only; never used for matching
+    covers: list[str] = field(default_factory=list)   # scope hints for the v2 prompt and the verifier; never used for matching
+
+    @property
+    def scope(self) -> str:
+        return "; ".join(self.aliases + self.covers)
 
 
 class TopicIndex:
@@ -131,9 +135,8 @@ class TopicIndex:
         return list(dict.fromkeys(t.title for t in self.topics_for(generation) if t.seeded))
 
     def titles_for_prompt(self, generation: str = DEFAULT_GENERATION, hints: bool = False) -> str:
-        return "\n".join(f"- [{t.category}] {t.title}" + (
-            f" — covers: {'; '.join(t.aliases + t.covers)}" if hints and t.aliases + t.covers else "")
-            for t in self.topics_for(generation) if t.seeded)
+        return "\n".join(f"- [{t.category}] {t.title}" + (f" — covers: {t.scope}" if hints and t.scope else "")
+                         for t in self.topics_for(generation) if t.seeded)
 
     def seeded_topic(self, title: str, category: str, generation: str) -> Topic | None:
         return next((t for t in self.topics_for(generation)
